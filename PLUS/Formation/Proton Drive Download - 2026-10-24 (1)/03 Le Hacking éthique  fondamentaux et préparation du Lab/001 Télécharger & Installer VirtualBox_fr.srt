@@ -1,0 +1,528 @@
+1
+00:00:00,000 --> 00:00:05,000
+Nous allons voir dans cette vidéo comment télécharger et installer VirtualBox sans faire trop de blabla.
+
+2
+00:00:05,000 --> 00:00:12,000
+VirtualBox, c'est un logiciel de virtualisation autrement appelé un hyperviseur.
+
+3
+00:00:12,000 --> 00:00:19,000
+Derrière ces mots un peu barbare se cache un concept très simple on va virtualiser un système d'exploitation
+
+4
+00:00:19,000 --> 00:00:22,000
+dans notre système d'exploitation.
+
+5
+00:00:22,000 --> 00:00:23,000
+Encore une fois.
+
+6
+00:00:23,000 --> 00:00:26,000
+Autrement dit, on va avoir notre système hôte.
+
+7
+00:00:26,000 --> 00:00:28,000
+Par exemple ici chez moi, c'est Windows.
+
+8
+00:00:28,000 --> 00:00:31,000
+C'est mon système classique, normal que j'ai lorsque je démarre mon ordinateur.
+
+9
+00:00:31,000 --> 00:00:37,000
+Et dans ce système là, et bien on va lancer un autre système d'exploitation, voir même d'autres systèmes
+
+10
+00:00:37,000 --> 00:00:42,000
+d'exploitation comme Linux, Mac, un autre Windows, peu importe, et on va donc pouvoir les faire
+
+11
+00:00:42,000 --> 00:00:43,000
+communiquer entre eux.
+
+12
+00:00:43,000 --> 00:00:48,000
+Ils vont tous se reposer sur les mêmes architectures matérielles, c'est à dire que notre mémoire,
+
+13
+00:00:48,000 --> 00:00:50,000
+RAM, notre processeur, etc.
+
+14
+00:00:50,000 --> 00:00:56,000
+Seront tout simplement séparés, donc partagés et alloués aux différentes machines virtuelles.
+
+15
+00:00:56,000 --> 00:01:02,000
+Donc on parlera de machines virtuelles puisqu'elles seront en fait simulées dans ces différentes fenêtres
+
+16
+00:01:02,000 --> 00:01:04,000
+que VirtualBox nous permettra d'ouvrir.
+
+17
+00:01:04,000 --> 00:01:07,000
+Et on pourra fonctionner ainsi.
+
+18
+00:01:07,000 --> 00:01:09,000
+Alors VirtualBox a ses détracteurs.
+
+19
+00:01:09,000 --> 00:01:13,000
+C'est malheureusement un peu plus lourd pour le système, parce qu'évidemment si on n'a pas beaucoup
+
+20
+00:01:13,000 --> 00:01:14,000
+de mémoire, RAM etc.
+
+21
+00:01:14,000 --> 00:01:19,000
+C'est un petit peu difficile d'avoir plusieurs machines qui fonctionnent en même temps.
+
+22
+00:01:19,000 --> 00:01:22,000
+Je vais vous donner quelques alternatives dans les vidéos qui suivent.
+
+23
+00:01:22,000 --> 00:01:27,000
+Si jamais ça ne fonctionne pas chez vous, il faut savoir que cette partie du cours est très souvent
+
+24
+00:01:27,000 --> 00:01:32,000
+la plus difficile parce que pour installer tout ça peut bugger etc.
+
+25
+00:01:32,000 --> 00:01:36,000
+C'est pour ça que je prends un petit peu de temps pour mettre cet avertissement avant de commencer.
+
+26
+00:01:36,000 --> 00:01:41,000
+Et je vais bien sûr vous donner tout le support possible pour que vous puissiez télécharger tout ça
+
+27
+00:01:41,000 --> 00:01:44,000
+de la meilleure et l'installer de la meilleure des façons.
+
+28
+00:01:44,000 --> 00:01:50,000
+Vous voyez ici que la version actuelle à l'heure de cette vidéo, c'est sept zéro quatorze.
+
+29
+00:01:50,000 --> 00:01:55,000
+En sachant que la première version de cette même vidéo c'était sur VirtualBox 5.0.
+
+30
+00:01:55,000 --> 00:02:00,000
+Comme quoi il y a bien des mises à jour de secours régulièrement au fil des années et celle ci c'est
+
+31
+00:02:00,000 --> 00:02:04,000
+donc la mise à jour que vous voyez actuellement qui d'ailleurs n'a pas beaucoup changé dans le fond
+
+32
+00:02:04,000 --> 00:02:05,000
+par rapport à la première.
+
+33
+00:02:05,000 --> 00:02:09,000
+Mais je préfère ici rajouter un petit peu les avertissements que je viens de dire.
+
+34
+00:02:09,000 --> 00:02:11,000
+Bien, fin du blabla.
+
+35
+00:02:11,000 --> 00:02:16,000
+Vous avez en fait ici des liens de téléchargement un petit peu mal indiqués, mais ce sont les liens
+
+36
+00:02:16,000 --> 00:02:17,000
+de téléchargement.
+
+37
+00:02:17,000 --> 00:02:20,000
+D'ailleurs la page en question ici peut changer également avec le temps.
+
+38
+00:02:20,000 --> 00:02:26,000
+Je suis allé en fait sur le site officiel et j'ai cliqué sur l'onglet ici Downloads pour trouver ce
+
+39
+00:02:26,000 --> 00:02:27,000
+lien.
+
+40
+00:02:27,000 --> 00:02:32,000
+Donc moi je suis sous Windows, je vais simplement appuyer sur Windows Host et je vais le laisser télécharger
+
+41
+00:02:32,000 --> 00:02:37,000
+le fichier blablabla VirtualBox tirer win exe.
+
+42
+00:02:37,000 --> 00:02:43,000
+Si vous êtes sous Mac avec haute Intel, vous cliquez ici pour télécharger le fichier dmg.
+
+43
+00:02:43,000 --> 00:02:46,000
+Si vous êtes sous Linux, vous cliquez ici Solaris ici, etc.
+
+44
+00:02:46,000 --> 00:02:52,000
+Il faut savoir que selon votre système, VirtualBox peut ne pas être pris en compte.
+
+45
+00:02:52,000 --> 00:02:58,000
+Par exemple, si vous avez un Mac OS, processeur M1 ou M2, voire d'autres, alors à l'heure de votre
+
+46
+00:02:58,000 --> 00:03:02,000
+visionnage, il se peut que ça ne fonctionne pas ou que ça fonctionne autrement.
+
+47
+00:03:02,000 --> 00:03:05,000
+Encore une fois, je vais vous parler des alternatives dans les vidéos suivantes.
+
+48
+00:03:05,000 --> 00:03:11,000
+Sous Mac, vous pouvez essayer de l'installer également, ou alors d'utiliser Parallels ou VMware,
+
+49
+00:03:11,000 --> 00:03:13,000
+une alternative à VirtualBox.
+
+50
+00:03:13,000 --> 00:03:18,000
+Je ne vais pas ici bien sûr, faire des vidéos pour chaque outil parce que c'est assez spécifique et
+
+51
+00:03:18,000 --> 00:03:23,000
+l'idée n'est pas non plus de faire la moitié du cours sur l'installation de ces machines virtuelles.
+
+52
+00:03:23,000 --> 00:03:26,000
+Donc moi je reste standard sur VirtualBox dans cette vidéo.
+
+53
+00:03:26,000 --> 00:03:32,000
+Bien donc pour ce faire, lorsque vous avez téléchargé votre fichier VirtualBox, vous cliquez dessus.
+
+54
+00:03:32,000 --> 00:03:36,000
+Et alors là encore, moi je vais vous montrer l'exemple sous Windows.
+
+55
+00:03:36,000 --> 00:03:40,000
+Il faut savoir que sur un autre système ce sera un peu différent, mais dans le fond, c'est la même
+
+56
+00:03:40,000 --> 00:03:42,000
+chose qui va se passer ici sous Windows.
+
+57
+00:03:42,000 --> 00:03:49,000
+Il nous dit bienvenue, OK, on dit suivant la localisation de l'enregistrement du répertoire VirtualBox,
+
+58
+00:03:49,000 --> 00:03:52,000
+je le laisse par défaut, je fais suivant.
+
+59
+00:03:52,000 --> 00:03:56,000
+Il nous dit Avertissement sur le réseau, on lui dit ok, c'est pas grave, tu peux le déconnecter temporairement.
+
+60
+00:03:56,000 --> 00:04:00,000
+Là il nous dit il vous manque les dépendances Win32, Python, etc.
+
+61
+00:04:00,000 --> 00:04:05,000
+C'est parfait que ça que je tombe là dessus parce que je peux vous montrer que il se peut que des choses
+
+62
+00:04:05,000 --> 00:04:07,000
+apparaissent avec des erreurs, etc.
+
+63
+00:04:07,000 --> 00:04:08,000
+C'est normal.
+
+64
+00:04:08,000 --> 00:04:12,000
+Ce n'est pas juste parce que vous vous êtes tombés dessus que vous vous êtes mauvais ou quoi que ce
+
+65
+00:04:12,000 --> 00:04:13,000
+soit.
+
+66
+00:04:13,000 --> 00:04:16,000
+Ça arrive tout le temps et tout le temps, des petits détails et des choses à corriger.
+
+67
+00:04:16,000 --> 00:04:21,000
+Donc ne stressez pas si c'est le cas, on va trouver une solution soit sur internet directement, soit
+
+68
+00:04:21,000 --> 00:04:23,000
+on peut en discuter.
+
+69
+00:04:23,000 --> 00:04:27,000
+Je vais donc ici lui dire oui, écoute, installe moi tout ce qu'il faut, je fais installer.
+
+70
+00:04:27,000 --> 00:04:32,000
+Pour l'instant, rien de bien spécial, on le laisse faire toute son installation ici.
+
+71
+00:04:33,000 --> 00:04:42,000
+Alors petite note technique le temps qu'il qu'il installe VirtualBox, on a ici la news Box et les Technical
+
+72
+00:04:42,000 --> 00:04:48,000
+Docs, les fameuses documentations qu'on ne lit que très rarement, un petit peu comme les conditions
+
+73
+00:04:48,000 --> 00:04:49,000
+d'utilisation d'ailleurs.
+
+74
+00:04:49,000 --> 00:04:56,000
+Il nous dit ici que pour lancer VirtualBox, peu importe que ça soit Mac ou autre, il faudrait soit
+
+75
+00:04:56,000 --> 00:04:59,000
+du x86 matériel x86.
+
+76
+00:04:59,000 --> 00:05:01,000
+Qui veut dire 32 bits.
+
+77
+00:05:02,000 --> 00:05:06,000
+Il nous dit N'importe quel Intel ou processeur Intel ou AMD devrait faire l'affaire.
+
+78
+00:05:06,000 --> 00:05:12,000
+Il nous dit pour la mémoire, il faudrait au moins 512 mégaoctet de RAM, mais probablement plus.
+
+79
+00:05:12,000 --> 00:05:15,000
+Donc effectivement, je vous confirme, il en faudra plus.
+
+80
+00:05:15,000 --> 00:05:19,000
+Il faudrait plutôt compter on va dire quatre giga, ça peut aller.
+
+81
+00:05:19,000 --> 00:05:25,000
+L'idéal c'est six ou huit giga qui devrait ici largement faire l'affaire.
+
+82
+00:05:25,000 --> 00:05:30,000
+Mais prévoyez quand même d'avoir un ordinateur suffisamment puissant pour suivre ce cours.
+
+83
+00:05:30,000 --> 00:05:36,000
+Et pareil avec l'espace du disque dur, ça, les systèmes qu'on va installer prennent plusieurs dizaines
+
+84
+00:05:36,000 --> 00:05:38,000
+de gigas potentiellement.
+
+85
+00:05:38,000 --> 00:05:43,000
+Donc vérifiez que vous n'avez pas que vous avez suffisamment de place sur votre disque dur dès maintenant
+
+86
+00:05:43,000 --> 00:05:47,000
+avant de continuer et avant que ça bug, vérifiez bien ces prérequis là.
+
+87
+00:05:47,000 --> 00:05:54,000
+Et là, le point suivant, il nous dit justement par rapport au système hôte, il nous dit on le suppose,
+
+88
+00:05:54,000 --> 00:06:00,000
+ça fonctionne sous Windows, sur plusieurs distributions Linux sur Mac OS X, Solaris et Opensolaris.
+
+89
+00:06:00,000 --> 00:06:04,000
+Et il nous dit bon, là on a le manuel pour avoir plus d'informations.
+
+90
+00:06:04,000 --> 00:06:09,000
+Donc prenez bien en compte ceci si votre machine n'est pas listée, si votre système n'est pas listé,
+
+91
+00:06:09,000 --> 00:06:15,000
+il faudra peut être dès maintenant envisager une alternative et peut être voir les vidéos suivantes
+
+92
+00:06:15,000 --> 00:06:16,000
+dans la foulée.
+
+93
+00:06:16,000 --> 00:06:19,000
+Sauf si vous voulez quand même essayer d'abord pour voir si ça fonctionne.
+
+94
+00:06:19,000 --> 00:06:21,000
+Ici, j'étais dans la documentation technique.
+
+95
+00:06:21,000 --> 00:06:28,000
+Là encore, ça nous montre beaucoup de résolutions, de problèmes divers parce que parfois, moi, moi
+
+96
+00:06:28,000 --> 00:06:31,000
+non plus je ne sais pas forcément pourquoi est ce que quelque chose bloque.
+
+97
+00:06:31,000 --> 00:06:37,000
+Donc si jamais vous voyez qu'ici on a les additions, invité, les guest additions dont on va parler,
+
+98
+00:06:37,000 --> 00:06:41,000
+il y a les problèmes avec le presse papier partagé, avec le problème avec le glisser déposer.
+
+99
+00:06:41,000 --> 00:06:46,000
+On a ici quelques informations quand même qui sont affichées pour nous donner des détails.
+
+100
+00:06:46,000 --> 00:06:49,000
+Bien sûr, Votre but ici, ce n'est pas forcément de creuser dans la documentation.
+
+101
+00:06:49,000 --> 00:06:51,000
+Maintenant, c'est plutôt moi, mon rôle de vous aider.
+
+102
+00:06:51,000 --> 00:06:57,000
+Donc juste pour vous dire que si jamais c'est aussi disponible ici, même si je vais faire tout mon
+
+103
+00:06:57,000 --> 00:07:01,000
+nécessaire pour vous aider et pour vous aiguiller, bien donc l'installation est terminée.
+
+104
+00:07:01,000 --> 00:07:02,000
+Parfait.
+
+105
+00:07:02,000 --> 00:07:05,000
+On lui dit vas y, démarre nous tout ça et on clique sur Terminer.
+
+106
+00:07:05,000 --> 00:07:12,000
+Petite note supplémentaire si lors de l'installation on vous dit que vous devez installer le pack d'extension
+
+107
+00:07:12,000 --> 00:07:16,000
+de VirtualBox avant de continuer, notamment si vous faites une mise à jour, ça va arriver de temps
+
+108
+00:07:16,000 --> 00:07:17,000
+à autre.
+
+109
+00:07:17,000 --> 00:07:18,000
+Aucun problème.
+
+110
+00:07:18,000 --> 00:07:24,000
+Vous voyez un petit peu plus bas dans la page, on a ici le VM VirtualBox Extension Pack avec toutes
+
+111
+00:07:24,000 --> 00:07:25,000
+les plateformes ici.
+
+112
+00:07:25,000 --> 00:07:31,000
+Donc vous cliquez là dessus, vous aurez un fichier pack à télécharger, et lorsque vous cliquez dessus,
+
+113
+00:07:31,000 --> 00:07:33,000
+il pourra également s'ouvrir directement dans VirtualBox.
+
+114
+00:07:33,000 --> 00:07:39,000
+Vous voyez ici la fameuse petite boîte de dialogue qui peut s'afficher chez vous avec la nouvelle version
+
+115
+00:07:39,000 --> 00:07:40,000
+version actuelle.
+
+116
+00:07:40,000 --> 00:07:47,000
+Et donc n'hésitez pas à le mettre à jour, à lire ça bien sûr, et à cliquer sur J'accepte pour installer
+
+117
+00:07:47,000 --> 00:07:52,000
+ce pack d'extension qui sera notamment nécessaire à plusieurs fonctionnalités supplémentaires pour VirtualBox.
+
+118
+00:07:52,000 --> 00:07:55,000
+Ok, VirtualBox est lancé.
+
+119
+00:07:55,000 --> 00:08:00,000
+Encore une fois, l'interface peut tout à fait changer chez vous selon votre système, selon même les
+
+120
+00:08:00,000 --> 00:08:01,000
+préférences que vous avez.
+
+121
+00:08:01,000 --> 00:08:06,000
+Moi je crois que j'ai un mode sombre ici qui s'est activé, d'où le fait que l'interface se présente
+
+122
+00:08:06,000 --> 00:08:06,000
+ainsi.
+
+123
+00:08:06,000 --> 00:08:12,000
+Et vous voyez également que j'ai déjà toute une liste de machines sur ma partie gauche de l'écran chez
+
+124
+00:08:12,000 --> 00:08:16,000
+vous, normalement vous n'avez rien par défaut, c'est pas un souci, je vais.
+
+125
+00:08:16,000 --> 00:08:18,000
+De toute façon, on va voir comment installer toutes ces machines.
+
+126
+00:08:18,000 --> 00:08:24,000
+Il faut savoir que VirtualBox est assez simple finalement quand même d'utilisation.
+
+127
+00:08:24,000 --> 00:08:28,000
+On a principalement ici le fichier où on va pouvoir importer des machines virtuelles.
+
+128
+00:08:28,000 --> 00:08:34,000
+On a les options de machines dont on peut aussi accéder en cliquant dessus, puis en faisant configuration.
+
+129
+00:08:34,000 --> 00:08:42,000
+On va voir tout ça dans dans un instant, mais à partir de maintenant, regardez bien si VirtualBox
+
+130
+00:08:42,000 --> 00:08:45,000
+s'installe, si c'est comme moi que vous avez réussi à l'installer, c'est parfait.
+
+131
+00:08:45,000 --> 00:08:46,000
+On peut continuer.
+
+132
+00:08:46,000 --> 00:08:52,000
+Si ça ne fonctionne pas, et bien essayez directement de passer à une alternative que je vais vous proposer.
+

@@ -1,0 +1,754 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.199
+Dans cette vidéo, on va parler de Claude Cowork et la différence avec Claude.
+
+2
+00:00:06.199 --> 00:00:14.199
+Déjà, il faut comprendre que Claude, l'agent conversationnel, et Claude Cowork sont deux
+
+3
+00:00:14.199 --> 00:00:20.040
+choses bien différentes. Et on a aussi, bien entendu, Claude Code. Ici, dans Cowork, on va
+
+4
+00:00:20.040 --> 00:00:26.239
+avoir un agent qui va agir concrètement en lui demandant de faire des tâches. Il va pouvoir
+
+5
+00:00:26.399 --> 00:00:31.879
+ouvrir des fichiers sur votre ordinateur, lire vos mails, remplir des tableaux, naviguer sur
+
+6
+00:00:31.879 --> 00:00:37.279
+des sites web, etc. Il va vraiment pouvoir le faire de façon automatique à une heure que vous avez
+
+7
+00:00:37.279 --> 00:00:42.040
+choisi et même quand vous n'êtes pas là. Dans cette vidéo, je vais vous montrer tout ça pas à
+
+8
+00:00:42.040 --> 00:00:47.319
+pas avec un exemple concret que tout le monde va pouvoir comprendre. Pas besoin d'être développeur
+
+9
+00:00:47.319 --> 00:00:55.840
+et pas besoin de toucher à du code. Avant de vous lancer, ici, je suis sur Claude Cowork sur la
+
+10
+00:00:55.840 --> 00:01:03.919
+version desktop. Je vais clarifier tout de suite une chose. Ici, vous allez avoir besoin d'un plan
+
+11
+00:01:03.919 --> 00:01:12.199
+professionnel. Le plan à 20 dollars par mois ou le plan entreprise étant donné que c'est une
+
+12
+00:01:12.199 --> 00:01:20.760
+fonctionnalité disponible que pour les utilisateurs du plan premium. Peut-être que ça va évoluer par
+
+13
+00:01:20.760 --> 00:01:27.919
+le futur, je ne sais pas, mais en tout cas actuellement c'est comme ça. En résumé, petite
+
+14
+00:01:27.919 --> 00:01:34.279
+partie théorique comparatif entre Claude Chat, Code et Cowork. Claude Chat, c'est celui que vous
+
+15
+00:01:34.279 --> 00:01:40.400
+utilisez pour vos questions. Il va répondre, il va vous donner du texte, il va résumer. C'est une
+
+16
+00:01:40.400 --> 00:01:45.559
+conversation. Claude Code, c'est un outil pour les développeurs. On l'a vu, il va écrire du code,
+
+17
+00:01:45.680 --> 00:01:51.559
+il exécute dans un terminal. C'est très puissant. Si vous n'êtes pas forcément à l'aise avec des
+
+18
+00:01:51.559 --> 00:01:55.559
+lignes de commande, par contre, ce n'est pas forcément votre meilleur ami. Là, on retrouve
+
+19
+00:01:55.559 --> 00:02:00.959
+Cowork. J'ai envie de dire que c'est un pont entre les deux. Il a la capacité de réflexion d'un
+
+20
+00:02:00.959 --> 00:02:09.039
+Claude Chat puisqu'on va retrouver les modèles existants ici, Sonnet, Opus, Haiku, etc. En plus
+
+21
+00:02:09.039 --> 00:02:13.600
+de ça, il peut passer à l'action comme un Claude Code, mais dans une interface qui reste accessible
+
+22
+00:02:13.600 --> 00:02:18.800
+à tout le monde. Pas besoin de terminal, pas besoin de code, juste des instructions en français
+
+23
+00:02:18.800 --> 00:02:28.119
+et il va les exécuter. Claude Cowork va pouvoir lire et organiser des fichiers, se connecter à
+
+24
+00:02:28.119 --> 00:02:34.399
+vos outils, Gmail, Drive, Calendars, etc. Naviguer sur des sites web, créer des documents, programmer
+
+25
+00:02:34.399 --> 00:02:40.240
+des tâches, etc. Toutes ces choses pourront être faites dans Claude Cowork. Je vous laisse ici
+
+26
+00:02:40.320 --> 00:02:46.240
+vos rangs directement sur l'application Desktop Cloud, donc pas sur la version web. Je crois
+
+27
+00:02:46.240 --> 00:02:54.160
+que Claude Cowork, c'est comme Claude Code, n'existe pas sur la version web. En bonne pratique, je vous
+
+28
+00:02:54.160 --> 00:03:00.199
+conseille déjà de travailler ici dans un projet dédié à Claude Cowork. Sur votre ordinateur,
+
+29
+00:03:00.199 --> 00:03:07.240
+vous créez un dossier Claude Cowork ou Cowork tout simplement, peu importe, tant que c'est clair
+
+30
+00:03:07.240 --> 00:03:13.000
+pour vous. Cela vous permet de lui donner les instructions dans un dossier bien précis lié
+
+31
+00:03:13.000 --> 00:03:21.880
+à Claude Cowork. Nous, on va lui injecter ici un fichier Excel de travail dans un dossier que j'ai
+
+32
+00:03:21.880 --> 00:03:30.279
+appelé tout simplement Cowork. Première chose, c'est de sélectionner ce dossier de travail qui
+
+33
+00:03:31.039 --> 00:03:38.160
+dispose soit de fichiers, soit d'éléments qui vont pouvoir vous servir par la suite. Ici,
+
+34
+00:03:38.160 --> 00:03:44.960
+vous allez autoriser l'accès à votre dossier. Pourquoi on travaille sur un dossier ? Parce
+
+35
+00:03:44.960 --> 00:03:50.160
+qu'en fait, c'est là que justement rentre tout l'intérêt de Cowork. Il va pouvoir déposer des
+
+36
+00:03:50.160 --> 00:03:56.000
+fichiers, ses résultats, ses rapports, et travailler à partir des fichiers qui sont
+
+37
+00:03:56.000 --> 00:04:02.320
+disponibles dans un dossier en question. On va retrouver tout ce qui est connecteurs aussi.
+
+38
+00:04:02.320 --> 00:04:08.960
+Donc ici, avec le petit bouton plus, on va retrouver les connecteurs pour pouvoir justement
+
+39
+00:04:08.960 --> 00:04:14.720
+autoriser Cowork à se brancher à vos applications. Donc par exemple Gmail, on va pouvoir ici cliquer
+
+40
+00:04:14.720 --> 00:04:19.160
+sur ajouter un connecteur. On clique ici, donc dans mon exemple, on va prendre un exemple tout
+
+41
+00:04:19.160 --> 00:04:28.480
+simple. On va rester ici sur Gmail. Je me connecte ici à mon compte tout simplement pour
+
+42
+00:04:28.480 --> 00:04:35.559
+que Claude ait les droits ici. Normalement, ça va être bon. Connect à Gmail, donc on a un petit
+
+43
+00:04:35.559 --> 00:04:43.880
+message de confirmation. Alors si je ferme ici, je vais revenir ici dans Cowork.
+
+44
+00:04:49.480 --> 00:04:59.799
+Donc on retourne dans Cowork, et normalement, on a bien le dossier, connecteurs, gérer les
+
+45
+00:04:59.799 --> 00:05:06.239
+connecteurs. Alors ici, Gmail, il met non connecté. Pourtant, je me suis bien connecté,
+
+46
+00:05:06.239 --> 00:05:15.239
+je vais vérifier une dernière fois. Je lui donne les autorisations, je clique sur ouvrir
+
+47
+00:05:15.239 --> 00:05:20.839
+Claude, et normalement, voilà. Donc là, c'est bon, connecté à Gmail. On va pouvoir revenir ici
+
+48
+00:05:20.839 --> 00:05:28.119
+sur l'écran d'accueil. Donc il va pouvoir vous lire des mails, créer des brouillons,
+
+49
+00:05:28.119 --> 00:05:33.480
+envoyer des mails, voilà. Tout ça, ça va être disponible dans Cowork, à savoir que là,
+
+50
+00:05:33.480 --> 00:05:38.839
+moi j'utilise Gmail, mais bien entendu, vous avez tout le panel ici d'applications qui sont
+
+51
+00:05:38.839 --> 00:05:43.640
+disponibles aussi pour travailler avec Cowork. Donc tout ça, ce sont vraiment des choses qui
+
+52
+00:05:43.640 --> 00:05:50.000
+peuvent être ajoutées dans Claude pour pouvoir travailler dessus. Vous voyez ici, par exemple,
+
+53
+00:05:50.000 --> 00:05:54.359
+Last Minute, ça va vous permettre de comparer, de lui demander de comparer des vols et des hôtels.
+
+54
+00:05:54.359 --> 00:05:58.239
+Donc c'est très puissant, et on va retrouver vraiment une multitude d'applications ici.
+
+55
+00:06:00.760 --> 00:06:06.519
+Donc premier cas concret, on va prendre un exemple. Imaginez que vous gérez le recrutement
+
+56
+00:06:06.519 --> 00:06:11.200
+d'une entreprise. Chaque semaine, vous recevez des candidatures par mail. Vous devez les lire,
+
+57
+00:06:11.200 --> 00:06:15.959
+les noter, les mettre dans un tableur, et ensuite envoyer un résumé au responsable. Donc c'est
+
+58
+00:06:15.959 --> 00:06:20.799
+répétitif, ça prend du temps, et c'est exactement ce genre de tâches que Cowork va pouvoir très bien
+
+59
+00:06:20.799 --> 00:06:27.320
+gérer. Donc vous donnez ici accès à un dossier de travail. Donc moi je lui ai déposé ici un
+
+60
+00:06:27.320 --> 00:06:34.239
+fichier Excel avec des colonnes nom, poste, date, email et statut. Et on va lui demander ici dans
+
+61
+00:06:34.239 --> 00:06:46.799
+le chat, ouvre le fichier, alors moi il s'appelle candidature-semaine.xlsx, dans le dossier Cowork,
+
+62
+00:06:46.799 --> 00:06:57.480
+et dis-moi ce qu'il contient. Donc ici Cowork va tout simplement chercher le fichier, l'ouvrir,
+
+63
+00:06:57.480 --> 00:07:04.920
+et me lister tout ce qu'il y a dedans. Donc les noms, les colonnes. Alors ici, choisir un dossier,
+
+64
+00:07:04.920 --> 00:07:10.640
+donc normalement je lui ai donné, peut-être parce qu'il ne l'avait pas en tête, donc bon,
+
+65
+00:07:10.640 --> 00:07:17.200
+peu importe ici. On va retrouver ici la progression à droite. Voilà, ici vous avez un fichier cloud.md
+
+66
+00:07:17.200 --> 00:07:22.920
+pour tout ce qui est instructions. Le contexte, donc ici il a mis des compétences, donc de skills
+
+67
+00:07:22.959 --> 00:07:29.279
+concernant des fichiers Excel. Et là, donc il a trouvé le fichier, il lit le contenu. Donc il a
+
+68
+00:07:29.279 --> 00:07:34.480
+trouvé des candidatures, 12 candidats, chargé de communication, assistant RH, etc. Et il nous
+
+69
+00:07:34.480 --> 00:07:40.480
+décrit le contenu du fichier. Donc là c'est très bien. L'objectif maintenant c'est d'aller plus
+
+70
+00:07:40.480 --> 00:07:50.600
+loin. Et on va lui demander ici d'aller dans Gmail cette fois-ci. Donc va dans Gmail et cherche
+
+71
+00:07:50.760 --> 00:08:03.200
+les emails reçus cette semaine avec le mot, donc on va lui mettre candidature dans l'objet. On va
+
+72
+00:08:03.200 --> 00:08:15.760
+lui demander, donc liste-moi l'expéditeur, l'objet et la date du ou des mails. Donc là,
+
+73
+00:08:15.760 --> 00:08:22.480
+j'ai juste envoyé un email test pour qu'on voit déjà si c'est bien relié ici avec mon compte mail.
+
+74
+00:08:22.480 --> 00:08:28.760
+Normalement, comme je l'ai connecté, Cowork va directement, voilà, donc là dans ma boîte mail,
+
+75
+00:08:28.760 --> 00:08:34.000
+il filtre les mails. Il cherche ici l'objet candidature. Il en a trouvé un, donc l'expéditeur,
+
+76
+00:08:34.000 --> 00:08:40.960
+l'objet, la date. Et maintenant la partie intéressante c'est, on va lui demander pour
+
+77
+00:08:40.960 --> 00:08:55.960
+chaque nouvelle candidature trouvée dans Gmail qui n'est pas encore dans le fichier Excel, ajoute
+
+78
+00:08:55.960 --> 00:09:06.760
+une ligne avec le nom, le poste mentionné, la date et l'email. Et on va lui demander,
+
+79
+00:09:06.760 --> 00:09:18.039
+mets le statut à fêter. Et là, c'est vraiment la force de Cowork, c'est qu'il va pouvoir jongler
+
+80
+00:09:18.039 --> 00:09:24.200
+entre plusieurs applications. Donc il va croiser les deux sources, le fichier Excel et l'email,
+
+81
+00:09:24.200 --> 00:09:29.239
+et compléter en fait le tableur automatiquement. Donc ce qu'il prenait par exemple 20 minutes à
+
+82
+00:09:29.239 --> 00:09:34.119
+faire à la main, ça va prendre quelques secondes. Bien entendu, là ça marche dans des exemples où
+
+83
+00:09:34.200 --> 00:09:42.520
+vous avez des choses qui sont répétitifs. Et donc là on va retrouver le processus. Donc l'email est
+
+84
+00:09:42.520 --> 00:09:47.520
+peu détaillé, il n'y a pas de nom, pas de poste. Bon il a l'adresse email, ça c'est une nouvelle
+
+85
+00:09:47.520 --> 00:09:52.640
+entrée, il nous dit c'est fait. J'ai ajouté une ligne dans le fichier pour ce nouvel mail. Cela
+
+86
+00:09:52.640 --> 00:09:58.679
+dit l'email était très vague. Candidature test, aucun nom, les colonnes n'ont rien, ok. Et donc
+
+87
+00:09:58.719 --> 00:10:03.719
+là on va pouvoir, je vais lancer le fichier de mon côté. Je vais vous le partager aussi,
+
+88
+00:10:03.719 --> 00:10:12.359
+ça va être intéressant justement de voir ça aussi en direct. Alors donc si j'ouvre ici
+
+89
+00:10:16.159 --> 00:10:21.280
+mon fichier Excel, voilà. Et là je vous le partage à l'écran aussi. Et vous voyez ici,
+
+90
+00:10:21.280 --> 00:10:25.520
+cette ligne a été ajoutée dans le statut à traiter. Bon il n'a pas gardé la mise en
+
+91
+00:10:25.520 --> 00:10:28.440
+forme, il faudrait lui demander de garder la mise en forme. Il a mis une petite note,
+
+92
+00:10:28.440 --> 00:10:32.559
+email reçu, sans nom ni poste, à compléter. Mais on a bien ici la date et l'email.
+
+93
+00:10:32.559 --> 00:10:40.320
+Et on peut bien entendu imaginer tout un tas d'autres choses. Par exemple on peut continuer
+
+94
+00:10:40.320 --> 00:10:45.919
+le processus et demander ici à Claude de rédiger un mail de résumé à destination d'un responsable,
+
+95
+00:10:45.919 --> 00:10:50.960
+d'indiquer le nombre de nouvelles candidatures reçues, tel ou tel jour, telle ou telle semaine,
+
+96
+00:10:51.080 --> 00:10:57.119
+les postes concernés, et de mettre aussi le fichier Excel en pièce-jointe. Et là on peut lui
+
+97
+00:10:57.119 --> 00:11:01.359
+demander de préparer le mail sans l'envoyer, donc en brouillon, et on va vérifier ensuite.
+
+98
+00:11:01.359 --> 00:11:08.000
+Donc en fait Claude va pouvoir rédiger un mail, préparer le mail avec un brouillon,
+
+99
+00:11:08.000 --> 00:11:17.119
+injecter le fichier, et nous proposer le brouillon. Et on peut pousser donc encore
+
+100
+00:11:17.119 --> 00:11:24.239
+une fois l'analyse dans Claude Cowart. Donc ce qu'on vient de faire manuellement on peut le
+
+101
+00:11:24.239 --> 00:11:29.479
+programmer pour qu'en fait il se répète tout seul chaque semaine. Donc on va transformer ce qu'on
+
+102
+00:11:29.479 --> 00:11:34.719
+vient de faire en skills, c'est à dire donc une recette réutilisable. Par exemple ici,
+
+103
+00:11:34.719 --> 00:11:38.200
+alors j'ai préparé un petit prompt comme ça on va gagner un petit peu de temps.
+
+104
+00:11:38.200 --> 00:11:46.239
+Donc transforme ce qu'on vient de faire en skills, aller chercher les nouvelles
+
+105
+00:11:46.320 --> 00:11:51.400
+candidatures dans Gmail, les ajouter au fichier Excel dans le dossier Cowork, puis préparer ici
+
+106
+00:11:51.400 --> 00:11:58.760
+un mail de résumé en brouillon pour responsable. L'objectif ici c'est que Cowork crée le skill,
+
+107
+00:11:58.760 --> 00:12:03.280
+le test pour VX fait qu'il fonctionne, le sauvegarde ensuite, et vous allez pouvoir
+
+108
+00:12:03.280 --> 00:12:08.840
+retrouver tous vos skills ensuite dans paramètres compétences, et vous allez pouvoir appeler
+
+109
+00:12:08.840 --> 00:12:12.479
+justement ce skill comme vous voulez. Par exemple rapport ici candidature,
+
+110
+00:12:12.479 --> 00:12:22.679
+et on va pouvoir aller plus loin et demander à Cowork ici de déclencher cette tâche,
+
+111
+00:12:22.679 --> 00:12:30.400
+donc ce skill, tous les lundis à 8h. Donc on va retrouver dans Cowork en fait une section tâches
+
+112
+00:12:30.400 --> 00:12:37.880
+programmées. Donc j'attends ici déjà qu'il termine, donc je commence par étudier la structure des
+
+113
+00:12:37.880 --> 00:12:45.000
+skills ici. Donc là il est en train d'écrire, vous voyez ici le flux de travail de la conversation,
+
+114
+00:12:45.000 --> 00:12:49.320
+et ensuite on va aller dans schedule ici, et ça va nous permettre justement de créer une tâche
+
+115
+00:12:49.320 --> 00:12:56.320
+programmée avec le skill qui a été créé donc par Claude. Donc on va attendre ici un petit peu.
+
+116
+00:12:56.320 --> 00:13:01.919
+Donc Claude a fini de charger, donc ce qu'il nous a mis ici, le skill est prêt. Voilà ce qui a été
+
+117
+00:13:01.919 --> 00:13:07.640
+fait, on va pouvoir retrouver notre skill suivi candidature, automatise, donc il va automatiser
+
+118
+00:13:07.900 --> 00:13:13.159
+le flux de travail en trois étapes, il va rechercher les emails avec candidature dans l'objet, les 7
+
+119
+00:13:13.159 --> 00:13:17.679
+derniers jours, il va extraire, il va lire le fichier, il va comparer et ajouter les lignes
+
+120
+00:13:17.679 --> 00:13:24.559
+ensuite avec a traiter, et il va préparer un mail de brouillon ici. Donc il a ajouté des petites
+
+121
+00:13:24.559 --> 00:13:31.799
+améliorations ici. Donc pour installer c'est très simple, on va juste avant passer à l'étape
+
+122
+00:13:32.280 --> 00:13:40.919
+de la programmation, on va cliquer sur schedule ici. Alors ici on peut lui dire de seulement
+
+123
+00:13:40.919 --> 00:13:49.280
+lancer lorsque l'ordinateur est actif, donc on peut ici activer ou non. On peut cliquer sur
+
+124
+00:13:49.280 --> 00:13:58.559
+new task ici, et c'est ici qu'on va pouvoir créer notre tâche programmée. Alors on va juste peut-être
+
+125
+00:13:58.719 --> 00:14:07.719
+finalement installer avant, donc on va aller dans customize, et on va ici aller dans créer de
+
+126
+00:14:07.719 --> 00:14:15.960
+nouvelles compétences ici, et on va retrouver, alors schedule ici, et là vous allez tout
+
+127
+00:14:15.960 --> 00:14:21.000
+simplement téléverser votre compétence. Donc c'est le skill qui a été créé, le petit bouton plus
+
+128
+00:14:21.000 --> 00:14:27.640
+créer une compétence, téléverser une compétence, et là vous allez pouvoir déposer le fichier .skill
+
+129
+00:14:27.719 --> 00:14:35.719
+qui a été créé par par Claude. Donc ici je retrouve suivi candidature, automatise le suivi des
+
+130
+00:14:35.719 --> 00:14:41.080
+candidatures RH en trois étapes. Vous avez le détail ici, voilà le suivi, tout le détail est
+
+131
+00:14:41.080 --> 00:14:53.119
+ici avec le détail du process. Donc maintenant qu'on a ici installé notre skill, vous pouvez
+
+132
+00:14:53.119 --> 00:14:59.239
+retrouver ici le déclencheur, apparaît dans le menu slash, donc si vous faites une commande avec
+
+133
+00:14:59.239 --> 00:15:04.440
+un slash, vous allez retrouver votre skill qui a été créé, et Claude peut également l'exécuter
+
+134
+00:15:04.440 --> 00:15:11.119
+automatiquement si pertinent comme il l'indique. Donc concrètement ça veut dire qu'ici que Cowork
+
+135
+00:15:11.119 --> 00:15:16.159
+reconnaît automatiquement quand vous parlez de candidature, même si vous ne dites pas ici le nom
+
+136
+00:15:16.159 --> 00:15:22.400
+exact du skill. Par exemple si vous dites, vous pouvez dire synchro candidature cette semaine,
+
+137
+00:15:22.559 --> 00:15:29.880
+j'ai reçu des CV et il va comprendre qu'il va falloir lancer ce skill. Et voilà, et dans la
+
+138
+00:15:29.880 --> 00:15:35.840
+description en dessous ici, vous allez retrouver le résumé en trois étapes. Donc chercher les
+
+139
+00:15:35.840 --> 00:15:42.000
+mails dans Gmail, mettre à jour ici le Excel, et préparer le brouillon, ça c'est le flux de
+
+140
+00:15:42.000 --> 00:15:49.280
+travail entier. Donc maintenant on va retourner sur la programmation de la tâche, donc on revient
+
+141
+00:15:49.280 --> 00:16:00.640
+ici dans Schedule, et on va cliquer sur New Task, et on va cliquer ici, alors on va pas, donc non,
+
+142
+00:16:00.640 --> 00:16:09.440
+et bien là vous allez mettre par exemple tout simplement tâche récurrente candidature. La
+
+143
+00:16:09.440 --> 00:16:14.440
+description donc pareil, donc on va faire un truc ici, rapide, ce qui nous intéresse ici c'est la
+
+144
+00:16:14.440 --> 00:16:23.039
+fréquence. Donc par exemple moi je dis jour de la semaine, ou alors hebdomadaire, le lundi, ici à 8h.
+
+145
+00:16:23.039 --> 00:16:34.200
+En instruction on va mettre ici synchro candidature cette semaine, donc là il va très bien comprendre,
+
+146
+00:16:34.200 --> 00:16:40.719
+il va utiliser le skill que l'on vient de créer. Et surtout le dossier, ici vous sélectionnez bien
+
+147
+00:16:40.760 --> 00:16:46.479
+le dossier de travail, ici avec Cowork. Donc modèle par défaut, donc là bon à vous de voir je vous
+
+148
+00:16:46.479 --> 00:16:52.119
+conseille d'utiliser Sonnet pour consommer ici moins de tokens, et vous allez pouvoir valider.
+
+149
+00:16:52.119 --> 00:16:58.440
+Cliquez sur enregistrer, et à partir de ce moment, chaque lundi matin à 8h, pendant que vous prenez
+
+150
+00:16:58.440 --> 00:17:04.239
+votre café, Cowork va faire le tour de vos mails, mettre à jour votre tableur, et préparer en fait
+
+151
+00:17:04.239 --> 00:17:10.319
+le brouillon d'email. Donc toutes vos tâches programmées sont visibles ici dans Schedule, vous
+
+152
+00:17:10.319 --> 00:17:16.400
+pouvez les modifier, les supprimer, les mettre en pause, changer la fréquence aussi, voilà tout est
+
+153
+00:17:16.400 --> 00:17:23.599
+faisable ici à partir de ce modèle. Donc on va aussi parler, là je vais parler ici de quelque
+
+154
+00:17:23.599 --> 00:17:28.760
+chose qui est intéressant, un dernier point que je veux vous montrer ici avec Cloud Cowork, c'est
+
+155
+00:17:28.760 --> 00:17:34.119
+que Cowork peut naviguer sur des sites web à votre place. Dans Customize ici, vous avez donc
+
+156
+00:17:34.119 --> 00:17:42.280
+ici les connecteurs, alors ici vous avez parcourir les plugins, connecteurs ici, et vous allez trouver
+
+157
+00:17:42.280 --> 00:17:48.439
+un plugin, donc un connecteur pardon, qui s'appelle Chrome. Google Chrome ici, vous pouvez l'activer,
+
+158
+00:17:48.439 --> 00:17:54.040
+et Cowork ici va pouvoir ouvrir votre navigateur, aller sur n'importe quelle page, cliquer sur des
+
+159
+00:17:54.040 --> 00:17:58.520
+boutons, remplir des formulaires, etc. Donc pourquoi c'est utile ? Parce qu'en fait tous les sites ne
+
+160
+00:17:58.520 --> 00:18:05.239
+se connectent pas à des outils externes. Certains sites n'ont pas de connecteur pour tout, mais une
+
+161
+00:18:05.239 --> 00:18:10.479
+personne peut aller sur le site et cliquer, et Cowork donc peut le faire. Exemple, par exemple
+
+162
+00:18:10.479 --> 00:18:14.839
+dans notre cas, imaginons que notre entreprise utilise un portail en ligne pour publier des
+
+163
+00:18:14.839 --> 00:18:19.560
+offres d'emploi, le portail n'a pas de connecteur ici disponible, et bien on peut utiliser par
+
+164
+00:18:19.560 --> 00:18:28.319
+exemple Chrome pour dire juste va sur le portail dont le site est portailrh.monentreprise.fr
+
+165
+00:18:28.880 --> 00:18:34.079
+connecte-toi et publie une offre pour le poste de chargé par exemple de communication, et là il va
+
+166
+00:18:34.079 --> 00:18:41.640
+ouvrir Chrome, il va aller sur le site, remplir chaque champ, et publier l'offre. Donc dernière
+
+167
+00:18:41.640 --> 00:18:46.599
+chose importante pour tout ce qui est tâches programmées et navigation Chrome, votre ordinateur
+
+168
+00:18:46.599 --> 00:18:52.640
+doit rester allumé. Cowork agit sur votre machine physiquement, il ne peut pas le faire si c'est
+
+169
+00:18:52.680 --> 00:18:58.040
+éteint, si votre machine est éteinte. Et dernière fonctionnalité aussi pour en finir avec Cloud
+
+170
+00:18:58.040 --> 00:19:04.920
+Cowork, on va revenir ici, vous avez Dispatch ici, en fait cette fonctionnalité est une fonctionnalité
+
+171
+00:19:04.920 --> 00:19:11.479
+très sympa, si vous l'activez vous allez pouvoir déclencher Cowork sur votre téléphone, donc même
+
+172
+00:19:11.479 --> 00:19:15.319
+quand vous n'êtes pas devant votre ordinateur, donc imaginons que vous êtes dans les transports,
+
+173
+00:19:15.319 --> 00:19:19.280
+vous pensez à un truc à faire, vous ouvrez l'application Cloud sur votre téléphone et
+
+174
+00:19:19.280 --> 00:19:25.640
+vous pouvez envoyer l'instruction, et en fait votre ordinateur au bureau va exécuter la tâche.
+
+175
+00:19:25.640 --> 00:19:33.640
+Donc pour que ça marche, vous devez ici activer l'option maintenir actif dans les paramètres de
+
+176
+00:19:33.640 --> 00:19:41.520
+Cloud Cowork. Donc si je reviens ici en arrière, ici vous devez cliquer sur maintenir actif,
+
+177
+00:19:41.520 --> 00:19:46.680
+et ça va garder votre machine disponible en arrière-plan. Et ensuite dans Dispatch,
+
+178
+00:19:46.760 --> 00:19:51.400
+vous allez pouvoir associer votre téléphone en quelques secondes, et après ça votre ordinateur
+
+179
+00:19:51.400 --> 00:19:56.680
+va devenir en fait un assistant à distance que vous pouvez actionner depuis n'importe où. Voilà,
+
+180
+00:19:56.680 --> 00:20:00.520
+donc là j'ai passé en revue un petit peu toutes les options qui sont disponibles à ce jour dans
+
+181
+00:20:00.520 --> 00:20:07.199
+Cloud Cowork. Donc on a configuré Cowork, on a connecté une application Gmail, on lui a donné
+
+182
+00:20:07.199 --> 00:20:13.119
+ici un fichier à lire et à mettre à jour automatiquement, un mail ici à préparer,
+
+183
+00:20:13.119 --> 00:20:18.400
+donc un brouillon sans écrire une seule ligne, et on a transformé tout ça dans un skill qui est
+
+184
+00:20:18.400 --> 00:20:24.959
+réutilisable, programmable, et qui va se déclencher donc ici tous les lundis matins par exemple.
+
+185
+00:20:27.439 --> 00:20:31.959
+Donc voilà, mon conseil si vous voulez tester Cloud Cowork, commencez par des tâches simples,
+
+186
+00:20:31.959 --> 00:20:37.479
+voilà comme par exemple un fichier Excel, Gmail, etc. Ça vous permet de vraiment comprendre le
+
+187
+00:20:37.479 --> 00:20:43.319
+mécanisme et de ne pas consommer des tokens avant d'utiliser, de demander des choses un
+
+188
+00:20:43.319 --> 00:20:45.920
+peu plus complexes à Cloud ici dans Cloud Cowork.
+

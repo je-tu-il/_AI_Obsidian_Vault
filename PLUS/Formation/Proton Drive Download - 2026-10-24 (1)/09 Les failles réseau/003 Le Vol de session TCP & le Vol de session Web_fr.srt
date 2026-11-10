@@ -1,0 +1,660 @@
+1
+00:00:00,000 --> 00:00:03,000
+Dans cette vidéo, nous allons parler du vol de sessions réseaux.
+
+2
+00:00:03,000 --> 00:00:05,000
+Mais avant cela, nous allons voir.
+
+3
+00:00:05,000 --> 00:00:07,000
+Qu'est ce que concrètement ce fameux vol?
+
+4
+00:00:07,000 --> 00:00:08,000
+Deux sessions?
+
+5
+00:00:09,000 --> 00:00:15,000
+Eh bien, c'est le fait de prendre le contrôle des communications entre un utilisateur et un service.
+
+6
+00:00:15,000 --> 00:00:19,000
+Donc soit un utilisateur et un service, soit de deux utilisateurs.
+
+7
+00:00:19,000 --> 00:00:22,000
+Bref deux machines qui communiquent bien.
+
+8
+00:00:22,000 --> 00:00:27,000
+On prend le contrôle de ces communications, on vole la session entre ces deux utilisateurs, c'est
+
+9
+00:00:27,000 --> 00:00:28,000
+deux machines.
+
+10
+00:00:29,000 --> 00:00:35,000
+Cela nous permet donc d'accéder à un service ou en tout cas au contenu de la communication sans s'authentifier.
+
+11
+00:00:35,000 --> 00:00:40,000
+On n'a pas besoin d'entrer de mot de passe, de nom d'utilisateur, et cetera On vole simplement une
+
+12
+00:00:40,000 --> 00:00:41,000
+session qui est déjà définie.
+
+13
+00:00:42,000 --> 00:00:47,000
+C'est comme si maintenant, sur un site web, vous vous connectez à un site en récupérant un cookie
+
+14
+00:00:47,000 --> 00:00:52,000
+sans même avoir besoin de vous connecter puisque le cookies a déjà été généré une fois que l'utilisateur
+
+15
+00:00:52,000 --> 00:00:55,000
+a entré ses informations d'identification.
+
+16
+00:00:57,000 --> 00:01:00,000
+On utilise pour cela donc des vulnérabilités dans des protocoles Internet.
+
+17
+00:01:01,000 --> 00:01:05,000
+On verra par exemple la vulnérabilité dans le protocole ARP qui permet de faire la relation entre une
+
+18
+00:01:05,000 --> 00:01:08,000
+adresse IP locale et une adresse MAC.
+
+19
+00:01:10,000 --> 00:01:13,000
+Alors on donnera dans cette vidéo l'exemple avec les sessions TCP.
+
+20
+00:01:14,000 --> 00:01:17,000
+Voyons justement ce qu'est une session TCP.
+
+21
+00:01:17,000 --> 00:01:21,000
+Je vais me rendre dans Kali et je vais ouvrir wireshark.
+
+22
+00:01:21,000 --> 00:01:24,000
+Donc ici je vais commencer une nouvelle capture.
+
+23
+00:01:25,000 --> 00:01:31,000
+Puis je vais me rendre dans Firefox et je vais ouvrir un site ici par exemple.
+
+24
+00:01:33,000 --> 00:01:37,000
+Example com et j'arrête la capture dans shark.
+
+25
+00:01:39,000 --> 00:01:40,000
+On va se rendre tout haut dessus.
+
+26
+00:01:40,000 --> 00:01:42,000
+Donc vous voyez qu'ici toutes les requêtes DNS.
+
+27
+00:01:44,000 --> 00:01:47,000
+Et puis on a la première requête TCP qui est ici.
+
+28
+00:01:47,000 --> 00:01:50,000
+Alors je vais faire un clic droit, filtre de conversation et TCP.
+
+29
+00:01:52,000 --> 00:01:57,000
+Vous voyez à présent qu'on a la fameuse poignée de main en trois temps le Sine, Senac et ACK.
+
+30
+00:01:58,000 --> 00:02:02,000
+Donc en cliquant sur le tout premier, le Sine, vous avez ici dans la partie transmission de Control
+
+31
+00:02:02,000 --> 00:02:08,000
+Protocol, un numéro de séquence qui est calculé de façon relative par Wireshark.
+
+32
+00:02:08,000 --> 00:02:09,000
+Ici c'est zéro.
+
+33
+00:02:09,000 --> 00:02:11,000
+Pareil pour l'accusé de réception zéro.
+
+34
+00:02:12,000 --> 00:02:19,000
+Et en bas vous avez le numéro complet qui est 5746C479.
+
+35
+00:02:20,000 --> 00:02:25,000
+Si je clique ensuite sur le signe ACK, on retient ici ces quatre 79.
+
+36
+00:02:26,000 --> 00:02:32,000
+Nous avons l'accusé de réception qui a été incrémenté de un et ici dans le code c'est devenu sept a
+
+37
+00:02:32,000 --> 00:02:36,000
+puisqu'on a décimal après neuf on a a puis b, cd et cetera jusqu'à f.
+
+38
+00:02:37,000 --> 00:02:40,000
+Donc vous voyez que le numéro a été incrémenté et est devenu un.
+
+39
+00:02:40,000 --> 00:02:45,000
+Ici dans le hash, on a le numéro de séquence qui est devenu quant à lui un.
+
+40
+00:02:45,000 --> 00:02:48,000
+Le code c'est maintenant quatre 7 à 2.
+
+41
+00:02:48,000 --> 00:02:55,000
+Ce numéro de séquence, qui était le numéro d'accusé de réception du cinq et le numéro d'accusé de réception,
+
+42
+00:02:55,000 --> 00:02:57,000
+est à présent devenu celui ci.
+
+43
+00:02:57,000 --> 00:03:03,000
+Après la poignée de main en trois temps et dans une session TCP et les numéros vont continuer de incrémenté
+
+44
+00:03:03,000 --> 00:03:05,000
+jusqu'à ce qu'on finisse cette session.
+
+45
+00:03:05,000 --> 00:03:12,000
+J'arrive donc à HTTP ou je suis toujours dans mon set C qui était celui ci?
+
+46
+00:03:15,000 --> 00:03:19,000
+On me dit également que la longueur du segment TCP est de 340.
+
+47
+00:03:19,000 --> 00:03:21,000
+Donc le numéro prochain sera 341.
+
+48
+00:03:21,000 --> 00:03:23,000
+On va encore incrémenté.
+
+49
+00:03:23,000 --> 00:03:25,000
+On arrive donc au renvoi des données suivantes.
+
+50
+00:03:26,000 --> 00:03:29,000
+Et vous voyez que c'est le numéro 341 cette fois ci.
+
+51
+00:03:30,000 --> 00:03:32,000
+Et on continue ainsi de suite.
+
+52
+00:03:32,000 --> 00:03:36,000
+Donc, vous voyez qu'ici, on a une taille de 944 octets qui est envoyée.
+
+53
+00:03:36,000 --> 00:03:39,000
+Le prochain, c'est 945, on accuse le 341, et cetera.
+
+54
+00:03:40,000 --> 00:03:42,000
+944 945.
+
+55
+00:03:42,000 --> 00:03:43,000
+Vous voyez, ça continue.
+
+56
+00:03:43,000 --> 00:03:47,000
+Toutes les données sont donc transférées à l'intérieur de cette même session, qui est utilisée par
+
+57
+00:03:47,000 --> 00:03:51,000
+incrémentation de ces numéros d'accusé de réception et de numéro de séquence.
+
+58
+00:03:53,000 --> 00:03:57,000
+Alors pour faire cette démonstration du vol de session, je vais reprendre la même configuration que
+
+59
+00:03:57,000 --> 00:03:59,000
+j'avais utilisée pour l'attaque de l'homme du milieu.
+
+60
+00:03:59,000 --> 00:04:05,000
+Donc avec Heather Cape, j'ai ou on a scanné la liste des machines connectées au réseau local, on a
+
+61
+00:04:05,000 --> 00:04:10,000
+ajouté la cible un méta emploi à table et la cible de la machine Windows.
+
+62
+00:04:10,000 --> 00:04:18,000
+Elles ont ensuite communiquer via putty, donc en telnet et on a réussi à récupérer le nom d'utilisateur
+
+63
+00:04:18,000 --> 00:04:19,000
+et le mot de passe.
+
+64
+00:04:20,000 --> 00:04:23,000
+A présent, j'ai téléchargé Shy Jack.
+
+65
+00:04:23,000 --> 00:04:28,000
+C'est tout simplement un outil de vol de session TCP qui se trouve donc à l'adresse suivante Sir Packet
+
+66
+00:04:28,000 --> 00:04:29,000
+Storm Security.
+
+67
+00:04:29,000 --> 00:04:33,000
+Donc je l'ai téléchargé directement et je l'ai placé sur le bureau.
+
+68
+00:04:36,000 --> 00:04:39,000
+A présent j'ouvre un terminal et je vais réaliser la commande suivante.
+
+69
+00:04:40,000 --> 00:04:44,000
+Je vais juste changer le port par celui qui est utilisé dans putty.
+
+70
+00:04:44,000 --> 00:04:46,000
+Pour cela, je vais d'abord ouvrir Wireshark.
+
+71
+00:04:49,000 --> 00:04:54,000
+J'avais filtré par internet, mais d'abord je vais commencer par refaire le scan, me placer dans Windows
+
+72
+00:04:55,000 --> 00:04:57,000
+et puis réaliser un petit peu de trafic.
+
+73
+00:04:57,000 --> 00:04:58,000
+Voilà.
+
+74
+00:04:58,000 --> 00:04:59,000
+On arrête.
+
+75
+00:04:59,000 --> 00:05:02,000
+Et vous voyez ici que les deux machines communiquent bien la douze MHz.
+
+76
+00:05:02,000 --> 00:05:07,000
+Portable avec la 43 windows et vous avez le port ici dans TCP.
+
+77
+00:05:07,000 --> 00:05:11,000
+Le port de destination c'est 49 299.
+
+78
+00:05:13,000 --> 00:05:15,000
+Donc la commande, c'est la suivante.
+
+79
+00:05:15,000 --> 00:05:17,000
+Donc l'interface target zéro.
+
+80
+00:05:17,000 --> 00:05:20,000
+Alors tout d'abord le nom du fichier c'est chez Jack Linux.
+
+81
+00:05:20,000 --> 00:05:22,000
+Qui est donc dans le dossier que vous aurez téléchargé.
+
+82
+00:05:23,000 --> 00:05:24,000
+Vous avez l'interface?
+
+83
+00:05:24,000 --> 00:05:28,000
+Vous avez l'adresse IP ici de Windows, le port en question.
+
+84
+00:05:28,000 --> 00:05:30,000
+Telnet, l'adresse IP métal.
+
+85
+00:05:30,000 --> 00:05:33,000
+Employeur Apple et le port 23 qui le port source par défaut.
+
+86
+00:05:34,000 --> 00:05:40,000
+Voilà, je laisse le SNI fing se faire et je vais remettre un peu de traffic.
+
+87
+00:05:40,000 --> 00:05:42,000
+Donc dans windows un autre ls.
+
+88
+00:05:42,000 --> 00:05:45,000
+Et vous voyez ici que on a goats packet.
+
+89
+00:05:45,000 --> 00:05:51,000
+La session a été volée et maintenant n'importe quelle commande qu'on peut taper ici dans Shy Jack.
+
+90
+00:05:51,000 --> 00:05:56,000
+Et bien elle sera directement interprétée et réellement exécutée sur le système.
+
+91
+00:05:56,000 --> 00:05:58,000
+Par exemple, on peut faire MK.
+
+92
+00:05:58,000 --> 00:06:00,000
+Dir peut créer un dossier.
+
+93
+00:06:03,000 --> 00:06:04,000
+Pirates.
+
+94
+00:06:05,000 --> 00:06:06,000
+Je clique sur Entrée, il n'y a rien qui se passe.
+
+95
+00:06:06,000 --> 00:06:07,000
+On n'a pas de retour.
+
+96
+00:06:07,000 --> 00:06:11,000
+Mais si maintenant je me replace dans mes tables, je tape ls.
+
+97
+00:06:11,000 --> 00:06:14,000
+Et vous voyez que le dossier pirate a bel et bien été créé.
+
+98
+00:06:14,000 --> 00:06:19,000
+J'ai bel et bien pris le contrôle de la session et j'ai réussi à créer un dossier et j'aurais bien entendu
+
+99
+00:06:19,000 --> 00:06:22,000
+pu réaliser n'importe quelle autre commande Linux.
+
+100
+00:06:22,000 --> 00:06:25,000
+Voici donc pour notre démonstration du vol de session TCP.
+
+101
+00:06:25,000 --> 00:06:29,000
+Voyons à présent l'exemple avec un vol de session web.
+
+102
+00:06:29,000 --> 00:06:35,000
+Je suis donc dans ma machine Windows sept et vous voyez que j'ai mis en place vulaines et web sur cette
+
+103
+00:06:35,000 --> 00:06:36,000
+machine et non pas sur Kali.
+
+104
+00:06:37,000 --> 00:06:39,000
+On va exceptionnellement ici faire l'inverse.
+
+105
+00:06:39,000 --> 00:06:44,000
+On va attaquer la machine Kali depuis la machine Windows et cela tout simplement parce que ce que je
+
+106
+00:06:44,000 --> 00:06:50,000
+veux vous montrer ne fonctionnait pas sur Kali puisque la version du navigateur Firefox ou même Chrome
+
+107
+00:06:50,000 --> 00:06:56,000
+sous Kali n'est pas la bonne pour installer l'extension qu'on veut, donc on va simplement inverser
+
+108
+00:06:56,000 --> 00:06:59,000
+les rôles pour démontrer ce vol de session web.
+
+109
+00:06:59,000 --> 00:07:05,000
+Alors bien sûr, j'ai installé Winamp pour avoir un serveur web fonctionnel avec une base de données
+
+110
+00:07:05,000 --> 00:07:06,000
+sous Windows.
+
+111
+00:07:06,000 --> 00:07:10,000
+Et j'ai également installé Wireshark que j'avais déjà lancé.
+
+112
+00:07:16,000 --> 00:07:19,000
+Voilà donc j'ai arrêté pour l'instant.
+
+113
+00:07:19,000 --> 00:07:21,000
+L'extension en question, c'est tempère.
+
+114
+00:07:21,000 --> 00:07:23,000
+Manquait donc sur le site officiel.
+
+115
+00:07:23,000 --> 00:07:29,000
+Je me suis rendu sur Chrome donc j'ai aussi téléchargé Chrome pour Windows sept et j'ai installé temporairement
+
+116
+00:07:29,000 --> 00:07:30,000
+qui stable.
+
+117
+00:07:30,000 --> 00:07:37,000
+Ensuite, je me suis rendu sur Original Cookie Inspector, donc c'est un script pourtant permanent qui
+
+118
+00:07:37,000 --> 00:07:40,000
+qui va nous permettre d'injecter des cookies dans un site donné.
+
+119
+00:07:41,000 --> 00:07:41,000
+Vous allez voir pourquoi?
+
+120
+00:07:41,000 --> 00:07:48,000
+C'est grâce à cette injection de cookie de session justement qu'on va pouvoir voler la session ici.
+
+121
+00:07:48,000 --> 00:07:51,000
+Donc dans code source, vous pouvez faire un copier coller de ce code.
+
+122
+00:07:51,000 --> 00:07:57,000
+Ensuite, dans l'icône tampon manquée, vous faites ajouter un nouveau script et ici vous enlevez tout
+
+123
+00:07:57,000 --> 00:07:59,000
+ça et vous collez le code.
+
+124
+00:07:59,000 --> 00:08:01,000
+Alors il y a juste une petite erreur de syntaxe.
+
+125
+00:08:01,000 --> 00:08:03,000
+À un moment il manque un point virgule mais ce n'est pas bien grave.
+
+126
+00:08:03,000 --> 00:08:11,000
+On peut suffit juste de le rajouter et en présent on va se rendre dans Kali ou ici je tape cette fois
+
+127
+00:08:11,000 --> 00:08:16,000
+ci l'adresse IP de ma machine Windows et je vais me connecter sur la page d'administrateur.
+
+128
+00:08:16,000 --> 00:08:19,000
+Alors juste avant j'avais lancé Wireshark.
+
+129
+00:08:23,000 --> 00:08:23,000
+Voilà.
+
+130
+00:08:26,000 --> 00:08:27,000
+Dans Callie, on se connecte.
+
+131
+00:08:30,000 --> 00:08:36,000
+Alors que le mot de passe super sécurisé azerty et on retourne dans Windows, on arrête la capture.
+
+132
+00:08:37,000 --> 00:08:42,000
+On va filtrer sur HTTP si on en convertit toujours.
+
+133
+00:08:42,000 --> 00:08:43,000
+Cookie.
+
+134
+00:08:43,000 --> 00:08:44,000
+Et voilà.
+
+135
+00:08:44,000 --> 00:08:46,000
+Et vous voyez ici je vais mettre en plein écran.
+
+136
+00:08:48,000 --> 00:08:53,000
+Prenez n'importe lequel et puis on va sur http et ici on a un cookie de session.
+
+137
+00:08:53,000 --> 00:08:54,000
+En faire un clic droit.
+
+138
+00:08:54,000 --> 00:08:56,000
+Copier la valeur.
+
+139
+00:08:58,000 --> 00:09:00,000
+On saura ensuite nous mêmes sur ce site.
+
+140
+00:09:02,000 --> 00:09:08,000
+Quand on fait halte, c'est pour ouvrir la petite boîte de dialogue qui nous permet de copier un cookie.
+
+141
+00:09:08,000 --> 00:09:10,000
+Et on le colle tout simplement.
+
+142
+00:09:11,000 --> 00:09:11,000
+On fait ok.
+
+143
+00:09:12,000 --> 00:09:14,000
+Il nous dit que les cookies ont été écrits.
+
+144
+00:09:14,000 --> 00:09:16,000
+OK, on actualise.
+
+145
+00:09:18,000 --> 00:09:23,000
+On se met sur la page Admin et vous voyez qu'on est directement connecté sans avoir eu à entrer de mot
+
+146
+00:09:23,000 --> 00:09:23,000
+de passe.
+
+147
+00:09:24,000 --> 00:09:30,000
+Donc là on a volé la session utilisée sur Kali en se connectant puisqu'un cookie de session PHP a été
+
+148
+00:09:30,000 --> 00:09:36,000
+inséré, on l'a récupéré et on l'a utilisé, injecté dans notre propre navigateur pour nous connecter
+
+149
+00:09:36,000 --> 00:09:40,000
+à cette même session sans avoir à s'identifier.
+
+150
+00:09:40,000 --> 00:09:42,000
+Voici donc pour le vol de session web.
+
+151
+00:09:42,000 --> 00:09:45,000
+Il y a bien entendu beaucoup d'autres vols de session ici.
+
+152
+00:09:45,000 --> 00:09:51,000
+On va se contenter du vol de test de session TCP qu'on a vu précédemment et du vol de session Web.
+
+153
+00:09:53,000 --> 00:09:56,000
+Et enfin, comment se prémunir de ces vols de cession?
+
+154
+00:09:56,000 --> 00:10:00,000
+Eh bien, l'idéal, c'est déjà de faire expirer les cookies plus rapidement.
+
+155
+00:10:00,000 --> 00:10:05,000
+Dans tous les cas, il faut veiller à la durée de ces cookies et faire en sorte bien entendu qu'il soit
+
+156
+00:10:05,000 --> 00:10:08,000
+juste utilisé dans la durée des sessions ou un petit peu plus longtemps.
+
+157
+00:10:08,000 --> 00:10:12,000
+Mais faire attention qu'il ne soit pas utilisable très longtemps puisque justement si un pirate peut
+
+158
+00:10:12,000 --> 00:10:16,000
+en profiter et bien autant qu'il n'en profite le moins longtemps possible.
+
+159
+00:10:17,000 --> 00:10:20,000
+Ensuite utiliser HTTPS ou le protocole SSL.
+
+160
+00:10:20,000 --> 00:10:25,000
+D'une manière générale, il faut chiffrer les communications pour éviter qu'on puisse les lire en clair.
+
+161
+00:10:26,000 --> 00:10:30,000
+Il faut également empêcher les multiples sessions simultanées et éventuellement alerter une personne
+
+162
+00:10:30,000 --> 00:10:35,000
+que sa session a été reprise ailleurs et donc qu'elle ne peut plus se connecter ou qu'il y a eu un problème
+
+163
+00:10:37,000 --> 00:10:40,000
+et ne pas rendre les numéros de session faciles à deviner.
+
+164
+00:10:40,000 --> 00:10:45,000
+S'ils sont simplement incrémenté, eh bien un pirate pourra utiliser un numéro de session prédéfini.
+
+165
+00:10:45,000 --> 00:10:48,000
+Il va savoir qu'une session aura lieu à tel ou tel numéro.
+

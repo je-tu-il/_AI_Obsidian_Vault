@@ -1,0 +1,69 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 19. Store d_Applications.mp4
+# Généré le : 2026-10-26 16:11:59 via Faster-Whisper (base)
+# Durée audio : 06:20 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:06] Alors on vient de voir ici les MCP dans la logique, maintenant il y a ce qu'on appelle les plugins.
+[00:06 -> 00:12] Donc les plugins c'est vraiment un store d'application comme votre app store, votre Android store etc.
+[00:13 -> 00:21] On vient de voir le MCP qui demande un petit peu de config, les plugins quant à eux ça va être une diversion en fait de...
+[00:21 -> 00:25] et bien d'application qu'ils vont pouvoir être installés en un clic.
+[00:25 -> 00:31] C'est comme quand je vous le disais un store d'application, il existe des plugins tout à fait utilisable pour l'analyse de données.
+[00:31 -> 00:36] Au lieu de configurer votre propre prise pour Excel, vous installez tout simplement plugin qui va s'appeler Data Analysis.
+[00:36 -> 00:46] Il va déjà contenir tout ce qu'il faut, lecture d'accès, création graphique, calcul statistique, voilà c'est une solution qui est déjà plus en main disponible dans Clode.
+[00:46 -> 00:52] Donc on va revenir dans Clode, vous allez retrouver ici les petits plugins.
+[00:52 -> 01:00] Alors le petit plus ici, connecteur, gérer, ajouter des connecteurs ici, plugin.
+[01:00 -> 01:03] Et là vous allez retrouver justement aujourd'hui ce qui existe.
+[01:03 -> 01:08] Alors là c'est entrepique et partenaires, vous allez retrouver d'autres des choses qui sont...
+[01:08 -> 01:14] Alors je ne crois pas que tout est là, passons si je mets, si j'ai data ici.
+[01:14 -> 01:17] Donc en fait si voilà, donc là vous allez retrouver en fait ce qui existe aujourd'hui.
+[01:18 -> 01:23] Data, donc vous allez voir ici si je clique dessus, écrit du SQL, export Data 7,
+[01:23 -> 01:27] voilà, générer des Dashboards, des visualisations, etc. etc.
+[01:27 -> 01:33] Ce qui vous vraiment comprendre c'est que ces plugins vont vous permettre d'ajouter des couches d'intelligence spécialisée dans certains domaines.
+[01:33 -> 01:40] Là il va vraiment avoir une cascade donc clod, on va lui donner une cascade de data analyst et non plus de juste codeur.
+[01:41 -> 01:47] Il va vraiment devenir un analyse de données qui s'est manipulé mon fichier Excel sans que j'ai vraiment rien à faire,
+[01:47 -> 01:51] sauf lui donner des promptes.
+[01:51 -> 01:54] Par exemple si je clique sur installez ici, voilà, là vous allez avoir les compétences,
+[01:54 -> 02:00] lâche ici analyse, build Dashboard, data visualisation, vous verrez plein de choses ici.
+[02:00 -> 02:05] Des connecteurs avec des bases de données, donc ici snowflakes, data bricks, etc.
+[02:05 -> 02:11] Par exemple, si je utilise ici, alors, est-ce qu'on peut mettre ça ?
+[02:11 -> 02:14] Là j'ai des englais qui font un peu n'importe quoi.
+[02:14 -> 02:20] Des englais un peu, je ne sais pas comment il va gérer ça dans mon fichier, donc par exemple si je l'umai,
+[02:20 -> 02:28] hop, alors sinon il y a une commande, soit vous passez par là, soit vous utilisez une commande directement dans le terminal de clod,
+[02:28 -> 02:33] clod plugin install, alors en voir si il va nous proposer ici, si je mets data tools,
+[02:33 -> 02:38] peut-être qu'il va me dire que j'ai déjà installé, tout le que vous pouvez le faire par là aussi,
+[02:38 -> 02:41] alors, ok, donc qu'est-ce qui met ici ?
+[02:41 -> 02:43] Là, comment n'existe pas ? Ce qui existe à la place,
+[02:43 -> 02:48] MCP, faire le serveur, donc c'est ok, ce qu'il,
+[02:48 -> 02:58] bah là du coup là c'est bon en fait, on a installé le plugin, on va pouvoir utiliser,
+[02:58 -> 03:07] alors, Dashboard, alors, et là je vais pouvoir utiliser des instructions disponibles,
+[03:07 -> 03:12] alors si je fais connecteur, je n'ai pas tout en tête, alors là je reviens en arrière,
+[03:12 -> 03:23] donc terminal, connecteur ici, ajouté, donc si je reviens dans data, on va retrouver à la
+[03:23 -> 03:28] différente commande par exemple, qu'est-ce que j'ai explore data ?
+[03:28 -> 03:36] Là, pour utiliser explore data, par exemple, donc si je mets explore, tirer data sur mon
+[03:36 -> 03:49] fichier, base.xlx dans download, voilà on va voir ce qui nous fait, alors si mon fichier
+[03:49 -> 04:02] argument, hop, hop, alors on va changer en volume, par exemple, regarde mon fichier, base.xlx,
+[04:02 -> 04:17] et fais-moi une analyse des deux premiers onglais, je vais ici sur entrer, vous voyez ici, donc là il
+[04:17 -> 04:26] est en train d'inporter différents éléments de Python, donc via Python il importe justement les
+[04:26 -> 04:30] onglais en question, alors là par contre il importe 3, j'ai dit 2, je crois, oui j'ai dit 2,
+[04:30 -> 04:37] on va voir ici, donc là il en train d'analyser, toutes les cellules vides et les cellules non vides ici,
+[04:37 -> 04:46] et nous voilà donc avec, eh bien l'analyse des deux premiers onglais, donc feuilles, 18 avec des données
+[04:46 -> 04:53] très partielles, voilà une seule ligne de colonne, de donner ici, 35 données produits, donc on va
+[04:53 -> 04:58] retrouver ici des produits avec mon chiffre d'affaires, observation, chiffre d'affaires, produit, la
+[04:58 -> 05:04] colonne, voilà, là il nous a déjà fait quelques observations ici, donc pour résumer ici entre
+[05:04 -> 05:10] eux ce qu'on a utilisé auparavant, à savoir le MCP pour installer et connecter Claude ici, donc notre
+[05:10 -> 05:16] terminal à notre fichier excel, ça va être ici le câble qui relie justement Claude à notre
+[05:16 -> 05:22] ordinateur, et le plugin ça va être vraiment, on peut le voir comme une calculatrice en fait que Claude
+[05:22 -> 05:28] va utiliser d'autres éléments que Claude va avoir en tête pour traiter les données justement qui vont
+[05:28 -> 05:36] passer par le câble, donc deux Claude à mon fichier, donc bien entendu, là c'est pas le seul,
+[05:36 -> 05:41] la seule chose que Claude peut faire, il ne fait pas que d'analyse de donner ici avec des plugins,
+[05:41 -> 05:46] ici si je clique sur ajouter un plugin, on va retrouver des choses qui concernent la productivité,
+[05:46 -> 05:53] le design, le marketing, la finance ici, plein de choses et vous avez le détail ensuite, alors par exemple
+[05:53 -> 06:03] si je clique ici sur finance, alors, stream là ici, vous allez avoir donc un plugin qui est
+[06:03 -> 06:09] prêt justement pour tout ce qui est analysé financier, donc d'état financier ici, de lecture je
+[06:09 -> 06:15] pense, de compte financier, etc. Donc voilà, c'est plein de choses qui sont déjà prêtes en fait dans
+[06:15 -> 06:19] ces plugins qui nous sont proposés par Claude ici.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors on vient de voir ici les MCP dans la logique, maintenant il y a ce qu'on appelle les plugins. Donc les plugins c'est vraiment un store d'application comme votre app store, votre Android store etc. On vient de voir le MCP qui demande un petit peu de config, les plugins quant à eux ça va être une diversion en fait de... et bien d'application qu'ils vont pouvoir être installés en un clic. C'est comme quand je vous le disais un store d'application, il existe des plugins tout à fait utilisable pour l'analyse de données. Au lieu de configurer votre propre prise pour Excel, vous installez tout simplement plugin qui va s'appeler Data Analysis. Il va déjà contenir tout ce qu'il faut, lecture d'accès, création graphique, calcul statistique, voilà c'est une solution qui est déjà plus en main disponible dans Clode. Donc on va revenir dans Clode, vous allez retrouver ici les petits plugins. Alors le petit plus ici, connecteur, gérer, ajouter des connecteurs ici, plugin. Et là vous allez retrouver justement aujourd'hui ce qui existe. Alors là c'est entrepique et partenaires, vous allez retrouver d'autres des choses qui sont... Alors je ne crois pas que tout est là, passons si je mets, si j'ai data ici. Donc en fait si voilà, donc là vous allez retrouver en fait ce qui existe aujourd'hui. Data, donc vous allez voir ici si je clique dessus, écrit du SQL, export Data 7, voilà, générer des Dashboards, des visualisations, etc. etc. Ce qui vous vraiment comprendre c'est que ces plugins vont vous permettre d'ajouter des couches d'intelligence spécialisée dans certains domaines. Là il va vraiment avoir une cascade donc clod, on va lui donner une cascade de data analyst et non plus de juste codeur. Il va vraiment devenir un analyse de données qui s'est manipulé mon fichier Excel sans que j'ai vraiment rien à faire, sauf lui donner des promptes. Par exemple si je clique sur installez ici, voilà, là vous allez avoir les compétences, lâche ici analyse, build Dashboard, data visualisation, vous verrez plein de choses ici. Des connecteurs avec des bases de données, donc ici snowflakes, data bricks, etc. Par exemple, si je utilise ici, alors, est-ce qu'on peut mettre ça ? Là j'ai des englais qui font un peu n'importe quoi. Des englais un peu, je ne sais pas comment il va gérer ça dans mon fichier, donc par exemple si je l'umai, hop, alors sinon il y a une commande, soit vous passez par là, soit vous utilisez une commande directement dans le terminal de clod, clod plugin install, alors en voir si il va nous proposer ici, si je mets data tools, peut-être qu'il va me dire que j'ai déjà installé, tout le que vous pouvez le faire par là aussi, alors, ok, donc qu'est-ce qui met ici ? Là, comment n'existe pas ? Ce qui existe à la place, MCP, faire le serveur, donc c'est ok, ce qu'il, bah là du coup là c'est bon en fait, on a installé le plugin, on va pouvoir utiliser, alors, Dashboard, alors, et là je vais pouvoir utiliser des instructions disponibles, alors si je fais connecteur, je n'ai pas tout en tête, alors là je reviens en arrière, donc terminal, connecteur ici, ajouté, donc si je reviens dans data, on va retrouver à la différente commande par exemple, qu'est-ce que j'ai explore data ? Là, pour utiliser explore data, par exemple, donc si je mets explore, tirer data sur mon fichier, base.xlx dans download, voilà on va voir ce qui nous fait, alors si mon fichier argument, hop, hop, alors on va changer en volume, par exemple, regarde mon fichier, base.xlx, et fais-moi une analyse des deux premiers onglais, je vais ici sur entrer, vous voyez ici, donc là il est en train d'inporter différents éléments de Python, donc via Python il importe justement les onglais en question, alors là par contre il importe 3, j'ai dit 2, je crois, oui j'ai dit 2, on va voir ici, donc là il en train d'analyser, toutes les cellules vides et les cellules non vides ici, et nous voilà donc avec, eh bien l'analyse des deux premiers onglais, donc feuilles, 18 avec des données très partielles, voilà une seule ligne de colonne, de donner ici, 35 données produits, donc on va retrouver ici des produits avec mon chiffre d'affaires, observation, chiffre d'affaires, produit, la colonne, voilà, là il nous a déjà fait quelques observations ici, donc pour résumer ici entre eux ce qu'on a utilisé auparavant, à savoir le MCP pour installer et connecter Claude ici, donc notre terminal à notre fichier excel, ça va être ici le câble qui relie justement Claude à notre ordinateur, et le plugin ça va être vraiment, on peut le voir comme une calculatrice en fait que Claude va utiliser d'autres éléments que Claude va avoir en tête pour traiter les données justement qui vont passer par le câble, donc deux Claude à mon fichier, donc bien entendu, là c'est pas le seul, la seule chose que Claude peut faire, il ne fait pas que d'analyse de donner ici avec des plugins, ici si je clique sur ajouter un plugin, on va retrouver des choses qui concernent la productivité, le design, le marketing, la finance ici, plein de choses et vous avez le détail ensuite, alors par exemple si je clique ici sur finance, alors, stream là ici, vous allez avoir donc un plugin qui est prêt justement pour tout ce qui est analysé financier, donc d'état financier ici, de lecture je pense, de compte financier, etc. Donc voilà, c'est plein de choses qui sont déjà prêtes en fait dans ces plugins qui nous sont proposés par Claude ici.

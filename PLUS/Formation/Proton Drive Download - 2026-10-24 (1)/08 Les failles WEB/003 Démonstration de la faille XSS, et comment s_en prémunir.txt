@@ -1,0 +1,87 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 003 Démonstration de la faille XSS, et comment s_en prémunir.mp4
+# Généré le : 2026-10-26 17:10:18 via Faster-Whisper (base)
+# Durée audio : 07:43 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] la première file web que nous allons voir dans notre site vulné web c'est la
+[00:04 -> 00:10] fameuse file XSS cross site scripting vous allez donc voir en pratique comment
+[00:10 -> 00:15] elle fonctionne tout de suite et pour cela et bien vous voyez quand on a un champ de
+[00:15 -> 00:19] recherche on peut donc rechercher quelque chose sur le site admettons mon
+[00:19 -> 00:27] terme de recherche et vous voyez on vous dit vous avez cherché mon terme de
+[00:27 -> 00:31] recherche il n'est rien trouvé bon ça se n'est pas grave mais maintenant admettons
+[00:31 -> 00:36] qu'un attaquant souhaite placer quelque chose ici qui n'est pas vraiment un simple
+[00:36 -> 00:42] texte mais qui est un script j'en va script alors regardez comment on fait
+[00:42 -> 00:47] mais la balise script pour justement dire à la page web que l'on souhaite
+[00:47 -> 00:52] affiché un script et on a en ce j'en va script la fameuse boîte de dialogue alerte
+[00:52 -> 01:00] qui nous permet d'afficher un message par exemple ici je vais ajouter le texte XSS
+[01:00 -> 01:05] réfléchit et je ferme ma balise pour que mon code soit valid et on
+[01:05 -> 01:09] regarde si je cherche ceci et bien j'ai cette fameuse boîte de dialogue alerte qui
+[01:09 -> 01:14] s'affiche avec mon message et qui prouve que le site est faible par cette
+[01:14 -> 01:19] file XSS réfléchit alors pourquoi j'ai dit réfléchit et bien parce que c'est
+[01:19 -> 01:24] à chaque fois que l'on va chercher ce terme de recherche on aura la boîte
+[01:24 -> 01:30] dialogue qui s'affiche ou en tout cas on en aura à exploiter la file c'est disons
+[01:30 -> 01:35] la file XSS la moins grave qu'à il n'y a pas de stockage dans une base
+[01:35 -> 01:39] donnée de façon stable qui rendrait donc ce code visible ensuite par tout le monde
+[01:39 -> 01:42] vous allez voir la différence de suite je me rends un nouveau dans la
+[01:42 -> 01:47] cueille et admettons que l'on souhaite commenter cette article vous voyez ici qu'on
+[01:47 -> 01:51] peut publier un commentaire avec un pseudonym et un commentaire là c'est pareil
+[01:51 -> 02:00] ici je poste quelque chose comme ceci que j'écris mon commentaire et bien tout
+[02:00 -> 02:04] se passe bien on a le pseudo qui s'affiche et le commentaire maintenant on met
+[02:04 -> 02:16] ton qu'une personne mal intentionnée souhaite un nouveau écrire script et pour le
+[02:16 -> 02:21] commentaire peu importe et donc vous deviez donner ce qui va se passer si on
+[02:21 -> 02:27] a voie ceci ceci et bien on a une file cette fois ci XSS stocker et la
+[02:27 -> 02:31] différence c'est que à chaque fois que l'on va naviguer sur cette page peu importe
+[02:31 -> 02:36] si c'est notre navigateur ou un site ou le navigateur dans notre internet
+[02:36 -> 02:40] et bien la file va se lancer vous voyez que si l'actualise c'est à chaque fois
+[02:40 -> 02:45] la même chose car en fait le pseudonym là qui n'existe plus il est stocké en bas
+[02:45 -> 02:52] de données avec le script que l'on a décidé de lancer et cela pose un gros
+[02:52 -> 02:56] problème de sécurité car au-delà d'afficher une simple boîte de dialogue on pourrait
+[02:56 -> 03:01] être bien y affiché n'importe quoi d'autre par exemple une balise iFrame qui nous
+[03:01 -> 03:18] permet de changer toute la partence du site voilà j'ai donc ici rédigé une
+[03:18 -> 03:22] balise iFrame avec le site xmple.com que l'on va chercher à afficher et si j'ai
+[03:22 -> 03:26] pu publier ceci non seulement on a la première file qui s'exécute mais on a également
+[03:26 -> 03:32] comme vous pouvez le voir toute la page qui disparaît et le site xmple.com remplace
+[03:32 -> 03:36] tout le contenu là encore une fois si jamais maintenant un autre utilisateur tombe
+[03:36 -> 03:40] cette page il ne verra plus les commentaires du moins après cette boîte de
+[03:40 -> 03:47] dialogue il verra le site xmple.com voilà donc le gros problème de la file XSS car ici on
+[03:47 -> 03:51] donne juste un exemple mais on pourrait essayer plein d'autres choses par exemple
+[03:51 -> 03:54] essayer de voler les fameux fichiers cookies des autres utilisateurs pour se
+[03:54 -> 04:00] connecter en tant que on pourrait essayer je sais pas de modifier certains aspects du site il
+[04:00 -> 04:03] y a vraiment plusieurs possibilités et nous allons à présent voir comment on fait
+[04:03 -> 04:11] pour cent prémunir. Pour cela je retourne donc dans le code source du site et
+[04:11 -> 04:17] plus précisément ici j'étais dans index.php dans l'éditer ici si jamais vous
+[04:17 -> 04:23] voulez voir les choses clairement vous pouvez appuyer sur edition préférence afficher
+[04:23 -> 04:29] numéro l'in ça peut déjà me servir et vous avez dans l'argeur de tabulation vous pouvez
+[04:29 -> 04:33] la ré lire par exemple j'ai les mien 3 c'est pour éviter d'avoir un texte trop grand surtout
+[04:33 -> 04:37] si votre écran est assez petit. Ici on va descendre un petit peu et vous voyez que
+[04:37 -> 04:41] on a ici le code qui s'exécute lorsque l'on cherche quelque chose on nous dit vous
+[04:41 -> 04:46] avez cherché quand vous avez pu le voir au par avant avec la requête qui est ici post
+[04:46 -> 04:51] query en PHP et c'est pour cela que si on tapait un script on nous rétapait vous
+[04:51 -> 04:56] avez cherché script etc ici et ce script là va s'exécuter directement il va être pris
+[04:56 -> 05:04] en compte comme si c'était du code HTML classique pour la correction on a la fonction PHP
+[05:04 -> 05:11] qui s'appelle HTML entities on a également HTML spécial Charles que l'on va mettre autour de ce post
+[05:11 -> 05:21] query pour justement filtrer les caractères spéciales HTML notamment les caractères de balise qui
+[05:21 -> 05:25] pour qu'elle peut être utilisée par une navigateur vous allez voir je vais sauver des
+[05:25 -> 05:32] cette page on va à nouveau se rendre cela page principale et on va à nouveau chercher
+[05:32 -> 05:38] notre script réfléchit et vous voyez que cette fois ci il s'affiche bien au lieu d'être
+[05:38 -> 05:47] exécuté la différence c'est que si maintenant on voit dans le code source vous voyez que on a à la
+[05:47 -> 05:55] place du chevron ouvrant comme ici on a une espérue elle t avec un point viagule et pour l'autre on a un
+[05:55 -> 06:03] GT en fait ce sont des caractères spéciales on a HTML qui vont être remplacées par l'édite balise
+[06:03 -> 06:17] ouverture et fermante au lieu de les mettre en dure comme ici alors que là elle était exécutée on
+[06:17 -> 06:24] passe au deuxième code source celui qui était en stocker à la part rien vous pouvez coaguler
+[06:24 -> 06:28] tous les codes sources il y a plusieurs erreurs qui se répètent dans plusieurs fichiers j'ai pas
+[06:28 -> 06:35] toutes les montrer car ce n'aurait pas vraiment de sens ici on a le code qui nous dit qu'on
+[06:35 -> 06:44] publie un commentaire on a dit ici que le pseudonyme dit avec des espaces ça se parait c'est un
+[06:44 -> 06:49] caractère spécial en un HTML qui va simplement mettre quelques espaces et on publie le commentaire c'est
+[06:49 -> 06:54] pour cela que se pose à nouveau le problème qu'il faut corriger de la même manière avec HTML
+[06:57 -> 07:11] entities autour de cela et autour de cela je vais à nouveau dans ma page concernée qui était
+[07:11 -> 07:20] celle ci et puis forcément j'ai une page blanche c'est à dire une erreur de syntaxe car j'ai mal pris
+[07:20 -> 07:28] en compte ma parenthèse et mon point viagule qui doit être à la fin et là vous voyez qu'on a coagulé
+[07:28 -> 07:34] le problème cette fois ci c'est pareil on affiche les caractères au lieu de les exécuter voilà pour
+[07:34 -> 07:39] notre vidéo sur les files XSS réfléchis est stocké vous pouvez essayer d'en trouver encore d'autres
+[07:39 -> 07:42] dans le site il y en a ici et là et vous pouvez bien sûr les corriger
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+la première file web que nous allons voir dans notre site vulné web c'est la fameuse file XSS cross site scripting vous allez donc voir en pratique comment elle fonctionne tout de suite et pour cela et bien vous voyez quand on a un champ de recherche on peut donc rechercher quelque chose sur le site admettons mon terme de recherche et vous voyez on vous dit vous avez cherché mon terme de recherche il n'est rien trouvé bon ça se n'est pas grave mais maintenant admettons qu'un attaquant souhaite placer quelque chose ici qui n'est pas vraiment un simple texte mais qui est un script j'en va script alors regardez comment on fait mais la balise script pour justement dire à la page web que l'on souhaite affiché un script et on a en ce j'en va script la fameuse boîte de dialogue alerte qui nous permet d'afficher un message par exemple ici je vais ajouter le texte XSS réfléchit et je ferme ma balise pour que mon code soit valid et on regarde si je cherche ceci et bien j'ai cette fameuse boîte de dialogue alerte qui s'affiche avec mon message et qui prouve que le site est faible par cette file XSS réfléchit alors pourquoi j'ai dit réfléchit et bien parce que c'est à chaque fois que l'on va chercher ce terme de recherche on aura la boîte dialogue qui s'affiche ou en tout cas on en aura à exploiter la file c'est disons la file XSS la moins grave qu'à il n'y a pas de stockage dans une base donnée de façon stable qui rendrait donc ce code visible ensuite par tout le monde vous allez voir la différence de suite je me rends un nouveau dans la cueille et admettons que l'on souhaite commenter cette article vous voyez ici qu'on peut publier un commentaire avec un pseudonym et un commentaire là c'est pareil ici je poste quelque chose comme ceci que j'écris mon commentaire et bien tout se passe bien on a le pseudo qui s'affiche et le commentaire maintenant on met ton qu'une personne mal intentionnée souhaite un nouveau écrire script et pour le commentaire peu importe et donc vous deviez donner ce qui va se passer si on a voie ceci ceci et bien on a une file cette fois ci XSS stocker et la différence c'est que à chaque fois que l'on va naviguer sur cette page peu importe si c'est notre navigateur ou un site ou le navigateur dans notre internet et bien la file va se lancer vous voyez que si l'actualise c'est à chaque fois la même chose car en fait le pseudonym là qui n'existe plus il est stocké en bas de données avec le script que l'on a décidé de lancer et cela pose un gros problème de sécurité car au-delà d'afficher une simple boîte de dialogue on pourrait être bien y affiché n'importe quoi d'autre par exemple une balise iFrame qui nous permet de changer toute la partence du site voilà j'ai donc ici rédigé une balise iFrame avec le site xmple.com que l'on va chercher à afficher et si j'ai pu publier ceci non seulement on a la première file qui s'exécute mais on a également comme vous pouvez le voir toute la page qui disparaît et le site xmple.com remplace tout le contenu là encore une fois si jamais maintenant un autre utilisateur tombe cette page il ne verra plus les commentaires du moins après cette boîte de dialogue il verra le site xmple.com voilà donc le gros problème de la file XSS car ici on donne juste un exemple mais on pourrait essayer plein d'autres choses par exemple essayer de voler les fameux fichiers cookies des autres utilisateurs pour se connecter en tant que on pourrait essayer je sais pas de modifier certains aspects du site il y a vraiment plusieurs possibilités et nous allons à présent voir comment on fait pour cent prémunir. Pour cela je retourne donc dans le code source du site et plus précisément ici j'étais dans index.php dans l'éditer ici si jamais vous voulez voir les choses clairement vous pouvez appuyer sur edition préférence afficher numéro l'in ça peut déjà me servir et vous avez dans l'argeur de tabulation vous pouvez la ré lire par exemple j'ai les mien 3 c'est pour éviter d'avoir un texte trop grand surtout si votre écran est assez petit. Ici on va descendre un petit peu et vous voyez que on a ici le code qui s'exécute lorsque l'on cherche quelque chose on nous dit vous avez cherché quand vous avez pu le voir au par avant avec la requête qui est ici post query en PHP et c'est pour cela que si on tapait un script on nous rétapait vous avez cherché script etc ici et ce script là va s'exécuter directement il va être pris en compte comme si c'était du code HTML classique pour la correction on a la fonction PHP qui s'appelle HTML entities on a également HTML spécial Charles que l'on va mettre autour de ce post query pour justement filtrer les caractères spéciales HTML notamment les caractères de balise qui pour qu'elle peut être utilisée par une navigateur vous allez voir je vais sauver des cette page on va à nouveau se rendre cela page principale et on va à nouveau chercher notre script réfléchit et vous voyez que cette fois ci il s'affiche bien au lieu d'être exécuté la différence c'est que si maintenant on voit dans le code source vous voyez que on a à la place du chevron ouvrant comme ici on a une espérue elle t avec un point viagule et pour l'autre on a un GT en fait ce sont des caractères spéciales on a HTML qui vont être remplacées par l'édite balise ouverture et fermante au lieu de les mettre en dure comme ici alors que là elle était exécutée on passe au deuxième code source celui qui était en stocker à la part rien vous pouvez coaguler tous les codes sources il y a plusieurs erreurs qui se répètent dans plusieurs fichiers j'ai pas toutes les montrer car ce n'aurait pas vraiment de sens ici on a le code qui nous dit qu'on publie un commentaire on a dit ici que le pseudonyme dit avec des espaces ça se parait c'est un caractère spécial en un HTML qui va simplement mettre quelques espaces et on publie le commentaire c'est pour cela que se pose à nouveau le problème qu'il faut corriger de la même manière avec HTML entities autour de cela et autour de cela je vais à nouveau dans ma page concernée qui était celle ci et puis forcément j'ai une page blanche c'est à dire une erreur de syntaxe car j'ai mal pris en compte ma parenthèse et mon point viagule qui doit être à la fin et là vous voyez qu'on a coagulé le problème cette fois ci c'est pareil on affiche les caractères au lieu de les exécuter voilà pour notre vidéo sur les files XSS réfléchis est stocké vous pouvez essayer d'en trouver encore d'autres dans le site il y en a ici et là et vous pouvez bien sûr les corriger

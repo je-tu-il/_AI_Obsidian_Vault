@@ -1,0 +1,148 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 005 Pourquoi il est intéressant d_apprendre la sécurité informatique.mp4
+# Généré le : 2026-10-26 16:22:58 via Faster-Whisper (base)
+# Durée audio : 11:40 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Parlement en présent, des opportunités professionnelles qui se présenteraient à vous
+[00:04 -> 00:05] à l'issue de ce cours.
+[00:05 -> 00:08] Mais avant de commencer, note importante.
+[00:08 -> 00:13] Ce cours n'a pas la prétention de remplacer à lui seul une formation diplomante dans
+[00:13 -> 00:14] le domaine.
+[00:14 -> 00:19] Il faut savoir qu'il y a, bel et bien, beaucoup d' opportunités professionnelles, une pénurie
+[00:19 -> 00:23] en cybersexualité qui impose les entreprises à recruter tout type de profils.
+[00:23 -> 00:28] Mais ce n'est pas pour autant que chacun trouve du premier coup le poste, ou le salaire
+[00:28 -> 00:29] souhaiter.
+[00:29 -> 00:34] Et après tout, cet absolument normal, on débute tous à un moment ou à un autre, et on
+[00:34 -> 00:37] apprend finalement beaucoup pendant toute la vie.
+[00:37 -> 00:42] C'est tout un processus d'acquisition de connaissance et de pratique sur le moyen-terme
+[00:42 -> 00:44] que vous allez commencer.
+[00:44 -> 00:47] Et qui vous permettra d'atteindre vos buts ensuite.
+[00:47 -> 00:52] Et l'opportunité de passer des certifications en cybersexualité, vous est possible, doréne
+[00:52 -> 00:58] avant sur cyber-initi, nous avons créé des partenariats pour vous proposer des certifications
+[00:58 -> 01:01] reconnues par état et même à l'international.
+[01:01 -> 01:06] Je vous vois un lien pour en savoir plus, sachez que ce cours est totalement complémentaire
+[01:06 -> 01:11] à la formation certifiant, il aborde les aspects techniques et pratiques du haquinétique,
+[01:11 -> 01:15] tandis que la formation visent les compétences professionnelles de mandées comme la gestion
+[01:15 -> 01:20] des risques, les normes, les référentiels ou encore les méthodologies de test d'intrusions
+[01:20 -> 01:22] et de politique de sécurité.
+[01:22 -> 01:27] Ce cours se veut donc être un propulseur de vos compétences dans le domaine, un pont, entre
+[01:27 -> 01:31] votre situation actuelle et vos buts personnels ou professionnels.
+[01:31 -> 01:36] Bien, c'est par les « Je suis ITI » sur le site de recherche d'emplois indies de point
+[01:36 -> 01:41] comme « ou j'ai tapé cyber-sécurité dans le champ de recherche ». Je vais rapidement
+[01:41 -> 01:46] vous montrer quelques offres d'emplois et au-delà de vous montrer simplement ces offres,
+[01:46 -> 01:52] je vous propose de le faire vous-même pour justement comprendre ce qui est recherché par les
+[01:52 -> 01:57] entreprises et ces compétences-là qu'il faudra avoir pour pouvoir ensuite postuler
+[01:57 -> 02:01] et pour en fait combler cette fameuse pénurie en cyber-sécurité.
+[02:01 -> 02:07] Alors ici, je vais prendre le tout premier qui est ici chasseur chasseuse de bog et donc
+[02:07 -> 02:08] en cyber-sécurité.
+[02:08 -> 02:14] Alors ce que vous devez faire ici c'est lire les compétences ou les profils qui sont recherchés.
+[02:14 -> 02:20] Donc, bien ici, on a vous avez une expérience professionnelle ou un investissement personnel
+[02:20 -> 02:21] dans la cyber-sécurité.
+[02:21 -> 02:27] Il faut savoir que beaucoup d'offres d'emplois diront back plus 5 écoles d'ingénieurs
+[02:28 -> 02:32] spécialisés en cyber-sécurité, 5 ans d'expérience certes, c'est normal, c'est la voix si
+[02:32 -> 02:36] vous voulez assez royale et si vous avez l'occasion de le faire, c'est parfait.
+[02:36 -> 02:41] Cela dit, beaucoup d'entreprises, même si elles ne le disent pas des fois dans l'offre d'emplois,
+[02:41 -> 02:46] elles sont aussi d'accord de prendre des personnes de les embaucher si elles ont de quoi montrer
+[02:46 -> 02:54] leur compétences par notamment ici un investissement personnel par une certification par… je crois
+[02:54 -> 02:56] qu'est-ce qu'ils disent encore par exemple ici?
+[02:56 -> 03:02] Par exemple, le peut-être qu'ils ont dit encore quelques bonus appréciés, c'est souvent
+[03:02 -> 03:06] aussi le cas dans les offres d'emplois, il y a souvent des bonus qui sont appréciés et ici
+[03:06 -> 03:10] donc, il y a allemand des connaissances sur Linux, fonctionnement, exploitation, le domaine
+[03:10 -> 03:14] du FADDING, faire une vague régulière dans la cyber-sécurité.
+[03:14 -> 03:19] Et regardez, justement ici, vous avez une inscription officielle de CVE, on va en parler dans ce
+[03:19 -> 03:22] cours, le fameux commande Vulnerabilitis, un expo, genre.
+[03:22 -> 03:27] Comme quoi? Il y a beaucoup de compétences qui peuvent rendre votre profil attractif quand
+[03:27 -> 03:32] bien même, on vous indiquerait attention, c'est réservé aux élèves d'écodes ingénieurs,
+[03:32 -> 03:37] etc., etc., etc. Donc, lisez bien ce type d'annonce. Vous avez beaucoup d'annonce aussi
+[03:37 -> 03:43] qui sont pour stagiaire ici cyber-sécurité, alors on va passer rapidement l'émission, etc.,
+[03:43 -> 03:48] tu seras l'ambassadeur de sécurité ou s'en entreprise, etc., c'est une parfaite première
+[03:48 -> 03:52] mise en bouche, j'ai envie de dire dans le domaine lorsque vous commencez par un stage,
+[03:52 -> 03:56] d'un exemple, et il y en a plusieurs, ici, dans le niveau de stagiaire, en cyber-sécurité,
+[03:56 -> 04:02] ici, on n'a pas que plus de deux minimum, vous cherchez un stage, etc., etc. Bref, lisez bien
+[04:02 -> 04:07] ces offres d'emploi de votre côté pour bien comprendre ce qui est recherché de vous et souvent
+[04:07 -> 04:14] lors des parcours universitaires, j'en suis la preuve, et bien on ne voit pas forcément ces
+[04:14 -> 04:19] compétences, ces qualités qui sont ensuite recherchées, surtout que la cyber-sécurité est un domaine
+[04:19 -> 04:23] en plein boom, et en pénurie. C'est là que je voulais vous montrer ce site de silicone,
+[04:23 -> 04:30] la pénurie de compétences persiste en cyber-sécurité année après année, et ça grave même. Et on
+[04:30 -> 04:37] nous donne une première piste de réponse formée et rémunéré mieux. On a ici comment mieux faire
+[04:37 -> 04:43] les RSSI responsables de la sécurité des systèmes d'information, recommande d'accroître l'engagement
+[04:43 -> 04:49] dans la formation et la mise à niveau des compétences ainsi que d'augmenter les rémunérations
+[04:49 -> 04:54] et de proposer des incitations, par exemple, financer l'obtention de certification. Vous voyez
+[04:54 -> 04:58] là qu'on est en plein dans ce que je veux dire ? La pénurie ne vient pas parce qu'il n'y a personne
+[04:58 -> 05:03] qui s'intéresse à la cyber-sécurité aussi bien au niveau des candidats que les entreprises, mais la
+[05:03 -> 05:07] pénurie vient parce que les entreprises ne trouvent pas les profils, ne trouvent pas les compétences
+[05:07 -> 05:13] nécessaires au poste dont elles ont besoin. Et donc la meilleure façon de trouver un travail, c'est
+[05:13 -> 05:18] d'acquérir ces compétences techniques. C'est pour ça que je propose, comme je vous l'ai dit,
+[05:18 -> 05:22] justement, de lire les offres d'emplois, de voir les compétences qui sont recherchées pour
+[05:22 -> 05:26] verquer dans ce cours, vous enurez beaucoup car justement c'est un petit peu le but que de partir des
+[05:26 -> 05:31] offres d'emplois pour voir ce qu'il faut apprendre dans les domaines. Mais là, vous en avez une autre
+[05:31 -> 05:36] preuve. Ce propos, si vous n'avez pas encore reçu, j'ai oujoint le guide de démarrage de carrière
+[05:36 -> 05:42] en cyber-sécurité où je résume ici plusieurs sites différents, notamment en France,
+[05:42 -> 05:47] en seule mille postes sur 6 000 d'un cyber-sécurité. On trouvait preneur en 2017, encore une fois,
+[05:47 -> 05:52] c'est le problème de pénurie. Et je vais vous parler également de rémunération. Alors, attention,
+[05:52 -> 05:56] l'idée, ce n'est pas de vous dire, si les mots cours vous aurez 60 000 euros brut par an ou même
+[05:56 -> 06:01] 100 000, c'est juste pour vous donner une ordre d'idée, de vous dire que les métiers du numérique
+[06:01 -> 06:07] en général, et donc de la cyber-sécurité sont effectivement bien payés. Mais si vous faites cela,
+[06:07 -> 06:11] si vous souhaitez travailler dans le domaine, juste pour être bien payé, bien peut-être que ce n'est pas fait
+[06:11 -> 06:17] pour vous, car il faut un minimum de patience d'intérêt pour le domaine évidemment. J'ai ensuite
+[06:17 -> 06:22] les profils de la cyber-sécurité, autre chose qu'il pourrait vous intéresser, notamment ici 45%
+[06:22 -> 06:27] des professionnels de la cyber-sécurité ont moins de 5 ans d'ancienneté. Ça veut dire que ce sont plutôt
+[06:27 -> 06:34] des jeunes entre guillemets qui évoluent dans la cyber-sécurité. On dit notamment 20% ont deux ans d'expérience
+[06:34 -> 06:40] au moins dans la cyber-sécurité, comme quoi le domaine recrute et il est très dynamique. J'ai pas tous les
+[06:40 -> 06:46] faits, on va juste voir encore celui-ci, 46% de la cyber-sécurité n'ont pas de diplôme spécialisé en cyber-sécurité. Ça veut
+[06:46 -> 06:54] dire que la moitié environ des personnes n'ont pas fait un master de sécurité, des systèmes très
+[06:54 -> 07:01] précisément, mais il peut avoir fait par exemple un autre diplôme d'informatique, d'éveloppeurs, un diplôme
+[07:01 -> 07:08] hors informatique, et on vous dit même que 25% des profils ils ont seulement une certification en cyber-sécurité,
+[07:08 -> 07:12] donc même pas de diplôme spécifique dans le domaine du tout. Vous voyez que tout se rejoint les
+[07:12 -> 07:17] compétences avant tout, si vous avez le profil qu'il faut, bien sûr si vous pouvez le prouer avec un
+[07:17 -> 07:21] diplôme une certification, c'est encore mieux, mais il faut au moins voir ces compétences et vous
+[07:21 -> 07:26] pouvez faire carrière assez facilement entre guillemets, mais encore une fois, je précise souvent, je suis
+[07:26 -> 07:31] pas là pour vous vendre du rêve et vous dire que vous ferait carrière dans une semaine, mais que c'est
+[07:31 -> 07:35] tout à fait possible. Je vous laisse donc lire ceci, vous avez également les métiers de cyber-sécurité qui
+[07:35 -> 07:41] vous intéressera avec les quatre grands domaines, on a notamment l'auditeur sécurité, donc le pen tester
+[07:41 -> 07:47] qui est dans la catégorie de conception et de maintien d'un système d'information sécurisé. On a aussi
+[07:47 -> 07:52] le consultant cyber-sécurité qui est assez recherché et qui est donc dans le conseil service recherche,
+[07:52 -> 07:57] j'ai également fait une vidéo sur YouTube par rapport à ça que vous pouvez voir et j'ai également
+[07:57 -> 08:02] analysé là encore sur YouTube des osseurs d'emploi en cyber-sécurité quand je vous ai montré avant sur
+[08:02 -> 08:08] Internet où j'ai fait cela pour pouvoir vous donner les compétences techniques et non techniques qui
+[08:08 -> 08:14] sont les plus recherchés, notamment petits spoilers que les réseaux informatiques sont très demandés dans
+[08:14 -> 08:20] 71% des offres, donc quand même plus d'une sur deux demandent des compétences dans ce domaine et vous
+[08:20 -> 08:26] verrez qu'on en parlerait également dans ce cours. Pour ce petit guide, n'hésitez pas à le lire, dites
+[08:26 -> 08:32] moi ce que vous en pensez ici besoin, je passe à la suite la plateforme Yes WeHack qui est une
+[08:32 -> 08:40] plateforme, dites de bug Banti, c'est à dire rechercher des vulnérabilités, des bugs dans
+[08:40 -> 08:46] des systèmes ou sites d'entreprises qui ont donné explicitement leur accord de le faire et qui
+[08:46 -> 08:51] échangent même cette découverte contre une sob d'argent. Pourquoi faire ceci ? Et bien c'est très
+[08:51 -> 08:57] simple comme ça l'entreprise bénéficie des compétences des acheurétiques, elle sécurise son système et
+[08:57 -> 09:02] les acheurétiques sont rémunérés à juste titre pour cela. Vous avez le bouton comment ça marche qui
+[09:02 -> 09:06] doit vous expliquer tout cela en détail et peut-être même mieux que moi, parce que moi je voulais vous
+[09:06 -> 09:11] montrer, justement je crois que c'est pas ici, programme, voir les programmes. Donc ça ce sont justement
+[09:11 -> 09:17] les entreprises qui se sont inscrites publiquement pour demander ou à cauretique de bien vouloir trouver
+[09:17 -> 09:23] des vulnérabilités et pour les pays. Vous voyez d'ailleurs qu'il y a un fameux tout senti COVID, le projet,
+[09:23 -> 09:29] l'application au française et si vous trouvez des vulnérabilités dans celle-ci, vous voyez qu'il y a eu 43
+[09:29 -> 09:35] signalements et bien vous pouvez recevoir entre 0 et 2000 euros tout simplement. Si vous cliquez dessus,
+[09:35 -> 09:40] vous avez tous les détails. Il y a également 6 germes en avance.gov.fr qui le fait, prest à shop,
+[09:40 -> 09:45] vous voyez qu'il y a beaucoup de sites qui vous disent sur de 100 d'autres quelque chose parce qu'ils sont plutôt
+[09:45 -> 09:52] connus et habitudes et au voyage notamment avec même des récompenses jusqu'à 10 000 euros. Alors là
+[09:52 -> 09:57] encore une fois, mon but c'est pas de vous dire, vous saurez faire des bugs bantis, pas de problème, vous
+[09:57 -> 10:02] pouvez vous inscrire directement. Bien entendu, cela prend du temps, cela demande des connaissances pointues,
+[10:02 -> 10:08] mais c'est une possibilité parmi d'autres qui vous permet donc d'évoluer dans le domaine de la
+[10:08 -> 10:12] cyber-sécurité de gagner de l'argent, de gagner votre vie en faisant quelque chose qui vous plaît,
+[10:12 -> 10:18] c'est tout simplement possible et à ce propos, il y a déjà les premiers millionsnaires des bugs
+[10:18 -> 10:26] bantis qui ont de ce fait s'il y a beaucoup de vulnérabilité. Un dernier site concurrent ou alternative
+[10:26 -> 10:33] à Yessu Yac, qui est Acker 1.com et là encore vous avez, je crois que c'est dans Hacker's Dash
+[10:33 -> 10:39] Actory et là c'est pareil, vous avez tous les sites qui se sont inscrits pour demander tout simplement
+[10:39 -> 10:44] aux acaurétiques de trouver des vulnérabilités et être payés pour cela. Voyez que les plus grosses
+[10:44 -> 10:52] sociétés au monde, ils sont Sony Uber, Twitter, Paypal, Shopify, etc. avec des récompenses qui peuvent
+[10:52 -> 10:59] parfois dépasser les dizaines de milliers de dollars ou d'euros et vous avez, je crois également ici,
+[10:59 -> 11:07] le leaderboard qui récapitule en fait les meilleurs acaurétiques avec une réputation etc., etc.
+[11:07 -> 11:14] Un impact, je pense que tout ceci, tous ceux qui sont ici dans les top 3 ou 5, sont par exemple
+[11:14 -> 11:19] mille milliards, parce qu'ils sont, s'il y a beaucoup beaucoup de vulnérabilités, ils sont littéralement
+[11:19 -> 11:24] connus pour cela et c'est ce que je vous souhaite si jamais ça vous intéresse, mais bien entendu,
+[11:24 -> 11:30] encore une fois, ça n'est pas parce que vous suivez une heure, 10 heures ou même 20 heures de cours que
+[11:30 -> 11:36] vous serez mécaniquement experts, personne ne devient expert par miracle, mais sur le moyen
+[11:36 -> 11:39] terme, sur le long terme, c'est tout à fait possible.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Parlement en présent, des opportunités professionnelles qui se présenteraient à vous à l'issue de ce cours. Mais avant de commencer, note importante. Ce cours n'a pas la prétention de remplacer à lui seul une formation diplomante dans le domaine. Il faut savoir qu'il y a, bel et bien, beaucoup d' opportunités professionnelles, une pénurie en cybersexualité qui impose les entreprises à recruter tout type de profils. Mais ce n'est pas pour autant que chacun trouve du premier coup le poste, ou le salaire souhaiter. Et après tout, cet absolument normal, on débute tous à un moment ou à un autre, et on apprend finalement beaucoup pendant toute la vie. C'est tout un processus d'acquisition de connaissance et de pratique sur le moyen-terme que vous allez commencer. Et qui vous permettra d'atteindre vos buts ensuite. Et l'opportunité de passer des certifications en cybersexualité, vous est possible, doréne avant sur cyber-initi, nous avons créé des partenariats pour vous proposer des certifications reconnues par état et même à l'international. Je vous vois un lien pour en savoir plus, sachez que ce cours est totalement complémentaire à la formation certifiant, il aborde les aspects techniques et pratiques du haquinétique, tandis que la formation visent les compétences professionnelles de mandées comme la gestion des risques, les normes, les référentiels ou encore les méthodologies de test d'intrusions et de politique de sécurité. Ce cours se veut donc être un propulseur de vos compétences dans le domaine, un pont, entre votre situation actuelle et vos buts personnels ou professionnels. Bien, c'est par les « Je suis ITI » sur le site de recherche d'emplois indies de point comme « ou j'ai tapé cyber-sécurité dans le champ de recherche ». Je vais rapidement vous montrer quelques offres d'emplois et au-delà de vous montrer simplement ces offres, je vous propose de le faire vous-même pour justement comprendre ce qui est recherché par les entreprises et ces compétences-là qu'il faudra avoir pour pouvoir ensuite postuler et pour en fait combler cette fameuse pénurie en cyber-sécurité. Alors ici, je vais prendre le tout premier qui est ici chasseur chasseuse de bog et donc en cyber-sécurité. Alors ce que vous devez faire ici c'est lire les compétences ou les profils qui sont recherchés. Donc, bien ici, on a vous avez une expérience professionnelle ou un investissement personnel dans la cyber-sécurité. Il faut savoir que beaucoup d'offres d'emplois diront back plus 5 écoles d'ingénieurs spécialisés en cyber-sécurité, 5 ans d'expérience certes, c'est normal, c'est la voix si vous voulez assez royale et si vous avez l'occasion de le faire, c'est parfait. Cela dit, beaucoup d'entreprises, même si elles ne le disent pas des fois dans l'offre d'emplois, elles sont aussi d'accord de prendre des personnes de les embaucher si elles ont de quoi montrer leur compétences par notamment ici un investissement personnel par une certification par… je crois qu'est-ce qu'ils disent encore par exemple ici? Par exemple, le peut-être qu'ils ont dit encore quelques bonus appréciés, c'est souvent aussi le cas dans les offres d'emplois, il y a souvent des bonus qui sont appréciés et ici donc, il y a allemand des connaissances sur Linux, fonctionnement, exploitation, le domaine du FADDING, faire une vague régulière dans la cyber-sécurité. Et regardez, justement ici, vous avez une inscription officielle de CVE, on va en parler dans ce cours, le fameux commande Vulnerabilitis, un expo, genre. Comme quoi? Il y a beaucoup de compétences qui peuvent rendre votre profil attractif quand bien même, on vous indiquerait attention, c'est réservé aux élèves d'écodes ingénieurs, etc., etc., etc. Donc, lisez bien ce type d'annonce. Vous avez beaucoup d'annonce aussi qui sont pour stagiaire ici cyber-sécurité, alors on va passer rapidement l'émission, etc., tu seras l'ambassadeur de sécurité ou s'en entreprise, etc., c'est une parfaite première mise en bouche, j'ai envie de dire dans le domaine lorsque vous commencez par un stage, d'un exemple, et il y en a plusieurs, ici, dans le niveau de stagiaire, en cyber-sécurité, ici, on n'a pas que plus de deux minimum, vous cherchez un stage, etc., etc. Bref, lisez bien ces offres d'emploi de votre côté pour bien comprendre ce qui est recherché de vous et souvent lors des parcours universitaires, j'en suis la preuve, et bien on ne voit pas forcément ces compétences, ces qualités qui sont ensuite recherchées, surtout que la cyber-sécurité est un domaine en plein boom, et en pénurie. C'est là que je voulais vous montrer ce site de silicone, la pénurie de compétences persiste en cyber-sécurité année après année, et ça grave même. Et on nous donne une première piste de réponse formée et rémunéré mieux. On a ici comment mieux faire les RSSI responsables de la sécurité des systèmes d'information, recommande d'accroître l'engagement dans la formation et la mise à niveau des compétences ainsi que d'augmenter les rémunérations et de proposer des incitations, par exemple, financer l'obtention de certification. Vous voyez là qu'on est en plein dans ce que je veux dire ? La pénurie ne vient pas parce qu'il n'y a personne qui s'intéresse à la cyber-sécurité aussi bien au niveau des candidats que les entreprises, mais la pénurie vient parce que les entreprises ne trouvent pas les profils, ne trouvent pas les compétences nécessaires au poste dont elles ont besoin. Et donc la meilleure façon de trouver un travail, c'est d'acquérir ces compétences techniques. C'est pour ça que je propose, comme je vous l'ai dit, justement, de lire les offres d'emplois, de voir les compétences qui sont recherchées pour verquer dans ce cours, vous enurez beaucoup car justement c'est un petit peu le but que de partir des offres d'emplois pour voir ce qu'il faut apprendre dans les domaines. Mais là, vous en avez une autre preuve. Ce propos, si vous n'avez pas encore reçu, j'ai oujoint le guide de démarrage de carrière en cyber-sécurité où je résume ici plusieurs sites différents, notamment en France, en seule mille postes sur 6 000 d'un cyber-sécurité. On trouvait preneur en 2017, encore une fois, c'est le problème de pénurie. Et je vais vous parler également de rémunération. Alors, attention, l'idée, ce n'est pas de vous dire, si les mots cours vous aurez 60 000 euros brut par an ou même 100 000, c'est juste pour vous donner une ordre d'idée, de vous dire que les métiers du numérique en général, et donc de la cyber-sécurité sont effectivement bien payés. Mais si vous faites cela, si vous souhaitez travailler dans le domaine, juste pour être bien payé, bien peut-être que ce n'est pas fait pour vous, car il faut un minimum de patience d'intérêt pour le domaine évidemment. J'ai ensuite les profils de la cyber-sécurité, autre chose qu'il pourrait vous intéresser, notamment ici 45% des professionnels de la cyber-sécurité ont moins de 5 ans d'ancienneté. Ça veut dire que ce sont plutôt des jeunes entre guillemets qui évoluent dans la cyber-sécurité. On dit notamment 20% ont deux ans d'expérience au moins dans la cyber-sécurité, comme quoi le domaine recrute et il est très dynamique. J'ai pas tous les faits, on va juste voir encore celui-ci, 46% de la cyber-sécurité n'ont pas de diplôme spécialisé en cyber-sécurité. Ça veut dire que la moitié environ des personnes n'ont pas fait un master de sécurité, des systèmes très précisément, mais il peut avoir fait par exemple un autre diplôme d'informatique, d'éveloppeurs, un diplôme hors informatique, et on vous dit même que 25% des profils ils ont seulement une certification en cyber-sécurité, donc même pas de diplôme spécifique dans le domaine du tout. Vous voyez que tout se rejoint les compétences avant tout, si vous avez le profil qu'il faut, bien sûr si vous pouvez le prouer avec un diplôme une certification, c'est encore mieux, mais il faut au moins voir ces compétences et vous pouvez faire carrière assez facilement entre guillemets, mais encore une fois, je précise souvent, je suis pas là pour vous vendre du rêve et vous dire que vous ferait carrière dans une semaine, mais que c'est tout à fait possible. Je vous laisse donc lire ceci, vous avez également les métiers de cyber-sécurité qui vous intéressera avec les quatre grands domaines, on a notamment l'auditeur sécurité, donc le pen tester qui est dans la catégorie de conception et de maintien d'un système d'information sécurisé. On a aussi le consultant cyber-sécurité qui est assez recherché et qui est donc dans le conseil service recherche, j'ai également fait une vidéo sur YouTube par rapport à ça que vous pouvez voir et j'ai également analysé là encore sur YouTube des osseurs d'emploi en cyber-sécurité quand je vous ai montré avant sur Internet où j'ai fait cela pour pouvoir vous donner les compétences techniques et non techniques qui sont les plus recherchés, notamment petits spoilers que les réseaux informatiques sont très demandés dans 71% des offres, donc quand même plus d'une sur deux demandent des compétences dans ce domaine et vous verrez qu'on en parlerait également dans ce cours. Pour ce petit guide, n'hésitez pas à le lire, dites moi ce que vous en pensez ici besoin, je passe à la suite la plateforme Yes WeHack qui est une plateforme, dites de bug Banti, c'est à dire rechercher des vulnérabilités, des bugs dans des systèmes ou sites d'entreprises qui ont donné explicitement leur accord de le faire et qui échangent même cette découverte contre une sob d'argent. Pourquoi faire ceci ? Et bien c'est très simple comme ça l'entreprise bénéficie des compétences des acheurétiques, elle sécurise son système et les acheurétiques sont rémunérés à juste titre pour cela. Vous avez le bouton comment ça marche qui doit vous expliquer tout cela en détail et peut-être même mieux que moi, parce que moi je voulais vous montrer, justement je crois que c'est pas ici, programme, voir les programmes. Donc ça ce sont justement les entreprises qui se sont inscrites publiquement pour demander ou à cauretique de bien vouloir trouver des vulnérabilités et pour les pays. Vous voyez d'ailleurs qu'il y a un fameux tout senti COVID, le projet, l'application au française et si vous trouvez des vulnérabilités dans celle-ci, vous voyez qu'il y a eu 43 signalements et bien vous pouvez recevoir entre 0 et 2000 euros tout simplement. Si vous cliquez dessus, vous avez tous les détails. Il y a également 6 germes en avance.gov.fr qui le fait, prest à shop, vous voyez qu'il y a beaucoup de sites qui vous disent sur de 100 d'autres quelque chose parce qu'ils sont plutôt connus et habitudes et au voyage notamment avec même des récompenses jusqu'à 10 000 euros. Alors là encore une fois, mon but c'est pas de vous dire, vous saurez faire des bugs bantis, pas de problème, vous pouvez vous inscrire directement. Bien entendu, cela prend du temps, cela demande des connaissances pointues, mais c'est une possibilité parmi d'autres qui vous permet donc d'évoluer dans le domaine de la cyber-sécurité de gagner de l'argent, de gagner votre vie en faisant quelque chose qui vous plaît, c'est tout simplement possible et à ce propos, il y a déjà les premiers millionsnaires des bugs bantis qui ont de ce fait s'il y a beaucoup de vulnérabilité. Un dernier site concurrent ou alternative à Yessu Yac, qui est Acker 1.com et là encore vous avez, je crois que c'est dans Hacker's Dash Actory et là c'est pareil, vous avez tous les sites qui se sont inscrits pour demander tout simplement aux acaurétiques de trouver des vulnérabilités et être payés pour cela. Voyez que les plus grosses sociétés au monde, ils sont Sony Uber, Twitter, Paypal, Shopify, etc. avec des récompenses qui peuvent parfois dépasser les dizaines de milliers de dollars ou d'euros et vous avez, je crois également ici, le leaderboard qui récapitule en fait les meilleurs acaurétiques avec une réputation etc., etc. Un impact, je pense que tout ceci, tous ceux qui sont ici dans les top 3 ou 5, sont par exemple mille milliards, parce qu'ils sont, s'il y a beaucoup beaucoup de vulnérabilités, ils sont littéralement connus pour cela et c'est ce que je vous souhaite si jamais ça vous intéresse, mais bien entendu, encore une fois, ça n'est pas parce que vous suivez une heure, 10 heures ou même 20 heures de cours que vous serez mécaniquement experts, personne ne devient expert par miracle, mais sur le moyen terme, sur le long terme, c'est tout à fait possible.

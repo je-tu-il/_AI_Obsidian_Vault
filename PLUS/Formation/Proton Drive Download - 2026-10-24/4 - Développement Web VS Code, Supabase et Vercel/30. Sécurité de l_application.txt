@@ -1,0 +1,130 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 30. Sécurité de l_application.mp4
+# Généré le : 2026-10-26 16:18:25 via Faster-Whisper (base)
+# Durée audio : 10:48 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:06] Et donc une fois que vous avez créé votre compte, donc vous allez le valider ensuite directement sur votre ad-smail, vous faites OK,
+[00:06 -> 00:14] vous il va vous demander du coup de créer un projet, vous allez mettre un mode passe pour votre base de données et ensuite vous cliquez sur OK.
+[00:14 -> 00:23] Et vous allez attérir sur l'interface directement de sous-pabails et c'est à partir de là que donc nous allons utiliser des informations pour relier à notre application.
+[00:23 -> 00:33] Donc dans un premier temps, sous-pabails, il va mettre quelques minutes entre 5 et 10 minutes pour configurer votre projet et vous fournir notamment tout ce qui est clé à pays pour pouvoir le relier à votre projet.
+[00:36 -> 00:51] Donc on peut retourner ici directement dans Visual Studio Code, le temps qui ici sous-pabails configure les serveurs, on va pouvoir utiliser Cloud Code pour préparer ici notre application.
+[00:52 -> 00:56] Donc je retourne moi ici sur Visual Studio.
+[00:56 -> 01:05] Donc le but ici dans un premier temps est d'installer sous-pabails manuellement avec donc des instructions.
+[01:05 -> 01:11] En fait quand je dis manuellement, c'est surtout Cloud Code qui va nous installer mais nous on va juste lui donner des instructions.
+[01:14 -> 01:19] Donc dans les instructions, on va lui dire ici. Alors je vais déjà ouvrir Cloud.
+[01:19 -> 01:25] Je vous laisse ici taper Cloud pour... Alors ici...
+[01:29 -> 01:37] Et on va donc ici lui envoyer un prompt. Alors on va lui demander donc configure l'authentification.
+[01:38 -> 01:42] Alors l'authentification sous-pabails pour ce projet.
+[01:43 -> 01:49] Vous l'aurez appelé NextGiésme, si le c'est très bien, on va lui présider ici AppRouteur.
+[01:50 -> 01:56] Install les paquets. Donc là on va lui parler de sous-pabails à Robase.
+[01:56 -> 02:05] Donc sous-pabails slash sous-pabails tirés Gs.
+[02:06 -> 02:09] Donc ici on n'a pas fait de vos, de faute et à Robase.
+[02:10 -> 02:13] sous-pabails slash SSR.
+[02:13 -> 02:14] Point.
+[02:14 -> 02:16] Non, on va mettre espace.
+[02:16 -> 02:17] Donc créer...
+[02:19 -> 02:23] Ce qui est donc créer l'effichier utilitaire nécessaire
+[02:24 -> 02:27] pour le client et le serveur
+[02:29 -> 02:33] et ajoute un bouton de connexion,
+[02:33 -> 02:34] des connexions,
+[02:35 -> 02:36] simple,
+[02:36 -> 02:40] sur la page d'accueil.
+[02:40 -> 02:45] Donc on va pouvoir cliquer sur Entrée, on va laisser ici configurer les différents paramètres.
+[02:45 -> 02:47] Donc normalement il va demander quelque chose à valider.
+[02:48 -> 02:50] Je crois qu'il va vous demander des autorisations,
+[02:50 -> 02:52] notamment sur NPM install,
+[02:53 -> 02:54] lui mettre toujours autorisé.
+[02:58 -> 03:01] Normalement, c'est pas très long ici étant donné que...
+[03:03 -> 03:04] étant donné que...
+[03:05 -> 03:06] On va dire que c'est une tâche
+[03:07 -> 03:08] pour lui assez simple,
+[03:08 -> 03:09] comme si,
+[03:09 -> 03:11] manuellement, c'est pas forcément...
+[03:11 -> 03:13] C'est pas simple du tout.
+[03:14 -> 03:16] Donc on laisse travailler un petit peu.
+[03:16 -> 03:19] Il va vous demander, je pense, de valider certaines choses de l'autoriser.
+[03:20 -> 03:21] Donc dès que vous allez avoir ici un message,
+[03:21 -> 03:25] je voulais s'autoriser les modifications par cloud,
+[03:25 -> 03:27] lui donner ici les différentes autorisations.
+[03:28 -> 03:32] Ensuite, le but va être de relier sous-pabaises à notre code.
+[03:32 -> 03:35] Donc on va retourner sur sous-pabaises et en fait à partir de là,
+[03:35 -> 03:37] on va utiliser ce qu'on appelle les clés à pays.
+[03:39 -> 03:40] Alors ici...
+[03:40 -> 03:42] Voilà, donc c'est ici que nous demandons NPM install,
+[03:43 -> 03:45] qu'on va mettre oui pour tout.
+[03:46 -> 03:49] Donc ici avec la fêche vers le bas et on fait entrer
+[03:52 -> 03:54] et normalement il devraient terminer assez rapidement.
+[03:58 -> 04:01] Donc ici pareil, donc on va les mettre oui,
+[04:01 -> 04:03] oui ici pour tout.
+[04:04 -> 04:05] Donc vous voyez ici,
+[04:05 -> 04:08] on va devoir lui mettre en fait les clés à pays
+[04:08 -> 04:11] et le lien de notre URL sous-pabaises ici.
+[04:11 -> 04:12] De notre projet,
+[04:12 -> 04:14] on va être en train d'écrire à nos différents
+[04:18 -> 04:19] comme ceci.
+[04:19 -> 04:21] Alors, les clés à pays gardaient bien
+[04:21 -> 04:28] ça de votre côté, ce sont pas des données qui sont à divulguer, c'est vraiment propre à votre projet et à votre compte.
+[04:28 -> 04:33] Donc là, ne les partager pas, c'est pour ça que je vais pas vous montrer moi la partie où je vais les mettre.
+[04:33 -> 04:37] Mais vous expliquez juste où les maîtres et comment faire, mais je ne vais pas le faire en direct
+[04:37 -> 04:43] sur un partage en mon écran pour justement ne pas divulguer,
+[04:43 -> 04:47] pendant l'information, les différentes clés à pays.
+[04:47 -> 04:56] Donc là, il est en train de terminer, donc là pareil, donc là on va pouvoir mettre oui pour tout.
+[04:56 -> 05:01] Donc en attendant, nous on va pouvoir retourner sur ce pas-bet, je pense que...
+[05:01 -> 05:08] Alors, je pense qu'il a terminé, je vais juste actualiser ici pour être sûr.
+[05:08 -> 05:13] Donc là, c'est bon, donc là on est en statut LC, donc ça c'est bon, ça veut dire qu'on est bien...
+[05:13 -> 05:21] Donc on est bien connecté, maintenant on va se rendre ici dans les paramètres, alors Project Setting,
+[05:21 -> 05:30] et vous allez ici cliquer sur API qui... Donc je vous laisse cliquer de votre côté sur API qui,
+[05:30 -> 05:35] et vous allez avoir deux clés normalement à copier. Alors là, je sais pas si on a besoin des deux,
+[05:35 -> 05:43] mais dans le doute, je vous laisse copier les deux clés, vous allez avoir la Publishable qui, donc en 1 et ensuite la secrète qui en 2.
+[05:43 -> 05:51] Donc vous allez prendre ces deux codes, et ensuite on va les renseigner directement dans les dossiers de notre application.
+[05:51 -> 05:54] Alors, il y a aussi l'URL qui va être important, donc l'URL est ici,
+[05:54 -> 06:00] donc celle-ci vous pouvez la copier, donc Project URL, et pareil, donc vous l'a stocker à un autre endroit,
+[06:00 -> 06:09] on va en avoir besoin aussi, donc ça là, c'est directement sur la page d'accueil de SuperBase,
+[06:09 -> 06:15] et on va pouvoir retourner dans Visual Studio, donc normalement il a terminé,
+[06:16 -> 06:21] je vais revenir ici directement, alors là on va revenir un petit peu en avant, en arrière, pardon,
+[06:21 -> 06:27] donc ici, BuildProb, aucune erreur, ce qui était créé ici, Paquet installé, FichéCray.
+[06:27 -> 06:34] Donc, on retrouve notre Fiché.unv.local, c'est celui qui va devoir être rempli, vous voyez, variable, à remplir,
+[06:34 -> 06:39] donc ça va être notre URL. Alors là, on va voir ce qui va nous demander, nous nous demander ici, donc l'URL,
+[06:39 -> 06:44] et la clip, la clip qui vais, je pense, que c'est la première ici,
+[06:46 -> 06:52] c'est la deuxième, la clip privée ici, normalement c'est ça, ok, prochain étape, on va renseigner ça,
+[06:52 -> 06:57] donc ça c'est une étape manuelle, il ne peut pas l'affaire, on ne va pas lui donner, surtout pas les clés
+[06:58 -> 07:04] dans le chat, nous on va le faire manuellement, et ensuite donc est-ce qu'il a mis, client en navigateur,
+[07:04 -> 07:09] client en serveur avec OUKI, rafréchit la session et change le code, page de connexion ici,
+[07:09 -> 07:16] donc voyons voir trouver les liens de la page de connexion, page d'accueil ici, connecté,
+[07:16 -> 07:21] déconnecté, déconnecté, ok, donc il a créé tout ça, c'est parfait, on va pouvoir maintenant se retrouver
+[07:21 -> 07:29] dans les dossiers de votre application, donc ça je vous laisse vous rendre dans les dossiers de votre application,
+[07:29 -> 07:35] donc vous allez retrouver ici tout en haut, le dossier de votre application, donc moi de mon côté, donc je
+[07:35 -> 07:43] vais ici dans mon lecteur C, utilisateur, hop et le nom de mon projet OK et à la racine du nom
+[07:43 -> 07:48] de votre projet, donc moi qui s'appelle Mondage Board Perso, c'est ici que vous allez retrouver en fait
+[07:48 -> 07:57] le fichet.unv.local, donc il voulemer ici, alors voilà celui-ci, variable donc à remplir,
+[07:57 -> 08:02] et là vous allez pouvoir ouvrir ce fichet et renseigner les clés, là comme je vous le disais, je vais pas
+[08:02 -> 08:07] le vous le montrer à l'écran, je vous le dis à l'oral, vous cliquez sur le fichet, il va ouvrir
+[08:07 -> 08:11] normalement dans Visual Studio Code, sinon vous lui le venez de vous lui demander d'ouvrir dans Visual Studio Code,
+[08:11 -> 08:20] avec un clic droit ouvrir avec Visual Studio Code et ensuite vous allez renseigner les différents clés,
+[08:20 -> 08:28] donc il y a l'URL à mettre en premier et ensuite la clé privée de votre sous-pabase. Donc là j'ai
+[08:28 -> 08:34] double-cliqué dessus et en fait ça va ouvrir le fichet ici directement en fait ici, donc en fait je vous
+[08:34 -> 08:38] ai dit d'ouvrir votre dossier, mais en fait les fichiers sont directement accessibles ici parce que
+[08:38 -> 08:44] vous voyez il a créé aussi directement le fichet ici, vous avez juste à cliquer dessus, c'est plus rapide
+[08:44 -> 08:50] parce qu'il a ajouté directement aussi ici. Donc vous allez avoir ici Yours-Sopabase Project
+[08:50 -> 09:00] Yours-Sopabase, un homme qui vous allez supprimer ça et renseigner ici vos différents paramètres. Donc de
+[09:00 -> 09:06] mon côté c'est fait, je vous laisse cliquer sur file et ici save, voilà pour bien enregistrer vos paramètres,
+[09:06 -> 09:15] normalement là c'est bon et vous avez vos clés paramétrés. Donc ce qu'on va pouvoir faire ici, on va ouvrir
+[09:15 -> 09:22] un deuxième terminal, on va voir un petit peu maintenant ce que ça donne sur... alors sur ce qui est
+[09:22 -> 09:32] été créé, donc on va faire plus ici et ici on va taper NPM run dev ici donc on va pouvoir
+[09:32 -> 09:38] ouvrir notre projet en local donc l'idée en fait c'est de cliquer sur le lien ici local host, alors là
+[09:38 -> 09:46] vous avez peut-être pas voir la même chose que moi et voilà donc magique notre page, notre application
+[09:46 -> 09:51] possède, donc ça ça va être la page d'accueil donc pour l'instant elle est vide et la fichu juste
+[09:51 -> 09:58] Next Gs parce qu'on n'a pas de CSS NHDML mais on va retrouver donc les différents informations et on peut
+[09:58 -> 10:03] cliquer sur ce connecté et vous allez retrouver ici donc un endroit où vous allez pouvoir en fait vous
+[10:03 -> 10:10] connecter ou vous inscrire ensuite pour votre application ça c'est à être tout le but justement de l'authentification via
+[10:10 -> 10:19] SuperBase. Alors là par exemple on peut faire déjà une petite modification qui peut être intéressante donc
+[10:19 -> 10:24] moi ce que je suis traitré ici c'est que ma page de connexion ne s'ouvre pas sur une nouvelle page mais
+[10:24 -> 10:31] en fait en style de pop-up ici donc ce qu'on va faire on va retourner directement dans visual studio
+[10:31 -> 10:39] hop ici donc l'idée c'est que moi je pourrais coder moi-même et bien d'entroser on a Claude code
+[10:39 -> 10:44] aujourd'hui donc je vais vous montrer comment utiliser Claude de manière plutôt avancée justement pour
+[10:44 -> 10:48] pouvoir faire ça donc ici dans visual studio code vous retrouvez tout le...
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Et donc une fois que vous avez créé votre compte, donc vous allez le valider ensuite directement sur votre ad-smail, vous faites OK, vous il va vous demander du coup de créer un projet, vous allez mettre un mode passe pour votre base de données et ensuite vous cliquez sur OK. Et vous allez attérir sur l'interface directement de sous-pabails et c'est à partir de là que donc nous allons utiliser des informations pour relier à notre application. Donc dans un premier temps, sous-pabails, il va mettre quelques minutes entre 5 et 10 minutes pour configurer votre projet et vous fournir notamment tout ce qui est clé à pays pour pouvoir le relier à votre projet. Donc on peut retourner ici directement dans Visual Studio Code, le temps qui ici sous-pabails configure les serveurs, on va pouvoir utiliser Cloud Code pour préparer ici notre application. Donc je retourne moi ici sur Visual Studio. Donc le but ici dans un premier temps est d'installer sous-pabails manuellement avec donc des instructions. En fait quand je dis manuellement, c'est surtout Cloud Code qui va nous installer mais nous on va juste lui donner des instructions. Donc dans les instructions, on va lui dire ici. Alors je vais déjà ouvrir Cloud. Je vous laisse ici taper Cloud pour... Alors ici... Et on va donc ici lui envoyer un prompt. Alors on va lui demander donc configure l'authentification. Alors l'authentification sous-pabails pour ce projet. Vous l'aurez appelé NextGiésme, si le c'est très bien, on va lui présider ici AppRouteur. Install les paquets. Donc là on va lui parler de sous-pabails à Robase. Donc sous-pabails slash sous-pabails tirés Gs. Donc ici on n'a pas fait de vos, de faute et à Robase. sous-pabails slash SSR. Point. Non, on va mettre espace. Donc créer... Ce qui est donc créer l'effichier utilitaire nécessaire pour le client et le serveur et ajoute un bouton de connexion, des connexions, simple, sur la page d'accueil. Donc on va pouvoir cliquer sur Entrée, on va laisser ici configurer les différents paramètres. Donc normalement il va demander quelque chose à valider. Je crois qu'il va vous demander des autorisations, notamment sur NPM install, lui mettre toujours autorisé. Normalement, c'est pas très long ici étant donné que... étant donné que... On va dire que c'est une tâche pour lui assez simple, comme si, manuellement, c'est pas forcément... C'est pas simple du tout. Donc on laisse travailler un petit peu. Il va vous demander, je pense, de valider certaines choses de l'autoriser. Donc dès que vous allez avoir ici un message, je voulais s'autoriser les modifications par cloud, lui donner ici les différentes autorisations. Ensuite, le but va être de relier sous-pabaises à notre code. Donc on va retourner sur sous-pabaises et en fait à partir de là, on va utiliser ce qu'on appelle les clés à pays. Alors ici... Voilà, donc c'est ici que nous demandons NPM install, qu'on va mettre oui pour tout. Donc ici avec la fêche vers le bas et on fait entrer et normalement il devraient terminer assez rapidement. Donc ici pareil, donc on va les mettre oui, oui ici pour tout. Donc vous voyez ici, on va devoir lui mettre en fait les clés à pays et le lien de notre URL sous-pabaises ici. De notre projet, on va être en train d'écrire à nos différents comme ceci. Alors, les clés à pays gardaient bien ça de votre côté, ce sont pas des données qui sont à divulguer, c'est vraiment propre à votre projet et à votre compte. Donc là, ne les partager pas, c'est pour ça que je vais pas vous montrer moi la partie où je vais les mettre. Mais vous expliquez juste où les maîtres et comment faire, mais je ne vais pas le faire en direct sur un partage en mon écran pour justement ne pas divulguer, pendant l'information, les différentes clés à pays. Donc là, il est en train de terminer, donc là pareil, donc là on va pouvoir mettre oui pour tout. Donc en attendant, nous on va pouvoir retourner sur ce pas-bet, je pense que... Alors, je pense qu'il a terminé, je vais juste actualiser ici pour être sûr. Donc là, c'est bon, donc là on est en statut LC, donc ça c'est bon, ça veut dire qu'on est bien... Donc on est bien connecté, maintenant on va se rendre ici dans les paramètres, alors Project Setting, et vous allez ici cliquer sur API qui... Donc je vous laisse cliquer de votre côté sur API qui, et vous allez avoir deux clés normalement à copier. Alors là, je sais pas si on a besoin des deux, mais dans le doute, je vous laisse copier les deux clés, vous allez avoir la Publishable qui, donc en 1 et ensuite la secrète qui en 2. Donc vous allez prendre ces deux codes, et ensuite on va les renseigner directement dans les dossiers de notre application. Alors, il y a aussi l'URL qui va être important, donc l'URL est ici, donc celle-ci vous pouvez la copier, donc Project URL, et pareil, donc vous l'a stocker à un autre endroit, on va en avoir besoin aussi, donc ça là, c'est directement sur la page d'accueil de SuperBase, et on va pouvoir retourner dans Visual Studio, donc normalement il a terminé, je vais revenir ici directement, alors là on va revenir un petit peu en avant, en arrière, pardon, donc ici, BuildProb, aucune erreur, ce qui était créé ici, Paquet installé, FichéCray. Donc, on retrouve notre Fiché.unv.local, c'est celui qui va devoir être rempli, vous voyez, variable, à remplir, donc ça va être notre URL. Alors là, on va voir ce qui va nous demander, nous nous demander ici, donc l'URL, et la clip, la clip qui vais, je pense, que c'est la première ici, c'est la deuxième, la clip privée ici, normalement c'est ça, ok, prochain étape, on va renseigner ça, donc ça c'est une étape manuelle, il ne peut pas l'affaire, on ne va pas lui donner, surtout pas les clés dans le chat, nous on va le faire manuellement, et ensuite donc est-ce qu'il a mis, client en navigateur, client en serveur avec OUKI, rafréchit la session et change le code, page de connexion ici, donc voyons voir trouver les liens de la page de connexion, page d'accueil ici, connecté, déconnecté, déconnecté, ok, donc il a créé tout ça, c'est parfait, on va pouvoir maintenant se retrouver dans les dossiers de votre application, donc ça je vous laisse vous rendre dans les dossiers de votre application, donc vous allez retrouver ici tout en haut, le dossier de votre application, donc moi de mon côté, donc je vais ici dans mon lecteur C, utilisateur, hop et le nom de mon projet OK et à la racine du nom de votre projet, donc moi qui s'appelle Mondage Board Perso, c'est ici que vous allez retrouver en fait le fichet.unv.local, donc il voulemer ici, alors voilà celui-ci, variable donc à remplir, et là vous allez pouvoir ouvrir ce fichet et renseigner les clés, là comme je vous le disais, je vais pas le vous le montrer à l'écran, je vous le dis à l'oral, vous cliquez sur le fichet, il va ouvrir normalement dans Visual Studio Code, sinon vous lui le venez de vous lui demander d'ouvrir dans Visual Studio Code, avec un clic droit ouvrir avec Visual Studio Code et ensuite vous allez renseigner les différents clés, donc il y a l'URL à mettre en premier et ensuite la clé privée de votre sous-pabase. Donc là j'ai double-cliqué dessus et en fait ça va ouvrir le fichet ici directement en fait ici, donc en fait je vous ai dit d'ouvrir votre dossier, mais en fait les fichiers sont directement accessibles ici parce que vous voyez il a créé aussi directement le fichet ici, vous avez juste à cliquer dessus, c'est plus rapide parce qu'il a ajouté directement aussi ici. Donc vous allez avoir ici Yours-Sopabase Project Yours-Sopabase, un homme qui vous allez supprimer ça et renseigner ici vos différents paramètres. Donc de mon côté c'est fait, je vous laisse cliquer sur file et ici save, voilà pour bien enregistrer vos paramètres, normalement là c'est bon et vous avez vos clés paramétrés. Donc ce qu'on va pouvoir faire ici, on va ouvrir un deuxième terminal, on va voir un petit peu maintenant ce que ça donne sur... alors sur ce qui est été créé, donc on va faire plus ici et ici on va taper NPM run dev ici donc on va pouvoir ouvrir notre projet en local donc l'idée en fait c'est de cliquer sur le lien ici local host, alors là vous avez peut-être pas voir la même chose que moi et voilà donc magique notre page, notre application possède, donc ça ça va être la page d'accueil donc pour l'instant elle est vide et la fichu juste Next Gs parce qu'on n'a pas de CSS NHDML mais on va retrouver donc les différents informations et on peut cliquer sur ce connecté et vous allez retrouver ici donc un endroit où vous allez pouvoir en fait vous connecter ou vous inscrire ensuite pour votre application ça c'est à être tout le but justement de l'authentification via SuperBase. Alors là par exemple on peut faire déjà une petite modification qui peut être intéressante donc moi ce que je suis traitré ici c'est que ma page de connexion ne s'ouvre pas sur une nouvelle page mais en fait en style de pop-up ici donc ce qu'on va faire on va retourner directement dans visual studio hop ici donc l'idée c'est que moi je pourrais coder moi-même et bien d'entroser on a Claude code aujourd'hui donc je vais vous montrer comment utiliser Claude de manière plutôt avancée justement pour pouvoir faire ça donc ici dans visual studio code vous retrouvez tout le...

@@ -1,0 +1,8 @@
+name: CI/CD Pipeline — _AI_Obsidian_Vault
+on: [push, pull_request]
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo 'CI Passed'

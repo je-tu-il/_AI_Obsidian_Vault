@@ -1,0 +1,382 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.039
+Et donc une fois que vous avez créé votre compte, vous allez le valider ensuite directement sur votre
+
+2
+00:00:05.039 --> 00:00:10.800
+adresse mail, vous faites OK, il va vous demander du coup de créer un projet, vous allez mettre un
+
+3
+00:00:10.800 --> 00:00:15.920
+mot de passe pour votre base de données, et ensuite vous cliquez sur OK. Et vous allez atterrir sur
+
+4
+00:00:15.920 --> 00:00:21.399
+l'interface directement de SupaBase, et c'est à partir de là que nous allons utiliser des
+
+5
+00:00:21.399 --> 00:00:25.559
+informations pour relier à notre application. Donc dans un premier temps, SupaBase va mettre
+
+6
+00:00:25.559 --> 00:00:30.000
+quelques minutes, entre cinq et dix minutes, pour configurer votre projet et vous fournir
+
+7
+00:00:30.000 --> 00:00:38.080
+notamment tout ce qui est clé API pour pouvoir le relier à votre projet. Donc on peut retourner
+
+8
+00:00:38.080 --> 00:00:47.200
+ici directement dans Visual Studio Code. Le temps qu'ici SupaBase configure les serveurs,
+
+9
+00:00:47.200 --> 00:00:54.439
+on va pouvoir utiliser Cloud Code pour préparer ici notre application. Donc je retourne moi ici
+
+10
+00:00:54.439 --> 00:01:00.000
+sur Visual Studio. Donc le but ici dans un premier temps est d'installer SupaBase manuellement,
+
+11
+00:01:02.799 --> 00:01:07.680
+avec donc des instructions. En fait quand je dis manuellement, c'est surtout Cloud Code
+
+12
+00:01:07.680 --> 00:01:10.919
+qui va nous l'installer, mais nous on va juste lui donner des instructions.
+
+13
+00:01:10.919 --> 00:01:18.559
+Donc dans les instructions, on va lui dire ici, alors je vais déjà ouvrir Cloud,
+
+14
+00:01:18.720 --> 00:01:33.080
+je vous laisse ici taper Cloud pour... Alors ici... Et on va donc ici lui envoyer un prompt. Alors on
+
+15
+00:01:33.080 --> 00:01:42.720
+va lui demander, donc configure l'authentification. Alors l'authentification SupaBase pour ce projet,
+
+16
+00:01:42.720 --> 00:01:49.480
+je vais lui rappeler NextJS, même s'il le sait très bien. On va lui préciser ici AppRouter.
+
+17
+00:01:49.480 --> 00:02:04.919
+Installe les paquets, donc là on va lui parler de SupaBase. ArrowBase, donc SupaBase-js.
+
+18
+00:02:05.080 --> 00:02:16.279
+Donc ici on n'a pas fait de fautes. Et ArrowBase, SupaBase-ssr. Là on va mettre espace point.
+
+19
+00:02:16.279 --> 00:02:31.119
+Donc crée les fichiers utilitaires nécessaires pour le client et le serveur et ajoute un
+
+20
+00:02:31.119 --> 00:02:41.479
+bouton de connexion, des connexions, simple, sur la page d'accueil. Donc on va pouvoir cliquer
+
+21
+00:02:41.479 --> 00:02:45.600
+sur Entrée. On va laisser ici configurer les différents paramètres. Donc normalement il
+
+22
+00:02:45.600 --> 00:02:50.240
+va nous demander quelque chose à valider. Je crois qu'il va vous demander des autorisations,
+
+23
+00:02:50.240 --> 00:02:54.440
+notamment sur npm install. On va lui mettre toujours Autoriser.
+
+24
+00:02:54.440 --> 00:03:07.399
+Normalement c'est pas très long ici, étant donné qu'on va dire que c'est une tâche pour lui
+
+25
+00:03:07.399 --> 00:03:14.919
+assez simple, même si manuellement c'est pas forcément simple du tout. Donc on le laisse
+
+26
+00:03:14.919 --> 00:03:19.440
+travailler un petit peu. Il va vous demander je pense de valider certaines choses, de l'autoriser.
+
+27
+00:03:20.039 --> 00:03:24.600
+Dès que vous allez avoir ici un message, je vous laisse autoriser les modifications par
+
+28
+00:03:24.600 --> 00:03:29.520
+Cloud. Je vais lui donner ici les différentes autorisations. Ensuite le but va être de
+
+29
+00:03:29.520 --> 00:03:35.720
+relier SupaBase à notre code. Donc on va retourner sur SupaBase et à partir de là on va utiliser ce
+
+30
+00:03:35.720 --> 00:03:45.160
+qu'on appelle les clés API. C'est ici qu'il nous demande npm install. Donc on va mettre Oui pour
+
+31
+00:03:45.199 --> 00:03:54.039
+tout. Donc ici avec la flèche vers le bas et on fait Entrer. Normalement il devrait terminer assez
+
+32
+00:03:54.039 --> 00:04:06.039
+rapidement là. Donc ici pareil, on va lui mettre Oui ici pour tout. Donc vous voyez ici on va devoir
+
+33
+00:04:06.039 --> 00:04:12.199
+lui mettre en fait les clés API et le lien de notre URL SupaBase ici, de notre projet,
+
+34
+00:04:12.199 --> 00:04:22.040
+où il est en train d'écrire nos différents... comme ceci. Alors les clés API gardez bien ça de
+
+35
+00:04:22.040 --> 00:04:26.720
+votre côté. Ce ne sont pas des données qui sont à divulguer. C'est vraiment propre à votre projet
+
+36
+00:04:26.720 --> 00:04:31.799
+et à votre compte. Donc là ne les partagez pas. C'est pour ça que je ne vais pas vous montrer moi
+
+37
+00:04:31.799 --> 00:04:35.480
+la partie où je vais les mettre. Je vais vous expliquer jusqu'où les mettre et comment faire,
+
+38
+00:04:35.480 --> 00:04:42.839
+mais je ne vais pas le faire en direct en partageant mon écran pour justement ne pas
+
+39
+00:04:42.839 --> 00:04:50.399
+divulguer pendant l'information les différentes clés API. Donc là il est en train de terminer.
+
+40
+00:04:50.399 --> 00:04:58.119
+Donc là pareil. Donc là on va pouvoir mettre Oui pour tout. Donc en attendant nous on va pouvoir
+
+41
+00:04:58.239 --> 00:05:09.239
+retourner sur SupaBase. Je pense qu'il a terminé. Je vais juste actualiser ici pour être sûr. Donc
+
+42
+00:05:09.239 --> 00:05:15.920
+là c'est bon. Donc là on est en statut LC. Donc ça c'est bon. Ça veut dire qu'on est bien connecté.
+
+43
+00:05:15.920 --> 00:05:22.160
+Donc maintenant on va se rendre ici dans les paramètres. Alors Project Settings et vous allez
+
+44
+00:05:22.160 --> 00:05:31.320
+ici cliquer sur API Key. Donc je vous laisse cliquer de votre côté sur API Key et vous allez
+
+45
+00:05:31.320 --> 00:05:35.640
+avoir deux clés normalement à copier. Alors là je sais pas si on a besoin des deux, mais dans le
+
+46
+00:05:35.640 --> 00:05:41.880
+doute je vous laisse copier les deux clés. Vous allez avoir la Publishable Key en 1 et ensuite
+
+47
+00:05:41.880 --> 00:05:48.440
+la Secret Key en 2. Vous allez prendre ces deux codes et ensuite on va les renseigner directement
+
+48
+00:05:48.440 --> 00:05:53.799
+dans les dossiers de notre application. Alors il y a aussi l'URL qui va être important. Donc l'URL
+
+49
+00:05:53.799 --> 00:05:59.600
+elle est ici. Donc celle-ci vous pouvez la copier. Donc Project URL est pareil. Donc vous la stockez
+
+50
+00:05:59.600 --> 00:06:04.320
+à un autre endroit avant d'avoir besoin aussi. Donc celle-là c'est directement sur la page d'accueil
+
+51
+00:06:04.320 --> 00:06:16.679
+de SupaBase. Et on va pouvoir retourner dans Visual Studio. Donc normalement il a terminé. Je vais
+
+52
+00:06:16.679 --> 00:06:23.160
+revenir ici directement. Alors là on va revenir un petit peu en arrière. Donc ici Build Props,
+
+53
+00:06:23.160 --> 00:06:27.920
+aucune erreur. Ce qui était créé ici, paquet installé, fichier créé. Donc on retrouve notre
+
+54
+00:06:27.920 --> 00:06:34.480
+fichier .env.local, c'est celui qui va devoir être rempli. Vous voyez, variable à remplir. Donc ça
+
+55
+00:06:34.480 --> 00:06:39.119
+va être notre URL. Alors là on va voir ce qu'il va nous demander. Il nous demande ici donc l'URL
+
+56
+00:06:39.119 --> 00:06:48.040
+et la clé privée. Je pense que c'est la première ici. Ça va être la deuxième, la clé privée ici.
+
+57
+00:06:48.040 --> 00:06:53.559
+Normalement c'est ça. Ok, prochaine étape. Donc on va renseigner ça. Donc ça c'est une étape manuelle.
+
+58
+00:06:53.559 --> 00:06:59.600
+Il ne peut pas la faire. On ne va pas lui donner, surtout pas, les clés dans le chat. Nous on va le
+
+59
+00:06:59.600 --> 00:07:05.000
+faire manuellement. Et ensuite donc qu'est-ce qu'il a mis ? Client navigateur, client serveur avec
+
+60
+00:07:05.000 --> 00:07:10.359
+cookie, rafraîchir la session, échanger le code, page de connexion ici. Donc vous voyez on va
+
+61
+00:07:10.359 --> 00:07:17.760
+retrouver les liens de la page de connexion, page d'accueil ici, connecter, déconnecter. Ok donc il
+
+62
+00:07:17.760 --> 00:07:25.040
+a créé tout ça, c'est parfait. On va pouvoir maintenant se retrouver dans les dossiers de
+
+63
+00:07:25.040 --> 00:07:29.079
+votre application. Donc ça je vous laisse vous rendre dans les dossiers de votre application.
+
+64
+00:07:29.160 --> 00:07:34.600
+Donc vous allez retrouver ici tout en haut le dossier de votre application. Donc moi de mon
+
+65
+00:07:34.600 --> 00:07:43.320
+côté je vais ici dans mon lecteur C, utilisateur, et le nom de mon projet. Ok. Et à la racine du
+
+66
+00:07:43.320 --> 00:07:47.559
+nom de votre projet, donc moi qui s'appelle mon dashboard perso, c'est ici que vous allez
+
+67
+00:07:47.559 --> 00:07:55.959
+retrouver en fait le fichier .env.local. Donc il vous le met ici. Alors voilà celui-ci. Variable
+
+68
+00:07:56.440 --> 00:08:02.279
+à remplir. Là vous allez pouvoir ouvrir ce fichier et renseigner les clés. Là comme je vous le disais,
+
+69
+00:08:02.279 --> 00:08:06.839
+je vais pas vous le montrer à l'écran, je vous le dis à l'oral, vous cliquez sur le fichier,
+
+70
+00:08:06.839 --> 00:08:11.200
+il va ouvrir normalement dans Visual Studio Code, sinon vous lui demandez d'ouvrir dans Visual Studio
+
+71
+00:08:11.200 --> 00:08:19.160
+Code. Avec un clic droit, ouvrir avec Visual Studio Code. Et ensuite vous allez renseigner
+
+72
+00:08:19.160 --> 00:08:24.720
+les différentes clés. Donc il y a l'URL à mettre en premier, et ensuite la clé privée de votre
+
+73
+00:08:25.000 --> 00:08:31.000
+SopaBase. Donc là j'ai double cliqué dessus, et en fait ça va ouvrir le fichier ici, directement
+
+74
+00:08:31.000 --> 00:08:37.239
+en fait ici. Donc en fait je vous ai dit d'ouvrir votre dossier, mais en fait les fichiers sont
+
+75
+00:08:37.239 --> 00:08:42.119
+directement accessibles ici, parce que vous voyez il a créé aussi directement le fichier ici. Vous
+
+76
+00:08:42.119 --> 00:08:48.359
+avez juste à cliquer dessus, c'est plus rapide, parce qu'il l'a ajouté directement aussi ici.
+
+77
+00:08:48.359 --> 00:08:53.320
+Donc vous allez avoir ici, YourSopaBaseProjectURL et YourSopaBaseUnknownKey. Donc vous allez
+
+78
+00:08:53.599 --> 00:09:01.119
+supprimer ça, et renseigner ici vos différents paramètres. Donc de mon côté c'est fait, je vous
+
+79
+00:09:01.119 --> 00:09:08.119
+laisse cliquer sur File, et ici Save. Voilà pour bien enregistrer vos paramètres. Normalement là
+
+80
+00:09:08.119 --> 00:09:15.559
+c'est bon, et vous avez vos clés paramétrées. Donc ce qu'on va pouvoir faire ici, on va ouvrir
+
+81
+00:09:15.559 --> 00:09:22.400
+un deuxième terminal. On va voir un petit peu maintenant ce que ça donne sur ce qui a été créé.
+
+82
+00:09:22.440 --> 00:09:33.159
+Donc on va faire Plus ici, et ici on va taper NPM Run Dev. Ici donc on va pouvoir ouvrir notre
+
+83
+00:09:33.159 --> 00:09:38.000
+projet en local. Donc l'idée en fait c'est de cliquer sur le lien ici, Local Host. Alors là
+
+84
+00:09:38.000 --> 00:09:45.280
+vous n'allez peut-être pas voir la même chose que moi. Et voilà, donc magique, notre page,
+
+85
+00:09:45.280 --> 00:09:50.080
+donc notre application procède. Donc ça ça va être la page d'accueil. Donc pour l'instant elle
+
+86
+00:09:50.080 --> 00:09:56.159
+est vide, elle affiche juste Next.js parce qu'on n'a pas de CSS ni HTML, mais on va retrouver donc
+
+87
+00:09:56.159 --> 00:10:00.359
+les différentes informations. Et on peut cliquer sur Se Connecter, et vous allez retrouver ici
+
+88
+00:10:00.359 --> 00:10:07.159
+donc un endroit où vous allez pouvoir en fait vous connecter ou vous inscrire ensuite pour votre
+
+89
+00:10:07.159 --> 00:10:16.080
+application. Ça a été tout le but justement de l'authentification via Soupabase. Alors là par
+
+90
+00:10:16.080 --> 00:10:20.000
+exemple on peut faire déjà une petite modification qui peut être intéressante. Donc moi
+
+91
+00:10:20.000 --> 00:10:24.039
+ce que je souhaiterais ici c'est que ma page de connexion ne s'ouvre pas sur une nouvelle page,
+
+92
+00:10:24.039 --> 00:10:31.119
+mais en fait en style de pop-up ici. Donc ce qu'on va faire, on va retourner directement dans Visual
+
+93
+00:10:31.119 --> 00:10:38.599
+Studio, hop, ici. Donc l'idée c'est que moi je pourrais coder moi-même, et bien entendu on a
+
+94
+00:10:38.599 --> 00:10:43.359
+Cloud Code aujourd'hui. Donc je vais vous montrer comment utiliser Cloud de manière plutôt avancée
+
+95
+00:10:43.359 --> 00:10:48.359
+justement pour pouvoir faire ça. Donc ici dans Visual Studio Code vous retrouvez tous les
+

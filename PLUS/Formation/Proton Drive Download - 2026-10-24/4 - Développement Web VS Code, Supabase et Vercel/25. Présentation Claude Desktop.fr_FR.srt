@@ -1,0 +1,146 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.699
+Alors on va s'intéresser maintenant à CloudCode. Tout d'abord je vais utiliser un logiciel qui va
+
+2
+00:00:08.699 --> 00:00:12.899
+devoir être installé de votre côté aussi, qui est nécessaire au bon fonctionnement de CloudCode,
+
+3
+00:00:12.899 --> 00:00:19.559
+donc à savoir ici Visual Studio Code. Pour faire simple, pour les personnes qui sont
+
+4
+00:00:19.559 --> 00:00:25.719
+totalement novices dans ce domaine, en fait c'est un éditeur de texte conçu pour écrire du code.
+
+5
+00:00:26.440 --> 00:00:32.599
+C'est en quelque sorte notre bureau de travail virtuel. Ici dans Visual Studio Code, c'est un
+
+6
+00:00:32.599 --> 00:00:39.159
+outil développé par Microsoft, nous allons l'utiliser plus particulièrement pour sa
+
+7
+00:00:39.159 --> 00:00:45.720
+fonctionnalité que l'on appelle le terminal. Ça va être une petite fenêtre qu'on va pouvoir
+
+8
+00:00:45.720 --> 00:00:51.119
+ouvrir où on va taper des commandes textuelles pour discuter directement avec notre ordinateur
+
+9
+00:00:51.159 --> 00:00:56.799
+sans passer par des clics ou des menus habituels. Je vous laisse ici télécharger dans un premier
+
+10
+00:00:56.799 --> 00:01:02.319
+temps Visual Studio Code. Vous pouvez taper sur Google tout simplement VS Code ou Visual
+
+11
+00:01:02.319 --> 00:01:08.400
+Studio Code, ça va fonctionner comme ça. On va avoir ensuite besoin en plus de Cloud,
+
+12
+00:01:08.400 --> 00:01:15.639
+en plus de Visual Studio Code, ici Node.js pour notre application. Alors ici une fois que vous
+
+13
+00:01:15.639 --> 00:01:22.000
+avez installé votre éditeur Visual Studio, on a besoin de deux technologies en plus. Donc on va
+
+14
+00:01:22.000 --> 00:01:28.000
+utiliser Node.js qui est ici un environnement d'exécution. Tout simplement je vous laisse
+
+15
+00:01:28.000 --> 00:01:32.839
+imaginer un moteur qui permet à votre ordinateur de comprendre et de faire tourner du code
+
+16
+00:01:32.839 --> 00:01:38.879
+javascript tout seul sans avoir besoin d'ouvrir un navigateur web comme Chrome ou Safari. Et
+
+17
+00:01:39.040 --> 00:01:48.040
+du coup c'est ici toute l'utilité de Node.js. On va utiliser ensuite une bibliothèque qui est
+
+18
+00:01:48.040 --> 00:01:55.120
+disponible avec Node.js, ça s'appelle npm pour Node Package Manager ou gestionnaire de paquets
+
+19
+00:01:55.120 --> 00:01:59.919
+Node en français. En fait ça va être une bibliothèque en ligne, une sorte d'application
+
+20
+00:01:59.919 --> 00:02:05.400
+d'app store sur votre téléphone pour les développeurs. Ça va nous permettre ici de
+
+21
+00:02:05.400 --> 00:02:11.960
+télécharger et d'installer facilement des outils créés par d'autres et c'est justement grâce à
+
+22
+00:02:11.960 --> 00:02:22.559
+lui que nous allons pouvoir utiliser ça dans Cloud Code. Pour les deux éléments ici, il vous
+
+23
+00:02:22.559 --> 00:02:30.960
+suffit de vous rendre ici sur nodejs.org et de télécharger la dernière version. L'installation
+
+24
+00:02:30.960 --> 00:02:36.000
+de Node.js va inclure automatiquement justement ce gestionnaire de paquets de noeuds.
+
+25
+00:02:39.720 --> 00:02:46.720
+Et une fois que vous avez installé ces deux outils, on va pouvoir installer aussi Cloud,
+
+26
+00:02:46.720 --> 00:02:51.399
+donc version Cloud sur desktop, donc sur ordinateur pour avoir accès justement à
+
+27
+00:02:51.399 --> 00:02:59.199
+Cloud Code. Pour ce faire, vous allez vous rendre ici dans votre barre de recherche et
+
+28
+00:02:59.199 --> 00:03:07.160
+on va taper ici Cloud Code Desktop. Alors on va prendre télécharger Cloud, normalement on va
+
+29
+00:03:07.160 --> 00:03:13.399
+tomber sur le bon lien, voilà, et ici vous allez pouvoir télécharger pour Windows Cloud justement
+
+30
+00:03:13.399 --> 00:03:19.240
+et on va avoir accès à Cloud Cowork et Cloud Code ici qui sont des modes avancés pour Cloud.
+
+31
+00:03:19.240 --> 00:03:26.639
+Donc je vous laisse ici télécharger donc ici Cloud Desktop, Visual Studio Code et Node.js et
+
+32
+00:03:26.639 --> 00:03:32.639
+on va pouvoir ensuite travailler et se retrouver directement dans l'application ordinateur de Cloud.
+
+33
+00:03:32.639 --> 00:03:37.199
+Donc ce qu'il faut comprendre c'est que tout au long de cette formation sur Cloud Code,
+
+34
+00:03:37.199 --> 00:03:44.000
+on va ouvrir le terminal directement à l'intérieur de Visual Studio Code et pour cela donc il va
+
+35
+00:03:44.000 --> 00:03:48.240
+nous suffire de cliquer en fait sur l'onglet terminal en haut de notre écran, nouveau
+
+36
+00:03:48.240 --> 00:03:54.119
+terminal, et c'est ici qu'on va utiliser ensuite pour créer notre application.
+

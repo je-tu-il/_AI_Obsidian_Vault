@@ -1,0 +1,376 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 014 Téléchargement et installation de Metasploitable.mp4
+# Généré le : 2026-10-26 16:41:42 via Faster-Whisper (base)
+# Durée audio : 15:15 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:03] Dans cette vidéo nous allons installer MetaSploit.
+[00:03 -> 00:11] Non un peu compliqué mais qui vient en fait de l'outil MetaSploit qui est installé par des faux dans Calilinux
+[00:11 -> 00:15] et qui est un environnement de test d'intrusions à part entière
+[00:15 -> 00:22] que l'on va utiliser dans ce cours et donc pour un anecdote, c'est bien cette machine Linux a été créée exprès
+[00:22 -> 00:29] pour être vulnérable et pour être MetaSploitable dans le sens où on va pouvoir en fait l'attaquer
+[00:29 -> 00:36] et tirer partie de ces différentes vulnérabilités pour nous entraîner pour apprendre comment fonctionne les tests d'intrusions
+[00:36 -> 00:41] sans avoir à essayer de trouver des machines ici et là public qui serait vulnérable
+[00:41 -> 00:43] ce qui d'ailleurs ne serait pas légal.
+[00:43 -> 00:49] Donc ce que je propose c'est de l'installer en vous rendant sur le lien que je vous donne de source forge.net
+[00:49 -> 00:54] et pour l'anécdote, c'est une version MetaSploitable 2
+[00:54 -> 00:57] il y a aussi la 3 peut-être même qu'il y en a d'autres depuis
+[00:57 -> 01:01] on se basse ici sur la 2 parce que tout simplement elle nous suffira
+[01:01 -> 01:05] elle est un petit peu historique et elle était déjà utilisée au part avant dans ce même cours
+[01:05 -> 01:08] elle est un petit peu ancienne, vous voyez qu'ici elle est de 2019
+[01:08 -> 01:14] ce n'est pas bien grave vraiment vous pourrez installer la version 3 aussi par la suite si vous le souhaitez pour aller encore plus loin
+[01:14 -> 01:19] mais la 2 vous verrez qu'il y a déjà tout ce qui nous faut tout simplement pour nous entraîner
+[01:19 -> 01:21] donc pour t'écharger
+[01:21 -> 01:23] vous avez ici le bouton d'un lot tout simplement
+[01:23 -> 01:27] qui va vous permettre de télécharger le fichet zip de MetaSploitable
+[01:27 -> 01:30] je vais donc ici attendre qu'il se termine
+[01:30 -> 01:34] ok une fois télécharger vous ouvrez le fichet zip
+[01:34 -> 01:41] et dans celui-ci vous y verrez un dossier MetaSploitable 2 tirer Linux avec différents fichets de cets
+[01:41 -> 01:44] vous allez prendre le fichet .vmdk
+[01:44 -> 01:47] celui qui est la plus grosse taille vous voyez ici
+[01:47 -> 01:50] et vous allez l'extraire dans le dossier que vous souhaitez
+[01:50 -> 01:54] rappelez vous comment parler avant de ces dossiers qui doivent être stables
+[01:54 -> 01:58] et donc il faut que vous ayez non seulement de l'espace sur votre disc vous voyez ici
+[01:58 -> 02:02] qu'il prend pas un de deux gigas et surtout pas de ne supprimer pas ce fichet
+[02:02 -> 02:07] parce qu'il va nous servir pendant tout ce cours pour utiliser MetaSploitable
+[02:07 -> 02:11] donc pour moi je l'ai ici toujours dans mon dossier VirtualBoxVM
+[02:11 -> 02:14] vous voyez que je l'ai mis ici donc encore une fois
+[02:14 -> 02:16] mettez-le dans un dossier stable
+[02:16 -> 02:18] vous voyez que moi j'ai déjà beaucoup de machines virtuelles
+[02:18 -> 02:22] donc on va passer ensuite à l'installation pour se faire
+[02:22 -> 02:26] on va se rendre dans VirtualBox on va faire nouvelle
+[02:26 -> 02:30] peut-être fois si on a plus faire fichet importé parce que le fichet VMDK s'importe différemment
+[02:30 -> 02:34] que ce que vous avez vu avec Ali et ici on va l'appeler MetaSploitable
+[02:34 -> 02:39] alors je vous l'appelais comme ceci moi je vais l'appeler 2.0 exceptionnellement
+[02:39 -> 02:43] parce que j'ai déjà fait plusieurs fois des installations de MetaSploitable
+[02:43 -> 02:47] donc mettez MetaSploitable tout simplement type ou mettez Linux
+[02:47 -> 02:51] et la version vous mettez une des biens par exemple ici
+[02:51 -> 02:55] 11, 32 bits ça c'est pas important
+[02:55 -> 02:59] tout ceci on va laisser par des faux et on fait finiche
+[02:59 -> 03:03] là vous deurez voir une nouvelle machine virtuelle qui s'est mise
+[03:03 -> 03:08] dans VirtualBox et donc en cliquant dessus et puis on se rendant dans configuration
+[03:08 -> 03:10] on va pouvoir la configurer
+[03:10 -> 03:14] donc là comme avant on avait le fameux presse papier bilir, l'actionnel etc
+[03:14 -> 03:18] je ne crois pas que ça fonctionne sous MetaSploitable
+[03:18 -> 03:22] on peut essayer, on va mettre une biédirectionnelle, des descriptions on n'a rien
+[03:22 -> 03:26] système là il faut au moins mettre 2 gigas de mémoire RAM
+[03:26 -> 03:30] si vous mettez moins il est possible que vous ayez un écran noir
+[03:30 -> 03:34] lorsque MetaSploitable charge c'est une erreur assez classique
+[03:34 -> 03:38] qui apparaît parce qu'il manque des fonctionnalités peu importe lesquelles
+[03:38 -> 03:41] mais en tout cas ça peut et c'est souvent la mémoire RAM
+[03:41 -> 03:45] mais ici au moins 2 ici, si vous avez les erreurs
+[03:45 -> 03:49] vous pouvez essayer de désactiver et d'activer ces différentes cases
+[03:49 -> 03:51] moi je laisse tout par des faux, quand d'habitude laissez tout par des faux
+[03:51 -> 03:54] regardez si ça fonctionne, si ce n'est pas le cas il faut pas finir ici
+[03:54 -> 03:57] dans le processeur c'est pareil, essayer de mettre au moins 2
+[03:57 -> 04:01] j'ai cru comprendre que chez certaines personnes ça fonctionne que quand il y a 2 plus
+[04:01 -> 04:04] chez l'autre ça fonctionne quand il y en a 1
+[04:04 -> 04:08] vous voyez que chez moi il me dit toute façon que le paramètre est invalide ici
+[04:08 -> 04:11] si je mets 2 donc moi je vais rester à 1 par des faux
+[04:11 -> 04:13] ici je vais aussi laisser cette case de cocher
+[04:13 -> 04:16] l'accélération on laisse tout, affichage on n'a pas besoin de détoucher
+[04:16 -> 04:18] c'est bon pour ça ici
+[04:18 -> 04:22] cet aucage là on va donner notre fichier VMDK
+[04:22 -> 04:25] précédemment téléchargé qui est justement un discuteur virtuel
+[04:25 -> 04:30] que l'on va pouvoir entrer dans notre virtual box
+[04:30 -> 04:33] donc pour ça on clique sur un petit icon ici la deuxième
+[04:33 -> 04:37] qui dit ajoute un discuteur donc pas la première on clique bien ici sur le second
+[04:37 -> 04:41] et là on peut faire le icon ajouter
+[04:41 -> 04:44] ajouter parce que nous on a déjà en fait le fichier qui nous faut
+[04:44 -> 04:47] donc moi je retourne ici dans mon dossier virtual box VMS
+[04:47 -> 04:50] là où j'ai mis mon fichier VMDK
+[04:50 -> 04:53] vous le voyez il est ici je sélectionne je dis ouvrir
+[04:53 -> 04:55] et là il devrait donc s'afficher dans la liste
+[04:55 -> 04:58] alors moi j'ai déjà beaucoup de choses mais le boss doit vraiment ensuite s'afficher
+[04:58 -> 05:01] là et vous dites chose choisir je le veux
+[05:01 -> 05:04] énormément mes aspects est bien le VMDK s'affiche ici
+[05:04 -> 05:08] vous voyez que par des fois qui nous dit qu'il a une taille virtuelle de 8 giga octet
+[05:08 -> 05:11] c'est pour dire moi je peux aller jusqu'à 8 giga
+[05:11 -> 05:13] ça se filent amplement et largement
+[05:13 -> 05:18] mais je peux en enfin je peux je suis en théorie
+[05:18 -> 05:21] j'ai un vigue 8 giga qui sont pris sur ces 8
+[05:21 -> 05:24] et donc vous pourrez ajouter des fichiers etc. jusqu'à 8 giga
+[05:24 -> 05:29] on gros on est large et ça suffit amplement en tant que tel
+[05:29 -> 05:31] on continue avec son s'en laisse
+[05:31 -> 05:33] Réseau, rappelez vous ici
+[05:33 -> 05:37] alors je crois que les nads par défaut ont bien accès par pont
+[05:37 -> 05:40] là même remarque un nouveau qu'avec Ali
+[05:40 -> 05:42] vous choisissez votre adaptateur si jamais vous vous êtes en wifi
+[05:42 -> 05:45] ou si vous avez une configuration un peu particulière
+[05:45 -> 05:48] pareil à ce type d'interface ici et mode promisquité
+[05:48 -> 05:51] on met à l'eau ou tout au guisez en français
+[05:51 -> 05:53] donc vous réglez tout ça comme ceci
+[05:53 -> 05:56] par celles il y a un touche pas USB en l'Est
+[05:56 -> 05:58] tout ça c'est bon on a pu sur OK
+[05:58 -> 06:00] là on retourne sur le menu de viatual box
+[06:00 -> 06:03] où on a de niveaux le résumé et nous on va cliquer sur la flèche
+[06:03 -> 06:07] verte pour démarrer notre machine virtuelle
+[06:07 -> 06:11] met à ce potable
+[06:11 -> 06:13] donc là vous voyez que chez moi il charge avec des OK etc.
+[06:13 -> 06:16] c'est que c'est bon si vous avez un écran noir
+[06:16 -> 06:18] c'est que vous n'avez pas mis assez de mémoire à me
+[06:18 -> 06:21] c'est que votre système ne prend pas en charge la virtualisation
+[06:21 -> 06:23] mais non, à moins si vous avez installé Cali
+[06:23 -> 06:25] ça devrait être le cas
+[06:25 -> 06:28] bref vous avez des potètes des petits paramètres à modifier
+[06:28 -> 06:31] et à paufiner pour faire en sorte que ça fonctionne
+[06:31 -> 06:33] si un message d'erreur s'affiche
+[06:33 -> 06:35] peut-être chercher eux tout simplement sur internet
+[06:35 -> 06:37] il y a peut-être une solution rapide
+[06:37 -> 06:39] qui pourrait vous être donné
+[06:39 -> 06:42] là on arrive sur le menu de login de métage potable
+[06:42 -> 06:45] alors vous voyez que si je mets en mode plein écran
+[06:45 -> 06:48] malheureusement on aura ici tout qui en fenêtre petit
+[06:48 -> 06:51] si on ne va pas pouvoir la grandir de base
+[06:51 -> 06:53] c'est pas bien grave on ne va pas l'utiliser
+[06:53 -> 06:56] en tant que machine en tant que tel avec une interface etc
+[06:57 -> 06:59] puisque c'est vraiment rappelé vous
+[06:59 -> 07:01] la machine vulnérable qu'on va attaquer
+[07:01 -> 07:03] et on va l'attaquer avec Cali
+[07:03 -> 07:05] cali d'ailleurs que j'ai chargé ici en même temps
+[07:05 -> 07:08] donc pour se connecter c'est un petit peu
+[07:08 -> 07:10] comme le menu de login qu'on avait avant de cali
+[07:10 -> 07:12] et du coup c'est la même remarque
+[07:12 -> 07:14] regardez si je tape donc l'identifiant
+[07:14 -> 07:17] vous voyez il est écrit alors je vais vous montrer ici
+[07:17 -> 07:18] parce que ma sougui disparait
+[07:18 -> 07:21] login connectez vous avec MSF admin
+[07:21 -> 07:23] MSF admin pour commencer
+[07:23 -> 07:25] donc c'est l'identifiant et le mode passe
+[07:25 -> 07:27] mais si bon que la vie je tape MSF
+[07:27 -> 07:29] vous voyez que j'ai en fait le clavier
+[07:29 -> 07:31] anglais par défaut
+[07:31 -> 07:34] pour se faire vous pouvez donc tout de suite
+[07:34 -> 07:36] alors vous, malheureusement pas tout de suite
+[07:36 -> 07:39] vous allez devoir taper virgule pour avoir le M
+[07:39 -> 07:41] le S le F c'est bon
+[07:41 -> 07:44] le A si vous tapez A ça va mettre un Q
+[07:44 -> 07:47] donc si vous tapez le Q inversement ça va mettre le A
+[07:47 -> 07:50] donc tapez bien le Q sur le clavier
+[07:50 -> 07:52] MSF A ensuite D
+[07:52 -> 07:54] le M de admin c'est de nouveau virgule
+[07:54 -> 07:57] puis E m
+[07:57 -> 07:59] dans Régétapte MSF admin comme ça
+[07:59 -> 08:01] je fais entrer et là vous allez devoir
+[08:01 -> 08:03] retaper la même chose comme je viens de le montrer
+[08:03 -> 08:05] avec donc les mêmes touches
+[08:05 -> 08:07] à taper si vous vous êtes pas trompé
+[08:07 -> 08:09] vous faites entrer vous devriez
+[08:09 -> 08:11] voir le menu comme je l'ai ici
+[08:11 -> 08:13] là c'est que c'est bon vous avez tapé correctement
+[08:13 -> 08:14] MSF admin
+[08:14 -> 08:16] on va tout de suite pouvoir modifier le clavier
+[08:16 -> 08:18] pour mettre en français en faisant
+[08:18 -> 08:20] Sud-O espace
+[08:20 -> 08:22] L'ode alors la sparille
+[08:22 -> 08:24] L'O le A il faut un pied
+[08:24 -> 08:26] si elle touche Q du clavier pour avoir le A
+[08:26 -> 08:28] puis D ça c'est bon et puis
+[08:28 -> 08:31] qui et je crois qu'il y avait un S également
+[08:31 -> 08:33] espace FR
+[08:33 -> 08:34] vous pouvez t'entrer
+[08:34 -> 08:36] il vous redement de mon passe donc
+[08:36 -> 08:40] c'est de nouveau virgule SFQD
+[08:40 -> 08:42] virgule IN
+[08:42 -> 08:44] et là il vous dira ok ça marche
+[08:44 -> 08:46] j'ai l'échargé le clavier français
+[08:46 -> 08:48] et là normalement
+[08:48 -> 08:49] ouf on a Aserti
+[08:49 -> 08:51] vous pourrez taper à présent MSF admin
+[08:51 -> 08:54] correctement sans avoir à utiliser
+[08:54 -> 08:56] à imaginer le clavier anglais
+[08:56 -> 08:58] pour que ces changements soient pris en compte
+[08:58 -> 09:00] on va à nouveau faire Sud-O
+[09:00 -> 09:01] on va faire Slash
+[09:01 -> 09:03] ETC Slash
+[09:03 -> 09:05] et là on va aller dans un fidget
+[09:05 -> 09:07] qui s'appelle RC.local
+[09:07 -> 09:09] si vous voulez être sûr
+[09:09 -> 09:11] vous accélerez les choses
+[09:11 -> 09:12] parce que vous êtes ici par exemple
+[09:12 -> 09:14] vous faites la touche tabulation
+[09:14 -> 09:16] et vous verrez qu'il le complète automatiquement
+[09:16 -> 09:18] comme ça il n'y a pas de risques que ça soit faux
+[09:18 -> 09:19] vous faites ceci
+[09:19 -> 09:20] bien sûr je vais oublier la moitié
+[09:20 -> 09:22] il faut faire d'abord Sud-O
+[09:22 -> 09:24] nano puisqu'il faut éditer
+[09:24 -> 09:26] là moi je dis que je veux exécuter le fichier
+[09:26 -> 09:28] donc il sait dire qu'il va faire celui-ci
+[09:28 -> 09:30] ça ne marche pas comme ça
+[09:30 -> 09:32] donc Sud-O espace nano
+[09:32 -> 09:34] et puis ensuite le fichier le TEC local
+[09:34 -> 09:36] et là vous voyez qu'on entre
+[09:36 -> 09:38] en fait dans un éditeur de texte
+[09:38 -> 09:40] alors là vous allez peut-être vous dire
+[09:40 -> 09:42] que c'est que c'est que tous bas-à avec ce métier
+[09:42 -> 09:43] de l'Etat-Ibol
+[09:43 -> 09:45] il y a tout qui en ligne noire et blanche ici
+[09:45 -> 09:47] ben en fait oui on est vraiment pas
+[09:47 -> 09:48] en interface graphique
+[09:48 -> 09:51] donc nano si on fait une compte une sorte de bloc note
+[09:51 -> 09:53] en ligne de commande qu'on utilise
+[09:53 -> 09:55] puisque on ne peut pas faire ici de double-clique
+[09:55 -> 09:57] et d'inviguer dans les dossiers
+[09:57 -> 09:59] donc là pareil je descend la flèche de masse sougui
+[09:59 -> 10:01] et vous voyez que je l'ai déjà fait ici
+[10:01 -> 10:02] mais vous allez le faire maintenant
+[10:02 -> 10:04] vous allez taper quand je l'ai fait
+[10:04 -> 10:07] l'ode quise espace FR
+[10:07 -> 10:09] exactement la même commande qu'on a tapé avant
+[10:09 -> 10:11] vous faites juste au-dessus du exit 0
+[10:11 -> 10:14] et vous faites ensuite contrôle
+[10:14 -> 10:15] vous appuyez à touche contrôle
+[10:15 -> 10:17] puis vous vous étiez à touche haut
+[10:17 -> 10:19] et vous dire à c'est bien fiché que vous voulez écrire
+[10:19 -> 10:21] vous dites oui c'est ça
+[10:21 -> 10:22] vous faites entrer
+[10:22 -> 10:25] puis vous faites contrôle X pour sortir de l'éditer
+[10:25 -> 10:26] vous voyez que là je fais des niveaux
+[10:26 -> 10:28] retournés si on est venue normal
+[10:28 -> 10:30] de ce fait lorsque vous redémarrer
+[10:30 -> 10:32] métasploit et bien vous aurez
+[10:32 -> 10:34] pour de bonnes votre clavier averti
+[10:34 -> 10:38] et en somme ça va nous faire éviter
+[10:38 -> 10:40] de chercher comment taper MSF Amine
+[10:40 -> 10:42] bien à partir de là
+[10:42 -> 10:45] on va également voir que tout fonctionne au niveau réseau
+[10:45 -> 10:47] comment la vue avec Cali
+[10:47 -> 10:49] donc on va nous pouvoir faire Sudot
+[10:49 -> 10:52] IF CONFIG
+[10:52 -> 10:53] entrer
+[10:53 -> 10:55] et là vous voyez
+[10:55 -> 10:57] encore une fois un par rapport à Cali
+[10:57 -> 10:58] c'était la même chose
+[10:58 -> 11:00] vous avez une interface réseau ETH0
+[11:00 -> 11:02] et sur la ligne du temps de sous
+[11:02 -> 11:04] vous dis voyez INET ADDR2.1
+[11:04 -> 11:09] chez moi 112.168.1.42
+[11:09 -> 11:11] si je vais sur Cali
+[11:11 -> 11:13] donc lancer le en même temps si ce n'est pas fait
+[11:13 -> 11:15] n'hésitez pas à mettre la vidéo en pause
+[11:15 -> 11:16] si je vais un petit peu vite
+[11:16 -> 11:18] sous Cali je vais ouvrir
+[11:18 -> 11:20] un nouveau ce fameux terminal
+[11:20 -> 11:25] hop je vais ouvrir 2 fois sans faire exprès
+[11:25 -> 11:27] je vais agrandir un petit peu celui-ci
+[11:27 -> 11:30] et pareil si ici je fais Sudot IF CONFIG
+[11:30 -> 11:33] Cali faut pas te tromper de moi pas
+[11:33 -> 11:36] si sur Cali c'est Cali et non pas MSF Amine
+[11:36 -> 11:38] et bien là j'avais mon adresse IP
+[11:38 -> 11:41] qui était 1.32 à la fin
+[11:41 -> 11:43] donc ce que moi j'ai pour dire
+[11:43 -> 11:45] c'est tiens donc est-ce que mes exploits table
+[11:45 -> 11:47] si je fais un ping
+[11:47 -> 11:48] tu peux connaître
+[11:48 -> 11:52] 112.168.1.32
+[11:52 -> 11:54] en ce moment ça ça va dire
+[11:54 -> 11:56] est-ce que tu arrives à joindre via le réseau
+[11:56 -> 11:59] donc à voir à te connecter
+[11:59 -> 12:01] en tout cas pas directement
+[12:01 -> 12:03] mais en tout cas à voir que Cali existe
+[12:03 -> 12:05] si je fais entrer vous voyez que
+[12:05 -> 12:07] il répond parce que tout simplement
+[12:07 -> 12:08] il y a des résultats qui s'affichent
+[12:08 -> 12:10] je peux faire contre le C pour arrêter
+[12:10 -> 12:11] pour le résumer
+[12:11 -> 12:12] cette paquet transmis
+[12:12 -> 12:14] cette reçue 0% de perte
+[12:14 -> 12:16] c'est exactement la même chose
+[12:16 -> 12:18] qu'on avait fait avant avec Cali
+[12:18 -> 12:20] ou on avait fait un ping sur le saver de Google
+[12:20 -> 12:22] d'ailleurs on peut le faire en passant
+[12:22 -> 12:23] 8.8.8.8
+[12:23 -> 12:25] pour voir si on arrive à se connecter à Internet
+[12:25 -> 12:27] et c'est le cas puisque
+[12:27 -> 12:29] pour nous on a fait le mode de connexion
+[12:29 -> 12:30] par pont ici
+[12:30 -> 12:32] dans VirtualBox
+[12:32 -> 12:34] on les réseaux on a bien mis accès par pont
+[12:34 -> 12:36] et dans la documentation de VirtualBox
+[12:36 -> 12:38] il nous montrait que on peut se connecter
+[12:38 -> 12:39] à d'autres machines virtuelles
+[12:39 -> 12:41] on peut se connecter à notre machine haut
+[12:41 -> 12:42] dans le machine Windows
+[12:42 -> 12:43] qui lance tout ceci
+[12:43 -> 12:44] je peux aussi
+[12:44 -> 12:46] mis connecté entre guillemets
+[12:46 -> 12:48] je peux la voir sur le réseau
+[12:48 -> 12:50] et inversement
+[12:50 -> 12:52] et en ce cas, j'ai l'accès complet
+[12:52 -> 12:54] petite autre parenthèse
+[12:54 -> 12:56] vous devriez éviter de toute manière
+[12:56 -> 12:58] de lancer Metasploitable
+[12:58 -> 13:00] de façon accessible par du public
+[13:00 -> 13:02] autre que vous
+[13:02 -> 13:04] ici, en l'occurrence
+[13:04 -> 13:06] c'est pas top d'avoir une disante
+[13:06 -> 13:07] machine Metasploitable
+[13:07 -> 13:09] qui est accessible
+[13:09 -> 13:11] surtout le réseau local
+[13:11 -> 13:13] c'est le cas
+[13:13 -> 13:15] dans 90% des cas
+[13:15 -> 13:17] vous êtes à la maison à domicile
+[13:17 -> 13:19] et toute façon, vous lancer la machine virtuelle
+[13:19 -> 13:20] et vous l'éténier
+[13:20 -> 13:22] vous la laissez pas tout en ligne
+[13:22 -> 13:24] donc il n'y aura aucun problème
+[13:24 -> 13:26] il ne faut juste pas la voir sur un serveur public
+[13:26 -> 13:28] par exemple, je ne sais pas
+[13:28 -> 13:30] sur votre propre serveur
+[13:30 -> 13:32] si vous en avez un par exemple
+[13:32 -> 13:34] bien, pour un sens, ça fonctionne
+[13:34 -> 13:35] Metasploitable
+[13:35 -> 13:37] voilà, on voit Cali
+[13:37 -> 13:39] je vais l'aller dans Cali
+[13:39 -> 13:46] et puis je vais faire par Aie
+[13:46 -> 13:48] Ping 188
+[13:48 -> 13:50] Ping 188
+[13:50 -> 13:52] 1.12.168.1.
+[13:52 -> 13:54] Et c'était 42 chez moi
+[13:54 -> 13:56] Metasploitable
+[13:56 -> 13:58] et vous voyez qu'on a la même chose
+[13:58 -> 13:59] je peux le refaire contre le C
+[13:59 -> 14:01] il me dit 0% de perte
+[14:01 -> 14:03] donc c'est bon, Cali voit également
+[14:03 -> 14:05] Metasploitable
+[14:05 -> 14:07] à partir de là, très bonne chose
+[14:07 -> 14:08] très bon signer
+[14:08 -> 14:10] et on va pouvoir exploiter
+[14:10 -> 14:12] Metasploitable à partir de Cali
+[14:12 -> 14:14] car comme elle se voit
+[14:14 -> 14:15] c'est de machine là
+[14:15 -> 14:17] et bien avec Cali maintenant, on va pouvoir dire
+[14:17 -> 14:19] tiens, je veux attaquer, je veux scanner
+[14:19 -> 14:20] Metasploitable
+[14:20 -> 14:22] et c'est comme ça qu'on va pouvoir faire
+[14:22 -> 14:24] notre environnement de test, notre lab de test
+[14:24 -> 14:26] dans le cadre de ce cours
+[14:26 -> 14:28] alors juste une petite note rapide
+[14:28 -> 14:30] pour les personnes qui utilisent une façon alternative
+[14:30 -> 14:32] d'installer leur lab de test
+[14:32 -> 14:34] notamment si vous avez un salé Cali
+[14:34 -> 14:36] sur d'occur ou des choses comme ceci
+[14:36 -> 14:38] et bien vous avez Metasploitable
+[14:38 -> 14:40] qui est aussi accessible
+[14:40 -> 14:42] en tant que conteneur d'occur
+[14:42 -> 14:44] par exemple, je vous donne le lien
+[14:44 -> 14:46] vous allez tout simplement attaper sur le
+[14:46 -> 14:48] d'occur hub
+[14:48 -> 14:50] Metasploitable 2 et puis vous avez plusieurs
+[14:50 -> 14:52] personnes qui ont mis Metasploitable 2
+[14:52 -> 14:54] sous forme de conteneur
+[14:54 -> 14:57] dont celui-ci qui est par amant le plus populaire
+[14:57 -> 14:59] et donc vous avez la commande d'occur ici
+[14:59 -> 15:00] que vous pouvez copier
+[15:00 -> 15:02] et vous pouvez donc lancer d'occur
+[15:02 -> 15:04] en parallèle de Cali
+[15:04 -> 15:06] vous devrez donc le conteneur Cali
+[15:06 -> 15:08] qui pourra communiquer que le conteneur
+[15:08 -> 15:10] Metasploitable et des différentes choses
+[15:10 -> 15:12] éventuellement adaptées, mais en tout cas
+[15:12 -> 15:14] ça fonctionnera également avec ce type d'environnement
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo nous allons installer MetaSploit. Non un peu compliqué mais qui vient en fait de l'outil MetaSploit qui est installé par des faux dans Calilinux et qui est un environnement de test d'intrusions à part entière que l'on va utiliser dans ce cours et donc pour un anecdote, c'est bien cette machine Linux a été créée exprès pour être vulnérable et pour être MetaSploitable dans le sens où on va pouvoir en fait l'attaquer et tirer partie de ces différentes vulnérabilités pour nous entraîner pour apprendre comment fonctionne les tests d'intrusions sans avoir à essayer de trouver des machines ici et là public qui serait vulnérable ce qui d'ailleurs ne serait pas légal. Donc ce que je propose c'est de l'installer en vous rendant sur le lien que je vous donne de source forge.net et pour l'anécdote, c'est une version MetaSploitable 2 il y a aussi la 3 peut-être même qu'il y en a d'autres depuis on se basse ici sur la 2 parce que tout simplement elle nous suffira elle est un petit peu historique et elle était déjà utilisée au part avant dans ce même cours elle est un petit peu ancienne, vous voyez qu'ici elle est de 2019 ce n'est pas bien grave vraiment vous pourrez installer la version 3 aussi par la suite si vous le souhaitez pour aller encore plus loin mais la 2 vous verrez qu'il y a déjà tout ce qui nous faut tout simplement pour nous entraîner donc pour t'écharger vous avez ici le bouton d'un lot tout simplement qui va vous permettre de télécharger le fichet zip de MetaSploitable je vais donc ici attendre qu'il se termine ok une fois télécharger vous ouvrez le fichet zip et dans celui-ci vous y verrez un dossier MetaSploitable 2 tirer Linux avec différents fichets de cets vous allez prendre le fichet .vmdk celui qui est la plus grosse taille vous voyez ici et vous allez l'extraire dans le dossier que vous souhaitez rappelez vous comment parler avant de ces dossiers qui doivent être stables et donc il faut que vous ayez non seulement de l'espace sur votre disc vous voyez ici qu'il prend pas un de deux gigas et surtout pas de ne supprimer pas ce fichet parce qu'il va nous servir pendant tout ce cours pour utiliser MetaSploitable donc pour moi je l'ai ici toujours dans mon dossier VirtualBoxVM vous voyez que je l'ai mis ici donc encore une fois mettez-le dans un dossier stable vous voyez que moi j'ai déjà beaucoup de machines virtuelles donc on va passer ensuite à l'installation pour se faire on va se rendre dans VirtualBox on va faire nouvelle peut-être fois si on a plus faire fichet importé parce que le fichet VMDK s'importe différemment que ce que vous avez vu avec Ali et ici on va l'appeler MetaSploitable alors je vous l'appelais comme ceci moi je vais l'appeler 2.0 exceptionnellement parce que j'ai déjà fait plusieurs fois des installations de MetaSploitable donc mettez MetaSploitable tout simplement type ou mettez Linux et la version vous mettez une des biens par exemple ici 11, 32 bits ça c'est pas important tout ceci on va laisser par des faux et on fait finiche là vous deurez voir une nouvelle machine virtuelle qui s'est mise dans VirtualBox et donc en cliquant dessus et puis on se rendant dans configuration on va pouvoir la configurer donc là comme avant on avait le fameux presse papier bilir, l'actionnel etc je ne crois pas que ça fonctionne sous MetaSploitable on peut essayer, on va mettre une biédirectionnelle, des descriptions on n'a rien système là il faut au moins mettre 2 gigas de mémoire RAM si vous mettez moins il est possible que vous ayez un écran noir lorsque MetaSploitable charge c'est une erreur assez classique qui apparaît parce qu'il manque des fonctionnalités peu importe lesquelles mais en tout cas ça peut et c'est souvent la mémoire RAM mais ici au moins 2 ici, si vous avez les erreurs vous pouvez essayer de désactiver et d'activer ces différentes cases moi je laisse tout par des faux, quand d'habitude laissez tout par des faux regardez si ça fonctionne, si ce n'est pas le cas il faut pas finir ici dans le processeur c'est pareil, essayer de mettre au moins 2 j'ai cru comprendre que chez certaines personnes ça fonctionne que quand il y a 2 plus chez l'autre ça fonctionne quand il y en a 1 vous voyez que chez moi il me dit toute façon que le paramètre est invalide ici si je mets 2 donc moi je vais rester à 1 par des faux ici je vais aussi laisser cette case de cocher l'accélération on laisse tout, affichage on n'a pas besoin de détoucher c'est bon pour ça ici cet aucage là on va donner notre fichier VMDK précédemment téléchargé qui est justement un discuteur virtuel que l'on va pouvoir entrer dans notre virtual box donc pour ça on clique sur un petit icon ici la deuxième qui dit ajoute un discuteur donc pas la première on clique bien ici sur le second et là on peut faire le icon ajouter ajouter parce que nous on a déjà en fait le fichier qui nous faut donc moi je retourne ici dans mon dossier virtual box VMS là où j'ai mis mon fichier VMDK vous le voyez il est ici je sélectionne je dis ouvrir et là il devrait donc s'afficher dans la liste alors moi j'ai déjà beaucoup de choses mais le boss doit vraiment ensuite s'afficher là et vous dites chose choisir je le veux énormément mes aspects est bien le VMDK s'affiche ici vous voyez que par des fois qui nous dit qu'il a une taille virtuelle de 8 giga octet c'est pour dire moi je peux aller jusqu'à 8 giga ça se filent amplement et largement mais je peux en enfin je peux je suis en théorie j'ai un vigue 8 giga qui sont pris sur ces 8 et donc vous pourrez ajouter des fichiers etc. jusqu'à 8 giga on gros on est large et ça suffit amplement en tant que tel on continue avec son s'en laisse Réseau, rappelez vous ici alors je crois que les nads par défaut ont bien accès par pont là même remarque un nouveau qu'avec Ali vous choisissez votre adaptateur si jamais vous vous êtes en wifi ou si vous avez une configuration un peu particulière pareil à ce type d'interface ici et mode promisquité on met à l'eau ou tout au guisez en français donc vous réglez tout ça comme ceci par celles il y a un touche pas USB en l'Est tout ça c'est bon on a pu sur OK là on retourne sur le menu de viatual box où on a de niveaux le résumé et nous on va cliquer sur la flèche verte pour démarrer notre machine virtuelle met à ce potable donc là vous voyez que chez moi il charge avec des OK etc. c'est que c'est bon si vous avez un écran noir c'est que vous n'avez pas mis assez de mémoire à me c'est que votre système ne prend pas en charge la virtualisation mais non, à moins si vous avez installé Cali ça devrait être le cas bref vous avez des potètes des petits paramètres à modifier et à paufiner pour faire en sorte que ça fonctionne si un message d'erreur s'affiche peut-être chercher eux tout simplement sur internet il y a peut-être une solution rapide qui pourrait vous être donné là on arrive sur le menu de login de métage potable alors vous voyez que si je mets en mode plein écran malheureusement on aura ici tout qui en fenêtre petit si on ne va pas pouvoir la grandir de base c'est pas bien grave on ne va pas l'utiliser en tant que machine en tant que tel avec une interface etc puisque c'est vraiment rappelé vous la machine vulnérable qu'on va attaquer et on va l'attaquer avec Cali cali d'ailleurs que j'ai chargé ici en même temps donc pour se connecter c'est un petit peu comme le menu de login qu'on avait avant de cali et du coup c'est la même remarque regardez si je tape donc l'identifiant vous voyez il est écrit alors je vais vous montrer ici parce que ma sougui disparait login connectez vous avec MSF admin MSF admin pour commencer donc c'est l'identifiant et le mode passe mais si bon que la vie je tape MSF vous voyez que j'ai en fait le clavier anglais par défaut pour se faire vous pouvez donc tout de suite alors vous, malheureusement pas tout de suite vous allez devoir taper virgule pour avoir le M le S le F c'est bon le A si vous tapez A ça va mettre un Q donc si vous tapez le Q inversement ça va mettre le A donc tapez bien le Q sur le clavier MSF A ensuite D le M de admin c'est de nouveau virgule puis E m dans Régétapte MSF admin comme ça je fais entrer et là vous allez devoir retaper la même chose comme je viens de le montrer avec donc les mêmes touches à taper si vous vous êtes pas trompé vous faites entrer vous devriez voir le menu comme je l'ai ici là c'est que c'est bon vous avez tapé correctement MSF admin on va tout de suite pouvoir modifier le clavier pour mettre en français en faisant Sud-O espace L'ode alors la sparille L'O le A il faut un pied si elle touche Q du clavier pour avoir le A puis D ça c'est bon et puis qui et je crois qu'il y avait un S également espace FR vous pouvez t'entrer il vous redement de mon passe donc c'est de nouveau virgule SFQD virgule IN et là il vous dira ok ça marche j'ai l'échargé le clavier français et là normalement ouf on a Aserti vous pourrez taper à présent MSF admin correctement sans avoir à utiliser à imaginer le clavier anglais pour que ces changements soient pris en compte on va à nouveau faire Sud-O on va faire Slash ETC Slash et là on va aller dans un fidget qui s'appelle RC.local si vous voulez être sûr vous accélerez les choses parce que vous êtes ici par exemple vous faites la touche tabulation et vous verrez qu'il le complète automatiquement comme ça il n'y a pas de risques que ça soit faux vous faites ceci bien sûr je vais oublier la moitié il faut faire d'abord Sud-O nano puisqu'il faut éditer là moi je dis que je veux exécuter le fichier donc il sait dire qu'il va faire celui-ci ça ne marche pas comme ça donc Sud-O espace nano et puis ensuite le fichier le TEC local et là vous voyez qu'on entre en fait dans un éditeur de texte alors là vous allez peut-être vous dire que c'est que c'est que tous bas-à avec ce métier de l'Etat-Ibol il y a tout qui en ligne noire et blanche ici ben en fait oui on est vraiment pas en interface graphique donc nano si on fait une compte une sorte de bloc note en ligne de commande qu'on utilise puisque on ne peut pas faire ici de double-clique et d'inviguer dans les dossiers donc là pareil je descend la flèche de masse sougui et vous voyez que je l'ai déjà fait ici mais vous allez le faire maintenant vous allez taper quand je l'ai fait l'ode quise espace FR exactement la même commande qu'on a tapé avant vous faites juste au-dessus du exit 0 et vous faites ensuite contrôle vous appuyez à touche contrôle puis vous vous étiez à touche haut et vous dire à c'est bien fiché que vous voulez écrire vous dites oui c'est ça vous faites entrer puis vous faites contrôle X pour sortir de l'éditer vous voyez que là je fais des niveaux retournés si on est venue normal de ce fait lorsque vous redémarrer métasploit et bien vous aurez pour de bonnes votre clavier averti et en somme ça va nous faire éviter de chercher comment taper MSF Amine bien à partir de là on va également voir que tout fonctionne au niveau réseau comment la vue avec Cali donc on va nous pouvoir faire Sudot IF CONFIG entrer et là vous voyez encore une fois un par rapport à Cali c'était la même chose vous avez une interface réseau ETH0 et sur la ligne du temps de sous vous dis voyez INET ADDR2.1 chez moi 112.168.1.42 si je vais sur Cali donc lancer le en même temps si ce n'est pas fait n'hésitez pas à mettre la vidéo en pause si je vais un petit peu vite sous Cali je vais ouvrir un nouveau ce fameux terminal hop je vais ouvrir 2 fois sans faire exprès je vais agrandir un petit peu celui-ci et pareil si ici je fais Sudot IF CONFIG Cali faut pas te tromper de moi pas si sur Cali c'est Cali et non pas MSF Amine et bien là j'avais mon adresse IP qui était 1.32 à la fin donc ce que moi j'ai pour dire c'est tiens donc est-ce que mes exploits table si je fais un ping tu peux connaître 112.168.1.32 en ce moment ça ça va dire est-ce que tu arrives à joindre via le réseau donc à voir à te connecter en tout cas pas directement mais en tout cas à voir que Cali existe si je fais entrer vous voyez que il répond parce que tout simplement il y a des résultats qui s'affichent je peux faire contre le C pour arrêter pour le résumer cette paquet transmis cette reçue 0% de perte c'est exactement la même chose qu'on avait fait avant avec Cali ou on avait fait un ping sur le saver de Google d'ailleurs on peut le faire en passant 8.8.8.8 pour voir si on arrive à se connecter à Internet et c'est le cas puisque pour nous on a fait le mode de connexion par pont ici dans VirtualBox on les réseaux on a bien mis accès par pont et dans la documentation de VirtualBox il nous montrait que on peut se connecter à d'autres machines virtuelles on peut se connecter à notre machine haut dans le machine Windows qui lance tout ceci je peux aussi mis connecté entre guillemets je peux la voir sur le réseau et inversement et en ce cas, j'ai l'accès complet petite autre parenthèse vous devriez éviter de toute manière de lancer Metasploitable de façon accessible par du public autre que vous ici, en l'occurrence c'est pas top d'avoir une disante machine Metasploitable qui est accessible surtout le réseau local c'est le cas dans 90% des cas vous êtes à la maison à domicile et toute façon, vous lancer la machine virtuelle et vous l'éténier vous la laissez pas tout en ligne donc il n'y aura aucun problème il ne faut juste pas la voir sur un serveur public par exemple, je ne sais pas sur votre propre serveur si vous en avez un par exemple bien, pour un sens, ça fonctionne Metasploitable voilà, on voit Cali je vais l'aller dans Cali et puis je vais faire par Aie Ping 188 Ping 188 1.12.168.1. Et c'était 42 chez moi Metasploitable et vous voyez qu'on a la même chose je peux le refaire contre le C il me dit 0% de perte donc c'est bon, Cali voit également Metasploitable à partir de là, très bonne chose très bon signer et on va pouvoir exploiter Metasploitable à partir de Cali car comme elle se voit c'est de machine là et bien avec Cali maintenant, on va pouvoir dire tiens, je veux attaquer, je veux scanner Metasploitable et c'est comme ça qu'on va pouvoir faire notre environnement de test, notre lab de test dans le cadre de ce cours alors juste une petite note rapide pour les personnes qui utilisent une façon alternative d'installer leur lab de test notamment si vous avez un salé Cali sur d'occur ou des choses comme ceci et bien vous avez Metasploitable qui est aussi accessible en tant que conteneur d'occur par exemple, je vous donne le lien vous allez tout simplement attaper sur le d'occur hub Metasploitable 2 et puis vous avez plusieurs personnes qui ont mis Metasploitable 2 sous forme de conteneur dont celui-ci qui est par amant le plus populaire et donc vous avez la commande d'occur ici que vous pouvez copier et vous pouvez donc lancer d'occur en parallèle de Cali vous devrez donc le conteneur Cali qui pourra communiquer que le conteneur Metasploitable et des différentes choses éventuellement adaptées, mais en tout cas ça fonctionnera également avec ce type d'environnement

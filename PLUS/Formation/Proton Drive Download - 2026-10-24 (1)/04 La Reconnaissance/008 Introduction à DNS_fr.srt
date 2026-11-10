@@ -1,0 +1,336 @@
+1
+00:00:00,000 --> 00:00:03,000
+Dans cette vidéo, nous allons parler de DNS Domain Name System.
+
+2
+00:00:03,000 --> 00:00:08,000
+DNS est un protocole permettant de convertir un nom d'hôte en adresses IP.
+
+3
+00:00:08,000 --> 00:00:10,000
+Alors avant de continuer, qu'est ce qu'un nom d'hôte?
+
+4
+00:00:10,000 --> 00:00:15,000
+Eh bien, un nom d'hôte est associé à une machine, tandis qu'un nom de domaine est le nom que l'on
+
+5
+00:00:15,000 --> 00:00:16,000
+donne à un site web.
+
+6
+00:00:17,000 --> 00:00:20,000
+On pourrait très bien avoir quelque chose comme www.
+
+7
+00:00:20,000 --> 00:00:20,000
+Podclub.ch.
+
+8
+00:00:20,000 --> 00:00:21,000
+Aber cdf.
+
+9
+00:00:21,000 --> 00:00:25,000
+Fr, c'est un nom de domaine, mais pas un nom d'hôte.
+
+10
+00:00:25,000 --> 00:00:29,000
+Sauf si justement mon exemple existe et qu'il est associé à une machine.
+
+11
+00:00:29,000 --> 00:00:34,000
+En somme, un nom d'hôte doit correspondre à un système, tandis qu'un nom de domaine peut être générique,
+
+12
+00:00:34,000 --> 00:00:40,000
+mais pointer vers aucune machine DNS utilise le port 53 via UDP.
+
+13
+00:00:40,000 --> 00:00:46,000
+Cela signifie que DNS est un protocole sans connexion qui est plus rapide que TCP par exemple, qui
+
+14
+00:00:46,000 --> 00:00:51,000
+demande auparavant une connexion et une certaine synchronisation des communications avec DNS.
+
+15
+00:00:51,000 --> 00:00:54,000
+On demande une information, on la reçoit et c'est tout.
+
+16
+00:00:55,000 --> 00:01:00,000
+DNS est également hiérarchisé et vous pouvez voir un exemple sur le schéma avec tout en haut root qui
+
+17
+00:01:00,000 --> 00:01:05,000
+représente les serveurs DNS racine et on a des domaines de premier niveau fr.
+
+18
+00:01:05,000 --> 00:01:10,000
+Net, et cetera qui eux encore se subdivisent en domaines que l'on connaît, par exemple google fr,
+
+19
+00:01:11,000 --> 00:01:12,000
+Facebook com, et cetera.
+
+20
+00:01:13,000 --> 00:01:16,000
+En lisant donc un nom de domaine, il faut le prendre de la droite vers la gauche.
+
+21
+00:01:16,000 --> 00:01:18,000
+Si on a https.
+
+22
+00:01:18,000 --> 00:01:19,000
+WWW.
+
+23
+00:01:20,000 --> 00:01:21,000
+Facebook, comme par exemple.
+
+24
+00:01:22,000 --> 00:01:26,000
+On a donc comme puis Facebook appartenant entre guillemets, a.
+
+25
+00:01:26,000 --> 00:01:30,000
+Com, puis www étant le sous domaine du domaine Facebook.
+
+26
+00:01:31,000 --> 00:01:33,000
+Et on pourrait encore avoir d'autres sous domaines ensuite.
+
+27
+00:01:34,000 --> 00:01:39,000
+Et tout à gauche, on a le protocole utilisé, en l'occurrence HTTP ou HTTPS permettant de créer une
+
+28
+00:01:39,000 --> 00:01:40,000
+communication web.
+
+29
+00:01:41,000 --> 00:01:44,000
+D'ailleurs, tout à la fin de l'URL, on pourrait mettre un point après le.
+
+30
+00:01:44,000 --> 00:01:45,000
+Com ou le.
+
+31
+00:01:45,000 --> 00:01:46,000
+Fr ou les autres.
+
+32
+00:01:46,000 --> 00:01:50,000
+Mais on est, on ne le fait pas car il ne sert pas à grand chose étant donné qu'on n'a rien d'autre
+
+33
+00:01:50,000 --> 00:01:51,000
+à afficher avant l'extension.
+
+34
+00:01:52,000 --> 00:01:54,000
+Parlons maintenant des types de champs DNS.
+
+35
+00:01:54,000 --> 00:01:56,000
+Il en existe plusieurs dont je vous cite les principaux.
+
+36
+00:01:57,000 --> 00:02:00,000
+On a d'abord le type A qui permet de récupérer l'adresse IP v4.
+
+37
+00:02:01,000 --> 00:02:05,000
+Le type AAAA permet quant à lui de récupérer l'adresse IP v6.
+
+38
+00:02:06,000 --> 00:02:09,000
+Le type PTR lui fait l'inverse de DNS.
+
+39
+00:02:09,000 --> 00:02:12,000
+En somme, il permet de récupérer le nom d'hôte depuis l'adresse IP.
+
+40
+00:02:13,000 --> 00:02:18,000
+Enfin, on a mx qui est un champ permettant de définir le serveur mail.
+
+41
+00:02:18,000 --> 00:02:21,000
+Bien des entreprises utilisent des serveurs dédiés pour les emails.
+
+42
+00:02:21,000 --> 00:02:23,000
+Ceux ci sont donc renseignés dans ce champ.
+
+43
+00:02:23,000 --> 00:02:25,000
+Alors comment fonctionne DNS?
+
+44
+00:02:25,000 --> 00:02:30,000
+Eh bien, un client, par exemple votre navigateur ou votre ordinateur de façon générale, fait une
+
+45
+00:02:30,000 --> 00:02:32,000
+demande à un serveur DNS.
+
+46
+00:02:32,000 --> 00:02:35,000
+Il demande par exemple quelle est l'adresse IP du site.
+
+47
+00:02:35,000 --> 00:02:36,000
+Le blog du Hacker fr.
+
+48
+00:02:36,000 --> 00:02:41,000
+Pour cela, et en admettant que la réponse n'est pas déjà connue, donc mise en cache quelque part.
+
+49
+00:02:41,000 --> 00:02:44,000
+Le serveur va renvoyer une réponse avec adresse IP.
+
+50
+00:02:44,000 --> 00:02:46,000
+Je ne rentre pas dans le détail du fonctionnement pour le moment.
+
+51
+00:02:47,000 --> 00:02:49,000
+Par contre les problèmes du lien, on va en parler.
+
+52
+00:02:50,000 --> 00:02:56,000
+On a par exemple le flou ou inondation en français pour faire référence à la mise hors service du diane
+
+53
+00:02:56,000 --> 00:02:58,000
+en lui empêchant de répondre correctement aux requêtes.
+
+54
+00:02:59,000 --> 00:03:03,000
+Le problème est important car on ne pourrait par exemple plus joindre le site en question dans ce cas.
+
+55
+00:03:04,000 --> 00:03:08,000
+On a également l'empoisonnement de cache Diane, dont le but est d exploiter une vulnérabilité dans
+
+56
+00:03:08,000 --> 00:03:15,000
+un serveur de façon à changer les informations dans le cache et lui faire envoyer des réponses malveillantes.
+
+57
+00:03:15,000 --> 00:03:19,000
+Elles sont malveillantes dans le sens ou la correspondance entre noms d'hôte et adresses IP peut être
+
+58
+00:03:19,000 --> 00:03:20,000
+modifiée.
+
+59
+00:03:20,000 --> 00:03:25,000
+Imaginez que vous tapez Facebook com dans votre navigateur, mais que l'adresse IP renvoyée est celle
+
+60
+00:03:25,000 --> 00:03:26,000
+du serveur Web d'un pirate.
+
+61
+00:03:27,000 --> 00:03:27,000
+Aïe!
+
+62
+00:03:27,000 --> 00:03:32,000
+Il pourrait très bien se faire passer pour Facebook et ainsi faire une attaque par phishing à grande
+
+63
+00:03:32,000 --> 00:03:32,000
+ampleur.
+
+64
+00:03:33,000 --> 00:03:38,000
+DNS permet enfin de récupérer des informations, notamment des adresses IP sur les différents serveurs
+
+65
+00:03:38,000 --> 00:03:41,000
+qui hébergent un site, ainsi que les IP des serveurs mail, entre autres.
+
+66
+00:03:41,000 --> 00:03:44,000
+Ce qui est utile dans la phase de la reconnaissance.
+
+67
+00:03:46,000 --> 00:03:48,000
+Et commence donc se protéger de ces menaces.
+
+68
+00:03:48,000 --> 00:03:53,000
+Diane On peut refuser les connexions sur le port 53, notamment si on n'a pas besoin du service ou qu'on
+
+69
+00:03:53,000 --> 00:03:54,000
+souhaite le restreindre.
+
+70
+00:03:55,000 --> 00:04:01,000
+Il existe également la technologie DNS sec, l'idée étant de signer les enregistrements DNS de façon
+
+71
+00:04:01,000 --> 00:04:02,000
+à vérifier leur légitimité.
+
+72
+00:04:03,000 --> 00:04:08,000
+Il protège ainsi bien contre l'empoisonnement de cache et celui ci peut être activé souvent gratuitement
+
+73
+00:04:08,000 --> 00:04:13,000
+par votre prestataire si vous avez un nom de domaine chez lui pour vous montrer un exemple concret.
+
+74
+00:04:13,000 --> 00:04:15,000
+Et j'ai lancé ici l'outil Wireshark.
+
+75
+00:04:16,000 --> 00:04:22,000
+On le reverra plus tard dans ce cours de façon à vous montrer une vraie requête DNS avec le nom d'hôte.
+
+76
+00:04:22,000 --> 00:04:23,000
+Le blog du hacker fr.
+
+77
+00:04:23,000 --> 00:04:26,000
+J'ai donc appliqué le filtre DNS dans wireshark.
+
+78
+00:04:27,000 --> 00:04:33,000
+Vous pouvez y voir la requête de type A qui demande l'adresse IP v4 et la réponse Query Response qui
+
+79
+00:04:33,000 --> 00:04:34,000
+est ensuite renvoyée.
+
+80
+00:04:35,000 --> 00:04:37,000
+Donc dans in sunrise ici.
+
+81
+00:04:37,000 --> 00:04:40,000
+Même chose avec le type AAAA pour l adresse IPv6.
+
+82
+00:04:41,000 --> 00:04:42,000
+Avec encore une fois la réponse.
+
+83
+00:04:43,000 --> 00:04:45,000
+Et cela s'est également fait avec les autres domaines.
+
+84
+00:04:45,000 --> 00:04:48,000
+Automatiquement contactés ou visités manuellement.
+

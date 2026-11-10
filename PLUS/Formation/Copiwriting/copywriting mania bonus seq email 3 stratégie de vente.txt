@@ -1,0 +1,235 @@
+# TRANSCRIPTION AUDIO/VIDÉO : copywriting mania bonus seq email 3 stratégie de vente.mp4
+# Date de génération : 2026-10-26 01:05:56
+# Durée audio : 15:51 | Langue détectée : fr (1.00)
+# Fichier source : D:\Formation\Copiwriting\copywriting mania bonus seq email 3 stratégie de vente.mp4
+======================================================================
+
+[00:00 -> 00:05] Dans cette troisième partie du bonus sur les séquences de ventes, on va voir comment
+[00:07 -> 00:12] construire votre stratégie de ventes. Donc avant, on a vu les bases de comment créer un email,
+[00:12 -> 00:18] de comment se structurer en mini séquence, etc. Là, on va plonger un peu plus dans cette notion de mini séquence
+[00:18 -> 00:25] et voir comment structurer la stratégie de ventes en partant de la partie où les gens vous rencontrent et on arrive
+[00:25 -> 00:31] à la partie de l'autre, c'est comment ils vont acheter. Donc premièrement, commençons par parler d'une stratégie de segmentation simple.
+[00:31 -> 00:35] La segmentation, ça n'est partie de ces choses-là, c'est comme le split testing, tout le monde en parle, personne ne le fait,
+[00:35 -> 00:39] la zone pour laquelle personne ne le fait, c'est parce que c'est mal expliqué, c'est trop compliqué, etc.
+[00:39 -> 00:46] On a pu par des business, 84% d'entre vous qui m'écoutait, avait juste besoin des stratégies très simples de segmentations.
+[00:46 -> 00:52] Donc, disons que tant que vous avez moins de 30 000 personnes sur votre liste email, vous allez pouvoir utiliser
+[00:52 -> 00:57] la stratégie de segmentation que je vais vous présenter maintenant. Au-delà de 30 000 abonnés sur votre liste email,
+[00:57 -> 01:06] ça peut falloir le coup de développer des stratégies beaucoup plus avancées, beaucoup plus subtiles, si vous êtes car four,
+[01:06 -> 01:14] vous allez les segmenter de façon plus avancée. Pour la plupart des petits entreprises, faites simple, faites pratique,
+[01:14 -> 01:18] c'est mieux d'avoir une stratégie qui fonctionne que une stratégie complexe qui ne fonctionne pas.
+[01:19 -> 01:26] Voilà quoi ça sent ? Vous avez une signe liste générale. Vous en voyez des emails à cette liste,
+[01:26 -> 01:32] comme on l'a vu tout à l'heure, email de contenu, etc. Ensuite, vous allez en envoyer des emails de segmentation.
+[01:32 -> 01:40] Le but de l'image de segmentation, c'est de segmenter, c'est-à-dire de déterminer qui sont les personnes dans votre liste,
+[01:40 -> 01:48] qui sont intéressées par telle ou telle thématique sur laquelle vous allez vendre un produit.
+[01:48 -> 01:55] Les gens qui ont été identifiés comme des prospects pour telle ou telle produit vont être tagués.
+[01:55 -> 01:59] Donc on va les marquer dans l'autorépendant, je vous expliquerai de tout à l'heure comment faire.
+[01:59 -> 02:05] On va les taguer comme étant intéressé par la thématique. Par exemple, marketing magnate, vous avez un tag
+[02:05 -> 02:10] intéressé par mes prestations sur la pub Facebook, vous avez un tag intéressé par le copywriting,
+[02:10 -> 02:16] vous avez un tag intéressé par le split testing, etc.
+[02:17 -> 02:23] L'idée étant de marquer les gens qui sont intéressés par telle thématique et de leur envoyer directement des emails de vente.
+[02:23 -> 02:29] Vous pouvez avoir ici la construction des emails là peuvent être des emails de prévente, ici vous avez des emails de vente, etc.
+[02:29 -> 02:37] Donc l'idée étant au lieu d'envoyer des emails de vente à tout le monde, on va d'abord identifier les gens qui sont intéressés par cette thématique.
+[02:37 -> 02:42] Agenc vous avez évidemment différentes emails de segmentation que vous allez envoyer,
+[02:42 -> 02:46] et taguer les gens de différentes façons avec différentes séquences de vente, etc.
+[02:46 -> 02:52] Mais si on a un seul tunnel, une fois que les gens recevraient les emails de vente, le but c'est de les envoyer sur la page de vente et de faire la vente.
+[02:52 -> 02:56] Et une fois que les gens ont vu la page de vente, vous allez envoyer les emails de relance.
+[02:56 -> 03:00] Donc là les emails de relance servent à donner du urgence, etc.
+[03:00 -> 03:02] On va tout à l'heure exactement comment ça fonctionne.
+[03:02 -> 03:07] Ici vous avez la stratégie de segmentation de base. Vous, essentiellement, vous avez deux niveaux,
+[03:07 -> 03:11] premier niveau, enfin trois niveaux. En fait vous avez la liste générale, premier niveau, niveau 1,
+[03:12 -> 03:13] niveau 2, pas de coup.
+[03:13 -> 03:18] Niveau 1, liste générale, niveau 2, vous avez le tag des gens qui sont intéressés par la thématique,
+[03:18 -> 03:22] niveau 3, vous avez le tag des gens qui sont intéressés par le produit qui ont cliqué sur la page de vente
+[03:22 -> 03:25] qui ont démontré à l'intérêt particulier.
+[03:25 -> 03:27] Ça c'est un exemple plus concret, mais c'est la même idée.
+[03:27 -> 03:33] Comment est-ce qu'on va vendre une formation comme celle-ci via un webinaire?
+[03:33 -> 03:34] Par exemple.
+[03:34 -> 03:38] Ici, les emails de segmentation, c'est les emails de webinaire.
+[03:38 -> 03:42] Donc je considère que j'envoie l'annonce pour le webinaire à toute ma liste.
+[03:42 -> 03:46] Les gens qui sont intéressés par le webinaire sur le copywriting, par exemple ou sur la pull facebook,
+[03:46 -> 03:50] par exemple, sont les gens qui sont qualifiés qui sont intéressés par cette thématique.
+[03:50 -> 03:53] Donc là, qui sont intéressés par cette thématique, vont être tagés comme étant webinaire,
+[03:53 -> 03:57] vont recevoir évidemment les emails sur le webinaire en question,
+[03:57 -> 04:01] pour recevoir aussi des emails de lancement produit.
+[04:01 -> 04:06] Le webinaire ici joue le rôle similaire à la page de vente.
+[04:06 -> 04:09] Donc les gens vont soiler sur le webinaire et ensuite sur la page de vente,
+[04:09 -> 04:12] soit être directement voyée sur la page de vente, soit reçoit leur replay du webinaire,
+[04:12 -> 04:13] etc.
+[04:13 -> 04:15] Donc là, sur le comportement des gens, ils vont oui ou non,
+[04:15 -> 04:18] on va le webinaire en direct et oui ou non, on va à leur replay.
+[04:18 -> 04:20] Mais ça ne me donne pas la même idée ici.
+[04:20 -> 04:23] Vous avez une interaction sur ce que c'est élément et ensuite on va taguer les gens
+[04:23 -> 04:26] qui ont vu la page de vente comme étant intéressés.
+[04:26 -> 04:30] Et on va leur envoyer des emails du relance beaucoup plus agressif.
+[04:30 -> 04:33] C'est veut dire que les gens qui sont intéressés vont progresser de façon naturelle
+[04:33 -> 04:35] de ça à ça sur les trois niveaux.
+[04:35 -> 04:37] Les gens qui ne sont pas du tout intéressés par la thématique,
+[04:37 -> 04:43] vont juste recevoir quelques emails sur le webinaire et ne vont pas être harcelés d'y mail.
+[04:43 -> 04:46] Les gens qui ont vu le webinaire, mais qui ne sont pas du tout intéressés par le produit,
+[04:46 -> 04:49] qui sont juste des touristes, vont juste recevoir les emails de webinaire et sur le produit.
+[04:49 -> 04:50] Mais c'est tout.
+[04:50 -> 04:53] Les gens qui sont les plus intéressés qui ont cliqués sur le webinaire,
+[04:53 -> 04:55] qui ont cliqués sur leur replay, qui ont cliqués sur la page de vente,
+[04:55 -> 04:57] vont être tagés comme un intérêt.
+[04:57 -> 05:00] On va essayer une liste beaucoup plus réduite par rapport à ça,
+[05:00 -> 05:03] mais qui va être beaucoup plus ciblé et qui va être beaucoup le performant
+[05:03 -> 05:05] et on va leur envoyer des emails du relance.
+[05:05 -> 05:09] Ce qu'il y a des gens qui ont eu des emails du relance agressif à l'institut général,
+[05:09 -> 05:12] ça va confler tout le monde parce que vous voulez harceler des emails.
+[05:12 -> 05:13] Mais les gens qui sont intéressés par votre produit,
+[05:13 -> 05:16] ils essayent activer de décider si vous y enlvez vont acheter votre produit.
+[05:16 -> 05:19] Les emails de relance ne sont pas un problème pour eux,
+[05:19 -> 05:21] c'est à bénéfice.
+[05:21 -> 05:24] Et donc on arrive à la bute de la segmention,
+[05:24 -> 05:28] le but de la segmention c'est envoyé aux gens des emails qu'ils sont en vidre ce voire.
+[05:28 -> 05:30] Si vous enlvez aux gens des emails qui n'ont pas envie de recevoir,
+[05:30 -> 05:32] ils vont pas les lire. Vous pourrez jamais forcer les gens à lire vos emails.
+[05:32 -> 05:37] Donc ici, on a trois niveaux et vraiment je vous conseille pas d'avoir plus de trois niveaux.
+[05:38 -> 05:41] Parfois même si vous avez vraiment une toute petite liste de moins de 5000 personnes,
+[05:41 -> 05:43] peut-être fait de niveaux,
+[05:44 -> 05:47] avec une liste générale et une liste des gens qui sont intéressés.
+[05:47 -> 05:50] Et on ressentait seulement mettre les emails de relance à la suite de ceci,
+[05:50 -> 05:53] ce que je faisais au départ sur la séduction quand j'avais une petite liste,
+[05:53 -> 05:55] maintenant j'ai une liste plus grande, j'ai plus de niveaux.
+[05:55 -> 05:57] Pourquoi ? Parce que comme j'ai plus de produits,
+[05:57 -> 05:59] c'est de plus en plus important de ne pas cramer la liste.
+[06:00 -> 06:04] Et ça vous permet d'avoir des gens qui peuvent rester dans une usateur générale
+[06:04 -> 06:07] et avoir des lancements de produits vraiment agressifs avec, voilà, ici, on aura en tout
+[06:07 -> 06:09] les personnes qui suivent ensemble de la séquence.
+[06:09 -> 06:12] Vous allez voir une douze en dîmes et il s'est qu'on se qui est pas intéressé,
+[06:12 -> 06:13] mais on se voit trois.
+[06:14 -> 06:19] Donc les principes de base pour résumer, c'est d'abord disantifier les prospects les plus intéressés
+[06:19 -> 06:23] par une offerte. La métaphore visuelle que l'utilise à tuer, c'est le vélo main.
+[06:23 -> 06:26] Donc vous êtes dans la salle, vous dites qui est intéressé par le copywriting.
+[06:26 -> 06:29] Vous allez avoir 30% des gens qui vont lever la main au disant, moi, je suis intéressé.
+[06:29 -> 06:32] Les gens qui sont intéressés, vous allez leur envoyer plus d'éléments,
+[06:32 -> 06:35] ils ne sont pas intéressés, vous dites, ok, il est très cru qui va.
+[06:35 -> 06:37] Qui est intéressé par la pub Facebook ?
+[06:38 -> 06:44] Deuxièmement, aspect psychologique, vous allez donner aux gens le contrôle de ce qu'ils reçoivent.
+[06:44 -> 06:49] Donc les gens qui se sont inscrits à votre webinaire,
+[06:49 -> 06:53] trouvent ça va faire de temps normal que vous leur envoyez des emails de relance sur le webinaire,
+[06:53 -> 06:55] parce qu'ils se sont proactivés.
+[06:55 -> 06:59] Les gens qui sont passivesment inscrits à votre liste, vous recevez moins d'immels,
+[06:59 -> 07:01] et si vous leur envoyez trois d'immels, si vous leur envoyez un email tous les deux jours,
+[07:01 -> 07:04] alors qu'ils ne l'ont pris aucune action, ils vont avoir l'impression que vous voulez
+[07:04 -> 07:07] les arceler un petit peu. Les gens qui ont pris une action proactif pour demander que vous leur
+[07:07 -> 07:11] envoyez des emails, si vous leur envoyez un email tous les jours, ils ont pris l'action proactif.
+[07:11 -> 07:15] Donc ils ont l'impression d'avoir le contrôle. Et bien souvent, quand je suis vraiment arcelée
+[07:15 -> 07:17] les gens d'immels, parce que parfois c'est nécessaire pour faire l'avantage,
+[07:17 -> 07:20] parfois c'est pertinent en termes de conversion d'arceler les gens d'immels,
+[07:20 -> 07:25] vous voyez un email par jour pendant dix jours, généralement, je proactivais, je leur dirais,
+[07:25 -> 07:30] si vous ne voulez plus revoir les emails, cliquez ce lien. Et donc, c'est que le lien,
+[07:30 -> 07:34] ils vont retirer du tag et ils vont être renvoyés sur le niveau supérieur. Donc ici,
+[07:34 -> 07:39] je harcède les gens, cliquez ce lien si vous avez décidé que vous voulez pas acheter le produit,
+[07:39 -> 07:43] vous mettez je vous renvoie ici dans la liste générale, ou éventuellement je vous renvoie dans le tag
+[07:43 -> 07:49] intérêt. Aspect pratique, vous pouvez vendre très agressivement sans brûler votre liste.
+[07:49 -> 07:56] Le problème, c'est que la valeur de votre liste est diminue, si les gens arrêtent
+[07:56 -> 08:00] de vos emails, comment est-ce que vous faites pour envoyer beaucoup d'imails sans craindre
+[08:00 -> 08:03] votre liste ? Vous s'églumenter, de façon très simple, sur une elle en trois étapes.
+[08:05 -> 08:08] La mise en place technique, je ne vais pas entrer dedans, parce que vraiment,
+[08:08 -> 08:11] j'ai pas envie de faire un tutoriel sur chaque authoréponder qui existe,
+[08:11 -> 08:16] ce que ça dépend de l'autoréponder que vous utilisez. Selon les authoréponder,
+[08:16 -> 08:19] vous allez soit créer des soulistes. C'est l'exemple, par exemple, sur les authoréponder,
+[08:19 -> 08:24] les plus simples du type Aweber. Vous allez ici avoir une liste principale, une liste intéressée,
+[08:24 -> 08:32] et une liste prospect qui sont vraiment très qualifiés. Et à chaque fois, vous allez avoir un système
+[08:32 -> 08:36] où vous retirez les gens de la liste précédente quand ils rentrent sur la liste suivante. Les gens
+[08:36 -> 08:39] qui sont inscrits à votre webinaire, vous les retirez de la liste précédente et vous les ajoutez
+[08:39 -> 08:42] à la liste webinaire. Les gens qui vont acheter le produit, vous les retirez de la liste relance,
+[08:42 -> 08:48] et vous les ajoutez à la liste produit, etc. C'est une façon qui fonctionne, c'est juste un peu plus
+[08:48 -> 08:51] en comprend bien souvent, donc vous pourrez faire des choses moins complexes. Mais ce que vous allez faire
+[08:51 -> 08:56] si vous avez un MailChimp Basique, un Aweber, un SEO, un authoréponder, fonctionne aussi comme ça,
+[08:56 -> 09:00] etc. Le niveau supérieur, c'est le système de tag, c'est ce qui existe sur
+[09:00 -> 09:05] Entraport, InfusionSurf, Exxist, aussi sur Active Campaign. Vous allez pouvoir taguer les gens,
+[09:05 -> 09:11] donc c'est plus flexible et ça fonctionne mieux et vous allez avoir moins d'anomalie et c'est plus simple
+[09:11 -> 09:17] à utiliser. Et le niveau souvent, c'est le niveau d'automation, de séquence. Donc ça, c'est
+[09:17 -> 09:22] vraiment le système que moi j'utilise sur Active Campaign. Vous pouvez le utiliser sur différents
+[09:22 -> 09:28] outils comme Entraport, etc. qui là réfléchit de façon différente. Et essentiellement, là, vous
+[09:28 -> 09:32] pouvez toujours mettre en place le même système, la mise en place technique sera différente. Moi vraiment,
+[09:32 -> 09:37] d'un point de vue personnel, j'utilise Active Campaign. Que je trouve un excellent outil que je vous
+[09:37 -> 09:44] recommande et je vous mets le lien ici, je vais mettre le lien dans la page de Sponus,
+[09:45 -> 09:50] MarketingManias.fr, SlashGo, Active Campaign. Évidemment, c'est un lien infillier. Si vous ne voulez pas
+[09:50 -> 09:55] me donner de l'argent. Donc là, en l'opituant si vous achetez Active Campaign via ce lien,
+[09:55 -> 09:59] j'en recevrai une petite commission sur l'avantage parce que c'est matériel. C'est à voir les gens qui
+[09:59 -> 10:04] prennent le qui clique sur le lien et les gens qui achètent le programme derrière. J'en tire pas
+[10:04 -> 10:09] grand chose. C'est pas ça qui me fait vivre. Si vous ne voulez pas me donner de commission, vous pouvez y aller
+[10:09 -> 10:12] directement dans les deux cas. Vous ne perez pas plus cher au moins cher. Ça ne change rien. Si vous
+[10:12 -> 10:15] passez par le lien, j'ai une petite commission. Je ne recommande pas Active Campaign pour la commission
+[10:15 -> 10:21] parce que franchement, c'est pas ça qui me fait vivre. Moi, je l'utilise. Je l'adore. Je trouve que c'est un
+[10:21 -> 10:25] programme très intéressant. Voilà ce que je vous recommande. Si vous n'avez pas encore choisi d'autres
+[10:25 -> 10:31] répondeurs, vous conseille de considérer très franchement Active Campaign parce qu'il n'est pas beaucoup
+[10:31 -> 10:35] plus cher que les autres. Il est beaucoup plus accréable à utiliser, beaucoup plus efficace. Si vous avez déjà
+[10:35 -> 10:38] notre répondure, si je vais déjà une liste quelque part, c'est pas forcément la peine de faire l'immigration.
+[10:39 -> 10:42] Sauf si vous êtes sur Azure et Podeur ou un truc vraiment pourri comme ça et que vous voulez vraiment
+[10:42 -> 10:47] faire l'immigration. Voilà. Ça m'intéresse pas tant que ça, dans le détails technique. Si vous avez
+[10:47 -> 10:50] vraiment une question technique, vous voulez me poser une question, vous allez là sur le groupe Facebook,
+[10:50 -> 10:54] et on n'en a pas le rensembl. Si vous voulez avoir un retour sur le différents outils, etc. La plupart
+[10:54 -> 10:59] sont plus ou moins équivalents les uns avec les voies, certains sont plus faciles à utiliser, etc. Si vous
+[10:59 -> 11:02] voulez pas vous prendre la tête, vous conseille Active Campaign, première lui avec mon lien, je touche
+[11:02 -> 11:06] rien de commission. Pour les lieux, sans mon lien, je touche pas de commission, etc. C'est tout ce que j'ai
+[11:06 -> 11:09] envie de dire sur la question technique. Si vous voulez des questions techniques supplémentaires, vous pouvez
+[11:09 -> 11:14] poser des questions sur le groupe Facebook. Et si vous êtes très nombreux à utiliser Active Campaign et
+[11:14 -> 11:17] à vous poser la question, etc. C'est possible que je fasse un tutoriel précis sur cette outilat que je
+[11:17 -> 11:22] connais bien, pour expliquer comment mettre en place cette technique dans Active Campaign. Si il est de l'intérêt,
+[11:22 -> 11:26] poser la question sur Facebook, sur le groupe, et puis on verra ou pour peut-être mettre quelque chose en
+[11:26 -> 11:34] place là-dessus. Pour le moment, je sais. Voilà. Je préfère que vous débrouillez tout seul. Je verrai si il
+[11:34 -> 11:39] y a vraiment des besoins là-dessus, selon vos soucis pour le mettre en place d'un point de vue technique.
+[11:39 -> 11:44] C'est fini sur la technique. Parle maintenant, de la séquence prévente, c'est que, qu'est-ce qu'il doit
+[11:44 -> 11:52] rentrer dans la séquence à différents moments ? Premièrement, l'objectif d'une séquence prévente, c'est de
+[11:52 -> 11:57] ciblez un problème spécifique. Donc l'objectif d'avoir une liste générale qui est intéressée par une
+[11:57 -> 12:04] thématique et de ciblez la liste sur un problème très précis. Dans l'exemple pour être, je veux ciblez
+[12:04 -> 12:09] les gens qui font de la pub Facebook mais qui ne sont pas rentables. La lignée, ça pourrait être
+[12:09 -> 12:13] les segmentés avec un tutoriel sur comment rentabiliser vos campagnes, un webinaire sur comment
+[12:13 -> 12:17] retabliser vos campagnes, etc. Extrater. Timmilités. J'ai une liste global sur la séduction.
+[12:17 -> 12:20] Je veux ciblez les gens qui sont timides pour leur vendre d'ailleurs un produit sur la timmilité.
+[12:20 -> 12:25] Productivité. J'ai une liste, disons, sur un truc très large comme l'entrepreneuriel, le
+[12:25 -> 12:29] développement personnel, etc. qui ont des listes très large, sur lequel vous allez voir du mal le faire
+[12:29 -> 12:33] une vente. Vous allez se augmenter les gens. En disant, voilà, j'ai fait un webinaire sur la
+[12:33 -> 12:37] productivité. Vous allez uniquement se segmenter les gens qui, pour le moment dans le moment
+[12:37 -> 12:44] présent, sont intéressés par le problème de l'atimmilité. C'est vraiment ça. C'est
+[12:44 -> 12:50] trouvé le problème précis que les gens rencontrent. Ensuite, vous allez recontextuiser le problème.
+[12:50 -> 12:54] Donc, ça c'est la prévente. Vous allez développer le problème. Vous allez dire, ok, donc si
+[12:54 -> 12:58] vous n'êtes pas productif, c'est pour tel ou tel élément, etc. Vous allez mettre tout
+[12:58 -> 13:01] entadiellement, ou si vous n'êtes pas rentable sur Facebook, c'est parce que vous ne faites pas
+[13:01 -> 13:04] ça, faites pas ça, faites pas ça, etc. Donc, vous développez le problème. On a profondé
+[13:04 -> 13:10] les choses. Et ensuite, on va démontrer la compréhension du problème et de sa solution avec ce
+[13:10 -> 13:13] qu'on a déjà vu dans la formation. Je ne reviens pas dessus. Éfait une loi, maquillisation,
+[13:13 -> 13:18] étude de cœur, etc. On va avoirvé le problème. Donc, on va montrer que le problème et
+[13:18 -> 13:22] urgent, il faut attaquer le problème maintenant. C'est maintenant le moment d'agir, etc.
+[13:22 -> 13:26] Et les gens qui vont être intéressés par ce, etc. Le monde là, c'est les gens qui vont être
+[13:26 -> 13:30] segmentés. Dans, je veux, à la même éliminie de productivité maintenant, où je veux,
+[13:30 -> 13:33] en général, en utilisant les plus fesses, que maintenant. Ensuite, vous avez la séquence
+[13:33 -> 13:37] de ventes qui arrivent après sur la, sur la gente qui ont été préselectionnée par la
+[13:37 -> 13:41] séquence de segmentation. Et là, l'objectif, ça va être de renvoyer les prospects vers
+[13:41 -> 13:46] votre page de ventes, bien sûr, de mécaniser le problème et la solution. Ça va être,
+[13:46 -> 13:52] d'introduire les bénéfices de votre produit et ses fonctions. Donc, de décrire le produit,
+[13:52 -> 13:57] ça va être d'accentsuer la différenciation de votre produit, dire en quoi c'est unique
+[13:57 -> 14:01] et dire en quoi c'est urgent pour quoi agir maintenant. Si vous avez une séquence
+[14:01 -> 14:06] qui est en, en c'est un course de l'orcement punctuel. Mais, ton, quand vous l'en
+[14:06 -> 14:11] sait, une formation, vous l'enveu l'enfinissez à un produit sur une journée punctuelle,
+[14:11 -> 14:15] vous voulez dans votre séquence de ventes insister sur le fait que il y a une deadline et
+[14:15 -> 14:25] que ça se finit. Crédibiliser vos promesses, comme toujours, étudier de cas, etc. Et témoignage,
+[14:25 -> 14:30] ce genre de chose. Troisièmement, séquence de relance. Donc, on a eu séquence de prévente,
+[14:30 -> 14:33] séquence de ventes, séquence de relance. C'est les gens qui ont été intéressés par le produit,
+[14:33 -> 14:37] qui, ça, à peu près, est ce que le produit propose, mais qui n'ont pas encore acheté. On sait
+[14:37 -> 14:43] que ces gens sont intéressés par le produit de façon plus ou moins égu, mais ils n'ont pas encore
+[14:43 -> 14:46] acheté. Comment est-ce qu'on va pousser ces gens à acheter, plusieurs choses. Premièrement, on va
+[14:46 -> 14:50] encore, le renvoyer évidemment, on va à la page de ventes. On va attaquer les objections directement.
+[14:50 -> 14:54] Donc, bien souvent, dans la séquence de relance, on va avoir un email pour chaque objection et,
+[14:54 -> 14:58] possément, à la fin, avoir un email général qui rassemble toutes les objections un un, mais on va
+[14:58 -> 15:02] attaquer les objections. Je n'ai pas le temps. Est-ce que je sais que ça marche pour moi, etc. On a fait une
+[15:02 -> 15:05] vidéo sur les objections dans la formation, toutes ces objections que vous allez attaquer dans la page
+[15:05 -> 15:10] de ventes, vous pouvez faire à chaque fois un email sur chaque objection et le attaquer un un un. C'est
+[15:10 -> 15:15] boom, boom, boom, attaquer les emails, les objections imparants sur chaque email. De toute façon,
+[15:15 -> 15:18] parce que si les gens n'ont pas acheté votre produit, parce qu'ils ont vaguement l'impression que ça
+[15:18 -> 15:22] s'applique pas trop dans leur marché, etc. Là, vous allez les faire, ça soit sur une chaise,
+[15:23 -> 15:26] mais t'as fréquemment, il va dire, écoute, tu crois que ce produit ne s'applique pas dans ton marché,
+[15:26 -> 15:31] bah voilà, ma chambre, ton marché, dans tel marché, dans tel marché, ça fonctionne. Et du coup,
+[15:31 -> 15:37] vous allez attaquer l'objectif directement et les convacres. Accentuez l'urgence, donc là, on a
+[15:37 -> 15:40] commencé à introduire l'urgence de la séquence de ventes qui, ici, vous allez vous pouvez faire des
+[15:40 -> 15:45] emails entiers, pour dire, attention, ça se ferme ce soir, ça ferme dans deux jours, c'est la dernière
+[15:45 -> 15:50] chance pour acheter avec le prix augment, etc. T'actique très utilisée parce qu'elle fonctionne.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette troisième partie du bonus sur les séquences de ventes, on va voir comment construire votre stratégie de ventes. Donc avant, on a vu les bases de comment créer un email, de comment se structurer en mini séquence, etc. Là, on va plonger un peu plus dans cette notion de mini séquence et voir comment structurer la stratégie de ventes en partant de la partie où les gens vous rencontrent et on arrive à la partie de l'autre, c'est comment ils vont acheter. Donc premièrement, commençons par parler d'une stratégie de segmentation simple. La segmentation, ça n'est partie de ces choses-là, c'est comme le split testing, tout le monde en parle, personne ne le fait, la zone pour laquelle personne ne le fait, c'est parce que c'est mal expliqué, c'est trop compliqué, etc. On a pu par des business, 84% d'entre vous qui m'écoutait, avait juste besoin des stratégies très simples de segmentations. Donc, disons que tant que vous avez moins de 30 000 personnes sur votre liste email, vous allez pouvoir utiliser la stratégie de segmentation que je vais vous présenter maintenant. Au-delà de 30 000 abonnés sur votre liste email, ça peut falloir le coup de développer des stratégies beaucoup plus avancées, beaucoup plus subtiles, si vous êtes car four, vous allez les segmenter de façon plus avancée. Pour la plupart des petits entreprises, faites simple, faites pratique, c'est mieux d'avoir une stratégie qui fonctionne que une stratégie complexe qui ne fonctionne pas. Voilà quoi ça sent ? Vous avez une signe liste générale. Vous en voyez des emails à cette liste, comme on l'a vu tout à l'heure, email de contenu, etc. Ensuite, vous allez en envoyer des emails de segmentation. Le but de l'image de segmentation, c'est de segmenter, c'est-à-dire de déterminer qui sont les personnes dans votre liste, qui sont intéressées par telle ou telle thématique sur laquelle vous allez vendre un produit. Les gens qui ont été identifiés comme des prospects pour telle ou telle produit vont être tagués. Donc on va les marquer dans l'autorépendant, je vous expliquerai de tout à l'heure comment faire. On va les taguer comme étant intéressé par la thématique. Par exemple, marketing magnate, vous avez un tag intéressé par mes prestations sur la pub Facebook, vous avez un tag intéressé par le copywriting, vous avez un tag intéressé par le split testing, etc. L'idée étant de marquer les gens qui sont intéressés par telle thématique et de leur envoyer directement des emails de vente. Vous pouvez avoir ici la construction des emails là peuvent être des emails de prévente, ici vous avez des emails de vente, etc. Donc l'idée étant au lieu d'envoyer des emails de vente à tout le monde, on va d'abord identifier les gens qui sont intéressés par cette thématique. Agenc vous avez évidemment différentes emails de segmentation que vous allez envoyer, et taguer les gens de différentes façons avec différentes séquences de vente, etc. Mais si on a un seul tunnel, une fois que les gens recevraient les emails de vente, le but c'est de les envoyer sur la page de vente et de faire la vente. Et une fois que les gens ont vu la page de vente, vous allez envoyer les emails de relance. Donc là les emails de relance servent à donner du urgence, etc. On va tout à l'heure exactement comment ça fonctionne. Ici vous avez la stratégie de segmentation de base. Vous, essentiellement, vous avez deux niveaux, premier niveau, enfin trois niveaux. En fait vous avez la liste générale, premier niveau, niveau 1, niveau 2, pas de coup. Niveau 1, liste générale, niveau 2, vous avez le tag des gens qui sont intéressés par la thématique, niveau 3, vous avez le tag des gens qui sont intéressés par le produit qui ont cliqué sur la page de vente qui ont démontré à l'intérêt particulier. Ça c'est un exemple plus concret, mais c'est la même idée. Comment est-ce qu'on va vendre une formation comme celle-ci via un webinaire? Par exemple. Ici, les emails de segmentation, c'est les emails de webinaire. Donc je considère que j'envoie l'annonce pour le webinaire à toute ma liste. Les gens qui sont intéressés par le webinaire sur le copywriting, par exemple ou sur la pull facebook, par exemple, sont les gens qui sont qualifiés qui sont intéressés par cette thématique. Donc là, qui sont intéressés par cette thématique, vont être tagés comme étant webinaire, vont recevoir évidemment les emails sur le webinaire en question, pour recevoir aussi des emails de lancement produit. Le webinaire ici joue le rôle similaire à la page de vente. Donc les gens vont soiler sur le webinaire et ensuite sur la page de vente, soit être directement voyée sur la page de vente, soit reçoit leur replay du webinaire, etc. Donc là, sur le comportement des gens, ils vont oui ou non, on va le webinaire en direct et oui ou non, on va à leur replay. Mais ça ne me donne pas la même idée ici. Vous avez une interaction sur ce que c'est élément et ensuite on va taguer les gens qui ont vu la page de vente comme étant intéressés. Et on va leur envoyer des emails du relance beaucoup plus agressif. C'est veut dire que les gens qui sont intéressés vont progresser de façon naturelle de ça à ça sur les trois niveaux. Les gens qui ne sont pas du tout intéressés par la thématique, vont juste recevoir quelques emails sur le webinaire et ne vont pas être harcelés d'y mail. Les gens qui ont vu le webinaire, mais qui ne sont pas du tout intéressés par le produit, qui sont juste des touristes, vont juste recevoir les emails de webinaire et sur le produit. Mais c'est tout. Les gens qui sont les plus intéressés qui ont cliqués sur le webinaire, qui ont cliqués sur leur replay, qui ont cliqués sur la page de vente, vont être tagés comme un intérêt. On va essayer une liste beaucoup plus réduite par rapport à ça, mais qui va être beaucoup plus ciblé et qui va être beaucoup le performant et on va leur envoyer des emails du relance. Ce qu'il y a des gens qui ont eu des emails du relance agressif à l'institut général, ça va confler tout le monde parce que vous voulez harceler des emails. Mais les gens qui sont intéressés par votre produit, ils essayent activer de décider si vous y enlvez vont acheter votre produit. Les emails de relance ne sont pas un problème pour eux, c'est à bénéfice. Et donc on arrive à la bute de la segmention, le but de la segmention c'est envoyé aux gens des emails qu'ils sont en vidre ce voire. Si vous enlvez aux gens des emails qui n'ont pas envie de recevoir, ils vont pas les lire. Vous pourrez jamais forcer les gens à lire vos emails. Donc ici, on a trois niveaux et vraiment je vous conseille pas d'avoir plus de trois niveaux. Parfois même si vous avez vraiment une toute petite liste de moins de 5000 personnes, peut-être fait de niveaux, avec une liste générale et une liste des gens qui sont intéressés. Et on ressentait seulement mettre les emails de relance à la suite de ceci, ce que je faisais au départ sur la séduction quand j'avais une petite liste, maintenant j'ai une liste plus grande, j'ai plus de niveaux. Pourquoi ? Parce que comme j'ai plus de produits, c'est de plus en plus important de ne pas cramer la liste. Et ça vous permet d'avoir des gens qui peuvent rester dans une usateur générale et avoir des lancements de produits vraiment agressifs avec, voilà, ici, on aura en tout les personnes qui suivent ensemble de la séquence. Vous allez voir une douze en dîmes et il s'est qu'on se qui est pas intéressé, mais on se voit trois. Donc les principes de base pour résumer, c'est d'abord disantifier les prospects les plus intéressés par une offerte. La métaphore visuelle que l'utilise à tuer, c'est le vélo main. Donc vous êtes dans la salle, vous dites qui est intéressé par le copywriting. Vous allez avoir 30% des gens qui vont lever la main au disant, moi, je suis intéressé. Les gens qui sont intéressés, vous allez leur envoyer plus d'éléments, ils ne sont pas intéressés, vous dites, ok, il est très cru qui va. Qui est intéressé par la pub Facebook ? Deuxièmement, aspect psychologique, vous allez donner aux gens le contrôle de ce qu'ils reçoivent. Donc les gens qui se sont inscrits à votre webinaire, trouvent ça va faire de temps normal que vous leur envoyez des emails de relance sur le webinaire, parce qu'ils se sont proactivés. Les gens qui sont passivesment inscrits à votre liste, vous recevez moins d'immels, et si vous leur envoyez trois d'immels, si vous leur envoyez un email tous les deux jours, alors qu'ils ne l'ont pris aucune action, ils vont avoir l'impression que vous voulez les arceler un petit peu. Les gens qui ont pris une action proactif pour demander que vous leur envoyez des emails, si vous leur envoyez un email tous les jours, ils ont pris l'action proactif. Donc ils ont l'impression d'avoir le contrôle. Et bien souvent, quand je suis vraiment arcelée les gens d'immels, parce que parfois c'est nécessaire pour faire l'avantage, parfois c'est pertinent en termes de conversion d'arceler les gens d'immels, vous voyez un email par jour pendant dix jours, généralement, je proactivais, je leur dirais, si vous ne voulez plus revoir les emails, cliquez ce lien. Et donc, c'est que le lien, ils vont retirer du tag et ils vont être renvoyés sur le niveau supérieur. Donc ici, je harcède les gens, cliquez ce lien si vous avez décidé que vous voulez pas acheter le produit, vous mettez je vous renvoie ici dans la liste générale, ou éventuellement je vous renvoie dans le tag intérêt. Aspect pratique, vous pouvez vendre très agressivement sans brûler votre liste. Le problème, c'est que la valeur de votre liste est diminue, si les gens arrêtent de vos emails, comment est-ce que vous faites pour envoyer beaucoup d'imails sans craindre votre liste ? Vous s'églumenter, de façon très simple, sur une elle en trois étapes. La mise en place technique, je ne vais pas entrer dedans, parce que vraiment, j'ai pas envie de faire un tutoriel sur chaque authoréponder qui existe, ce que ça dépend de l'autoréponder que vous utilisez. Selon les authoréponder, vous allez soit créer des soulistes. C'est l'exemple, par exemple, sur les authoréponder, les plus simples du type Aweber. Vous allez ici avoir une liste principale, une liste intéressée, et une liste prospect qui sont vraiment très qualifiés. Et à chaque fois, vous allez avoir un système où vous retirez les gens de la liste précédente quand ils rentrent sur la liste suivante. Les gens qui sont inscrits à votre webinaire, vous les retirez de la liste précédente et vous les ajoutez à la liste webinaire. Les gens qui vont acheter le produit, vous les retirez de la liste relance, et vous les ajoutez à la liste produit, etc. C'est une façon qui fonctionne, c'est juste un peu plus en comprend bien souvent, donc vous pourrez faire des choses moins complexes. Mais ce que vous allez faire si vous avez un MailChimp Basique, un Aweber, un SEO, un authoréponder, fonctionne aussi comme ça, etc. Le niveau supérieur, c'est le système de tag, c'est ce qui existe sur Entraport, InfusionSurf, Exxist, aussi sur Active Campaign. Vous allez pouvoir taguer les gens, donc c'est plus flexible et ça fonctionne mieux et vous allez avoir moins d'anomalie et c'est plus simple à utiliser. Et le niveau souvent, c'est le niveau d'automation, de séquence. Donc ça, c'est vraiment le système que moi j'utilise sur Active Campaign. Vous pouvez le utiliser sur différents outils comme Entraport, etc. qui là réfléchit de façon différente. Et essentiellement, là, vous pouvez toujours mettre en place le même système, la mise en place technique sera différente. Moi vraiment, d'un point de vue personnel, j'utilise Active Campaign. Que je trouve un excellent outil que je vous recommande et je vous mets le lien ici, je vais mettre le lien dans la page de Sponus, MarketingManias.fr, SlashGo, Active Campaign. Évidemment, c'est un lien infillier. Si vous ne voulez pas me donner de l'argent. Donc là, en l'opituant si vous achetez Active Campaign via ce lien, j'en recevrai une petite commission sur l'avantage parce que c'est matériel. C'est à voir les gens qui prennent le qui clique sur le lien et les gens qui achètent le programme derrière. J'en tire pas grand chose. C'est pas ça qui me fait vivre. Si vous ne voulez pas me donner de commission, vous pouvez y aller directement dans les deux cas. Vous ne perez pas plus cher au moins cher. Ça ne change rien. Si vous passez par le lien, j'ai une petite commission. Je ne recommande pas Active Campaign pour la commission parce que franchement, c'est pas ça qui me fait vivre. Moi, je l'utilise. Je l'adore. Je trouve que c'est un programme très intéressant. Voilà ce que je vous recommande. Si vous n'avez pas encore choisi d'autres répondeurs, vous conseille de considérer très franchement Active Campaign parce qu'il n'est pas beaucoup plus cher que les autres. Il est beaucoup plus accréable à utiliser, beaucoup plus efficace. Si vous avez déjà notre répondure, si je vais déjà une liste quelque part, c'est pas forcément la peine de faire l'immigration. Sauf si vous êtes sur Azure et Podeur ou un truc vraiment pourri comme ça et que vous voulez vraiment faire l'immigration. Voilà. Ça m'intéresse pas tant que ça, dans le détails technique. Si vous avez vraiment une question technique, vous voulez me poser une question, vous allez là sur le groupe Facebook, et on n'en a pas le rensembl. Si vous voulez avoir un retour sur le différents outils, etc. La plupart sont plus ou moins équivalents les uns avec les voies, certains sont plus faciles à utiliser, etc. Si vous voulez pas vous prendre la tête, vous conseille Active Campaign, première lui avec mon lien, je touche rien de commission. Pour les lieux, sans mon lien, je touche pas de commission, etc. C'est tout ce que j'ai envie de dire sur la question technique. Si vous voulez des questions techniques supplémentaires, vous pouvez poser des questions sur le groupe Facebook. Et si vous êtes très nombreux à utiliser Active Campaign et à vous poser la question, etc. C'est possible que je fasse un tutoriel précis sur cette outilat que je connais bien, pour expliquer comment mettre en place cette technique dans Active Campaign. Si il est de l'intérêt, poser la question sur Facebook, sur le groupe, et puis on verra ou pour peut-être mettre quelque chose en place là-dessus. Pour le moment, je sais. Voilà. Je préfère que vous débrouillez tout seul. Je verrai si il y a vraiment des besoins là-dessus, selon vos soucis pour le mettre en place d'un point de vue technique. C'est fini sur la technique. Parle maintenant, de la séquence prévente, c'est que, qu'est-ce qu'il doit rentrer dans la séquence à différents moments ? Premièrement, l'objectif d'une séquence prévente, c'est de ciblez un problème spécifique. Donc l'objectif d'avoir une liste générale qui est intéressée par une thématique et de ciblez la liste sur un problème très précis. Dans l'exemple pour être, je veux ciblez les gens qui font de la pub Facebook mais qui ne sont pas rentables. La lignée, ça pourrait être les segmentés avec un tutoriel sur comment rentabiliser vos campagnes, un webinaire sur comment retabliser vos campagnes, etc. Extrater. Timmilités. J'ai une liste global sur la séduction. Je veux ciblez les gens qui sont timides pour leur vendre d'ailleurs un produit sur la timmilité. Productivité. J'ai une liste, disons, sur un truc très large comme l'entrepreneuriel, le développement personnel, etc. qui ont des listes très large, sur lequel vous allez voir du mal le faire une vente. Vous allez se augmenter les gens. En disant, voilà, j'ai fait un webinaire sur la productivité. Vous allez uniquement se segmenter les gens qui, pour le moment dans le moment présent, sont intéressés par le problème de l'atimmilité. C'est vraiment ça. C'est trouvé le problème précis que les gens rencontrent. Ensuite, vous allez recontextuiser le problème. Donc, ça c'est la prévente. Vous allez développer le problème. Vous allez dire, ok, donc si vous n'êtes pas productif, c'est pour tel ou tel élément, etc. Vous allez mettre tout entadiellement, ou si vous n'êtes pas rentable sur Facebook, c'est parce que vous ne faites pas ça, faites pas ça, faites pas ça, etc. Donc, vous développez le problème. On a profondé les choses. Et ensuite, on va démontrer la compréhension du problème et de sa solution avec ce qu'on a déjà vu dans la formation. Je ne reviens pas dessus. Éfait une loi, maquillisation, étude de cœur, etc. On va avoirvé le problème. Donc, on va montrer que le problème et urgent, il faut attaquer le problème maintenant. C'est maintenant le moment d'agir, etc. Et les gens qui vont être intéressés par ce, etc. Le monde là, c'est les gens qui vont être segmentés. Dans, je veux, à la même éliminie de productivité maintenant, où je veux, en général, en utilisant les plus fesses, que maintenant. Ensuite, vous avez la séquence de ventes qui arrivent après sur la, sur la gente qui ont été préselectionnée par la séquence de segmentation. Et là, l'objectif, ça va être de renvoyer les prospects vers votre page de ventes, bien sûr, de mécaniser le problème et la solution. Ça va être, d'introduire les bénéfices de votre produit et ses fonctions. Donc, de décrire le produit, ça va être d'accentsuer la différenciation de votre produit, dire en quoi c'est unique et dire en quoi c'est urgent pour quoi agir maintenant. Si vous avez une séquence qui est en, en c'est un course de l'orcement punctuel. Mais, ton, quand vous l'en sait, une formation, vous l'enveu l'enfinissez à un produit sur une journée punctuelle, vous voulez dans votre séquence de ventes insister sur le fait que il y a une deadline et que ça se finit. Crédibiliser vos promesses, comme toujours, étudier de cas, etc. Et témoignage, ce genre de chose. Troisièmement, séquence de relance. Donc, on a eu séquence de prévente, séquence de ventes, séquence de relance. C'est les gens qui ont été intéressés par le produit, qui, ça, à peu près, est ce que le produit propose, mais qui n'ont pas encore acheté. On sait que ces gens sont intéressés par le produit de façon plus ou moins égu, mais ils n'ont pas encore acheté. Comment est-ce qu'on va pousser ces gens à acheter, plusieurs choses. Premièrement, on va encore, le renvoyer évidemment, on va à la page de ventes. On va attaquer les objections directement. Donc, bien souvent, dans la séquence de relance, on va avoir un email pour chaque objection et, possément, à la fin, avoir un email général qui rassemble toutes les objections un un, mais on va attaquer les objections. Je n'ai pas le temps. Est-ce que je sais que ça marche pour moi, etc. On a fait une vidéo sur les objections dans la formation, toutes ces objections que vous allez attaquer dans la page de ventes, vous pouvez faire à chaque fois un email sur chaque objection et le attaquer un un un. C'est boom, boom, boom, attaquer les emails, les objections imparants sur chaque email. De toute façon, parce que si les gens n'ont pas acheté votre produit, parce qu'ils ont vaguement l'impression que ça s'applique pas trop dans leur marché, etc. Là, vous allez les faire, ça soit sur une chaise, mais t'as fréquemment, il va dire, écoute, tu crois que ce produit ne s'applique pas dans ton marché, bah voilà, ma chambre, ton marché, dans tel marché, dans tel marché, ça fonctionne. Et du coup, vous allez attaquer l'objectif directement et les convacres. Accentuez l'urgence, donc là, on a commencé à introduire l'urgence de la séquence de ventes qui, ici, vous allez vous pouvez faire des emails entiers, pour dire, attention, ça se ferme ce soir, ça ferme dans deux jours, c'est la dernière chance pour acheter avec le prix augment, etc. T'actique très utilisée parce qu'elle fonctionne.

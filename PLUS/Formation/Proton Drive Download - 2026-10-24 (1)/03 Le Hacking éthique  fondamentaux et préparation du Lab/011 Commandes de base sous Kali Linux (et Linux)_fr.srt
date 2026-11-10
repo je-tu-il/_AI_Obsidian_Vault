@@ -1,0 +1,1332 @@
+1
+00:00:00,000 --> 00:00:06,000
+On continue toujours sur la mise en pratique de Kali linux et je repars IE6 sur mon gestionnaire de
+
+2
+00:00:06,000 --> 00:00:09,000
+fichiers ou je suis dans le dossier personnel de la slash root.
+
+3
+00:00:10,000 --> 00:00:14,000
+Une petite remarque parce que je ne l'ai pas dit dans la vidéo précédente, mais qu'Alice sera mise
+
+4
+00:00:14,000 --> 00:00:15,000
+à jour si ce n'est pas déjà fait.
+
+5
+00:00:15,000 --> 00:00:20,000
+Au moment ou vous regardez cette vidéo et le répertoire personnel des susceptibles de changer, ça peut
+
+6
+00:00:20,000 --> 00:00:20,000
+être.
+
+7
+00:00:20,000 --> 00:00:27,000
+Par exemple ici ca lit ou home ou je ne sais trop quoi car l'identifiant root ne sera pas toujours utilisé
+
+8
+00:00:27,000 --> 00:00:33,000
+dans Cali pour des mesures justement de sécurité pour ne pas se connecter directement en tant qu'administrateur
+
+9
+00:00:33,000 --> 00:00:39,000
+mais en tant qu'utilisateur possédant des droits administrateur qu'il peut donner lorsqu'il en a besoin.
+
+10
+00:00:39,000 --> 00:00:40,000
+Mais ça ne changera rien.
+
+11
+00:00:40,000 --> 00:00:42,000
+Il y aura la même principe qui s'appliquera toujours.
+
+12
+00:00:42,000 --> 00:00:43,000
+Et alors?
+
+13
+00:00:43,000 --> 00:00:50,000
+Je vais juste enlever cette fenêtre et repartir sur l'espace racine sur le chemin Racine qui commence
+
+14
+00:00:50,000 --> 00:00:54,000
+par Slash sous Linux et qui contient plusieurs dossiers.
+
+15
+00:00:54,000 --> 00:00:56,000
+On dit souvent que sous Linux tout est fichier.
+
+16
+00:00:57,000 --> 00:01:03,000
+Et bien c'est vrai dans le sens ou vous voyez par exemple le dossier bin qui contient les fichiers binaires,
+
+17
+00:01:03,000 --> 00:01:06,000
+les fichiers exécutables par défaut du système KALI.
+
+18
+00:01:06,000 --> 00:01:11,000
+On y retrouve notamment air crack qu'on utilisera des fichiers de décompression, divers fichiers.
+
+19
+00:01:11,000 --> 00:01:17,000
+Vous voyez que nous pouvons utiliser et que nous utiliserons pour certains d'entre eux dans la suite
+
+20
+00:01:17,000 --> 00:01:17,000
+de secours.
+
+21
+00:01:17,000 --> 00:01:19,000
+Ce sont des fichiers.
+
+22
+00:01:19,000 --> 00:01:24,000
+Si je reviens on a boot qui est pour tout ce qui est démarrage du système.
+
+23
+00:01:24,000 --> 00:01:25,000
+On a un dev, on a UTC.
+
+24
+00:01:25,000 --> 00:01:30,000
+Pour les configurations on a home, ce qui est justement le dossier permettant à chaque utilisateur
+
+25
+00:01:30,000 --> 00:01:31,000
+d'avoir son espace personnel.
+
+26
+00:01:31,000 --> 00:01:37,000
+Ici vous aurez probablement quelque chose aussi, vous avez les bibliothèques de codes, et cetera Vous
+
+27
+00:01:37,000 --> 00:01:39,000
+avez proc pour tout ce qui est les processus.
+
+28
+00:01:39,000 --> 00:01:44,000
+Ici ce sont les identifiants des processus et vous voyez que un processus est sous forme de dossier
+
+29
+00:01:44,000 --> 00:01:45,000
+et de fichier.
+
+30
+00:01:45,000 --> 00:01:47,000
+Vous avez notamment le statut, et cetera.
+
+31
+00:01:47,000 --> 00:01:50,000
+Divers information que bien sûr le système utilise.
+
+32
+00:01:50,000 --> 00:01:55,000
+Nous, on ne va pas forcément s'amuser à toucher à ces fichiers, ce qui serait d'ailleurs contre productif
+
+33
+00:01:55,000 --> 00:01:58,000
+car un petit peu risqué pour le bien être du système.
+
+34
+00:01:58,000 --> 00:02:01,000
+On a également le dossier Var pour tous les fichiers variables.
+
+35
+00:02:01,000 --> 00:02:07,000
+On utilisera notamment le fichier var www qui nous permettra d'héberger un site web plus tard dans ce
+
+36
+00:02:07,000 --> 00:02:08,000
+cours.
+
+37
+00:02:08,000 --> 00:02:12,000
+Voilà donc pour la petite introduction par rapport à ce système de fichiers Linux.
+
+38
+00:02:13,000 --> 00:02:16,000
+Vous serez probablement souvent dans ce fichier dans ce dossier.
+
+39
+00:02:16,000 --> 00:02:20,000
+Slash root et je lui garde un petit peu de côté.
+
+40
+00:02:20,000 --> 00:02:22,000
+Je vais retourner dans mon terminal.
+
+41
+00:02:22,000 --> 00:02:24,000
+Je vais faire contrôles.
+
+42
+00:02:24,000 --> 00:02:24,000
+Plus.
+
+43
+00:02:24,000 --> 00:02:26,000
+Plus pour qu'on y voit quelque chose.
+
+44
+00:02:26,000 --> 00:02:28,000
+Un petit peu agrandir la fenêtre également.
+
+45
+00:02:28,000 --> 00:02:31,000
+Et nous allons utiliser celui ci dans cette vidéo.
+
+46
+00:02:31,000 --> 00:02:36,000
+Pour commencer, c'est souvent lorsqu'on installe un système Linux ou du moins si on ne l'a pas utilisé
+
+47
+00:02:36,000 --> 00:02:42,000
+depuis un certain temps, on aimerait mettre à jour les différents programmes qui sont installés sur
+
+48
+00:02:42,000 --> 00:02:43,000
+ce système.
+
+49
+00:02:43,000 --> 00:02:49,000
+Pour cela on commence par taper la commande sudo app étirée get update.
+
+50
+00:02:50,000 --> 00:02:51,000
+Quoi on tape sudo?
+
+51
+00:02:51,000 --> 00:02:56,000
+Et bien justement pour dire qu'on lance la commande en tant qu'administrateur.
+
+52
+00:02:56,000 --> 00:03:02,000
+Ici on est déjà connecté en tant qu'utilisateur administrateur root.
+
+53
+00:03:02,000 --> 00:03:04,000
+Ça ne changera donc pas grand chose.
+
+54
+00:03:04,000 --> 00:03:08,000
+Mais si vous vous êtes connecté sous un autre utilisateur, par exemple Kali ou Michel ou je ne sais
+
+55
+00:03:08,000 --> 00:03:13,000
+quoi, et bien vous aurez potentiellement besoin de taper certaines commandes en tant qu'administrateur.
+
+56
+00:03:13,000 --> 00:03:18,000
+C'est la même chose qu'avec Windows quand il vous lance cette petite fenêtre qui vous dit Voulez vous
+
+57
+00:03:18,000 --> 00:03:19,000
+lancer ce programme en tant qu'administrateur?
+
+58
+00:03:19,000 --> 00:03:20,000
+Oui ou non?
+
+59
+00:03:20,000 --> 00:03:22,000
+Et bien ici, on le dit explicitement.
+
+60
+00:03:22,000 --> 00:03:29,000
+Lance moi cette commande en tant qu'administrateur et c'est notamment nécessaire pour faire les mises
+
+61
+00:03:29,000 --> 00:03:29,000
+à jour.
+
+62
+00:03:30,000 --> 00:03:35,000
+La commande update ne va pas en fait mettre à jour concrètement nos différents paquets.
+
+63
+00:03:35,000 --> 00:03:40,000
+Donc programme sur le système, mais elle va mettre à jour la liste des paquets disponibles qui peuvent
+
+64
+00:03:40,000 --> 00:03:41,000
+être mises à jour.
+
+65
+00:03:42,000 --> 00:03:46,000
+En l'occurrence, c'est comme si maintenant on avait un programme disons ou wireshark qu'on utilisera
+
+66
+00:03:46,000 --> 00:03:46,000
+plus tard.
+
+67
+00:03:46,000 --> 00:03:48,000
+Qui est un analyseur réseau.
+
+68
+00:03:48,000 --> 00:03:49,000
+Je ne sais pas ou il est.
+
+69
+00:03:49,000 --> 00:03:50,000
+Je crois qu'il est ici.
+
+70
+00:03:51,000 --> 00:03:56,000
+Voilà, si on veut le mettre à jour, il faut déjà avoir une information qui nous dit attention, ce
+
+71
+00:03:56,000 --> 00:03:57,000
+programme peut être mis à jour.
+
+72
+00:03:57,000 --> 00:03:59,000
+Il y a une nouvelle version.
+
+73
+00:03:59,000 --> 00:04:00,000
+Eh bien, c'est ce qu'on va faire ici.
+
+74
+00:04:00,000 --> 00:04:07,000
+On va chercher les nouvelles versions disponibles des différents programmes qui sont installés sur Kali.
+
+75
+00:04:07,000 --> 00:04:14,000
+Et vous voyez qu'on fait cela en se connectant à un site qui va nous afficher ces dernières versions.
+
+76
+00:04:14,000 --> 00:04:16,000
+Alors chez moi, c'est assez rapide parce que je viens de le faire.
+
+77
+00:04:16,000 --> 00:04:19,000
+Donc ça ne sera pas forcément la même chose que chez vous.
+
+78
+00:04:19,000 --> 00:04:25,000
+Et une fois qu'on a mis à jour cette liste de paquets, eh bien on va pouvoir faire la mise à jour concrète.
+
+79
+00:04:25,000 --> 00:04:29,000
+Pour cela, je reprends ma commande précédente avec la flèche haut du clavier.
+
+80
+00:04:29,000 --> 00:04:35,000
+Vous voyez qu'on peut en fait naviguer à travers les différentes commandes pour aller plus vite et ainsi
+
+81
+00:04:35,000 --> 00:04:37,000
+les reprendre, notamment lorsqu'elles sont similaires.
+
+82
+00:04:37,000 --> 00:04:45,000
+Et au lieu de update on va taper upgrade upgrade lui va dire va nous dire à regarder, il y a tel ou
+
+83
+00:04:45,000 --> 00:04:52,000
+tel paquet, tel ou tel logiciel installé qui peuvent être mises à jour et on peut ainsi le faire.
+
+84
+00:04:52,000 --> 00:04:55,000
+Alors chez moi, ce n'est pas vraiment le cas parce que, comme je le disais avant, je l'ai déjà fait.
+
+85
+00:04:55,000 --> 00:04:59,000
+Mais vous aurez sans doute ici une partie qui vous dira que.
+
+86
+00:04:59,000 --> 00:05:05,000
+Tel ou tel programme peut être mis à jour et vous aurez à taper grand au clavier puis entrée pour faire
+
+87
+00:05:05,000 --> 00:05:08,000
+la mise à jour ou petit n pour annuler.
+
+88
+00:05:08,000 --> 00:05:12,000
+Chez moi il me dit que zéro sont à mettre à jour, zéro sont installés, et cetera.
+
+89
+00:05:12,000 --> 00:05:14,000
+Donc c'est tout bon, c'est a jour.
+
+90
+00:05:14,000 --> 00:05:16,000
+Si chez vous ce n'est pas le cas, vous pouvez le faire.
+
+91
+00:05:16,000 --> 00:05:20,000
+Mais note importante, vous n'êtes pas obligé de tout mettre à jour.
+
+92
+00:05:20,000 --> 00:05:26,000
+Les développeurs de Kali eux mêmes ne proposent pas à tout le monde d'installer Kali comme système de
+
+93
+00:05:26,000 --> 00:05:31,000
+base de tous les jours, mais plutôt de l'installer et de l'utiliser ponctuellement pour divers tests
+
+94
+00:05:31,000 --> 00:05:31,000
+d'intrusion.
+
+95
+00:05:31,000 --> 00:05:37,000
+Vous n'avez donc pas besoin de mettre tout systématiquement à jour et de faire très attention à cela,
+
+96
+00:05:37,000 --> 00:05:39,000
+notamment parce que ça peut planter.
+
+97
+00:05:39,000 --> 00:05:44,000
+Malheureusement, certaines mises à jour peuvent rendre des programmes, des conseils obsolètes.
+
+98
+00:05:45,000 --> 00:05:49,000
+Je referme la parenthèse pour nettoyer en quelque sorte le terminal.
+
+99
+00:05:49,000 --> 00:05:55,000
+On appuie sur Control L et vous voyez qu'on nettoie la fenêtre nettoie entre guillemets parce que en
+
+100
+00:05:55,000 --> 00:05:57,000
+fait, on n'entend pas grand chose, on descend tout simplement.
+
+101
+00:05:57,000 --> 00:06:03,000
+Vous voyez que ma souris je peux remonter, mais c'est pratique pour faire un petit nettoyage rapide.
+
+102
+00:06:03,000 --> 00:06:09,000
+On n'en a pas parlé encore, mais ce que vous voyez ici, notamment sur le début de la ligne en rouge,
+
+103
+00:06:09,000 --> 00:06:12,000
+et tout cela d'ailleurs, c'est ce qu'on appelle le prompte.
+
+104
+00:06:12,000 --> 00:06:17,000
+Sous Linux, il nous affiche ici le nom d'utilisateur connecté, le nom de la machine en question.
+
+105
+00:06:18,000 --> 00:06:23,000
+Et en bleu, c'est une partie dynamique du compte qui nous affiche le répertoire courant.
+
+106
+00:06:23,000 --> 00:06:27,000
+Car, figurez vous, notre terminal ici se trouve dans un répertoire.
+
+107
+00:06:27,000 --> 00:06:32,000
+On peut donc exécuter des commandes comme si on était lié à un répertoire donné.
+
+108
+00:06:32,000 --> 00:06:38,000
+Et ce répertoire tile d'ici, représenté par ce caractère, indique qu'on est dans le répertoire personnel.
+
+109
+00:06:38,000 --> 00:06:39,000
+Et devinez quoi?
+
+110
+00:06:39,000 --> 00:06:42,000
+C'est celui qu'on avait déjà vu et qui est justement ouvert ici.
+
+111
+00:06:44,000 --> 00:06:50,000
+Si je tape la commande pwd et bien on nous dit dans quel répertoire précisément on est.
+
+112
+00:06:50,000 --> 00:06:53,000
+Ça c'est un chemin relatif comme on l'appelle, et ça, c'est un chemin absolu.
+
+113
+00:06:54,000 --> 00:06:57,000
+On est donc bien dans Slash, le fameux dossier Racine.
+
+114
+00:06:58,000 --> 00:07:01,000
+Et puis dans le dossier root, le même que l'on voit ici.
+
+115
+00:07:01,000 --> 00:07:08,000
+Si je tape donc ls pour lister les dossiers et les fichiers du répertoire courant et bien regarder,
+
+116
+00:07:08,000 --> 00:07:10,000
+on voit desktop dans l'autre, et cetera.
+
+117
+00:07:10,000 --> 00:07:13,000
+Les dossiers que l'on voit justement ici.
+
+118
+00:07:13,000 --> 00:07:16,000
+Puisque comme dit le terminal et dans ce dossier virtuellement.
+
+119
+00:07:18,000 --> 00:07:20,000
+Pour changer de dossier dans le terminal.
+
+120
+00:07:20,000 --> 00:07:24,000
+On a cédé pour Change Directory et on peut lui dire desktop.
+
+121
+00:07:25,000 --> 00:07:28,000
+Je peux taper un grand D puis appuyer sur tabulation.
+
+122
+00:07:28,000 --> 00:07:31,000
+La touche tabulation pour faire l'auto complétion.
+
+123
+00:07:31,000 --> 00:07:35,000
+Alors ici je peux appuyer deux fois pour afficher les différentes.
+
+124
+00:07:35,000 --> 00:07:37,000
+Les différents choix que j'ai avec un grandit.
+
+125
+00:07:38,000 --> 00:07:40,000
+Si je mets un eux, il me remplit automatiquement.
+
+126
+00:07:40,000 --> 00:07:42,000
+Desktop et si j'appuie sur entrée.
+
+127
+00:07:42,000 --> 00:07:49,000
+Vous voyez lorsque je disais que le prompte est dynamique ici, il est devenu dossier personnel et desktop
+
+128
+00:07:49,000 --> 00:07:51,000
+dans ce dossier personnel en l'occurrence.
+
+129
+00:07:51,000 --> 00:07:55,000
+C'est comme si j'avais fait un double clic ici sur bureau et on y voit rien.
+
+130
+00:07:55,000 --> 00:07:56,000
+Normalement il n'y a aucun fichier.
+
+131
+00:07:56,000 --> 00:07:59,000
+Si j'appuie sur ls, vous voyez qu'il est vide.
+
+132
+00:07:59,000 --> 00:08:00,000
+Il est retourné, aucun résultat.
+
+133
+00:08:01,000 --> 00:08:07,000
+De cette façon, on peut totalement automatiser nos click droit, nos copier coller, nos créations
+
+134
+00:08:07,000 --> 00:08:10,000
+de dossiers, et cetera en faisant tout dans le terminal directement.
+
+135
+00:08:11,000 --> 00:08:13,000
+Et vous allez voir tout de suite comment faire.
+
+136
+00:08:13,000 --> 00:08:21,000
+Si maintenant je tape la commande MK dir pour make directory, je peux créer un dossier.
+
+137
+00:08:22,000 --> 00:08:26,000
+Je l'appelle mon dossier et j'appuie sur entrée.
+
+138
+00:08:26,000 --> 00:08:31,000
+Et vous voyez qui s'est créé dynamiquement ici dans mon gestionnaire de fichiers et également sur le
+
+139
+00:08:31,000 --> 00:08:31,000
+bureau.
+
+140
+00:08:31,000 --> 00:08:37,000
+Car le bureau est également ce qui s'affiche ici dans desktop signifiant bureau en anglais.
+
+141
+00:08:38,000 --> 00:08:43,000
+Si j'appuie sur ls de nouveau et bien vous retrouvez un niveau ici.
+
+142
+00:08:43,000 --> 00:08:44,000
+Commande importante.
+
+143
+00:08:44,000 --> 00:08:49,000
+Donc EMC va dire et redire pour supprimer un dossier.
+
+144
+00:08:49,000 --> 00:08:54,000
+En l'occurence, si je fais rm dir mon dossier et que ce dernier est vide, je peux le supprimer.
+
+145
+00:08:55,000 --> 00:09:00,000
+On a donc vu un petit peu comment fonctionne la création de dossiers, la suppression de fichiers et
+
+146
+00:09:00,000 --> 00:09:02,000
+l'affichage de fichiers et de dossiers.
+
+147
+00:09:02,000 --> 00:09:07,000
+On veut à présent créer un fichier et là, il y a plusieurs manières de faire sous Linux, dont une
+
+148
+00:09:07,000 --> 00:09:13,000
+qui n'était pas censée être utilisée pour cela à la base, mais qui est très populaire et qui est deutsche
+
+149
+00:09:13,000 --> 00:09:15,000
+monfichier par exemple.
+
+150
+00:09:15,000 --> 00:09:16,000
+On peut lui donner une extension.
+
+151
+00:09:16,000 --> 00:09:17,000
+TXT.
+
+152
+00:09:17,000 --> 00:09:21,000
+Et vous voyez que cette fois ci on a créé ce fichier ici.
+
+153
+00:09:22,000 --> 00:09:23,000
+Il est vide, il ne contient rien.
+
+154
+00:09:23,000 --> 00:09:28,000
+On peut bien sûr ajouter du contenu dans cette espèce de petit bloc notes qui s'appelle Moz Pad.
+
+155
+00:09:29,000 --> 00:09:31,000
+Mais on ne va pas le faire via l'interface.
+
+156
+00:09:31,000 --> 00:09:34,000
+On va tout vouloir faire depuis notre terminal.
+
+157
+00:09:34,000 --> 00:09:39,000
+Pour cela, on a des éditeurs de texte en ligne de commande que l'on peut utiliser.
+
+158
+00:09:39,000 --> 00:09:43,000
+Le plus populaire, ou en tout cas celui que j'utiliserai dans ce cours, c'est nano.
+
+159
+00:09:43,000 --> 00:09:47,000
+Et puis on lui donne un nom de fichier, en l'occurence mon fichier.
+
+160
+00:09:47,000 --> 00:09:49,000
+TXT, puisqu'on vient juste de le créer.
+
+161
+00:09:49,000 --> 00:09:55,000
+Et vous voyez que notre terminal se modifie un petit peu et on est dans l'interface de Nano qui nous
+
+162
+00:09:55,000 --> 00:09:57,000
+permet de rajouter du contenu dans ledit fichier.
+
+163
+00:09:59,000 --> 00:10:06,000
+Je tape donc du contenu ici et je vais sauvegarder ce contenu avec contrôle au.
+
+164
+00:10:07,000 --> 00:10:12,000
+Vous avez en fait un petit peu un petit menu d'aide en bas avec le caractère ici qui signifie contrôle
+
+165
+00:10:12,000 --> 00:10:14,000
+et la lettre qui signifie ensuite qu'il faut taper.
+
+166
+00:10:15,000 --> 00:10:16,000
+On nous dit nom du fichier à écrire monfichier.
+
+167
+00:10:16,000 --> 00:10:19,000
+On appuie sur entrée et nous dit une ligne écrite.
+
+168
+00:10:19,000 --> 00:10:27,000
+Très bien, on a control x pour quitter donc on appuie sur controles x et on revient à notre interface
+
+169
+00:10:27,000 --> 00:10:28,000
+classique du terminal.
+
+170
+00:10:28,000 --> 00:10:35,000
+Si j'ouvre mon fichier, vous voyez que le contenu c'est bien écrit dans le fichier OK.
+
+171
+00:10:35,000 --> 00:10:39,000
+Cherchons à présent à supprimer ce fichier au lieu de taper rm.
+
+172
+00:10:39,000 --> 00:10:41,000
+Dire, on va taper rm tout simplement.
+
+173
+00:10:41,000 --> 00:10:45,000
+Suivi du nom de fichier à supprimer et il disparait.
+
+174
+00:10:45,000 --> 00:10:49,000
+Ça, c'est donc les commandes de base pour naviguer à travers les dossiers et les fichiers.
+
+175
+00:10:49,000 --> 00:10:55,000
+On peut utiliser bien d'autres commandes, par exemple la commande DF tire et hache.
+
+176
+00:10:55,000 --> 00:10:58,000
+Je vais expliquer dans un instant ce que signifie ce tiret h.
+
+177
+00:10:58,000 --> 00:11:04,000
+La commande DF permet en fait d'afficher l'espace disque utilisé ou restant, et vous voyez si les différents
+
+178
+00:11:04,000 --> 00:11:11,000
+systèmes de fichiers, leur taille disponible, la quantité utilisée, la quantité disponible et le
+
+179
+00:11:11,000 --> 00:11:12,000
+pour centage d'utilisation.
+
+180
+00:11:12,000 --> 00:11:19,000
+Vous voyez qu'ici sur le classic slash dev sda, c'est un peu que si vous voulez, comme le C2 point
+
+181
+00:11:19,000 --> 00:11:25,000
+de Windows qui correspond à Slash sous Linux ici et qui est utilisé à 12 %, j'ai donc encore de la
+
+182
+00:11:25,000 --> 00:11:29,000
+place si jamais ici vous voyez que vous êtes à 99 %.
+
+183
+00:11:29,000 --> 00:11:33,000
+Et bien il y a potentiellement un problème et il va falloir supprimer des fichiers.
+
+184
+00:11:35,000 --> 00:11:40,000
+J'ai également la commande classique, un réseau ping qu'on a déjà vu, qui permet de faire des tests
+
+185
+00:11:40,000 --> 00:11:41,000
+de connectivité.
+
+186
+00:11:41,000 --> 00:11:47,000
+On peut par exemple pinguer le site Google fr et vous voyez qu'on a une réponse qui s'affiche.
+
+187
+00:11:48,000 --> 00:11:48,000
+On nous dit que.
+
+188
+00:11:49,000 --> 00:11:52,000
+On lui donne également le temps de réponse ici.
+
+189
+00:11:52,000 --> 00:11:53,000
+Quelques millisecondes.
+
+190
+00:11:53,000 --> 00:11:55,000
+Et pour arrêter cette commande?
+
+191
+00:11:55,000 --> 00:11:57,000
+Là encore, c'est un raccourci clavier standard.
+
+192
+00:11:57,000 --> 00:12:02,000
+Sous Linux, c'est Control C et vous voyez que la commande s'arrête.
+
+193
+00:12:02,000 --> 00:12:03,000
+Nous donne quelques statistiques.
+
+194
+00:12:04,000 --> 00:12:09,000
+Si l'on ne sait pas ce que signifie une commande ou si l'on cherche plus d'informations sur celle ci,
+
+195
+00:12:09,000 --> 00:12:15,000
+eh bien on a une commande également qui s'appelle Man pour Manuel et qui nous demande de taper ensuite
+
+196
+00:12:15,000 --> 00:12:18,000
+une commande pour laquelle on souhaite avoir de l'aide.
+
+197
+00:12:19,000 --> 00:12:24,000
+Si je tape donc man ping et bien vous voyez que j'entre dans le manuel de la commande ping et qui nous
+
+198
+00:12:24,000 --> 00:12:28,000
+donne ici la commande ping avec tous les paramètres qu'on peut lui donner.
+
+199
+00:12:29,000 --> 00:12:32,000
+Ici, les crochets signifient que c'est une commande optionnelle.
+
+200
+00:12:32,000 --> 00:12:35,000
+C'est pour cela que tout cela, je ne l'ai pas tapé avant.
+
+201
+00:12:35,000 --> 00:12:38,000
+J'ai juste tapé destination qui était google fr.
+
+202
+00:12:39,000 --> 00:12:41,000
+Je peux donc que tu disais y rester avec KANTE.
+
+203
+00:12:42,000 --> 00:12:43,000
+Si je descend un petit peu.
+
+204
+00:12:45,000 --> 00:12:54,000
+On me dit l'option c'est elle dit d'arrêter l'envoi des commandes ping au bout de compte, c'est à dire
+
+205
+00:12:54,000 --> 00:12:55,000
+au bout du nombre qu'on lui donne.
+
+206
+00:12:56,000 --> 00:12:58,000
+Alors je peux essayer cela pour quitter le nuage.
+
+207
+00:12:58,000 --> 00:13:01,000
+Appuie sur touche Q tout simplement et je tape ping.
+
+208
+00:13:01,000 --> 00:13:06,000
+Tirez C alors on va faire trois ping pour voir google fr.
+
+209
+00:13:06,000 --> 00:13:10,000
+Et regardez une fois, deux fois trois fois et la commande s'arrête.
+
+210
+00:13:10,000 --> 00:13:14,000
+C'est pour cela que je parlais avant de tirer h dans df.
+
+211
+00:13:14,000 --> 00:13:16,000
+Vous pouvez également faire man df.
+
+212
+00:13:17,000 --> 00:13:22,000
+Puis on vous dit qu'il indique l'utilisation de l'espace disque du système.
+
+213
+00:13:22,000 --> 00:13:27,000
+Et si l'on descend, on a ici les divers paramètres qu'on peut y donner.
+
+214
+00:13:27,000 --> 00:13:27,000
+Tirer?
+
+215
+00:13:27,000 --> 00:13:32,000
+Oh, c'est tout simplement pour lui dire qui nous indique les tailles de façon lisible pour les êtres
+
+216
+00:13:32,000 --> 00:13:33,000
+humains.
+
+217
+00:13:33,000 --> 00:13:38,000
+En fait, au lieu de l'afficher en 1024 et en octets, et cetera, on nous affichera en mégaoctet,
+
+218
+00:13:38,000 --> 00:13:40,000
+ce qui est bien sûr plus pratique pour nous.
+
+219
+00:13:40,000 --> 00:13:44,000
+Pour comprendre, j'appuie à nouveau sur le contrôle Q.
+
+220
+00:13:44,000 --> 00:13:49,000
+Je vous donne également aux ressources additionnelles à cette vidéo le lien vers le wiki officiel de
+
+221
+00:13:49,000 --> 00:13:54,000
+Ubuntu, qui vous explique également plusieurs commandes de base, notamment des commandes additionnelles
+
+222
+00:13:54,000 --> 00:13:56,000
+que vous devriez connaître.
+
+223
+00:13:56,000 --> 00:14:01,000
+Si vous comptez utiliser Linux de façon un peu plus stable à l'avenir, vous y retrouverez les fameuses
+
+224
+00:14:01,000 --> 00:14:03,000
+commandes MAN que l'on vient de voir avec le manuel.
+
+225
+00:14:03,000 --> 00:14:07,000
+Vous pouvez d'ailleurs taper man man pour avoir des informations sur le manuel en lui même.
+
+226
+00:14:07,000 --> 00:14:09,000
+La commande ls regarder.
+
+227
+00:14:09,000 --> 00:14:11,000
+Vous avez beaucoup de paramètres que vous pouvez également lui donner.
+
+228
+00:14:11,000 --> 00:14:16,000
+Par exemple ls tiret a qui affiche tous les fichiers, y compris ceux qui sont cachés.
+
+229
+00:14:17,000 --> 00:14:18,000
+Vous avez la commande cd qu'on a vu?
+
+230
+00:14:19,000 --> 00:14:20,000
+La commande mv également.
+
+231
+00:14:20,000 --> 00:14:23,000
+Qui existe pour déplacer un fichier ici.
+
+232
+00:14:23,000 --> 00:14:24,000
+Vous avez des exemples?
+
+233
+00:14:24,000 --> 00:14:27,000
+mV mon fichier, on le déplace dans le répertoire.
+
+234
+00:14:27,000 --> 00:14:29,000
+Par exemple la commande CP.
+
+235
+00:14:29,000 --> 00:14:32,000
+Pour copier, vous pouvez copier un fichier dans un autre répertoire.
+
+236
+00:14:32,000 --> 00:14:34,000
+Par exemple la commande RM.
+
+237
+00:14:34,000 --> 00:14:37,000
+On a vu la commande MK dire et rm dire.
+
+238
+00:14:37,000 --> 00:14:37,000
+On les a vues.
+
+239
+00:14:37,000 --> 00:14:40,000
+Vous avez la commande top qui montre la charge CPU.
+
+240
+00:14:40,000 --> 00:14:41,000
+Ça je ne voulais pas montrer.
+
+241
+00:14:41,000 --> 00:14:42,000
+C'est assez utile.
+
+242
+00:14:42,000 --> 00:14:48,000
+Dans plusieurs cas, vous tapez top et vous voyez ici l'affichage qui se met à jour directement et qui
+
+243
+00:14:48,000 --> 00:14:56,000
+montre les processus actifs avec la quantité d'utilisation notamment du CPU ici qui est le tri par défaut.
+
+244
+00:14:56,000 --> 00:14:58,000
+Alors vous voyez qu'on n'a pas beaucoup beaucoup d'informations.
+
+245
+00:14:58,000 --> 00:15:05,000
+On nous dit juste que le processus d'identifiants 1768 utilise en ce moment même 2 % du CPU.
+
+246
+00:15:05,000 --> 00:15:08,000
+Et vous avez ici des informations utiles comme le load average.
+
+247
+00:15:08,000 --> 00:15:13,000
+C'est la charge du système ou l'on vous montre les valeurs 1 à 3.
+
+248
+00:15:13,000 --> 00:15:18,000
+Le premier nombre est une moyenne de la charge calculée sur une minute, le second c'est une moyenne
+
+249
+00:15:18,000 --> 00:15:22,000
+sur cinq minutes et le troisième c'est une moyenne sur quinze minutes.
+
+250
+00:15:22,000 --> 00:15:27,000
+Et il faut en temps normal qu'elle soit en dessous de un, car si elles sont au dessus de un, ça veut
+
+251
+00:15:27,000 --> 00:15:32,000
+dire qu'il y a plus de charge que ce que le système pourrait tenir.
+
+252
+00:15:32,000 --> 00:15:35,000
+Il y a donc des processus qui seront mises en attente ici.
+
+253
+00:15:35,000 --> 00:15:36,000
+En l'occurrence, ce n'est pas le cas.
+
+254
+00:15:37,000 --> 00:15:38,000
+On est très bons.
+
+255
+00:15:39,000 --> 00:15:46,000
+Vous avez ici la quantité de mémoire disponible au total, la quantité qui est disponible.
+
+256
+00:15:46,000 --> 00:15:51,000
+La quantité utilisée s'appuie aussi sur Q pour quitter cette commande.
+
+257
+00:15:51,000 --> 00:15:56,000
+Vous avez bien sûr la commande reboot reboot pour redémarrer le système.
+
+258
+00:15:56,000 --> 00:15:59,000
+Si vous le voulez, vous avez aussi shutdown et vous avez plein d'autres commandes.
+
+259
+00:15:59,000 --> 00:16:04,000
+Je vous recommande vraiment de vous rendre sur ce site si vous le souhaitez et puis d'essayer un petit
+
+260
+00:16:04,000 --> 00:16:05,000
+peu diverses commandes.
+
+261
+00:16:05,000 --> 00:16:07,000
+Vous avez quatre, je ne l'ai pas non plus parler.
+
+262
+00:16:07,000 --> 00:16:09,000
+Qui permet d'afficher le contenu d'un fichier.
+
+263
+00:16:11,000 --> 00:16:16,000
+Vous avez signé chmod pour les droits sur les fichiers et on verra d'ailleurs certaines de ses commandes,
+
+264
+00:16:16,000 --> 00:16:17,000
+notamment sudo.
+
+265
+00:16:17,000 --> 00:16:20,000
+Encore ici, on verra certaines de ses commandes à travers ce court.
+
+266
+00:16:20,000 --> 00:16:24,000
+Sachez que si jamais vous avez besoin d'aide, vous pouvez taper man.
+
+267
+00:16:24,000 --> 00:16:28,000
+Suivi du nom de la commande ou vous rendre sur ce site pour avoir plus d'informations.
+
+268
+00:16:28,000 --> 00:16:32,000
+Juste avant de finir cette video, je voulais encore vous montrer comment naviguer dans les dossiers
+
+269
+00:16:32,000 --> 00:16:37,000
+et les sous dossiers car on le fera assez souvent dans ce cours et je trouve cela important.
+
+270
+00:16:38,000 --> 00:16:40,000
+On va donc se rendre à nouveau dans le terminal.
+
+271
+00:16:40,000 --> 00:16:46,000
+Je laisse ici mon gestionnaire de fichiers et on va créer un dossier avec MK Dir par exemple.
+
+272
+00:16:46,000 --> 00:16:53,000
+Mon dossier il se crée comme on l'a vu avant dans le bureau et on va à présent créer un sous dossier
+
+273
+00:16:53,000 --> 00:16:54,000
+dans ce dossier.
+
+274
+00:16:54,000 --> 00:16:56,000
+Alors comment est ce qu'on fait un sous dossier?
+
+275
+00:16:56,000 --> 00:16:58,000
+Et bien on a plusieurs façons de le faire.
+
+276
+00:16:58,000 --> 00:17:02,000
+Soit, dans le terminal, on fait d'abord céder mon dossier.
+
+277
+00:17:02,000 --> 00:17:04,000
+On se rend donc dans le nouveau dossier.
+
+278
+00:17:04,000 --> 00:17:06,000
+Vous voyez que je suis à présent là dedans.
+
+279
+00:17:06,000 --> 00:17:09,000
+Ou alors on pourrait directement revenir en arrière.
+
+280
+00:17:09,000 --> 00:17:14,000
+Pour cela je tape cd et justement pour revenir en arrière, il y a une commande.
+
+281
+00:17:14,000 --> 00:17:21,000
+Un argument spécial qui est point point et qui signifie le répertoire D au dessus le répertoire précédent.
+
+282
+00:17:21,000 --> 00:17:23,000
+Et regardez, je remonte dans le bureau.
+
+283
+00:17:23,000 --> 00:17:31,000
+Je peux donc a partir de maintenant faire MK lire mon dossier, faire tab et puis ici créer un sous
+
+284
+00:17:31,000 --> 00:17:31,000
+dossier.
+
+285
+00:17:32,000 --> 00:17:33,000
+Alors regardez bien.
+
+286
+00:17:34,000 --> 00:17:43,000
+Je suis dans le bureau, je crée un dossier dans le dossier actuel qui se trouve dans desktop qui est
+
+287
+00:17:43,000 --> 00:17:46,000
+mon dossier, c'est à dire celui ci et je l'appelle sous dossier.
+
+288
+00:17:47,000 --> 00:17:52,000
+Si j'appuie sur Entrée situé dans l'interface, j'ai bel et bien mon sous dossier qui s'est créé ici.
+
+289
+00:17:52,000 --> 00:17:57,000
+Il faut donc bien suivre par rapport à là ou on est dans le prompte, là ou ce terminal se trouve et
+
+290
+00:17:57,000 --> 00:17:59,000
+les chemins qu'on donne ici.
+
+291
+00:17:59,000 --> 00:18:04,000
+Il y a une façon facile de le faire sans se tromper à coup sûr.
+
+292
+00:18:04,000 --> 00:18:07,000
+Par exemple, si je vais dans mon dossier personnel, le fameux tilde.
+
+293
+00:18:08,000 --> 00:18:11,000
+Et si ici je voulais faire la même commande que précédemment.
+
+294
+00:18:11,000 --> 00:18:13,000
+M k dire mon dossier sous dossier.
+
+295
+00:18:13,000 --> 00:18:19,000
+Eh bien on va me dire impossible de créer le répertoire car mon dossier n'existe pas dans le dossier
+
+296
+00:18:19,000 --> 00:18:20,000
+personnel tilde.
+
+297
+00:18:20,000 --> 00:18:27,000
+En effet, si ici je me rends dans slash root qui est pour rappel ce dossier personnel, je n'ai pas
+
+298
+00:18:27,000 --> 00:18:27,000
+mon dossier.
+
+299
+00:18:28,000 --> 00:18:32,000
+De ce fait, on peut quand même le faire si on tape cd slash.
+
+300
+00:18:32,000 --> 00:18:36,000
+On part donc de tout début de la racine root slash.
+
+301
+00:18:36,000 --> 00:18:40,000
+Et là par exemple on peut se rendre dans desktop dans mon dossier.
+
+302
+00:18:40,000 --> 00:18:44,000
+Et vous voyez qu'avec tabulation ça s'auto complète et on voit donc qu'on est bel et bien dans tel ou
+
+303
+00:18:44,000 --> 00:18:45,000
+tel dossier.
+
+304
+00:18:45,000 --> 00:18:50,000
+Je peux faire sous dossier deux et de ce fait ça ne fonctionne évidemment pas.
+
+305
+00:18:50,000 --> 00:18:54,000
+Parce que j'ai utilisé la commande cd alors qu'il fallait que j'utilise la commande MK dir.
+
+306
+00:18:54,000 --> 00:18:57,000
+Comme quoi il faut aussi faire attention aux commandes qu'on utilise.
+
+307
+00:18:57,000 --> 00:18:59,000
+Et donc MK Dir fonctionne bel et bien.
+
+308
+00:19:00,000 --> 00:19:05,000
+Je suis donc dans desktop dans mon dossier et vous voyez que j'ai créé le sous dossier de de la même
+
+309
+00:19:05,000 --> 00:19:08,000
+façon que le cd point point qu'on a vu juste avant.
+
+310
+00:19:08,000 --> 00:19:12,000
+Il y a aussi le cd point qui fait référence au répertoire actuel.
+
+311
+00:19:12,000 --> 00:19:18,000
+En fait, le point de façon indépendante de la commande signifie le répertoire courant et point signifie
+
+312
+00:19:18,000 --> 00:19:20,000
+le répertoire précédent.
+
+313
+00:19:21,000 --> 00:19:22,000
+Je peux donc ici faire.
+
+314
+00:19:22,000 --> 00:19:24,000
+C'est des points points encore une fois.
+
+315
+00:19:24,000 --> 00:19:26,000
+Et voilà que je remonte dans le répertoire racine.
+
+316
+00:19:26,000 --> 00:19:31,000
+Par contre ici je ne peux pas remonter car on est tout en haut de l'arborescence des répertoires.
+
+317
+00:19:32,000 --> 00:19:36,000
+Et pour terminer, la fameuse commande fameuse pour sa dangerosité.
+
+318
+00:19:36,000 --> 00:19:42,000
+En fait, c'est une commande qui permet de supprimer tous les dossiers et les sous dossiers d'un dossier
+
+319
+00:19:42,000 --> 00:19:43,000
+en question.
+
+320
+00:19:43,000 --> 00:19:50,000
+C'est la commande RM comme on a vu avec l'argument tiret RF pour dire qu'on fait une suppression récursive
+
+321
+00:19:50,000 --> 00:19:54,000
+et on force, c'est à dire qu'on ne demande pas d'avertissement ni quoi que ce soit.
+
+322
+00:19:54,000 --> 00:19:55,000
+On supprime et c'est tout.
+
+323
+00:19:55,000 --> 00:20:01,000
+Là il faut faire très attention car si je fais erreur slash, eh bien je peux redémarrer.
+
+324
+00:20:01,000 --> 00:20:02,000
+Réinstaller entièrement mon système.
+
+325
+00:20:03,000 --> 00:20:08,000
+On va donc faire root desktop et disons mon dossier.
+
+326
+00:20:08,000 --> 00:20:13,000
+Je supprime donc tout ce qu'il contient et vous voyez que je n'ai à présent plus de dossier.
+
+327
+00:20:13,000 --> 00:20:14,000
+Mon dossier.
+
+328
+00:20:14,000 --> 00:20:16,000
+Si je reviens, vous voyez que ça n'existe plus.
+
+329
+00:20:17,000 --> 00:20:20,000
+Si je vais dans desktop, j'ai donc nettoyé ce dossier.
+
+330
+00:20:21,000 --> 00:20:22,000
+Fais très attention cette commande.
+
+331
+00:20:22,000 --> 00:20:27,000
+Encore une fois, mieux vaut ne pas utiliser l'argument F ou en tout cas pas l'argument R.
+
+332
+00:20:27,000 --> 00:20:31,000
+Si jamais vous avez des doutes, ou alors supprimez les à la main au début car comme comme dit c'est
+
+333
+00:20:31,000 --> 00:20:32,000
+assez risqué.
+

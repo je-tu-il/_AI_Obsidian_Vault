@@ -1,0 +1,170 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.559
+Donc il y a deux raisons majeures techniques à ça. La première, ce sont les menus interactifs.
+
+2
+00:00:07.559 --> 00:00:13.119
+En fait, la création d'un projet va nous afficher un menu avec des questions, oui ou non,
+
+3
+00:00:13.119 --> 00:00:18.120
+où il va falloir utiliser des flèches de clavier, et les assistants en ligne de commandes comme
+
+4
+00:00:18.120 --> 00:00:23.159
+Claude vont gérer plutôt mal ces sous-menus interactifs qui risquent parfois de bloquer.
+
+5
+00:00:23.159 --> 00:00:28.479
+Je dis bien parfois parce que c'est de moins en moins vrai. On a aussi une question de contexte,
+
+6
+00:00:28.719 --> 00:00:33.520
+Claude est conçu pour analyser le dossier dans lequel il va se trouver. Si on le lance maintenant,
+
+7
+00:00:33.520 --> 00:00:38.360
+il va scanner plutôt des documents personnels, des images, des téléchargements, etc. Ça va
+
+8
+00:00:38.360 --> 00:00:42.880
+polluer un petit peu sa mémoire et la ralentir. C'est pourquoi c'est beaucoup plus propre de créer
+
+9
+00:00:42.880 --> 00:00:48.479
+notre dossier de projet d'abord et d'y entrer ensuite et de réveiller Claude uniquement une
+
+10
+00:00:48.479 --> 00:00:54.680
+fois que nous sommes à l'intérieur du projet. Dans Visual Studio Code, la première manipulation
+
+11
+00:00:55.080 --> 00:00:59.880
+ici à effectuer, c'est d'ouvrir le terminal. Dans le menu, vous allez avoir tout simplement
+
+12
+00:00:59.880 --> 00:01:06.360
+ici écrit Terminal, New Terminal, et on va commencer ici par envoyer notre première instruction.
+
+13
+00:01:06.360 --> 00:01:19.400
+Je vais taper, je vais vous expliquer ici, npx create-next-app, mon dashboard perso. Dans
+
+14
+00:01:19.400 --> 00:01:27.319
+l'explication, npx c'est l'outil inclus avec Node.js, c'est ce que nous avons installé au début.
+
+15
+00:01:27.319 --> 00:01:33.599
+Il va servir à exécuter un programme temporairement depuis internet. Create-next-app, ça va être le
+
+16
+00:01:33.599 --> 00:01:40.000
+nom du programme qui va construire notre maison préfabriquée. La test ici, c'est pour garantir
+
+17
+00:01:40.000 --> 00:01:48.519
+qu'on télécharge toujours les dernières versions disponibles. Ensuite, le nom du projet, ça va être
+
+18
+00:01:48.519 --> 00:01:52.360
+le nom du dossier ici. Dans cette formation, nous allons construire un petit tableau de
+
+19
+00:01:52.360 --> 00:01:58.080
+bord personnel, un outil très pratique pour afficher tout ce qui est, par exemple, tâches du
+
+20
+00:01:58.080 --> 00:02:03.639
+jour, notre personnel, etc. Là, je vais pouvoir cliquer sur Entrée. On a un petit message, donc là
+
+21
+00:02:03.639 --> 00:02:08.720
+on va pouvoir cliquer Oui, utiliser les paramètres par défaut, et ici les différents
+
+22
+00:02:08.720 --> 00:02:15.880
+frameworks et toutes les configurations sont en train de s'installer dans le dossier que nous venons de créer.
+
+23
+00:02:19.520 --> 00:02:28.600
+Une fois que vous avez le message succès, il nous reste une dernière instruction à envoyer,
+
+24
+00:02:28.600 --> 00:02:35.080
+à savoir qu'ici, notre terminal est toujours à l'extérieur de ce dossier, donc ce nouveau dossier.
+
+25
+00:02:35.080 --> 00:02:42.600
+On doit lui dire d'y entrer, puis d'ouvrir notre éditeur. Pour ce faire, on va entrer dans le
+
+26
+00:02:42.600 --> 00:02:48.479
+dossier, donc on va taper CD, mon dashboard perso, qui est le nom de mon dossier,
+
+27
+00:02:48.479 --> 00:02:52.800
+donc attention ici, si vous avez mis un autre nom de dossier, là pareil, c'est un nom que vous
+
+28
+00:02:52.800 --> 00:02:58.679
+pouvez lui donner de votre côté. Là, vous allez devoir spécifier ce nom en question. CD, ça veut
+
+29
+00:02:58.679 --> 00:03:05.039
+dire Change Directory, c'est changer de répertoire, pour lui dire de franchir la porte de
+
+30
+00:03:05.039 --> 00:03:11.000
+notre dossier. Nous voilà maintenant dedans, et on va pouvoir ouvrir Visual Studio Code spécifiquement
+
+31
+00:03:11.000 --> 00:03:19.800
+dans ce dossier, pour bien être isolé dans ce projet. On va taper Code, point, et ici vous allez
+
+32
+00:03:19.800 --> 00:03:28.000
+avoir une nouvelle fenêtre qui va s'ouvrir, avec tous les fichiers de ce projet en question.
+
+33
+00:03:28.000 --> 00:03:40.279
+Nous voilà donc, on va pouvoir cliquer ici sur Oui, j'autorise ici, et on se retrouve ici dans
+
+34
+00:03:40.279 --> 00:03:46.520
+les dossiers spécifiques de l'application que nous venons de créer, avec ici tous les fichiers de base.
+
+35
+00:03:49.240 --> 00:03:55.679
+Vous avez vu maintenant que le terminal a disparu dans cette nouvelle fenêtre.
+
+36
+00:03:55.679 --> 00:04:03.720
+C'est normal, en fait, vu que Visual Studio a ouvert ici une nouvelle fenêtre, vous allez
+
+37
+00:04:03.720 --> 00:04:09.600
+recliquer sur Terminal, New Terminal, ici. Vous allez avoir ici le panneau qui s'ouvre,
+
+38
+00:04:09.759 --> 00:04:15.479
+je vais fermer à droite le chat ici. Vous pouvez régler un petit peu la largeur de vos différents
+
+39
+00:04:15.479 --> 00:04:23.040
+paramètres, comme ceci. Je vais fermer les deux, et n'en rouvrir qu'un seul ici.
+
+40
+00:04:23.040 --> 00:04:30.799
+Vous voyez ici, par défaut, il va pointer directement vers le bon dossier. Dans la
+
+41
+00:04:30.799 --> 00:04:36.600
+prochaine vidéo, on va voir ensemble, et on va pouvoir justement taper la commande pour réveiller
+
+42
+00:04:36.600 --> 00:04:43.160
+Cloud Code à l'intérieur de ce propre espace, et commencer à discuter avec lui pour développer notre application.
+

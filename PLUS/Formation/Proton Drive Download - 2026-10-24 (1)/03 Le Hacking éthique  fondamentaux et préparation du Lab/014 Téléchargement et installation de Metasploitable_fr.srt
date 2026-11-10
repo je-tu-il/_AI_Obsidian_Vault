@@ -1,0 +1,952 @@
+1
+00:00:00,000 --> 00:00:06,000
+Dans cette vidéo, nous allons installer Metasploit, un nom un peu compliqué mais qui vient en fait
+
+2
+00:00:06,000 --> 00:00:13,000
+de l'outil Metasploit qui est installé par défaut dans Kali Linux et qui est un environnement de test
+
+3
+00:00:13,000 --> 00:00:17,000
+d'intrusion à part entière que l'on va utiliser dans ce cours.
+
+4
+00:00:17,000 --> 00:00:24,000
+Et donc pour l'anecdote, et bien cette machine Linux a été créée exprès pour être vulnérable et pour
+
+5
+00:00:24,000 --> 00:00:32,000
+être metasploit dans le sens où on va pouvoir en fait l'attaquer et tirer parti de ces différentes vulnérabilités
+
+6
+00:00:32,000 --> 00:00:37,000
+pour nous entraîner pour apprendre comment fonctionnent les tests d'intrusion sans avoir à essayer de
+
+7
+00:00:37,000 --> 00:00:43,000
+trouver des machines ici et là public qui seraient vulnérables, ce qui d'ailleurs ne serait pas légal.
+
+8
+00:00:43,000 --> 00:00:47,000
+Donc ce que je vous propose, c'est de l'installer en vous rendant sur le lien que je vous donne de
+
+9
+00:00:47,000 --> 00:00:49,000
+sourceforge net.
+
+10
+00:00:49,000 --> 00:00:54,000
+Et pour l'anecdote, c'est une version metasploit table deux.
+
+11
+00:00:54,000 --> 00:00:55,000
+Il y a aussi la trois.
+
+12
+00:00:55,000 --> 00:00:57,000
+Peut être même qu'il y en a d'autres depuis.
+
+13
+00:00:57,000 --> 00:01:01,000
+On se base ici sur la deux parce que tout simplement elle nous suffira.
+
+14
+00:01:01,000 --> 00:01:04,000
+Elle est un petit peu historique et elle était déjà utilisée auparavant dans ce même cours.
+
+15
+00:01:04,000 --> 00:01:06,000
+Elle est un petit peu ancienne.
+
+16
+00:01:06,000 --> 00:01:08,000
+Vous voyez qu'ici elle est de 2019.
+
+17
+00:01:08,000 --> 00:01:09,000
+Ce n'est pas bien grave, vraiment.
+
+18
+00:01:09,000 --> 00:01:13,000
+Vous pourrez installer la version trois aussi par la suite si vous le souhaitez, pour aller encore
+
+19
+00:01:13,000 --> 00:01:14,000
+plus loin.
+
+20
+00:01:14,000 --> 00:01:19,000
+Mais la deux, vous verrez qu'il y a déjà tout ce qu'il nous faut tout simplement pour nous entraîner.
+
+21
+00:01:19,000 --> 00:01:20,000
+Donc pour télécharger.
+
+22
+00:01:20,000 --> 00:01:25,000
+Vous avez ici le bouton Download tout simplement, qui va vous permettre de télécharger le fichier zip
+
+23
+00:01:25,000 --> 00:01:26,000
+de Metasploit.
+
+24
+00:01:27,000 --> 00:01:30,000
+Je vais donc ici attendre qu'il se termine.
+
+25
+00:01:30,000 --> 00:01:31,000
+Ok?
+
+26
+00:01:31,000 --> 00:01:37,000
+Une fois téléchargé, vous ouvrez le fichier zip et dans celui ci vous y verrez un dossier Metasploit
+
+27
+00:01:38,000 --> 00:01:41,000
+deux tiers et Linux avec différents fichiers dossiers.
+
+28
+00:01:41,000 --> 00:01:46,000
+Vous allez prendre le fichier vmdk, celui qui a la plus grosse taille.
+
+29
+00:01:46,000 --> 00:01:50,000
+Voyez ici et vous allez l'extraire dans le dossier que vous souhaitez.
+
+30
+00:01:50,000 --> 00:01:54,000
+Rappelez vous comment parler avant de ces dossiers qui doivent être stables.
+
+31
+00:01:54,000 --> 00:01:59,000
+Et donc il faut que vous ayez non seulement de l'espace sur votre disque, vous voyez ici qu'il prend
+
+32
+00:01:59,000 --> 00:02:04,000
+pas loin de deux gigas et surtout, ne supprimez pas ce fichier parce qu'il va nous servir pendant tout
+
+33
+00:02:04,000 --> 00:02:06,000
+ce cours pour utiliser Metasploit.
+
+34
+00:02:07,000 --> 00:02:11,000
+Donc pour moi, je l'ai ici, toujours dans mon dossier VirtualBox VM.
+
+35
+00:02:11,000 --> 00:02:13,000
+Vous voyez que je l'ai mis ici.
+
+36
+00:02:13,000 --> 00:02:16,000
+Donc encore une fois, mettez le dans un dossier stable.
+
+37
+00:02:16,000 --> 00:02:21,000
+Vous voyez que moi j'ai déjà beaucoup de machines virtuelles, donc on va passer ensuite à l'installation.
+
+38
+00:02:21,000 --> 00:02:27,000
+Pour ce faire, on va se rendre dans VirtualBox, on va faire nouvelle cette fois ci on va plus faire
+
+39
+00:02:27,000 --> 00:02:32,000
+fichier importer parce que le fichier vmdk s'importe différemment que celui qu'on avait vu avec Kali
+
+40
+00:02:32,000 --> 00:02:35,000
+et ici on va l'appeler Metasploit Table.
+
+41
+00:02:35,000 --> 00:02:40,000
+Alors vous l'appelez comme ceci, Moi je vais l'appeler 2.0 exceptionnellement parce que j'ai déjà fait
+
+42
+00:02:40,000 --> 00:02:43,000
+plusieurs fois des installations de metasploit table.
+
+43
+00:02:43,000 --> 00:02:45,000
+Donc mettez Metasploit table tout simplement.
+
+44
+00:02:45,000 --> 00:02:54,000
+Si vous mettez Linux et la version, vous mettez une Debian par exemple ici, la onze 32 bits.
+
+45
+00:02:54,000 --> 00:02:59,000
+Ça c'est ça, c'est pas important tout ceci, on va laisser par défaut et on fait finish.
+
+46
+00:03:00,000 --> 00:03:06,000
+Là, vous devriez voir une nouvelle machine virtuelle qui s'est mise dans VirtualBox et donc en cliquant
+
+47
+00:03:06,000 --> 00:03:11,000
+dessus et puis en se rendant dans Configuration, on va pouvoir la configurer.
+
+48
+00:03:11,000 --> 00:03:15,000
+Donc là comme avant, on avait le fameux pressepapier bidirectionnel etc.
+
+49
+00:03:15,000 --> 00:03:20,000
+Je ne crois pas que ça fonctionne sur Metasploit, on peut essayer, on va mettre bidirectionnel.
+
+50
+00:03:20,000 --> 00:03:26,000
+Description On a rien système là il faut au moins mettre deux gigas de mémoire RAM.
+
+51
+00:03:26,000 --> 00:03:31,000
+Si vous mettez moins, il est possible que vous ayez un écran noir lorsque Metasploit télécharge.
+
+52
+00:03:31,000 --> 00:03:37,000
+C'est une erreur assez classique qui apparaît parce qu'il manque des fonctionnalités, peu importe lesquelles,
+
+53
+00:03:37,000 --> 00:03:41,000
+mais en tout cas ça peut et c'est souvent la mémoire RAM.
+
+54
+00:03:41,000 --> 00:03:43,000
+Donc on lui met ici au moins deux ici.
+
+55
+00:03:43,000 --> 00:03:48,000
+Éventuellement, si vous avez l'erreur, vous pourrez essayer de désactiver, d'activer ces différentes
+
+56
+00:03:48,000 --> 00:03:48,000
+cases.
+
+57
+00:03:48,000 --> 00:03:50,000
+Moi je laisse tout par défaut, comme d'habitude.
+
+58
+00:03:50,000 --> 00:03:52,000
+Laissez tout par défaut, regardez si ça fonctionne.
+
+59
+00:03:52,000 --> 00:03:54,000
+Si ce n'est pas le cas, il faut peaufiner.
+
+60
+00:03:54,000 --> 00:03:57,000
+Ici, dans processeur c'est pareil, essayez de mettre au moins deux.
+
+61
+00:03:57,000 --> 00:04:02,000
+J'ai cru comprendre que chez certaines personnes ça fonctionne que quand il y a deux ou plus chez l'autre
+
+62
+00:04:02,000 --> 00:04:03,000
+ça fonctionne.
+
+63
+00:04:03,000 --> 00:04:04,000
+Quand il y en a un.
+
+64
+00:04:04,000 --> 00:04:09,000
+Vous voyez que chez moi il me dit de toute façon que le paramètre est invalide ici, si je mets deux,
+
+65
+00:04:09,000 --> 00:04:14,000
+donc moi je vais rester à un par défaut ici, je vais aussi laisser cette case cochée.
+
+66
+00:04:14,000 --> 00:04:19,000
+L'accélération laisse tout affichage, on a pas besoin d'y toucher, c'est bon pour ça Ici stockage
+
+67
+00:04:19,000 --> 00:04:26,000
+là on va donner notre fichier vmdk précédemment téléchargé qui est justement un disque dur virtuel que
+
+68
+00:04:26,000 --> 00:04:31,000
+l'on va pouvoir entrer dans notre virtual Box.
+
+69
+00:04:31,000 --> 00:04:35,000
+Donc pour ça, on clique sur la petite icône ici, la deuxième qui dit ajoute un disque dur, donc pas
+
+70
+00:04:35,000 --> 00:04:36,000
+la première.
+
+71
+00:04:36,000 --> 00:04:42,000
+On clique bien ici sur sur la deuxième et là on peut faire l'icône ajouter, ajouter.
+
+72
+00:04:42,000 --> 00:04:44,000
+Parce que nous on a déjà en fait le fichier qu'il nous faut.
+
+73
+00:04:44,000 --> 00:04:50,000
+Donc moi je retourne ici dans mon dossier VirtualBox VM, là où j'ai mis mon fichier vmdk.
+
+74
+00:04:50,000 --> 00:04:55,000
+Vous le voyez, il est ici, je le sélectionne, je dis ouvrir, et là, il devrait donc s'afficher
+
+75
+00:04:55,000 --> 00:04:56,000
+dans la liste.
+
+76
+00:04:56,000 --> 00:04:59,000
+Alors moi j'ai déjà beaucoup de choses, mais le votre devrait ensuite s'afficher là.
+
+77
+00:04:59,000 --> 00:04:59,000
+Et vous?
+
+78
+00:04:59,000 --> 00:05:04,000
+Vous dites choisir je le veux et normalement metasploit table vmdk s'affiche ici.
+
+79
+00:05:04,000 --> 00:05:08,000
+Vous voyez que par défaut, qui nous dit qu'il a une taille virtuelle de huit gigaoctets?
+
+80
+00:05:08,000 --> 00:05:09,000
+C'est pour dire.
+
+81
+00:05:09,000 --> 00:05:13,000
+Moi je peux aller jusqu'à huit giga, ça suffit amplement et largement.
+
+82
+00:05:13,000 --> 00:05:16,000
+Mais je peux, enfin je peux.
+
+83
+00:05:16,000 --> 00:05:23,000
+Je suis en théorie j'ai 1,8 giga qui sont pris sur ces huit et donc vous pourrez ajouter des fichiers
+
+84
+00:05:23,000 --> 00:05:24,000
+etc jusqu'à huit giga.
+
+85
+00:05:24,000 --> 00:05:29,000
+En gros on est large et ça suffit amplement en tant que tel.
+
+86
+00:05:30,000 --> 00:05:32,000
+On continue avec son ça en laisse réseau.
+
+87
+00:05:32,000 --> 00:05:37,000
+Rappelez vous ici je crois qu'il y avait Nat par défaut, on met bien accès par pont.
+
+88
+00:05:38,000 --> 00:05:43,000
+La même remarque à nouveau qu'avec Ali vous choisissez votre adaptateur si jamais vous êtes en Wifi
+
+89
+00:05:43,000 --> 00:05:45,000
+ou si vous avez une configuration un peu particulière.
+
+90
+00:05:45,000 --> 00:05:52,000
+Pareil avec le type d'interface ici et mode promiscuité, on met allow all ou tout autoriser en français.
+
+91
+00:05:52,000 --> 00:05:57,000
+Donc vous réglez tout ça comme ceci port série, on ne touche pas USB, on laisse dossier, etc.
+
+92
+00:05:57,000 --> 00:05:59,000
+Tout ça c'est bon, on appuie sur OK.
+
+93
+00:05:59,000 --> 00:06:04,000
+Là on retourne sur le menu de VirtualBox, on a de nouveau le résumé et nous on va cliquer sur la flèche
+
+94
+00:06:04,000 --> 00:06:09,000
+verte pour démarrer notre machine virtuelle Metasploit table.
+
+95
+00:06:11,000 --> 00:06:13,000
+Donc là vous voyez que chez moi il charge avec des sockets etc.
+
+96
+00:06:13,000 --> 00:06:14,000
+C'est que c'est bon.
+
+97
+00:06:14,000 --> 00:06:18,000
+Si ici vous avez un écran noir, c'est que vous n'avez pas mis assez de mémoire.
+
+98
+00:06:18,000 --> 00:06:22,000
+RAM c'est que votre système ne prend pas en charge la virtualisation.
+
+99
+00:06:22,000 --> 00:06:24,000
+Mais normalement si vous avez installé Kali, ça devrait être le cas.
+
+100
+00:06:25,000 --> 00:06:31,000
+Bref, vous avez des peut être des petits paramètres à modifier et à peaufiner pour faire en sorte que
+
+101
+00:06:31,000 --> 00:06:32,000
+ça fonctionne.
+
+102
+00:06:32,000 --> 00:06:35,000
+Si un message d'erreur s'affiche, peut être chercher le tout simplement sur internet.
+
+103
+00:06:35,000 --> 00:06:39,000
+Il y a peut être une solution rapide qui pourrait vous être donnée.
+
+104
+00:06:40,000 --> 00:06:43,000
+Là, on arrive sur le menu de login de Metasploit table.
+
+105
+00:06:43,000 --> 00:06:48,000
+Alors vous voyez que si je mets en mode plein écran, malheureusement, on a ici tout qui est en fenêtre
+
+106
+00:06:48,000 --> 00:06:51,000
+petite et on ne va pas pouvoir l'agrandir de base.
+
+107
+00:06:51,000 --> 00:06:56,000
+C'est pas bien grave, on ne va pas l'utiliser en tant que machine, en tant que tel, avec une interface,
+
+108
+00:06:56,000 --> 00:06:57,000
+etc.
+
+109
+00:06:57,000 --> 00:07:02,000
+Puisque c'est vraiment, rappelez vous la machine vulnérable qu'on va attaquer et on va l'attaquer avec
+
+110
+00:07:02,000 --> 00:07:06,000
+Kali Kali d'ailleurs que j'ai chargé ici en même temps.
+
+111
+00:07:06,000 --> 00:07:10,000
+Donc pour se connecter, c'est un petit peu comme le menu de login qu'on avait avant de Kali.
+
+112
+00:07:10,000 --> 00:07:12,000
+Et du coup c'est la même remarque.
+
+113
+00:07:12,000 --> 00:07:15,000
+Regardez si je tape donc l'identifiant, Vous voyez, il est écrit.
+
+114
+00:07:15,000 --> 00:07:18,000
+Alors je vais vous montrer ici parce que ma souris disparaît.
+
+115
+00:07:18,000 --> 00:07:22,000
+Login Connectez vous avec MSF, Admin, MSF, Admin pour commencer.
+
+116
+00:07:22,000 --> 00:07:25,000
+Donc c'est l'identifiant et le mot de passe.
+
+117
+00:07:25,000 --> 00:07:31,000
+Mais si mon clavier je tape MSF, vous voyez que j'ai en fait le clavier anglais par défaut.
+
+118
+00:07:31,000 --> 00:07:34,000
+Pour ce faire, vous pouvez donc tout de suite.
+
+119
+00:07:34,000 --> 00:07:40,000
+Alors malheureusement, pas tout de suite, vous allez devoir taper virgule pour avoir le M, le S,
+
+120
+00:07:40,000 --> 00:07:44,000
+le F c'est bon, le A, si vous tapez A, ça va mettre un Q.
+
+121
+00:07:45,000 --> 00:07:47,000
+Donc si vous tapez le q, inversement ça va mettre le a.
+
+122
+00:07:47,000 --> 00:07:50,000
+Donc tapez bien le Q sur le clavier.
+
+123
+00:07:50,000 --> 00:07:52,000
+MSF a ensuite D.
+
+124
+00:07:52,000 --> 00:07:57,000
+Le M de Admin c'est de nouveau virgule puis IN.
+
+125
+00:07:57,000 --> 00:08:02,000
+Donc vous voyez je tape MSF Admin comme ça je fais Entrée et là vous allez devoir retaper la même chose
+
+126
+00:08:02,000 --> 00:08:05,000
+comme je viens de le montrer, avec donc les mêmes touches à taper.
+
+127
+00:08:05,000 --> 00:08:11,000
+Si vous êtes pas trompé, vous faites entrée, vous devriez voir le menu comme je l'ai ici.
+
+128
+00:08:11,000 --> 00:08:15,000
+Là c'est que c'est bon, Vous avez tapé correctement MSF Admin, On va tout de suite pouvoir modifier
+
+129
+00:08:15,000 --> 00:08:21,000
+le clavier pour mettre en français en faisant sudo espace load.
+
+130
+00:08:21,000 --> 00:08:27,000
+Alors là c'est pareil, l o le a, il faut appuyer sur la touche Q du clavier pour avoir le a puis D.
+
+131
+00:08:27,000 --> 00:08:27,000
+Ça c'est bon.
+
+132
+00:08:27,000 --> 00:08:29,000
+Et puis qui?
+
+133
+00:08:29,000 --> 00:08:31,000
+Et je crois qu'il y avait un S également.
+
+134
+00:08:31,000 --> 00:08:33,000
+Espace fr.
+
+135
+00:08:33,000 --> 00:08:35,000
+Vous faites entrer, il vous redemande le mot de passe.
+
+136
+00:08:35,000 --> 00:08:42,000
+Donc c'est de nouveau virgule s f q d virgule i n.
+
+137
+00:08:42,000 --> 00:08:49,000
+Et là il vous dira ok, ça marche, j'ai chargé le clavier français et là normalement on a Azerty.
+
+138
+00:08:49,000 --> 00:08:56,000
+Vous pourrez taper à présent MSF Admin correctement sans avoir à utiliser le a imaginé le clavier anglais.
+
+139
+00:08:56,000 --> 00:09:02,000
+Pour que ces changements soient pris en compte, on va à nouveau faire sudo, on va faire slash et c
+
+140
+00:09:02,000 --> 00:09:08,000
+slash et on va aller dans un fichier qui s'appelle rc local.
+
+141
+00:09:08,000 --> 00:09:11,000
+Si vous voulez être sûr ou accélérer les choses.
+
+142
+00:09:11,000 --> 00:09:15,000
+Lorsque vous êtes ici, par exemple, vous faites la touche tabulation et vous verrez qu'il le complète
+
+143
+00:09:15,000 --> 00:09:15,000
+automatiquement.
+
+144
+00:09:15,000 --> 00:09:17,000
+Comme ça, il n'y a pas de risque que ça soit faux.
+
+145
+00:09:17,000 --> 00:09:19,000
+Vous faites ceci?
+
+146
+00:09:19,000 --> 00:09:21,000
+Bien sûr, j'ai oublié la moitié.
+
+147
+00:09:21,000 --> 00:09:24,000
+Il faut faire d'abord sudo nano puisqu'il faut éditer.
+
+148
+00:09:24,000 --> 00:09:26,000
+Là, moi j'ai juste dit que je veux exécuter le fichier.
+
+149
+00:09:26,000 --> 00:09:28,000
+Donc il s'est dit mais qu'est ce qu'il veut faire celui là?
+
+150
+00:09:28,000 --> 00:09:30,000
+Celui ci ça marchera pas comme ça.
+
+151
+00:09:30,000 --> 00:09:35,000
+Donc sudo espace nano et puis ensuite le fichier UTC local.
+
+152
+00:09:35,000 --> 00:09:38,000
+Et là vous voyez qu'on entre en fait dans un éditeur de texte.
+
+153
+00:09:38,000 --> 00:09:41,000
+Alors là, vous allez peut être vous dire pour la petite parenthèse, qu'est ce que c'est que tout ce
+
+154
+00:09:41,000 --> 00:09:42,000
+bazar avec ce metasploit?
+
+155
+00:09:42,000 --> 00:09:45,000
+Et il y a tout qui en lignes noires et blanches ici?
+
+156
+00:09:45,000 --> 00:09:50,000
+Ben en fait oui, on est vraiment pas en interface graphique, donc Nano c'est en fin de compte une
+
+157
+00:09:50,000 --> 00:09:55,000
+sorte de bloc notes en ligne de commande qu'on utilise puisqu'on peut pas faire ici de double clic et
+
+158
+00:09:55,000 --> 00:09:56,000
+naviguer dans les dossiers.
+
+159
+00:09:57,000 --> 00:09:59,000
+Donc là, pareil, je vais descendre avec la flèche de ma souris.
+
+160
+00:10:00,000 --> 00:10:01,000
+Et vous voyez que je l'ai déjà fait ici.
+
+161
+00:10:01,000 --> 00:10:04,000
+Mais vous, vous allez le faire maintenant, vous allez taper comme je l'ai fait.
+
+162
+00:10:04,000 --> 00:10:07,000
+Loadkeys Espace fr.
+
+163
+00:10:07,000 --> 00:10:10,000
+Exactement la même commande qu'on a tapé avant.
+
+164
+00:10:10,000 --> 00:10:14,000
+Vous le faites juste au dessus du Exit zéro et vous faites ensuite Control.
+
+165
+00:10:14,000 --> 00:10:19,000
+Vous appuyez la touche Control, puis la touche O et vous dira c'est bien le fichier que vous voulez
+
+166
+00:10:19,000 --> 00:10:20,000
+écrire.
+
+167
+00:10:20,000 --> 00:10:21,000
+Vous dites Oui, c'est ça.
+
+168
+00:10:21,000 --> 00:10:25,000
+Vous faites entrer puis vous faites Control X pour sortir de l'éditeur.
+
+169
+00:10:25,000 --> 00:10:28,000
+Vous voyez que là, je suis de nouveau retourné sur mon menu normal.
+
+170
+00:10:28,000 --> 00:10:35,000
+De ce fait, lorsque vous redémarrerez Metasploit, et bien vous aurez pour de bon votre clavier azerty
+
+171
+00:10:35,000 --> 00:10:40,000
+Et en somme, ça va nous faire éviter de chercher comment taper MSF.
+
+172
+00:10:40,000 --> 00:10:47,000
+Et bien à partir de là, on va également voir que tout fonctionne au niveau réseau comme on l'a vu avec
+
+173
+00:10:47,000 --> 00:10:47,000
+Kali.
+
+174
+00:10:47,000 --> 00:10:53,000
+Donc on va de nouveau pouvoir faire sudo ifconfig entrez.
+
+175
+00:10:53,000 --> 00:10:59,000
+Et là vous voyez, je dis encore une fois par rapport à Kali, c'était la même chose, vous avez l'interface
+
+176
+00:10:59,000 --> 00:11:07,000
+réseau et zéro et sur la ligne juste en dessous vous y voyez INET add DR deux point chez moi 192.168
+
+177
+00:11:07,000 --> 00:11:09,000
+point 1.42.
+
+178
+00:11:09,000 --> 00:11:12,000
+Si je vais sur Kali donc lancez le en même temps.
+
+179
+00:11:12,000 --> 00:11:15,000
+Si ce n'est pas fait, n'hésitez pas à mettre la vidéo en pause.
+
+180
+00:11:15,000 --> 00:11:21,000
+Si je vais un petit peu vite sous Kali, je vais ouvrir à nouveau ce fameux terminal.
+
+181
+00:11:23,000 --> 00:11:25,000
+Je l'ai ouvert deux fois sans faire exprès.
+
+182
+00:11:25,000 --> 00:11:32,000
+Je vais agrandir un petit peu celui ci et pareil si ici je fais sudo ifconfig kali, faut pas se tromper
+
+183
+00:11:32,000 --> 00:11:35,000
+de mot de passe sur Kali, c'est Kali et non pas MSF.
+
+184
+00:11:35,000 --> 00:11:36,000
+Admin.
+
+185
+00:11:36,000 --> 00:11:41,000
+Et bien là j'avais mon adresse IP qui était un 1.32 à la fin.
+
+186
+00:11:41,000 --> 00:11:46,000
+Donc ce que moi je vais pouvoir dire c'est tiens donc est ce que metasploit table si je fais un ping,
+
+187
+00:11:46,000 --> 00:11:52,000
+tu peux connaître 192.168 point 1.32 ensemble.
+
+188
+00:11:52,000 --> 00:11:59,000
+Ça, ça veut dire est ce que tu arrives à joindre via le réseau, donc à voir, à te, pas à te connecter?
+
+189
+00:11:59,000 --> 00:12:02,000
+En tout cas pas directement, mais en tout cas à voir que Kali existe.
+
+190
+00:12:02,000 --> 00:12:04,000
+Si je fais Entrée, vous voyez que.
+
+191
+00:12:04,000 --> 00:12:07,000
+Il répond parce que tout simplement il y a des résultats qui s'affichent.
+
+192
+00:12:07,000 --> 00:12:13,000
+Je peux faire Control C pour arrêter pour avoir le résumé sept paquets transmis, sept reçus 0 % de
+
+193
+00:12:13,000 --> 00:12:14,000
+perte.
+
+194
+00:12:14,000 --> 00:12:17,000
+C'est exactement la même chose qu'on avait fait avant avec Kali.
+
+195
+00:12:17,000 --> 00:12:19,000
+On avait fait un ping sur le serveur de Google.
+
+196
+00:12:19,000 --> 00:12:25,000
+D'ailleurs on peut le faire en passant 8.8 point 8.8 pour voir si on arrive à se connecter à internet.
+
+197
+00:12:25,000 --> 00:12:31,000
+Et c'est le cas puisque rappelons nous, on a fait le mode de connexion par pont ici dans VirtualBox
+
+198
+00:12:31,000 --> 00:12:36,000
+onglet réseau, on a bien mis accès par pont et dans la documentation de VirtualBox, il nous montrait
+
+199
+00:12:36,000 --> 00:12:39,000
+que on peut se connecter à d'autres machines virtuelles.
+
+200
+00:12:39,000 --> 00:12:40,000
+On peut se connecter à notre machine hôte.
+
+201
+00:12:40,000 --> 00:12:46,000
+Donc ma machine Windows qui lance tout ceci, je peux aussi m'y connecter entre guillemets, je peux
+
+202
+00:12:46,000 --> 00:12:49,000
+la voir sur le réseau et inversement.
+
+203
+00:12:49,000 --> 00:12:52,000
+Et en tout cas comme ça j'ai l'accès complet.
+
+204
+00:12:52,000 --> 00:12:59,000
+Petite autre parenthèse, vous devriez éviter de toute manière de lancer metasploit table de façon disons
+
+205
+00:12:59,000 --> 00:13:02,000
+accessible par du public autre que vous.
+
+206
+00:13:02,000 --> 00:13:09,000
+Ici en l'occurrence, c'est pas top d'avoir une machine metasploit table qui est accessible sur tout
+
+207
+00:13:09,000 --> 00:13:10,000
+le réseau local.
+
+208
+00:13:10,000 --> 00:13:17,000
+Bon c'est j'imagine le cas dans dans 90 % des cas vous êtes à la maison, à domicile, etc.
+
+209
+00:13:17,000 --> 00:13:20,000
+Et de toute façon vous lancez la machine virtuelle, puis vous l'éteignez, vous la laissez pas tout
+
+210
+00:13:20,000 --> 00:13:21,000
+le temps en ligne.
+
+211
+00:13:21,000 --> 00:13:26,000
+Donc il y aura absolument aucun problème, faut juste pas la voir sur un serveur public par exemple,
+
+212
+00:13:26,000 --> 00:13:31,000
+je sais pas sur sur votre propre serveur si vous en avez un par exemple.
+
+213
+00:13:32,000 --> 00:13:34,000
+Bien, donc pour pour l'instant ça fonctionne.
+
+214
+00:13:34,000 --> 00:13:38,000
+Metasploit table voit Callie maintenant je vais aller dans Kali et puis je vais faire pareil.
+
+215
+00:13:38,000 --> 00:13:40,000
+Ping 198.
+
+216
+00:13:45,000 --> 00:13:52,000
+Ping 192.100 68.1 point et c'était 42 chez moi.
+
+217
+00:13:52,000 --> 00:13:56,000
+Metasploit table et vous voyez qu'on a la même chose.
+
+218
+00:13:56,000 --> 00:14:00,000
+Je peux refaire Control C il me dit 0 % de perte donc c'est bon.
+
+219
+00:14:00,000 --> 00:14:02,000
+Kali voit également Metasploit table.
+
+220
+00:14:03,000 --> 00:14:06,000
+A partir de là, très bonne chose, très bon signe.
+
+221
+00:14:06,000 --> 00:14:12,000
+Ça veut dire que on va pouvoir continuer et on va pouvoir exploiter metasploit table à partir de Kali
+
+222
+00:14:12,000 --> 00:14:13,000
+Car comme il se.
+
+223
+00:14:13,000 --> 00:14:17,000
+Comme elles se voient ces deux machines là, et bien avec Kali maintenant on va pouvoir dire tiens je
+
+224
+00:14:17,000 --> 00:14:21,000
+veux attaquer, je veux scanner metasploit table et c'est comme ça qu'on va pouvoir faire notre environnement
+
+225
+00:14:21,000 --> 00:14:25,000
+de test, notre lap de test dans le cadre de ce cours.
+
+226
+00:14:25,000 --> 00:14:27,000
+Alors juste une petite note rapide sur les.
+
+227
+00:14:27,000 --> 00:14:33,000
+Pour les personnes qui utilisent une façon alternative d'installer leurs labs de test, notamment si
+
+228
+00:14:33,000 --> 00:14:39,000
+vous avez installé Kali sur Docker ou des choses comme ceci, et bien vous avez Metasploit qui est aussi
+
+229
+00:14:39,000 --> 00:14:42,000
+accessible en tant que conteneur Docker par exemple.
+
+230
+00:14:42,000 --> 00:14:48,000
+Je vous donne, je vous donne le lien, vous allez tout simplement taper sur le docker Hub Metasploit
+
+231
+00:14:48,000 --> 00:14:48,000
+table deux.
+
+232
+00:14:48,000 --> 00:14:53,000
+Et puis vous avez plusieurs personnes qui ont mis metasploit table, deux sous formes de conteneurs
+
+233
+00:14:53,000 --> 00:14:56,000
+dont celui ci qui est apparemment le plus populaire.
+
+234
+00:14:56,000 --> 00:15:02,000
+Et donc vous avez la commande Docker ici que vous pouvez copier et vous pouvez donc lancer Docker en
+
+235
+00:15:02,000 --> 00:15:03,000
+parallèle de Kali.
+
+236
+00:15:03,000 --> 00:15:09,000
+Vous aurez donc le conteneur Kali qui pourra communiquer avec le conteneur Metasploit, tables et différentes
+
+237
+00:15:09,000 --> 00:15:10,000
+choses éventuellement adaptées.
+
+238
+00:15:10,000 --> 00:15:14,000
+Mais en tout cas, ça fonctionnera également avec ce type d'environnement.
+

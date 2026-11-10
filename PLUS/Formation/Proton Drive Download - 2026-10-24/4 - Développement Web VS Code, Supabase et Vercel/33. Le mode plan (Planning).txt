@@ -1,0 +1,102 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 33. Le mode plan (Planning).mp4
+# Généré le : 2026-10-26 16:20:19 via Faster-Whisper (base)
+# Durée audio : 04:58 | Langue : fr (1.00)
+======================================================================
+
+[00:01 -> 00:07] Alors, on va utiliser le mode plan pour concevoir justement l'architecture des données
+[00:07 -> 00:12] et bien de notre application.
+[00:12 -> 00:15] Ça va concerner ici la conception du schéma de notre base de données.
+[00:15 -> 00:19] Donc, le schéma, c'est simplement en fait l'organisation de nos informations.
+[00:19 -> 00:24] C'est ici que l'on va décider que par exemple notre application contiendra une table pour l'étage,
+[00:24 -> 00:30] une table pour les notes et comment elle va être reliée entre elles.
+[00:30 -> 00:33] Donc ce qu'on va faire, c'est qu'on va utiliser le mode plan.
+[00:33 -> 00:38] Alors, je vais déjà ouvrir une fenêtre pour mon terminal ici.
+[00:38 -> 00:39] Je vais appeler Claude.
+[00:39 -> 00:45] Pareil, on va repartir de quelque chose ici de vierge.
+[00:45 -> 00:49] Et à partir de là, en fait, dans le terminal, on va activer le mode plan.
+[00:49 -> 00:52] Donc, par défaut, nous sommes en mode édition.
+[00:52 -> 00:55] Il modifie vos fichiers dès qu'on lui demande quelque chose.
+[00:55 -> 00:59] Alors que le mode plan va transformer Claude en consultant.
+[00:59 -> 01:02] Il va d'abord discuter avec vous, proposer des solutions,
+[01:02 -> 01:05] vous proposer des structures, mais il ne va pas toucher à vos fichiers
+[01:05 -> 01:07] tant que vous ne lui donnez pas l'orne.
+[01:07 -> 01:10] Donc, pour basculer dans ce mode, c'est très simple.
+[01:10 -> 01:13] Ma jusque plus, l'apulation.
+[01:13 -> 01:15] Et vous voyez ici, alors c'est shift-apulation.
+[01:15 -> 01:19] Je crois plutôt là que j'ai fait son mode clavier shift-apulation.
+[01:19 -> 01:23] Donc shift-apulation, ici, vous passez dans le mode et là,
+[01:23 -> 01:26] vous arrivez sur le mode plan mode ON.
+[01:26 -> 01:31] Et à partir de là, vous allez avoir justement des...
+[01:31 -> 01:37] Et bien, des structures qui vont vous être proposées par Claude.
+[01:37 -> 01:41] Donc l'idée pour notre application, c'est de vouloir enregistrer nos tâches
+[01:41 -> 01:45] et que chaque une des tâches doit être détaillées
+[01:45 -> 01:47] avec une date d'échéance, par exemple.
+[01:47 -> 01:50] Donc là, on va lui décrire ce que l'on souhaite avoir
+[01:50 -> 01:52] concrètement dans notre application.
+[01:52 -> 01:55] Donc, je veux créer un système
+[01:55 -> 02:00] pour gérer des listes de tâches,
+[02:00 -> 02:04] planifie, un schéma,
+[02:04 -> 02:09] le base de données ou chaque utilisateur
+[02:09 -> 02:13] peut avoir plusieurs tâches,
+[02:13 -> 02:18] chaque tâche doit avoir un titre,
+[02:18 -> 02:26] une description et une date, par exemple,
+[02:26 -> 02:28] de création,
+[02:28 -> 02:38] assure-toi que le schéma soit normalisé
+[02:38 -> 02:42] et on va lui demander d'utiliser ici l'outil et utilise
+[02:42 -> 02:47] Rizel pour une base de données
+[02:47 -> 02:51] ou de graisse sur SuperBase.
+[02:51 -> 02:52] On va lui mettre point.
+[02:52 -> 02:57] Et là, justement, il va nous proposer un plan.
+[02:57 -> 03:01] Donc petit détail ici soit normalisé.
+[03:01 -> 03:03] Je lui dis ici, à surtout que le schéma soit normalisé.
+[03:03 -> 03:06] En fait, la normalisation, c'est quelque chose
+[03:06 -> 03:08] qui va nous paraître de ranger les données propres-mêmes
+[03:08 -> 03:11] pour éviter, justement, tout ce qui est doublant.
+[03:11 -> 03:14] Pour ça, je lui ai ici proposé, je vais préciser ça.
+[03:14 -> 03:18] Donc là, il va nous proposer un schéma.
+[03:18 -> 03:20] Donc là, comme on utilise, nous SuperBase,
+[03:20 -> 03:21] en fait, Claude et Tasseint et Jean,
+[03:21 -> 03:24] pour savoir que les utilisateurs sont déjà gérés.
+[03:24 -> 03:26] Il va pas nous recréer des tâches utilisateurs,
+[03:26 -> 03:29] mais il va bien prévoir une colonne UserID
+[03:29 -> 03:31] dans notre table des tâches
+[03:31 -> 03:34] pour que chacun ne voit que ces propres données.
+[03:34 -> 03:36] Et je pense qu'il va nous proposer
+[03:36 -> 03:37] aussi une table tâche
+[03:37 -> 03:43] pour toutes les tâches avec toutes les colonnes et bien demandées.
+[03:43 -> 03:45] Donc le mode plan qu'on va avoir,
+[03:45 -> 03:47] en fait, ça va nous permettre, justement,
+[03:47 -> 03:50] de valider ou non
+[03:50 -> 03:52] les modifications qui va effectuer par la suite.
+[03:52 -> 03:55] Et justement voir si il nous manque des choses.
+[03:55 -> 03:57] Parce que si il nous manque des choses,
+[03:57 -> 03:58] on va pouvoir lui demander,
+[03:58 -> 04:00] avant de faire les modifications,
+[04:00 -> 04:04] de, par exemple, ajouter ou d'enlever quelque chose.
+[04:04 -> 04:16] Donc en fait, pour résumer,
+[04:16 -> 04:18] moi, j'ai jamais utilisé le mode plan
+[04:18 -> 04:19] lorsque vous faites des grosses modifications
+[04:19 -> 04:20] ou des grosses ajouts.
+[04:20 -> 04:22] Par exemple, si vous modifiez des couleurs
+[04:22 -> 04:22] ou des choses comme ça,
+[04:22 -> 04:24] ça sert à rien d'utiliser le mode plan.
+[04:24 -> 04:25] Mais là, au moins, en fait,
+[04:25 -> 04:27] on va s'assurer que Claude
+[04:27 -> 04:30] a parfaitement compris notre vision.
+[04:30 -> 04:32] Donc on a un schéma propre
+[04:32 -> 04:34] qui sera adapté et valider
+[04:34 -> 04:37] sur SuperBase.
+[04:37 -> 04:38] Et justement, dans la prochaine vidéo,
+[04:38 -> 04:40] on va voir
+[04:40 -> 04:41] avec Claude
+[04:41 -> 04:43] pour qu'il transforme ce plan
+[04:43 -> 04:49] en véritable code.
+[04:49 -> 04:52] Et on va aussi utiliser le protocole MCP
+[04:52 -> 04:54] pour que Claude a vérifié lui-même
+[04:54 -> 04:55] sur SuperBase
+[04:55 -> 04:57] que nos tables sont bien créées.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors, on va utiliser le mode plan pour concevoir justement l'architecture des données et bien de notre application. Ça va concerner ici la conception du schéma de notre base de données. Donc, le schéma, c'est simplement en fait l'organisation de nos informations. C'est ici que l'on va décider que par exemple notre application contiendra une table pour l'étage, une table pour les notes et comment elle va être reliée entre elles. Donc ce qu'on va faire, c'est qu'on va utiliser le mode plan. Alors, je vais déjà ouvrir une fenêtre pour mon terminal ici. Je vais appeler Claude. Pareil, on va repartir de quelque chose ici de vierge. Et à partir de là, en fait, dans le terminal, on va activer le mode plan. Donc, par défaut, nous sommes en mode édition. Il modifie vos fichiers dès qu'on lui demande quelque chose. Alors que le mode plan va transformer Claude en consultant. Il va d'abord discuter avec vous, proposer des solutions, vous proposer des structures, mais il ne va pas toucher à vos fichiers tant que vous ne lui donnez pas l'orne. Donc, pour basculer dans ce mode, c'est très simple. Ma jusque plus, l'apulation. Et vous voyez ici, alors c'est shift-apulation. Je crois plutôt là que j'ai fait son mode clavier shift-apulation. Donc shift-apulation, ici, vous passez dans le mode et là, vous arrivez sur le mode plan mode ON. Et à partir de là, vous allez avoir justement des... Et bien, des structures qui vont vous être proposées par Claude. Donc l'idée pour notre application, c'est de vouloir enregistrer nos tâches et que chaque une des tâches doit être détaillées avec une date d'échéance, par exemple. Donc là, on va lui décrire ce que l'on souhaite avoir concrètement dans notre application. Donc, je veux créer un système pour gérer des listes de tâches, planifie, un schéma, le base de données ou chaque utilisateur peut avoir plusieurs tâches, chaque tâche doit avoir un titre, une description et une date, par exemple, de création, assure-toi que le schéma soit normalisé et on va lui demander d'utiliser ici l'outil et utilise Rizel pour une base de données ou de graisse sur SuperBase. On va lui mettre point. Et là, justement, il va nous proposer un plan. Donc petit détail ici soit normalisé. Je lui dis ici, à surtout que le schéma soit normalisé. En fait, la normalisation, c'est quelque chose qui va nous paraître de ranger les données propres-mêmes pour éviter, justement, tout ce qui est doublant. Pour ça, je lui ai ici proposé, je vais préciser ça. Donc là, il va nous proposer un schéma. Donc là, comme on utilise, nous SuperBase, en fait, Claude et Tasseint et Jean, pour savoir que les utilisateurs sont déjà gérés. Il va pas nous recréer des tâches utilisateurs, mais il va bien prévoir une colonne UserID dans notre table des tâches pour que chacun ne voit que ces propres données. Et je pense qu'il va nous proposer aussi une table tâche pour toutes les tâches avec toutes les colonnes et bien demandées. Donc le mode plan qu'on va avoir, en fait, ça va nous permettre, justement, de valider ou non les modifications qui va effectuer par la suite. Et justement voir si il nous manque des choses. Parce que si il nous manque des choses, on va pouvoir lui demander, avant de faire les modifications, de, par exemple, ajouter ou d'enlever quelque chose. Donc en fait, pour résumer, moi, j'ai jamais utilisé le mode plan lorsque vous faites des grosses modifications ou des grosses ajouts. Par exemple, si vous modifiez des couleurs ou des choses comme ça, ça sert à rien d'utiliser le mode plan. Mais là, au moins, en fait, on va s'assurer que Claude a parfaitement compris notre vision. Donc on a un schéma propre qui sera adapté et valider sur SuperBase. Et justement, dans la prochaine vidéo, on va voir avec Claude pour qu'il transforme ce plan en véritable code. Et on va aussi utiliser le protocole MCP pour que Claude a vérifié lui-même sur SuperBase que nos tables sont bien créées.

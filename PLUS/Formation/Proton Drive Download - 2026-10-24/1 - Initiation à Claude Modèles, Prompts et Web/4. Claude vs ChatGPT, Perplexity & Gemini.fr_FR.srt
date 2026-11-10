@@ -1,0 +1,222 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.039
+Alors petite session, on va comparer des modèles d'intelligence artificielle.
+
+2
+00:00:05.039 --> 00:00:10.520
+Donc j'ai choisi ChatGPT, Perplexity et Gemini.
+
+3
+00:00:10.520 --> 00:00:15.279
+Ça c'est quelque chose qui m'a été demandé aussi, c'est tout ce qui est comparatif finalement,
+
+4
+00:00:15.279 --> 00:00:16.959
+comment choisir d'un modèle à l'autre.
+
+5
+00:00:16.959 --> 00:00:21.559
+Alors là je me suis dit vous êtes sur ma formation Cloud donc c'est que vous avez fait
+
+6
+00:00:21.559 --> 00:00:26.200
+vos propres recherches mais j'ai souhaité quand même mettre un petit peu des tableaux
+
+7
+00:00:26.200 --> 00:00:30.840
+de comparaison pour que peut-être, parce que moi typiquement en fait j'utilise Cloud
+
+8
+00:00:30.840 --> 00:00:37.040
+mais aussi Gemini parce que là je l'ai mis notamment c'est intégré à Gmail et c'est
+
+9
+00:00:37.040 --> 00:00:41.319
+la suite, c'est tout ça, c'est avec la suite de Google donc c'est super intéressant aussi.
+
+10
+00:00:41.319 --> 00:00:45.400
+En fait ça n'empêche pas d'utiliser un autre modèle de données donc c'est intéressant
+
+11
+00:00:45.400 --> 00:00:49.159
+d'avoir en tête aussi ce qui existe aujourd'hui en concurrent.
+
+12
+00:00:49.159 --> 00:00:54.159
+Sachant que la liste est non-exhaustive et bien entendu qu'il y a d'autres modèles comme Mistral.
+
+13
+00:00:54.159 --> 00:00:58.959
+Mistral je ne l'ai pas mis volontairement pour une bonne raison parce que j'estime qu'il
+
+14
+00:00:58.959 --> 00:01:05.199
+est très bien mais j'ai l'impression qu'il est plus réservé à des entreprises, c'est
+
+15
+00:01:05.199 --> 00:01:10.199
+à dire notamment pour les plans pro je parle, vous pouvez l'utiliser en termes gratuits
+
+16
+00:01:10.199 --> 00:01:15.599
+mais je ne le trouve pas spécialement incroyable, je privilégie en fait un Gemini par exemple
+
+17
+00:01:15.599 --> 00:01:16.760
+pour quelque chose de gratuit.
+
+18
+00:01:16.760 --> 00:01:24.279
+Globalement chacun a un but un petit peu distinct, là je l'ai mis là, Cloud on va
+
+19
+00:01:24.279 --> 00:01:28.680
+le voir comme un assistant de rédaction, code et analyse, analyse texte ou analyse
+
+20
+00:01:28.680 --> 00:01:34.360
+de données, il est super fort sur ça, Gemini, bon là je leur dis intégré à Gmail, doc,
+
+21
+00:01:34.360 --> 00:01:36.440
+il est très bien ici pour tout ce qui est réponses rapides.
+
+22
+00:01:37.160 --> 00:01:45.680
+ThirdGPT, alors là, Sera n'existe plus, je ne sais pas pourquoi j'ai écrit Sera alors
+
+23
+00:01:45.680 --> 00:01:50.239
+que je savais qu'il n'existait plus, donc c'est un peu, il faut le voir comme un généraliste,
+
+24
+00:01:50.239 --> 00:01:54.800
+il est très bien partout mais sans exceller dans un domaine je dirais comme Code, quoique
+
+25
+00:01:54.800 --> 00:02:02.319
+avec Codex de OpenAI ils ont quand même mis la barre très haute aussi, Codex pour ceux
+
+26
+00:02:02.319 --> 00:02:08.160
+qui ne le savent pas c'est le concurrent de Cloud Code qui est en fait qui a été créé par OpenAI.
+
+27
+00:02:08.160 --> 00:02:11.919
+Alors là c'est le nom de la société que j'ai mis en dessous et ça c'est le nom du
+
+28
+00:02:11.919 --> 00:02:17.960
+modèle, on retrouve Google ici pour Gemini et Perplexity ici, alors là ça va être intéressant
+
+29
+00:02:17.960 --> 00:02:21.679
+pour tout ce qui est recherche web Perplexity, par exemple si vous êtes chercheur, si vous
+
+30
+00:02:21.679 --> 00:02:24.240
+faites de la recherche documentaire, ça c'est le meilleur modèle.
+
+31
+00:02:24.240 --> 00:02:31.080
+Comparatif des offres, vous allez voir quelque chose c'est qu'en fait sur les plans pro ils
+
+32
+00:02:31.080 --> 00:02:36.039
+sont totalement alignés, voire ici même sur l'offre de gamme, pas de surprise, voilà
+
+33
+00:02:36.039 --> 00:02:42.119
+ils s'alignent entre concurrents pour pas non plus trop se marcher sur la patte, voilà
+
+34
+00:02:42.119 --> 00:02:48.039
+c'est une pratique courante pour des entreprises, donc là rien de plus sur ce diaporama, ce
+
+35
+00:02:48.039 --> 00:02:53.639
+que chacun fait de mieux je le remets ici, développement rédaction pro pour Cloud, Cloud
+
+36
+00:02:53.639 --> 00:03:04.479
+GPT usage généraliste et images d'ailleurs pour Gemini finalement avec Gemini nano banana
+
+37
+00:03:04.479 --> 00:03:12.000
+en fait, donc je le remets ici, nano banana qui est super pour la génération d'images.
+
+38
+00:03:12.000 --> 00:03:18.559
+Perplexity, alors Perplexity il faut savoir en fait que c'est quelque chose qui va pouvoir
+
+39
+00:03:18.559 --> 00:03:22.399
+utiliser le modèle que l'on souhaite, donc ça c'est variable.
+
+40
+00:03:22.399 --> 00:03:28.639
+Verdict pragmatique, beaucoup de professionnels combinent deux outils, c'est ce que je vous
+
+41
+00:03:28.639 --> 00:03:33.119
+ai dit, notamment pour ma part j'utilise Cloud et Gemini, un pour produire souvent Cloud,
+
+42
+00:03:33.119 --> 00:03:38.279
+un pour chercher, donc il n'y a pas de meilleur IA dans l'absolu, la bonne IA pour la tâche
+
+43
+00:03:38.279 --> 00:03:45.639
+du moment et bien en fait ça va être selon votre besoin tout simplement, et le vrai coup
+
+44
+00:03:45.639 --> 00:03:47.639
+ce n'est pas l'abonnement, c'est le temps perdu à s'en servir.
+
+45
+00:03:47.639 --> 00:03:54.440
+Pratique, alors là je ne vais pas me connecter sur tous les outils, je vous invite à le
+
+46
+00:03:54.440 --> 00:03:58.559
+faire si vous souhaitez, je vais souhaiter mettre ça pour les personnes qui veulent
+
+47
+00:03:58.559 --> 00:04:05.320
+voir la différence, vous choisissez une tâche, donc par exemple ici rédaction d'email, vous
+
+48
+00:04:05.320 --> 00:04:10.679
+envoyez le prompt de droite à Cloud puis à au moins un concurrent, par exemple 4GPT
+
+49
+00:04:10.679 --> 00:04:15.759
+ou Gemini et vous comparez, voilà, et en fait c'est comme ça que vous allez pouvoir choisir.
+
+50
+00:04:15.759 --> 00:04:21.880
+Moi ce que je vous conseille de faire, par exemple si vous travaillez sur du code énormément
+
+51
+00:04:21.880 --> 00:04:30.679
+ou alors si vous travaillez sur de la rédaction d'articles de blog, et bien vous ouvrez 4
+
+52
+00:04:30.679 --> 00:04:36.040
+outils différents, vous envoyez le même prompt avec écris-moi cet article de blog
+
+53
+00:04:36.040 --> 00:04:39.799
+etc. etc. avec le prompt, vous envoyez à chaque fois le même et vous regardez la réponse
+
+54
+00:04:39.799 --> 00:04:44.739
+et vous gardez ensuite le modèle qui vous satisfait le plus et on va rentrer directement
+
+55
+00:04:44.739 --> 00:04:46.739
+dans l'interface de Cloud ensuite.
+

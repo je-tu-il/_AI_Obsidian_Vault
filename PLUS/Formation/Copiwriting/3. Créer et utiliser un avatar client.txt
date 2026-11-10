@@ -1,0 +1,320 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 3. Créer et utiliser un avatar client.mp4
+# Date de génération : 2026-10-26 01:28:30
+# Durée audio : 27:44 | Langue détectée : fr (1.00)
+# Fichier source : D:\Formation\Copiwriting\3. Créer et utiliser un avatar client.mp4
+======================================================================
+
+[00:00 -> 00:05] Dans cette vidéo, on va voir ensemble comment créer un avatar client et surtout
+[00:05 -> 00:10] comment l'utiliser à quoi ça sert et en quoi ça peut améliorer votre page de vente.
+[00:10 -> 00:15] Pourquoi ça sert ? Pourquoi vous avez besoin de créer un avatar client ?
+[00:15 -> 00:18] On va d'abord voir, qu'est-ce que c'est ?
+[00:18 -> 00:25] Avedar client c'est un personnage imaginaire qui représente le client parfait pour votre produit.
+[00:27 -> 00:33] Un même produit peut avoir plusieurs avatars au cas où vous avez différents clients
+[00:33 -> 00:37] qui peuvent rester ce produit potentiel et qui ont des besoins qui sont différents.
+[00:37 -> 00:43] Ce qui est important de comprendre, c'est que la avatar client, ça n'est pas votre marché cible.
+[00:43 -> 00:49] Donc si vous me dites que votre avatar client, c'est un homme de 25 à 45 ans et qui aime le tennis.
+[00:49 -> 00:53] Ce n'est pas du tout ce qu'on recherche ici, ici dans ce que j'appelle un avatar client.
+[00:53 -> 00:58] On va rechercher quelque chose de très précis que je vais vous montrer juste après.
+[00:58 -> 01:04] Les PME qui soit développé leur vente, c'est des marchés cibles, en plus qui sont très vaguement définies,
+[01:04 -> 01:08] mais ça correspond pas à un avatar client.
+[01:08 -> 01:13] Un avatar client se rend un individu où ça ne peut être bien sur une entreprise si vous venez en B2B,
+[01:13 -> 01:15] qui est des besoins spécifiques.
+[01:15 -> 01:18] Plus cet individu va être définie de façon précise,
+[01:18 -> 01:23] plus la façon que vous allez pouvoir écrire et la façon que vous allez pouvoir vous adresser à cette personne
+[01:24 -> 01:28] sera précise par rapport à ces besoins.
+[01:28 -> 01:34] Et plus les gens qui vont lire votre page et qui se retrouve dans votre cible vont se reconnaître
+[01:34 -> 01:37] dans ce que vous écrivez et vont s'en sentir directement affectés.
+[01:37 -> 01:44] Pour comprendre vraiment comment construire un bon avatar,
+[01:44 -> 01:49] je dois vous expliquer la différence sur ce qu'on appelle l'écritère psychographique
+[01:49 -> 01:52] et l'écritère socio-démographique.
+[01:52 -> 01:57] Quand vous allez créer une cible, vous allez pouvoir utiliser ces deux types de critères.
+[01:57 -> 02:02] L'écritère socio-démographique c'est cible les gens selon les éléments quantifiables habituels
+[02:02 -> 02:08] que sont l'âge, le sexe, la ville où ils habitent, le nombre d'enfants, le revenu,
+[02:08 -> 02:11] tous ce genre de choses, les catégories socio-provisionnelles.
+[02:11 -> 02:18] Ça c'est traditionnellement ce qu'on a utilisé pour construire des cibles marketing.
+[02:18 -> 02:23] On cible des tranches d'âge, des sexes, des endroits où les gens vivent.
+[02:23 -> 02:27] Le chose c'est que ça pour construire une page de vente pour coucher un message
+[02:27 -> 02:31] pour construire une proposition de valeur quelque chose qui va avoir un impact sur la cible,
+[02:31 -> 02:33] c'est pas assez.
+[02:33 -> 02:40] Et pour pouvoir construire un avatar client qui va être utile de façon à pouvoir ciblez votre message,
+[02:40 -> 02:45] il va falloir ajouter des critères, ce qu'on appelle l'écritère psychographique.
+[02:45 -> 02:50] Les critères psychographiques s'est cible selon les styles de vie, les valeurs,
+[02:50 -> 02:54] les attitudes psychologiques, les styles de décision, les expériences passées etc.
+[02:54 -> 02:57] On va voir tout de suite un exemple de quoi ça ressemble.
+[02:57 -> 03:02] Dans un système de marketing traditionnel où il fait une compagne de pub, vous les vendre
+[03:02 -> 03:03] une voiture.
+[03:03 -> 03:11] Donc, les critères démographiques, on a une tranche d'âge, un sexe, une tranche de revenus
+[03:11 -> 03:15] sur ce professionnel qui correspond au coût de la voiture, au besoin etc.
+[03:15 -> 03:21] Mais quand on va faire une pub pour une voiture, vous voyez bien qu'on ne cible pas uniquement
+[03:21 -> 03:25] une tranche d'âge et un prix.
+[03:25 -> 03:32] On cible aussi certaines valeurs, certaines ambitions de vie, les pubs pour les voitures,
+[03:32 -> 03:37] on a tenté de vous faire ressentir certaines émotions et différentes marques vont cible
+[03:37 -> 03:43] des différentes émotions selon la façon dont les critères psychographiques ont été
+[03:43 -> 03:44] définies.
+[03:44 -> 03:49] Donc, en l'occurrence, les questions qu'on pourrait se poser, c'est quelles sont les émotions
+[03:49 -> 03:52] que la personne cherche à cet esfer en achetant une voiture.
+[03:52 -> 03:54] Une voiture, c'est pas seulement un moyen de se déplacer.
+[03:54 -> 03:57] Sinon, tout le monde a jeté la voiture la moins cher du marché.
+[03:57 -> 04:06] Les voitures peuvent être aussi, voilà, un symbole de succès, ça peut être un symbole
+[04:06 -> 04:10] à quelque chose qui peut permettre de prévoit de succès, soit à vos amis, à vos entourage,
+[04:10 -> 04:15] ça peut être une façon de s'inscrire dans certains styles de vie, une façon de véhiculer
+[04:15 -> 04:16] certaines valeurs.
+[04:16 -> 04:21] Par exemple, les images de vous que vous souhaitez mener, est-ce que vous êtes quelqu'un
+[04:21 -> 04:25] qui est sensible à l'écologie et qui s'est s'en valorisé par le fait d'avoir une voiture
+[04:25 -> 04:30] à basse consommation ou une voiture hybride ? Est-ce que la sécurité est un élément important
+[04:30 -> 04:31] pour vous ?
+[04:31 -> 04:35] C'est aussi que la différence entre quelqu'un qui a, par exemple, une famille et un homme
+[04:35 -> 04:39] jeune qui lui serait fait pas trop au condition de sécurité.
+[04:39 -> 04:46] Et là, on a parlé de la voiture qui est un exemple, voilà, vraiment, Marc-Tiglamp
+[04:46 -> 04:51] d'Ais de Grand Entreprise, mais cette idée d'aller au-delà des simples critères des
+[04:51 -> 04:57] modafiques, c'est vraiment très important parce que tout simplement c'est ça qui vous
+[04:57 -> 05:03] permet d'avoir un message qui est impactant pour votre cible.
+[05:03 -> 05:06] Encore une fois, on en revient à la toute première vidéo de cette formation, Watson
+[05:06 -> 05:07] et de Formie.
+[05:07 -> 05:11] Qu'est-ce que moi, Gikan ? En quoi est-ce que je me reconnais dans ce message ? En
+[05:11 -> 05:14] quoi est-ce que ce message correspond à moi, à mes besoins ?
+[05:14 -> 05:20] On revient à l'égoïsme fondamentale du consommateur qui a besoin que vous lui parliez
+[05:20 -> 05:21] directement.
+[05:21 -> 05:26] Et si votre cible est définie de façon trop vague, vous ne pouvez pas parler directement à cette
+[05:28 -> 05:36] autre élément, c'est que si vous pouvez imaginer un individu vers lequel vous écrivez,
+[05:36 -> 05:41] vous allez avoir une ériture qui va naturellement devenir plus précise et plus impactante et
+[05:41 -> 05:47] plus émotionnelle et plus puissante parce que vous écrivez à une personne et non pas à
+[05:47 -> 05:49] une foule mal définite personne.
+[05:49 -> 05:54] Quand vous avez un marché cible qui est trop vaguement définie, vous allez avoir tendance
+[05:54 -> 05:59] à imaginer une foule de personne et avoir un message assez vague, assez généraliste.
+[05:59 -> 06:03] Quand vous écrivez à une personne, même si cette personne est imaginaire, il y a des
+[06:03 -> 06:07] milliers de personnes qui vont lire votre page de vente, mais quand vous avez imaginé la personne
+[06:07 -> 06:13] qui vous écrivez, votre écriteur va naturellement devenir précise, devenir personnel, devenir
+[06:13 -> 06:16] émotionnelle et les gens vont pouvoir s'identifier à ce que vous raconter.
+[06:16 -> 06:23] Et ça, d'ailleurs, c'est pas moi qui inventait cette tactique-là, c'est une tactique qui est
+[06:23 -> 06:25] conseillée par de très nombreuses écrivains.
+[06:25 -> 06:30] C'est la façon dont Harry Potter était écrite, c'est la façon dont Stephen King écrit la
+[06:30 -> 06:33] plus forte des bestseller qui ont été écrites.
+[06:33 -> 06:37] En fait, bien souvent, il y avait un lecteur cible qui était imaginé.
+[06:37 -> 06:41] Et le fait que vous s'ibliez une personne en particulier que vous connaissez bien, ce
+[06:41 -> 06:45] passe que vous l'avez imaginé, ce passe que c'est une personne réelle, j'ai Caroling, c'était
+[06:45 -> 06:47] sa fille, Stephen King, c'est sa femme.
+[06:47 -> 06:53] Le fait de s'ibler, cette personne précise, en fait, votre message va être précis et
+[06:53 -> 06:56] impactant, mais il va être impactant pour un grand nombre de personnes.
+[06:56 -> 07:00] Pourquoi ? Parce que les mécanismes psychologiques de l'être humains se retrouvent,
+[07:00 -> 07:03] encore et encore pour beaucoup de gens.
+[07:03 -> 07:09] Et en fait, on a tous un petit peu la même levié psychologique, comment on a vu dans le
+[07:09 -> 07:10] module 1.
+[07:10 -> 07:16] Et la façon de pouvoir accéder à ces leviés psychologiques, c'est vous à l'aiser à une personne.
+[07:16 -> 07:22] L'autre élément qui est important, c'est que je fais souvent faire des avatars clients
+[07:22 -> 07:25] aux gens et ça me permet de savoir est-ce que ces gens comprennent leur marché cible ?
+[07:25 -> 07:31] La plupart des entreprises et même la plupart des gens qui font du marketing,
+[07:31 -> 07:33] ne connaissent pas leur marché cible.
+[07:33 -> 07:40] C'est-à-dire qu'ils ont une cible assez vague, ils voient encore une foie.
+[07:40 -> 07:45] Je veux cibleer les PME qui veulent augmenter leur vente, mais ne savent pas qu'elles
+[07:45 -> 07:48] sont les besoins de cette cible, quels sont les vrais des irres de cette cible, quels
+[07:48 -> 07:52] sont les peurs de cette cible, quels sont leurs expériences précédentes, qu'est-ce
+[07:52 -> 07:57] que ces gens ont besoin d'entendre, quels sont les éléments qu'ils vont avoir d'être
+[07:57 -> 08:01] mises en place, quels sont les objections qui vont se faire face à cette vente ?
+[08:01 -> 08:07] Si vous ne connaissez pas profondément le profil psychologique de votre cible, c'est
+[08:07 -> 08:12] impossible d'écrire un message de vente qui soit très efficace.
+[08:12 -> 08:15] Vous êtes obligé de vous tenir un message de vente très large.
+[08:15 -> 08:21] Et encore une fois, le fait d'avoir un profil psychologique précis ne veut pas dire que
+[08:21 -> 08:23] vous vous avez essayé forcément à un marché de niche.
+[08:24 -> 08:36] Apple, Nike, Facebook comprennent exactement le profil psychologique qui va vous permettre
+[08:36 -> 08:38] d'interagir avec ce produit et avec cette marque.
+[08:40 -> 08:46] Et croyez-moi, les gens chez Facebook ne vous disent pas, voilà, notre job c'est de faire
+[08:46 -> 08:48] un produit qui correspond à tout le monde, etc.
+[08:48 -> 08:56] Il s'agit exactement les émotions sociales, les éléments de neuro marketing qui peuvent
+[08:56 -> 09:02] utiliser pour rendre leur produit persuasif et surtout dans le cadre, dans le Facebook, par
+[09:02 -> 09:06] exemple, pour rendre leur produit stiquie.
+[09:06 -> 09:08] Ça veut dire que les gens vont revenir encore et encore.
+[09:08 -> 09:10] Mais ça fonctionne appartement.
+[09:10 -> 09:15] Vous connaissez les principes psychologiques dans lesquels vous allez vous arrasser.
+[09:15 -> 09:20] Partez du coup, vous connaissez les leviers ou la façon de les humains réfléchissent.
+[09:20 -> 09:30] Et finalement, avoir un avatar client précis va vous permettre de construire un produit qui
+[09:30 -> 09:31] sera de s'appeler en meilleure.
+[09:31 -> 09:38] Selon les 2 mètres dans lequel se tue votre produit, ça va prendre des formes différentes.
+[09:38 -> 09:46] C'est le plus évident dans le marketing d'information, si vendez de la formation ou si vendez
+[09:46 -> 09:54] du consulting ou le produit vendez et par nature très émotionnel. Même si on peut croire que
+[09:54 -> 09:59] quand vendez du consulting ou de l'information, on vend uniquement des résultats. En fait, bien
+[09:59 -> 10:02] souvent, on vend aussi une émotion qui va avec ce résultat.
+[10:02 -> 10:07] Et appartement, vous connaissez les besoins et les peurs de votre client cible.
+[10:07 -> 10:13] C'est là où vous allez pouvoir faire ces ajustements et c'est là où vous allez pouvoir avoir un produit
+[10:13 -> 10:18] qui répond exactement à ce que les gens recherchent. Pas seulement sur la surface de leurs besoins,
+[10:18 -> 10:22] mais aussi sur leurs besoins les plus profonds, le besoin de être assuré, le besoin d'appartenance,
+[10:22 -> 10:31] etc. Et la plupart des gens de l'église se travaillent. La plupart des gens ne creusent pas assez
+[10:31 -> 10:36] profonds, la plupart des gens ont un marché cible qui est defini de façon trop vague, trop superficiel,
+[10:36 -> 10:40] une des raisons pour laquelle les gens ont l'oblice parce que c'est beaucoup de travail.
+[10:40 -> 10:46] Ce n'est pas toujours évident de ce qu'il faut faire et comment le faire.
+[10:46 -> 10:51] C'est pour ça que dans cette vidéo, je voudrais vraiment vous donner les outils et je vous donnerai en
+[10:51 -> 10:58] particulier une checklist en une page qui ne faut pas mettre à te définir vos avatars clients quand
+[10:58 -> 11:01] vous les crier. Parce que la plupart des gens ne font pas ce travail, vos concurrents ne le font pas,
+[11:01 -> 11:06] bien souvent. Sauf si vous êtes des concurrents extrêmement performants, ce que je vous souhaite pas,
+[11:07 -> 11:12] mais la plupart du temps, vous pouvez vous taguer une place dans un marché si vous comprenez les
+[11:12 -> 11:17] besoins plus profondément ou si vous avez une cible qui est plus précisément définie. On verra
+[11:17 -> 11:27] beaucoup d'exemples dans ce module d'entreprises qui ont pu comprendre les besoins de façon plus profonde,
+[11:27 -> 11:31] qui ont pu comprendre le comportement de leurs clients mieux que leurs concurrents, qui ont pu se faire
+[11:31 -> 11:39] une place dans un marché avec un positionnement qui était très profitable. Donc maintenant on va prendre
+[11:39 -> 11:46] un exemple. Cette exemple c'est un projet sur lequel je suis en train de travailler moment au genre
+[11:46 -> 11:49] un GCED vidéo, qui n'est pas encore sorti mais qui est vraiment d'actualité pour moi qu'il
+[11:49 -> 11:56] j'ai beaucoup réfléchi et sur lequel j'ai fait beaucoup de recherches qui est un logiciel de gestion
+[11:56 -> 12:03] depuis le Facebook. Une des raisons pour laquelle je peux aller aussi profond dans ces avatars là, c'est
+[12:03 -> 12:10] parce que j'ai parlé à des dizaines et des dizaines et des dizaines de personnes dans ce semaine. Vous
+[12:10 -> 12:15] verrez plus tard dans cette vidéo comment se construire les avatars mais une de façon les plus
+[12:15 -> 12:19] efficaces de les construire, mais ça n'allait pas là votre marché en rien moment où vous restez dans
+[12:19 -> 12:26] votre coin et imaginez, ça ne suffit pas. Moi, en fait j'ai eu une porte d'entraines assez facile pour
+[12:26 -> 12:32] faire ce travail là parce que je fais aussi du conseil dans le domaine de la pub Facebook. Beaucoup de
+[12:32 -> 12:36] gens qui ont envie de lancer des campagnes du pub ou qui ont des campagnes qui tournent et qui cherchent
+[12:36 -> 12:40] les optimiser, vont m'appeler et puis après ils me suffitent leur poser les questions pour comprendre
+[12:40 -> 12:45] vraiment leur besoin profond et comprendre les émotions qui sont derrière puisque ces gens-là sont déjà
+[12:45 -> 12:50] méclients. Mais bon bref, on est en train de construire le système marketing qui va vendre
+[12:50 -> 12:57] ce logiciel là et donc le positionnement et donc la vataire. Donc commençons par le mauvais
+[12:57 -> 13:05] exemple. La proposition de valeur, USB, c'est unique, c'est link proposition, c'est la chronique
+[13:05 -> 13:09] englophone pour pourition de valeur. Donc la progression de valeur ici est bonne et je vous tendrai ensuite
+[13:09 -> 13:14] en dessous la vataire qui est le mauvais avatar. Donc la progression de valeur pour ça tout est, c'est
+[13:14 -> 13:19] à de ce copain là, je vous permet de facilement mesurer et optimiser le RUI de vos publicités Facebook.
+[13:19 -> 13:25] Donc ici on est sur une proposition de valeur assez simple et qui est dire ou faite de la pub Facebook,
+[13:25 -> 13:31] on va vous faire gagner plus d'argent et vous gagner du temps en plus. Un mauvais avatar ça serait
+[13:31 -> 13:36] de se dire, ok mon marchésible, c'est un entrepreneur ou une PME qui vaut augmenter ses ventes via la publicité
+[13:36 -> 13:43] Facebook. C'est pas un avatar catastrophique dans le sens où même si on partait là-dessus, on aurait des
+[13:43 -> 13:54] chances de pouvoir quand même trouver notre marché et faire des ventes mais c'est pas optimal pour
+[13:54 -> 14:02] créer un message persuasif. Et ce qu'à pas d'autre savoir c'est que 95% des marketers dans le marché
+[14:02 -> 14:09] aujourd'hui, ça a été très ici. Ils n'ont pas défini leur marché cible plus que ça. Et moi des
+[14:09 -> 14:17] avantages que j'ai là dedans, c'est vraiment mon parcours où mon business existait entièrement sur
+[14:17 -> 14:27] le copyright. Et donc j'ai appris que comment aller plus profond que les autres et comment que les dépages
+[14:27 -> 14:33] sont plus performantes que les autres et la façon principale donc vous pouvez réfléchir à ça, c'est
+[14:33 -> 14:39] aller plus profond dans les besoins. Donc voyons l'un de voir trois avataires différents parce que je vais vous
+[14:39 -> 14:44] montrer que dans le marché qu'il a, pourquoi est ce marché émové, pourquoi est ce que cet avatar
+[14:44 -> 14:49] n'a aucun sens parce qu'il est beaucoup trop vague. Cet avatar représente un besoin de surface qui est d'augmenter
+[14:49 -> 14:53] ces ventes mais tous les autres premières et tous les PME veulent augmenter leur vente. Et la publicité
+[14:53 -> 14:58] Facebook, ça s'éclate un petit peu tout le monde ne fait pas de la pub Facebook mais ça représente quand même
+[14:58 -> 15:04] beaucoup beaucoup de gens. Et donc c'est pas assez pour adresser un message et on a besoin d'aller plus
+[15:04 -> 15:08] profond. Et maintenant je vais voir avec vous trois exemples de comment on peut aller plus profond dans
+[15:08 -> 15:14] ce message. Donc le premier avatar c'est un gars qui s'appelle Nicolas qui a 28 ans. Encore une fois
+[15:14 -> 15:19] tous ces exemples sont des personnages imaginaires, il pourrait corresponder à de vrais personnes en
+[15:19 -> 15:23] l'occurrence des personnages imaginaires. Pourquoi est-ce que je mets les photos de ces personnes ? Pourquoi est-ce que je mets un prénom de ces
+[15:23 -> 15:29] personnes ? Pourquoi je le redonne un âge ? C'est parce que ça les rend plus réel dans mon imagination. Ça me permet de
+[15:29 -> 15:34] les préciser, ça me permet de m'adresser exactement à Nicolas autant. Quelle est le message que j'ai besoin de donner à Nicolas 28 ans ?
+[15:34 -> 15:43] Parce que moi je peux le voir, j'ai parlé, voilà, c'est un mashup, c'est une combinaison de 5 gars
+[15:43 -> 15:47] différents qui sont dans cette situation que j'ai rencontrée, je connais leurs besoins, je connais leurs
+[15:47 -> 15:51] problèmes, je connais leurs émotions, je connais la façon dont il réfléchisse. Et donc je fais un
+[15:51 -> 15:56] peu une combinaison de ces différents personnages et je peux imaginer en cher et en os. Voilà Nicolas 28 ans
+[15:56 -> 16:03] qui a 7-7 tête, il a des lunettes et en fait il est très similaire à moi en fait. C'est le profil
+[16:03 -> 16:11] d'avata qui est le plus proche de ma personnité de la façon dont moi je réfléchis. Donc la première
+[16:11 -> 16:16] chose de ce galard c'est qu'il est à l'aise avec la technique, il est à l'aise avec les chiffres, il
+[16:16 -> 16:24] sait regarder voilà un rapport depuis, il sait mesure à la chose. Il est ambitieux dans ce qu'il fait mais
+[16:24 -> 16:30] il opère sur un marché très compétitif donc il a besoin de gagner un avantage sur ses concurrents et il
+[16:30 -> 16:35] est toujours en train de se dire comment est-ce que je peux gagner un avantage sur tel mec ou tel mec
+[16:35 -> 16:41] comment est-ce que je peux être en avance sur mes concurrents. Donc typiquement il va opérer sur le marché
+[16:41 -> 16:46] du marketing, du software comme moi, c'est du action dans le passé, des gens personnels qui a un
+[16:46 -> 16:54] marché très concurrentiel, assurance, génération de prospect, tous les marchés que vous pouvez imaginer
+[16:54 -> 17:00] qui sont très concurrentiels, il va opérer sur ce type de marché donc il a ce cet effet où il
+[17:00 -> 17:06] se trouve toujours, rien n'est acquis, dans trois mois les techniques que j'utilise aujourd'hui,
+[17:06 -> 17:10] il viendra aux obsolètes parce que mes concurrents les ont adoptés et je dois toujours avoir un temps d'avance.
+[17:10 -> 17:19] Donc il est obsédé par cette idée de gagner un avantage et ça me semblait hors sujet mais ça ne
+[17:19 -> 17:25] ne l'est pas. Profondément il a un besoin, c'est de gagner un temps d'avance sur les autres pour un
+[17:25 -> 17:29] besoin matériel et rationnel qui est que c'est la seule façon dont il peut générer des profits
+[17:29 -> 17:35] du rap dans son entreprise mais il y a aussi un aspect où il essaye toujours de pouvoir prouver son
+[17:35 -> 17:41] intelligence d'être en avance, il se sont gratifié quand il a trouvé une technique que personne ne connaît
+[17:41 -> 17:47] quand il est plus performant que les autres, quand il est en avance, quand il a le secret, il y a vraiment
+[17:47 -> 17:53] ce besoin d'être en avance sur les autres non seulement dans le business mais aussi personnellement
+[17:53 -> 17:59] d'un point de vue égo donc là vous voyez que j'ai rassemblé la partie rationnelle mais
+[17:59 -> 18:05] concurrents vont me rattraper la partie émotionnelle je suis en ce parce que ce que je fais aujourd'hui ne
+[18:05 -> 18:11] marchera plus d'entre moi, la partie identitaire je suis quelqu'un qui a la pointe du marché, je suis
+[18:11 -> 18:17] intelligent et donc là on va chercher à prouver ou en tout cas à agir de façon cohérente avec cette
+[18:17 -> 18:24] identité et il y a une peur profonde qui est la peur de l'échec c'est le revers de la pièce de
+[18:24 -> 18:28] son besoin c'est à dire qu'il est la peur qu'on puisse prouver que au final il était pas aussi
+[18:28 -> 18:33] intelligent qu'il le croyait il est la peur de se laisser distancé il est la peur de ne plus être
+[18:33 -> 18:42] compétitif et donc là je vous ai dressé un profil psychologique qui est assez nuancé on pourrait aller
+[18:42 -> 18:47] encore plus profond mais bon il y a un moment où voilà il faut qu'il faut que j'arrête de parler mais
+[18:47 -> 18:53] vous commencez à voir comment est ce que ce profil psychologique là que je vous ai décrit va
+[18:53 -> 19:00] permettre d'écrire un message de ventes qui peut être très impactant comment on peut jouer subtilement
+[19:00 -> 19:06] sur le fait que l'outil que j'écre est il va vous permettre de gagner un avantage sur vos concurrents
+[19:06 -> 19:12] si vous utilisez cette outil que vos concurrents ne connaissent pas encore et bien vous avez vous avez
+[19:12 -> 19:17] un temps d'avance vous avez des coups d'entru que les autres n'ont pas encore vous allez pouvoir
+[19:17 -> 19:22] optimiser les choses et devenir rentable et vos concurrents vont vous regarder exploser dans vos rentabilités
+[19:22 -> 19:26] de campagne et vont se dire mais comment se gâler à fait pour avancer aussi vite et vous auriez un
+[19:26 -> 19:36] secret c'est que vous utilisez cette outilat donc prenons un autre avatar en toine qui a 33 ans
+[19:36 -> 19:44] donc en toine c'est un entrepreneur à succès contrairement au mec d'avant en toine il est déjà bien
+[19:44 -> 19:49] établis il y a un business qui tourne qui fait qui fait pas mal d'argent il est confortable
+[19:49 -> 19:57] financièrement il a il a suscumand de liste de clients d'équipes d'avantage compétitifs qu'il se
+[19:57 -> 20:07] sent relativement la mature dans son business ce problème c'est qu'il a il a peu de temps du coup
+[20:07 -> 20:12] l'un business qui tourne il a pas énormément de temps il est toujours tiré entre différents projets
+[20:12 -> 20:18] il a vraiment un coup d'opportunité qui est fort c'est à dire que si il fait le projet X il
+[20:18 -> 20:22] ne peut pas faire le projet Y et donc il est toujours en train de calculer quel projet est le plus rentable
+[20:22 -> 20:28] le plus intéressant il a fait de la pub en ligne par le passé mais ses expériences sont un peu mitigées
+[20:28 -> 20:34] en particulier bien souvent il avait du mal à vraiment calculer sa rentabilité il était pas sûr de
+[20:34 -> 20:38] vraiment comprendre les tenants aux abusants des campagne il a peut-être trahé que des prestataires
+[20:38 -> 20:44] il n'était pas toujours fiable ou il n'était pas toujours compétent il avait du mal à juger de
+[20:44 -> 20:54] leurs compétences donc son besoin profond c'est de se dire bah voilà on est on est maintenant
+[20:54 -> 20:58] dans l'âge où la pub est citée en ligne ça devient indispensable Facebook c'est vraiment important
+[20:58 -> 21:05] voilà il a 33 ans il est encore dans l'air du temps il n'a pas il c'est encore trop trop pour lui pour
+[21:05 -> 21:09] se laisser dépasser parler par les nouvelles technologies peut-être que Snapchat c'est un peu trop
+[21:09 -> 21:14] hésotérique pour lui mais la pub facebook c'est vraiment compréhensible ou assez du marketing direct donc il
+[21:14 -> 21:19] a cette envie de pouvoir diversifier ce sens de trafic pour pouvoir ajouter voilà peut-être 10-10%
+[21:19 -> 21:24] de chiffres d'affaires son entreprise pouvoir sécuriser un petit peu voilà ce sont aussi
+[21:24 -> 21:30] frais d'affaires au cas où sont référosement google diminu au cas où hyper un partenaires principal
+[21:30 -> 21:35] etc donc il y a ce besoin de pouvoir diversifier un peu les sources de trafic avec quelque chose qui
+[21:35 -> 21:40] lui semble rationnel et qui lui semble bien sur le papier la peur qu'il a l'attends c'est vraiment
+[21:40 -> 21:46] la peur de de perdre son temps de perdre son argent il a il a participé dans le temps le passé à
+[21:46 -> 21:51] beaucoup de projets qui n'ont pas abouti et vraiment il est il est méfiant de nouvelles choses qui n'ont pas
+[21:51 -> 22:01] été prouvé et qui voilà sont un peu fof, sont un peu foieuse on va dire pour un point ployer un terme d'argot
+[22:01 -> 22:09] il a cette ans que c'était là et donc le message qu'on va adresser envers en toine et
+[22:09 -> 22:14] similaire à celui qu'on va adresser vers le gars qui a été avant mais il est un petit peu différent on
+[22:14 -> 22:21] va mettre plus on avant l'idée que les choses vont être quantifiées l'idée que vous allez avoir le
+[22:21 -> 22:27] contrôle l'idée que ça va prendre moins de temps l'idée que les choses sont facibles en mesure à
+[22:27 -> 22:33] l'idée que les rapports sont visuels etc donc on renforce cette idée d'avoir le contrôle d'avoir
+[22:33 -> 22:45] les renommés et l'idée qu'il n'y aura pas de l'argent jeté aux oubliettes à la tarte numéro 3
+[22:45 -> 22:54] c'est Charlotte 26 ans donc ici Charlotte est là un post qui est moins signeur que les deux autres
+[22:54 -> 23:00] ils vont s'y se disséner en français qui est moins qui prend moins de décision directement qu'il est
+[23:00 -> 23:09] deux autres donc elle est responsable ou est marketing dans une pme donc elle est vraiment buzz de tout
+[23:09 -> 23:14] la partie ou est marketing mais elle a un boss au-dessus d'elle elle a comme elle a travaillé directement
+[23:14 -> 23:20] dans le marketing et qu'elle en général elle est sortie d'école il y a pas très longtemps elle a assez
+[23:20 -> 23:25] peu d'expérience direct avec la publié c'était en ligne en particulier parce qu'elle doit j'ai
+[23:25 -> 23:28] réplend de choses différentes c'est elle qui gère le site c'est elle qui gère le mailing c'est elle qui
+[23:28 -> 23:36] gère les display ads c'est elle qui gère le référencement celle qui gère tous les prestats etc donc elle
+[23:36 -> 23:41] a parlement d'expertises directes tant la publicité en ligne on revanche elle est justement voilà
+[23:41 -> 23:46] compétente et bien informée pour savoir que c'est quelque chose qui est utile c'est quelque chose qui est
+[23:46 -> 23:53] important pour elle elle a aussi un fort désir de se former donc là où les deux autres avaient le
+[23:53 -> 23:59] contrôle le l'entreprise et vous les gagner un avantage sur leur concurrent ou créer des gains de
+[23:59 -> 24:05] siffres d'affaires durable elle la façon où elle va pouvoir établir cette avantage cette sécurité en
+[24:05 -> 24:12] fait c'est en acquérant des compétences duquel ne possède pas l'entreprise dans laquelle elle travaille et
+[24:12 -> 24:17] évidemment elle a un autre besoin qui vient de la façon dont la structure fonctionne qui est que elle a un
+[24:17 -> 24:21] boss et elle a besoin de pouvoir lui montrer des résultats concrets et de prouver que l'argent qui a
+[24:21 -> 24:29] été dépensé est le budget qu'elle a dépensé et a été utilisé à bonnesseants surtout si elle est
+[24:29 -> 24:33] récemment dans la boîte elle n'a pas encore la pilane confiance et elle doit encore un peu
+[24:33 -> 24:40] argumentée pour la projet donc elle sont besoin profond et ça va être souvent de démontrer sa
+[24:40 -> 24:45] compétence au sein de l'entreprise c'est donc non seulement d'avoir des résultats mais de pouvoir
+[24:45 -> 24:49] les quantifier et les prouver et pouvoir prouver ce qu'elle peut faire à la encore un peu besoin
+[24:49 -> 24:55] de faire ses preuves en interne non seulement en externe sur le marché mais aussi en interne dans la
+[24:55 -> 25:02] hiérarchie de l'entreprise et justement bah ça peur c'est de de gaspiller son budget pub et de
+[25:02 -> 25:06] pas trop comprendre où ça va de pas pouvoir mesurer les choses pas pouvoir expliquer ce qui a été fait
+[25:06 -> 25:15] à ce hiérarchie de pouvoir justifier ce qu'elle a fait et donc encore une fois la situation de
+[25:15 -> 25:21] cette personne elle sont relativement similaire sur le papier mais les nuances psychologiques sont
+[25:21 -> 25:29] différentes et dans ce cas on va plus insister sur l'idée qu'on peut contrôler les risques,
+[25:29 -> 25:35] contrôler les dépenses qu'on peut faire du reporting qui est très clair qu'on peut mesurer facilement
+[25:35 -> 25:39] les conversions que les besoins techniques ne sont pas énormes parce qu'elles ne se sont pas
+[25:39 -> 25:44] forcément aussi à l'aise avec la technique que le premier mec qui est à l'aise avec la technique
+[25:45 -> 25:48] le deuxième mec à des développeurs ou à des gens qui sont en dessous de lui qui peuvent gérer la
+[25:48 -> 25:55] technique elle elle est pas forcément super à l'aise pour le faire mais elle n'a pas forcément
+[25:55 -> 26:00] quelqu'un qui fait appel parment demander aux développeurs de trop le faire donc on a besoin d'aider sur
+[26:00 -> 26:05] le fait que l'outil est facile à mettre en place facile à intégrer et qu'il n'y aura pas de bug
+[26:05 -> 26:15] ce genre de chose donc là ce que vous venez de voir c'est trois, ça va tard psychologique précis pour un
+[26:15 -> 26:21] même marchécible pour un même outil on peut poursuivre ces avataires de façon différente avec des
+[26:21 -> 26:29] messages différents par avataires on peut créer un message global qui est modulaire et qui s'adresse
+[26:29 -> 26:33] au trois à la fois c'est dire que on va avoir un site et bien souvent un outil comme ça va pas être
+[26:33 -> 26:38] vendu sur une page devant une kéline air mais il y aura une page devant et puis il y aura différents
+[26:38 -> 26:42] éléments sur lequel vous pouvez cliquer pour avoir plus d'informations sur tel ou tel élément selon
+[26:42 -> 26:47] ce qui vous intéresse donc en fait sur un outil comme ça on va créer un message devant où les
+[26:47 -> 26:52] gens peuvent se renseigner plus ou moins sur différents éléments où les messages qui seront envoyés vont
+[26:52 -> 26:57] dépendre des besoins du client et c'est comme ça que vous pouvez écrire différents messages qui s'attaquent
+[26:57 -> 27:03] à différents besoins psychologiques évidemment la façon de la plus simple de le faire c'est d'avoir par
+[27:03 -> 27:09] exemple une séquence email qui va attaquer les différents angles les uns après les autres on va attaquer
+[27:09 -> 27:14] l'angle de l'avantage compétitif après on va attaquer l'angle du fait d'avoir le contrôle de ce
+[27:14 -> 27:18] que vous faites après on pourrait attaquer l'angle du fait de pouvoir facilement mesurer et du fait que
+[27:18 -> 27:24] la bâière technologique est faible de façon à pouvoir taper droit dans le mail pour chacun de ces
+[27:24 -> 27:30] avatars mais l'idée c'est que si on ne connaît pas et on n'a pas définit ces avatars là et bien ces
+[27:30 -> 27:33] messages ils sont impossible à faire et en fait on finira par faire un message un peu global qui
+[27:33 -> 27:40] qui vise un peu tout le monde mais sans pouvoir avoir ce levier psychologique énorme ou la
+[27:40 -> 27:44] personne liée le truc et se dit ça c'est exactement ce que je veux c'est exactement ce que je recherche
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, on va voir ensemble comment créer un avatar client et surtout comment l'utiliser à quoi ça sert et en quoi ça peut améliorer votre page de vente. Pourquoi ça sert ? Pourquoi vous avez besoin de créer un avatar client ? On va d'abord voir, qu'est-ce que c'est ? Avedar client c'est un personnage imaginaire qui représente le client parfait pour votre produit. Un même produit peut avoir plusieurs avatars au cas où vous avez différents clients qui peuvent rester ce produit potentiel et qui ont des besoins qui sont différents. Ce qui est important de comprendre, c'est que la avatar client, ça n'est pas votre marché cible. Donc si vous me dites que votre avatar client, c'est un homme de 25 à 45 ans et qui aime le tennis. Ce n'est pas du tout ce qu'on recherche ici, ici dans ce que j'appelle un avatar client. On va rechercher quelque chose de très précis que je vais vous montrer juste après. Les PME qui soit développé leur vente, c'est des marchés cibles, en plus qui sont très vaguement définies, mais ça correspond pas à un avatar client. Un avatar client se rend un individu où ça ne peut être bien sur une entreprise si vous venez en B2B, qui est des besoins spécifiques. Plus cet individu va être définie de façon précise, plus la façon que vous allez pouvoir écrire et la façon que vous allez pouvoir vous adresser à cette personne sera précise par rapport à ces besoins. Et plus les gens qui vont lire votre page et qui se retrouve dans votre cible vont se reconnaître dans ce que vous écrivez et vont s'en sentir directement affectés. Pour comprendre vraiment comment construire un bon avatar, je dois vous expliquer la différence sur ce qu'on appelle l'écritère psychographique et l'écritère socio-démographique. Quand vous allez créer une cible, vous allez pouvoir utiliser ces deux types de critères. L'écritère socio-démographique c'est cible les gens selon les éléments quantifiables habituels que sont l'âge, le sexe, la ville où ils habitent, le nombre d'enfants, le revenu, tous ce genre de choses, les catégories socio-provisionnelles. Ça c'est traditionnellement ce qu'on a utilisé pour construire des cibles marketing. On cible des tranches d'âge, des sexes, des endroits où les gens vivent. Le chose c'est que ça pour construire une page de vente pour coucher un message pour construire une proposition de valeur quelque chose qui va avoir un impact sur la cible, c'est pas assez. Et pour pouvoir construire un avatar client qui va être utile de façon à pouvoir ciblez votre message, il va falloir ajouter des critères, ce qu'on appelle l'écritère psychographique. Les critères psychographiques s'est cible selon les styles de vie, les valeurs, les attitudes psychologiques, les styles de décision, les expériences passées etc. On va voir tout de suite un exemple de quoi ça ressemble. Dans un système de marketing traditionnel où il fait une compagne de pub, vous les vendre une voiture. Donc, les critères démographiques, on a une tranche d'âge, un sexe, une tranche de revenus sur ce professionnel qui correspond au coût de la voiture, au besoin etc. Mais quand on va faire une pub pour une voiture, vous voyez bien qu'on ne cible pas uniquement une tranche d'âge et un prix. On cible aussi certaines valeurs, certaines ambitions de vie, les pubs pour les voitures, on a tenté de vous faire ressentir certaines émotions et différentes marques vont cible des différentes émotions selon la façon dont les critères psychographiques ont été définies. Donc, en l'occurrence, les questions qu'on pourrait se poser, c'est quelles sont les émotions que la personne cherche à cet esfer en achetant une voiture. Une voiture, c'est pas seulement un moyen de se déplacer. Sinon, tout le monde a jeté la voiture la moins cher du marché. Les voitures peuvent être aussi, voilà, un symbole de succès, ça peut être un symbole à quelque chose qui peut permettre de prévoit de succès, soit à vos amis, à vos entourage, ça peut être une façon de s'inscrire dans certains styles de vie, une façon de véhiculer certaines valeurs. Par exemple, les images de vous que vous souhaitez mener, est-ce que vous êtes quelqu'un qui est sensible à l'écologie et qui s'est s'en valorisé par le fait d'avoir une voiture à basse consommation ou une voiture hybride ? Est-ce que la sécurité est un élément important pour vous ? C'est aussi que la différence entre quelqu'un qui a, par exemple, une famille et un homme jeune qui lui serait fait pas trop au condition de sécurité. Et là, on a parlé de la voiture qui est un exemple, voilà, vraiment, Marc-Tiglamp d'Ais de Grand Entreprise, mais cette idée d'aller au-delà des simples critères des modafiques, c'est vraiment très important parce que tout simplement c'est ça qui vous permet d'avoir un message qui est impactant pour votre cible. Encore une fois, on en revient à la toute première vidéo de cette formation, Watson et de Formie. Qu'est-ce que moi, Gikan ? En quoi est-ce que je me reconnais dans ce message ? En quoi est-ce que ce message correspond à moi, à mes besoins ? On revient à l'égoïsme fondamentale du consommateur qui a besoin que vous lui parliez directement. Et si votre cible est définie de façon trop vague, vous ne pouvez pas parler directement à cette autre élément, c'est que si vous pouvez imaginer un individu vers lequel vous écrivez, vous allez avoir une ériture qui va naturellement devenir plus précise et plus impactante et plus émotionnelle et plus puissante parce que vous écrivez à une personne et non pas à une foule mal définite personne. Quand vous avez un marché cible qui est trop vaguement définie, vous allez avoir tendance à imaginer une foule de personne et avoir un message assez vague, assez généraliste. Quand vous écrivez à une personne, même si cette personne est imaginaire, il y a des milliers de personnes qui vont lire votre page de vente, mais quand vous avez imaginé la personne qui vous écrivez, votre écriteur va naturellement devenir précise, devenir personnel, devenir émotionnelle et les gens vont pouvoir s'identifier à ce que vous raconter. Et ça, d'ailleurs, c'est pas moi qui inventait cette tactique-là, c'est une tactique qui est conseillée par de très nombreuses écrivains. C'est la façon dont Harry Potter était écrite, c'est la façon dont Stephen King écrit la plus forte des bestseller qui ont été écrites. En fait, bien souvent, il y avait un lecteur cible qui était imaginé. Et le fait que vous s'ibliez une personne en particulier que vous connaissez bien, ce passe que vous l'avez imaginé, ce passe que c'est une personne réelle, j'ai Caroling, c'était sa fille, Stephen King, c'est sa femme. Le fait de s'ibler, cette personne précise, en fait, votre message va être précis et impactant, mais il va être impactant pour un grand nombre de personnes. Pourquoi ? Parce que les mécanismes psychologiques de l'être humains se retrouvent, encore et encore pour beaucoup de gens. Et en fait, on a tous un petit peu la même levié psychologique, comment on a vu dans le module 1. Et la façon de pouvoir accéder à ces leviés psychologiques, c'est vous à l'aiser à une personne. L'autre élément qui est important, c'est que je fais souvent faire des avatars clients aux gens et ça me permet de savoir est-ce que ces gens comprennent leur marché cible ? La plupart des entreprises et même la plupart des gens qui font du marketing, ne connaissent pas leur marché cible. C'est-à-dire qu'ils ont une cible assez vague, ils voient encore une foie. Je veux cibleer les PME qui veulent augmenter leur vente, mais ne savent pas qu'elles sont les besoins de cette cible, quels sont les vrais des irres de cette cible, quels sont les peurs de cette cible, quels sont leurs expériences précédentes, qu'est-ce que ces gens ont besoin d'entendre, quels sont les éléments qu'ils vont avoir d'être mises en place, quels sont les objections qui vont se faire face à cette vente ? Si vous ne connaissez pas profondément le profil psychologique de votre cible, c'est impossible d'écrire un message de vente qui soit très efficace. Vous êtes obligé de vous tenir un message de vente très large. Et encore une fois, le fait d'avoir un profil psychologique précis ne veut pas dire que vous vous avez essayé forcément à un marché de niche. Apple, Nike, Facebook comprennent exactement le profil psychologique qui va vous permettre d'interagir avec ce produit et avec cette marque. Et croyez-moi, les gens chez Facebook ne vous disent pas, voilà, notre job c'est de faire un produit qui correspond à tout le monde, etc. Il s'agit exactement les émotions sociales, les éléments de neuro marketing qui peuvent utiliser pour rendre leur produit persuasif et surtout dans le cadre, dans le Facebook, par exemple, pour rendre leur produit stiquie. Ça veut dire que les gens vont revenir encore et encore. Mais ça fonctionne appartement. Vous connaissez les principes psychologiques dans lesquels vous allez vous arrasser. Partez du coup, vous connaissez les leviers ou la façon de les humains réfléchissent. Et finalement, avoir un avatar client précis va vous permettre de construire un produit qui sera de s'appeler en meilleure. Selon les 2 mètres dans lequel se tue votre produit, ça va prendre des formes différentes. C'est le plus évident dans le marketing d'information, si vendez de la formation ou si vendez du consulting ou le produit vendez et par nature très émotionnel. Même si on peut croire que quand vendez du consulting ou de l'information, on vend uniquement des résultats. En fait, bien souvent, on vend aussi une émotion qui va avec ce résultat. Et appartement, vous connaissez les besoins et les peurs de votre client cible. C'est là où vous allez pouvoir faire ces ajustements et c'est là où vous allez pouvoir avoir un produit qui répond exactement à ce que les gens recherchent. Pas seulement sur la surface de leurs besoins, mais aussi sur leurs besoins les plus profonds, le besoin de être assuré, le besoin d'appartenance, etc. Et la plupart des gens de l'église se travaillent. La plupart des gens ne creusent pas assez profonds, la plupart des gens ont un marché cible qui est defini de façon trop vague, trop superficiel, une des raisons pour laquelle les gens ont l'oblice parce que c'est beaucoup de travail. Ce n'est pas toujours évident de ce qu'il faut faire et comment le faire. C'est pour ça que dans cette vidéo, je voudrais vraiment vous donner les outils et je vous donnerai en particulier une checklist en une page qui ne faut pas mettre à te définir vos avatars clients quand vous les crier. Parce que la plupart des gens ne font pas ce travail, vos concurrents ne le font pas, bien souvent. Sauf si vous êtes des concurrents extrêmement performants, ce que je vous souhaite pas, mais la plupart du temps, vous pouvez vous taguer une place dans un marché si vous comprenez les besoins plus profondément ou si vous avez une cible qui est plus précisément définie. On verra beaucoup d'exemples dans ce module d'entreprises qui ont pu comprendre les besoins de façon plus profonde, qui ont pu comprendre le comportement de leurs clients mieux que leurs concurrents, qui ont pu se faire une place dans un marché avec un positionnement qui était très profitable. Donc maintenant on va prendre un exemple. Cette exemple c'est un projet sur lequel je suis en train de travailler moment au genre un GCED vidéo, qui n'est pas encore sorti mais qui est vraiment d'actualité pour moi qu'il j'ai beaucoup réfléchi et sur lequel j'ai fait beaucoup de recherches qui est un logiciel de gestion depuis le Facebook. Une des raisons pour laquelle je peux aller aussi profond dans ces avatars là, c'est parce que j'ai parlé à des dizaines et des dizaines et des dizaines de personnes dans ce semaine. Vous verrez plus tard dans cette vidéo comment se construire les avatars mais une de façon les plus efficaces de les construire, mais ça n'allait pas là votre marché en rien moment où vous restez dans votre coin et imaginez, ça ne suffit pas. Moi, en fait j'ai eu une porte d'entraines assez facile pour faire ce travail là parce que je fais aussi du conseil dans le domaine de la pub Facebook. Beaucoup de gens qui ont envie de lancer des campagnes du pub ou qui ont des campagnes qui tournent et qui cherchent les optimiser, vont m'appeler et puis après ils me suffitent leur poser les questions pour comprendre vraiment leur besoin profond et comprendre les émotions qui sont derrière puisque ces gens-là sont déjà méclients. Mais bon bref, on est en train de construire le système marketing qui va vendre ce logiciel là et donc le positionnement et donc la vataire. Donc commençons par le mauvais exemple. La proposition de valeur, USB, c'est unique, c'est link proposition, c'est la chronique englophone pour pourition de valeur. Donc la progression de valeur ici est bonne et je vous tendrai ensuite en dessous la vataire qui est le mauvais avatar. Donc la progression de valeur pour ça tout est, c'est à de ce copain là, je vous permet de facilement mesurer et optimiser le RUI de vos publicités Facebook. Donc ici on est sur une proposition de valeur assez simple et qui est dire ou faite de la pub Facebook, on va vous faire gagner plus d'argent et vous gagner du temps en plus. Un mauvais avatar ça serait de se dire, ok mon marchésible, c'est un entrepreneur ou une PME qui vaut augmenter ses ventes via la publicité Facebook. C'est pas un avatar catastrophique dans le sens où même si on partait là-dessus, on aurait des chances de pouvoir quand même trouver notre marché et faire des ventes mais c'est pas optimal pour créer un message persuasif. Et ce qu'à pas d'autre savoir c'est que 95% des marketers dans le marché aujourd'hui, ça a été très ici. Ils n'ont pas défini leur marché cible plus que ça. Et moi des avantages que j'ai là dedans, c'est vraiment mon parcours où mon business existait entièrement sur le copyright. Et donc j'ai appris que comment aller plus profond que les autres et comment que les dépages sont plus performantes que les autres et la façon principale donc vous pouvez réfléchir à ça, c'est aller plus profond dans les besoins. Donc voyons l'un de voir trois avataires différents parce que je vais vous montrer que dans le marché qu'il a, pourquoi est ce marché émové, pourquoi est ce que cet avatar n'a aucun sens parce qu'il est beaucoup trop vague. Cet avatar représente un besoin de surface qui est d'augmenter ces ventes mais tous les autres premières et tous les PME veulent augmenter leur vente. Et la publicité Facebook, ça s'éclate un petit peu tout le monde ne fait pas de la pub Facebook mais ça représente quand même beaucoup beaucoup de gens. Et donc c'est pas assez pour adresser un message et on a besoin d'aller plus profond. Et maintenant je vais voir avec vous trois exemples de comment on peut aller plus profond dans ce message. Donc le premier avatar c'est un gars qui s'appelle Nicolas qui a 28 ans. Encore une fois tous ces exemples sont des personnages imaginaires, il pourrait corresponder à de vrais personnes en l'occurrence des personnages imaginaires. Pourquoi est-ce que je mets les photos de ces personnes ? Pourquoi est-ce que je mets un prénom de ces personnes ? Pourquoi je le redonne un âge ? C'est parce que ça les rend plus réel dans mon imagination. Ça me permet de les préciser, ça me permet de m'adresser exactement à Nicolas autant. Quelle est le message que j'ai besoin de donner à Nicolas 28 ans ? Parce que moi je peux le voir, j'ai parlé, voilà, c'est un mashup, c'est une combinaison de 5 gars différents qui sont dans cette situation que j'ai rencontrée, je connais leurs besoins, je connais leurs problèmes, je connais leurs émotions, je connais la façon dont il réfléchisse. Et donc je fais un peu une combinaison de ces différents personnages et je peux imaginer en cher et en os. Voilà Nicolas 28 ans qui a 7-7 tête, il a des lunettes et en fait il est très similaire à moi en fait. C'est le profil d'avata qui est le plus proche de ma personnité de la façon dont moi je réfléchis. Donc la première chose de ce galard c'est qu'il est à l'aise avec la technique, il est à l'aise avec les chiffres, il sait regarder voilà un rapport depuis, il sait mesure à la chose. Il est ambitieux dans ce qu'il fait mais il opère sur un marché très compétitif donc il a besoin de gagner un avantage sur ses concurrents et il est toujours en train de se dire comment est-ce que je peux gagner un avantage sur tel mec ou tel mec comment est-ce que je peux être en avance sur mes concurrents. Donc typiquement il va opérer sur le marché du marketing, du software comme moi, c'est du action dans le passé, des gens personnels qui a un marché très concurrentiel, assurance, génération de prospect, tous les marchés que vous pouvez imaginer qui sont très concurrentiels, il va opérer sur ce type de marché donc il a ce cet effet où il se trouve toujours, rien n'est acquis, dans trois mois les techniques que j'utilise aujourd'hui, il viendra aux obsolètes parce que mes concurrents les ont adoptés et je dois toujours avoir un temps d'avance. Donc il est obsédé par cette idée de gagner un avantage et ça me semblait hors sujet mais ça ne ne l'est pas. Profondément il a un besoin, c'est de gagner un temps d'avance sur les autres pour un besoin matériel et rationnel qui est que c'est la seule façon dont il peut générer des profits du rap dans son entreprise mais il y a aussi un aspect où il essaye toujours de pouvoir prouver son intelligence d'être en avance, il se sont gratifié quand il a trouvé une technique que personne ne connaît quand il est plus performant que les autres, quand il est en avance, quand il a le secret, il y a vraiment ce besoin d'être en avance sur les autres non seulement dans le business mais aussi personnellement d'un point de vue égo donc là vous voyez que j'ai rassemblé la partie rationnelle mais concurrents vont me rattraper la partie émotionnelle je suis en ce parce que ce que je fais aujourd'hui ne marchera plus d'entre moi, la partie identitaire je suis quelqu'un qui a la pointe du marché, je suis intelligent et donc là on va chercher à prouver ou en tout cas à agir de façon cohérente avec cette identité et il y a une peur profonde qui est la peur de l'échec c'est le revers de la pièce de son besoin c'est à dire qu'il est la peur qu'on puisse prouver que au final il était pas aussi intelligent qu'il le croyait il est la peur de se laisser distancé il est la peur de ne plus être compétitif et donc là je vous ai dressé un profil psychologique qui est assez nuancé on pourrait aller encore plus profond mais bon il y a un moment où voilà il faut qu'il faut que j'arrête de parler mais vous commencez à voir comment est ce que ce profil psychologique là que je vous ai décrit va permettre d'écrire un message de ventes qui peut être très impactant comment on peut jouer subtilement sur le fait que l'outil que j'écre est il va vous permettre de gagner un avantage sur vos concurrents si vous utilisez cette outil que vos concurrents ne connaissent pas encore et bien vous avez vous avez un temps d'avance vous avez des coups d'entru que les autres n'ont pas encore vous allez pouvoir optimiser les choses et devenir rentable et vos concurrents vont vous regarder exploser dans vos rentabilités de campagne et vont se dire mais comment se gâler à fait pour avancer aussi vite et vous auriez un secret c'est que vous utilisez cette outilat donc prenons un autre avatar en toine qui a 33 ans donc en toine c'est un entrepreneur à succès contrairement au mec d'avant en toine il est déjà bien établis il y a un business qui tourne qui fait qui fait pas mal d'argent il est confortable financièrement il a il a suscumand de liste de clients d'équipes d'avantage compétitifs qu'il se sent relativement la mature dans son business ce problème c'est qu'il a il a peu de temps du coup l'un business qui tourne il a pas énormément de temps il est toujours tiré entre différents projets il a vraiment un coup d'opportunité qui est fort c'est à dire que si il fait le projet X il ne peut pas faire le projet Y et donc il est toujours en train de calculer quel projet est le plus rentable le plus intéressant il a fait de la pub en ligne par le passé mais ses expériences sont un peu mitigées en particulier bien souvent il avait du mal à vraiment calculer sa rentabilité il était pas sûr de vraiment comprendre les tenants aux abusants des campagne il a peut-être trahé que des prestataires il n'était pas toujours fiable ou il n'était pas toujours compétent il avait du mal à juger de leurs compétences donc son besoin profond c'est de se dire bah voilà on est on est maintenant dans l'âge où la pub est citée en ligne ça devient indispensable Facebook c'est vraiment important voilà il a 33 ans il est encore dans l'air du temps il n'a pas il c'est encore trop trop pour lui pour se laisser dépasser parler par les nouvelles technologies peut-être que Snapchat c'est un peu trop hésotérique pour lui mais la pub facebook c'est vraiment compréhensible ou assez du marketing direct donc il a cette envie de pouvoir diversifier ce sens de trafic pour pouvoir ajouter voilà peut-être 10-10% de chiffres d'affaires son entreprise pouvoir sécuriser un petit peu voilà ce sont aussi frais d'affaires au cas où sont référosement google diminu au cas où hyper un partenaires principal etc donc il y a ce besoin de pouvoir diversifier un peu les sources de trafic avec quelque chose qui lui semble rationnel et qui lui semble bien sur le papier la peur qu'il a l'attends c'est vraiment la peur de de perdre son temps de perdre son argent il a il a participé dans le temps le passé à beaucoup de projets qui n'ont pas abouti et vraiment il est il est méfiant de nouvelles choses qui n'ont pas été prouvé et qui voilà sont un peu fof, sont un peu foieuse on va dire pour un point ployer un terme d'argot il a cette ans que c'était là et donc le message qu'on va adresser envers en toine et similaire à celui qu'on va adresser vers le gars qui a été avant mais il est un petit peu différent on va mettre plus on avant l'idée que les choses vont être quantifiées l'idée que vous allez avoir le contrôle l'idée que ça va prendre moins de temps l'idée que les choses sont facibles en mesure à l'idée que les rapports sont visuels etc donc on renforce cette idée d'avoir le contrôle d'avoir les renommés et l'idée qu'il n'y aura pas de l'argent jeté aux oubliettes à la tarte numéro 3 c'est Charlotte 26 ans donc ici Charlotte est là un post qui est moins signeur que les deux autres ils vont s'y se disséner en français qui est moins qui prend moins de décision directement qu'il est deux autres donc elle est responsable ou est marketing dans une pme donc elle est vraiment buzz de tout la partie ou est marketing mais elle a un boss au-dessus d'elle elle a comme elle a travaillé directement dans le marketing et qu'elle en général elle est sortie d'école il y a pas très longtemps elle a assez peu d'expérience direct avec la publié c'était en ligne en particulier parce qu'elle doit j'ai réplend de choses différentes c'est elle qui gère le site c'est elle qui gère le mailing c'est elle qui gère les display ads c'est elle qui gère le référencement celle qui gère tous les prestats etc donc elle a parlement d'expertises directes tant la publicité en ligne on revanche elle est justement voilà compétente et bien informée pour savoir que c'est quelque chose qui est utile c'est quelque chose qui est important pour elle elle a aussi un fort désir de se former donc là où les deux autres avaient le contrôle le l'entreprise et vous les gagner un avantage sur leur concurrent ou créer des gains de siffres d'affaires durable elle la façon où elle va pouvoir établir cette avantage cette sécurité en fait c'est en acquérant des compétences duquel ne possède pas l'entreprise dans laquelle elle travaille et évidemment elle a un autre besoin qui vient de la façon dont la structure fonctionne qui est que elle a un boss et elle a besoin de pouvoir lui montrer des résultats concrets et de prouver que l'argent qui a été dépensé est le budget qu'elle a dépensé et a été utilisé à bonnesseants surtout si elle est récemment dans la boîte elle n'a pas encore la pilane confiance et elle doit encore un peu argumentée pour la projet donc elle sont besoin profond et ça va être souvent de démontrer sa compétence au sein de l'entreprise c'est donc non seulement d'avoir des résultats mais de pouvoir les quantifier et les prouver et pouvoir prouver ce qu'elle peut faire à la encore un peu besoin de faire ses preuves en interne non seulement en externe sur le marché mais aussi en interne dans la hiérarchie de l'entreprise et justement bah ça peur c'est de de gaspiller son budget pub et de pas trop comprendre où ça va de pas pouvoir mesurer les choses pas pouvoir expliquer ce qui a été fait à ce hiérarchie de pouvoir justifier ce qu'elle a fait et donc encore une fois la situation de cette personne elle sont relativement similaire sur le papier mais les nuances psychologiques sont différentes et dans ce cas on va plus insister sur l'idée qu'on peut contrôler les risques, contrôler les dépenses qu'on peut faire du reporting qui est très clair qu'on peut mesurer facilement les conversions que les besoins techniques ne sont pas énormes parce qu'elles ne se sont pas forcément aussi à l'aise avec la technique que le premier mec qui est à l'aise avec la technique le deuxième mec à des développeurs ou à des gens qui sont en dessous de lui qui peuvent gérer la technique elle elle est pas forcément super à l'aise pour le faire mais elle n'a pas forcément quelqu'un qui fait appel parment demander aux développeurs de trop le faire donc on a besoin d'aider sur le fait que l'outil est facile à mettre en place facile à intégrer et qu'il n'y aura pas de bug ce genre de chose donc là ce que vous venez de voir c'est trois, ça va tard psychologique précis pour un même marchécible pour un même outil on peut poursuivre ces avataires de façon différente avec des messages différents par avataires on peut créer un message global qui est modulaire et qui s'adresse au trois à la fois c'est dire que on va avoir un site et bien souvent un outil comme ça va pas être vendu sur une page devant une kéline air mais il y aura une page devant et puis il y aura différents éléments sur lequel vous pouvez cliquer pour avoir plus d'informations sur tel ou tel élément selon ce qui vous intéresse donc en fait sur un outil comme ça on va créer un message devant où les gens peuvent se renseigner plus ou moins sur différents éléments où les messages qui seront envoyés vont dépendre des besoins du client et c'est comme ça que vous pouvez écrire différents messages qui s'attaquent à différents besoins psychologiques évidemment la façon de la plus simple de le faire c'est d'avoir par exemple une séquence email qui va attaquer les différents angles les uns après les autres on va attaquer l'angle de l'avantage compétitif après on va attaquer l'angle du fait d'avoir le contrôle de ce que vous faites après on pourrait attaquer l'angle du fait de pouvoir facilement mesurer et du fait que la bâière technologique est faible de façon à pouvoir taper droit dans le mail pour chacun de ces avatars mais l'idée c'est que si on ne connaît pas et on n'a pas définit ces avatars là et bien ces messages ils sont impossible à faire et en fait on finira par faire un message un peu global qui qui vise un peu tout le monde mais sans pouvoir avoir ce levier psychologique énorme ou la personne liée le truc et se dit ça c'est exactement ce que je veux c'est exactement ce que je recherche

@@ -1,0 +1,284 @@
+1
+00:00:00,000 --> 00:00:05,000
+La sécurité de l'information, qui est intimement liée à la sécurité informatique de façon générale,
+
+2
+00:00:05,000 --> 00:00:07,000
+repose sur quatre grands piliers.
+
+3
+00:00:07,000 --> 00:00:12,000
+C'est à dire que pour définir quelque chose comme sécurisé, il faut nous appuyer sur ses principes
+
+4
+00:00:12,000 --> 00:00:13,000
+et les faire vérifier.
+
+5
+00:00:13,000 --> 00:00:16,000
+Pour l'exemple, on va se baser sur un email entre deux parties.
+
+6
+00:00:16,000 --> 00:00:19,000
+Le premier pilier, c'est la confidentialité.
+
+7
+00:00:19,000 --> 00:00:25,000
+Un message est confidentiel si et seulement si les émetteurs et destinataires du mail sont les seuls
+
+8
+00:00:25,000 --> 00:00:26,000
+à avoir accès au message.
+
+9
+00:00:26,000 --> 00:00:32,000
+Pour que l'e mail soit donc confidentiel, il faut que son contenu soit chiffré durant son acheminement
+
+10
+00:00:32,000 --> 00:00:36,000
+entre l'émetteur et le destinataire, de façon à ce qu'ils soient les seuls à pouvoir le lire.
+
+11
+00:00:37,000 --> 00:00:43,000
+Pour chiffrer un message, on peut utiliser le principe de la cryptographie à clé publique, qui consiste
+
+12
+00:00:43,000 --> 00:00:48,000
+à générer une paire de clés, l'une pour chiffrer du contenu et l'autre pour déchiffrer ce même contenu.
+
+13
+00:00:49,000 --> 00:00:54,000
+En fournissant la clé de chiffrement dite publique à une personne donnée, on lui permet de chiffrer
+
+14
+00:00:54,000 --> 00:00:59,000
+son message dont le déchiffrement est uniquement possible avec la clé privée correspondante.
+
+15
+00:01:00,000 --> 00:01:05,000
+Le chiffrement peut être effectué par le protocole SMTP, qui vérifie d'ailleurs d'autres piliers que
+
+16
+00:01:05,000 --> 00:01:06,000
+nous allons voir.
+
+17
+00:01:07,000 --> 00:01:09,000
+On a ensuite l'authenticité.
+
+18
+00:01:09,000 --> 00:01:12,000
+Celle ci nous assure qu'on s'adresse bien à la bonne personne.
+
+19
+00:01:12,000 --> 00:01:15,000
+Imaginez que votre email soit envoyé à une organisation donnée.
+
+20
+00:01:15,000 --> 00:01:19,000
+Comment êtes vous sûr qu'il s'agisse bien de l'organisation en question?
+
+21
+00:01:19,000 --> 00:01:24,000
+Même s'il est chiffré durant son acheminement, le message sera déchiffré au niveau du destinataire
+
+22
+00:01:24,000 --> 00:01:27,000
+et il faut donc s'assurer de son authenticité.
+
+23
+00:01:27,000 --> 00:01:31,000
+A présent, on peut bien entendu se baser sur l'adresse email en elle même.
+
+24
+00:01:31,000 --> 00:01:36,000
+Mais techniquement parlant, on vérifie que le serveur mail des deux entités soit bien authentique.
+
+25
+00:01:36,000 --> 00:01:43,000
+À l'aide de certificats, les certificats vont signer la clé publique de l'entité en se basant sur une
+
+26
+00:01:43,000 --> 00:01:47,000
+entité de confiance appelée une autorité de certification.
+
+27
+00:01:47,000 --> 00:01:52,000
+On peut donc vérifier le certificat de notre correspondant avant de communiquer avec lui.
+
+28
+00:01:53,000 --> 00:01:54,000
+Vient ensuite l'intégrité.
+
+29
+00:01:54,000 --> 00:02:00,000
+Imaginons que notre message est à présent confidentiel et qu'il vérifie l'identité de notre correspondant.
+
+30
+00:02:00,000 --> 00:02:04,000
+Comment s'assurer que le message envoyé en lui même n'a pas été modifié à l'arrivée?
+
+31
+00:02:04,000 --> 00:02:10,000
+Habituellement, l'intégrité se vérifie par le même procédé qui est la création d'une empreinte du message
+
+32
+00:02:11,000 --> 00:02:12,000
+par ce que l'on appelle un hash.
+
+33
+00:02:13,000 --> 00:02:18,000
+Celui ci est ajouté au message et le destinataire peut donc recalculer l'empreinte du message par le
+
+34
+00:02:18,000 --> 00:02:24,000
+même procédé standard, de façon à comparer l'empreinte reçue avec le message et avec celle qui a été
+
+35
+00:02:24,000 --> 00:02:25,000
+générée.
+
+36
+00:02:25,000 --> 00:02:28,000
+Si les empreintes correspondent, le message reçu est bien original.
+
+37
+00:02:29,000 --> 00:02:34,000
+Le quatrième pilier est la disponibilité qui doit assurer que l'information est disponible lorsqu'on
+
+38
+00:02:34,000 --> 00:02:34,000
+en a besoin.
+
+39
+00:02:35,000 --> 00:02:39,000
+Un système hors service pose problème pour la sécurité et la stabilité du système tout entier.
+
+40
+00:02:40,000 --> 00:02:46,000
+La disponibilité est notamment liée au stockage sécurisé des emails de façon à éviter toute modification
+
+41
+00:02:46,000 --> 00:02:48,000
+ou suppression de ces derniers.
+
+42
+00:02:49,000 --> 00:02:53,000
+Nous allons revoir ces quatre piliers dans un autre exemple qui est le fameux HTTPS.
+
+43
+00:02:54,000 --> 00:02:59,000
+Lorsque vous naviguez sur un site web comme Google, vous devriez apercevoir le petit cadenas vert dans
+
+44
+00:02:59,000 --> 00:03:01,000
+la barre d'adresse de votre navigateur.
+
+45
+00:03:01,000 --> 00:03:02,000
+En cliquant sur l'icône.
+
+46
+00:03:02,000 --> 00:03:06,000
+Pour avoir plus d'informations, vous pouvez lire le certificat envoyé par le site Web.
+
+47
+00:03:07,000 --> 00:03:11,000
+Celui ci est automatiquement vérifié par votre navigateur Web pour s'assurer qu'il est valide.
+
+48
+00:03:12,000 --> 00:03:13,000
+On vérifie donc l'authenticité.
+
+49
+00:03:14,000 --> 00:03:18,000
+Vous pouvez vous assurer que le site visité est celui que vous voulez bien visiter.
+
+50
+00:03:18,000 --> 00:03:23,000
+Le cadenas vert montre également l'utilisation du protocole HTTPS, dont l'une des tâches principales
+
+51
+00:03:23,000 --> 00:03:28,000
+est de chiffrer les communications entre votre navigateur et le site distant.
+
+52
+00:03:28,000 --> 00:03:33,000
+De cette façon, si vous envoyez vos mots de passe, ils seront chiffrés durant leur acheminement sur
+
+53
+00:03:33,000 --> 00:03:34,000
+le réseau.
+
+54
+00:03:34,000 --> 00:03:36,000
+On vérifie ainsi la confidentialité.
+
+55
+00:03:37,000 --> 00:03:43,000
+On valide par la même occasion l'intégrité, car HTTPS crée une empreinte des données afin de vérifier
+
+56
+00:03:43,000 --> 00:03:48,000
+que le mot de passe que vous avez par exemple envoyé soit bien celui reçu sur le site et inversement.
+
+57
+00:03:49,000 --> 00:03:53,000
+Vous pouvez apercevoir l'algorithme de hachage utilisé qui est celui permettant de créer l'empreinte
+
+58
+00:03:53,000 --> 00:03:56,000
+des données pour vérifier l'intégrité de celle ci.
+
+59
+00:03:57,000 --> 00:04:03,000
+Nous arrivons au pilier de la disponibilité qui lui pose problème avec HTTPS, car ce dernier ne permet
+
+60
+00:04:03,000 --> 00:04:07,000
+pas de vérifier en lui seul la disponibilité.
+
+61
+00:04:07,000 --> 00:04:12,000
+La sécurité de l'information n'est pas toujours basée sur un seul protocole ou une seule technologie,
+
+62
+00:04:12,000 --> 00:04:18,000
+mais sur des couches successives de protocoles ou technologies, la disponibilité pouvant être vérifiée
+
+63
+00:04:18,000 --> 00:04:23,000
+au niveau de l'architecture serveur d'un site, en mettant notamment en place des solutions de mitigation
+
+64
+00:04:23,000 --> 00:04:25,000
+de trafic, entre autres.
+
+65
+00:04:26,000 --> 00:04:30,000
+A noter que d'autres piliers peuvent tout à fait s'ajouter à nos quatre piliers principaux, comme la
+
+66
+00:04:30,000 --> 00:04:36,000
+non répudiation consistant pour une entité donnée à ne pas pouvoir nier la réception d'une information
+
+67
+00:04:37,000 --> 00:04:40,000
+et à une autre entité de ne pas pouvoir nié avoir envoyé l'information.
+
+68
+00:04:41,000 --> 00:04:46,000
+Ceci est pratique pour les contrats établis en ligne entre deux entreprises par exemple, et ou il n'est
+
+69
+00:04:46,000 --> 00:04:48,000
+pas possible de se rencontrer physiquement.
+
+70
+00:04:48,000 --> 00:04:51,000
+Voilà pour nous, piliers de la sécurité de l'information.
+
+71
+00:04:51,000 --> 00:04:54,000
+N'hésitez pas à laisser un commentaire à la vidéo si vous avez des questions.
+

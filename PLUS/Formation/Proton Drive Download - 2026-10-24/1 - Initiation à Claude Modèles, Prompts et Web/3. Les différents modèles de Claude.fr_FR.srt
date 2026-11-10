@@ -1,0 +1,510 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.800
+Alors les modèles de Cloud, donc là c'est super intéressant d'avoir en tête finalement quel modèle
+
+2
+00:00:04.800 --> 00:00:10.720
+aujourd'hui il existe dans Cloud. Quand vous ouvrez Cloud en fait vous ne parlez pas à une
+
+3
+00:00:10.720 --> 00:00:17.360
+intelligence artificielle unique, vous allez choisir parmi une petite famille du plus rapide au plus
+
+4
+00:00:17.360 --> 00:00:26.559
+puissant. Déjà comprendre ça, ça va vous permettre de réguler en fait et bien votre consommation de
+
+5
+00:00:26.559 --> 00:00:32.000
+token, donc la notion de token on va l'avoir un petit peu en détail dans une autre session,
+
+6
+00:00:32.000 --> 00:00:39.040
+mais retenez ici que bien choisir son modèle d'intelligence artificielle dans Cloud va vous
+
+7
+00:00:39.040 --> 00:00:45.080
+permettre en fait de gérer votre consommation de token pour ne pas l'épuiser trop rapidement,
+
+8
+00:00:45.080 --> 00:00:51.000
+notamment si vous avez le plan pro à 20 dollars par mois puisque vous avez accès aux modèles les
+
+9
+00:00:51.000 --> 00:00:55.520
+plus puissants, mais forcément ils consomment beaucoup plus que les modèles qui sont seulement
+
+10
+00:00:55.560 --> 00:01:00.080
+disponibles dans la version gratuite. Donc qu'est-ce qu'on retrouve dans tout ça ? Alors
+
+11
+00:01:00.080 --> 00:01:06.199
+les modèles de Cloud, j'étais même pas sur le bon diaporama, la bonne diapositive pardon,
+
+12
+00:01:06.199 --> 00:01:13.720
+on va retrouver haiku, sonnet, opus, fab, fab qui est le dernier le plus récent, une famille ici,
+
+13
+00:01:13.720 --> 00:01:19.599
+quatre niveaux, quatre profils, haiku je l'ai défini comme le sprinter, vous allez voir vous pouvez
+
+14
+00:01:19.599 --> 00:01:23.040
+tester de votre côté, je vais pas les faire un par un, ça n'a pas forcément d'intérêt,
+
+15
+00:01:23.040 --> 00:01:27.279
+on les verra après quand on va faire des promptes, il faut le voir comme le sprinter,
+
+16
+00:01:27.279 --> 00:01:32.279
+si vous avez des choses, des tâches simples et répétitives ici et que vous souhaitez une
+
+17
+00:01:32.279 --> 00:01:37.720
+réponse instantanée sans qu'il y ait trop de réflexion derrière, et bien là ne réfléchissez
+
+18
+00:01:37.720 --> 00:01:43.919
+pas et prenez haiku, en plus de ça vous allez très peu consommer en termes de token. Sonnet,
+
+19
+00:01:43.919 --> 00:01:49.199
+alors mon préféré, ça dépend des cas, au moins ça reste quand même opus mais bon il consomme
+
+20
+00:01:49.199 --> 00:01:54.559
+un peu plus quand même. Sonnet ça va être le modèle équilibré, c'est vraiment le meilleur
+
+21
+00:01:54.559 --> 00:01:59.800
+rapport qualité prix qu'on peut avoir, comme si on comparait ici des produits, c'est le choix par
+
+22
+00:01:59.800 --> 00:02:05.440
+défaut pour la rédaction, le code et l'analyse au quotidien, donc il va pas trop consommer et
+
+23
+00:02:05.440 --> 00:02:11.520
+vous allez avoir une réponse qui sera on va dire poussée, c'est à dire qu'on aura eu une analyse
+
+24
+00:02:11.520 --> 00:02:18.039
+un peu plus poussée de la part de Claude par rapport au modèle justement haiku. Alors opus,
+
+25
+00:02:18.600 --> 00:02:22.639
+on va le voir notamment quand on va utiliser ClaudeCode, moi j'utilise beaucoup pour ClaudeCode,
+
+26
+00:02:22.639 --> 00:02:27.000
+c'est le plus puissant en termes de raisonnement et de code, ici pour résoudre des problèmes
+
+27
+00:02:27.000 --> 00:02:33.039
+complexes, des longues tâches et justement du code difficile. Alors Fable, un modèle que
+
+28
+00:02:33.039 --> 00:02:39.160
+j'utilise très peu pour une bonne raison, alors il est disponible depuis peu, depuis quelques mois,
+
+29
+00:02:39.160 --> 00:02:46.520
+donc ici c'est vraiment quand la meilleure qualité compte, attention c'est celui qui
+
+30
+00:02:46.520 --> 00:02:49.919
+consomme le plus, donc si vous êtes sur un modèle pro à 20$ par mois, surveillez vraiment
+
+31
+00:02:49.919 --> 00:02:55.039
+vos tokens, on va voir après comment surveiller tout ça. Si vous souhaitez vraiment utiliser Fable,
+
+32
+00:02:55.039 --> 00:03:01.679
+sachez que voilà en termes de tout ce qui est création de design, même pour du code,
+
+33
+00:03:01.679 --> 00:03:07.119
+bon c'est quand même le plus puissant, on va pas se le cacher, mais c'est celui qui consomme le plus.
+
+34
+00:03:07.119 --> 00:03:15.039
+Alors ici qu'est ce que j'ai mis, tableau récap, je vais passer rapidement, à date en tout cas,
+
+35
+00:03:15.039 --> 00:03:20.600
+haïkus, Onet, Opus, Fable, positionnement ici je vous ai mis rapide, équilibre, puissant,
+
+36
+00:03:20.600 --> 00:03:25.759
+le plus capable, bon en fait le plus capable c'est le meilleur, mais bon je vais mettre le
+
+37
+00:03:25.759 --> 00:03:32.199
+meilleur. Prix API sorti par millions de tokens, environ c'est estimé, en fait sur un million de
+
+38
+00:03:32.199 --> 00:03:36.399
+tokens estimé, ça va dépendre, vous voyez c'est des données que j'ai récupéré sur internet,
+
+39
+00:03:36.399 --> 00:03:42.160
+on a des données assez variables, par millions de tokens consommés, par exemple ici sur Opus 5,
+
+40
+00:03:42.160 --> 00:03:48.880
+ça peut aller de 5 dollars à 25 dollars, là je parle sur le prix API. Attention, vous avez deux
+
+41
+00:03:48.880 --> 00:03:59.440
+possibilités d'abonnement, donc je vais me rendre directement dans Cloud, je vais aller ici, je vais
+
+42
+00:03:59.440 --> 00:04:17.040
+mettre Cloud Off, pricing, alors on va accepter, vous avez plusieurs offres, l'offre gratuite, bon
+
+43
+00:04:17.040 --> 00:04:21.079
+là c'est gratuit, vous allez être limité en termes de consommation, vous avez accès qu'aux
+
+44
+00:04:21.079 --> 00:04:26.079
+modèles le plus simple, c'est à dire haïku. Le mode pro, vous avez accès à tous les modèles,
+
+45
+00:04:26.200 --> 00:04:33.119
+vous avez accès à Cloud Code, Cloud Cover, Cloud Design, etc. C'est le plan que j'utilise. Vous avez
+
+46
+00:04:33.119 --> 00:04:38.959
+un plan max ici à partir de 90 par mois, et en fait là c'est globalement c'est le plan pro,
+
+47
+00:04:38.959 --> 00:04:47.000
+avec 20 fois plus d'utilisation. Là on est sur du tarif fixe par mois, c'est à dire que vous ne
+
+48
+00:04:47.000 --> 00:04:54.200
+pouvez pas dépasser, en fait si vous dépassez les tokens possibles par mois, ou hebdomadaire,
+
+49
+00:04:54.200 --> 00:04:57.559
+il y a une limite aussi hebdomadaire et journalière, en fait la journalière, la limite journalière,
+
+50
+00:04:57.559 --> 00:05:03.839
+on va la voir dans tout ce qui est utilisation sur votre compte. Globalement, sur mon compte,
+
+51
+00:05:03.839 --> 00:05:10.279
+vous voyez ici, limite session actuelle, ça c'est une session qui se réinitialise actuellement tous
+
+52
+00:05:10.279 --> 00:05:14.839
+les 4-5 heures, ça peut évoluer, ça va dépendre de Cloud, et ici on a la limite hebdomadaire,
+
+53
+00:05:14.839 --> 00:05:20.799
+qui se réinitialise actuellement tous les samedis. Indépendamment de ça, vous ne pouvez pas dépasser
+
+54
+00:05:21.000 --> 00:05:25.679
+ce que vous payez par mois, pourquoi ? Parce qu'en fait ici tout simplement Cloud va vous bloquer,
+
+55
+00:05:25.679 --> 00:05:32.079
+le plan team et entreprise, pareil vous avez la possibilité de choisir des abonnements fixes,
+
+56
+00:05:32.079 --> 00:05:37.799
+et par contre dès que vous passez ici sur un plan entreprise, attention à ça, pour les entreprises,
+
+57
+00:05:37.799 --> 00:05:42.799
+bon je pense que ça va pas concerner énormément de personnes, mais je préfère le rappeler,
+
+58
+00:05:42.799 --> 00:05:50.119
+vous êtes sur de la consommation par clé API par token consommé, donc c'est vraiment ici à la
+
+59
+00:05:50.119 --> 00:05:54.920
+consommation, voyez-le finalement comme la consommation d'eau que vous avez, vous avez un
+
+60
+00:05:54.920 --> 00:06:00.600
+abonnement ici pour votre électricité ou votre eau, et vous payez aussi après à la consommation,
+
+61
+00:06:00.600 --> 00:06:04.880
+et bien là c'est pareil, en plus d'avoir un abonnement, donc en plus d'avoir ici un abonnement,
+
+62
+00:06:04.880 --> 00:06:10.440
+ici en fait vous avez de la consommation, donc d'ailleurs je vous dis une bêtise,
+
+63
+00:06:10.440 --> 00:06:14.679
+il n'y a pas d'abonnement, c'est que de la consommation sur le plan entreprise, exemple,
+
+64
+00:06:14.679 --> 00:06:18.679
+vous choisissez le plan entreprise, vous envoyez 0 requêtes dans le mois, vous payez 0 tout
+
+65
+00:06:18.679 --> 00:06:23.959
+simplement, par contre vous avez pas de limite sur ce que vous pouvez être facturé, vous retrouvez
+
+66
+00:06:23.959 --> 00:06:31.720
+ici donc la consommation des jetons ici par millions, donc pardon, la consommation de dollars
+
+67
+00:06:31.720 --> 00:06:37.799
+ici, donc d'euros dollars par millions de tokens utilisés, et vous allez être facturé ensuite
+
+68
+00:06:37.799 --> 00:06:41.160
+comme ça, voilà, il faut vraiment le voir comme de la consommation, vous allez voir que quand vous
+
+69
+00:06:41.160 --> 00:06:45.119
+allez manipuler, vous allez vraiment comprendre ce qu'est un million de tokens, le M ici c'est
+
+70
+00:06:45.119 --> 00:06:49.640
+pour millions de tokens, vous allez voir qu'un million de tokens avec Opus 5, bon c'est quand
+
+71
+00:06:49.640 --> 00:06:57.600
+même une bonne discussion avec des gros promptes, des grosses demandes, donc le prix n'est pas non
+
+72
+00:06:57.600 --> 00:07:05.880
+plus totalement déconnant, je reviens ici rapidement, alors j'ai fait une petite aparté
+
+73
+00:07:05.880 --> 00:07:10.959
+parce que certains peut-être connaissent le modèle Mitos, il a été mis en service mais en fait il est
+
+74
+00:07:10.959 --> 00:07:14.720
+disponible et réservé que pour certaines organisations, vous n'allez pas pouvoir l'utiliser
+
+75
+00:07:14.880 --> 00:07:20.839
+comme ça, et je crois d'ailleurs qu'il est utilisable que pour les américains, donc pour tout ce qui
+
+76
+00:07:20.839 --> 00:07:27.399
+est européen, vous n'allez pas pouvoir utiliser Mitos 5, voilà, donc là c'était un petit peu,
+
+77
+00:07:28.720 --> 00:07:34.799
+donc finalement quel modèle choisir ? bon bah là ça va dépendre de votre besoin, voilà, vous avez
+
+78
+00:07:34.799 --> 00:07:41.200
+juste besoin de choses, de promptes ici en tâche courante, bah là ça sera Sonnet 5, mais en fait
+
+79
+00:07:41.320 --> 00:07:47.799
+Sonnet 5 est disponible seulement sur le plan pro. Volume et rapidité, par exemple des choses très
+
+80
+00:07:47.799 --> 00:07:51.799
+rapides à faire, Haiku, ça c'est disponible sur le plan gratuit, et là par contre dès que vous
+
+81
+00:07:51.799 --> 00:07:55.839
+passez sur des choses un peu plus complexes du code, on va le voir, là direct il faut passer sur
+
+82
+00:07:55.839 --> 00:08:05.600
+Opus 4.8.5 aujourd'hui, en fait je mets 4.8.5 parce que vous voyez ici, à date, je vais revenir ici
+
+83
+00:08:05.720 --> 00:08:12.600
+dans mon cloud, en fait ils ont laissé, temporairement ils font ça, Opus, en fait ils laissent la
+
+84
+00:08:12.600 --> 00:08:18.920
+possibilité à l'utilisateur de choisir tout de même les anciens modèles Opus et ici Sonnet,
+
+85
+00:08:18.920 --> 00:08:23.359
+c'est volontaire parce qu'en fait certains considèrent que lorsqu'ils sortent un nouveau
+
+86
+00:08:23.359 --> 00:08:30.200
+modèle, ils restent un petit peu dans une phase de bêta test avant d'avoir des résultats et des
+
+87
+00:08:30.200 --> 00:08:34.159
+chiffres bien concrets sur un modèle, par exemple moi je sais que j'ai mis un peu de temps à utiliser
+
+88
+00:08:34.159 --> 00:08:39.320
+Opus 5, j'utilisais toujours Opus 4.8 depuis un moment, avant d'utiliser Opus 5 pour m'assurer
+
+89
+00:08:39.320 --> 00:08:45.599
+justement qu'il n'y avait pas des choses qui déviaient en termes de consommation de
+
+90
+00:08:45.599 --> 00:08:52.559
+tokens, ça arrivait lorsque le modèle 4.7 est sorti, en fait on a eu Anthropy qui ont fait
+
+91
+00:08:52.559 --> 00:08:57.359
+une communication comme quoi ils ont reset, donc réinitialisé les tokens de tout le monde parce
+
+92
+00:08:57.359 --> 00:09:02.880
+qu'ils se sont rendus compte que 4.7 consommait bizarrement en fait, il y a eu des problèmes je
+
+93
+00:09:02.880 --> 00:09:07.760
+pense dans le code, beaucoup beaucoup beaucoup de tokens, voilà donc c'est arrivé, c'est pour ça
+
+94
+00:09:07.760 --> 00:09:14.640
+que là c'est pas déconnant en fait d'utiliser par exemple 4.8 ici, là je répète c'est à adapter
+
+95
+00:09:14.640 --> 00:09:19.080
+selon ce que vous vous allez voir parce que dans six mois typiquement, là vous allez peut-être
+
+96
+00:09:19.080 --> 00:09:26.000
+voir Fable 6, Opus 7 et là en fait ce sera plus Opus 4.8 la dernière après, avant Opus 7 mais
+
+97
+00:09:26.000 --> 00:09:30.559
+ce sera Opus 6.5, je dis n'importe quoi mais vous avez un petit peu compris le principe de
+
+98
+00:09:30.559 --> 00:09:34.200
+raisonnement, c'est vraiment le principe de raisonnement qu'il faut avoir en tête et une fois
+
+99
+00:09:34.200 --> 00:09:39.320
+que vous avez ça en tête, vous avez compris à quoi ça sert ces différents modèles de calcul.
+
+100
+00:09:41.599 --> 00:09:45.719
+Pour les personnes justement, je sais qu'il y a des personnes qui démarrent un petit peu sur ces
+
+101
+00:09:45.719 --> 00:09:50.359
+outils et qui se disent mais non mais ça change rien d'utiliser un modèle à l'autre, là je vous
+
+102
+00:09:50.359 --> 00:09:55.280
+invite, on va nous aussi utiliser mais je vous invite aussi à faire des tests si vous avez la
+
+103
+00:09:55.280 --> 00:09:59.799
+version pro en envoyant tout simplement le même prompt sur des fenêtres, vous ouvrez quatre fois
+
+104
+00:10:00.440 --> 00:10:07.000
+dans votre navigateur, vous envoyez à chaque fois la même demande plus ou moins complexe,
+
+105
+00:10:07.000 --> 00:10:10.400
+testez avec des demandes complexes et non complexes et vous voyez tout simplement les
+
+106
+00:10:10.400 --> 00:10:14.320
+différences entre les modèles et vous allez voir que c'est très flagrant notamment entre bien
+
+107
+00:10:14.320 --> 00:10:22.960
+entendu Haiku et Opus ici. Voilà donc c'est ce que j'ai mis ici finalement en pratique, là on peut
+
+108
+00:10:22.960 --> 00:10:28.479
+le faire, en fait j'ai mis un petit prompt à copier, c'est pas forcément utile, je suis en
+
+109
+00:10:28.479 --> 00:10:32.719
+train de me demander, là on va consommer pour rien, vous pouvez très bien le faire, j'ai un
+
+110
+00:10:32.719 --> 00:10:36.960
+prompt ici, vous mettez ce que vous voulez, une PME hésite entre embaucher un commercial ou
+
+111
+00:10:36.960 --> 00:10:40.760
+investir dans la publicité en ligne, donne moi une analyse structurée des avantages, risques et
+
+112
+00:10:40.760 --> 00:10:46.400
+critères de la décision. Alors pour respecter ici ce que je me suis mis en plan, je vais quand même
+
+113
+00:10:46.400 --> 00:11:03.080
+le faire, on va mettre ici volontairement Haiku et je vais faire la même chose avec Opus 5.
+
+114
+00:11:03.080 --> 00:11:11.359
+Donc analyse commerciale, voilà un peu le raisonnement, avantages, alors est-ce qu'on va
+
+115
+00:11:11.359 --> 00:11:16.200
+voir une grande différence, j'ai un doute, pour une bonne raison, si on voit là c'est déjà beaucoup
+
+116
+00:11:16.320 --> 00:11:22.200
+plus détaillé, en fait sur ce genre de demande on est sur de la demande textuelle simple, je
+
+117
+00:11:22.200 --> 00:11:28.000
+lui ai pas envoyé un code de 500 lignes et je lui ai pas demandé de corriger ce code, donc là on peut
+
+118
+00:11:28.000 --> 00:11:32.320
+avoir des choses, en fait il faut vraiment raisonner aussi selon le prompt, parce que là du coup on va
+
+119
+00:11:32.320 --> 00:11:36.960
+peut-être pas voir tant que ça de différence, on va voir donc l'analyse commerciale ici, option 1 il
+
+120
+00:11:36.960 --> 00:11:43.760
+l'a décliné comme ça et option 2 sur la publicité, ici il a décliné un peu autrement, le vrai enjeu
+
+121
+00:11:43.799 --> 00:11:49.200
+coût fixe, embauché, vous voyez déjà qu'il fait des choses un peu plus, des phrases plus longues avec
+
+122
+00:11:49.200 --> 00:11:54.919
+des chiffres, on a beaucoup de chiffres ici, un tableau, est-ce qu'on a un tableau ici, oui on a
+
+123
+00:11:54.919 --> 00:12:00.719
+un tableau ici, les questions à trancher, grilles de décision, vous voyez c'est quand même beaucoup
+
+124
+00:12:00.719 --> 00:12:07.320
+plus, là il suffit de voir le tableau finalement, les questions à trancher avant de choisir, on a
+
+125
+00:12:07.320 --> 00:12:13.320
+des choses très précises, ici on a juste des termes, rien que ça on voit la différence entre les deux
+
+126
+00:12:13.380 --> 00:12:20.719
+modèles, voilà rapidement je vais pas passer plus de temps là dessus, l'objectif c'est juste de ressentir
+
+127
+00:12:20.719 --> 00:12:26.599
+la différence entre un modèle rapide et un modèle puissant, donc pareil ça je vous laisse de votre côté regarder.
+

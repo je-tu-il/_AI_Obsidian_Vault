@@ -1,0 +1,60 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 36. Suite du développement.mp4
+# Généré le : 2026-10-26 16:21:08 via Faster-Whisper (base)
+# Durée audio : 04:54 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:09] Donc j'ai simulé ici la création d'un compte, donc vous renseyez ici une adresse mail à vous, un mode passe, s'inscrire et vous allez vérifier votre compte ensuite avec une
+[00:10 -> 00:15] sur votre email et ensuite vous allez pouvoir vous connecter ici. Je peux utiliser le compte
+[00:15 -> 00:17] alors que j'ai utilisé moi ici.
+[00:18 -> 00:25] Alors une fois que vous êtes connecté, on va pouvoir nous rendre sur la page de Dashboard que nous venons de créer dans notre application.
+[00:26 -> 00:29] Alors ici on va retrouver la page
+[00:29 -> 00:33] dans le page.
+[00:33 -> 00:35] Tout ça c'était les différentes modifications.
+[00:40 -> 00:44] Donc voilà, donc on va retrouver donc votre port ici local host. Donc pour moi c'est
+[00:45 -> 00:47] ce numéro, slash Dashboard.
+[00:48 -> 00:55] Alors si nous vous faites dans un terminal PowerShell NPM rendez-vous et il va vous donner du coup, on peut le faire ici.
+[00:56 -> 00:59] Hop, je vais terminer celui-ci.
+[01:00 -> 01:04] Nu terminal, on va faire NPM rendez-vous et on a ici.
+[01:04 -> 01:06] Alors là on va passer
+[01:06 -> 01:11] pour 3 000 1. Normalement on va être bon. Donc contrôle, je vais écliquer dessus.
+[01:12 -> 01:18] Alors sur le 3000, et qu'est ce qui me dit ?
+[01:19 -> 01:21] Ou là, voilà, voilà, voilà, ça fonctionne.
+[01:22 -> 01:28] On va aller sur la page de Dashboard. Donc slash ici, Dashboard et nous voilà maintenant sur et bien notre application.
+[01:29 -> 01:30] Donc là on a créé
+[01:31 -> 01:37] la partie visuelle de notre application et ça partit de là où justement les tâches vont être enseignées par la suite.
+[01:38 -> 01:44] Donc l'idée maintenant c'est que nous pouvons utiliser Claude pour lui demander d'ajouter des
+[01:44 -> 01:48] et bien des indications ou des fonctionnalités à notre table-de-bord.
+[01:49 -> 01:52] Donc par exemple ici, maintenant que
+[01:52 -> 01:59] on a créé toute la base, toute la structure, il ne reste plus qu'à déployer notre site et utiliser aussi GitHub
+[02:00 -> 02:03] pour sauvegarder. Donc je vais vous expliquer aussi un petit peu par la suite.
+[02:03 -> 02:07] Mais je vais vous montrer aussi comment on peut bien entendu modifier en fait,
+[02:08 -> 02:10] donc on va je fermer ici,
+[02:11 -> 02:15] rouvrir un terminal ici avec Claude, on va partir de 0.
+[02:16 -> 02:22] Et là je vais demander tout simplement ajoute la possibilité à l'utilisateur
+[02:23 -> 02:29] d'ajouter ses propres tâches sur son Dashboard.
+[02:31 -> 02:35] Et là, donc Claude va directement modifier la page,
+[02:36 -> 02:42] donc opérationnelle du Dashboard et on va pouvoir avoir le résultat directement en live ensuite une fois qu'il aura terminé.
+[02:44 -> 02:50] Donc normalement là il a terminé, donc mon conseil c'est lorsque vous avez terminé évalider, donc valider bien ici,
+[02:50 -> 02:58] et bien ici, il tâche, vous n'oubliez pas ici de le mettre dans GitHub ici directement avec source contrôle,
+[02:59 -> 03:03] en cliquant sur comment ici. Et donc vous allez si ce n'est pas déjà fait,
+[03:04 -> 03:09] vous allez vous connecter à vos contre-git et ça va vous permettre de sauvegarder au fur et à mesure ici vos avancés.
+[03:10 -> 03:15] Alors on va pouvoir ça, on va pouvoir voir ça directement en direct.
+[03:16 -> 03:20] Alors je vais revenir ici sur mon Dashboard et voilà, donc là il nous a ajouté tout simplement
+[03:21 -> 03:25] et bien ce qu'on lui a demandé. Donc titre de la tâche par exemple,
+[03:27 -> 03:33] m'attache une, la description, on va voir si ça fonctionne, ajoutez.
+[03:34 -> 03:40] Donc normalement si je sélectionne une date, par exemple 11, alors aucune tâche ajoutée,
+[03:44 -> 03:53] aucune tâche pour le... Alors si j'actualise par exemple ici, je sélectionne 11, voilà, donc là c'est bon.
+[03:54 -> 04:00] Maintenant notre application qui est fonctionnelle, par exemple si je vais se dire notre date,
+[04:01 -> 04:14] on va sélectionner une date à venir, 23 avril à faire, donc à faire en urgence à 9h, on va ajouter.
+[04:15 -> 04:22] Donc on a le petit attache, si il est 23 avril, je vais sélectionner une date, OK, disparaît et maintenant elle apparaît.
+[04:22 -> 04:27] Donc voilà, ça c'était le côté fonctionnel, vous allez pouvoir bien entendu faire ce que vous souhaitez.
+[04:28 -> 04:32] C'était vraiment pour l'exemple, pour la création ici d'une application, mais dans tous les cas,
+[04:33 -> 04:38] peu importe en fait ce que vous allez créer ici, ce qui compte c'est la relation avec la base de données.
+[04:39 -> 04:44] Et ce qu'on va voir tout de suite, donc on va terminer ici par le déploiement avec versel justement
+[04:45 -> 04:51] parce que jusqu'à présent notre application ne marche que sur notre ordinateur, mais si on souhaite la mettre en ligne,
+[04:52 -> 04:54] on va y aller, l'outil, versel.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Donc j'ai simulé ici la création d'un compte, donc vous renseyez ici une adresse mail à vous, un mode passe, s'inscrire et vous allez vérifier votre compte ensuite avec une sur votre email et ensuite vous allez pouvoir vous connecter ici. Je peux utiliser le compte alors que j'ai utilisé moi ici. Alors une fois que vous êtes connecté, on va pouvoir nous rendre sur la page de Dashboard que nous venons de créer dans notre application. Alors ici on va retrouver la page dans le page. Tout ça c'était les différentes modifications. Donc voilà, donc on va retrouver donc votre port ici local host. Donc pour moi c'est ce numéro, slash Dashboard. Alors si nous vous faites dans un terminal PowerShell NPM rendez-vous et il va vous donner du coup, on peut le faire ici. Hop, je vais terminer celui-ci. Nu terminal, on va faire NPM rendez-vous et on a ici. Alors là on va passer pour 3 000 1. Normalement on va être bon. Donc contrôle, je vais écliquer dessus. Alors sur le 3000, et qu'est ce qui me dit ? Ou là, voilà, voilà, voilà, ça fonctionne. On va aller sur la page de Dashboard. Donc slash ici, Dashboard et nous voilà maintenant sur et bien notre application. Donc là on a créé la partie visuelle de notre application et ça partit de là où justement les tâches vont être enseignées par la suite. Donc l'idée maintenant c'est que nous pouvons utiliser Claude pour lui demander d'ajouter des et bien des indications ou des fonctionnalités à notre table-de-bord. Donc par exemple ici, maintenant que on a créé toute la base, toute la structure, il ne reste plus qu'à déployer notre site et utiliser aussi GitHub pour sauvegarder. Donc je vais vous expliquer aussi un petit peu par la suite. Mais je vais vous montrer aussi comment on peut bien entendu modifier en fait, donc on va je fermer ici, rouvrir un terminal ici avec Claude, on va partir de 0. Et là je vais demander tout simplement ajoute la possibilité à l'utilisateur d'ajouter ses propres tâches sur son Dashboard. Et là, donc Claude va directement modifier la page, donc opérationnelle du Dashboard et on va pouvoir avoir le résultat directement en live ensuite une fois qu'il aura terminé. Donc normalement là il a terminé, donc mon conseil c'est lorsque vous avez terminé évalider, donc valider bien ici, et bien ici, il tâche, vous n'oubliez pas ici de le mettre dans GitHub ici directement avec source contrôle, en cliquant sur comment ici. Et donc vous allez si ce n'est pas déjà fait, vous allez vous connecter à vos contre-git et ça va vous permettre de sauvegarder au fur et à mesure ici vos avancés. Alors on va pouvoir ça, on va pouvoir voir ça directement en direct. Alors je vais revenir ici sur mon Dashboard et voilà, donc là il nous a ajouté tout simplement et bien ce qu'on lui a demandé. Donc titre de la tâche par exemple, m'attache une, la description, on va voir si ça fonctionne, ajoutez. Donc normalement si je sélectionne une date, par exemple 11, alors aucune tâche ajoutée, aucune tâche pour le... Alors si j'actualise par exemple ici, je sélectionne 11, voilà, donc là c'est bon. Maintenant notre application qui est fonctionnelle, par exemple si je vais se dire notre date, on va sélectionner une date à venir, 23 avril à faire, donc à faire en urgence à 9h, on va ajouter. Donc on a le petit attache, si il est 23 avril, je vais sélectionner une date, OK, disparaît et maintenant elle apparaît. Donc voilà, ça c'était le côté fonctionnel, vous allez pouvoir bien entendu faire ce que vous souhaitez. C'était vraiment pour l'exemple, pour la création ici d'une application, mais dans tous les cas, peu importe en fait ce que vous allez créer ici, ce qui compte c'est la relation avec la base de données. Et ce qu'on va voir tout de suite, donc on va terminer ici par le déploiement avec versel justement parce que jusqu'à présent notre application ne marche que sur notre ordinateur, mais si on souhaite la mettre en ligne, on va y aller, l'outil, versel.

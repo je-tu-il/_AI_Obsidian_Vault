@@ -1,0 +1,72 @@
+
+003 https-www.google.com-advanced-search-hl-fr
+https://www.google.com/advanced_search?hl=fr
+
+003 https-www.exploit-db.com-google-hacking-database
+https://www.exploit-db.com/google-hacking-database
+
+003 https-images.google.com
+https://images.google.com
+
+006 https-www.shodan.io-explore
+https://www.shodan.io/explore
+
+006 https-github.com-JavierOlmedo-shodan-filters
+https://github.com/JavierOlmedo/shodan-filters
+
+006 https-tineye.com-
+https://tineye.com/
+
+006 https-www.facebook.com-search-people-q-40hotmail.fr-epa-SEARCH-BOX
+https://www.facebook.com/search/people/?q=%40hotmail.fr&epa=SEARCH_BOX
+
+007 http-robots-txt.com-
+http://robots-txt.com/
+
+007 http-robots-txt.com-meta-robots-
+http://robots-txt.com/meta-robots/
+
+007 http-www.htaccesstools.com-htpasswd-generator-
+http://www.htaccesstools.com/htpasswd-generator/
+
+007 https-exposingtheinvisible.org-ckeditor-assets-pictures-32-content-example-ibiza.jpg
+https://exposingtheinvisible.org/ckeditor_assets/pictures/32/content_example_ibiza.jpg
+
+007 http-www.exifpurge.com-
+http://www.exifpurge.com/
+
+007 http-exif-viewer.com-
+http://exif-viewer.com/
+
+009 Autre-site-pour-r-cup-rer-des-informations-sur-un-site-DNS-en-particulier-
+https://www.robtex.com/dns-lookup/
+
+011 Exemple-dune-ancienne-faille-dans-Hotmail-exploitant-la-sous-estimation-des-adresses-e-mail-et-des-questions-de-s-curit-
+https://www.leblogduhacker.fr/comment-pirate-pouvait-hacker-un-compte-hotmail/
+
+011 Comment-cr-er-un-alias-Microsoft
+https://support.microsoft.com/fr-fr/help/12407/microsoft-account-manage-aliases
+
+011 Cr-er-un-alias-avec-Gmail
+https://support.google.com/mail/answer/22370?hl=fr
+
+011 Protonmail
+https://www.leblogduhacker.fr/go-protonmail
+
+011 Cr-er-vos-alias-tuto-youtube-
+https://www.youtube.com/watch?v=ojSI0Fxd9b4
+
+012 https-www.iplocation.net-
+https://www.iplocation.net/
+
+012 https-archive.org-
+https://archive.org/
+
+012 Introduction-aux-r-seaux-informatiques
+http://baptiste-wicht.developpez.com/tutoriels/reseau/introduction/
+
+012 Introduction-TCP-IP
+http://laissus.developpez.com/tutoriels/cours-introduction-tcp-ip/
+
+013 https-www.paterva.com-web7-
+https://www.paterva.com/web7/

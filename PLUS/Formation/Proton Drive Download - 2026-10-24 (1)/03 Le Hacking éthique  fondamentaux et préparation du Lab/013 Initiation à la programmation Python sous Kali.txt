@@ -1,0 +1,170 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 013 Initiation à la programmation Python sous Kali.mp4
+# Généré le : 2026-10-26 16:40:53 via Faster-Whisper (base)
+# Durée audio : 12:29 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:05] Bien, j'espère que jusqu'ici le cours vous plaît et que vous avez appris des choses.
+[00:05 -> 00:09] Si jamais ce n'est pas le cas, j'espère que la suite du cours vous plaiera et vous apprendra
+[00:09 -> 00:10] justement quelque chose.
+[00:10 -> 00:14] Dans tous les cas dans cette vidéo, on va s'intéresser à la programmation Python, tout simplement
+[00:14 -> 00:19] parce que Python est un langage à la mode, et même de plus en plus populaire, et dans
+[00:19 -> 00:24] les milliers du haking éthique, on en parle, on l'utilise forcément à un moment ou à un autre,
+[00:24 -> 00:29] et donc connaître un minimum de langages Python et très à montageux lorsqu'on souhaite travailler
+[00:29 -> 00:32] dans ce domaine ou même en affondantique de manière générale.
+[00:32 -> 00:36] Les codes sources de cette vidéo sont également disponibles en ressources additionnelles.
+[00:36 -> 00:41] Je vous réfère à la vidéo précédente, si jamais vous n'avez pas encore téléchargé,
+[00:41 -> 00:45] et on va donc commencer par créer notre premier script Python.
+[00:45 -> 00:50] Pour cela, on va créer un fichier Eloord de la même manière qu'on l'a fait avec le langage
+[00:50 -> 00:58] C, et pour cela, je tape directement en nano Eloord.pigrec, cette fois-ci l'extension est en
+[00:58 -> 01:04] point pigrec pour Python, contrairement à point C en langage C. Nous sommes donc ici dans
+[01:04 -> 01:09] l'igniteur nano, et on va taper notre script Python, on va faire un chose qu'on l'a fait
+[01:09 -> 01:14] précédemment, c'est à dire qu'on va faire un fichier Eloord qui nous offiche simplement
+[01:14 -> 01:15] un texte.
+[01:15 -> 01:24] Et regardez bien, on va aussi comment on fait en Python, print Eloord, et voilà.
+[01:24 -> 01:27] Je ne regarde pas, c'est vraiment ça.
+[01:27 -> 01:31] Le script Python est ici suffisant, on a juste eu une fonction, on ne s'occupe pas de point
+[01:31 -> 01:34] véhicule, c'est un texte ou de quoi que ce soit d'autre.
+[01:34 -> 01:40] On a fiches print Eloord, je fais contrôle haut, puis entrer pour sauver le radet, et contrôle
+[01:40 -> 01:45] X pour quitter nano, et là on ne va pas faire comment acclangager un point slash, par contre
+[01:45 -> 01:47] on va bien lui donner les droits.
+[01:47 -> 01:52] Là encore, je vous réfère à la vidéo précédente, si jamais vous voulez comprendre ce que
+[01:52 -> 01:57] je fais, je donne les droits à Eloord.pilic et on va l'exécuter, on tape pour la
+[01:57 -> 02:02] commande Python, Python est installée par défaut d'enqualli, et on lui donne le script
+[02:02 -> 02:03] que l'on veut lancer.
+[02:03 -> 02:09] On cure en ici c'est Eloord.pilic que je viens juste de créer, et regardez, on a la
+[02:09 -> 02:12] chose que l'engage c, on a Eloord qui s'affiche.
+[02:12 -> 02:18] Très bien, on va s'y donc de manière simple comment créer un premier script Python et comment
+[02:18 -> 02:22] l'exécuter, vous voyez que c'est vraiment très simple, très droit au but, et c'est
+[02:22 -> 02:25] peut-être pour ça que ce langage est très apprécié, mais attention, c'est pas pour
+[02:25 -> 02:29] autant qu'il est lan, ou qu'il est très très facile à prendre, il y a quand même plusieurs
+[02:29 -> 02:33] choses à savoir au niveau des syntaxes, au niveau de la programmation orientée objet, etc.,
+[02:33 -> 02:34] etc.
+[02:34 -> 02:40] On va continuer par un autre script que j'ai appelé texte à trouver, alors j'ai montré
+[02:40 -> 02:45] comment il fonctionne tout d'abord, Python texte à trouver point P, je pour rappelle, je
+[02:45 -> 02:50] suis dans d'ossier programmation qui contient les fiches sources que je vous fourni en ressources
+[02:50 -> 02:54] additionnelles, et voici comment fonctionne le script texte à trouver que l'on va voir
+[02:54 -> 02:55] dans un instant.
+[02:55 -> 03:03] Entrez le texte à découvrir, on se dit, soit il y en faut super à cœur, pour un exclamation,
+[03:03 -> 03:09] et regardez le script cherchent automatiquement de façon aléatoire à trouver le texte qu'on
+[03:09 -> 03:16] lui a fourni, et puis vous pouvez voir que le texte devient de plus en plus visible jusqu'à
+[03:16 -> 03:24] le trouver, alors il prend un petit peu de temps qu'on peut le voir, surtout au niveau
+[03:24 -> 03:35] des derniers caractères, mais on y arrive, il nous dit texte trouver et cela demandait
+[03:35 -> 03:37] 257 générations.
+[03:37 -> 03:44] Très bien, voyons le code source de ce programme, nano texte à trouver point P, je vais le mettre
+[03:44 -> 03:48] en mode plein des grands pour y voir clair, et voici le script Python en question.
+[03:48 -> 03:53] Vous voyez que je commence en haut par un dièse, c'est un commentaire en plus, en Python,
+[03:53 -> 03:57] mais un commentaire qui sera quand même compris et qui nous dit d'encoder, ce script en
+[03:57 -> 04:01] utif 8, c'est pour avoir les caractères spéciaux pour ne pas avoir de problème en fait,
+[04:01 -> 04:04] avec les caractères spéciaux du clavier qu'on pourrait lui donner.
+[04:04 -> 04:10] Tout comme en clé langage, c'est en un des directives en haut pour importer, pour inclure des
+[04:10 -> 04:15] bibliothèques, en pittons on a importe pour cela, avec string pour la bibliothèque,
+[04:15 -> 04:19] permettant de gérer les chaînes de caractères, on a un random pour tout ce qui est aléatoire,
+[04:19 -> 04:26] et on a time pour tout ce qui est lié au temps, au fonction qui demande cette bibliothèque.
+[04:26 -> 04:30] On crée ensuite une variable, l'appareil n'a pas besoin de lui donner un type spécifique,
+[04:30 -> 04:35] on l'appelle caractère possible, on utilise string justement de cette bibliothèque string,
+[04:35 -> 04:43] et on lui dit asky lowercase, c'est à dire tous les caractères de la table Asky en minuscule,
+[04:43 -> 04:48] plus tous les caractères de table Asky en majuscule, plus tous les chiffres,
+[04:48 -> 04:53] un de trois, quatre, cinq, six, etc. Plus les caractères spéciaux suivant que je lui fourni,
+[04:53 -> 04:59] avec ici un backslash, guillemets simple, pour échapper le guillemets simple,
+[04:59 -> 05:04] pour lui dire qu'on compte aussi celui-ci, pourquoi on fait cela, parce qu'on a les guillemets simple
+[05:04 -> 05:09] ici qui permettent déjà de mentionner une chaîne de caractères, on peut le faire,
+[05:09 -> 05:15] les guillemets simple, ou les guillemets double, si ici je le remplace, je suis où, je vais me rendre à la fin,
+[05:15 -> 05:23] et je vais mettre ceci comme cela, et comme cela, et alors ce que j'en ai plus besoin du slash,
+[05:23 -> 05:29] vous voyez que mon caractère guillemet simple est à présent ici, ça c'est des subtilités
+[05:29 -> 05:33] qui sont communes à plusieurs langages, c'était juste pour montrer ici l'exemple,
+[05:33 -> 05:37] si jamais vous avez une erreur de syntaxe, on donne ensuite une variable texte à trouver,
+[05:37 -> 05:46] et on utilise une fonction bas de base de pittons qu'on appelle row input et qui permet de demander un texte à l'internaute.
+[05:46 -> 05:52] On lui dit entrer le texte à découvrir, et cette fonction va récupérer ensuite ce que l'internaute tape auclavier.
+[05:52 -> 05:54] C'est le fameux texte que j'ai tapé avant super à cœur.
+[05:54 -> 06:01] Ensuite on a la tentative courante, on lui dit la chaîne vide, on aurait très bien pu mettre également ici,
+[06:01 -> 06:07] comme je l'ai mis au par avant notre chaîne de caractère, ça en fait pittons comprendre cela quand même chose,
+[06:07 -> 06:11] les guillemets simple ou les guillemets double, c'est juste qu'on utilise là en l'autre,
+[06:11 -> 06:15] si par exemple ici on doit mettre un guillemet simple, cela sera plus facile que si on met un guillemet double,
+[06:15 -> 06:20] vous voyez que ça casse toute la syntaxe, et un gillemet simple, un petit peu tout casser,
+[06:20 -> 06:22] alors qu'un guillemet double sera pris en compte.
+[06:22 -> 06:25] Bref, ça ne change absolument rien pour ce que je vais vous montrer.
+[06:25 -> 06:28] En fait pittons comprendre cela comme une chaîne de caractère comme une string,
+[06:28 -> 06:33] et avec point, on accède à une propriété de cette variable chaîne de caractère vide,
+[06:33 -> 06:40] et on lui dit qu'on va joindre à cette variable random de notre bibliothèque random.
+[06:40 -> 06:44] Donc on choisit la fonction choice de cette bibliothèque random,
+[06:44 -> 06:48] et on lui donne des caractères possibles qui sont ceux-ci.
+[06:48 -> 06:53] En sommes tous ces caractères là seront conconténées comme une grande chaîne de caractère,
+[06:53 -> 06:55] et j'en donne point choice de cette chaîne de caractère,
+[06:55 -> 06:57] va choisir un caractère oiseur.
+[06:57 -> 07:01] Et puis il va dire qu'il va choisir ce caractère à la toile qui sera ici,
+[07:01 -> 07:06] c'est pour chaque caractère du texte à trouver que l'on trouve via la fonction laine
+[07:06 -> 07:08] qui va donner la longueur de ce texte.
+[07:08 -> 07:11] Et on va concatener le tout grâce à join.
+[07:11 -> 07:14] En sommes si le texte a trouvé avec deux caractères,
+[07:14 -> 07:18] on prend un caractère oiseur pour le premier, on prend un deuxième caractère oiseur pour le deuxième,
+[07:18 -> 07:21] et on les concatenne tout simplement.
+[07:21 -> 07:24] Cela va donc créer une chaîne de caractère de la même longueur
+[07:24 -> 07:30] que ce que l'utilisateur lui donne, mais de façon aléatoire avec ce que l'on a ici.
+[07:30 -> 07:35] Très bien, ensuite on a tentative suivante qui est initialisée à une chaîne vide terminée également faux,
+[07:35 -> 07:37] et génération également zéro.
+[07:37 -> 07:44] On a une boucle wild qui nous dit que tant que terminée est égal à faux, quand on a fait ici,
+[07:44 -> 07:49] et bien on continue, c'est-à-dire que vous voyez qu'on a des citabulations ou des espaces
+[07:49 -> 07:51] qui nous permettent de faire le bloc wild,
+[07:51 -> 07:55] c'est-à-dire que tout ce code va s'exécuter tant que terminée est égal à faux.
+[07:55 -> 08:00] Il est sûr qu'il faut en moins s'arrêter, donc il faut que terminée soit égal à vrai.
+[08:00 -> 08:05] Et cela se fera ici si on a trouvé notre mot en question.
+[08:05 -> 08:08] On a fiché ensuite la tentative courante, c'est-à-dire ce qu'on avait ici,
+[08:08 -> 08:13] c'est-à-dire la chaîne de caractère aléatoire de même longueur que ce qu'on a trouvé.
+[08:13 -> 08:18] Et puis on veut dire qu'il y a une boucle fort pour la variable I,
+[08:18 -> 08:20] dans le texte à trouver.
+[08:20 -> 08:29] Eh bien si le caractère actuel de notre tentative courante est différent du caractère de texte à trouver,
+[08:29 -> 08:35] en fait il va les prendre un par un, il va prendre le premier caractère de cette chaîne aléatoire,
+[08:35 -> 08:39] et le premier caractère de ce que l'utilisateur va lui donner, est-à-dire les comparer.
+[08:39 -> 08:44] Si ils ne correspond pas, eh bien il passe à tentative suivante, ce n'est pas grave.
+[08:44 -> 08:48] Par contre si c'est correspondant, si il le trouve, il bien nous dit,
+[08:48 -> 08:51] ah c'est bon on a trouvé, on le garde en mémoire.
+[08:51 -> 08:56] Et puis on continue ainsi le nombre de tours, et on a fait ici time.sleep
+[08:56 -> 09:02] pour faire exprès à la mode Matrix, un script qui va se dérouler petit à petit sur les grands
+[09:02 -> 09:07] quand vous avez pu le voir précédemment, je peux commenter cette ligne de code pour utiliser,
+[09:07 -> 09:11] pour passer à la façon sans brille dans quelque sorte et voir en temps normal ce qui se passe.
+[09:11 -> 09:16] Alors voilà, je vais bien sûr à la fin, vous voyez, on indique texte trouver,
+[09:16 -> 09:21] et puis on lui donne le nombre de générations qui est incrémenté ici à chaque tour de boucle.
+[09:21 -> 09:28] On s'en regarde ce texte, je quitte également, et je refais cette fois-ci vous allez voir la vitesse à réelle.
+[09:28 -> 09:33] Alors je ne sais pas, on va lui donner par exemple le cyberini et vous voyez qu'il le trouve immédiatement,
+[09:33 -> 09:39] même si c'est que 149 générations, le programme se déroule très vite, et il a fait ses tentatives,
+[09:39 -> 09:42] jusqu'à trouver, bien sûr, cyberini.
+[09:42 -> 09:45] Voilà donc un petit peu comment fonctionne Python, là encore je vous invite à lire le script,
+[09:45 -> 09:49] à essayer de le modifier, à essayer de le comprendre éventuellement.
+[09:49 -> 09:52] Ce n'est pas grave si, pour l'instant, c'est un petit peu flou pour vous, c'est tout à fait normal,
+[09:52 -> 09:57] mais je vous invite vraiment à pratiquer pour en savoir plus et pour apprendre rapidement.
+[09:57 -> 10:04] Je vous joue également un autre script Python que j'ai appelé scanner.pg,
+[10:04 -> 10:09] et vous voyez qu'ici on importe la bibliothèque Sokette pour les fonctions à réseaux.
+[10:09 -> 10:14] On demande une adresse IP avec input, ou plutôt je dirais ta paysie, Roe input,
+[10:14 -> 10:22] pour éviter que la fonction ne prenne ce que l'u-cetteur tap comme une variable qui existe aurait.
+[10:22 -> 10:27] Bref, on a ensuite Sok, la variable Sok, qu'on déclare,
+[10:27 -> 10:32] et on utilise Sokette.sokette avec ces différents paramètres,
+[10:32 -> 10:36] ce qui nous permet de dire que l'on crée un Sokette IPv4 TCP,
+[10:36 -> 10:42] et puis on dit que pour chaque port dans l'intervalle un à 100,
+[10:42 -> 10:48] on va faire ce qui suit, c'est-à-dire qu'on va essayer de se connecter à l'adresse IP que l'u-cetteur a donné,
+[10:48 -> 10:50] et au port donné dans cet adresse IP.
+[10:50 -> 10:54] Si cette fonction est vraie, le port est fermé.
+[10:54 -> 10:59] Sinon, le port est ouvert, on a fait le résultat correspondant.
+[10:59 -> 11:03] Encore une fois, je fais contrôle haut, entrée, puis contrôle X,
+[11:03 -> 11:10] et là on fait Python, je t'ai envoyé un petit peu l'écran, Scanner.Pyreq.
+[11:10 -> 11:14] Alors on va donner adresse IP locale, 117.0.0.1 par exemple,
+[11:14 -> 11:18] et vous voyez qu'on nous dit tous ces port sont fermés.
+[11:18 -> 11:26] On a de 0 à 99, parce que notre programme a été fait comme ça, on aurait pu faire un de 1 à 99.
+[11:26 -> 11:31] Ça, c'est parce qu'on lui a dit ici, de 1 à 100 et 100 n'est pas inclus.
+[11:31 -> 11:35] Et vous voyez que tous les port sont fermés, ça, c'est normal, parce que par des fours,
+[11:35 -> 11:37] on n'a pas de port ouvert sur Cali.
+[11:37 -> 11:42] On peut en ouvrir un exceptionnellement si je dis table Service à page 2.
+[11:42 -> 11:47] Start, le service Web à page, on le verra plus tard dans ce cours.
+[11:47 -> 11:53] Si maintenant je refais l'un chose, je vais donc redémarrer mon script,
+[11:53 -> 12:00] lui redonner mon 117.0.1 et vous devriez voir ici que le port 80 est désormais ouvert
+[12:00 -> 12:08] car à page ou ce port forcément pour la connexion HTTP Web normal.
+[12:08 -> 12:10] Je sais que la vidéo a été un petit peu rapide,
+[12:10 -> 12:15] c'est parce que j'ai beaucoup de choses à vous montrer que je ne veux pas vous faire une vidéo à ralonge,
+[12:15 -> 12:19] surtout que comme dit, elle n'est pas absolument indispensable pour ce cours,
+[12:19 -> 12:22] mais n'hésitez pas à pratiquer avec Python si besoin,
+[12:22 -> 12:26] n'hésitez pas à poser vos questions si jamais vous en avez.
+[12:26 -> 12:30] Et je vous retrouve tout de suite dans la prochaine vidéo pour continuer ce cours.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Bien, j'espère que jusqu'ici le cours vous plaît et que vous avez appris des choses. Si jamais ce n'est pas le cas, j'espère que la suite du cours vous plaiera et vous apprendra justement quelque chose. Dans tous les cas dans cette vidéo, on va s'intéresser à la programmation Python, tout simplement parce que Python est un langage à la mode, et même de plus en plus populaire, et dans les milliers du haking éthique, on en parle, on l'utilise forcément à un moment ou à un autre, et donc connaître un minimum de langages Python et très à montageux lorsqu'on souhaite travailler dans ce domaine ou même en affondantique de manière générale. Les codes sources de cette vidéo sont également disponibles en ressources additionnelles. Je vous réfère à la vidéo précédente, si jamais vous n'avez pas encore téléchargé, et on va donc commencer par créer notre premier script Python. Pour cela, on va créer un fichier Eloord de la même manière qu'on l'a fait avec le langage C, et pour cela, je tape directement en nano Eloord.pigrec, cette fois-ci l'extension est en point pigrec pour Python, contrairement à point C en langage C. Nous sommes donc ici dans l'igniteur nano, et on va taper notre script Python, on va faire un chose qu'on l'a fait précédemment, c'est à dire qu'on va faire un fichier Eloord qui nous offiche simplement un texte. Et regardez bien, on va aussi comment on fait en Python, print Eloord, et voilà. Je ne regarde pas, c'est vraiment ça. Le script Python est ici suffisant, on a juste eu une fonction, on ne s'occupe pas de point véhicule, c'est un texte ou de quoi que ce soit d'autre. On a fiches print Eloord, je fais contrôle haut, puis entrer pour sauver le radet, et contrôle X pour quitter nano, et là on ne va pas faire comment acclangager un point slash, par contre on va bien lui donner les droits. Là encore, je vous réfère à la vidéo précédente, si jamais vous voulez comprendre ce que je fais, je donne les droits à Eloord.pilic et on va l'exécuter, on tape pour la commande Python, Python est installée par défaut d'enqualli, et on lui donne le script que l'on veut lancer. On cure en ici c'est Eloord.pilic que je viens juste de créer, et regardez, on a la chose que l'engage c, on a Eloord qui s'affiche. Très bien, on va s'y donc de manière simple comment créer un premier script Python et comment l'exécuter, vous voyez que c'est vraiment très simple, très droit au but, et c'est peut-être pour ça que ce langage est très apprécié, mais attention, c'est pas pour autant qu'il est lan, ou qu'il est très très facile à prendre, il y a quand même plusieurs choses à savoir au niveau des syntaxes, au niveau de la programmation orientée objet, etc., etc. On va continuer par un autre script que j'ai appelé texte à trouver, alors j'ai montré comment il fonctionne tout d'abord, Python texte à trouver point P, je pour rappelle, je suis dans d'ossier programmation qui contient les fiches sources que je vous fourni en ressources additionnelles, et voici comment fonctionne le script texte à trouver que l'on va voir dans un instant. Entrez le texte à découvrir, on se dit, soit il y en faut super à cœur, pour un exclamation, et regardez le script cherchent automatiquement de façon aléatoire à trouver le texte qu'on lui a fourni, et puis vous pouvez voir que le texte devient de plus en plus visible jusqu'à le trouver, alors il prend un petit peu de temps qu'on peut le voir, surtout au niveau des derniers caractères, mais on y arrive, il nous dit texte trouver et cela demandait 257 générations. Très bien, voyons le code source de ce programme, nano texte à trouver point P, je vais le mettre en mode plein des grands pour y voir clair, et voici le script Python en question. Vous voyez que je commence en haut par un dièse, c'est un commentaire en plus, en Python, mais un commentaire qui sera quand même compris et qui nous dit d'encoder, ce script en utif 8, c'est pour avoir les caractères spéciaux pour ne pas avoir de problème en fait, avec les caractères spéciaux du clavier qu'on pourrait lui donner. Tout comme en clé langage, c'est en un des directives en haut pour importer, pour inclure des bibliothèques, en pittons on a importe pour cela, avec string pour la bibliothèque, permettant de gérer les chaînes de caractères, on a un random pour tout ce qui est aléatoire, et on a time pour tout ce qui est lié au temps, au fonction qui demande cette bibliothèque. On crée ensuite une variable, l'appareil n'a pas besoin de lui donner un type spécifique, on l'appelle caractère possible, on utilise string justement de cette bibliothèque string, et on lui dit asky lowercase, c'est à dire tous les caractères de la table Asky en minuscule, plus tous les caractères de table Asky en majuscule, plus tous les chiffres, un de trois, quatre, cinq, six, etc. Plus les caractères spéciaux suivant que je lui fourni, avec ici un backslash, guillemets simple, pour échapper le guillemets simple, pour lui dire qu'on compte aussi celui-ci, pourquoi on fait cela, parce qu'on a les guillemets simple ici qui permettent déjà de mentionner une chaîne de caractères, on peut le faire, les guillemets simple, ou les guillemets double, si ici je le remplace, je suis où, je vais me rendre à la fin, et je vais mettre ceci comme cela, et comme cela, et alors ce que j'en ai plus besoin du slash, vous voyez que mon caractère guillemet simple est à présent ici, ça c'est des subtilités qui sont communes à plusieurs langages, c'était juste pour montrer ici l'exemple, si jamais vous avez une erreur de syntaxe, on donne ensuite une variable texte à trouver, et on utilise une fonction bas de base de pittons qu'on appelle row input et qui permet de demander un texte à l'internaute. On lui dit entrer le texte à découvrir, et cette fonction va récupérer ensuite ce que l'internaute tape auclavier. C'est le fameux texte que j'ai tapé avant super à cœur. Ensuite on a la tentative courante, on lui dit la chaîne vide, on aurait très bien pu mettre également ici, comme je l'ai mis au par avant notre chaîne de caractère, ça en fait pittons comprendre cela quand même chose, les guillemets simple ou les guillemets double, c'est juste qu'on utilise là en l'autre, si par exemple ici on doit mettre un guillemet simple, cela sera plus facile que si on met un guillemet double, vous voyez que ça casse toute la syntaxe, et un gillemet simple, un petit peu tout casser, alors qu'un guillemet double sera pris en compte. Bref, ça ne change absolument rien pour ce que je vais vous montrer. En fait pittons comprendre cela comme une chaîne de caractère comme une string, et avec point, on accède à une propriété de cette variable chaîne de caractère vide, et on lui dit qu'on va joindre à cette variable random de notre bibliothèque random. Donc on choisit la fonction choice de cette bibliothèque random, et on lui donne des caractères possibles qui sont ceux-ci. En sommes tous ces caractères là seront conconténées comme une grande chaîne de caractère, et j'en donne point choice de cette chaîne de caractère, va choisir un caractère oiseur. Et puis il va dire qu'il va choisir ce caractère à la toile qui sera ici, c'est pour chaque caractère du texte à trouver que l'on trouve via la fonction laine qui va donner la longueur de ce texte. Et on va concatener le tout grâce à join. En sommes si le texte a trouvé avec deux caractères, on prend un caractère oiseur pour le premier, on prend un deuxième caractère oiseur pour le deuxième, et on les concatenne tout simplement. Cela va donc créer une chaîne de caractère de la même longueur que ce que l'utilisateur lui donne, mais de façon aléatoire avec ce que l'on a ici. Très bien, ensuite on a tentative suivante qui est initialisée à une chaîne vide terminée également faux, et génération également zéro. On a une boucle wild qui nous dit que tant que terminée est égal à faux, quand on a fait ici, et bien on continue, c'est-à-dire que vous voyez qu'on a des citabulations ou des espaces qui nous permettent de faire le bloc wild, c'est-à-dire que tout ce code va s'exécuter tant que terminée est égal à faux. Il est sûr qu'il faut en moins s'arrêter, donc il faut que terminée soit égal à vrai. Et cela se fera ici si on a trouvé notre mot en question. On a fiché ensuite la tentative courante, c'est-à-dire ce qu'on avait ici, c'est-à-dire la chaîne de caractère aléatoire de même longueur que ce qu'on a trouvé. Et puis on veut dire qu'il y a une boucle fort pour la variable I, dans le texte à trouver. Eh bien si le caractère actuel de notre tentative courante est différent du caractère de texte à trouver, en fait il va les prendre un par un, il va prendre le premier caractère de cette chaîne aléatoire, et le premier caractère de ce que l'utilisateur va lui donner, est-à-dire les comparer. Si ils ne correspond pas, eh bien il passe à tentative suivante, ce n'est pas grave. Par contre si c'est correspondant, si il le trouve, il bien nous dit, ah c'est bon on a trouvé, on le garde en mémoire. Et puis on continue ainsi le nombre de tours, et on a fait ici time.sleep pour faire exprès à la mode Matrix, un script qui va se dérouler petit à petit sur les grands quand vous avez pu le voir précédemment, je peux commenter cette ligne de code pour utiliser, pour passer à la façon sans brille dans quelque sorte et voir en temps normal ce qui se passe. Alors voilà, je vais bien sûr à la fin, vous voyez, on indique texte trouver, et puis on lui donne le nombre de générations qui est incrémenté ici à chaque tour de boucle. On s'en regarde ce texte, je quitte également, et je refais cette fois-ci vous allez voir la vitesse à réelle. Alors je ne sais pas, on va lui donner par exemple le cyberini et vous voyez qu'il le trouve immédiatement, même si c'est que 149 générations, le programme se déroule très vite, et il a fait ses tentatives, jusqu'à trouver, bien sûr, cyberini. Voilà donc un petit peu comment fonctionne Python, là encore je vous invite à lire le script, à essayer de le modifier, à essayer de le comprendre éventuellement. Ce n'est pas grave si, pour l'instant, c'est un petit peu flou pour vous, c'est tout à fait normal, mais je vous invite vraiment à pratiquer pour en savoir plus et pour apprendre rapidement. Je vous joue également un autre script Python que j'ai appelé scanner.pg, et vous voyez qu'ici on importe la bibliothèque Sokette pour les fonctions à réseaux. On demande une adresse IP avec input, ou plutôt je dirais ta paysie, Roe input, pour éviter que la fonction ne prenne ce que l'u-cetteur tap comme une variable qui existe aurait. Bref, on a ensuite Sok, la variable Sok, qu'on déclare, et on utilise Sokette.sokette avec ces différents paramètres, ce qui nous permet de dire que l'on crée un Sokette IPv4 TCP, et puis on dit que pour chaque port dans l'intervalle un à 100, on va faire ce qui suit, c'est-à-dire qu'on va essayer de se connecter à l'adresse IP que l'u-cetteur a donné, et au port donné dans cet adresse IP. Si cette fonction est vraie, le port est fermé. Sinon, le port est ouvert, on a fait le résultat correspondant. Encore une fois, je fais contrôle haut, entrée, puis contrôle X, et là on fait Python, je t'ai envoyé un petit peu l'écran, Scanner.Pyreq. Alors on va donner adresse IP locale, 117.0.0.1 par exemple, et vous voyez qu'on nous dit tous ces port sont fermés. On a de 0 à 99, parce que notre programme a été fait comme ça, on aurait pu faire un de 1 à 99. Ça, c'est parce qu'on lui a dit ici, de 1 à 100 et 100 n'est pas inclus. Et vous voyez que tous les port sont fermés, ça, c'est normal, parce que par des fours, on n'a pas de port ouvert sur Cali. On peut en ouvrir un exceptionnellement si je dis table Service à page 2. Start, le service Web à page, on le verra plus tard dans ce cours. Si maintenant je refais l'un chose, je vais donc redémarrer mon script, lui redonner mon 117.0.1 et vous devriez voir ici que le port 80 est désormais ouvert car à page ou ce port forcément pour la connexion HTTP Web normal. Je sais que la vidéo a été un petit peu rapide, c'est parce que j'ai beaucoup de choses à vous montrer que je ne veux pas vous faire une vidéo à ralonge, surtout que comme dit, elle n'est pas absolument indispensable pour ce cours, mais n'hésitez pas à pratiquer avec Python si besoin, n'hésitez pas à poser vos questions si jamais vous en avez. Et je vous retrouve tout de suite dans la prochaine vidéo pour continuer ce cours.

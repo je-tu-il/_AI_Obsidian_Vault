@@ -1,0 +1,564 @@
+1
+00:00:00,000 --> 00:00:03,000
+Chers amis, bienvenue dans la vidéo spéciale débogage.
+
+2
+00:00:03,000 --> 00:00:09,000
+Si vous n'avez aucun problème pour installer Kali et VirtualBox, cette vidéo ne vous sera heureusement
+
+3
+00:00:09,000 --> 00:00:09,000
+pas utile.
+
+4
+00:00:09,000 --> 00:00:12,000
+Et croyez moi, certains vous considéreront comme chanceux.
+
+5
+00:00:12,000 --> 00:00:17,000
+Mais justement, si vous rencontrez des soucis, je vais tenter de presque tous les regrouper dans cette
+
+6
+00:00:17,000 --> 00:00:19,000
+vidéo pour vous aider à les résoudre.
+
+7
+00:00:19,000 --> 00:00:24,000
+Tout d'abord, je vous prie de croire que les étapes données fonctionnent même une année après la première
+
+8
+00:00:24,000 --> 00:00:26,000
+publication du cours.
+
+9
+00:00:26,000 --> 00:00:31,000
+Sur une installation classique, c'est à dire avec une box Internet à la maison, en réseau Internet
+
+10
+00:00:31,000 --> 00:00:36,000
+câblé, avec un système et des composants à jour et bien sûr en suivant les étapes données.
+
+11
+00:00:38,000 --> 00:00:43,000
+Il arrive cependant que des mises à jour récentes impactent la façon d'installer les outils.
+
+12
+00:00:43,000 --> 00:00:48,000
+Mais malheureusement, je ne suis ni le développeur de Kali ni de VirtualBox et je ne peux donc pas
+
+13
+00:00:48,000 --> 00:00:49,000
+corriger les problèmes à leur place.
+
+14
+00:00:50,000 --> 00:00:55,000
+Cela dit, voici des pistes pour les problèmes les plus courants qui fort heureusement se résolvent
+
+15
+00:00:55,000 --> 00:00:59,000
+facilement la plupart du temps et que j'ai pu compiler à la suite des diverses erreurs que vous avez
+
+16
+00:00:59,000 --> 00:01:01,000
+rencontrées depuis les derniers mois.
+
+17
+00:01:01,000 --> 00:01:06,000
+Tout d'abord, parlons du problème VT x disabled in the BIOS.
+
+18
+00:01:06,000 --> 00:01:12,000
+En d'autres termes, l'impossibilité de lancer des machines virtuelles car la virtualisation est désactivée
+
+19
+00:01:12,000 --> 00:01:12,000
+dans le BIOS.
+
+20
+00:01:13,000 --> 00:01:17,000
+C'est un problème qui peut survenir si votre processeur n'a pas activé ou ne prend pas en charge la
+
+21
+00:01:17,000 --> 00:01:19,000
+virtualisation par défaut.
+
+22
+00:01:19,000 --> 00:01:23,000
+Le problème c'est que VirtualBox a justement besoin de cela pour fonctionner.
+
+23
+00:01:24,000 --> 00:01:29,000
+Pas de panique, vous devez redémarrer votre ordinateur pour entrer dans le BIOS et activer cette fameuse
+
+24
+00:01:29,000 --> 00:01:30,000
+virtualisation.
+
+25
+00:01:30,000 --> 00:01:36,000
+Pour entrer dans le BIOS, vous pouvez simplement redémarrer votre ordinateur, quoique vous aurez potentiellement
+
+26
+00:01:36,000 --> 00:01:38,000
+à désactiver ce qu'on appelle le démarrage rapide.
+
+27
+00:01:38,000 --> 00:01:42,000
+Si jamais Windows vous empêche d'entrer dans le BIOS, je vous recommande de chercher sur Internet des
+
+28
+00:01:42,000 --> 00:01:44,000
+informations à ce sujet, si besoin.
+
+29
+00:01:46,000 --> 00:01:51,000
+Ensuite, dès que l'ordinateur démarre, il faut appuyer sur une touche selon votre marque de PC.
+
+30
+00:01:51,000 --> 00:01:59,000
+Voici la liste pour les marques principales Acer par exemple C F2 ou Suppr, Asus F2 également ou F10
+
+31
+00:01:59,000 --> 00:02:05,000
+Dal si F1, F2, F3 ou même F12, HP, F1, F2, et cetera.
+
+32
+00:02:05,000 --> 00:02:08,000
+Bref, vous allez probablement rater plusieurs fois.
+
+33
+00:02:08,000 --> 00:02:11,000
+C'est normal, vous allez redémarrer encore et encore pour essayer.
+
+34
+00:02:11,000 --> 00:02:12,000
+Je fais pareil.
+
+35
+00:02:12,000 --> 00:02:15,000
+Pas de souci, vous allez finir par entrer dans ce fameux bios.
+
+36
+00:02:17,000 --> 00:02:20,000
+Une fois dans ce bio, pas de chance, ça dépend encore de la marque.
+
+37
+00:02:21,000 --> 00:02:22,000
+Et c'est sans doute en anglais.
+
+38
+00:02:22,000 --> 00:02:29,000
+Mais rassurez vous, ça s'appelle habituellement Virtualisation Technology ou encore Intel VT, voire
+
+39
+00:02:29,000 --> 00:02:30,000
+même AMD VT.
+
+40
+00:02:30,000 --> 00:02:30,000
+QQ chose comme ça?
+
+41
+00:02:31,000 --> 00:02:33,000
+Ou avec virtualisation ou avec VT?
+
+42
+00:02:33,000 --> 00:02:38,000
+Et cela peut se trouver dans Advance Features ou Paramètres avancés.
+
+43
+00:02:38,000 --> 00:02:43,000
+Alors essayez de le trouver avec les flèches directionnelles du clavier et la touche Entrée, tout en
+
+44
+00:02:43,000 --> 00:02:46,000
+suivant les instructions que vous aurez certainement en bas de l'écran.
+
+45
+00:02:47,000 --> 00:02:53,000
+Vous devez donc passer cette fonctionnalité de virtualisation à enabled ou à activer.
+
+46
+00:02:53,000 --> 00:02:57,000
+Ça dépend encore une fois de la langue pour donc l'activer.
+
+47
+00:02:57,000 --> 00:02:59,000
+Et puis vous redémarrez votre ordinateur.
+
+48
+00:02:59,000 --> 00:03:02,000
+Normalement et normalement ça devrait fonctionner.
+
+49
+00:03:02,000 --> 00:03:05,000
+A ce propos, plusieurs symptômes différents peuvent se produire.
+
+50
+00:03:05,000 --> 00:03:10,000
+Vous n'aurez pas forcément une erreur qui s'affiche si jamais vous avez une erreur quelconque, essayez
+
+51
+00:03:10,000 --> 00:03:13,000
+ou en tout cas vérifiez que vous avez bien cette virtualisation qui soit activée.
+
+52
+00:03:14,000 --> 00:03:17,000
+Deuxième problème populaire vers Disk Full.
+
+53
+00:03:17,000 --> 00:03:19,000
+Celui ci est moins problématique.
+
+54
+00:03:19,000 --> 00:03:24,000
+Il signifie que votre disque est simplement rempli ou presque et que VirtualBox n'a pas assez de place,
+
+55
+00:03:24,000 --> 00:03:25,000
+tout simplement.
+
+56
+00:03:25,000 --> 00:03:30,000
+Et oui, les machines virtuelles prennent de la place plusieurs giga et il vous faut donc en avoir et
+
+57
+00:03:30,000 --> 00:03:33,000
+ainsi faire de la place pour pouvoir continuer.
+
+58
+00:03:35,000 --> 00:03:42,000
+Ensuite, si vous avez un soucis au démarrage du type vers not found avec la mention du pack d'extension
+
+59
+00:03:42,000 --> 00:03:46,000
+ou extension pack deux VirtualBox, là encore pas de souci.
+
+60
+00:03:46,000 --> 00:03:48,000
+Parfois ça vient après une mise à jour.
+
+61
+00:03:48,000 --> 00:03:52,000
+Il suffit d'installer ce pack d'extension via le site officiel, tout simplement.
+
+62
+00:03:53,000 --> 00:03:55,000
+Parlons maintenant d'une erreur moins amusante.
+
+63
+00:03:55,000 --> 00:03:59,000
+L'écran noir au démarrage de Kali ou d'une autre machine virtuelle.
+
+64
+00:03:59,000 --> 00:04:03,000
+Ça terreur est plus générique et on ne sait malheureusement pas d'ou elle provient.
+
+65
+00:04:03,000 --> 00:04:09,000
+Vous pouvez commencer par vous rendre sur le site Drivers Cloud com pour mettre à jour tous vos pilotes.
+
+66
+00:04:09,000 --> 00:04:14,000
+C'est probablement un problème d'affichage qui peut être résolu par une mise à jour de tous vos composants
+
+67
+00:04:14,000 --> 00:04:15,000
+et de votre système.
+
+68
+00:04:15,000 --> 00:04:19,000
+Vérifiez également que la machine dispose d'assez de mémoire RAM et de mémoire disque.
+
+69
+00:04:19,000 --> 00:04:24,000
+En somme, essayez d'en ajouter dans les configurations VirtualBox de la machine virtuelle.
+
+70
+00:04:24,000 --> 00:04:29,000
+Des internautes ayant activé la virtualisation dans le BIOS ont également résolu ce souci.
+
+71
+00:04:29,000 --> 00:04:31,000
+Voir donc le début de cette vidéo ou j'en parle.
+
+72
+00:04:31,000 --> 00:04:36,000
+Vous pouvez aussi jouer avec d'autres paramètres de configuration dans VirtualBox par exemple activer
+
+73
+00:04:36,000 --> 00:04:39,000
+ou désactiver WPA ou d'autres paramètres comme Die.
+
+74
+00:04:41,000 --> 00:04:45,000
+Ensuite, si vous avez l'erreur hier, QL note l'essor iCal ou encore des messages d'erreur qui ne veulent
+
+75
+00:04:45,000 --> 00:04:46,000
+rien dire.
+
+76
+00:04:46,000 --> 00:04:49,000
+Vous aurez probablement cette erreur sous Windows sept par exemple.
+
+77
+00:04:50,000 --> 00:04:55,000
+C'est le fameux écran bleu de la mort, le Blue Screen, qui représente un crash système fatal sur Windows
+
+78
+00:04:55,000 --> 00:04:56,000
+sur la machine virtuelle.
+
+79
+00:04:57,000 --> 00:05:02,000
+Celui ci est dû à plusieurs causes différentes encore une fois, mais bien souvent il est dû à un problème
+
+80
+00:05:02,000 --> 00:05:02,000
+de pilote.
+
+81
+00:05:02,000 --> 00:05:07,000
+Je vous recommande donc là aussi de mettre à jour tous vos pilotes via driver cloud com.
+
+82
+00:05:07,000 --> 00:05:11,000
+Et je parle bien des pilotes sur votre système hôte et non pas sur la machine virtuelle.
+
+83
+00:05:11,000 --> 00:05:12,000
+Quoique.
+
+84
+00:05:12,000 --> 00:05:14,000
+Vous pouvez toujours essayer, mais ça m'étonnerait que ça change quelque chose.
+
+85
+00:05:15,000 --> 00:05:21,000
+Vous pouvez également mettre à jour VirtualBox en téléchargeant, en téléchargeant la dernière version
+
+86
+00:05:21,000 --> 00:05:24,000
+ou essayez de réinstaller complètement la machine virtuelle.
+
+87
+00:05:24,000 --> 00:05:25,000
+Parfois ça résoud bien des soucis.
+
+88
+00:05:26,000 --> 00:05:30,000
+Essayons enfin de changer quelques paramètres comme la quantité de RAM ou l'espace disque.
+
+89
+00:05:30,000 --> 00:05:32,000
+Comme ce dont vous parlez juste avant.
+
+90
+00:05:33,000 --> 00:05:36,000
+Maintenant si vous avez l'erreur vers internet.
+
+91
+00:05:36,000 --> 00:05:37,000
+Slt if not found.
+
+92
+00:05:38,000 --> 00:05:42,000
+C'est encore et toujours un soucis de pilote, mais au niveau réseau cette fois ci.
+
+93
+00:05:42,000 --> 00:05:46,000
+Dans ce cas, rendez vous dans le gestionnaire de périphériques, puis dans carte réseau.
+
+94
+00:05:46,000 --> 00:05:49,000
+Trouver la carte réseau que vous avez dans VirtualBox.
+
+95
+00:05:49,000 --> 00:05:52,000
+Notamment avec le mode de connexion par pont BRIGID en anglais.
+
+96
+00:05:53,000 --> 00:05:58,000
+Une fois que vous l'avez trouvé, essayez un clic droit, puis mettre à jour ou un clic droit désactivé,
+
+97
+00:05:58,000 --> 00:05:59,000
+puis activé.
+
+98
+00:05:59,000 --> 00:06:03,000
+Si rien n'y fait, cliquez sur Désinstaller, puis cliquez sur Rechercher.
+
+99
+00:06:03,000 --> 00:06:06,000
+Des modifications sur le matériel avec le clic droit.
+
+100
+00:06:06,000 --> 00:06:11,000
+Toujours redémarrer ensuite votre ordinateur, puis refaites exactement les mêmes manipulations.
+
+101
+00:06:11,000 --> 00:06:14,000
+Vous devriez avoir un petit panneau jaune à côté de périphérique.
+
+102
+00:06:14,000 --> 00:06:19,000
+Désinstaller le à nouveau et ré cliquer sur Rechercher les modifications sur le matériel.
+
+103
+00:06:19,000 --> 00:06:24,000
+Le pilote devrait finir par s'installer correctement et ainsi fonctionner avec VirtualBox.
+
+104
+00:06:26,000 --> 00:06:28,000
+Vient à présent les erreurs au niveau du réseau.
+
+105
+00:06:28,000 --> 00:06:33,000
+Tout d'abord, le court a été testé, comme je le disais sous Windows dix en réseau câblé avec une box
+
+106
+00:06:33,000 --> 00:06:34,000
+Internet.
+
+107
+00:06:34,000 --> 00:06:38,000
+Toutes les installations différentes sont susceptibles de générer des erreurs, mais bien souvent ça
+
+108
+00:06:38,000 --> 00:06:40,000
+finit par fonctionner, je vous rassure.
+
+109
+00:06:41,000 --> 00:06:45,000
+Tout d'abord, si vous n'arrivez pas à connecter Callie à Internet, assurez vous de bien être en mode
+
+110
+00:06:45,000 --> 00:06:50,000
+de connexion par pont, le fameux Bridge Network dans les paramètres VirtualBox.
+
+111
+00:06:50,000 --> 00:06:52,000
+Assurez vous également de désactiver le pare feu.
+
+112
+00:06:52,000 --> 00:06:57,000
+Si vous utilisez une machine virtuelle ou Windows, celui ci bloque souvent les connexions par défaut.
+
+113
+00:06:57,000 --> 00:07:02,000
+Si votre box ou antivirus bloque également les connexions pareil, il faut ajouter des règles ou les
+
+114
+00:07:02,000 --> 00:07:07,000
+désactiver, le temps de faire les manipulations nécessaires pour d'autres problèmes.
+
+115
+00:07:07,000 --> 00:07:09,000
+Réseau et de mise à jour sous Cali.
+
+116
+00:07:09,000 --> 00:07:18,000
+Observez le fichier source list via la commande cat slash UTC slash apt slash source list et vérifiez
+
+117
+00:07:18,000 --> 00:07:21,000
+que vous avez la ligne indiquée sur le site officiel.
+
+118
+00:07:22,000 --> 00:07:26,000
+Noter également que bien souvent, un redémarrage des machines virtuelles et de l'ordinateur hôte résoud
+
+119
+00:07:26,000 --> 00:07:29,000
+bien des soucis au sujet des connexions par WiFi.
+
+120
+00:07:29,000 --> 00:07:33,000
+Cette fois ci, il faut savoir que c'est moins stable qu'une connexion câblée, surtout par rapport
+
+121
+00:07:33,000 --> 00:07:38,000
+aux outils de tests d'intrusion sans fil qui ont du mal à fonctionner correctement avec des machines
+
+122
+00:07:38,000 --> 00:07:39,000
+virtuelles en WiFi.
+
+123
+00:07:39,000 --> 00:07:43,000
+Pour ces manipulations, il faut préférer son système hôte classique tout simplement ou éventuellement
+
+124
+00:07:43,000 --> 00:07:46,000
+acheter une clé USB WiFi compatible.
+
+125
+00:07:46,000 --> 00:07:48,000
+Bref, ça devient assez compliqué.
+
+126
+00:07:49,000 --> 00:07:54,000
+Enfin, de façon générale, et peu importe l'erreur que vous rencontrez, je vous encourage vivement
+
+127
+00:07:54,000 --> 00:07:59,000
+si vous ne trouvez pas la réponse à votre question à chercher tout d'abord dans la section questions
+
+128
+00:07:59,000 --> 00:08:05,000
+et commentaires du site ou plus particulièrement sur les forums car Linux ou VirtualBox ainsi que sur
+
+129
+00:08:05,000 --> 00:08:05,000
+Internet.
+
+130
+00:08:05,000 --> 00:08:09,000
+Parfois la réponse est rapidement trouvée et même toute simple.
+
+131
+00:08:09,000 --> 00:08:11,000
+Moi ça m'arrive souvent, je n'ai pas de réponse à un problème.
+
+132
+00:08:11,000 --> 00:08:13,000
+Je cherche sur internet et je trouve assez facilement.
+
+133
+00:08:14,000 --> 00:08:18,000
+Forcément, ça demande de rechercher, mais comme on dit, on en apprend tous les jours et hacking éthique.
+
+134
+00:08:18,000 --> 00:08:23,000
+De toute manière, on va souvent rechercher des erreurs et d'autres choses sur internet.
+
+135
+00:08:24,000 --> 00:08:29,000
+Il vous faut aussi et surtout trouver le fichier VB log qui contiendra des détails sur l'erreur.
+
+136
+00:08:29,000 --> 00:08:35,000
+Dans VirtualBox, je vous donne l'endroit ou il se trouve normalement suivant votre système d'exploitation.
+
+137
+00:08:36,000 --> 00:08:41,000
+Et sinon, si jamais rien ne fonctionne, je ferais mon possible pour vous aider en espérant de tout
+
+138
+00:08:41,000 --> 00:08:45,000
+cœur que les soucis rencontrés ne dégraderont pas votre opinion sur le cours.
+
+139
+00:08:45,000 --> 00:08:50,000
+Car comme je le disais, je ne suis pas responsable et ne peut agir à la place des développeurs, bien
+
+140
+00:08:50,000 --> 00:08:54,000
+que je fasse tout mon nécessaire pour vous éviter un maximum d'erreurs.
+
+141
+00:08:54,000 --> 00:08:55,000
+Merci à vous.
+

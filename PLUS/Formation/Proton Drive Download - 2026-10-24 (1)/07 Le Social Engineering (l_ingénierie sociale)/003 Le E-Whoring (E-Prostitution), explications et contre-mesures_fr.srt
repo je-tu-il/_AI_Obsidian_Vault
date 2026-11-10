@@ -1,0 +1,588 @@
+1
+00:00:00,000 --> 00:00:02,000
+On arrive au i warning.
+
+2
+00:00:02,000 --> 00:00:06,000
+On peut le traduire en français par prostitution électronique.
+
+3
+00:00:06,000 --> 00:00:08,000
+Et oui, on va tout de suite voir pourquoi.
+
+4
+00:00:08,000 --> 00:00:13,000
+Il s'agit en fait de se faire passer pour une femme attirante sur Internet, proposant des photos,
+
+5
+00:00:13,000 --> 00:00:16,000
+vidéos ou services divers en échange d'argent.
+
+6
+00:00:17,000 --> 00:00:22,000
+La victime va non seulement payer pour un service fictif, mais potentiellement partager à son tour
+
+7
+00:00:22,000 --> 00:00:25,000
+des données sensibles qui se retourneront ensuite contre elle.
+
+8
+00:00:25,000 --> 00:00:31,000
+Ce n'est pas forcément un événement ponctuel, mais cela peut durer des années sous forme de relations
+
+9
+00:00:31,000 --> 00:00:34,000
+à distance dans laquelle la victime prend pleinement part.
+
+10
+00:00:34,000 --> 00:00:39,000
+Pour l'anecdote, j'ai déjà dialogué avec des victimes de ces escroqueries arnaquer par dizaines de
+
+11
+00:00:39,000 --> 00:00:41,000
+milliers d'euros qui ne veulent même pas le croire.
+
+12
+00:00:41,000 --> 00:00:44,000
+Elles me disent avoir tellement espéré que ce soit vrai.
+
+13
+00:00:44,000 --> 00:00:48,000
+Leur problème n'était même pas l'argent, mais le fait que tout cela était faux.
+
+14
+00:00:48,000 --> 00:00:53,000
+Les victimes prennent notamment part à ces relations virtuelles par attirance visuelle que l'escroc
+
+15
+00:00:53,000 --> 00:00:59,000
+va mettre spécialement en place en se servant d'images ou de vidéos tantôt volées, récupérées sur Internet,
+
+16
+00:00:59,000 --> 00:01:02,000
+voire même parfois avec des partenaires qui collaborent avec eux.
+
+17
+00:01:03,000 --> 00:01:09,000
+Mais de l'autre côté de l'écran, voici par exemple ce que le pirate a sous la main un programme spécialement
+
+18
+00:01:09,000 --> 00:01:14,000
+conçu pour jouer une vidéo à la place de la véritable vidéo de la webcam.
+
+19
+00:01:14,000 --> 00:01:19,000
+Non seulement la vidéo remplace les vraies images, mais en plus le programme est composé de boutons
+
+20
+00:01:19,000 --> 00:01:23,000
+permettant de jouer le morceau de vidéo choisi, par exemple saluer.
+
+21
+00:01:25,000 --> 00:01:28,000
+Ou encore sourire, écrire au clavier, et cetera.
+
+22
+00:01:29,000 --> 00:01:33,000
+Je vous laisse imaginer les autres possibilités que je ne vais évidemment pas montrer dans ce cours.
+
+23
+00:01:33,000 --> 00:01:38,000
+Le programme synchronise en fait le tout pour que les transitions soit le plus fluide possible.
+
+24
+00:01:39,000 --> 00:01:43,000
+Vous pensiez que le stratagème est tout à fait innovant et technique, mais il n'en est rien.
+
+25
+00:01:43,000 --> 00:01:49,000
+Cela existe depuis les années 2010, voire même avant, avec tout un business underground qui s'est
+
+26
+00:01:49,000 --> 00:01:55,000
+développé à ce sujet, permettant d'acquérir des packs de photos ou de vidéos soi disant jamais publiées,
+
+27
+00:01:55,000 --> 00:02:01,000
+inconnues, et cetera Le tout livré avec des modes d'emploi pour que ce soit le plus réaliste possible
+
+28
+00:02:01,000 --> 00:02:02,000
+et le plus facile à mettre en place.
+
+29
+00:02:03,000 --> 00:02:08,000
+D'autres personnes se vantent même d'avoir gagné de l'argent et parfois d'avoir permis l'arrestation
+
+30
+00:02:08,000 --> 00:02:13,000
+de pédophiles, ce qui, pour le coup, nous fait un peu repenser les possibilités d'utilisation de
+
+31
+00:02:13,000 --> 00:02:14,000
+ce type d'outil.
+
+32
+00:02:15,000 --> 00:02:21,000
+Enfin un exemple ici avec Photoshop ou l'escroc peut très bien modifier les images de son choix, notamment
+
+33
+00:02:21,000 --> 00:02:22,000
+si la victime demande une preuve.
+
+34
+00:02:23,000 --> 00:02:27,000
+Ici, on pourrait penser que la victime, Bob, demandait une preuve à la personne avec laquelle il
+
+35
+00:02:27,000 --> 00:02:33,000
+a discuté, celle ci lui faisant croire qu'elle a écrit volontairement son nom sur sa poitrine, alors
+
+36
+00:02:33,000 --> 00:02:35,000
+que c'est Photoshop, bien sûr, qui en est à l'origine.
+
+37
+00:02:36,000 --> 00:02:41,000
+Au delà des images, on peut penser que les effets spéciaux et l'intelligence artificielle pourraient
+
+38
+00:02:41,000 --> 00:02:45,000
+amener à de nouvelles techniques dans le futur, encore plus réalistes.
+
+39
+00:02:46,000 --> 00:02:48,000
+Alors comment se protéger de ces arnaques?
+
+40
+00:02:48,000 --> 00:02:49,000
+Heureusement, il y a des moyens de protection.
+
+41
+00:02:50,000 --> 00:02:55,000
+Tout d'abord, il faut évidemment vérifier la véracité des images et des vidéos.
+
+42
+00:02:55,000 --> 00:03:00,000
+On va voir comment faire, mais j'ajouterai déjà qu'il faut éviter de partager des photos ou des vidéos
+
+43
+00:03:00,000 --> 00:03:03,000
+sensibles avant de vérifier cette véracité.
+
+44
+00:03:03,000 --> 00:03:06,000
+Il faut aussi vérifier les dires de la personne.
+
+45
+00:03:06,000 --> 00:03:11,000
+Souvent, l'arnaque peut se sentir par la simple conversation, des phrases pas logique, des situations
+
+46
+00:03:11,000 --> 00:03:16,000
+non-conformes dans le temps, des façons de forcer les choses, d'agir inhabituellement.
+
+47
+00:03:16,000 --> 00:03:22,000
+Par exemple, on a du mal à considérer que deux personnes venant tout juste de se rencontrer vont échanger
+
+48
+00:03:22,000 --> 00:03:24,000
+des photos intimes à la première discussion.
+
+49
+00:03:24,000 --> 00:03:30,000
+Cela ne s'enseigne bien sûr pas en une seule vidéo, mais la vigilance, tout simplement, est de mise.
+
+50
+00:03:30,000 --> 00:03:34,000
+Et de toute manière, les deux personnes, si elles sont légitimes l'une envers l'autre, elles n'auront
+
+51
+00:03:34,000 --> 00:03:39,000
+pas vraiment de problème à opter justement pour des vérifications préalables pour se protéger l'une
+
+52
+00:03:39,000 --> 00:03:39,000
+comme l'autre.
+
+53
+00:03:40,000 --> 00:03:42,000
+Donc se méfier des comportements, ça, c'est un point très important.
+
+54
+00:03:43,000 --> 00:03:48,000
+Ensuite, ne jamais fournir trop de données personnelles avant une vraie rencontre est une ligne de
+
+55
+00:03:48,000 --> 00:03:51,000
+conduite simple qui devrait être appliquée dans tous ces cas.
+
+56
+00:03:51,000 --> 00:03:54,000
+Comme je le disais, les deux personnes ont toutes façons à y gagner.
+
+57
+00:03:54,000 --> 00:04:00,000
+Et même là, cela ne certifie pas forcément, toujours selon la situation, que la personne qui dialoguera
+
+58
+00:04:00,000 --> 00:04:03,000
+ensuite par message à distance soit la même que celle qui a été rencontrée.
+
+59
+00:04:03,000 --> 00:04:07,000
+Bref, il faut aller un type peut être me traiter de paranoïaque, mais je pense qu'il convient de l'être
+
+60
+00:04:07,000 --> 00:04:10,000
+un peu plus dans ces situations que que l'on ne l'est parfois.
+
+61
+00:04:11,000 --> 00:04:15,000
+Parlons en, présente du côté un peu plus de techniques de repérer ces attaques, ces arnaques.
+
+62
+00:04:16,000 --> 00:04:21,000
+On a pour cela un site appelé Things I com, qui fait de la recherche d'images inversées.
+
+63
+00:04:21,000 --> 00:04:27,000
+Le concept est très simple au lieu de fournir un terme de recherche comme sur Google, on lui fournit
+
+64
+00:04:27,000 --> 00:04:28,000
+une image.
+
+65
+00:04:28,000 --> 00:04:31,000
+Et lui, il va nous trouver les sites sur lesquels l'image à Paris.
+
+66
+00:04:32,000 --> 00:04:37,000
+Vous voyez l'exemple d'une photo justement trouvée sur Internet qui montre ici dix résultats.
+
+67
+00:04:37,000 --> 00:04:43,000
+Cela signifie donc que, sauf si votre correspondant est justement une célébrité, l'image a probablement
+
+68
+00:04:43,000 --> 00:04:45,000
+été récupérée sur Internet.
+
+69
+00:04:45,000 --> 00:04:51,000
+Et d'autant plus lorsque l'on voit que dans des sites en question, on a pix à Bayes, le site de partages
+
+70
+00:04:51,000 --> 00:04:55,000
+d'images libres de droits, c'est à dire utilisable légalement sans licence.
+
+71
+00:04:55,000 --> 00:04:57,000
+Petit avertissement tout de même.
+
+72
+00:04:57,000 --> 00:05:02,000
+Ce n'est pas non plus parce que vous n'avez pas trouvé l'image sur Sinaï que forcément, c'est légitime.
+
+73
+00:05:02,000 --> 00:05:03,000
+C'est à nuancer, bien sûr.
+
+74
+00:05:03,000 --> 00:05:08,000
+Mais évidemment, si vous êtes dans le cas comme ici, c'est plutôt évident.
+
+75
+00:05:08,000 --> 00:05:12,000
+Je me retrouve vous voyez ici sur tennis com ou j'ai placé cette photo de cette femme blonde.
+
+76
+00:05:12,000 --> 00:05:15,000
+On voit qu'il y a à présent d'ailleurs onze résultats.
+
+77
+00:05:15,000 --> 00:05:20,000
+Avec des sites russes, on a pix abeilles dont je parlais, on a potentiellement le vrai nom de cette
+
+78
+00:05:21,000 --> 00:05:22,000
+cette femme.
+
+79
+00:05:22,000 --> 00:05:27,000
+Mais dans tous les cas, l'image circule clairement sur internet et à priori pas vraiment sur des sites
+
+80
+00:05:27,000 --> 00:05:28,000
+français.
+
+81
+00:05:28,000 --> 00:05:31,000
+Donc dans notre cas, ça serait évidemment un piège.
+
+82
+00:05:32,000 --> 00:05:37,000
+Autre site pratique pour vérifier la véracité éventuelle d'un correspondant, ce sont les sites de récupération
+
+83
+00:05:37,000 --> 00:05:38,000
+d'adresses IP.
+
+84
+00:05:39,000 --> 00:05:40,000
+Alors, petite note légale avant.
+
+85
+00:05:40,000 --> 00:05:46,000
+Théoriquement, les adresses IP sont des données personnelles et donc vous n'êtes pas vraiment censés
+
+86
+00:05:46,000 --> 00:05:51,000
+les récupérer et les traiter à l'insu des personnes, mais dans un cadre légitime.
+
+87
+00:05:51,000 --> 00:05:55,000
+Deux Pistage d'un pirate ou pour vérification personnelle ponctuelle.
+
+88
+00:05:55,000 --> 00:05:57,000
+Vous pouvez évidemment vous servir de ces sites.
+
+89
+00:05:57,000 --> 00:06:00,000
+Alors j'ai parlé initialement du site What their IP.
+
+90
+00:06:00,000 --> 00:06:02,000
+Quel est leur IP en français?
+
+91
+00:06:02,000 --> 00:06:05,000
+Mais qui a subitement disparu après de nombreuses années de services?
+
+92
+00:06:05,000 --> 00:06:10,000
+Sans doute parce qu'il y a justement eu des lois plus strictes sur la protection et sur le traitement
+
+93
+00:06:10,000 --> 00:06:11,000
+des données.
+
+94
+00:06:11,000 --> 00:06:15,000
+Mais il y a des alternatives comme IP logger ou grab fail.
+
+95
+00:06:15,000 --> 00:06:20,000
+Je vous renvoie en fait pour cela à l'une des premières vidéos du cours dans laquelle je parle justement
+
+96
+00:06:20,000 --> 00:06:24,000
+de piéger vos systèmes au cas ou vous auriez affaire à une intrusion.
+
+97
+00:06:25,000 --> 00:06:26,000
+Le concept ici est le même.
+
+98
+00:06:26,000 --> 00:06:32,000
+Le site en question va vous permettre de générer un lien permettant de récupérer l'adresse IP de celui
+
+99
+00:06:32,000 --> 00:06:33,000
+qui cliquera dessus.
+
+100
+00:06:33,000 --> 00:06:39,000
+Vous aurez ensuite à vous rendre dans votre tableau de bord pour observer les adresses IP ayant cliqué
+
+101
+00:06:39,000 --> 00:06:40,000
+sur votre lien.
+
+102
+00:06:40,000 --> 00:06:46,000
+Toute la ruse repose alors sur le fait de créer un scénario forçant la victime à cliquer, puisque le
+
+103
+00:06:46,000 --> 00:06:47,000
+sujet s'y prête ici.
+
+104
+00:06:47,000 --> 00:06:52,000
+Ce serait par exemple de faire croire à l'escroc que nos photos privées sont en ligne sur le dit lien
+
+105
+00:06:52,000 --> 00:06:56,000
+car il y a il y en a trop pour les publier dans un chat ou par email.
+
+106
+00:06:56,000 --> 00:07:01,000
+Une fois l'adresse IP en main, vous pourrez tenter de la géolocaliser pour confirmer, par exemple,
+
+107
+00:07:01,000 --> 00:07:03,000
+les dires de la vraie femme ou de l'escroc.
+
+108
+00:07:03,000 --> 00:07:07,000
+Les sites de géolocalisation sont bien nombreux aussi, par exemple hippie location.
+
+109
+00:07:08,000 --> 00:07:14,000
+Comme si cette personne vous indique habiter à Paris mais que la géolocalisation montre Moscou.
+
+110
+00:07:14,000 --> 00:07:16,000
+Et bien il y a des choses à expliquer.
+
+111
+00:07:17,000 --> 00:07:23,000
+Attention par contre, l'utilisation de VPN et de la géolocalisation approximative peut biaiser grandement
+
+112
+00:07:23,000 --> 00:07:23,000
+cette méthode.
+
+113
+00:07:23,000 --> 00:07:29,000
+Là encore, pour l'anecdote, j'ai déjà eu des personnes qui pensaient être piratées sur Facebook,
+
+114
+00:07:29,000 --> 00:07:33,000
+notamment parce que Facebook leur indiqué une connexion depuis Paris alors qu'elles elles habitent à
+
+115
+00:07:33,000 --> 00:07:35,000
+500 kilomètres de là, dans la campagne.
+
+116
+00:07:35,000 --> 00:07:40,000
+Eh bien, tout simplement parce que la géolocalisation est parfois estimée à plusieurs kilomètres au
+
+117
+00:07:40,000 --> 00:07:46,000
+delà, et notamment lorsque vous êtes en réseau cellulaire, 3G, 4G, et cetera Et bien la localisation
+
+118
+00:07:46,000 --> 00:07:51,000
+peut être biaisée parce que vous allez tomber sur un point d'accès à Paris ou en tout cas dans d'autres
+
+119
+00:07:51,000 --> 00:07:52,000
+grandes villes.
+
+120
+00:07:52,000 --> 00:07:53,000
+Je reviens de la parenthèse.
+
+121
+00:07:53,000 --> 00:08:00,000
+Que faire si l'on est victime et bien récupérer, comme on l'a vu, un maximum d'informations sur l'escroc,
+
+122
+00:08:00,000 --> 00:08:02,000
+sur la conversation, sur son adresse IP.
+
+123
+00:08:03,000 --> 00:08:04,000
+Déposer plainte.
+
+124
+00:08:04,000 --> 00:08:09,000
+Parfois, vous n'êtes pas seul à être victime et l'escroc peut avoir des peines alourdies justement
+
+125
+00:08:09,000 --> 00:08:09,000
+pour cela.
+
+126
+00:08:09,000 --> 00:08:13,000
+L'enquête peut bien démarrer avec plusieurs preuves différentes.
+
+127
+00:08:13,000 --> 00:08:18,000
+Par exemple, vous pouvez utiliser des services de suppression de données si jamais l'escroc publie
+
+128
+00:08:18,000 --> 00:08:23,000
+ensuite vos données, ce qui sera assez souvent son but pour encore plus faire chanter sa victime ou
+
+129
+00:08:23,000 --> 00:08:25,000
+faire se faire de l'argent grâce à ça.
+
+130
+00:08:25,000 --> 00:08:29,000
+Le formulaire de suppression des données de Google peut servir pour cela.
+
+131
+00:08:29,000 --> 00:08:34,000
+Vous pouvez aussi contacter la CNIL si vous habitez en France ou l'agence concernée dans votre pays.
+
+132
+00:08:35,000 --> 00:08:37,000
+Mes remarques importantes tout de même.
+
+133
+00:08:37,000 --> 00:08:42,000
+Déjà la police ne fera pas toujours suite à votre plainte pour des raisons peu importe de budget et
+
+134
+00:08:42,000 --> 00:08:46,000
+de raison technique, ils n'ont pas les informations, et cetera Mais surtout les données publiées sur
+
+135
+00:08:46,000 --> 00:08:50,000
+internet ne sont que très difficilement supprimer pour de bon par la suite.
+
+136
+00:08:51,000 --> 00:08:54,000
+On dit souvent que ce qui est sur Internet appartient à Internet.
+
+137
+00:08:55,000 --> 00:09:00,000
+Et puis justement, pour terminer notre ligne de conduite habituelle, rester vigilant, savoir que
+
+138
+00:09:00,000 --> 00:09:03,000
+tout ceci est possible, se méfier tout simplement.
+
+139
+00:09:03,000 --> 00:09:07,000
+Je disais avant que les personnes plus fragiles émotionnellement sont des cibles de choix.
+
+140
+00:09:08,000 --> 00:09:11,000
+Donc, si vous connaissez des personnes qui pourraient l'être, accompagnez les.
+
+141
+00:09:11,000 --> 00:09:11,000
+Informel.
+
+142
+00:09:11,000 --> 00:09:16,000
+Car souvent les victimes en fin de compte de toutes ces attaques, ne sont pas celles qui les connaissent
+
+143
+00:09:16,000 --> 00:09:18,000
+et ne sont pas celles qui cherchent à les connaître.
+
+144
+00:09:18,000 --> 00:09:20,000
+Donc, il faut leur enseigner cela en amont.
+
+145
+00:09:20,000 --> 00:09:23,000
+C'est ce que j'essaye de faire tant bien que mal de mon côté.
+
+146
+00:09:23,000 --> 00:09:27,000
+Mais si jamais vous avez bien sûr des membres de votre famille qui pourraient être concernés et bien
+
+147
+00:09:27,000 --> 00:09:29,000
+formés, les informer, les.
+

@@ -1,0 +1,130 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 010 Premiers pas avec Kali Linux.mp4
+# Généré le : 2026-10-26 16:37:48 via Faster-Whisper (base)
+# Durée audio : 08:40 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:07] Dans la partie qui suit, je vous propose de prendre en main Calilinux et notamment avec la toute dernière version XFCE pour appel
+[00:07 -> 00:16] Calil utilisée l'environnement de bureau gnom dans les versions 2019 et inférieures et depuis il est basé sur XFCE,
+[00:16 -> 00:22] comme vous voyez en ce moment même sur votre écran. Il y a donc eu quelque changement, même si de façon générale,
+[00:22 -> 00:28] cela ne change pas au niveau des commandes, au niveau des outils utilisés ou quoi que ce soit d'autre que nous voyons dans le cours.
+[00:28 -> 00:34] Et à ce sujet-là, si jamais mon écran Calil n'est pas le même durant tout le long du cours,
+[00:34 -> 00:39] c'est normal j'utilise plusieurs versions, j'ai fait le cours sur plusieurs mois et même plusieurs heures années,
+[00:39 -> 00:44] mais rassurez-vous les outils et commandes que nous utilisons fonctionneront peu importe le système.
+[00:44 -> 00:51] Je vous fais quand même cette vidéo et ces vidéos pour prendre en main Calilinux pour apprendre un petit peu mieux comment utiliser les systèmes
+[00:51 -> 00:57] Linux si vous avez déjà l'habitude avec Ubuntu des biens ou autres, et bien cela ne sera peut-être qu'un rappel pour vous,
+[00:57 -> 01:03] mais si vous débutez complètement, je vous propose de les suivre attentivement et de pratiquer en même temps de votre côté,
+[01:03 -> 01:06] vous verrez vous se réunit peu plus à l'aise avec les systèmes Linux.
+[01:06 -> 01:14] Bien assez parlé, vous voyez donc l'interface qui a en haut une barre noir ici, qui est une barre de menu, une barre d'outils
+[01:14 -> 01:17] et qui vous permet d'accéder à plusieurs icons de façon rapide.
+[01:17 -> 01:25] Vous avez bien entendu l'heure ici, vous avez les connexions réseaux, les options pour le son, les notifications avec le mode de ne pas déranger
+[01:25 -> 01:30] pour ne pas avoir des notifications d'application, vous avez ici le mode présentation, cela aillez pratique,
+[01:30 -> 01:36] si jamais vous ne voulez pas que votre écran se met en veille, par exemple, il sera toujours allumé, c'est pratique pour ne pas avoir
+[01:36 -> 01:44] à donner son mode passe toutes les 5 ou 10 minutes, vous allez bien sûr l'option pour verrouiller la session et ici la possibilité de redémarrer la machine
+[01:44 -> 01:48] de l'étalinure ou encore de changer d'utilisateurs.
+[01:48 -> 01:57] Du côté gauche de cette barre, vous avez le menu calique, la sique, avec toutes les applications dont on parlera pour la plupart d'entre elles à travers ce cours.
+[01:57 -> 02:01] On a également la possibilité de rechercher quelque chose ici.
+[02:01 -> 02:06] On a ici la possibilité de réduire toutes les fenêtres, d'arrivés sur le bureau en quelque sorte.
+[02:06 -> 02:12] On a le dossier personnel, faut ouvrir en cliquant sur ouvrir le dossier.
+[02:12 -> 02:18] On est ici dans le chemin slâche route avec les divers dossiers qui sont présents dans ce chemin.
+[02:18 -> 02:22] On parleur un peu plus tard de cette architecture de fichier Linux.
+[02:22 -> 02:24] Je vais refermer ceci.
+[02:24 -> 02:28] Vous avez également le terminal, c'est ce qu'on avait déjà vu dans la vidéo précédente.
+[02:28 -> 02:33] Vous pouvez également l'ouvrir avec le raccourcique la vie et contrôle alteté.
+[02:33 -> 02:36] Je vais le laisser ouvert pour l'instant parce qu'en tout-ci on reparlait.
+[02:36 -> 02:39] Vous avez ici les espaces de travail, vous avez deux par défaut,
+[02:39 -> 02:42] et vous voyez ici en petits les fenêtres qu'ils contient.
+[02:42 -> 02:45] On a au coeur de se carré gris, c'est mon terminal.
+[02:45 -> 02:47] Alors regardez si je le bouge.
+[02:47 -> 02:49] Vous voyez qu'il bouge un temps de la petite fenêtre,
+[02:49 -> 02:52] c'est pour y voir plus clair où est-ce qu'on nous somme,
+[02:52 -> 02:55] qu'est-ce qu'il y a comme fenêtre dans l'espace de travail courant.
+[02:55 -> 02:58] Et ici la casse vite c'est le deuxième espace de travail.
+[02:58 -> 03:00] On a au coeur en ceci, je peux ouvrir un répertoire,
+[03:00 -> 03:02] les mettre par exemple là,
+[03:02 -> 03:04] et vous voyez que je peux basculer d'un espace à l'autre.
+[03:04 -> 03:08] C'est pratique pour si jamais vous avez beaucoup de fenêtres ouvertes, etc.
+[03:08 -> 03:10] C'est vraiment quelque chose utile du point de vue,
+[03:10 -> 03:14] accessibilité mais qui ne changeera rien concernant ce cours.
+[03:14 -> 03:18] Je referme ceci, je retourne dans mon espace de travail numéro 1,
+[03:18 -> 03:21] et ici au milieu de l'écran, vous aurez les fenêtres actives,
+[03:21 -> 03:25] en l'occurrence, j'ai mon terminal qui est ouvert ici.
+[03:25 -> 03:26] C'est le bar de l'outil et dynamique.
+[03:26 -> 03:30] Par exemple, si je clique sur l'heure, je fais un clique droit plus particulièrement,
+[03:30 -> 03:31] et je me rends dans le propriété,
+[03:31 -> 03:37] je peux changer les propriétés de ce petit widget horloges.
+[03:37 -> 03:42] Et notamment, je peux changer le format pour le mettre en l'air française,
+[03:42 -> 03:43] ou en format français peu importe.
+[03:43 -> 03:48] Je peux me par exemple mettre ici l'air comme ceci.
+[03:48 -> 03:50] Le fiseur air, vous pouvez l'ajouter ici,
+[03:50 -> 03:54] vous pouvez changer également le type d'affichage numérique, etc.
+[03:54 -> 03:57] On va laisser ça comme c'était de façon standard.
+[03:57 -> 04:01] Vous avez également la possibilité de retirer ou d'ajouter des éléments à cette barre de t.
+[04:01 -> 04:04] Si vous faites un clique droit de support,
+[04:04 -> 04:07] vous pouvez vous rendre dans tableau de bord, ajouter de nouveaux éléments.
+[04:07 -> 04:11] Et ici, vous voyez les éléments que vous pouvez ajouter à votre barre de t.
+[04:11 -> 04:16] Par exemple, si je descend, vous voyez qu'on peut mettre une horloge.
+[04:16 -> 04:20] On peut mettre la météo, je vais l'expliquer sur ajouter.
+[04:20 -> 04:23] On a également le monitor de la charge système, par exemple.
+[04:23 -> 04:27] Monitre réseau également des notes pour vos petites notes, comme on vous dit.
+[04:27 -> 04:30] Et vous voyez que tout ceci s'affiche par défaut à droite.
+[04:30 -> 04:32] À la fin, en fait, de cette barre de t.
+[04:32 -> 04:35] Mais on peut les déplacer en faisant un clique droit déplacé.
+[04:35 -> 04:38] Et vous voyez que dans ce cas-là, on l'aura attaché un truc curseur.
+[04:38 -> 04:41] Et on peut, par exemple, le mettre ici.
+[04:41 -> 04:44] Alors, vous voyez, j'ai mis ceci à cet endroit.
+[04:44 -> 04:47] Ici, on a la charge CPU, la charge mémoire RAM, la charge swap.
+[04:47 -> 04:48] On ne va pas grand-chose.
+[04:48 -> 04:54] C'est les petits graphiques ici qui vont plus ou moins changer en fonction de la charge système.
+[04:54 -> 05:01] Pour le supprimer, on peut faire un clique droit et supprimer, puis accepter, vous voyez que ça disparit.
+[05:01 -> 05:04] Alors, est-ce que ma météo est arrivée ou pas ?
+[05:04 -> 05:08] Je dois définir un emplacement, donc je vais faire un clique droit propre qui était.
+[05:08 -> 05:12] Et ici, vous voyez qu'on peut définir un emplacement de votre choix.
+[05:12 -> 05:16] Alors, par défaut ici, ma mi-france, on va laisser comme ça.
+[05:16 -> 05:18] On peut changer les unités, etc.
+[05:18 -> 05:20] Mais tout à l'a été fait correctement en priori.
+[05:20 -> 05:27] Et vous voyez, la température actuelle avec même des informations sur le vent, la pression, le brouillard, etc.
+[05:27 -> 05:31] Bien sûr, comme je disais auparavant, c'est pas spécialement utile du point de vue à king,
+[05:31 -> 05:37] mais vous voyez que la barre est très dynamique et très pratique si jamais vous voulez utiliser Kalilinux,
+[05:37 -> 05:42] des façons un peu plus avancées que juste dans le cadre des tests de pénitration que nous verrons dans ce cours.
+[05:42 -> 05:46] Toujours concernant notre interface, vous allez désicône par défaut sur le bureau,
+[05:46 -> 05:51] à la classe système de fichée qui vous permet d'arriver directement à la racine qui est slâche
+[05:51 -> 05:58] et qui contient tous les dossiers et rééreux sous dossiers, et fichés, bien sûr, de la machine Kalilinux.
+[05:58 -> 06:03] Vous y retrouvez les fameux dossiers routes à la petite maison, car c'est notre dossier personnel
+[06:03 -> 06:10] qui contient comme dans Windows, d'ailleurs, les documents classiques avec musique, etc., le bureau également,
+[06:10 -> 06:17] et vous avez un recoursi vers ce même dossier personnel en cliquant directement sur répertoir personnel.
+[06:17 -> 06:23] Pour finir avec tout ça, je vais vous montrer les différents paramètres que vous pouvez changer dans Kalil,
+[06:23 -> 06:28] pour cela vous pouvez vous rendre le menu à la clé petit carré de l'icône Kalilinux ici,
+[06:28 -> 06:33] et puis dans l'icône de réglage, et donc la fenêtre des paramètres,
+[06:33 -> 06:37] ou là encore vous pouvez changer ce que vous voulez, notamment du point de vue apparence,
+[06:37 -> 06:42] si vous voulez Kalil au format clair, plutôt, au format Windows 10, etc.,
+[06:42 -> 06:48] alors moi je préfère le mode dark, vous avez également la possibilité de changer la police,
+[06:48 -> 06:54] vous préférez une police comme celle-ci, libre à vous de la changer, ça c'est vraiment des paramètres à pofiner,
+[06:54 -> 07:00] c'est ce que vous préférez, vous avez tous les paramètres en dessous pour retourner sur le menu principal,
+[07:00 -> 07:03] vous avez ici la possibilité d'ajouter ou de supprimer des espaces de travail,
+[07:03 -> 07:06] après vous c'était une petite espace qu'on avait ici,
+[07:06 -> 07:14] vous avez de l'agestion de la alimentation pour tout ce qui est gestion des paramètres de mise en veille,
+[07:14 -> 07:19] de verrouillage de l'assession, vous avez les paramètres clavier qu'on avait déjà vu,
+[07:19 -> 07:25] vous avez les paramètres d'affichage, etc., libre à vous de regarder un petit peu tout ce qui a là-dessus,
+[07:25 -> 07:31] c'est vraiment du point de vue utilisateur pur et dur à ce niveau-là, on ne touche pas vraiment au système,
+[07:31 -> 07:36] mais dans les vidéos prochaines, on va parler de ce terminal et voir tout ce qu'on peut faire grâce à celui-ci,
+[07:36 -> 07:41] et croyait-moi, ça va beaucoup plus loin que d'utiliser juste diverses outils de l'interface.
+[07:41 -> 07:47] À ce propos, vous avez également une nouveauté de Callie version 2019, je crois,
+[07:47 -> 07:50] le point de vue de la version 2019, qui est le mode Ender Cover,
+[07:50 -> 07:54] vous pouvez taper directement dans la barre ici Ender Cover,
+[07:54 -> 07:59] et cliquez sur ce bouton pour regarder bien modifié directement Callie Linux
+[07:59 -> 08:02] et le faire ressembler un interface Windows classique,
+[08:02 -> 08:05] où le menu est à présent ici comme dans Windows,
+[08:05 -> 08:08] le navigateur web avec l'icône d'ailleurs qui ressemble,
+[08:08 -> 08:12] le gestionnaire de fichiers qui ressemblera là encore avec Windows avec la Corbeille,
+[08:12 -> 08:16] les différents répertoires avec leurs différentes icons Windows.
+[08:17 -> 08:20] Alors franchement, il n'y a pas beaucoup d'utilité à ce mode là,
+[08:20 -> 08:22] à part un petit peu pour en mettre plein les yeux,
+[08:22 -> 08:27] et pour soi-disant se cacher en public, mais dans ce que nous allons faire nous,
+[08:27 -> 08:31] dans nos tests d'intrusions, etc, on n'a pas vraiment vraiment besoin de ce mode,
+[08:31 -> 08:36] vous pouvez donc le changer en tapant un nouveau Callie Ender Cover mode,
+[08:36 -> 08:40] et retourner à Callie qui est quand même plus joli.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans la partie qui suit, je vous propose de prendre en main Calilinux et notamment avec la toute dernière version XFCE pour appel Calil utilisée l'environnement de bureau gnom dans les versions 2019 et inférieures et depuis il est basé sur XFCE, comme vous voyez en ce moment même sur votre écran. Il y a donc eu quelque changement, même si de façon générale, cela ne change pas au niveau des commandes, au niveau des outils utilisés ou quoi que ce soit d'autre que nous voyons dans le cours. Et à ce sujet-là, si jamais mon écran Calil n'est pas le même durant tout le long du cours, c'est normal j'utilise plusieurs versions, j'ai fait le cours sur plusieurs mois et même plusieurs heures années, mais rassurez-vous les outils et commandes que nous utilisons fonctionneront peu importe le système. Je vous fais quand même cette vidéo et ces vidéos pour prendre en main Calilinux pour apprendre un petit peu mieux comment utiliser les systèmes Linux si vous avez déjà l'habitude avec Ubuntu des biens ou autres, et bien cela ne sera peut-être qu'un rappel pour vous, mais si vous débutez complètement, je vous propose de les suivre attentivement et de pratiquer en même temps de votre côté, vous verrez vous se réunit peu plus à l'aise avec les systèmes Linux. Bien assez parlé, vous voyez donc l'interface qui a en haut une barre noir ici, qui est une barre de menu, une barre d'outils et qui vous permet d'accéder à plusieurs icons de façon rapide. Vous avez bien entendu l'heure ici, vous avez les connexions réseaux, les options pour le son, les notifications avec le mode de ne pas déranger pour ne pas avoir des notifications d'application, vous avez ici le mode présentation, cela aillez pratique, si jamais vous ne voulez pas que votre écran se met en veille, par exemple, il sera toujours allumé, c'est pratique pour ne pas avoir à donner son mode passe toutes les 5 ou 10 minutes, vous allez bien sûr l'option pour verrouiller la session et ici la possibilité de redémarrer la machine de l'étalinure ou encore de changer d'utilisateurs. Du côté gauche de cette barre, vous avez le menu calique, la sique, avec toutes les applications dont on parlera pour la plupart d'entre elles à travers ce cours. On a également la possibilité de rechercher quelque chose ici. On a ici la possibilité de réduire toutes les fenêtres, d'arrivés sur le bureau en quelque sorte. On a le dossier personnel, faut ouvrir en cliquant sur ouvrir le dossier. On est ici dans le chemin slâche route avec les divers dossiers qui sont présents dans ce chemin. On parleur un peu plus tard de cette architecture de fichier Linux. Je vais refermer ceci. Vous avez également le terminal, c'est ce qu'on avait déjà vu dans la vidéo précédente. Vous pouvez également l'ouvrir avec le raccourcique la vie et contrôle alteté. Je vais le laisser ouvert pour l'instant parce qu'en tout-ci on reparlait. Vous avez ici les espaces de travail, vous avez deux par défaut, et vous voyez ici en petits les fenêtres qu'ils contient. On a au coeur de se carré gris, c'est mon terminal. Alors regardez si je le bouge. Vous voyez qu'il bouge un temps de la petite fenêtre, c'est pour y voir plus clair où est-ce qu'on nous somme, qu'est-ce qu'il y a comme fenêtre dans l'espace de travail courant. Et ici la casse vite c'est le deuxième espace de travail. On a au coeur en ceci, je peux ouvrir un répertoire, les mettre par exemple là, et vous voyez que je peux basculer d'un espace à l'autre. C'est pratique pour si jamais vous avez beaucoup de fenêtres ouvertes, etc. C'est vraiment quelque chose utile du point de vue, accessibilité mais qui ne changeera rien concernant ce cours. Je referme ceci, je retourne dans mon espace de travail numéro 1, et ici au milieu de l'écran, vous aurez les fenêtres actives, en l'occurrence, j'ai mon terminal qui est ouvert ici. C'est le bar de l'outil et dynamique. Par exemple, si je clique sur l'heure, je fais un clique droit plus particulièrement, et je me rends dans le propriété, je peux changer les propriétés de ce petit widget horloges. Et notamment, je peux changer le format pour le mettre en l'air française, ou en format français peu importe. Je peux me par exemple mettre ici l'air comme ceci. Le fiseur air, vous pouvez l'ajouter ici, vous pouvez changer également le type d'affichage numérique, etc. On va laisser ça comme c'était de façon standard. Vous avez également la possibilité de retirer ou d'ajouter des éléments à cette barre de t. Si vous faites un clique droit de support, vous pouvez vous rendre dans tableau de bord, ajouter de nouveaux éléments. Et ici, vous voyez les éléments que vous pouvez ajouter à votre barre de t. Par exemple, si je descend, vous voyez qu'on peut mettre une horloge. On peut mettre la météo, je vais l'expliquer sur ajouter. On a également le monitor de la charge système, par exemple. Monitre réseau également des notes pour vos petites notes, comme on vous dit. Et vous voyez que tout ceci s'affiche par défaut à droite. À la fin, en fait, de cette barre de t. Mais on peut les déplacer en faisant un clique droit déplacé. Et vous voyez que dans ce cas-là, on l'aura attaché un truc curseur. Et on peut, par exemple, le mettre ici. Alors, vous voyez, j'ai mis ceci à cet endroit. Ici, on a la charge CPU, la charge mémoire RAM, la charge swap. On ne va pas grand-chose. C'est les petits graphiques ici qui vont plus ou moins changer en fonction de la charge système. Pour le supprimer, on peut faire un clique droit et supprimer, puis accepter, vous voyez que ça disparit. Alors, est-ce que ma météo est arrivée ou pas ? Je dois définir un emplacement, donc je vais faire un clique droit propre qui était. Et ici, vous voyez qu'on peut définir un emplacement de votre choix. Alors, par défaut ici, ma mi-france, on va laisser comme ça. On peut changer les unités, etc. Mais tout à l'a été fait correctement en priori. Et vous voyez, la température actuelle avec même des informations sur le vent, la pression, le brouillard, etc. Bien sûr, comme je disais auparavant, c'est pas spécialement utile du point de vue à king, mais vous voyez que la barre est très dynamique et très pratique si jamais vous voulez utiliser Kalilinux, des façons un peu plus avancées que juste dans le cadre des tests de pénitration que nous verrons dans ce cours. Toujours concernant notre interface, vous allez désicône par défaut sur le bureau, à la classe système de fichée qui vous permet d'arriver directement à la racine qui est slâche et qui contient tous les dossiers et rééreux sous dossiers, et fichés, bien sûr, de la machine Kalilinux. Vous y retrouvez les fameux dossiers routes à la petite maison, car c'est notre dossier personnel qui contient comme dans Windows, d'ailleurs, les documents classiques avec musique, etc., le bureau également, et vous avez un recoursi vers ce même dossier personnel en cliquant directement sur répertoir personnel. Pour finir avec tout ça, je vais vous montrer les différents paramètres que vous pouvez changer dans Kalil, pour cela vous pouvez vous rendre le menu à la clé petit carré de l'icône Kalilinux ici, et puis dans l'icône de réglage, et donc la fenêtre des paramètres, ou là encore vous pouvez changer ce que vous voulez, notamment du point de vue apparence, si vous voulez Kalil au format clair, plutôt, au format Windows 10, etc., alors moi je préfère le mode dark, vous avez également la possibilité de changer la police, vous préférez une police comme celle-ci, libre à vous de la changer, ça c'est vraiment des paramètres à pofiner, c'est ce que vous préférez, vous avez tous les paramètres en dessous pour retourner sur le menu principal, vous avez ici la possibilité d'ajouter ou de supprimer des espaces de travail, après vous c'était une petite espace qu'on avait ici, vous avez de l'agestion de la alimentation pour tout ce qui est gestion des paramètres de mise en veille, de verrouillage de l'assession, vous avez les paramètres clavier qu'on avait déjà vu, vous avez les paramètres d'affichage, etc., libre à vous de regarder un petit peu tout ce qui a là-dessus, c'est vraiment du point de vue utilisateur pur et dur à ce niveau-là, on ne touche pas vraiment au système, mais dans les vidéos prochaines, on va parler de ce terminal et voir tout ce qu'on peut faire grâce à celui-ci, et croyait-moi, ça va beaucoup plus loin que d'utiliser juste diverses outils de l'interface. À ce propos, vous avez également une nouveauté de Callie version 2019, je crois, le point de vue de la version 2019, qui est le mode Ender Cover, vous pouvez taper directement dans la barre ici Ender Cover, et cliquez sur ce bouton pour regarder bien modifié directement Callie Linux et le faire ressembler un interface Windows classique, où le menu est à présent ici comme dans Windows, le navigateur web avec l'icône d'ailleurs qui ressemble, le gestionnaire de fichiers qui ressemblera là encore avec Windows avec la Corbeille, les différents répertoires avec leurs différentes icons Windows. Alors franchement, il n'y a pas beaucoup d'utilité à ce mode là, à part un petit peu pour en mettre plein les yeux, et pour soi-disant se cacher en public, mais dans ce que nous allons faire nous, dans nos tests d'intrusions, etc, on n'a pas vraiment vraiment besoin de ce mode, vous pouvez donc le changer en tapant un nouveau Callie Ender Cover mode, et retourner à Callie qui est quand même plus joli.

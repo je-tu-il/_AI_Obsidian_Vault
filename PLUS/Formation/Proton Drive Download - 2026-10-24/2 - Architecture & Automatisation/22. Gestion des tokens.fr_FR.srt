@@ -1,0 +1,322 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.880
+Alors, dans cette vidéo, on va voir ensemble comment paramétrer votre cloud pour avoir
+
+2
+00:00:05.880 --> 00:00:10.880
+des réponses les plus fiables et les plus personnalisées selon votre profil.
+
+3
+00:00:10.880 --> 00:00:17.879
+Donc, je vais vous montrer la petite astuce dans les paramètres de cloud.
+
+4
+00:00:17.879 --> 00:00:22.920
+Donc, on va cliquer ici sur votre profil, on va cliquer ici sur paramètres.
+
+5
+00:00:22.920 --> 00:00:30.479
+Et là, vous allez avoir des petits paramètres que la plupart des personnes ne remplissent
+
+6
+00:00:30.479 --> 00:00:35.279
+pas alors qu'ils pourraient totalement optimiser justement les réponses données par cloud.
+
+7
+00:00:35.279 --> 00:00:38.319
+Ici, c'est quelle est la meilleure description de votre travail.
+
+8
+00:00:38.319 --> 00:00:42.400
+Donc, vous allez pouvoir sélectionner ici une description et ici quelle préférence
+
+9
+00:00:42.400 --> 00:00:44.840
+personnelle cloud doit-il prendre en compte dans ses réponses.
+
+10
+00:00:44.840 --> 00:00:50.200
+Donc, par exemple, vous pouvez lui stipuler que vous êtes tel ou tel profil, que vous
+
+11
+00:00:50.200 --> 00:00:55.439
+travaillez sur tel sujet et que vous voulez une manière de répondre propre à ces sujets.
+
+12
+00:00:55.439 --> 00:01:00.040
+Donc ça, ce sont vraiment deux cases ici qui sont importantes à remplir pour avoir
+
+13
+00:01:00.040 --> 00:01:03.400
+justement un profil personnalisé.
+
+14
+00:01:03.400 --> 00:01:12.760
+Je vais vous présenter aussi quelques paramètres liés aux capacités, liés ici à la capacité
+
+15
+00:01:12.760 --> 00:01:14.959
+à générer des réponses.
+
+16
+00:01:14.959 --> 00:01:16.919
+Donc, vous allez vous rendre ici dans capacité.
+
+17
+00:01:16.919 --> 00:01:23.440
+Et le problème, c'est que récemment, en fait, cloud nous a proposé des options qui
+
+18
+00:01:23.440 --> 00:01:28.879
+sur le papier ont l'air génial, comme par exemple, rechercher dans les anciens chats
+
+19
+00:01:28.879 --> 00:01:31.319
+ou générer de la mémoire depuis l'historique.
+
+20
+00:01:31.319 --> 00:01:40.160
+Sauf que, attention, ces options sont très consommatrices de tokens et pour ceux qui
+
+21
+00:01:40.160 --> 00:01:45.839
+sont sur un plan pro, vous allez avoir vos tokens qui vont être consommés très rapidement.
+
+22
+00:01:46.239 --> 00:01:48.680
+L'astuce ici est de désactiver certaines options.
+
+23
+00:01:48.680 --> 00:01:54.000
+Donc, vous allez vous rendre ici dans mémoire et on va voir, on a différentes options ici
+
+24
+00:01:54.000 --> 00:01:55.959
+que l'on va pouvoir désactiver.
+
+25
+00:01:55.959 --> 00:02:01.959
+La première ici, c'est celle-ci, rechercher et référencer les conversations autorisées
+
+26
+00:02:01.959 --> 00:02:04.839
+cloud à rechercher des détails pertinents dans la conversation passée.
+
+27
+00:02:04.839 --> 00:02:08.559
+Alors là, bien entendu, c'est à vous de voir si vous souhaitez qu'il aille chercher
+
+28
+00:02:08.559 --> 00:02:13.000
+dans d'autres conversations ou si vous avez vraiment vos conversations, vos sujets qui
+
+29
+00:02:13.039 --> 00:02:15.759
+sont bien définis dans chaque une des conversations.
+
+30
+00:02:15.759 --> 00:02:19.559
+Moi, je vous conseille ici de désactiver parce que sinon, il va vraiment consommer
+
+31
+00:02:19.559 --> 00:02:20.600
+énormément de tokens.
+
+32
+00:02:20.600 --> 00:02:24.320
+Idem ici, générer la mémoire à partir de l'historique des conversations.
+
+33
+00:02:24.320 --> 00:02:29.399
+Donc là, pareil, je vous conseille de désactiver, sauf si vraiment, voilà, vous n'avez pas
+
+34
+00:02:29.399 --> 00:02:34.759
+forcément de limites sur la consommation de tokens de votre plan pro.
+
+35
+00:02:34.759 --> 00:02:37.960
+Là, vous pouvez y aller, mais moi, en tout cas, je vous conseille, vous allez voir, vous
+
+36
+00:02:37.960 --> 00:02:41.600
+allez gagner énormément ici de consommation de tokens.
+
+37
+00:02:41.639 --> 00:02:49.119
+Et justement, en parlant de consommation de tokens, il y a quelque chose, donc vous pouvez
+
+38
+00:02:49.119 --> 00:02:53.720
+retrouver ici dans utilisation la consommation actuelle, vous allez retrouver donc votre
+
+39
+00:02:53.720 --> 00:02:57.000
+consommation sur la session, donc sur les cinq dernières heures passées.
+
+40
+00:02:57.000 --> 00:03:01.160
+Ici, la consommation hebdomadaire et ici l'usage supplémentaire.
+
+41
+00:03:01.160 --> 00:03:07.240
+Donc, mon conseil ici, c'est de faire attention au mode utilisé pour générer vos réponses.
+
+42
+00:03:07.240 --> 00:03:11.360
+Donc, par exemple, si je vais dans de nouvelles conversations, vous avez donc Sonnet et Opus.
+
+43
+00:03:12.119 --> 00:03:16.800
+Vous allez vous dire, si vous avez un plan pro, bon, je vais utiliser le modèle le plus puissant,
+
+44
+00:03:16.800 --> 00:03:18.360
+donc le modèle Opus.
+
+45
+00:03:18.360 --> 00:03:23.119
+Donc, on va cliquer ici sur Opus, sauf qu'en fait, Opus, aujourd'hui, consomme une quantité
+
+46
+00:03:23.119 --> 00:03:28.880
+vraiment très, très importante de tokens, bien plus supérieure à Sonnet pour le même prompt.
+
+47
+00:03:28.880 --> 00:03:31.600
+Vous pouvez faire le test si vous voulez.
+
+48
+00:03:31.600 --> 00:03:35.320
+Vous envoyez le même prompt, un à Opus et dans une autre conversation à Sonnet,
+
+49
+00:03:35.320 --> 00:03:37.080
+vous allez vous rendre compte tout de suite de la différence.
+
+50
+00:03:37.199 --> 00:03:42.199
+Et en fait, on est de l'ordre de deux à quatre fois plus de consommation pour Opus.
+
+51
+00:03:42.199 --> 00:03:48.839
+Donc, sur de l'usage intensif, le mode Sonnet est amplement suffisant et vous permet de garder
+
+52
+00:03:48.839 --> 00:03:52.399
+un contrôle un peu plus supérieur pour la gestion de vos tokens.
+
+53
+00:03:52.399 --> 00:03:57.639
+Et justement, ce mode vous permet aussi tout aussi bien de gérer tout ce qui est code,
+
+54
+00:03:57.639 --> 00:04:00.800
+analyse complexe, analyse de données, etc.
+
+55
+00:04:00.800 --> 00:04:07.000
+Et sinon, pour tout ce qui est tâches basiques, le modèle Haiku est largement
+
+56
+00:04:07.000 --> 00:04:11.679
+suffisant pour tout ce qui est tâches très rapides, pas forcément du texte ni de l'analyse
+
+57
+00:04:11.679 --> 00:04:16.440
+de données, mais pour des recherches simples, c'est déjà sympa.
+
+58
+00:04:16.440 --> 00:04:21.440
+Pour des recherches très complexes, si vraiment Sonnet ne fonctionne pas,
+
+59
+00:04:21.440 --> 00:04:26.760
+là vous pouvez mettre Opus, mais sinon je vous conseille de rester sur le plus optimisé
+
+60
+00:04:26.760 --> 00:04:30.320
+actuel pour les versions payantes, à savoir ici Sonnet.
+
+61
+00:04:30.320 --> 00:04:36.399
+Et justement, pour terminer sur la gestion des tokens, il y a peut-être un paramètre.
+
+62
+00:04:36.399 --> 00:04:40.760
+Je vais retourner dans paramètres, ici capacité, ici accès aux outils.
+
+63
+00:04:40.760 --> 00:04:44.320
+Attention, ne cochez pas outils déjà chargés, c'est un piège.
+
+64
+00:04:44.320 --> 00:04:52.440
+En fait, ça va saturer la mémoire, donc cette option va brûler des limites de session.
+
+65
+00:04:52.440 --> 00:04:56.880
+J'ai déjà utilisé, il faut l'utiliser, mais attention à ce mode.
+
+66
+00:04:56.959 --> 00:05:05.359
+Dans les visuels, ici, pareil, les artefacts classiques consomment normalement,
+
+67
+00:05:05.359 --> 00:05:10.480
+mais par contre les artefacts propulsés par IA, ici attention, parce qu'en fait,
+
+68
+00:05:10.480 --> 00:05:14.600
+ça va permettre à Claude de créer des mini applications qui refont appel à l'IA en
+
+69
+00:05:14.600 --> 00:05:15.959
+arrière-plan pendant que tu l'utilises.
+
+70
+00:05:15.959 --> 00:05:20.119
+Donc c'est bien pour développer, mais pareil, c'est un gouffre à consommation de tokens.
+
+71
+00:05:20.119 --> 00:05:25.119
+Donc ça, visualisation intégrée, ça peut être intéressant, donc ça,
+
+72
+00:05:25.119 --> 00:05:26.480
+vous pouvez le garder.
+
+73
+00:05:26.480 --> 00:05:31.839
+Et pour tout ce qui est code, ici, exécution de code et création de fichiers.
+
+74
+00:05:31.839 --> 00:05:35.559
+Donc Claude, ici, peut exécuter du code et créer et modifier des documents,
+
+75
+00:05:35.559 --> 00:05:37.600
+des feuilles de calcul, des présentations, des pdf.
+
+76
+00:05:37.600 --> 00:05:44.920
+Donc ça, pareil, vous pouvez le laisser cocher et autoriser la sortie de réseau aussi.
+
+77
+00:05:44.920 --> 00:05:48.880
+Donc ça, si vous installez des packages, des bibliothèques, voilà, ça c'est,
+
+78
+00:05:48.880 --> 00:05:51.640
+vous pouvez laisser cocher aussi.
+
+79
+00:05:51.640 --> 00:05:55.000
+Globalement, on n'est pas trop mal, c'est surtout les deux options là
+
+80
+00:05:55.000 --> 00:05:58.079
+qui sont, que je vous conseille de désactiver.
+

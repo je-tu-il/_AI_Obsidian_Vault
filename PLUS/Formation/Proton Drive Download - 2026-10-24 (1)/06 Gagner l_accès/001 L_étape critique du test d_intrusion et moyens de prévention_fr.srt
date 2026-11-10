@@ -1,0 +1,300 @@
+1
+00:00:00,000 --> 00:00:05,000
+On arrive à la troisième étape du test d'intrusion, celle où l'on gagne l'accès.
+
+2
+00:00:05,000 --> 00:00:08,000
+Mais alors, qu'est ce que c'est déjà cette étape de gain d'accès?
+
+3
+00:00:08,000 --> 00:00:11,000
+Et bien c'est vraiment l'étape critique du test d'intrusion.
+
+4
+00:00:11,000 --> 00:00:17,000
+C'est celle où le pirate lui, arrive à accéder au système qu'il a essayé de pirater.
+
+5
+00:00:17,000 --> 00:00:24,000
+Et en tant que critique, c'est là aussi où on accède au système après l'exploitation d'une vulnérabilité
+
+6
+00:00:24,000 --> 00:00:27,000
+et on va donc pouvoir corriger ensuite cette même vulnérabilité.
+
+7
+00:00:27,000 --> 00:00:30,000
+Vraiment l'accès concret au système.
+
+8
+00:00:30,000 --> 00:00:35,000
+Note de Mark Cette étape, on fait pour cela l'exploitation.
+
+9
+00:00:35,000 --> 00:00:42,000
+Au delà d'une utilisation, on fait une exploitation d'une vulnérabilité, c'est à dire par exemple,
+
+10
+00:00:42,000 --> 00:00:46,000
+qu'un logiciel, un système, voire même un être humain a été faillible.
+
+11
+00:00:46,000 --> 00:00:51,000
+Grâce à celui ci, on a pu accéder au système.
+
+12
+00:00:51,000 --> 00:00:59,000
+Tout ceci est basé sur les informations que l'on aura récupéré lors de toutes les différentes étapes.
+
+13
+00:00:59,000 --> 00:01:07,000
+Il y a différentes façons de gagner ainsi l'accès à un système, la façon peut être dont on pense le
+
+14
+00:01:07,000 --> 00:01:13,000
+plus facilement, c'est l'exploitation directe d'une vulnérabilité logicielle.
+
+15
+00:01:13,000 --> 00:01:19,000
+Par exemple, on peut utiliser un environnement de test d'intrusion comme Metasploit que l'on va voir
+
+16
+00:01:19,000 --> 00:01:25,000
+et qui littéralement nous propose de cibler une vulnérabilité, de faire toute cette magie qui permet
+
+17
+00:01:25,000 --> 00:01:32,000
+d'accéder ensuite au système sans avoir à chercher à faire de la programmation et tout plein d'autres
+
+18
+00:01:32,000 --> 00:01:33,000
+étapes techniques.
+
+19
+00:01:33,000 --> 00:01:36,000
+C'est aussi l'exploitation d'une faiblesse, peu importe laquelle.
+
+20
+00:01:36,000 --> 00:01:38,000
+Par exemple un cassage de mot de passe.
+
+21
+00:01:38,000 --> 00:01:44,000
+On a trouvé l'identifiant et le mot de passe d'un utilisateur du système, peut être même de l'administrateur
+
+22
+00:01:44,000 --> 00:01:44,000
+du système.
+
+23
+00:01:44,000 --> 00:01:49,000
+Et c'est pareil, on a fait une exploitation de vulnérabilité et on a accès au système.
+
+24
+00:01:49,000 --> 00:01:51,000
+On a aussi l'élévation de privilèges.
+
+25
+00:01:51,000 --> 00:01:57,000
+Là, c'est notamment lorsqu'on a déjà eu accès à un compte utilisateur, disons basique, et qu'en plus
+
+26
+00:01:57,000 --> 00:02:03,000
+on a réussi à augmenter nos privilèges et de venir administrateur l'appareil, on a gagné un accès,
+
+27
+00:02:03,000 --> 00:02:05,000
+disons supplémentaire.
+
+28
+00:02:05,000 --> 00:02:12,000
+On a aussi l'utilisation de logiciels espions techniques, disons relativement populaires par les pirates
+
+29
+00:02:12,000 --> 00:02:18,000
+qui ne ciblent pas forcément une entreprise, quoique ça peut aussi arriver, mais qui ciblent par exemple
+
+30
+00:02:18,000 --> 00:02:23,000
+une victime en tant que particulier et qui va tout simplement installer un logiciel espion d'une manière
+
+31
+00:02:23,000 --> 00:02:29,000
+ou d'une autre sur l'ordinateur de sa victime et ainsi récupérer les touches, taper au clavier dont
+
+32
+00:02:29,000 --> 00:02:31,000
+forcément les identifiants et les mots de passe.
+
+33
+00:02:31,000 --> 00:02:36,000
+Et à ce sujet là, de façon plus générale, on fait souvent une exploitation de cette fameuse faille
+
+34
+00:02:36,000 --> 00:02:43,000
+humaine par le principe appelé l'ingénierie sociale, dont on va là aussi parler à la fin de ce cours.
+
+35
+00:02:44,000 --> 00:02:49,000
+Un pirate ne sera probablement pas juste satisfait d'exploiter une vulnérabilité, car une fois qu'il
+
+36
+00:02:49,000 --> 00:02:56,000
+a accès au système, il peut évidemment réaliser toute une, toute une panoplie d'actions.
+
+37
+00:02:56,000 --> 00:03:02,000
+Par exemple, utiliser des programmes, des outils, des méthodologies sur le système attaquer.
+
+38
+00:03:02,000 --> 00:03:07,000
+On parle notamment de post exploitation pour faire référence à cette étape finalement supplémentaire
+
+39
+00:03:07,000 --> 00:03:12,000
+dans laquelle le pirate atteint ses objectifs et il peut pour cela se faciliter un accès.
+
+40
+00:03:12,000 --> 00:03:18,000
+On avait vu, on avait parlé des backdoor, les portes dérobées qui lui permettront de revenir sans
+
+41
+00:03:18,000 --> 00:03:20,000
+avoir à ré exploiter la vulnérabilité.
+
+42
+00:03:20,000 --> 00:03:27,000
+On a la suppression des traces où le pirate va littéralement supprimer les fichiers qui auraient enregistré
+
+43
+00:03:27,000 --> 00:03:31,000
+son activité puisqu'il a un accès plus complet au système qu'auparavant, naturellement.
+
+44
+00:03:32,000 --> 00:03:34,000
+Et on a également.
+
+45
+00:03:34,000 --> 00:03:38,000
+Je vous propose de voir directement des éléments de prévention pour éviter.
+
+46
+00:03:38,000 --> 00:03:42,000
+Parce que là on est vraiment dans l'évitement de cette étape.
+
+47
+00:03:42,000 --> 00:03:48,000
+Lorsque l'on est en environnement professionnel ou particulier, on ne veut pas atteindre qu'un pirate
+
+48
+00:03:48,000 --> 00:03:49,000
+puisse atteindre cette étape.
+
+49
+00:03:49,000 --> 00:03:55,000
+Pour se faire l'un des meilleurs moyens éviter l'utilisation de mots de passe faibles par une politique
+
+50
+00:03:55,000 --> 00:04:00,000
+de mots de passe stricte ou soi même, en faisant bien attention aux mots de passe qu'on choisit, en
+
+51
+00:04:00,000 --> 00:04:02,000
+les renouvelant éventuellement.
+
+52
+00:04:02,000 --> 00:04:04,000
+Installer également des outils de sécurité.
+
+53
+00:04:04,000 --> 00:04:07,000
+Évidemment, ce n'est pas la seule chose à mettre en place.
+
+54
+00:04:07,000 --> 00:04:13,000
+l'Union fait la force, les connaissances, la méfiance, sensibilisation, tout l'aspect humain va
+
+55
+00:04:13,000 --> 00:04:17,000
+de pair avec les outils de sécurité comme les antivirus, mais aussi les IDS.
+
+56
+00:04:17,000 --> 00:04:20,000
+Là encore, c'est plutôt en environnement professionnel.
+
+57
+00:04:20,000 --> 00:04:26,000
+Ce sont les intrusions Detection System, les systèmes tout simplement de détection d'intrusion et mettre
+
+58
+00:04:26,000 --> 00:04:31,000
+à jour tous ces différents équipements car eux mêmes peuvent présenter des vulnérabilités, ce qui serait
+
+59
+00:04:31,000 --> 00:04:34,000
+évidemment un petit peu le comble, mais ce qui n'est pas impossible du tout.
+
+60
+00:04:34,000 --> 00:04:36,000
+Faire une veille constante.
+
+61
+00:04:36,000 --> 00:04:39,000
+Donc là on est vraiment sur le côté humain qui est l'une des choses les plus importantes, parce que
+
+62
+00:04:39,000 --> 00:04:44,000
+c'est souvent partir de là à partir de la veille, que justement on va pouvoir mettre au point tous
+
+63
+00:04:44,000 --> 00:04:46,000
+les différents autres éléments de protection.
+
+64
+00:04:46,000 --> 00:04:52,000
+Faire des sauvegardes régulières, ça c'est d'autant plus d'actualité que on a subi une vague de rançongiciel
+
+65
+00:04:52,000 --> 00:04:53,000
+qui est toujours d'actualité.
+
+66
+00:04:53,000 --> 00:04:58,000
+Et évidemment, lorsque toutes les données d'une entreprise ou d'un particulier sont chiffrées, on
+
+67
+00:04:58,000 --> 00:05:03,000
+n'a plus beaucoup d'autres moyens que de payer ou alors de retrouver des sauvegardes.
+
+68
+00:05:03,000 --> 00:05:08,000
+Tout simplement parce qu'on aura pris le temps de faire ces fameuses sauvegardes régulièrement.
+
+69
+00:05:08,000 --> 00:05:13,000
+Et beaucoup, beaucoup de problèmes seront évités grâce à des sauvegardes, tout simplement.
+
+70
+00:05:14,000 --> 00:05:20,000
+Enfin, rester vigilant, là encore, c'est le point sur lequel on n'insistera jamais assez en cyber
+
+71
+00:05:20,000 --> 00:05:24,000
+sécurité Faire attention, se former, rester, sensibiliser.
+
+72
+00:05:24,000 --> 00:05:29,000
+Et c'est pour ça finalement que je vous félicite d'avoir rejoint ce cours, parce que vous êtes en plein
+
+73
+00:05:29,000 --> 00:05:34,000
+dans cet acte qui, je l'espère, vous servira beaucoup à l'avenir.
+
+74
+00:05:34,000 --> 00:05:39,000
+Mais pour l'instant, on va entrer dans le vif du sujet et on va voir en pratique comment réussir à
+
+75
+00:05:39,000 --> 00:05:41,000
+gagner l'accès à un système.
+

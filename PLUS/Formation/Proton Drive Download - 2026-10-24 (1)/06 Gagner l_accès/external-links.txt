@@ -1,0 +1,24 @@
+
+002 https-www.metasploit.com-
+https://www.metasploit.com/
+
+003 Si-msfudpate-ne-fonctionne-pas-apt-update-apt-install-metasploit-framework
+https://www.udemy.com/hacking-ethique-le-cours-complet/learn/v4/questions/2493908
+
+006 http-www.openwall.com-john-
+http://www.openwall.com/john/
+
+007 http-www.oldversion.fr-windows-acrobat-reader-9-0
+http://www.oldversion.fr/windows/acrobat-reader-9-0
+
+008 https-github.com-Screetsec-TheFatRat.git
+https://github.com/Screetsec/TheFatRat.git
+
+008 https-www.udemy.com-hacking-ethique-etude-des-logiciels-malveillants-
+https://www.udemy.com/hacking-ethique-etude-des-logiciels-malveillants/
+
+009 https-ftp.mozilla.org-pub-firefox-releases-44.0.2-win32-en-US-Firefox-20Setup-2044.0.2.exe
+https://ftp.mozilla.org/pub/firefox/releases/44.0.2/win32/en-US/Firefox%20Setup%2044.0.2.exe
+
+009 https-www.exploit-db.com-exploits-44294
+https://www.exploit-db.com/exploits/44294

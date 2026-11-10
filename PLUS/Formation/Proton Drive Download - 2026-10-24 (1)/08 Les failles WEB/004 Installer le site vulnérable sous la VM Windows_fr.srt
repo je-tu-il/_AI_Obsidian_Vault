@@ -1,0 +1,524 @@
+1
+00:00:00,000 --> 00:00:06,000
+Je vais vous montrer dans cette vidéo comment installer notre fameux site vulnérable, vulnérable dans
+
+2
+00:00:06,000 --> 00:00:12,000
+une machine Windows et en l'occurrence dans une machine virtuelle Windows dans le cadre de secours.
+
+3
+00:00:12,000 --> 00:00:18,000
+Mais importante, vous n'êtes pas obligé, comme d'ailleurs pour le reste de le faire, de l'installer.
+
+4
+00:00:18,000 --> 00:00:22,000
+Mais c'est juste pour être un peu plus souple si jamais vous voulez vraiment avoir la machine Kali attaquante
+
+5
+00:00:22,000 --> 00:00:26,000
+d'un côté, la machine Windows victime dans l'autre côté.
+
+6
+00:00:26,000 --> 00:00:29,000
+Et surtout pour la vidéo suivante ou on va parler de Biff.
+
+7
+00:00:29,000 --> 00:00:34,000
+Et justement, on préfère utiliser ce type de machine virtuelle, une d'un côté et l'autre de l'autre
+
+8
+00:00:34,000 --> 00:00:36,000
+côté pour qu'on puisse bien comprendre.
+
+9
+00:00:36,000 --> 00:00:41,000
+En fin de compte, c'est juste pour être plus souple par rapport à ça qu'on puisse bien comprendre qu'il
+
+10
+00:00:41,000 --> 00:00:43,000
+y a un côté attaquant, un côté victime.
+
+11
+00:00:44,000 --> 00:00:49,000
+Pour ce faire, je vous recommande donc d'abord de bien installer la machine virtuelle que je vous donne.
+
+12
+00:00:49,000 --> 00:00:53,000
+Windows dix en l'occurrence, ça peut fonctionner sous Windows onze ou peu importe.
+
+13
+00:00:53,000 --> 00:00:57,000
+Mais par défaut, je préfère vous que vous suivez les mes explications parce qu'il peut y avoir beaucoup
+
+14
+00:00:57,000 --> 00:01:01,000
+d'erreurs, de changements, et cetera et pareil.
+
+15
+00:01:01,000 --> 00:01:05,000
+Je vous donne également le lien pour MPE qui est Win 32 un point 8.0.
+
+16
+00:01:05,000 --> 00:01:09,000
+Il y a là aussi une version plus récente, voire même beaucoup plus récente.
+
+17
+00:01:09,000 --> 00:01:11,000
+Mais encore une fois, c'est pour qu'on ait vraiment tout pareil sous la main.
+
+18
+00:01:12,000 --> 00:01:14,000
+Et que ce soit le plus stable possible dans le temps.
+
+19
+00:01:14,000 --> 00:01:19,000
+Je vous donne donc le lien pour prenez le le lien également pour le site vulnérable que je vous rappelle.
+
+20
+00:01:19,000 --> 00:01:23,000
+Et on va commencer donc par lancer forcément cette machine.
+
+21
+00:01:23,000 --> 00:01:24,000
+Virtuelle ou Windows dix.
+
+22
+00:01:24,000 --> 00:01:28,000
+Et donc je vais installer un exemple avec le lien donné.
+
+23
+00:01:30,000 --> 00:01:31,000
+Donc là c'est facile.
+
+24
+00:01:31,000 --> 00:01:35,000
+Next next installer et on laisse le programme d'installation finir.
+
+25
+00:01:37,000 --> 00:01:38,000
+OK, parfait, il dit que c'est terminé.
+
+26
+00:01:38,000 --> 00:01:39,000
+On appuie sur finish.
+
+27
+00:01:40,000 --> 00:01:44,000
+Il me demande si on va installer si on veut lancer le panneau de configuration.
+
+28
+00:01:44,000 --> 00:01:47,000
+On peut donc dire oui et le voici ici.
+
+29
+00:01:47,000 --> 00:01:49,000
+Vous devriez avoir au moins Apache et MySQL.
+
+30
+00:01:49,000 --> 00:01:51,000
+De lancer avec la petite flèche verte.
+
+31
+00:01:51,000 --> 00:01:56,000
+Si ce n'est pas le cas, et bien appuyez sur les bouton Start en question ou sur Stop Start.
+
+32
+00:01:56,000 --> 00:02:02,000
+Vous avez également dans log Access ou plutôt Error log que vous pouvez utiliser si jamais il y a eu
+
+33
+00:02:02,000 --> 00:02:04,000
+un souci pour voir, notamment à la fin.
+
+34
+00:02:04,000 --> 00:02:05,000
+Qu'est ce qui s'est passé?
+
+35
+00:02:05,000 --> 00:02:06,000
+Pourquoi ça ne s'est pas lancé?
+
+36
+00:02:06,000 --> 00:02:10,000
+Et éventuellement rechercher sur internet d'ou vient l'erreur et essayer de la résoudre.
+
+37
+00:02:10,000 --> 00:02:14,000
+Jusqu'à ce que vous ayez bien ici les deux services qui sont actifs.
+
+38
+00:02:14,000 --> 00:02:16,000
+Donc pareil avec MySQL.
+
+39
+00:02:16,000 --> 00:02:18,000
+Vous avez aussi ici le error log si besoin.
+
+40
+00:02:18,000 --> 00:02:19,000
+Bien.
+
+41
+00:02:19,000 --> 00:02:19,000
+Donc j'y vais.
+
+42
+00:02:19,000 --> 00:02:22,000
+Imaginez à présent que vous avez ici les deux services lancés.
+
+43
+00:02:22,000 --> 00:02:24,000
+Ça c'est donc bon.
+
+44
+00:02:24,000 --> 00:02:29,000
+On va pouvoir fermer ce panneau de contrôle et on va se rendre dans le dossier.
+
+45
+00:02:29,000 --> 00:02:34,000
+Ces deux points, c'est deux points XAM qui devraient avoir qui devrait être apparu ici.
+
+46
+00:02:34,000 --> 00:02:38,000
+On entre dedans et on a acheté d'OS X ou l'on va encore dedans.
+
+47
+00:02:39,000 --> 00:02:42,000
+Ici, c'est la racine de notre site, un peu comme dans Kali ou on avait.
+
+48
+00:02:42,000 --> 00:02:45,000
+Rappelez vous Slash voir Slash www.
+
+49
+00:02:45,000 --> 00:02:46,000
+Quelque chose comme ceci.
+
+50
+00:02:46,000 --> 00:02:49,000
+Et bien ici c'est pareil, mais tout simplement sous Windows.
+
+51
+00:02:49,000 --> 00:02:52,000
+À la place de Linux, on va donc créer.
+
+52
+00:02:52,000 --> 00:02:57,000
+Vous voyez ici que j'ai déjà quelques sites, ça c'est si chez vous c'est vide ou s'il y a juste le
+
+53
+00:02:57,000 --> 00:02:58,000
+indexes, et cetera.
+
+54
+00:02:58,000 --> 00:03:00,000
+C'est très bien, c'est que ça a fonctionné, il n'y a aucun problème.
+
+55
+00:03:01,000 --> 00:03:07,000
+On fait donc un clic droit nouveau dossier et on va garder le même façon de faire qu'on avait avec Kali.
+
+56
+00:03:07,000 --> 00:03:09,000
+Donc je fais un dossier démo.
+
+57
+00:03:09,000 --> 00:03:11,000
+Encore une fois c'est purement pour l'exemple.
+
+58
+00:03:11,000 --> 00:03:16,000
+Prenez le aussi comme ça, on sera sur la même longueur d'onde, mais si besoin, si vous savez ce que
+
+59
+00:03:16,000 --> 00:03:18,000
+vous faites, vous pouvez bien sûr le modifier.
+
+60
+00:03:18,000 --> 00:03:23,000
+J'entre dans ce dossier des mots et je vais simplement copier coller le contenu de notre fameux site
+
+61
+00:03:23,000 --> 00:03:24,000
+vulnérable.
+
+62
+00:03:24,000 --> 00:03:30,000
+Là encore une fois, comme on avait fait avec Kali, on le met dans le site, dans le dossier des mots
+
+63
+00:03:30,000 --> 00:03:30,000
+tout simplement.
+
+64
+00:03:31,000 --> 00:03:32,000
+OK, donc ça c'est fait.
+
+65
+00:03:32,000 --> 00:03:36,000
+Maintenant, on va un nouveau devoir importer la base de données.
+
+66
+00:03:36,000 --> 00:03:38,000
+Rappelez vous qu'on avait aussi dû le faire avec Kali.
+
+67
+00:03:38,000 --> 00:03:39,000
+C'est vraiment les mêmes explications.
+
+68
+00:03:39,000 --> 00:03:40,000
+À peu de choses près.
+
+69
+00:03:40,000 --> 00:03:46,000
+On va un niveau dans le control panel que j'avais fermé la ligne MySQL qui gère donc la base de données.
+
+70
+00:03:46,000 --> 00:03:53,000
+On va aller ici dans Admin pour aller dans le panneau d'administration via phpmyadmin.
+
+71
+00:03:53,000 --> 00:03:55,000
+Pour interagir avec la base de données.
+
+72
+00:03:55,000 --> 00:03:57,000
+Je vais donc refermer ce panneau de contrôle.
+
+73
+00:03:57,000 --> 00:04:03,000
+Et là, on est donc dans la fameuse interface de phpMyAdmin pour gérer nos bases de données sur notre
+
+74
+00:04:03,000 --> 00:04:04,000
+machine Windows.
+
+75
+00:04:04,000 --> 00:04:07,000
+Et l'on va appuyer sur le bouton importe.
+
+76
+00:04:07,000 --> 00:04:10,000
+Mais d'abord on va créer une base de données.
+
+77
+00:04:10,000 --> 00:04:16,000
+Donc je vais aller dans Database et on va appuyer donc dans Create Database pour créer une nouvelle
+
+78
+00:04:16,000 --> 00:04:17,000
+base de données.
+
+79
+00:04:17,000 --> 00:04:20,000
+Rappelez vous, on l'avait appelée démo BDD sous Callie.
+
+80
+00:04:20,000 --> 00:04:24,000
+On va la rappeler des mots BDD ici et on va appuyer sur Create tout simplement.
+
+81
+00:04:24,000 --> 00:04:27,000
+Donc là, vous voyez qu'on a plusieurs bases de données chez vous.
+
+82
+00:04:27,000 --> 00:04:31,000
+Ça peut être totalement différent de ce que j'ai là parce que j'en ai surement d'autre que vous.
+
+83
+00:04:31,000 --> 00:04:34,000
+Mais ce qu'on fait, c'est qu'on crée donc une toute nouvelle base de données, on l'a appelée démo
+
+84
+00:04:34,000 --> 00:04:40,000
+BDD et à présent, eh bien si je clique dessus, vous voyez, il nous dit nos tables found, il n'y
+
+85
+00:04:40,000 --> 00:04:41,000
+a pas de table, elle est vide.
+
+86
+00:04:41,000 --> 00:04:43,000
+Pas de souci, c'est normal.
+
+87
+00:04:43,000 --> 00:04:45,000
+C'est parce qu'on va maintenant importer le contenu.
+
+88
+00:04:45,000 --> 00:04:52,000
+En parlant d'import, on a un onglet ici un port ou l'on peut définir donner un fichier SQL.
+
+89
+00:04:52,000 --> 00:04:53,000
+Alors là je crois qu'il le faut.
+
+90
+00:04:53,000 --> 00:04:54,000
+Compresser.
+
+91
+00:04:54,000 --> 00:04:55,000
+Je suis pas sûr.
+
+92
+00:04:55,000 --> 00:04:59,000
+On va au niveau dans notre doc et dans notre démo là ou on vient.
+
+93
+00:04:59,000 --> 00:05:04,000
+Juste d'extraire les dossiers et les fichiers de notre site.
+
+94
+00:05:04,000 --> 00:05:05,000
+Vulnérable.
+
+95
+00:05:05,000 --> 00:05:09,000
+ZIP et donc on lui donne des mots BDD SQL.
+
+96
+00:05:10,000 --> 00:05:13,000
+On va ensuite en bas sur Go et on appuie dessus.
+
+97
+00:05:15,000 --> 00:05:18,000
+Il nous dit que ça s'est terminé avec succès.
+
+98
+00:05:18,000 --> 00:05:23,000
+23 requêtes ont été ajoutées et vous voyez cette fois ci combien des tables ont à la table une table?
+
+99
+00:05:23,000 --> 00:05:24,000
+Article, tables, commentaires.
+
+100
+00:05:25,000 --> 00:05:28,000
+C'est ce qu'on avait fait avec MySQL ou Maria DB dans Kali.
+
+101
+00:05:28,000 --> 00:05:32,000
+Vous voyez ici qu'on a tout sous forme d'interface graphique, un peu plus facile d'utilisation, mais
+
+102
+00:05:32,000 --> 00:05:34,000
+encore une fois c'est vraiment la même chose.
+
+103
+00:05:35,000 --> 00:05:35,000
+Bien.
+
+104
+00:05:35,000 --> 00:05:38,000
+Donc maintenant que ça c'est fait, on va pouvoir fermer cet onglet.
+
+105
+00:05:38,000 --> 00:05:43,000
+Et on voit donc qu'ici donc pour rappel, 127 zéro zéro un c'est le localhost, c'est à dire ma machine
+
+106
+00:05:43,000 --> 00:05:48,000
+actuelle Windows ici qui agit comme un serveur web et qui héberge donc des sites.
+
+107
+00:05:49,000 --> 00:05:49,000
+Il est dans.
+
+108
+00:05:50,000 --> 00:05:53,000
+Si je reprends mon architecture ici, on est dans.
+
+109
+00:05:54,000 --> 00:05:56,000
+Ce qu'il faut bien comprendre, c'est que ce n'est pas exactement la même chose.
+
+110
+00:05:56,000 --> 00:05:59,000
+On n'est pas dans un doc des mots de la seule façon.
+
+111
+00:05:59,000 --> 00:06:01,000
+En fait le 127 zéro zéro un.
+
+112
+00:06:01,000 --> 00:06:06,000
+Si je vais ici juste sur Oops, je vais juste à la racine ici.
+
+113
+00:06:06,000 --> 00:06:10,000
+Il faut comprendre que je suis dans mon HT doc.
+
+114
+00:06:10,000 --> 00:06:11,000
+C'est ça la racine du site.
+
+115
+00:06:11,000 --> 00:06:16,000
+Et vous voyez que lui il est dans Guingamp donc il est ici et ensuite il est dans splash php qu'on devrait
+
+116
+00:06:16,000 --> 00:06:17,000
+trouver en bas.
+
+117
+00:06:17,000 --> 00:06:19,000
+Vous le voyez ici, donc c'est ça qu'il faut bien comprendre.
+
+118
+00:06:19,000 --> 00:06:24,000
+Si vous êtes un peu perdu avec les architectures de sites web, il faut bien comprendre ou est ce qu'on
+
+119
+00:06:24,000 --> 00:06:25,000
+est par rapport à l'URL?
+
+120
+00:06:25,000 --> 00:06:27,000
+Donc moi je reviens ici à la place de XAM.
+
+121
+00:06:27,000 --> 00:06:33,000
+Je vais taper des mots pour entrer dans mon site vulnérable, donc j'enlève tout ça et je tape des mots
+
+122
+00:06:33,000 --> 00:06:34,000
+et je fais entrer.
+
+123
+00:06:35,000 --> 00:06:40,000
+Et voilà, vous voyez qu'on a de nouveau notre site vulnérable, cette fois ci hébergé sous Windows,
+
+124
+00:06:40,000 --> 00:06:41,000
+que l'on va donc pouvoir utiliser.
+
+125
+00:06:41,000 --> 00:06:44,000
+Vous pourrez l'utiliser d'ailleurs pour toutes sortes d'activités.
+
+126
+00:06:44,000 --> 00:06:47,000
+Par rapport à ce cours et vous basés sous Windows.
+
+127
+00:06:47,000 --> 00:06:49,000
+Donc comme cible au lieu de vous baser sur Kali.
+
+128
+00:06:49,000 --> 00:06:51,000
+Bien sûr, il faut adapter les choses.
+
+129
+00:06:51,000 --> 00:06:55,000
+Encore une fois, je vous donne ça juste par souplesse, pour vous aider, pour vous donner quelque
+
+130
+00:06:55,000 --> 00:07:01,000
+chose de supplémentaire, mais vous n'êtes pas obligé de le faire en fonction de votre niveau, en fonction
+
+131
+00:07:01,000 --> 00:07:02,000
+des explications qui seront données.
+

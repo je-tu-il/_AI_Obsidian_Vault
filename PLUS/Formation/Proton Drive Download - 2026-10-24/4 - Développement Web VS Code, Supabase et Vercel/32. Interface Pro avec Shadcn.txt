@@ -1,0 +1,94 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 32. Interface Pro avec Shadcn.mp4
+# Généré le : 2026-10-26 16:19:56 via Faster-Whisper (base)
+# Durée audio : 07:39 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:07] Alors dans cette vidéo, on va maintenant donner un look professionnel à notre application,
+[00:07 -> 00:12] donc à notre dashboard ici avec ce qu'on appelle chatcn interface.
+[00:12 -> 00:20] Donc nous allons ici, alors je vais partager juste la documentation du site, donc ici chatcn,
+[00:20 -> 00:24] on va retrouver les différents composants qui existent et que nous allons pouvoir
+[00:24 -> 00:30] utiliser pour notre site et vous allez retrouver dans la documentation un petit peu
+[00:30 -> 00:36] tous que tous les commandes qui vont vous permettre justement d'ajouter ces différents
+[00:36 -> 00:39] ces différents objets composants dans votre application.
+[00:39 -> 00:44] Nous nous allons installer directement depuis visual studio les paramètres de chatcn,
+[00:44 -> 00:50] donc je vais vous laisser ici retourner dans et bien votre projet dans visual studio code,
+[00:50 -> 00:56] on va cliquer sur nouveau terminal ici, on va plus clod et à partir de là on va pouvoir
+[00:56 -> 00:58] donc installer chatcn.
+[00:58 -> 01:06] Donc déjà petit de parties pratiques à quoi c'est ici chatcn,
+[01:06 -> 01:10] je ne vais pas faire rentrer, c'est juste pour vous expliquer rapidement.
+[01:10 -> 01:15] Donc il faut comprendre que sans cette outil,
+[01:15 -> 01:24] en fait vous devriez construire chaque bloc et chaque sous-bloc de votre application,
+[01:24 -> 01:30] vous-même à partir et bien de code à la main.
+[01:30 -> 01:35] En fait c'est ce qu'on fait quand on écrit tout son code CSS à la main.
+[01:35 -> 01:40] Alors qu'avec chatcn, en fait c'est comme si vous aviez déjà, par exemple un catalogue
+[01:40 -> 01:46] IKEA haut de gamme, vous téléchargez la bibliothèque qui est déjà tout près de toute créée
+[01:46 -> 01:51] et en fait vous allez piocher dans ces composants, donc des boutons, des menus, des formulaires et les copiers
+[01:51 -> 01:52] dans votre projet.
+[01:52 -> 01:58] Donc pourquoi c'est important avec clod code ? Parce qu'en fait vous allez obtenir des résultats
+[01:58 -> 02:01] avec clod justement très impressionnants.
+[02:01 -> 02:05] Vous allez avoir des choses très qualitatives qui vous rappelleront,
+[02:05 -> 02:09] vous allez vous mettre des sites vraiment des plus connus comme notions,
+[02:09 -> 02:12] comme Airbnb, des sites comme ça.
+[02:12 -> 02:17] On va lui demander tout simplement d'utiliser les composants,
+[02:17 -> 02:20] donc des composants par exemple de boutons pour créer des formulaires
+[02:20 -> 02:25] et clod va utiliser les outils que vous lui avez donné à disposition.
+[02:25 -> 02:27] Donc les outils de chatcn.
+[02:27 -> 02:34] Le résultat va être instantané, cohérent, moderne et parfaitement en lien avec ce qu'on va lui demander.
+[02:34 -> 02:37] Donc on commence, on va déjà lancer ici l'installation,
+[02:37 -> 02:43] donc on va taper la commande npx, chatcn, tiré ui,
+[02:43 -> 02:45] arrebase la test.
+[02:45 -> 02:48] Donc là c'est pour la dernière version, immite.
+[02:48 -> 02:50] Donc on fait entrer ici.
+[02:50 -> 02:59] Donc le terminal va vous poser quelques questions ici pour préparer le catalogue de composants.
+[02:59 -> 03:04] Donc on va rester alors ici, on va mettre oui pour tout.
+[03:04 -> 03:09] Et il va vous poser des questions sur tout ce qui est style aussi.
+[03:09 -> 03:14] Alors il me fait juste un chat de CN, ok.
+[03:14 -> 03:19] Ok, donc on va mettre, yes.
+[03:19 -> 03:27] Donc apparemment plutôt, on va utiliser plutôt chatcn, le de chatcn tiré ui.
+[03:27 -> 03:32] Donc pas de soucis, c'est la même chose, c'est peut-être une version plus à jour.
+[03:32 -> 03:34] Donc là il vous demande quel type de libérer,
+[03:34 -> 03:37] donc nous on va rester sur radix ici.
+[03:37 -> 03:52] Alors là on va juste mettre ok, donc là il nous dit qu'il va nous poser des questions
+[03:52 -> 03:54] sur tout ce qui est libéré, sur les styles,
+[03:54 -> 03:56] les couleurs de base.
+[03:56 -> 04:03] Alors on va recommencer, on va retaper, donc je vais reprendre ma commande.
+[04:03 -> 04:23] On y rend pas ici, on va enlever, on va renoncer ici chatcn comme ça.
+[04:23 -> 04:28] Je pense qu'il y a un petit soucis, voilà.
+[04:28 -> 04:32] On va pouvoir sélectionner la libéré.
+[04:37 -> 04:41] Alors il dit qu'en fait il comprend pas mais touche de clavier, ok super.
+[04:41 -> 04:54] Bon, je vais recommencer, alors hop on va plé Claude, on va remettre ici ça mais sans,
+[04:54 -> 05:00] voilà comme ça, normalement ça devrait être bon ici.
+[05:00 -> 05:05] Ça m'est déjà arrivé en fait qu'il bugge un petit peu sur la lecture du clavier,
+[05:05 -> 05:09] il met y meilleuse, donc touche du clavier mais en fait j'arrive pas à descendre avec mon clavier.
+[05:10 -> 05:12] Alors qu'est ce qu'il me fait ?
+[05:12 -> 05:21] On va laisser peut-être qu'il va mettre par défaut, ok.
+[05:21 -> 05:29] Et il en train de créer les composants, donc là ça a l'air d'être bon,
+[05:29 -> 05:33] donc c'est étonnant, je sais pas si de votre côté vous allez avoir le même soucis.
+[05:33 -> 05:41] Tout à fait, il est censé me poser des questions, surtout ce qui est style, couleur etc.
+[05:41 -> 05:46] On va laisser travailler comme ça, il n'y en a pas pour longtemps,
+[05:46 -> 05:48] il va prendre quelques minutes.
+[05:48 -> 05:53] Là on peut le voir en direct, les modifications envers, c'est ce qui est tous les dossiers
+[05:53 -> 05:57] où il a ajouté en fait des lignes et il a ajouté ici component.
+[05:57 -> 06:03] Donc là je pense qu'il doit être vide, on va attendre avant le l'ouvrir,
+[06:03 -> 06:11] on a le bouton pour l'instant, donc là il nous dit qu'il est salisé avec des présettes novas,
+[06:11 -> 06:16] donc component point gison, ok, component 8 pour le bouton de starter,
+[06:16 -> 06:21] utility, you can add component on raise, ok, donc là on est bon,
+[06:21 -> 06:27] je pense qu'il a terminé d'installer, on a aussi un fichier TEM, CSS, il a dû l'ajouter.
+[06:27 -> 06:29] Alors où est ce qui est de la mise ?
+[06:29 -> 06:35] Alors si je clique sur la petite barre de recherche, si je mets TEM,
+[06:35 -> 06:49] il y a un autre gros bol, CSS ici, donc global CSS, hop, on va maintenant
+[06:49 -> 06:55] qu'on a téléchargé ce qu'on installe et HTML, on va ensuite pouvoir modifier
+[06:55 -> 07:00] notre projet et justement utiliser ces différents composants pour avoir quelque chose de moderne.
+[07:00 -> 07:05] Donc l'objectif dans les prochaines vidéos, maintenant comme nous avons notre projet,
+[07:05 -> 07:10] très bien construit avec une base de données, sous-pabais et un catalogue de design,
+[07:10 -> 07:16] donc HTML ici, dans les prochaines vidéos, on va passer à la génération,
+[07:16 -> 07:21] c'est à dire qu'on va créer le squelette de notre application en un seul pronte
+[07:21 -> 07:25] et on va aussi découvrir les MCP, donc les modèles contextes protocoles
+[07:25 -> 07:29] qui sont des technologies qui vont nous permettre de transformer Claude,
+[07:29 -> 07:34] en fait qui va devenir un véritable assistant capable d'utiliser des outils pour nous
+[07:34 -> 07:38] pour nous aider justement à tester notre application avec des fausses données.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors dans cette vidéo, on va maintenant donner un look professionnel à notre application, donc à notre dashboard ici avec ce qu'on appelle chatcn interface. Donc nous allons ici, alors je vais partager juste la documentation du site, donc ici chatcn, on va retrouver les différents composants qui existent et que nous allons pouvoir utiliser pour notre site et vous allez retrouver dans la documentation un petit peu tous que tous les commandes qui vont vous permettre justement d'ajouter ces différents ces différents objets composants dans votre application. Nous nous allons installer directement depuis visual studio les paramètres de chatcn, donc je vais vous laisser ici retourner dans et bien votre projet dans visual studio code, on va cliquer sur nouveau terminal ici, on va plus clod et à partir de là on va pouvoir donc installer chatcn. Donc déjà petit de parties pratiques à quoi c'est ici chatcn, je ne vais pas faire rentrer, c'est juste pour vous expliquer rapidement. Donc il faut comprendre que sans cette outil, en fait vous devriez construire chaque bloc et chaque sous-bloc de votre application, vous-même à partir et bien de code à la main. En fait c'est ce qu'on fait quand on écrit tout son code CSS à la main. Alors qu'avec chatcn, en fait c'est comme si vous aviez déjà, par exemple un catalogue IKEA haut de gamme, vous téléchargez la bibliothèque qui est déjà tout près de toute créée et en fait vous allez piocher dans ces composants, donc des boutons, des menus, des formulaires et les copiers dans votre projet. Donc pourquoi c'est important avec clod code ? Parce qu'en fait vous allez obtenir des résultats avec clod justement très impressionnants. Vous allez avoir des choses très qualitatives qui vous rappelleront, vous allez vous mettre des sites vraiment des plus connus comme notions, comme Airbnb, des sites comme ça. On va lui demander tout simplement d'utiliser les composants, donc des composants par exemple de boutons pour créer des formulaires et clod va utiliser les outils que vous lui avez donné à disposition. Donc les outils de chatcn. Le résultat va être instantané, cohérent, moderne et parfaitement en lien avec ce qu'on va lui demander. Donc on commence, on va déjà lancer ici l'installation, donc on va taper la commande npx, chatcn, tiré ui, arrebase la test. Donc là c'est pour la dernière version, immite. Donc on fait entrer ici. Donc le terminal va vous poser quelques questions ici pour préparer le catalogue de composants. Donc on va rester alors ici, on va mettre oui pour tout. Et il va vous poser des questions sur tout ce qui est style aussi. Alors il me fait juste un chat de CN, ok. Ok, donc on va mettre, yes. Donc apparemment plutôt, on va utiliser plutôt chatcn, le de chatcn tiré ui. Donc pas de soucis, c'est la même chose, c'est peut-être une version plus à jour. Donc là il vous demande quel type de libérer, donc nous on va rester sur radix ici. Alors là on va juste mettre ok, donc là il nous dit qu'il va nous poser des questions sur tout ce qui est libéré, sur les styles, les couleurs de base. Alors on va recommencer, on va retaper, donc je vais reprendre ma commande. On y rend pas ici, on va enlever, on va renoncer ici chatcn comme ça. Je pense qu'il y a un petit soucis, voilà. On va pouvoir sélectionner la libéré. Alors il dit qu'en fait il comprend pas mais touche de clavier, ok super. Bon, je vais recommencer, alors hop on va plé Claude, on va remettre ici ça mais sans, voilà comme ça, normalement ça devrait être bon ici. Ça m'est déjà arrivé en fait qu'il bugge un petit peu sur la lecture du clavier, il met y meilleuse, donc touche du clavier mais en fait j'arrive pas à descendre avec mon clavier. Alors qu'est ce qu'il me fait ? On va laisser peut-être qu'il va mettre par défaut, ok. Et il en train de créer les composants, donc là ça a l'air d'être bon, donc c'est étonnant, je sais pas si de votre côté vous allez avoir le même soucis. Tout à fait, il est censé me poser des questions, surtout ce qui est style, couleur etc. On va laisser travailler comme ça, il n'y en a pas pour longtemps, il va prendre quelques minutes. Là on peut le voir en direct, les modifications envers, c'est ce qui est tous les dossiers où il a ajouté en fait des lignes et il a ajouté ici component. Donc là je pense qu'il doit être vide, on va attendre avant le l'ouvrir, on a le bouton pour l'instant, donc là il nous dit qu'il est salisé avec des présettes novas, donc component point gison, ok, component 8 pour le bouton de starter, utility, you can add component on raise, ok, donc là on est bon, je pense qu'il a terminé d'installer, on a aussi un fichier TEM, CSS, il a dû l'ajouter. Alors où est ce qui est de la mise ? Alors si je clique sur la petite barre de recherche, si je mets TEM, il y a un autre gros bol, CSS ici, donc global CSS, hop, on va maintenant qu'on a téléchargé ce qu'on installe et HTML, on va ensuite pouvoir modifier notre projet et justement utiliser ces différents composants pour avoir quelque chose de moderne. Donc l'objectif dans les prochaines vidéos, maintenant comme nous avons notre projet, très bien construit avec une base de données, sous-pabais et un catalogue de design, donc HTML ici, dans les prochaines vidéos, on va passer à la génération, c'est à dire qu'on va créer le squelette de notre application en un seul pronte et on va aussi découvrir les MCP, donc les modèles contextes protocoles qui sont des technologies qui vont nous permettre de transformer Claude, en fait qui va devenir un véritable assistant capable d'utiliser des outils pour nous pour nous aider justement à tester notre application avec des fausses données.

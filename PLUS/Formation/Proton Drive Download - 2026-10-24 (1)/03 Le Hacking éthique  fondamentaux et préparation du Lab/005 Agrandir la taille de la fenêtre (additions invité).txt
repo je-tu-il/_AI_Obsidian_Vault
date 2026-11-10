@@ -1,0 +1,171 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 005 Agrandir la taille de la fenêtre (additions invité).mp4
+# Généré le : 2026-10-26 16:34:39 via Faster-Whisper (base)
+# Durée audio : 08:03 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:06] Alors il arrive que votre fenêtre de caline ne se redimensionne pas en un temps que votre fenêtre de virtual box,
+[00:06 -> 00:09] ce qui fait que ce n'est pas très pratique, c'est même tout moche.
+[00:09 -> 00:13] Donc on va voir comment un petit peu améliorer cette résolution si jamais cela se produit chez vous.
+[00:13 -> 00:17] Pour ce faire on va commencer par cliquer dans le menu ici de calis tout en haut à gauche,
+[00:17 -> 00:22] et on peut soit affichage, soit display si vous avez encore l'interface en anglais,
+[00:22 -> 00:25] et vous devriez avoir une fenêtre comme celle-ci,
+[00:25 -> 00:28] avec justement la résolution des grands par défaut 800 fois 600.
+[00:28 -> 00:33] Ici vous pouvez changer par exemple mettre la 1,288 fois 700,68,
+[00:33 -> 00:39] vous appuyez sur appliqué et conserver cette configuration, vous voyez qu'on y voit déjà un petit peu plus clair.
+[00:39 -> 00:41] En fait on peut faire ceci avec d'autres résolutions,
+[00:41 -> 00:45] mais le problème c'est que si vous avez par exemple ceci,
+[00:45 -> 00:48] bon ça ne passe encore, mais si vous avez une résolution que plus grande,
+[00:48 -> 00:51] vous risquez de dépasser de votre écran d'ordinateur en fait,
+[00:51 -> 00:54] et vous aurez une barre de défilement qui sera très moche,
+[00:54 -> 00:57] et qui fera défiler toute l'interface de calis.
+[00:57 -> 00:59] Alors c'est bien ça fonctionne, mais c'est vraiment les...
+[00:59 -> 01:05] Et ça serait l'idéal serait qu'on soit vraiment à la même échelle que la fenêtre virtuel box,
+[01:05 -> 01:07] et donc de votre écran d'ordinateur.
+[01:07 -> 01:10] Donc ça c'est juste pour qu'auiger le problème temporairement,
+[01:10 -> 01:12] on va par exemple ici chez moi je vais laisser ça,
+[01:12 -> 01:15] mettez la résolution qu'il vous faut,
+[01:15 -> 01:18] et comme ça on va déjà pouvoir continuer à faire nos réglages.
+[01:18 -> 01:23] Ce défaut en fait d'affichage vient souvent d'un problème de mise à jour,
+[01:23 -> 01:28] pour de synchronisation entre les programmes de virtuelle box qui permet de faire ceci
+[01:28 -> 01:33] et la version du système d'une noyau de Cali Linux.
+[01:33 -> 01:36] Alors ce qu'on va faire, on va donner au dans cette petite icon de Cali,
+[01:36 -> 01:40] on tape Firefox ESR pour aller dans le navigateur.
+[01:40 -> 01:43] Alors ici je préfère pas vous donner le lien parce qu'il risque de changer,
+[01:43 -> 01:47] ce que vous pouvez faire simplement c'est Cali source,
+[01:47 -> 01:49] listre, quelque chose comme ceci sur Google,
+[01:49 -> 01:51] et vous tomberai sur un lien normalement,
+[01:51 -> 01:53] Cali network repository,
+[01:53 -> 01:55] avec le ETC APT source list.
+[01:55 -> 01:59] Et là vous y voyez, on vous donne la ligne d'ABC
+[01:59 -> 02:03] qui doit vraiment se trouver dans le fichier ETC APT source list.
+[02:03 -> 02:06] Donc on va juste végifier ça pour être sûr avant de commencer.
+[02:06 -> 02:08] Je vous redondes un terminal à la petite icon en haut,
+[02:08 -> 02:11] avec contrôle plus plus, je monte un petit peu à taille.
+[02:11 -> 02:14] Je t'appel nano, je vais taper Sud-O,
+[02:14 -> 02:19] nano et je vais taper ce ETC APT source point list.
+[02:19 -> 02:22] Je fais entrer le mot de passe, c'est comme d'habitude, Cali.
+[02:22 -> 02:25] Et là vous y voyez, il peut y avoir d'autres choses,
+[02:25 -> 02:28] c'est pas bien grave, je vais juste un petit peu à grandier au terminal.
+[02:28 -> 02:31] Et vous y voyez, la ligne d'ABC,
+[02:31 -> 02:33] normalement elle est colorée comme ceci,
+[02:33 -> 02:34] qui correspond à celle-là.
+[02:34 -> 02:36] Alors c'est pas grave si vous avez le contrib,
+[02:36 -> 02:38] le nom de Free qui sont inversé,
+[02:38 -> 02:42] il faut qu'il y ait en somme ces différentes paramètres,
+[02:42 -> 02:43] ces différentes instructions.
+[02:43 -> 02:45] Si ça c'est bien dedans,
+[02:45 -> 02:47] on va séparer, soit vous pouvez faire contrôle haut,
+[02:47 -> 02:49] il faut entrer, soit vous faites directement contrôle X
+[02:49 -> 02:51] pour quitter sans sauvegarder.
+[02:51 -> 02:52] Ça c'est donc fait,
+[02:52 -> 02:55] étape suivante, Sud-O, APT update,
+[02:55 -> 02:58] pour justement bien mettre à jour tous ces dépôt,
+[02:58 -> 03:02] et ça serait donc qu'on soit bien parti sur ce qui nous faut.
+[03:02 -> 03:04] Donc vous devez quelque chose comme ceci,
+[03:04 -> 03:06] ça peut être beaucoup plus long mais c'est pas bien grave.
+[03:06 -> 03:09] Et ensuite on va installer ce qu'on appelle les headers.
+[03:09 -> 03:12] Pour se faire, on tape Sud-O, APT install,
+[03:12 -> 03:15] et là on va taper Linux,
+[03:15 -> 03:19] tirer headers avec un S,
+[03:19 -> 03:21] et là on va faire un truc un peu spécifique,
+[03:21 -> 03:23] on va faire $ entre parenthèses,
+[03:23 -> 03:25] Unain tirer R.
+[03:25 -> 03:27] Ça c'est une première fête d'exécuter une commande
+[03:27 -> 03:31] dans notre commande pour avoir ce qui nous faut ici,
+[03:31 -> 03:33] parce qu'il y a plein de hélérres différents,
+[03:33 -> 03:35] et donc la commande Unain.R,
+[03:35 -> 03:37] on va dire que ça pourrait récupérer ce qui nous faut.
+[03:37 -> 03:38] On va être rapidement,
+[03:38 -> 03:40] il fait fichier une nouvelle anglais,
+[03:40 -> 03:42] les résultats, Unain tirer R,
+[03:42 -> 03:44] c'est en fait ceci qui nous faut.
+[03:44 -> 03:46] Alors vous pouvez très bien faire comme ceci,
+[03:46 -> 03:47] copier, coller, etc.
+[03:47 -> 03:49] Mais en exécutant cette commande,
+[03:49 -> 03:51] là on aura headers tirés,
+[03:51 -> 03:52] il y en aura tout ceci ensuite.
+[03:52 -> 03:53] Voilà pour les explications.
+[03:53 -> 03:54] Je vous referme l'onglais.
+[03:54 -> 03:55] On fait donc ceci,
+[03:55 -> 03:56] on fait grand taux,
+[03:56 -> 03:58] oui on veut bien installer ce qui nous faut.
+[03:58 -> 03:59] Vous voyez qu'ici justement,
+[03:59 -> 04:01] c'était ce défaut de mise à jour
+[04:01 -> 04:04] qui pouvait être la source de ce problème d'affichage.
+[04:04 -> 04:05] Alors si jamais chez vous,
+[04:05 -> 04:07] ça n'a pas fonctionné aussi bien que chez moi.
+[04:07 -> 04:08] Par exemple,
+[04:08 -> 04:09] si on en faisant cela,
+[04:09 -> 04:11] il vous dit qu'il y a un problème,
+[04:11 -> 04:12] la localisée, etc.
+[04:12 -> 04:15] Vous pouvez faire sudo appétés listes.
+[04:15 -> 04:18] Alors on va taper le Linux,
+[04:18 -> 04:22] tirer headers et on met le caractère Joker et Toil.
+[04:22 -> 04:24] Pour trouver ce qui est là dans son système,
+[04:24 -> 04:25] ce dont on va voir besoin.
+[04:25 -> 04:26] Vous voyez qu'ici,
+[04:26 -> 04:28] il y a 5.10 par exemple chez moi.
+[04:28 -> 04:31] Ça c'est exactement le YouName que j'ai mis avant dans votre anglais.
+[04:31 -> 04:33] Donc faites bien ce YouName tirer R.
+[04:33 -> 04:35] Vous voyez que ce qu'il y a ici,
+[04:35 -> 04:37] vous devez avoir la même chose
+[04:37 -> 04:39] qui est disponible dans les Linux headers.
+[04:39 -> 04:42] Si votre YouName n'est pas ici,
+[04:42 -> 04:46] vous allez d'abord taper sudo appétés install.
+[04:46 -> 04:47] Et là vous allez taper Linux.
+[04:47 -> 04:49] Cette fois-ci tirer Image.
+[04:49 -> 04:51] Et là vous allez taper non pas votre YouName,
+[04:51 -> 04:54] mais le header qui vous est proposé de même type,
+[04:54 -> 04:56] peut-être juste la version suivante.
+[04:56 -> 04:59] Et donc faire cette étape préalable pour avoir ensuite les headers ici
+[04:59 -> 05:01] et pour revenir à l'étape précédente,
+[05:01 -> 05:02] ce que je vous ai montré.
+[05:02 -> 05:04] Voilà donc pour les explications pour ça.
+[05:04 -> 05:06] A noter que vous aurez peut-être besoin
+[05:06 -> 05:08] de redémarrer également la machine entre temps
+[05:08 -> 05:12] donc faites un commande reboot tout simplement si besoin.
+[05:12 -> 05:15] Bien donc pour l'instant on va refermer ceci.
+[05:15 -> 05:17] Ça on va le mettre comme ça.
+[05:17 -> 05:19] Et on va représenter le menu virtual box.
+[05:19 -> 05:21] On va les sur périphérique,
+[05:21 -> 05:24] insérer l'image CD des additions invités.
+[05:24 -> 05:27] Lorsque vous vous le dites dessus,
+[05:27 -> 05:29] vous devriez avoir un CD comme ça qui s'affiche,
+[05:29 -> 05:31] on peut faire un double optique dessus.
+[05:31 -> 05:34] Et là on va copier avec contrôle A.
+[05:34 -> 05:36] On va tout copier.
+[05:36 -> 05:38] Contrôle A, clique droit copier.
+[05:38 -> 05:42] Et par exemple dans le bureau on va créer un dossier.
+[05:42 -> 05:44] Je vais l'appeler VB comme virtual box.
+[05:44 -> 05:46] Ça change pas grand chose.
+[05:46 -> 05:49] On va dedans et on fait contrôler pour tout copier à l'intérieur.
+[05:49 -> 05:51] Ça je le referme.
+[05:51 -> 05:53] On retourne dans notre terminal.
+[05:53 -> 05:55] On fait cette fois si CD.
+[05:55 -> 05:58] Alors normalement ça devrait juste taper desktop ou bureau.
+[05:58 -> 06:00] Puis votre dossier, par exemple chez moi c'est VB.
+[06:00 -> 06:05] On fait ls pour être sûr qu'on est bien dedans avec notre VBox Linux etc.
+[06:05 -> 06:14] Là on va faire la commande CH mode plus X pour donner les droits d'exécution à notre fichier VBox Linux Additions.RUN.
+[06:14 -> 06:16] C'est bien celui-ci.
+[06:16 -> 06:19] On fait ceci, vraiment ça retourne, c'est parfait.
+[06:19 -> 06:26] Et là on fait point, sache et on lance en fait ce programme VBox Linux Addition.RUN.
+[06:26 -> 06:29] Il nous dit qu'il faut être administrateur, c'est pas un ceci.
+[06:29 -> 06:32] On t'a donc sudo, je vais faire comme ça avec deux points estimations.
+[06:32 -> 06:38] Ça me dit de reprendre la commande ancienne et de mettre sudo devant un petit recoursi pratique.
+[06:38 -> 06:46] Est-ce qu'on veut continuer et y'a ce et on laisse l'attalation se terminer ?
+[06:46 -> 06:51] Voilà donc il dit peut-être qu'il y a quelques erreurs des problèmes de choses.
+[06:51 -> 06:55] A priori normalement ça ne change pas grand chose mais bon on va voir.
+[06:55 -> 07:04] Je vais du coup refermer ceci et là on va devoir redémarrer donc je retapne la commande reboot pour redémarrer tout le système et croisez les doigts pour espérer que ça fonctionne.
+[07:05 -> 07:13] Alors bon au début ça fait un petit peu peur quand on voit que le menu est toujours petit mais lorsque vous t'appez Cali Cali ou plutôt Calculi Calculi.
+[07:13 -> 07:20] Et bien donc ça ici on va faire conserver les anciens non.
+[07:20 -> 07:32] Dans les grands on est bien dans taille d'écran automatique donc on va diminuer la taille puis là grandir un nouveau pour réfectuer changement et regarder cette fois ci on est bon.
+[07:32 -> 07:40] La taille de Cali suit balais bien la fenêtre de virtual box et dans ce cas là c'est bon on a réussi à tout installer comme il faut.
+[07:40 -> 07:46] On peut supprimer notre dossier et vb à présent et ici alors on peut faire un clic droit et jecté je crois qu'on ne peut pas.
+[07:46 -> 07:51] Je ne sais plus comment faire mais bon c'est pas bien grave de toute manière vous voyez que ça balais bien fonctionné.
+[07:51 -> 08:01] Si jamais vous avez des soucis bien n'hésitez pas à poser votre question ou à expliquer justement ce qui s'affiche peut être qu'il y a un error un peu plus spécifique qui s'est produite mais dans les grandes lignes et ça devrait fonctionner.
+[08:01 -> 08:03] C'est très bien de cette manière.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors il arrive que votre fenêtre de caline ne se redimensionne pas en un temps que votre fenêtre de virtual box, ce qui fait que ce n'est pas très pratique, c'est même tout moche. Donc on va voir comment un petit peu améliorer cette résolution si jamais cela se produit chez vous. Pour ce faire on va commencer par cliquer dans le menu ici de calis tout en haut à gauche, et on peut soit affichage, soit display si vous avez encore l'interface en anglais, et vous devriez avoir une fenêtre comme celle-ci, avec justement la résolution des grands par défaut 800 fois 600. Ici vous pouvez changer par exemple mettre la 1,288 fois 700,68, vous appuyez sur appliqué et conserver cette configuration, vous voyez qu'on y voit déjà un petit peu plus clair. En fait on peut faire ceci avec d'autres résolutions, mais le problème c'est que si vous avez par exemple ceci, bon ça ne passe encore, mais si vous avez une résolution que plus grande, vous risquez de dépasser de votre écran d'ordinateur en fait, et vous aurez une barre de défilement qui sera très moche, et qui fera défiler toute l'interface de calis. Alors c'est bien ça fonctionne, mais c'est vraiment les... Et ça serait l'idéal serait qu'on soit vraiment à la même échelle que la fenêtre virtuel box, et donc de votre écran d'ordinateur. Donc ça c'est juste pour qu'auiger le problème temporairement, on va par exemple ici chez moi je vais laisser ça, mettez la résolution qu'il vous faut, et comme ça on va déjà pouvoir continuer à faire nos réglages. Ce défaut en fait d'affichage vient souvent d'un problème de mise à jour, pour de synchronisation entre les programmes de virtuelle box qui permet de faire ceci et la version du système d'une noyau de Cali Linux. Alors ce qu'on va faire, on va donner au dans cette petite icon de Cali, on tape Firefox ESR pour aller dans le navigateur. Alors ici je préfère pas vous donner le lien parce qu'il risque de changer, ce que vous pouvez faire simplement c'est Cali source, listre, quelque chose comme ceci sur Google, et vous tomberai sur un lien normalement, Cali network repository, avec le ETC APT source list. Et là vous y voyez, on vous donne la ligne d'ABC qui doit vraiment se trouver dans le fichier ETC APT source list. Donc on va juste végifier ça pour être sûr avant de commencer. Je vous redondes un terminal à la petite icon en haut, avec contrôle plus plus, je monte un petit peu à taille. Je t'appel nano, je vais taper Sud-O, nano et je vais taper ce ETC APT source point list. Je fais entrer le mot de passe, c'est comme d'habitude, Cali. Et là vous y voyez, il peut y avoir d'autres choses, c'est pas bien grave, je vais juste un petit peu à grandier au terminal. Et vous y voyez, la ligne d'ABC, normalement elle est colorée comme ceci, qui correspond à celle-là. Alors c'est pas grave si vous avez le contrib, le nom de Free qui sont inversé, il faut qu'il y ait en somme ces différentes paramètres, ces différentes instructions. Si ça c'est bien dedans, on va séparer, soit vous pouvez faire contrôle haut, il faut entrer, soit vous faites directement contrôle X pour quitter sans sauvegarder. Ça c'est donc fait, étape suivante, Sud-O, APT update, pour justement bien mettre à jour tous ces dépôt, et ça serait donc qu'on soit bien parti sur ce qui nous faut. Donc vous devez quelque chose comme ceci, ça peut être beaucoup plus long mais c'est pas bien grave. Et ensuite on va installer ce qu'on appelle les headers. Pour se faire, on tape Sud-O, APT install, et là on va taper Linux, tirer headers avec un S, et là on va faire un truc un peu spécifique, on va faire $ entre parenthèses, Unain tirer R. Ça c'est une première fête d'exécuter une commande dans notre commande pour avoir ce qui nous faut ici, parce qu'il y a plein de hélérres différents, et donc la commande Unain.R, on va dire que ça pourrait récupérer ce qui nous faut. On va être rapidement, il fait fichier une nouvelle anglais, les résultats, Unain tirer R, c'est en fait ceci qui nous faut. Alors vous pouvez très bien faire comme ceci, copier, coller, etc. Mais en exécutant cette commande, là on aura headers tirés, il y en aura tout ceci ensuite. Voilà pour les explications. Je vous referme l'onglais. On fait donc ceci, on fait grand taux, oui on veut bien installer ce qui nous faut. Vous voyez qu'ici justement, c'était ce défaut de mise à jour qui pouvait être la source de ce problème d'affichage. Alors si jamais chez vous, ça n'a pas fonctionné aussi bien que chez moi. Par exemple, si on en faisant cela, il vous dit qu'il y a un problème, la localisée, etc. Vous pouvez faire sudo appétés listes. Alors on va taper le Linux, tirer headers et on met le caractère Joker et Toil. Pour trouver ce qui est là dans son système, ce dont on va voir besoin. Vous voyez qu'ici, il y a 5.10 par exemple chez moi. Ça c'est exactement le YouName que j'ai mis avant dans votre anglais. Donc faites bien ce YouName tirer R. Vous voyez que ce qu'il y a ici, vous devez avoir la même chose qui est disponible dans les Linux headers. Si votre YouName n'est pas ici, vous allez d'abord taper sudo appétés install. Et là vous allez taper Linux. Cette fois-ci tirer Image. Et là vous allez taper non pas votre YouName, mais le header qui vous est proposé de même type, peut-être juste la version suivante. Et donc faire cette étape préalable pour avoir ensuite les headers ici et pour revenir à l'étape précédente, ce que je vous ai montré. Voilà donc pour les explications pour ça. A noter que vous aurez peut-être besoin de redémarrer également la machine entre temps donc faites un commande reboot tout simplement si besoin. Bien donc pour l'instant on va refermer ceci. Ça on va le mettre comme ça. Et on va représenter le menu virtual box. On va les sur périphérique, insérer l'image CD des additions invités. Lorsque vous vous le dites dessus, vous devriez avoir un CD comme ça qui s'affiche, on peut faire un double optique dessus. Et là on va copier avec contrôle A. On va tout copier. Contrôle A, clique droit copier. Et par exemple dans le bureau on va créer un dossier. Je vais l'appeler VB comme virtual box. Ça change pas grand chose. On va dedans et on fait contrôler pour tout copier à l'intérieur. Ça je le referme. On retourne dans notre terminal. On fait cette fois si CD. Alors normalement ça devrait juste taper desktop ou bureau. Puis votre dossier, par exemple chez moi c'est VB. On fait ls pour être sûr qu'on est bien dedans avec notre VBox Linux etc. Là on va faire la commande CH mode plus X pour donner les droits d'exécution à notre fichier VBox Linux Additions.RUN. C'est bien celui-ci. On fait ceci, vraiment ça retourne, c'est parfait. Et là on fait point, sache et on lance en fait ce programme VBox Linux Addition.RUN. Il nous dit qu'il faut être administrateur, c'est pas un ceci. On t'a donc sudo, je vais faire comme ça avec deux points estimations. Ça me dit de reprendre la commande ancienne et de mettre sudo devant un petit recoursi pratique. Est-ce qu'on veut continuer et y'a ce et on laisse l'attalation se terminer ? Voilà donc il dit peut-être qu'il y a quelques erreurs des problèmes de choses. A priori normalement ça ne change pas grand chose mais bon on va voir. Je vais du coup refermer ceci et là on va devoir redémarrer donc je retapne la commande reboot pour redémarrer tout le système et croisez les doigts pour espérer que ça fonctionne. Alors bon au début ça fait un petit peu peur quand on voit que le menu est toujours petit mais lorsque vous t'appez Cali Cali ou plutôt Calculi Calculi. Et bien donc ça ici on va faire conserver les anciens non. Dans les grands on est bien dans taille d'écran automatique donc on va diminuer la taille puis là grandir un nouveau pour réfectuer changement et regarder cette fois ci on est bon. La taille de Cali suit balais bien la fenêtre de virtual box et dans ce cas là c'est bon on a réussi à tout installer comme il faut. On peut supprimer notre dossier et vb à présent et ici alors on peut faire un clic droit et jecté je crois qu'on ne peut pas. Je ne sais plus comment faire mais bon c'est pas bien grave de toute manière vous voyez que ça balais bien fonctionné. Si jamais vous avez des soucis bien n'hésitez pas à poser votre question ou à expliquer justement ce qui s'affiche peut être qu'il y a un error un peu plus spécifique qui s'est produite mais dans les grandes lignes et ça devrait fonctionner. C'est très bien de cette manière.

@@ -1,0 +1,406 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.000
+Alors compte et data donc je pense que ici cette fonction va intéresser un grand nombre d'entre
+
+2
+00:00:06.000 --> 00:00:12.359
+vous qui utilisez tout ce qui est notamment fichier csv ou excel pour analyser des données. L'idée
+
+3
+00:00:12.359 --> 00:00:17.280
+c'est de faire de cloud ici un assistant d'analyse pour nettoyer, transformer et interroger des
+
+4
+00:00:17.280 --> 00:00:24.040
+données en langage courant. Donc on va nous trouver notamment six usages pourront être fait
+
+5
+00:00:24.760 --> 00:00:30.840
+non exhaustive par cloud avec les données que je vous ai proposé en fichier csv disponible dans
+
+6
+00:00:30.840 --> 00:00:35.279
+les ressources, nettoyer pour tout ce qui est correction de fautes, repérer des doublons,
+
+7
+00:00:35.279 --> 00:00:39.400
+on va aussi transformer des données pour réorganiser des colonnes, on va les analyser,
+
+8
+00:00:39.400 --> 00:00:45.080
+les résumer, les visualiser, l'appareil va nous générer des graphiques et aussi on va pouvoir
+
+9
+00:00:45.080 --> 00:00:52.599
+les expliquer. Donc structure une demande sur des données, pareil donc là on va lui mettre
+
+10
+00:00:52.720 --> 00:00:59.040
+voici mes ventes, alors c'est un fichier de données de 2025 je crois, ouais c'était ça,
+
+11
+00:00:59.040 --> 00:01:04.440
+oui donc analyse de chiffre d'affaires par région donne moi un tableau trié du plus haut au plus bas.
+
+12
+00:01:04.440 --> 00:01:11.239
+Donc c'est parti on va reprendre ici mon petit prompt, on a ici l'explication donc en jouant le
+
+13
+00:01:11.239 --> 00:01:16.040
+fichier csv, si vous avez un fichier excel ou csv de votre côté vous pouvez aussi, vous décrivez
+
+14
+00:01:16.040 --> 00:01:20.400
+le contenu, vous posez une question claire ensuite, par exemple quelle région génère le plus de
+
+15
+00:01:20.400 --> 00:01:24.599
+chiffres d'affaires et vous demandez la forme de sortie, par exemple je souhaite un graphique,
+
+16
+00:01:24.599 --> 00:01:31.279
+un tableau, un court commentaire pour que ce soit envoyé ensuite par mail. Je vais ici passer les
+
+17
+00:01:31.279 --> 00:01:37.239
+diapositives avant de rentrer directement dans cloud ou alors limite ce que je peux faire c'est
+
+18
+00:01:37.239 --> 00:01:42.120
+que je vais le faire ici en même temps, donc on fait une nouvelle conversation, petit plus,
+
+19
+00:01:42.120 --> 00:01:49.360
+ajouter des fichiers, vous ajoutez le petit fichier csv ici, on envoie le prompt en même
+
+20
+00:01:49.360 --> 00:01:56.319
+temps et on envoie et je vais pouvoir continuer en même temps l'information. Donc bonne pratique,
+
+21
+00:01:56.319 --> 00:02:02.519
+vérifier les chiffres clés, donc ça vous permet de demander à cloud s'il y a des incohérences,
+
+22
+00:02:02.519 --> 00:02:07.080
+vous regardez aussi vos chiffres de votre côté, anonymiser le sensible, donc en fait ça vous
+
+23
+00:02:07.080 --> 00:02:12.279
+permet ici de retirer, alors avant bien entendu, vérifier par exemple que vous n'avez pas laissé
+
+24
+00:02:12.279 --> 00:02:16.399
+des noms, des prénoms, enfin voilà des choses comme ça, l'idée c'est quand même d'éviter au
+
+25
+00:02:16.479 --> 00:02:20.360
+maximum, même si parfois c'est très compliqué, si vous souhaitez analyser sur des personnes,
+
+26
+00:02:20.360 --> 00:02:26.160
+ben voilà vous allez envoyer les données de toute façon, et demander la méthode, par exemple comment
+
+27
+00:02:26.160 --> 00:02:32.440
+essayer de comprendre un calcul, une colonne, comment elle était calculée, etc. Donc cloud va
+
+28
+00:02:32.440 --> 00:02:37.039
+accélérer l'analyse et supprimer tout ce qui est corvée technique dans excel, donc ça c'est super,
+
+29
+00:02:37.039 --> 00:02:41.800
+vous restez le pilote et c'est vous qui posez les questions, jugez la pertinence et validez avant de
+
+30
+00:02:41.800 --> 00:02:51.600
+décider. Et ensuite, alors objectif, une analyse exploitable sans écrire une seule formule, alors
+
+31
+00:02:51.600 --> 00:02:58.199
+là voici un tableau, nous on va prendre notre tableau de données et on va lui demander ici par
+
+32
+00:02:58.199 --> 00:03:01.559
+exemple le total du chiffre d'affaires, la moyenne, la plus élevée, ça on pourrait lui demander,
+
+33
+00:03:01.559 --> 00:03:06.360
+on va lui demander aussi après, on va le faire dans un troisième temps parce que ici j'avais
+
+34
+00:03:06.360 --> 00:03:12.880
+mis quelque chose, voilà, ici on va prendre ça en deuxième prompt, je vais revenir ici dans mon
+
+35
+00:03:12.880 --> 00:03:19.399
+cloud, alors c'est parti, donc il a commencé, là normalement vous avez le même fichier que moi,
+
+36
+00:03:19.399 --> 00:03:25.960
+vous allez avoir les mêmes données, vous voyez la vitesse d'analyse ici, imaginez ce travail sur
+
+37
+00:03:25.960 --> 00:03:33.880
+excel qui malheureusement je pense, ben du coup ça va supprimer peut-être des postes à venir,
+
+38
+00:03:33.960 --> 00:03:38.919
+il y aura forcément encore des postes mais peut-être moins dans tout ce qui est analyse de
+
+39
+00:03:38.919 --> 00:03:43.880
+data, des choses comme ça, parce que là vous voyez la puissance notamment de cloud sur l'analyse de
+
+40
+00:03:43.880 --> 00:03:47.960
+données, ça reste un fichier très simple, attention on n'a pas 50 millions de lignes, on n'a pas, voilà,
+
+41
+00:03:47.960 --> 00:03:54.360
+on fait pas du big data ici, vous voyez il y a 120 lignes ici, mais globalement ce genre de tâches
+
+42
+00:03:54.360 --> 00:03:58.119
+qui mettaient un peu de temps, qui demandaient un peu de temps dans excel ou power bi, ici,
+
+43
+00:03:58.440 --> 00:04:04.000
+voilà, en 30 secondes on a un super résultat, on a une analyse poussée, on va continuer,
+
+44
+00:04:04.000 --> 00:04:08.440
+d'ailleurs quelle région génère le plus de chiffre d'affaires, en fait on a la réponse ici tout de
+
+45
+00:04:08.440 --> 00:04:13.080
+suite, il nous a mis l'histogramme, il nous a même mis le tableau, donc en fait c'est bien Auvergne
+
+46
+00:04:13.080 --> 00:04:17.359
+Rhône-Alpes, je vais voir ce que j'avais mis ici d'autre, répond avec un tableau, et bien là on va
+
+47
+00:04:17.359 --> 00:04:28.440
+juste prendre cette instruction, on va en faire quelque chose quand même, donc si je lui demande
+
+48
+00:04:28.440 --> 00:04:33.519
+donne-moi ici le total la moyenne année plus élevée la plus basse et trois opérations utiles,
+
+49
+00:04:33.519 --> 00:04:40.160
+hop, on va lui demander ça, même si globalement là il nous a mis trois observations, je l'avais
+
+50
+00:04:40.160 --> 00:04:46.200
+mis ici ou pas ? Ah si je l'avais déjà mis, c'est pour ça que je me demandais bien, je ne vais pas
+
+51
+00:04:46.200 --> 00:04:51.239
+demander la moyenne, il nous a pas mis par exemple la moyenne, je regarde, ah si pas une moyenne ici, mais de la
+
+52
+00:04:51.239 --> 00:04:59.679
+région, pas au global, ça peut être intéressant, on va voir comment il va nous donner ça, total, ok, par
+
+53
+00:04:59.679 --> 00:05:04.799
+vente, donnée intéressante ici, alors que la médiane est à 500 euros, vous voyez ici la différence entre
+
+54
+00:05:04.799 --> 00:05:09.760
+la moyenne et la médiane, pour ceux qui font un peu de statistique, la ligne la plus élevée, la ligne la
+
+55
+00:05:09.760 --> 00:05:14.720
+plus basse, on a un rapport et des observations, voilà un petit peu ce qu'on peut en faire, on peut
+
+56
+00:05:14.720 --> 00:05:20.920
+bien entendu pousser la chose et demander de l'analyse graphique poussée avec, on peut lui
+
+57
+00:05:20.920 --> 00:05:27.320
+demander de créer une petite application, par exemple, crée moi une application, je vais pas le faire,
+
+58
+00:05:27.320 --> 00:05:39.399
+mais qui me permet d'importer ce genre de data et qui se met à jour, et vous allez voir que,
+
+59
+00:05:40.399 --> 00:05:46.079
+alors là, ça va être possible parce qu'en fait mon fichier csv était déjà tout prêt et on va dire
+
+60
+00:05:46.079 --> 00:05:51.079
+exploitable, c'est pas possible si vous avez des données qui sont un petit peu, qui vont dans tous
+
+61
+00:05:51.079 --> 00:05:55.640
+les sens et qui sont pas déjà un petit peu travaillées, et par exemple, vous pourrez imaginer de créer une
+
+62
+00:05:55.640 --> 00:06:00.679
+petite application et vous envoyer à chaque fois en interne, sans passer par la mise en ligne, et
+
+63
+00:06:00.679 --> 00:06:06.079
+vous imaginez ici avoir une petite application, une sorte de petit power bi qui vous est dédié,
+
+64
+00:06:06.079 --> 00:06:10.160
+vous intégrer votre fichier csv et vous avez toute l'analyse que vous souhaitez, vous lui
+
+65
+00:06:10.160 --> 00:06:15.040
+demandez d'avoir par exemple un tableau ici, un histogramme ici, des petits kpi, donc des indicateurs
+
+66
+00:06:15.040 --> 00:06:19.200
+de performance globaux, voilà un chiffre d'affaires, des commandes, un panier moyen, et ensuite vous
+
+67
+00:06:19.200 --> 00:06:29.480
+avez le résultat selon les données que vous allez importer. Voilà, on a interrogé, analyse graphique
+
+68
+00:06:29.480 --> 00:06:37.920
+et Excel, donc ça c'est ce qu'on a fait, déposer alors le fichier Excel, on a le résultat, vous
+
+69
+00:06:37.920 --> 00:06:44.399
+pouvez continuer dans l'analyse, tout simplement que contient ce fichier, chiffre d'affaires, voilà si
+
+70
+00:06:44.399 --> 00:06:49.040
+vous avez un peu plus d'imagination que moi sur les données, là on est vraiment sur du
+
+71
+00:06:49.040 --> 00:06:53.899
+chiffre d'affaires par région, toute simple, du fichier brut aux décisions, vous voyez on a vraiment un
+
+72
+00:06:53.899 --> 00:06:59.000
+fichier csv qui n'est pas du tout exploitable dans Excel, les données ne sont pas traitées et pourtant
+
+73
+00:06:59.359 --> 00:07:07.239
+Cloud s'en sort extrêmement bien. Et voilà, analyser le fichier de vente fourni, ici j'avais remis
+
+74
+00:07:07.239 --> 00:07:14.480
+créer son propre artefact, alors je vais le passer rapidement, je pense que vous avez compris un peu
+
+75
+00:07:14.480 --> 00:07:20.200
+l'idée, j'avais une deuxième idée ici d'artefact, je vais retourner dans artefact, nouvel artefact,
+
+76
+00:07:20.200 --> 00:07:26.279
+je pourrais le faire assez rapidement, en fait ça permettait de faire un deuxième exemple sur les
+
+77
+00:07:26.279 --> 00:07:35.160
+artefacts un peu plus poussé. J'ai mis ici une liste d'artefacts utiles, tout ce qui est
+
+78
+00:07:35.160 --> 00:07:40.200
+calculateurs de devis, générateurs de postes, convertisseurs, checklists, voilà plein de choses,
+
+79
+00:07:40.200 --> 00:07:45.480
+mini crm sur une page, donc du besoin à l'outil, l'idée c'est que vous partez de quelque chose,
+
+80
+00:07:45.480 --> 00:07:49.880
+voilà une tâche répétitive, j'ai mis ici un irritant par exemple tout simplement du
+
+81
+00:07:49.880 --> 00:07:53.839
+traitement de données, là je viens de prendre l'exemple, voilà c'est pénible, c'est répétitif,
+
+82
+00:07:53.880 --> 00:07:59.399
+vous partez de ça, vous décrivez le résultat souhaité, un histogramme, des tableaux, de
+
+83
+00:07:59.399 --> 00:08:03.799
+l'analyse textuelle, des commentaires, l'autre va vous proposer, puis ensuite vous affinez.
+
+84
+00:08:07.440 --> 00:08:12.359
+Donc le dialogue de création, là on a un exemple, créez un calculateur de devis où la personne
+
+85
+00:08:12.359 --> 00:08:16.839
+choisit la prestation, met le nombre d'heures, affiche le total hors taxe, TVA, etc. On a une
+
+86
+00:08:16.839 --> 00:08:21.440
+première personne, vous ajustez ensuite le fond, la forme, et vous figez et vous réutilisez. Je
+
+87
+00:08:21.440 --> 00:08:26.320
+passe rapidement, c'est volontaire, on a vu un petit peu la structure de l'artefact, si vous
+
+88
+00:08:26.320 --> 00:08:31.279
+souhaitez en refaire un, bien entendu faites-le, et ensuite vous pouvez publier, générer le lien,
+
+89
+00:08:31.279 --> 00:08:34.479
+le partager à vos collègues, attention c'est pas quelque chose qui est en ligne, c'est exploitable
+
+90
+00:08:34.479 --> 00:08:39.919
+seulement via un lien, et vous pouvez définir en fait les personnes qui auront accès à ce lien.
+
+91
+00:08:39.919 --> 00:08:45.559
+Concrètement dans Clone, hop, sur votre page artefact, vous avez tout simplement trois petits
+
+92
+00:08:45.559 --> 00:08:52.320
+points ici, et vous avez copié le lien ici. Vous pouvez ensuite partager à des personnes qui auront
+
+93
+00:08:52.320 --> 00:08:57.719
+besoin d'un compte Clone pour pouvoir l'utiliser. Ranger dans un projet, vous pouvez aussi ranger
+
+94
+00:08:57.719 --> 00:09:02.359
+un projet et télécharger en récupérant notamment ce que nous avons fait ici, le code que nous avons
+
+95
+00:09:02.359 --> 00:09:10.280
+intégré aussi dans un côté, dans un élément HTML, dans Elementor. L'idée d'un artefact c'est de créer
+
+96
+00:09:10.280 --> 00:09:14.000
+l'outil dont vous avez besoin sans forcément le mettre en ligne, donc quelque chose en interne
+
+97
+00:09:14.000 --> 00:09:19.520
+qui pourra vous simplifier la vie, qui ne soit pas trop complexe parce qu'ici on n'a pas besoin
+
+98
+00:09:19.520 --> 00:09:24.080
+non plus de Cloud Code, donc ça reste des applications, des mini applications, des mini
+
+99
+00:09:24.080 --> 00:09:32.039
+outils qui peuvent vous simplifier la vie. Et voilà, donc là c'était la première section,
+
+100
+00:09:32.039 --> 00:09:36.880
+l'idée c'était de comprendre Clone, choisir le bon modèle, écrire un prompt ou des prompts,
+
+101
+00:09:36.880 --> 00:09:42.159
+créer et comprendre les artefacts, enrichir un site web et analyser ici des données.
+

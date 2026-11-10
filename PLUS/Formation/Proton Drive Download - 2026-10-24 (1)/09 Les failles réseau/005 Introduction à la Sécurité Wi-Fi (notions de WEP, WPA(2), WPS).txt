@@ -1,0 +1,151 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 005 Introduction à la Sécurité Wi-Fi (notions de WEP, WPA(2), WPS).mp4
+# Généré le : 2026-10-26 17:17:57 via Faster-Whisper (base)
+# Durée audio : 10:19 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Dans cette vidéo, nous allons faire une introduction à la sécurité Wi-Fi.
+[00:04 -> 00:08] Alors déjà qu'est-ce que le fameux Wi-Fi ?
+[00:08 -> 00:15] Eh bien Wi-Fi vient de wireless, fidélité en anglais et c'est un ensemble de normes concernant
+[00:15 -> 00:16] les réseaux sans fil.
+[00:16 -> 00:21] Donc on dit par extension le réseau Wi-Fi pour signifier le réseau sans fil, mais en fait
+[00:21 -> 00:25] Wi-Fi, c'est un nom global qui recroupe plusieurs normes.
+[00:25 -> 00:31] Parmi ces normes, eh bien on a 802.11b, GN, AC, etc.
+[00:31 -> 00:35] Au fur et à mesure que les années passent, c'est bien les normes s'enregistent,
+[00:35 -> 00:38] les débis augmentent notamment à travers les différentes normes,
+[00:38 -> 00:46] la dernière norme permet d'étendre le rayon où l'on peut détecter le réseau Wi-Fi, etc.
+[00:46 -> 00:49] Wi-Fi a des problématiques, ça vous vous en doutait déjà,
+[00:49 -> 00:55] eh bien, il y a déjà le signal, les interferences, par exemple si vous avez beaucoup de matériels électriques,
+[00:55 -> 00:58] des fourres, etc. entre votre box et les ordinateurs,
+[00:58 -> 01:02] eh bien vous avez un signal un peu plus faible, donc là on sort du cadre de la sécurité,
+[01:02 -> 01:04] on parle des problématiques plus générales.
+[01:04 -> 01:08] On a également peu de délimitations net du réseau Wi-Fi,
+[01:08 -> 01:14] cette façon commence en très d'un sécurité puisque nos voisins et d'autres personnes autour de la box
+[01:14 -> 01:18] qui peuvent très bien être à l'extérieur de la maison peuvent détecter le réseau Wi-Fi
+[01:18 -> 01:21] et ainsi si connecter si elles ont le mot de passe Wi-Fi.
+[01:21 -> 01:23] On va tout de suite en parliens en l'éteigne, mais évidemment,
+[01:23 -> 01:29] si ce mot de passe est facile à deviner, bien la personne pourra se connecter à notre point d'accès Wi-Fi.
+[01:29 -> 01:33] Il faut également savoir que la loi parle de négligeances caractérisées
+[01:33 -> 01:37] pour définir le fait que vous êtes responsable de votre propre réseau Wi-Fi,
+[01:37 -> 01:42] de la propre sécurité de ce réseau, et que si notre personne utilise votre réseau
+[01:42 -> 01:50] car elle aura piraté par exemple, et bien vous en êtes le responsable de ce qu'elle peut faire ensuite avec votre connection.
+[01:50 -> 01:55] Alors la sécurité du mot passe en question est bien en parceau en de la sécurité web
+[01:55 -> 02:00] ou plutôt des faiblesse de web pour wireless equivalent privacy.
+[02:00 -> 02:04] Le but de web était comme son nom l'a dit qu'on a anglais de faire une vie privée
+[02:04 -> 02:09] donc de protéger les données comme si c'était une connexion par câble wireless.
+[02:09 -> 02:15] Le problème c'est que ça ne l'est pas, on a assez vite remarqué que Web n'était pas une sécurité suffisante.
+[02:15 -> 02:20] Il a probablement encore beaucoup en tout cas trop de périphérique qui utilise la sécurité web
+[02:20 -> 02:25] ou le chiffrement web, mais ceci d'autre absolument être évité et on va voir pourquoi
+[02:25 -> 02:28] tout de suite après avec un exemple.
+[02:28 -> 02:34] Les problèmes de ce protocole web, eh bien c'est que le chiffrement en lui-même n'est pas très sécurisé,
+[02:34 -> 02:37] il est également possible de retrouver la clé, etc.
+[02:37 -> 02:42] En fait Web utilise l'algorithme de chiffrement RC4, ainsi qu'une somme de contrôle
+[02:42 -> 02:47] donc j'ai ou passé les détails dans cette vidéo pour assurer la confidentialité et l'intégrité
+[02:47 -> 02:49] des échanges entre machines.
+[02:49 -> 02:55] Le problème c'est que cette clé est statique et partagée entre toutes les machines connectées à un même modem.
+[02:55 -> 02:59] Et c'est cette faiblesse là qu'on peut utiliser avec des programmes spécialisés
+[02:59 -> 03:05] pour retrouver facilement cette clé ou une fille, autrement un dis cette clé de chiffrement WEP.
+[03:05 -> 03:08] Alors on a un exemple dans Cali.
+[03:08 -> 03:12] Alors on serait tenté sous Cali de se connecter à notre réseau wifi
+[03:12 -> 03:16] et de passer par la fameuse suite Aircrack, AirRudump, etc.
+[03:16 -> 03:19] Tous les outils spécialisés dans le cracking de CléWeb.
+[03:19 -> 03:23] Et bien il faut savoir que pour Cali vous n'avez pas de moyens simples et directs
+[03:23 -> 03:29] de vous connecter au réseau wifi sans insérer une clé USB wifi dans votre ordinateur
+[03:29 -> 03:35] qui soit compatible avec votre version de Cali et qui puisse vous permettre d'accéder à votre réseau wifi
+[03:35 -> 03:37] à partir de votre machine Cali.
+[03:37 -> 03:42] Je n'ai pas de clé wifi ici, je ne ferai donc pas la démonstration avec Aircrack de toute manière.
+[03:42 -> 03:45] Il n'y aurait pas beaucoup d'utilité à le faire, on le sait depuis des années
+[03:45 -> 03:50] que WEP est un chiffrement fragile et qui ne faut absolument plus l'utiliser.
+[03:50 -> 03:57] On verra ici une petite démonstration quand même mais avec un autre outil qui s'appelle WEP Lab.
+[03:57 -> 04:02] Donc je suis ici sur le site officiel et WEP Lab en fait comme il nous le dise,
+[04:02 -> 04:05] c'est un outil pour nous enseigner comment WEP fonctionne.
+[04:05 -> 04:10] Quels sont ces différents de vulnérabilité ainsi que de voir un exemple de cassage de CléWeb.
+[04:10 -> 04:14] Sur le lien de téléchargement, j'ai téléchargé ici le package des biens.
+[04:15 -> 04:19] Je vous recommande d'en faire de même, je vais ensuite placez sur le bureau.
+[04:19 -> 04:27] Donc c'est celui-ci et j'ai encellé la commande dpkg-doc.
+[04:27 -> 04:30] Donc ici dans le dossier bureau WEP Lab.
+[04:30 -> 04:35] Donc faites ça ou faites entrer, ça va installer WEP Lab sur notre machine Cali.
+[04:35 -> 04:37] Je vais plus le refaire puisque je l'ai déjà installé.
+[04:37 -> 04:44] Vous aurez ensuite accès à la commande Man WEP Lab où vous voyez les différents paramètres
+[04:44 -> 04:46] que vous pouvez saisir dans cette outil.
+[04:46 -> 04:51] Par exemple l'argument moins B qui est brute force et qui va lancer une attaque
+[04:51 -> 04:55] par force brute pour essayer de casser la CléWeb.
+[04:55 -> 05:02] Alors au lien d'exemple, je t'appreffue WEP Lab, moins B.
+[05:02 -> 05:06] Et j'ai ensuite téléchargé deux fichiers P-CAP.
+[05:06 -> 05:10] Donc des captures réseaux qui ont été faites par WEP Lab eux-mêmes.
+[05:10 -> 05:14] Ça nous évite d'avoir recapturé le trafic sur notre propre réseau Web.
+[05:14 -> 05:17] Et surtout qu'on ne pouvait pas directement le faire avec Cali.
+[05:17 -> 05:19] On va donc utiliser des fichiers déjà de tout fait.
+[05:19 -> 05:25] Et ces fichiers se trouvent ici dans How To Use.
+[05:25 -> 05:32] Vous avez les deux fichiers suivant, donc clique droit et save link à As pour l'enregistrer
+[05:32 -> 05:36] ensuite sur le bureau comme je l'ai fait.
+[05:36 -> 05:45] faisons donc un essai WEP Lab tiré 64 bits à A.
+[05:45 -> 05:49] Et vous voyez qu'on ne mène pas une seconde dans un trouvé la CléWeb qui est ici qu'à
+[05:49 -> 05:52] 51, 51, 0, 0, 0, 0, 0.
+[05:52 -> 05:54] Faut forcément assez évident à trouver.
+[05:54 -> 05:59] Mais j'ai de vous montrer que une CléWeb peut être cassée très facilement et que forcément
+[05:59 -> 06:01] il faudra donc passer à autre chose.
+[06:01 -> 06:05] Donc juste pour terminer l'exemple, j'ai passé un autre fichier qui est A-A.
+[06:05 -> 06:08] Et celui-ci il vous voyez qu'il prend un petit peu plus de temps.
+[06:08 -> 06:12] Donc vous vous dites que vous pouvez appuyer sur A toche entrée pour obtenir les statistiques.
+[06:12 -> 06:15] Donc vous voyez la clé qui est en train de tester.
+[06:15 -> 06:24] Et bien sûr, il nous a de nouveau retrouvé la CléWeb qui est ici 71, 71, 71, 0, 0, 0.
+[06:24 -> 06:28] Alors, voyons donc comment on peut améliorer cette sécurité WIFI.
+[06:28 -> 06:34] Et bien on a tout de suite WPA qui doit venir à l'esprit pour WIFI Protected Access.
+[06:34 -> 06:40] WPA a un meilleur chiffrement que WEP, on parle du protocole T-Chip.
+[06:40 -> 06:45] Alors simplement WPA permet d'utiliser une clé par machine connectée à un réseau
+[06:45 -> 06:47] et non pas la même clé pour tout le monde.
+[06:47 -> 06:50] De plus la taille du vecteur d'initialisation.
+[06:50 -> 06:54] Donc là c'est des notions de cryptographie dont je n'ai pas entré dans le détail dans cette vidéo.
+[06:54 -> 06:58] Il faut savoir que la clé est doublée, le vecteur d'initialisation est doublée.
+[06:58 -> 07:00] Ce sont des concepts un peu plus techniques, je l'admets.
+[07:00 -> 07:06] Mais on somme WPA à meilleur grandement la sécurité WEP.
+[07:06 -> 07:11] WPA supportait également le chiffrement AES pour Advanced Inclusion Standard,
+[07:11 -> 07:15] qui est un algorithme de chiffrement symétrique très puissant
+[07:15 -> 07:18] et même approuvé par la NSA, National Security Agency.
+[07:18 -> 07:24] C'est donc un des protocoles les plus utilisées et considérées comme les plus sûrs.
+[07:24 -> 07:27] Donc comment je l'ai dit avant, il supportait également des clés plus longues
+[07:27 -> 07:31] et on a même eu une amélioration de WPA lui-même qui est WPA 2.
+[07:31 -> 07:37] WPA 2 off une sécurité et une mobilité plus efficace grâce à l'authentification
+[07:37 -> 07:41] du client indépendamment du lieu où il se trouve.
+[07:41 -> 07:45] On a également une intégrité et une conflitsion solitaire garantie par un mécanisme
+[07:45 -> 07:47] de distribution dynamique des clés.
+[07:47 -> 07:56] En somme WPA 2 est largement recommandée par rapport à WEP mais également par rapport à WPA.
+[07:56 -> 08:00] Alors je vous l'ai également parlé de la connexion à un point d'accès.
+[08:00 -> 08:05] En introduisant la notion déjà de SSID pour service 7ID,
+[08:05 -> 08:07] c'est en fait le nom d'une autre réseau.
+[08:07 -> 08:11] On a besoin de celui-ci pour se connecter à ce fameux point d'accès par exemple à notre box
+[08:11 -> 08:16] et on a également besoin du mot de passe WPA 2 de préférence.
+[08:16 -> 08:23] Mais il existe une alternative, une connexion plus simple avec ce qu'on appelle WPS pour wireless protected setup.
+[08:23 -> 08:29] Le protocole WPS permet de simplifier la configuration de la sécurité des réseaux sans fil.
+[08:29 -> 08:34] On lui d'avoir à taper une grande clé WPA en fait un des fautes 3 fois et on réessayant
+[08:34 -> 08:37] pour se connecter enfin en réseau.
+[08:37 -> 08:40] Et bien celui-ci rend les choses beaucoup plus fasties la utilisée.
+[08:40 -> 08:43] Alors il y a plusieurs méthodes, on va parler des deux principales.
+[08:43 -> 08:47] La première c'est la méthode de pin où il y a par exemple un numéro sur l'écran du périphérique
+[08:47 -> 08:52] à connecter qui suffit ensuite de renseigner sur le point d'accès.
+[08:52 -> 08:58] On a également la méthode avec le bouton poussoir où l'utilisateur presse simplement un bouton sur sa box
+[08:58 -> 09:03] et en fait de même sur son périphérique pour établir directement la connexion en WPA.
+[09:03 -> 09:07] De la même façon où on aurait entré notre mot de passe WPA.
+[09:07 -> 09:10] Alors j'ai fait une parenthèse importante par rapport à WPS.
+[09:10 -> 09:15] On dit souvent en sécurité informatique que ce qui est facile à utiliser est moins sécurisé
+[09:15 -> 09:20] et à l'inverse ce qui est difficile à utiliser est plus sécurisé.
+[09:20 -> 09:22] Et bien c'est le cas aussi pour WPS.
+[09:22 -> 09:28] On pourrait très bien imaginer que le pirate essaye de craquer le code pin qui s'affiche sur la box
+[09:28 -> 09:30] au lieu de craquer la clé WPA.
+[09:30 -> 09:34] Ce code pin étant plus facile à utiliser et donc à craquer.
+[09:34 -> 09:39] Il y aurait des chances supplémentaires pour le pirate de pouvoir entrer dans notre réseau wifi.
+[09:39 -> 09:42] Donc il n'y a pas de recommandation sur par rapport à WPS.
+[09:42 -> 09:48] C'est plus facile à utiliser mais inversement ça peut poser plus de problèmes niveau sécurité.
+[09:48 -> 09:50] Le sujet est donc assez vaste.
+[09:50 -> 09:55] On ne va pas entrer dans tout le détail wifi ici surtout comme dit qu'on est un petit peu bloqué par rapport à Cali.
+[09:55 -> 09:59] Mais il faut bien évidemment garder au chaud sans mot de passe WPA.
+[09:59 -> 10:04] Le regeneré éventuellement au bout de certains temps si on se rend compte qu'il a peut être dérobé
+[10:04 -> 10:08] que ce soit via un sniffing réseau via un logiciel comme Aircrack
+[10:08 -> 10:12] ou simplement via une personne qui se serait connectée sur notre ordinateur, sur notre box
+[10:12 -> 10:15] et qui aurait pu lire ce mot de passe WPA.
+[10:15 -> 10:18] Donc c'est un mot de passe à protéger comme tout d'autres mots de passe.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, nous allons faire une introduction à la sécurité Wi-Fi. Alors déjà qu'est-ce que le fameux Wi-Fi ? Eh bien Wi-Fi vient de wireless, fidélité en anglais et c'est un ensemble de normes concernant les réseaux sans fil. Donc on dit par extension le réseau Wi-Fi pour signifier le réseau sans fil, mais en fait Wi-Fi, c'est un nom global qui recroupe plusieurs normes. Parmi ces normes, eh bien on a 802.11b, GN, AC, etc. Au fur et à mesure que les années passent, c'est bien les normes s'enregistent, les débis augmentent notamment à travers les différentes normes, la dernière norme permet d'étendre le rayon où l'on peut détecter le réseau Wi-Fi, etc. Wi-Fi a des problématiques, ça vous vous en doutait déjà, eh bien, il y a déjà le signal, les interferences, par exemple si vous avez beaucoup de matériels électriques, des fourres, etc. entre votre box et les ordinateurs, eh bien vous avez un signal un peu plus faible, donc là on sort du cadre de la sécurité, on parle des problématiques plus générales. On a également peu de délimitations net du réseau Wi-Fi, cette façon commence en très d'un sécurité puisque nos voisins et d'autres personnes autour de la box qui peuvent très bien être à l'extérieur de la maison peuvent détecter le réseau Wi-Fi et ainsi si connecter si elles ont le mot de passe Wi-Fi. On va tout de suite en parliens en l'éteigne, mais évidemment, si ce mot de passe est facile à deviner, bien la personne pourra se connecter à notre point d'accès Wi-Fi. Il faut également savoir que la loi parle de négligeances caractérisées pour définir le fait que vous êtes responsable de votre propre réseau Wi-Fi, de la propre sécurité de ce réseau, et que si notre personne utilise votre réseau car elle aura piraté par exemple, et bien vous en êtes le responsable de ce qu'elle peut faire ensuite avec votre connection. Alors la sécurité du mot passe en question est bien en parceau en de la sécurité web ou plutôt des faiblesse de web pour wireless equivalent privacy. Le but de web était comme son nom l'a dit qu'on a anglais de faire une vie privée donc de protéger les données comme si c'était une connexion par câble wireless. Le problème c'est que ça ne l'est pas, on a assez vite remarqué que Web n'était pas une sécurité suffisante. Il a probablement encore beaucoup en tout cas trop de périphérique qui utilise la sécurité web ou le chiffrement web, mais ceci d'autre absolument être évité et on va voir pourquoi tout de suite après avec un exemple. Les problèmes de ce protocole web, eh bien c'est que le chiffrement en lui-même n'est pas très sécurisé, il est également possible de retrouver la clé, etc. En fait Web utilise l'algorithme de chiffrement RC4, ainsi qu'une somme de contrôle donc j'ai ou passé les détails dans cette vidéo pour assurer la confidentialité et l'intégrité des échanges entre machines. Le problème c'est que cette clé est statique et partagée entre toutes les machines connectées à un même modem. Et c'est cette faiblesse là qu'on peut utiliser avec des programmes spécialisés pour retrouver facilement cette clé ou une fille, autrement un dis cette clé de chiffrement WEP. Alors on a un exemple dans Cali. Alors on serait tenté sous Cali de se connecter à notre réseau wifi et de passer par la fameuse suite Aircrack, AirRudump, etc. Tous les outils spécialisés dans le cracking de CléWeb. Et bien il faut savoir que pour Cali vous n'avez pas de moyens simples et directs de vous connecter au réseau wifi sans insérer une clé USB wifi dans votre ordinateur qui soit compatible avec votre version de Cali et qui puisse vous permettre d'accéder à votre réseau wifi à partir de votre machine Cali. Je n'ai pas de clé wifi ici, je ne ferai donc pas la démonstration avec Aircrack de toute manière. Il n'y aurait pas beaucoup d'utilité à le faire, on le sait depuis des années que WEP est un chiffrement fragile et qui ne faut absolument plus l'utiliser. On verra ici une petite démonstration quand même mais avec un autre outil qui s'appelle WEP Lab. Donc je suis ici sur le site officiel et WEP Lab en fait comme il nous le dise, c'est un outil pour nous enseigner comment WEP fonctionne. Quels sont ces différents de vulnérabilité ainsi que de voir un exemple de cassage de CléWeb. Sur le lien de téléchargement, j'ai téléchargé ici le package des biens. Je vous recommande d'en faire de même, je vais ensuite placez sur le bureau. Donc c'est celui-ci et j'ai encellé la commande dpkg-doc. Donc ici dans le dossier bureau WEP Lab. Donc faites ça ou faites entrer, ça va installer WEP Lab sur notre machine Cali. Je vais plus le refaire puisque je l'ai déjà installé. Vous aurez ensuite accès à la commande Man WEP Lab où vous voyez les différents paramètres que vous pouvez saisir dans cette outil. Par exemple l'argument moins B qui est brute force et qui va lancer une attaque par force brute pour essayer de casser la CléWeb. Alors au lien d'exemple, je t'appreffue WEP Lab, moins B. Et j'ai ensuite téléchargé deux fichiers P-CAP. Donc des captures réseaux qui ont été faites par WEP Lab eux-mêmes. Ça nous évite d'avoir recapturé le trafic sur notre propre réseau Web. Et surtout qu'on ne pouvait pas directement le faire avec Cali. On va donc utiliser des fichiers déjà de tout fait. Et ces fichiers se trouvent ici dans How To Use. Vous avez les deux fichiers suivant, donc clique droit et save link à As pour l'enregistrer ensuite sur le bureau comme je l'ai fait. faisons donc un essai WEP Lab tiré 64 bits à A. Et vous voyez qu'on ne mène pas une seconde dans un trouvé la CléWeb qui est ici qu'à 51, 51, 0, 0, 0, 0, 0. Faut forcément assez évident à trouver. Mais j'ai de vous montrer que une CléWeb peut être cassée très facilement et que forcément il faudra donc passer à autre chose. Donc juste pour terminer l'exemple, j'ai passé un autre fichier qui est A-A. Et celui-ci il vous voyez qu'il prend un petit peu plus de temps. Donc vous vous dites que vous pouvez appuyer sur A toche entrée pour obtenir les statistiques. Donc vous voyez la clé qui est en train de tester. Et bien sûr, il nous a de nouveau retrouvé la CléWeb qui est ici 71, 71, 71, 0, 0, 0. Alors, voyons donc comment on peut améliorer cette sécurité WIFI. Et bien on a tout de suite WPA qui doit venir à l'esprit pour WIFI Protected Access. WPA a un meilleur chiffrement que WEP, on parle du protocole T-Chip. Alors simplement WPA permet d'utiliser une clé par machine connectée à un réseau et non pas la même clé pour tout le monde. De plus la taille du vecteur d'initialisation. Donc là c'est des notions de cryptographie dont je n'ai pas entré dans le détail dans cette vidéo. Il faut savoir que la clé est doublée, le vecteur d'initialisation est doublée. Ce sont des concepts un peu plus techniques, je l'admets. Mais on somme WPA à meilleur grandement la sécurité WEP. WPA supportait également le chiffrement AES pour Advanced Inclusion Standard, qui est un algorithme de chiffrement symétrique très puissant et même approuvé par la NSA, National Security Agency. C'est donc un des protocoles les plus utilisées et considérées comme les plus sûrs. Donc comment je l'ai dit avant, il supportait également des clés plus longues et on a même eu une amélioration de WPA lui-même qui est WPA 2. WPA 2 off une sécurité et une mobilité plus efficace grâce à l'authentification du client indépendamment du lieu où il se trouve. On a également une intégrité et une conflitsion solitaire garantie par un mécanisme de distribution dynamique des clés. En somme WPA 2 est largement recommandée par rapport à WEP mais également par rapport à WPA. Alors je vous l'ai également parlé de la connexion à un point d'accès. En introduisant la notion déjà de SSID pour service 7ID, c'est en fait le nom d'une autre réseau. On a besoin de celui-ci pour se connecter à ce fameux point d'accès par exemple à notre box et on a également besoin du mot de passe WPA 2 de préférence. Mais il existe une alternative, une connexion plus simple avec ce qu'on appelle WPS pour wireless protected setup. Le protocole WPS permet de simplifier la configuration de la sécurité des réseaux sans fil. On lui d'avoir à taper une grande clé WPA en fait un des fautes 3 fois et on réessayant pour se connecter enfin en réseau. Et bien celui-ci rend les choses beaucoup plus fasties la utilisée. Alors il y a plusieurs méthodes, on va parler des deux principales. La première c'est la méthode de pin où il y a par exemple un numéro sur l'écran du périphérique à connecter qui suffit ensuite de renseigner sur le point d'accès. On a également la méthode avec le bouton poussoir où l'utilisateur presse simplement un bouton sur sa box et en fait de même sur son périphérique pour établir directement la connexion en WPA. De la même façon où on aurait entré notre mot de passe WPA. Alors j'ai fait une parenthèse importante par rapport à WPS. On dit souvent en sécurité informatique que ce qui est facile à utiliser est moins sécurisé et à l'inverse ce qui est difficile à utiliser est plus sécurisé. Et bien c'est le cas aussi pour WPS. On pourrait très bien imaginer que le pirate essaye de craquer le code pin qui s'affiche sur la box au lieu de craquer la clé WPA. Ce code pin étant plus facile à utiliser et donc à craquer. Il y aurait des chances supplémentaires pour le pirate de pouvoir entrer dans notre réseau wifi. Donc il n'y a pas de recommandation sur par rapport à WPS. C'est plus facile à utiliser mais inversement ça peut poser plus de problèmes niveau sécurité. Le sujet est donc assez vaste. On ne va pas entrer dans tout le détail wifi ici surtout comme dit qu'on est un petit peu bloqué par rapport à Cali. Mais il faut bien évidemment garder au chaud sans mot de passe WPA. Le regeneré éventuellement au bout de certains temps si on se rend compte qu'il a peut être dérobé que ce soit via un sniffing réseau via un logiciel comme Aircrack ou simplement via une personne qui se serait connectée sur notre ordinateur, sur notre box et qui aurait pu lire ce mot de passe WPA. Donc c'est un mot de passe à protéger comme tout d'autres mots de passe.

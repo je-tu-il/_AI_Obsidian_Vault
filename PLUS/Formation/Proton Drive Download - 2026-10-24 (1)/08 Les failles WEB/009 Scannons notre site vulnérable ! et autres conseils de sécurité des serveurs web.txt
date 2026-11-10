@@ -1,0 +1,214 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 009 Scannons notre site vulnérable ! et autres conseils de sécurité des serveurs web.mp4
+# Généré le : 2026-10-26 17:14:12 via Faster-Whisper (base)
+# Durée audio : 12:08 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:06] Dans cette vidéo, je vous propose de tester VUNY web avec le scanner de sécurité OASP-ZAP
+[00:06 -> 00:11] dont on a déjà parlé précédemment pour voir s'ils détectent bien les vulnérabilités qu'on a vu
+[00:11 -> 00:15] ou s'ils en détectent d'autres et ainsi de conclure sur ces FI Web.
+[00:15 -> 00:19] On en profitera également pour faire un point sur la sécurité des server web.
+[00:19 -> 00:25] On a d'une part la sécurité d'un site web, donc concrètement avec les FI Web, qui fait 16 par exemple.
+[00:25 -> 00:32] On a la sécurité du côté du server web où cette situation va s'occuper des redirrections de HTTPS,
+[00:32 -> 00:35] du listing ou non des répertoires, etc.
+[00:35 -> 00:48] On commence par lancer OASP-ZAP, donc il est dans application web OASP-ZAP.
+[00:48 -> 00:52] On va pas sauver des sessions, pour l'instant, on clique sur démarrer.
+[00:52 -> 01:00] On est en train de réciter l'hocale, 1.0.1, et donc c'était dans le répertoire DEMO.
+[01:00 -> 01:12] Et je clique sur ATTACKER et on va voir ce que ça nous donne.
+[01:12 -> 01:19] Le scan c'est terminé et on voit qu'il nous a bien détecté les FI XSS Reflechix est stocké.
+[01:19 -> 01:24] Donc Reflechix par exemple dans la page article.php.
+[01:24 -> 01:26] On a également du stocker.
+[01:26 -> 01:32] Par exemple, quand on avait vu dans les commentaires, là où on peut poster un commentaire ou un pseudo,
+[01:32 -> 01:35] avec un code j'avais un script définit qui nous l'en serait bien une alerte.
+[01:35 -> 01:40] Par exemple dans ce cas où on mettrai une alerte ou en tout cas on pourrait exécuter n'importe quel code sur la page.
+[01:40 -> 01:43] Donc ça va bien détecter les deux FI XSS.
+[01:43 -> 01:46] On a également l'injection SQL ici.
+[01:46 -> 01:52] On avait fait dans la page Administrator, là où on se connectait et on pouvait accéder à la base donnée
+[01:52 -> 01:54] et même récupérer les mots de passe de Administrator.
+[01:54 -> 01:56] Donc c'est pareil, on a bien trouvé ici.
+[01:56 -> 02:01] On a également la FI INCLUDE avec la page IGALGALRI.PHP ici,
+[02:01 -> 02:06] où on avait pu inclure n'importe quel autre page du serveur dont on a les droits.
+[02:06 -> 02:08] Par exemple, il a détecté.
+[02:08 -> 02:13] On a également du débordement de tampons ici, donc c'est un peu lié à la même problématique.
+[02:13 -> 02:19] Ou cette fois-ci on peut rentrer une grande valeur à la place de la requête.
+[02:19 -> 02:21] Classique qui devrait être regalerie.
+[02:21 -> 02:23] Et cette fois-ci ça fait planter le serveur.
+[02:23 -> 02:28] On voit qu'il y a une erreur interne 500 qui pourrait signifier une erreur de débordement de tampons.
+[02:28 -> 02:30] Pour expliquer un petit peu le débordement de tampons,
+[02:30 -> 02:33] il faut savoir que dans les langages compilés comme c,
+[02:33 -> 02:35] il y a bien le système ALU,
+[02:35 -> 02:38] une certaine quantité de mémoire à une certaine variable.
+[02:38 -> 02:43] Si maintenant la quantité ALUÉ est plus petite que la taille de la variable,
+[02:43 -> 02:47] et bien la variable lorsqu'elle va être entrée dans cette espace ALUÉ,
+[02:47 -> 02:48] elle va déborder.
+[02:48 -> 02:50] C'est pour ça qu'on a le débordement de tampons
+[02:50 -> 02:56] et elle peut écrire sur d'autres variables et ainsi présenter une faille de sécurité.
+[02:56 -> 02:58] On a une autre erreur qui est liée,
+[02:58 -> 03:01] donc c'est avec le format de chaîne où ici vous voyez que cette fois-ci,
+[03:01 -> 03:03] on a réussi à incurre des symboles spéciaux
+[03:03 -> 03:07] et que nous dit que le script a fermé la connexion sur un slash pour 100S.
+[03:07 -> 03:11] Donc là encore on pourrait passer outre certaines mesures de sécurité
+[03:11 -> 03:14] en passant par des caractères spéciaux et d'autres choses comme ça.
+[03:14 -> 03:17] Donc ça serait éventuellement bien de les sécuriser aussi
+[03:17 -> 03:20] en filtreant ces caractères spéciaux en les échappant
+[03:20 -> 03:24] et en s'assurant que la taille de la variable reste suffisamment petite
+[03:24 -> 03:27] puisqu'effectivement on n'aura pas besoin d'entrer des pages
+[03:27 -> 03:30] avec une énorme chaîne de caractère puisqu'on veut juste gallery.
+[03:30 -> 03:35] Par exemple, ici on a également le répertoir d'un allégation qui est visible.
+[03:35 -> 03:37] Alors ça c'est un autre problème dont on n'a pas parlé
+[03:37 -> 03:40] puisqu'en dit qu'il est plutôt lié au server web,
+[03:40 -> 03:43] c'est que n'importe quel dossier, donc ici il a trouvé 4.
+[03:43 -> 03:46] N'importe quel dossier qu'on pourrait deviner tout simplement.
+[03:46 -> 03:49] Et bien on peut les afficher directement dans l'URL,
+[03:49 -> 03:54] on peut les taper directement dans l'URL et on peut afficher le contenu de ce répertoir.
+[03:54 -> 03:57] Là encore, si on a un fichier sensible qui est placé ici,
+[03:57 -> 03:59] alors qu'on se dit qu'on ne fait pas de lien vers ce fichier,
+[03:59 -> 04:01] donc il n'y aura pas moyen de le trouver.
+[04:01 -> 04:06] Et bien si puisqu'on peut lister le contenu de dossier ici à cette G.S.
+[04:06 -> 04:09] Et donc afficher les scripts du site.
+[04:09 -> 04:12] On va voir comment corriger cela dans un instant.
+[04:12 -> 04:17] En a également le X-Frame Options Hader qui n'est pas définie.
+[04:17 -> 04:20] Cela permet de lutter contre le clic jacking.
+[04:20 -> 04:22] On a parlé lors de l'ingénierie sociale
+[04:22 -> 04:27] où une personne pourrait très bien insérer notre site dans son site.
+[04:27 -> 04:30] Et bien ici on va pouvoir donner une instruction X-Frame Options
+[04:30 -> 04:34] pour éviter que notre site puisse être inclus dans notre site.
+[04:34 -> 04:36] Les autres erreurs sont un peu moins risqués.
+[04:36 -> 04:40] On a par exemple coquise avec le drapeau, le flag, acheté de l'EPON-LI,
+[04:40 -> 04:42] qui n'est pas définie.
+[04:42 -> 04:46] Cela permet d'éviter qu'un coquit se retrouve utilisée à l'intérieur d'un script.
+[04:46 -> 04:48] Par exemple avec une file XSS,
+[04:48 -> 04:51] où on pourrait récupérer les fameux coquises de l'administreateur.
+[04:51 -> 04:54] Si les coquises sont protégées par ce drapeau,
+[04:54 -> 04:57] on ne peut que l'éregurer par HTTP et ainsi pas par le script.
+[04:57 -> 05:00] C'est une protection supplémentaire contre la file XSS par exemple.
+[05:00 -> 05:04] On ne va pas parler de toutes les autres erreurs.
+[05:04 -> 05:07] Ici, comme vous dis, c'est avec les vis ailles versions dans un explorer
+[05:07 -> 05:10] où on peut potentiellement interpréter et afficher du contenu
+[05:10 -> 05:12] de un autre type que celui déclaré.
+[05:12 -> 05:15] On a également la protection XSS d'une navigateur internet
+[05:15 -> 05:18] qu'on peut activer avec XSS protection.
+[05:18 -> 05:20] Donc ça c'est pareil, c'est pour indiquer directement
+[05:20 -> 05:24] un navigateur de protéger l'internote contre ce type de file.
+[05:24 -> 05:27] Et on a la saisisse, ce mieux automatique de mode passe.
+[05:27 -> 05:29] Ce n'est pas un gros gros problème,
+[05:29 -> 05:31] mais lentiellement on pourra aussi le bloquer
+[05:31 -> 05:34] si jamais on a vraiment besoin d'entrer un mode passe sécurisé
+[05:34 -> 05:35] et surtout d'entrer en ça.
+[05:35 -> 05:37] Ta blo de bord, très sécurisée,
+[05:37 -> 05:39] où les modes passent une doivent-être une doivent-absolument
+[05:39 -> 05:41] paraître stockés dans des navigateurs.
+[05:41 -> 05:47] Alors je vous ai préparé ici un fichier point HT-AXSS.
+[05:47 -> 05:50] Le fichier point HT-AXSS est propre serveur web à pâche
+[05:50 -> 05:53] et il permet de définir quelques directives
+[05:53 -> 05:56] pour ce serveur web afin de protéger par exemple notre site
+[05:56 -> 05:58] mais aussi de faire des redirections,
+[05:58 -> 06:00] de gérer tout ce qui est le cache.
+[06:00 -> 06:02] On va ici s'attarder ce l'aspect sécurité uniquement,
+[06:02 -> 06:05] où justement je vous ai préparé quelques directives,
+[06:05 -> 06:08] par exemple l'inti-clic-jacking dont on vient de parler,
+[06:08 -> 06:12] où on définit un header, donc un en tête HTTP,
+[06:12 -> 06:15] où on dit X-Frame options et Same Origin.
+[06:15 -> 06:18] C'est à dire que notre site ne pourra plus être inclus
+[06:18 -> 06:21] dans un autre site puisque l'origine n'est pas la même.
+[06:21 -> 06:24] On a également ici options, au moins indexes,
+[06:24 -> 06:27] qui permet d'éviter l'affichage des répertoires
+[06:27 -> 06:29] dont on parlait également.
+[06:29 -> 06:33] Ici vous avez la sécurité elle-même du fichier HT-AXSS
+[06:33 -> 06:36] et vous avez également l'affichage publique de la version du serveur
+[06:36 -> 06:39] qu'on va éviter avec serveur signature off.
+[06:39 -> 06:42] J'aimerais tout de suite comment ça fonctionne lorsqu'on voit
+[06:42 -> 06:44] la signature du serveur.
+[06:44 -> 06:47] J'ai également placé un code pour passer le site en HTTP-S.
+[06:47 -> 06:50] J'ai mis ici configuration appropriée
+[06:50 -> 06:53] puisque dans mon cas je n'ai pas de certificat auto-généré.
+[06:53 -> 06:55] Je vous donnerai les liens pour le faire.
+[06:55 -> 06:58] Si vous avez envie de passer votre site en HTTP-S
+[06:58 -> 07:02] et enfin un petit code pour vous montrer
+[07:02 -> 07:05] que vous pouvez également bloquer l'éventuel scanner de vulnérabilité.
+[07:05 -> 07:08] Ici acunetics wieferler.com
+[07:08 -> 07:11] en utilisant ce moteur de réécriture d'appache
+[07:11 -> 07:15] pour lui dire que si jamais une requête vient d'un scanner de vulnérabilité
+[07:15 -> 07:17] et bien on lui empêche l'accès.
+[07:17 -> 07:21] Donc dans le site vulné web et par exemple si je vais
+[07:21 -> 07:23] sur le dossier asset,
+[07:23 -> 07:27] vous voyez c'est ça le listing de répertoir.
+[07:27 -> 07:30] C'est qu'on peut voir tout ce qui s'affiche tous les dossiers,
+[07:30 -> 07:31] toute l'architecture du site.
+[07:31 -> 07:34] Si il n'y a pas de fichier index.php ou index.html.
+[07:34 -> 07:38] Le problème c'est que le pirate pourrait très bien fouiller dans ses dossiers
+[07:38 -> 07:40] et trouver toutes sortes de fichiers sur notre site.
+[07:41 -> 07:45] Ici vous avez également la fichage de la signature du serveur.
+[07:45 -> 07:50] Un pirate là encore peut se servir de cette version d'appache 2.4.25 sur des biens
+[07:50 -> 07:54] et potentiellement chercher des vulnérabilités concernant cette version.
+[07:54 -> 07:57] Donc il est également important de ne pas afficher cette version
+[07:57 -> 07:59] et de ne pas afficher le listing des répertoirs.
+[07:59 -> 08:04] Alors mettez en place notre fichier htaccess.
+[08:04 -> 08:10] Pour cela on se rend à bord dans le fichier ectapage2.conf.
+[08:10 -> 08:13] C'est le fichier de configuration de la page qui nous dit
+[08:13 -> 08:17] que pour le répertoir var WWL, là où se trouve notre site
+[08:17 -> 08:19] et bien on n'autogise pas la réécriture.
+[08:19 -> 08:24] Allo override non. Cela nous dit que le fichier htaccess ne sera pas pris en compte
+[08:24 -> 08:28] mais seulement se commet ici directement dans le fichier de configuration principal.
+[08:28 -> 08:30] On va peut-être un petit peu plus souple.
+[08:30 -> 08:34] On veut donc que suivez notre fichier htaccess et ici on va devoir autogiser
+[08:34 -> 08:36] la prise en compte du fichier htaccess.
+[08:37 -> 08:42] On va donc qui est placé au-le à la place de non et on se regarde.
+[08:42 -> 08:44] Pour que ceci soit pris en compte,
+[08:44 -> 08:47] on va devoir redémarrer à page.
+[08:47 -> 08:55] Donc service à page 2 et restart s'enfuient entrés.
+[08:55 -> 08:58] Le fichier htaccess est à présent pris en compte.
+[08:58 -> 09:02] Je n'ai pas parlé mais il faut bien dedu l'inclure dans la racine du site.
+[09:02 -> 09:07] Donc ici je suis dans var WWL, html, d'émo.
+[09:07 -> 09:13] Et quand vous pouvez l'ouar ici, je l'ai placé avec tous les autres deux fichiers du site.
+[09:13 -> 09:17] Il n'oublie pas le point devant, c'est un point htaccess de c2s.
+[09:17 -> 09:20] Il vous faudra également avec la page activée,
+[09:20 -> 09:25] certains modules puisque par exemple on fait de la réécriture ici
+[09:25 -> 09:29] donc on a le LiveWide Engine donc il faut activer le module de réécriture.
+[09:29 -> 09:32] On a également le module dans tête ici qu'on devra activer.
+[09:32 -> 09:36] Pour faire c'est simple, vous avez la commande A, T, N, mod.
+[09:36 -> 09:41] A, D, N, mod. Et si vous avez Hedder,
+[09:41 -> 09:45] alors c'est Hedder avec un S,
+[09:45 -> 09:47] alors donc je l'ai déjà activé.
+[09:47 -> 09:51] Et vous avez Revewrite.
+[09:51 -> 09:54] Une fois que vous avez activé, vous pouvez encore une fois redémarir à page pour être sûr
+[09:54 -> 09:57] que les modifications soient bien prises en compte.
+[09:57 -> 10:00] Et à présent si on actualise notre dossier à cette,
+[10:00 -> 10:03] vous voyez qu'on a Farbidden qui s'affiche,
+[10:03 -> 10:06] on a plus le droit de lire le contenu du répertoire
+[10:06 -> 10:08] et on a déjà mis une barrière de sécurité supplémentaire.
+[10:08 -> 10:12] Les autres directives d'efficier HT-AXC sont également prises en compte.
+[10:12 -> 10:16] Par exemple on ne pourra plus afficher cette page dans une autre page
+[10:16 -> 10:18] et on évisera le TikTok Jacking.
+[10:18 -> 10:20] La version de le Server Web ne s'affiche plus.
+[10:20 -> 10:23] Et ici on a donc évité les redir actions à archer par deux fois vous le montrez.
+[10:23 -> 10:28] Mais bien entendu vous pouvez tester de votre côté avec un autre RIFER verre si vous avez l'envie.
+[10:28 -> 10:34] Alors ici je ne gratte que la surface de tout ce qui a à voir avec la sécurité Web et des Server Web.
+[10:34 -> 10:38] Il faut savoir qu'il y a beaucoup de documentations en ligne à jour.
+[10:38 -> 10:41] Et c'est pour ça que je préfère vous diriger vers une documentation
+[10:41 -> 10:44] plutôt que de vous donner quelque chose qui ne sera pas stable dans l'étan.
+[10:44 -> 10:49] Ici par exemple vous avez le lien Security Tips sur le site officielappache.org
+[10:49 -> 10:53] qui vous indique beaucoup plus de conseils pour la sécurité de la page.
+[10:53 -> 10:56] Par exemple maintenir le Server à jour.
+[10:56 -> 10:59] A propos de cela vous pouvez faire en ligne de commande
+[10:59 -> 11:04] à page 2.0 pour obtenir la version.
+[11:04 -> 11:07] Donc on a déjà vu avant c'était à 2.4.25.
+[11:07 -> 11:10] Qui date ici du 21.12 de 2016.
+[11:10 -> 11:16] Vous pouvez toujours faire Sud-O-UpGate Update
+[11:16 -> 11:21] et Sud-O-UpGate-Apple-Ride à page pour mettre à jour concrètement ce Server Web.
+[11:21 -> 11:28] Donc les dînes de service qui sont aussi un problème de sécurité dans le sens
+[11:28 -> 11:31] ou on a l'un autre Server Web qui peut être indispensable.
+[11:31 -> 11:35] Donc c'est en plus un problème pour l'entreprise elle-même
+[11:35 -> 11:40] puisque tous les services sont mises à mal si on n'a plus de machines qui répond.
+[11:40 -> 11:44] Vous avez donc les permissions ici, les inclusions, les scripts CGI.
+[11:44 -> 11:47] Si vous en avez, c'est un document que je vous encourage à lire.
+[11:47 -> 11:50] Par exemple pour celui sur la sécurité PHP,
+[11:50 -> 11:55] ou encore en français vous avez beaucoup d'informations pour limiter le risque de sécurité.
+[11:55 -> 11:57] Et qui sont peut-être plus adaptés à votre cas,
+[11:57 -> 12:01] puisque il n'est pas nécessaire d'appliquer tous les concepts de sécurité,
+[12:01 -> 12:04] mais de bien comprendre ce qui nous faut pour notre site Web,
+[12:04 -> 12:07] pour notre Server Web et les mettre en place concrètement.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, je vous propose de tester VUNY web avec le scanner de sécurité OASP-ZAP dont on a déjà parlé précédemment pour voir s'ils détectent bien les vulnérabilités qu'on a vu ou s'ils en détectent d'autres et ainsi de conclure sur ces FI Web. On en profitera également pour faire un point sur la sécurité des server web. On a d'une part la sécurité d'un site web, donc concrètement avec les FI Web, qui fait 16 par exemple. On a la sécurité du côté du server web où cette situation va s'occuper des redirrections de HTTPS, du listing ou non des répertoires, etc. On commence par lancer OASP-ZAP, donc il est dans application web OASP-ZAP. On va pas sauver des sessions, pour l'instant, on clique sur démarrer. On est en train de réciter l'hocale, 1.0.1, et donc c'était dans le répertoire DEMO. Et je clique sur ATTACKER et on va voir ce que ça nous donne. Le scan c'est terminé et on voit qu'il nous a bien détecté les FI XSS Reflechix est stocké. Donc Reflechix par exemple dans la page article.php. On a également du stocker. Par exemple, quand on avait vu dans les commentaires, là où on peut poster un commentaire ou un pseudo, avec un code j'avais un script définit qui nous l'en serait bien une alerte. Par exemple dans ce cas où on mettrai une alerte ou en tout cas on pourrait exécuter n'importe quel code sur la page. Donc ça va bien détecter les deux FI XSS. On a également l'injection SQL ici. On avait fait dans la page Administrator, là où on se connectait et on pouvait accéder à la base donnée et même récupérer les mots de passe de Administrator. Donc c'est pareil, on a bien trouvé ici. On a également la FI INCLUDE avec la page IGALGALRI.PHP ici, où on avait pu inclure n'importe quel autre page du serveur dont on a les droits. Par exemple, il a détecté. On a également du débordement de tampons ici, donc c'est un peu lié à la même problématique. Ou cette fois-ci on peut rentrer une grande valeur à la place de la requête. Classique qui devrait être regalerie. Et cette fois-ci ça fait planter le serveur. On voit qu'il y a une erreur interne 500 qui pourrait signifier une erreur de débordement de tampons. Pour expliquer un petit peu le débordement de tampons, il faut savoir que dans les langages compilés comme c, il y a bien le système ALU, une certaine quantité de mémoire à une certaine variable. Si maintenant la quantité ALUÉ est plus petite que la taille de la variable, et bien la variable lorsqu'elle va être entrée dans cette espace ALUÉ, elle va déborder. C'est pour ça qu'on a le débordement de tampons et elle peut écrire sur d'autres variables et ainsi présenter une faille de sécurité. On a une autre erreur qui est liée, donc c'est avec le format de chaîne où ici vous voyez que cette fois-ci, on a réussi à incurre des symboles spéciaux et que nous dit que le script a fermé la connexion sur un slash pour 100S. Donc là encore on pourrait passer outre certaines mesures de sécurité en passant par des caractères spéciaux et d'autres choses comme ça. Donc ça serait éventuellement bien de les sécuriser aussi en filtreant ces caractères spéciaux en les échappant et en s'assurant que la taille de la variable reste suffisamment petite puisqu'effectivement on n'aura pas besoin d'entrer des pages avec une énorme chaîne de caractère puisqu'on veut juste gallery. Par exemple, ici on a également le répertoir d'un allégation qui est visible. Alors ça c'est un autre problème dont on n'a pas parlé puisqu'en dit qu'il est plutôt lié au server web, c'est que n'importe quel dossier, donc ici il a trouvé 4. N'importe quel dossier qu'on pourrait deviner tout simplement. Et bien on peut les afficher directement dans l'URL, on peut les taper directement dans l'URL et on peut afficher le contenu de ce répertoir. Là encore, si on a un fichier sensible qui est placé ici, alors qu'on se dit qu'on ne fait pas de lien vers ce fichier, donc il n'y aura pas moyen de le trouver. Et bien si puisqu'on peut lister le contenu de dossier ici à cette G.S. Et donc afficher les scripts du site. On va voir comment corriger cela dans un instant. En a également le X-Frame Options Hader qui n'est pas définie. Cela permet de lutter contre le clic jacking. On a parlé lors de l'ingénierie sociale où une personne pourrait très bien insérer notre site dans son site. Et bien ici on va pouvoir donner une instruction X-Frame Options pour éviter que notre site puisse être inclus dans notre site. Les autres erreurs sont un peu moins risqués. On a par exemple coquise avec le drapeau, le flag, acheté de l'EPON-LI, qui n'est pas définie. Cela permet d'éviter qu'un coquit se retrouve utilisée à l'intérieur d'un script. Par exemple avec une file XSS, où on pourrait récupérer les fameux coquises de l'administreateur. Si les coquises sont protégées par ce drapeau, on ne peut que l'éregurer par HTTP et ainsi pas par le script. C'est une protection supplémentaire contre la file XSS par exemple. On ne va pas parler de toutes les autres erreurs. Ici, comme vous dis, c'est avec les vis ailles versions dans un explorer où on peut potentiellement interpréter et afficher du contenu de un autre type que celui déclaré. On a également la protection XSS d'une navigateur internet qu'on peut activer avec XSS protection. Donc ça c'est pareil, c'est pour indiquer directement un navigateur de protéger l'internote contre ce type de file. Et on a la saisisse, ce mieux automatique de mode passe. Ce n'est pas un gros gros problème, mais lentiellement on pourra aussi le bloquer si jamais on a vraiment besoin d'entrer un mode passe sécurisé et surtout d'entrer en ça. Ta blo de bord, très sécurisée, où les modes passent une doivent-être une doivent-absolument paraître stockés dans des navigateurs. Alors je vous ai préparé ici un fichier point HT-AXSS. Le fichier point HT-AXSS est propre serveur web à pâche et il permet de définir quelques directives pour ce serveur web afin de protéger par exemple notre site mais aussi de faire des redirections, de gérer tout ce qui est le cache. On va ici s'attarder ce l'aspect sécurité uniquement, où justement je vous ai préparé quelques directives, par exemple l'inti-clic-jacking dont on vient de parler, où on définit un header, donc un en tête HTTP, où on dit X-Frame options et Same Origin. C'est à dire que notre site ne pourra plus être inclus dans un autre site puisque l'origine n'est pas la même. On a également ici options, au moins indexes, qui permet d'éviter l'affichage des répertoires dont on parlait également. Ici vous avez la sécurité elle-même du fichier HT-AXSS et vous avez également l'affichage publique de la version du serveur qu'on va éviter avec serveur signature off. J'aimerais tout de suite comment ça fonctionne lorsqu'on voit la signature du serveur. J'ai également placé un code pour passer le site en HTTP-S. J'ai mis ici configuration appropriée puisque dans mon cas je n'ai pas de certificat auto-généré. Je vous donnerai les liens pour le faire. Si vous avez envie de passer votre site en HTTP-S et enfin un petit code pour vous montrer que vous pouvez également bloquer l'éventuel scanner de vulnérabilité. Ici acunetics wieferler.com en utilisant ce moteur de réécriture d'appache pour lui dire que si jamais une requête vient d'un scanner de vulnérabilité et bien on lui empêche l'accès. Donc dans le site vulné web et par exemple si je vais sur le dossier asset, vous voyez c'est ça le listing de répertoir. C'est qu'on peut voir tout ce qui s'affiche tous les dossiers, toute l'architecture du site. Si il n'y a pas de fichier index.php ou index.html. Le problème c'est que le pirate pourrait très bien fouiller dans ses dossiers et trouver toutes sortes de fichiers sur notre site. Ici vous avez également la fichage de la signature du serveur. Un pirate là encore peut se servir de cette version d'appache 2.4.25 sur des biens et potentiellement chercher des vulnérabilités concernant cette version. Donc il est également important de ne pas afficher cette version et de ne pas afficher le listing des répertoirs. Alors mettez en place notre fichier htaccess. Pour cela on se rend à bord dans le fichier ectapage2.conf. C'est le fichier de configuration de la page qui nous dit que pour le répertoir var WWL, là où se trouve notre site et bien on n'autogise pas la réécriture. Allo override non. Cela nous dit que le fichier htaccess ne sera pas pris en compte mais seulement se commet ici directement dans le fichier de configuration principal. On va peut-être un petit peu plus souple. On veut donc que suivez notre fichier htaccess et ici on va devoir autogiser la prise en compte du fichier htaccess. On va donc qui est placé au-le à la place de non et on se regarde. Pour que ceci soit pris en compte, on va devoir redémarrer à page. Donc service à page 2 et restart s'enfuient entrés. Le fichier htaccess est à présent pris en compte. Je n'ai pas parlé mais il faut bien dedu l'inclure dans la racine du site. Donc ici je suis dans var WWL, html, d'émo. Et quand vous pouvez l'ouar ici, je l'ai placé avec tous les autres deux fichiers du site. Il n'oublie pas le point devant, c'est un point htaccess de c2s. Il vous faudra également avec la page activée, certains modules puisque par exemple on fait de la réécriture ici donc on a le LiveWide Engine donc il faut activer le module de réécriture. On a également le module dans tête ici qu'on devra activer. Pour faire c'est simple, vous avez la commande A, T, N, mod. A, D, N, mod. Et si vous avez Hedder, alors c'est Hedder avec un S, alors donc je l'ai déjà activé. Et vous avez Revewrite. Une fois que vous avez activé, vous pouvez encore une fois redémarir à page pour être sûr que les modifications soient bien prises en compte. Et à présent si on actualise notre dossier à cette, vous voyez qu'on a Farbidden qui s'affiche, on a plus le droit de lire le contenu du répertoire et on a déjà mis une barrière de sécurité supplémentaire. Les autres directives d'efficier HT-AXC sont également prises en compte. Par exemple on ne pourra plus afficher cette page dans une autre page et on évisera le TikTok Jacking. La version de le Server Web ne s'affiche plus. Et ici on a donc évité les redir actions à archer par deux fois vous le montrez. Mais bien entendu vous pouvez tester de votre côté avec un autre RIFER verre si vous avez l'envie. Alors ici je ne gratte que la surface de tout ce qui a à voir avec la sécurité Web et des Server Web. Il faut savoir qu'il y a beaucoup de documentations en ligne à jour. Et c'est pour ça que je préfère vous diriger vers une documentation plutôt que de vous donner quelque chose qui ne sera pas stable dans l'étan. Ici par exemple vous avez le lien Security Tips sur le site officielappache.org qui vous indique beaucoup plus de conseils pour la sécurité de la page. Par exemple maintenir le Server à jour. A propos de cela vous pouvez faire en ligne de commande à page 2.0 pour obtenir la version. Donc on a déjà vu avant c'était à 2.4.25. Qui date ici du 21.12 de 2016. Vous pouvez toujours faire Sud-O-UpGate Update et Sud-O-UpGate-Apple-Ride à page pour mettre à jour concrètement ce Server Web. Donc les dînes de service qui sont aussi un problème de sécurité dans le sens ou on a l'un autre Server Web qui peut être indispensable. Donc c'est en plus un problème pour l'entreprise elle-même puisque tous les services sont mises à mal si on n'a plus de machines qui répond. Vous avez donc les permissions ici, les inclusions, les scripts CGI. Si vous en avez, c'est un document que je vous encourage à lire. Par exemple pour celui sur la sécurité PHP, ou encore en français vous avez beaucoup d'informations pour limiter le risque de sécurité. Et qui sont peut-être plus adaptés à votre cas, puisque il n'est pas nécessaire d'appliquer tous les concepts de sécurité, mais de bien comprendre ce qui nous faut pour notre site Web, pour notre Server Web et les mettre en place concrètement.

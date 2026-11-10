@@ -1,0 +1,532 @@
+1
+00:00:00,000 --> 00:00:07,000
+Parlons à présent des concepts de sécurité ou des approches que l'on peut mettre en place vis à vis
+
+2
+00:00:07,000 --> 00:00:10,000
+d'un projet de sécurisation d'un système.
+
+3
+00:00:10,000 --> 00:00:14,000
+Alors assurez vous a en fait un petit peu de théorie pour l'instant, mais on va passer à la pratique
+
+4
+00:00:14,000 --> 00:00:14,000
+plus tard.
+
+5
+00:00:14,000 --> 00:00:18,000
+Il y a juste des choses qu'il faut quand même voir et comprendre avant de pouvoir continuer.
+
+6
+00:00:21,000 --> 00:00:22,000
+Et pour cela, justement, qui?
+
+7
+00:00:22,000 --> 00:00:23,000
+Quoi, comment?
+
+8
+00:00:23,000 --> 00:00:31,000
+Voici un petit diagramme qui représente typiquement des biens des acteurs dans le monde numérique d'aujourd'hui.
+
+9
+00:00:31,000 --> 00:00:36,000
+Et par exemple, on pourrait imaginer une entreprise ici dans cette démonstration, vous avez donc tout
+
+10
+00:00:36,000 --> 00:00:36,000
+en bas.
+
+11
+00:00:37,000 --> 00:00:40,000
+Ce qu'on appelle les biens, ce sont les données à proprement parler.
+
+12
+00:00:40,000 --> 00:00:45,000
+Par exemple, une photo par exemple, une information, par exemple une adresse email, peu importe.
+
+13
+00:00:45,000 --> 00:00:46,000
+Photos, vidéos.
+
+14
+00:00:46,000 --> 00:00:51,000
+Vous voyez qu'on inclut ici la donnée brute autour de celle ci?
+
+15
+00:00:51,000 --> 00:00:53,000
+Eh bien, on a la couche de sécurité.
+
+16
+00:00:53,000 --> 00:00:55,000
+On va essayer de sécuriser nos données.
+
+17
+00:00:56,000 --> 00:00:59,000
+Et par défaut, lorsqu'on pense à la sécurité d'une donnée, eh bien on a le chiffrement.
+
+18
+00:00:59,000 --> 00:01:04,000
+On va essayer de les rendre inaccessibles aux personnes non autorisées.
+
+19
+00:01:04,000 --> 00:01:09,000
+On peut parler également des antivirus qui vont essayer de protéger nos données contre des éventuelles
+
+20
+00:01:09,000 --> 00:01:11,000
+menaces qui aimeraient les récupérer.
+
+21
+00:01:11,000 --> 00:01:14,000
+On passe ensuite à la couche encore au dessus.
+
+22
+00:01:14,000 --> 00:01:15,000
+C'est les menaces.
+
+23
+00:01:16,000 --> 00:01:23,000
+Les menaces essayent en fin de compte de corrompre notre sécurité pour accéder à nos biens et c'est
+
+24
+00:01:23,000 --> 00:01:26,000
+à ce moment là, entre les deux que l'on a les vulnérabilités.
+
+25
+00:01:26,000 --> 00:01:28,000
+On va beaucoup en parler pendant ce cours.
+
+26
+00:01:28,000 --> 00:01:34,000
+Les vulnérabilités sans effectivement des sommes ou des multiplications entre les menaces qui visent
+
+27
+00:01:34,000 --> 00:01:40,000
+des données et les problèmes de sécurité potentiels qui permettent d'accéder à ces données.
+
+28
+00:01:41,000 --> 00:01:43,000
+Parmi les menaces, j'ai noté ici malware.
+
+29
+00:01:43,000 --> 00:01:48,000
+Ce ne sont pas seulement des virus informatiques, mais aussi des procédés, des techniques de piratage
+
+30
+00:01:48,000 --> 00:01:51,000
+qui vont donc essayer d'attraper comme je le disais nos données.
+
+31
+00:01:52,000 --> 00:01:54,000
+Et enfin tout autour on a la couche adversaire.
+
+32
+00:01:54,000 --> 00:02:01,000
+Qui sont les personnes en tant que telle qui vont utiliser les menaces pour percer notre sécurité et
+
+33
+00:02:01,000 --> 00:02:02,000
+accéder à nos biens?
+
+34
+00:02:02,000 --> 00:02:07,000
+Les adversaires sont donc naturellement tous les pirates informatiques, les espions, les attaquants.
+
+35
+00:02:07,000 --> 00:02:08,000
+Bref, il y en a beaucoup.
+
+36
+00:02:09,000 --> 00:02:14,000
+Voilà donc comment on peut concevoir dans un premier temps la sécurité de nos données, que ce soit
+
+37
+00:02:14,000 --> 00:02:17,000
+d'ailleurs à la maison ou dans une entreprise.
+
+38
+00:02:17,000 --> 00:02:22,000
+Alors voyons à présent l'approche dite basée sur les risques.
+
+39
+00:02:22,000 --> 00:02:30,000
+Il s'agit tout d'abord de choisir un bon niveau de sécurité en fonction des conséquences d'un piratage
+
+40
+00:02:30,000 --> 00:02:31,000
+ou d'un accès à celles ci.
+
+41
+00:02:32,000 --> 00:02:38,000
+Le but, c'est donc de prendre en compte de maîtriser les risques tout au long du processus de déploiement.
+
+42
+00:02:38,000 --> 00:02:42,000
+C'est à dire que, par exemple, on va essayer de mettre en place un nouveau système, une nouvelle
+
+43
+00:02:42,000 --> 00:02:43,000
+activité, peu importe.
+
+44
+00:02:43,000 --> 00:02:50,000
+Et on va se baser sur les risques en se disant on essaie de faire par exemple un serveur web qui va
+
+45
+00:02:50,000 --> 00:02:51,000
+contenir telle ou telle donnée.
+
+46
+00:02:51,000 --> 00:02:54,000
+Et quels sont les risques envers ces données?
+
+47
+00:02:54,000 --> 00:03:00,000
+Et en se basant sur ces risques, on va donc évoluer, créer des contre mesures d'emblée pour pouvoir
+
+48
+00:03:00,000 --> 00:03:02,000
+ensuite créer un système sécurisé.
+
+49
+00:03:03,000 --> 00:03:05,000
+On agit donc habituellement de la façon suivante.
+
+50
+00:03:06,000 --> 00:03:10,000
+D'abord, on identifie dès qu'on vient de le dire, on crée quelque chose, on identifie quelles sont
+
+51
+00:03:10,000 --> 00:03:11,000
+les menaces des acteurs.
+
+52
+00:03:11,000 --> 00:03:13,000
+On peut se baser sur le diagramme qu'on a vu précédemment.
+
+53
+00:03:14,000 --> 00:03:17,000
+On essaye ensuite de les protéger, bien entendu, avant qu'il soit trop tard.
+
+54
+00:03:18,000 --> 00:03:21,000
+Et ensuite on a des processus pour essayer de détecter d'éventuelles attaques.
+
+55
+00:03:21,000 --> 00:03:26,000
+Puis ensuite on va essayer d'y répondre si on arrive à y répondre correctement en amont, par exemple
+
+56
+00:03:26,000 --> 00:03:32,000
+avec des systèmes dédiés, ou y répondre plus tard si jamais on a eu une intrusion et guérir, si jamais
+
+57
+00:03:32,000 --> 00:03:37,000
+le mal est fait et qu'il faut ensuite engager des procédures pour réparer les choses, pour récupérer
+
+58
+00:03:37,000 --> 00:03:38,000
+notamment les données.
+
+59
+00:03:40,000 --> 00:03:45,000
+On a également un concept très important de sécurité informatique qui s'appelle la défense en profondeur.
+
+60
+00:03:46,000 --> 00:03:50,000
+Il s'agit de sécuriser chaque sous ensemble d'un système.
+
+61
+00:03:50,000 --> 00:03:56,000
+Si on reprend l'exemple de notre entreprise, qui souhaite donc créer une nouvelle activité, je ne
+
+62
+00:03:56,000 --> 00:03:56,000
+sais pas.
+
+63
+00:03:56,000 --> 00:03:59,000
+Dans l'informatique, par exemple, dans la création de sites web bien.
+
+64
+00:04:00,000 --> 00:04:04,000
+Il faut considérer dans le modèle de la défense en profondeur chaque niveau.
+
+65
+00:04:04,000 --> 00:04:08,000
+Du point de vue sécurité informatique, par chaque niveau, on entend par exemple le niveau humain.
+
+66
+00:04:08,000 --> 00:04:13,000
+On va essayer de se protéger, par exemple des attaques qui essaieraient de nous envoyer des attaquants
+
+67
+00:04:13,000 --> 00:04:16,000
+qui essaieraient de nous envoyer des pièces jointes malveillantes.
+
+68
+00:04:16,000 --> 00:04:20,000
+On va essayer d'éviter de partager nos données personnelles, nos mots de passe notamment.
+
+69
+00:04:20,000 --> 00:04:22,000
+On a également la couche réseau.
+
+70
+00:04:22,000 --> 00:04:28,000
+On va essayer de sécuriser l'accès au réseau, notamment interne à l'entreprise, avec le WiFi par exemple.
+
+71
+00:04:28,000 --> 00:04:32,000
+On va essayer de sécuriser au niveau du code, du code source, des sites web.
+
+72
+00:04:32,000 --> 00:04:39,000
+On va essayer de sécuriser au niveau logiciel, matériel, et cetera Le but, c'est donc de retarder
+
+73
+00:04:39,000 --> 00:04:44,000
+au maximum l'ennemi grâce à une grande ligne de défense, je dirais même grâce à plusieurs lignes de
+
+74
+00:04:44,000 --> 00:04:44,000
+défense.
+
+75
+00:04:44,000 --> 00:04:46,000
+C'est comme s'il y en avait en fait un château fort.
+
+76
+00:04:46,000 --> 00:04:48,000
+Et donc il y a d'abord la porte à passer.
+
+77
+00:04:48,000 --> 00:04:51,000
+Ensuite, il y a de nouveau une vérification avec des gardes.
+
+78
+00:04:51,000 --> 00:04:56,000
+Ensuite, il y a de nouveau une autre porte, et cetera Voici à nouveau un diagramme.
+
+79
+00:04:56,000 --> 00:04:58,000
+Vous voyez, justement, c'est cette espèce de fortification.
+
+80
+00:04:59,000 --> 00:05:03,000
+Dans ce schéma, et là, un nouveau, on a placé, on peut mettre au centre, comme on l'a vu au tout
+
+81
+00:05:03,000 --> 00:05:06,000
+début, les données, c'est notre bien, c'est ce qu'on souhaite protéger.
+
+82
+00:05:06,000 --> 00:05:09,000
+On a une couche autour qui sont les applications.
+
+83
+00:05:09,000 --> 00:05:14,000
+Par exemple, pour utiliser les données, on va essayer de s'occuper de la sécurité de l'application
+
+84
+00:05:14,000 --> 00:05:16,000
+en elle même autour de l'application.
+
+85
+00:05:16,000 --> 00:05:19,000
+Autour, on se comprend dans le sens.
+
+86
+00:05:19,000 --> 00:05:24,000
+Au niveau du diagramme, ce n'est pas forcément en vrai autour, mais c'est une autre couche qui sont
+
+87
+00:05:24,000 --> 00:05:25,000
+par exemple les autres, donc les machines.
+
+88
+00:05:25,000 --> 00:05:30,000
+On va essayer d'authentifier les utilisateurs avant qu'ils ne puissent accéder aux applications.
+
+89
+00:05:31,000 --> 00:05:34,000
+On a encore une fois autour le réseau Internet, le réseau interne.
+
+90
+00:05:34,000 --> 00:05:39,000
+C'est ce dont je parlais précédemment ou l'on a par exemple un réseau WiFi ou un réseau local que l'on
+
+91
+00:05:39,000 --> 00:05:43,000
+va essayer de protéger contre les attaquants qui seraient déjà dans le réseau.
+
+92
+00:05:43,000 --> 00:05:49,000
+On a encore au dessus le périmètre avec par exemple des mises en quarantaine, l'utilisation de VPN.
+
+93
+00:05:50,000 --> 00:05:54,000
+Pour accéder à divers réseaux géographiquement séparés.
+
+94
+00:05:54,000 --> 00:05:56,000
+On a encore au dessus le niveau physique.
+
+95
+00:05:57,000 --> 00:06:00,000
+Là, encore une fois, on va même verrouiller les portes du bâtiment.
+
+96
+00:06:00,000 --> 00:06:05,000
+On va avoir des personnes qui vérifient concrètement qu'il n'y ait pas d'accès frauduleux aux serveurs.
+
+97
+00:06:05,000 --> 00:06:09,000
+Et tout au dessus, on a les procédures, la sensibilisation.
+
+98
+00:06:09,000 --> 00:06:12,000
+De manière générale, l'éducation des utilisateurs est là.
+
+99
+00:06:12,000 --> 00:06:16,000
+Je dirais même que sur ce schéma, cette couche là devrait être la plus grande de tous.
+
+100
+00:06:16,000 --> 00:06:21,000
+Parce que souvent, les failles en sécurité informatique viennent en fin de compte de l'utilisateur.
+
+101
+00:06:21,000 --> 00:06:27,000
+Car si maintenant on prend une personne qui laisse justement son ordinateur allumé, eh bien la couche
+
+102
+00:06:27,000 --> 00:06:28,000
+physique est déjà cassée.
+
+103
+00:06:28,000 --> 00:06:34,000
+Si la personne clique finalement, désactive son système de détection d'intrusion, donne son mot de
+
+104
+00:06:34,000 --> 00:06:37,000
+passe, et cetera Vous voyez qu'ils arrivent à percer toutes les couches et c'est pour ça qu'on arrive
+
+105
+00:06:37,000 --> 00:06:38,000
+aux données.
+
+106
+00:06:39,000 --> 00:06:44,000
+Et justement, ce modèle là devrait éviter au maximum de faire ceci en rajoutant des couches.
+
+107
+00:06:44,000 --> 00:06:50,000
+Et si possible en évitant que des utilisateurs non-autorisés n'aient accès par défaut aux données.
+
+108
+00:06:52,000 --> 00:06:56,000
+On a ensuite le modèle qui est appelé zéro confiance.
+
+109
+00:06:57,000 --> 00:07:02,000
+Il s'agit ici de s'assurer que toutes les ressources sont accédés de manière sécurisée, peu importe
+
+110
+00:07:02,000 --> 00:07:03,000
+leur emplacement.
+
+111
+00:07:03,000 --> 00:07:06,000
+On va donc essayer de journalisation et d'inspecter.
+
+112
+00:07:06,000 --> 00:07:11,000
+C'est à dire qu'on veut savoir absolument tout le temps qui a fait quoi et qu'est ce qui se passe.
+
+113
+00:07:11,000 --> 00:07:16,000
+Cela se passe notamment avec des systèmes de logging, donc d'enregistrements d'activités ou l'on va
+
+114
+00:07:16,000 --> 00:07:22,000
+pouvoir tout noté, savoir à tel moment, à telle heure, qu'est ce qui s'est passé, qui a fait quoi?
+
+115
+00:07:22,000 --> 00:07:26,000
+Et donc c'est pour ça qu'on appelle ça zéro confiance, parce que c'est comme si on faisait confiance
+
+116
+00:07:26,000 --> 00:07:27,000
+à personne.
+
+117
+00:07:27,000 --> 00:07:28,000
+On a tout, on veut modifier tout.
+
+118
+00:07:28,000 --> 00:07:34,000
+C'est une bonne pratique également parce que justement ce que je disais précédemment avec l'utilisateur
+
+119
+00:07:34,000 --> 00:07:40,000
+qui risque de faire des bêtises, eh bien ici, on pourrait tout mettre à plat, vérifier tout sans
+
+120
+00:07:40,000 --> 00:07:46,000
+se baser sur un quelconque utilisateur personnel qui ferait les choses bien.
+
+121
+00:07:46,000 --> 00:07:48,000
+On est tous des êtres humains, on fait tous des erreurs.
+
+122
+00:07:49,000 --> 00:07:52,000
+Et donc le modèle zéro confiance est tout à fait adapté.
+
+123
+00:07:52,000 --> 00:07:59,000
+Dans ce cas, on limite évidemment les privilèges, on accède seulement à ce dont on a besoin.
+
+124
+00:07:59,000 --> 00:08:06,000
+Là encore, l'utilisateur, qui est, disons simple usager d'une technologie, n'est pas censé pouvoir
+
+125
+00:08:06,000 --> 00:08:09,000
+accéder à toutes les données de l'entreprise par exemple.
+
+126
+00:08:09,000 --> 00:08:13,000
+Et par défaut, pas de confiance, il n'y a donc pas la possibilité de le faire.
+
+127
+00:08:14,000 --> 00:08:17,000
+Voilà donc pour ces divers modèles de sécurité informatique.
+
+128
+00:08:17,000 --> 00:08:19,000
+Pour l'instant, j'imagine bien que c'est encore assez flou pour vous.
+
+129
+00:08:19,000 --> 00:08:24,000
+C'est assez théorique, mais il faut savoir que ça existe et que dans des entreprises par exemple,
+
+130
+00:08:25,000 --> 00:08:28,000
+on pourrait se baser sur l'un ou l'autre de ces modèles.
+
+131
+00:08:28,000 --> 00:08:32,000
+Et vous allez voir que dans la suite de ce cours, ce que l'on va voir pourrait à un moment ou à un
+
+132
+00:08:32,000 --> 00:08:39,000
+autre percer ou essayer de percer ces différents modèles et que la défense se basera sur un tout qui
+
+133
+00:08:39,000 --> 00:08:45,000
+fonctionne correctement et qui est notamment basé sur l'être humain qui ne fait pas n'importe quoi.
+

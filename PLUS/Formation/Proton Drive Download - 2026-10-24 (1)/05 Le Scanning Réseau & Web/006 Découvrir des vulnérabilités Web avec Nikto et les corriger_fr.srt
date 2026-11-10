@@ -1,0 +1,528 @@
+1
+00:00:00,000 --> 00:00:03,000
+Nous allons présent voir le scanneur de vulnérabilités web.
+
+2
+00:00:03,000 --> 00:00:05,000
+Ni CTO, ni CTO.
+
+3
+00:00:05,000 --> 00:00:10,000
+Permet de scanner de façon automatisée les différentes vulnérabilités qui peuvent se trouver sur un
+
+4
+00:00:10,000 --> 00:00:13,000
+site Web et nous affichez le tout sous forme de rapports dans le terminal.
+
+5
+00:00:13,000 --> 00:00:15,000
+Alors note avant de continuer.
+
+6
+00:00:15,000 --> 00:00:20,000
+Bien sûr, vous n'êtes pas autorisé à scanner des sites comme ça qui ne vous appartiennent pas ou dont
+
+7
+00:00:20,000 --> 00:00:22,000
+vous n'avez pas eu une autorisation explicite.
+
+8
+00:00:23,000 --> 00:00:27,000
+Et c'est pour ça que justement, on va utiliser Meta pour la table que j'ai également lancée ici et
+
+9
+00:00:27,000 --> 00:00:31,000
+qui contient un site web par défaut qui est justement vulnérable.
+
+10
+00:00:31,000 --> 00:00:33,000
+Donc c'est parfait pour voir ce que ça va nous donner.
+
+11
+00:00:34,000 --> 00:00:35,000
+Alors pour commencer, donc lancez bien.
+
+12
+00:00:35,000 --> 00:00:36,000
+Méta pour les table.
+
+13
+00:00:36,000 --> 00:00:39,000
+Faites un ifconfig si vous n'avez pas l'adresse IP en tête.
+
+14
+00:00:39,000 --> 00:00:41,000
+Donc pour rappel, c'est la ligne i net a ddr.
+
+15
+00:00:41,000 --> 00:00:48,000
+Ici chez moi c'est la 192 168 zéro douze et je vais donc un niveau dans Kali en laissant bien sûr,
+
+16
+00:00:48,000 --> 00:00:49,000
+mais ils veulent ouvert.
+
+17
+00:00:50,000 --> 00:00:52,000
+On tape la commande ni CTO avec un CA.
+
+18
+00:00:52,000 --> 00:00:53,000
+Tirer hash pour host.
+
+19
+00:00:53,000 --> 00:00:54,000
+La machine en question.
+
+20
+00:00:54,000 --> 00:00:56,000
+Et vous voyez que j'ai déjà pré rempli ici.
+
+21
+00:00:56,000 --> 00:00:57,000
+C'est chez moi là.
+
+22
+00:00:57,000 --> 00:00:59,000
+0.12.
+
+23
+00:00:59,000 --> 00:01:04,000
+Adapté, donc l'adresse IP de votre machine ici et tapez je veux simplement entrer et là vous voyez
+
+24
+00:01:04,000 --> 00:01:06,000
+qu'il nous dit nos web server font ça.
+
+25
+00:01:06,000 --> 00:01:10,000
+J'ai fait exprès parce que dans l'ancienne vidéo, celle ci est une mise à jour.
+
+26
+00:01:10,000 --> 00:01:14,000
+Mais dans l'ancienne vidéo, eh bien certains d'entre vous avaient rencontré ce problème.
+
+27
+00:01:14,000 --> 00:01:18,000
+C'est tout simplement parce que le serveur web en question n'est pas lancé ce matin sous la table ou
+
+28
+00:01:18,000 --> 00:01:20,000
+que vous vous êtes trompé.
+
+29
+00:01:20,000 --> 00:01:22,000
+d'Adresse IP ou que meta spot bubble n'est pas ouvert.
+
+30
+00:01:22,000 --> 00:01:27,000
+Mais en l'occurence si c'est ceci, eh bien vous pouvez prendre la commande sudo slash tc slash ini.
+
+31
+00:01:27,000 --> 00:01:29,000
+Point d slash apache2.
+
+32
+00:01:29,000 --> 00:01:31,000
+Et ici vous tapez start pour démarrer.
+
+33
+00:01:31,000 --> 00:01:33,000
+Donc notre fameux apache2.
+
+34
+00:01:33,000 --> 00:01:34,000
+Voilà, là c'est fait.
+
+35
+00:01:34,000 --> 00:01:37,000
+Je reprends la commande et vous voyez que cette fois ci, ça fonctionne bel et bien.
+
+36
+00:01:37,000 --> 00:01:44,000
+On est sur le port 80, on a l'adresse IP en question et Nico commence son scan de vulnérabilité.
+
+37
+00:01:44,000 --> 00:01:45,000
+Il affiche plusieurs choses différentes.
+
+38
+00:01:46,000 --> 00:01:49,000
+Chaque ligne commence par un plus et donc chaque ligne.
+
+39
+00:01:49,000 --> 00:01:52,000
+C'est une vulnérabilité qui a été découverte.
+
+40
+00:01:52,000 --> 00:01:55,000
+Vous vous voyez d'ailleurs en haut, il nous donne des informations on ne peut plus génériques, par
+
+41
+00:01:55,000 --> 00:02:01,000
+exemple des optimisations qui peuvent être faites ou des des petits soucis qui ne sont pas forcément
+
+42
+00:02:01,000 --> 00:02:02,000
+des gros problèmes de sécurité.
+
+43
+00:02:03,000 --> 00:02:10,000
+Mais vous avez ensuite les identifiants OS VDB qui sont en fait des identifiants standardisés avec des
+
+44
+00:02:10,000 --> 00:02:13,000
+numéros que l'on peut ensuite par exemple chercher sur Internet.
+
+45
+00:02:13,000 --> 00:02:14,000
+Alors le scan est terminé.
+
+46
+00:02:15,000 --> 00:02:17,000
+Vous voyez d'ailleurs en bas qui nous dit pardon.
+
+47
+00:02:17,000 --> 00:02:18,000
+Je descends.
+
+48
+00:02:18,000 --> 00:02:24,000
+Il nous dit qu'il y a eu 8000 requêtes qui ont été faites et 27 éléments ont été signalés.
+
+49
+00:02:24,000 --> 00:02:28,000
+27 problèmes donc de sécurité que l'on va un petit peu voir.
+
+50
+00:02:28,000 --> 00:02:34,000
+Alors si je remonte, vous voyez, tout d'abord on a ici la détection du serveur en question qui est
+
+51
+00:02:34,000 --> 00:02:35,000
+Apache.
+
+52
+00:02:35,000 --> 00:02:39,000
+Les serveurs web donc deux point 2.8 et plus particulièrement en bas.
+
+53
+00:02:39,000 --> 00:02:42,000
+Il nous dit cette version semble n'être plus mise à jour.
+
+54
+00:02:42,000 --> 00:02:48,000
+C'est une vieille version puisque la version actuelle c'est la deux point 4.37 et donc ici un attaquant
+
+55
+00:02:48,000 --> 00:02:54,000
+pourrait très bien utiliser cette information, la copier et la chercher tout simplement sur internet.
+
+56
+00:02:54,000 --> 00:02:55,000
+Et regardez bien ce qui se passe.
+
+57
+00:02:55,000 --> 00:02:59,000
+Si je cherche ceci sur Google est bien le premier lien qui s'affiche.
+
+58
+00:02:59,000 --> 00:03:05,000
+C'est justement le listing des vulnérabilités de sécurité de cette version là.
+
+59
+00:03:05,000 --> 00:03:07,000
+Et vous voyez qu'on a alors bon.
+
+60
+00:03:07,000 --> 00:03:08,000
+Beaucoup de choses je crois.
+
+61
+00:03:08,000 --> 00:03:11,000
+Plusieurs lignes ici avec des criticité différentes.
+
+62
+00:03:11,000 --> 00:03:15,000
+Vous voyez qu'ici on a dix sur dix, donc c'est extrêmement problématique et on a des choses un peu
+
+63
+00:03:15,000 --> 00:03:16,000
+moins problématiques.
+
+64
+00:03:16,000 --> 00:03:18,000
+Alors si on prend justement cette ligne là.
+
+65
+00:03:20,000 --> 00:03:25,000
+Et bien rigoler ce qu'il nous dit ici dans le petit résumé en anglais que s'il est sous Windows, il
+
+66
+00:03:25,000 --> 00:03:30,000
+ne vérifie pas correctement les choses ici par rapport à une fonction d'un fichier dll.
+
+67
+00:03:30,000 --> 00:03:39,000
+Et cela permet à un attaquant à distance d'exécuter du code arbitraire via cette vulnérabilité en somme.
+
+68
+00:03:39,000 --> 00:03:43,000
+Cette version d'Apache est donc utilisée sur votre site.
+
+69
+00:03:43,000 --> 00:03:48,000
+Un attaquant pourrait très bien utiliser cette vulnérabilité pour par exemple, je ne sais pas faire
+
+70
+00:03:48,000 --> 00:03:53,000
+planter votre site, exécuter des commandes diverses, donc c'est vraiment une vulnérabilité très très
+
+71
+00:03:53,000 --> 00:03:53,000
+problématique.
+
+72
+00:03:54,000 --> 00:03:58,000
+Vous voyez qu'ici on a vraiment tout l'impact ici, qu'ils sont complets, complets.
+
+73
+00:03:58,000 --> 00:04:03,000
+Vous voyez par exemple ici l'authentification n'est pas requise, donc aucune authentification.
+
+74
+00:04:03,000 --> 00:04:05,000
+N'importe qui peut exécuter un code.
+
+75
+00:04:05,000 --> 00:04:09,000
+On a ici le A While Ability Impact qui est complet.
+
+76
+00:04:09,000 --> 00:04:13,000
+Ça voulait dire que le système est complètement compromis par cette vulnérabilité.
+
+77
+00:04:13,000 --> 00:04:18,000
+Il arrive vraiment à par exemple détruire, rendre hors service un site web.
+
+78
+00:04:18,000 --> 00:04:19,000
+L'intégrité également ici.
+
+79
+00:04:19,000 --> 00:04:21,000
+Bref, je vous passe un petit peu de détail.
+
+80
+00:04:21,000 --> 00:04:25,000
+On ne va pas ici voir cette vulnérabilité en détail, on verra d'autres plus tard dans le cours.
+
+81
+00:04:25,000 --> 00:04:29,000
+Mais vous voyez qu'il y a déjà un gros, gros souci juste avec cette ligne là.
+
+82
+00:04:29,000 --> 00:04:31,000
+On comprend déjà qu'il y a beaucoup de vulnérabilités.
+
+83
+00:04:31,000 --> 00:04:37,000
+Et même si Uniqlo ne les affiche pas toutes dans ce temps, ce résultat, on en trouve beaucoup plus
+
+84
+00:04:37,000 --> 00:04:38,000
+sur le web.
+
+85
+00:04:38,000 --> 00:04:40,000
+Ensuite, on aura des identifiants OS.
+
+86
+00:04:40,000 --> 00:04:45,000
+VDB, c'est un peu une autre façon de faire que les CVS, mais c'est vraiment très lié.
+
+87
+00:04:46,000 --> 00:04:49,000
+Et si on va en bas, peut être en prendre un par exemple.
+
+88
+00:04:49,000 --> 00:04:51,000
+Celui ci, on n'a même pas besoin de chercher sur Internet.
+
+89
+00:04:51,000 --> 00:04:55,000
+Vous voyez, il nous dit que le répertoire test a été trouvé.
+
+90
+00:04:56,000 --> 00:05:02,000
+Habituellement, ce n'est pas forcément logique et habituel d'avoir un site qui a un répertoire test.
+
+91
+00:05:02,000 --> 00:05:06,000
+Peut être qu'il cache des informations, comme on nous dit ici, qui pourraient être intéressantes.
+
+92
+00:05:06,000 --> 00:05:09,000
+Donc on peut de nouveau ouvrir un nouvel onglet.
+
+93
+00:05:09,000 --> 00:05:10,000
+On va se rendre sur la machine.
+
+94
+00:05:10,000 --> 00:05:12,000
+L'adresse IP de la machine.
+
+95
+00:05:12,000 --> 00:05:14,000
+Méthode souhaitable pour appeller chez moi, c'est celle ci.
+
+96
+00:05:14,000 --> 00:05:20,000
+Et si je me teste derrière, regardez on tombe bel et bien sur quelque chose avec ici test hot boots
+
+97
+00:05:20,000 --> 00:05:21,000
+et on a ici un fichier.
+
+98
+00:05:21,000 --> 00:05:23,000
+Alors apparemment il n'y a pas grand chose.
+
+99
+00:05:23,000 --> 00:05:28,000
+Je ne sais pas ce qu'il y a exactement dedans, mais en tout cas ça pourrait très bien être un fichier
+
+100
+00:05:28,000 --> 00:05:33,000
+que vous avez laissé pour faire justement un test qui n'est pas censé être public mais qui a bel et
+
+101
+00:05:33,000 --> 00:05:34,000
+bien été retrouvé.
+
+102
+00:05:34,000 --> 00:05:38,000
+Tout simplement parce que Nic TOS a cherché le dossier test et il s'avère qu'il existe.
+
+103
+00:05:40,000 --> 00:05:43,000
+Alors si on revient un peu ici, on avait également le PHP info.
+
+104
+00:05:43,000 --> 00:05:44,000
+Là c'est encore pire.
+
+105
+00:05:44,000 --> 00:05:47,000
+C'est le fichier qui donne toutes les informations de PHP.
+
+106
+00:05:48,000 --> 00:05:50,000
+Donc vous allez voir si je mets ceci php info.
+
+107
+00:05:50,000 --> 00:05:55,000
+Eh bien regardez, on a la version de PHP et on a tous les modules PHP, tous les fichiers qui sont
+
+108
+00:05:55,000 --> 00:05:57,000
+lancés, toutes les tous les paramètres de configuration.
+
+109
+00:05:57,000 --> 00:06:00,000
+Parfait pour un pirate qui pourrait se dire ah ben tiens, il y a ça qui a activé ça?
+
+110
+00:06:00,000 --> 00:06:01,000
+Qui n'est pas activé.
+
+111
+00:06:01,000 --> 00:06:04,000
+Ça c'est peut être problématique et il peut l'utiliser.
+
+112
+00:06:04,000 --> 00:06:10,000
+Vous voyez, c'est un peu comme donner littéralement toutes les fonctionnalités, toutes les versions
+
+113
+00:06:10,000 --> 00:06:11,000
+de ce qui est installé.
+
+114
+00:06:11,000 --> 00:06:16,000
+Vous voyez même la base de données MySQL avec ici PDO et cetera et cetera.
+
+115
+00:06:16,000 --> 00:06:18,000
+Donc encore une fois un gros problème de sécurité ici.
+
+116
+00:06:19,000 --> 00:06:23,000
+Vous pouvez bien sûr prendre l'identifiant également si vous le souhaitez et puis le chercher sur internet.
+
+117
+00:06:23,000 --> 00:06:26,000
+Je crois que vous tomberez aussi sur le site Mitre.
+
+118
+00:06:26,000 --> 00:06:29,000
+Voilà, vous avez en fait le CDE qui est associé.
+
+119
+00:06:29,000 --> 00:06:30,000
+Vous avez vu?
+
+120
+00:06:30,000 --> 00:06:31,000
+Avant ici je parlais de CVS par exemple.
+
+121
+00:06:32,000 --> 00:06:33,000
+Celui qu'on avait vu.
+
+122
+00:06:33,000 --> 00:06:34,000
+Et bien là pareil.
+
+123
+00:06:34,000 --> 00:06:41,000
+Vous avez le cv associé à l os VDB que Nitot utilise et on vous dit à nouveau ce que c'est et cetera.
+
+124
+00:06:42,000 --> 00:06:44,000
+Voilà donc comment tu disais Nico.
+
+125
+00:06:44,000 --> 00:06:48,000
+Dans les grandes lignes, on voyait que c'est très simple et cela vous permet d'avoir un premier aperçu
+
+126
+00:06:48,000 --> 00:06:53,000
+de ce qui peut se passer, des problèmes qu'il peut y avoir sur un site web bien sûr.
+
+127
+00:06:53,000 --> 00:06:59,000
+La remarque pour terminer, c'est que Nitot est un outil tout de même qui ne permet pas de récupérer
+
+128
+00:06:59,000 --> 00:07:01,000
+forcément toutes les vulnérabilités.
+
+129
+00:07:01,000 --> 00:07:06,000
+Ce n'est pas un résultat totalement exhaustif que vous aurez, mais c'est déjà une bonne chose que vous
+
+130
+00:07:06,000 --> 00:07:10,000
+pouvez voir et que d'autres personnes pourraient voir sur votre site web.
+
+131
+00:07:10,000 --> 00:07:16,000
+Donc n'hésitez pas à utiliser en amont pour ensuite corriger les vulnérabilités et surtout les vulnérabilités
+
+132
+00:07:16,000 --> 00:07:19,000
+problématiques comme celles qu'on a vu dans cette vidéo.
+

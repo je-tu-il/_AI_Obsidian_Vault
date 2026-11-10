@@ -1,0 +1,400 @@
+1
+00:00:00,000 --> 00:00:02,000
+Venons en au SNI.
+
+2
+00:00:02,000 --> 00:00:05,000
+Fing réseaux ou renifleurs réseaux en français.
+
+3
+00:00:06,000 --> 00:00:10,000
+Derrière ce terme un peu bizarre se cache un concept simple.
+
+4
+00:00:10,000 --> 00:00:12,000
+On va en fait écouter ce qui se passe sur le réseau.
+
+5
+00:00:14,000 --> 00:00:16,000
+Donc qu'est ce que le lifting réseau?
+
+6
+00:00:16,000 --> 00:00:22,000
+Comme on l'a dit, c'est le fait d'écouter des communications réseau pour récupérer ou analyser le contenu
+
+7
+00:00:22,000 --> 00:00:27,000
+qui est transmis et qui n'est pas forcément transmis vers notre destination, mais qui est par exemple
+
+8
+00:00:27,000 --> 00:00:30,000
+transmis entre machines d'un même réseau local.
+
+9
+00:00:32,000 --> 00:00:36,000
+Ce réseau se base sur le manque de chiffrement des protocoles.
+
+10
+00:00:36,000 --> 00:00:37,000
+Donc ça, c'est le gros point important.
+
+11
+00:00:38,000 --> 00:00:44,000
+On va voir pourquoi avec tes exemples et on va commencer le premier avec wireshark et http.
+
+12
+00:00:44,000 --> 00:00:52,000
+Alors pour cela j'ai préparé ma machine Cali ici avec One et web qui est sur la machine Windows sept
+
+13
+00:00:52,000 --> 00:00:55,000
+et la 1.43 sur ma machine Windows sept.
+
+14
+00:00:55,000 --> 00:00:59,000
+Ici j'ai préparé wireshark, alors je vais le relancer.
+
+15
+00:01:01,000 --> 00:01:03,000
+On va filtrer sur http
+
+16
+00:01:05,000 --> 00:01:10,000
+et dans ma machine Cali, je vais me connecter sur le tableau de bord administrateur.
+
+17
+00:01:19,000 --> 00:01:25,000
+Voilà je suis connecté, je retourne dans ma machine windows et je vois ici qu'on a intercepté la connexion
+
+18
+00:01:25,000 --> 00:01:26,000
+donc de la machine Kali.
+
+19
+00:01:26,000 --> 00:01:29,000
+Adresse source à la machine Windows sept.
+
+20
+00:01:29,000 --> 00:01:32,000
+De destination et ensuite les échanges de données se sont faits.
+
+21
+00:01:33,000 --> 00:01:38,000
+Si maintenant je me rends sur la ligne à poste Slash ad mine.
+
+22
+00:01:38,000 --> 00:01:42,000
+Donc c'est là qu'on a posté des données pour nous connecter.
+
+23
+00:01:42,000 --> 00:01:47,000
+Eh bien en se rendant html et vous voyez que c'est très évident.
+
+24
+00:01:47,000 --> 00:01:52,000
+On a le nom d'utilisateur ici Admin et le mot de passe azerty qui a été rentré.
+
+25
+00:01:52,000 --> 00:01:57,000
+Ils ont été directement sniffer, donc sur le réseau en clair.
+
+26
+00:01:58,000 --> 00:02:01,000
+On a absolument aucun problème pour les retrouver.
+
+27
+00:02:02,000 --> 00:02:06,000
+Alors je vais faire un deuxième exemple ou cette fois ci de retour sous Cali.
+
+28
+00:02:08,000 --> 00:02:13,000
+Alors vous remarquerez en passant que j'ai mis à jour ma version de Kali et donc les vidéos précédentes
+
+29
+00:02:13,000 --> 00:02:16,000
+ont une autre interface, du moins un autre fond d'écran.
+
+30
+00:02:16,000 --> 00:02:21,000
+Vous devriez avoir le même que celui ci ou déjà un niveau si vous avez déjà la version d'après, soit
+
+31
+00:02:21,000 --> 00:02:23,000
+ça ne changera rien dans notre cas ici.
+
+32
+00:02:23,000 --> 00:02:25,000
+Je vais maintenant me connecter à la machine.
+
+33
+00:02:25,000 --> 00:02:28,000
+Disons meta portable avec telnet.
+
+34
+00:02:28,000 --> 00:02:29,000
+Le protocole telnet.
+
+35
+00:02:32,000 --> 00:02:32,000
+Donc tel n'est.
+
+36
+00:02:34,000 --> 00:02:36,000
+192 168.
+
+37
+00:02:36,000 --> 00:02:37,000
+1.12.
+
+38
+00:02:38,000 --> 00:02:39,000
+Encore une fois, c'est ma machine maîtresse.
+
+39
+00:02:39,000 --> 00:02:40,000
+Plot portable.
+
+40
+00:02:41,000 --> 00:02:44,000
+On me demande un locking, alors je vais juste avant cela.
+
+41
+00:02:45,000 --> 00:02:47,000
+Redémarrez le Sony FING.
+
+42
+00:02:47,000 --> 00:02:47,000
+Ici.
+
+43
+00:02:50,000 --> 00:02:58,000
+Et donc c'est MSF Hademine et MSF Admin.
+
+44
+00:02:58,000 --> 00:03:00,000
+Je suis connectée sur ma machine.
+
+45
+00:03:00,000 --> 00:03:01,000
+La table.
+
+46
+00:03:02,000 --> 00:03:06,000
+De retour sur ma machine windows qui a sniffé la connexion.
+
+47
+00:03:09,000 --> 00:03:12,000
+On peut filtrer par telnet ici.
+
+48
+00:03:12,000 --> 00:03:16,000
+À nouveau, on va pouvoir récupérer directement ce qui a été entré.
+
+49
+00:03:16,000 --> 00:03:18,000
+Vous voyez que c'est ligne par ligne ici on a m?
+
+50
+00:03:19,000 --> 00:03:20,000
+Ensuite en a s.
+
+51
+00:03:20,000 --> 00:03:21,000
+F.
+
+52
+00:03:23,000 --> 00:03:30,000
+À de mine et le mot de passe qui est là aussi passoire.
+
+53
+00:03:30,000 --> 00:03:33,000
+Dans la vie, justement, MSF a donc l'appareil.
+
+54
+00:03:33,000 --> 00:03:38,000
+On a récupéré directement sur le réseau le nom, nom d'utilisateur et le mot de passe.
+
+55
+00:03:40,000 --> 00:03:41,000
+Alors comment s'en prémunir?
+
+56
+00:03:42,000 --> 00:03:45,000
+Et bien il faut absolument chiffrer les communications.
+
+57
+00:03:45,000 --> 00:03:51,000
+On a utilisé HTTP et Telnet, qui sont tous les deux des protocoles qui ne font pas de chiffrement et
+
+58
+00:03:51,000 --> 00:03:55,000
+qui transmettent les données directement sur le réseau tel quel.
+
+59
+00:03:56,000 --> 00:03:58,000
+Donc http de devenir https.
+
+60
+00:03:59,000 --> 00:04:04,000
+HTTPS nous assurera que le contenu sera chiffré et on ne pourra plus le récupérer sur le réseau.
+
+61
+00:04:04,000 --> 00:04:06,000
+Alors quand je dis, on ne pourra plus le récupérer.
+
+62
+00:04:06,000 --> 00:04:10,000
+Ce n'est pas qu'on ne pourra plus le récupérer de façon concrète.
+
+63
+00:04:10,000 --> 00:04:13,000
+On pourra toujours le voir, mais on le verra de façon chiffrée.
+
+64
+00:04:13,000 --> 00:04:14,000
+C'est à dire qu'on verra juste des caractères chiffrés.
+
+65
+00:04:14,000 --> 00:04:16,000
+En arrivera pas à retomber sur le texte.
+
+66
+00:04:16,000 --> 00:04:19,000
+Plein sur le nom d'utilisateur et le mot de passe pour.
+
+67
+00:04:20,000 --> 00:04:20,000
+Net.
+
+68
+00:04:20,000 --> 00:04:26,000
+On peut par exemple passer par ssh qui est un protocole pour se connecter à distance de façon sécurisée.
+
+69
+00:04:26,000 --> 00:04:28,000
+Il existe également telnet sécurisé.
+
+70
+00:04:28,000 --> 00:04:30,000
+Maintenant, ici, il y a plusieurs alternatives.
+
+71
+00:04:30,000 --> 00:04:34,000
+On va parler de ssh et je vais vous montrer un exemple tout de suite.
+
+72
+00:04:34,000 --> 00:04:36,000
+Donc je recommence mon style fink sur cette machine.
+
+73
+00:04:36,000 --> 00:04:39,000
+Windows et dans Kali.
+
+74
+00:04:43,000 --> 00:04:46,000
+Je tape cette fois ci ssh et non plus telnet.
+
+75
+00:04:48,000 --> 00:04:51,000
+J'aurais entre adresse IP de ma machine, mais plausible.
+
+76
+00:04:52,000 --> 00:04:57,000
+On nous demande de confirmer la connexion puisqu'on ne s'est jamais connecté auparavant à cette machine.
+
+77
+00:04:57,000 --> 00:04:58,000
+Donc ssh ici.
+
+78
+00:04:58,000 --> 00:05:01,000
+Il me dit qu'il n'a pas vérifié la machine en question.
+
+79
+00:05:01,000 --> 00:05:03,000
+Est ce qu'on veut bien se connecter ou non?
+
+80
+00:05:03,000 --> 00:05:08,000
+On tape Yes et on lui demande à présent le mot de passe pour l'utilisateur root.
+
+81
+00:05:09,000 --> 00:05:11,000
+Par défaut sous mes tests potables.
+
+82
+00:05:11,000 --> 00:05:13,000
+Alors je ne pense pas que le mot de passe root soit.
+
+83
+00:05:13,000 --> 00:05:16,000
+MSF achemine tout de même.
+
+84
+00:05:16,000 --> 00:05:17,000
+Tester.
+
+85
+00:05:19,000 --> 00:05:19,000
+Non?
+
+86
+00:05:19,000 --> 00:05:20,000
+Voyez donc je vais faire contre le C.
+
+87
+00:05:21,000 --> 00:05:25,000
+Et je vais juste spécifier le nom d'utilisateur en tapant ssh.
+
+88
+00:05:25,000 --> 00:05:32,000
+MSF Admin AT 192 pour 168.1 point douze.
+
+89
+00:05:33,000 --> 00:05:36,000
+Cette fois ci, on va se connecter avec le nom d'utilisateur.
+
+90
+00:05:36,000 --> 00:05:40,000
+MSF Admin et les mots de passe MSF Admin.
+
+91
+00:05:40,000 --> 00:05:42,000
+Et on est bel et bien connectés.
+
+92
+00:05:43,000 --> 00:05:46,000
+De retour dans la machine Windows qui sniffer le réseau.
+
+93
+00:05:47,000 --> 00:05:48,000
+Ici.
+
+94
+00:05:48,000 --> 00:05:48,000
+Et bien on voit.
+
+95
+00:05:57,000 --> 00:05:58,000
+Que la communication est chiffrée.
+
+96
+00:05:58,000 --> 00:06:04,000
+On a ici SSH v2 avec des paquets chiffrés et vous voyez, on a des données aléatoires.
+
+97
+00:06:04,000 --> 00:06:09,000
+On ne sait plus à présent quel est le nom d'utilisateur utilisé et le mot de passe.
+
+98
+00:06:09,000 --> 00:06:15,000
+C'est une des principales mesures de prévention contre ce sniffer in réseau puisque sans avoir la clé
+
+99
+00:06:15,000 --> 00:06:20,000
+de déchiffrement, on ne déchirera pas le code et on se protège ainsi contre toutes les écoutes qu'il
+
+100
+00:06:20,000 --> 00:06:23,000
+pourrait y avoir, comme on l'a vu dans notre cas sur un réseau local.
+

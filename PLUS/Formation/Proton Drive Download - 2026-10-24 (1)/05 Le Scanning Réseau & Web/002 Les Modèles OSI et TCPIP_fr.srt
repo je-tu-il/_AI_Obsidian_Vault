@@ -1,0 +1,784 @@
+1
+00:00:00,000 --> 00:00:04,000
+Afin de bien continuer dans cette partie sur le réseau, je vous propose de faire une mise au point
+
+2
+00:00:04,000 --> 00:00:11,000
+ensemble sur la base fondamentale des réseaux informatiques, à savoir le modèle OSI ou OSI et le modèle
+
+3
+00:00:11,000 --> 00:00:12,000
+TCP IP.
+
+4
+00:00:13,000 --> 00:00:15,000
+Alors pour commencer, qu'est ce que ce modèle OSI?
+
+5
+00:00:16,000 --> 00:00:20,000
+C'est un standard de communication réseau qui vient du Open System Interconnexion.
+
+6
+00:00:20,000 --> 00:00:24,000
+Il a été standardisé par l'organisme de standardisation ISO.
+
+7
+00:00:24,000 --> 00:00:27,000
+Il est disposé en sept couches superposées.
+
+8
+00:00:27,000 --> 00:00:31,000
+On va tout de suite voir comment elles fonctionnent et il y a plusieurs protocoles par couche.
+
+9
+00:00:32,000 --> 00:00:37,000
+Un protocole étant un ensemble de règles qui définissent une communication, on standardise en fait
+
+10
+00:00:37,000 --> 00:00:42,000
+les communications de la même manière qu'on standardise la langue française ou n'importe quelle autre
+
+11
+00:00:42,000 --> 00:00:47,000
+langue, avec une grammaire, des règles d'écriture, des formats de phrases, et cetera.
+
+12
+00:00:47,000 --> 00:00:49,000
+Imaginez qu'il n'y ait pas de standards.
+
+13
+00:00:49,000 --> 00:00:54,000
+Cela signifierait que tout le monde parlerait n'importe comment, avec des structures de phrases différentes,
+
+14
+00:00:54,000 --> 00:00:55,000
+des mots différentes.
+
+15
+00:00:55,000 --> 00:00:56,000
+Bref, ce serait le bazar.
+
+16
+00:00:56,000 --> 00:00:57,000
+On se comprendrait pas du tout.
+
+17
+00:00:58,000 --> 00:01:03,000
+Et c'est justement pour éviter cela qu'on a créé ces fameux standards, ces protocoles qui permettent
+
+18
+00:01:03,000 --> 00:01:07,000
+de nous assurer qu'une communication donnée soit faisable peu importe tout dans le monde, peu importe
+
+19
+00:01:07,000 --> 00:01:09,000
+la marque de l'ordinateur, etc, et cetera.
+
+20
+00:01:10,000 --> 00:01:15,000
+Le protocole HTTP, par exemple, permet de définir des règles de communication réseau pour afficher
+
+21
+00:01:15,000 --> 00:01:20,000
+et naviguer correctement dans les sites Web, peu importe lesquels et sans avoir par exemple à changer
+
+22
+00:01:20,000 --> 00:01:23,000
+de navigateur ou à installer un logiciel spécial.
+
+23
+00:01:23,000 --> 00:01:27,000
+A chaque nouveau site visité, vous vous imaginez que ce serait vraiment pas très facile à utiliser.
+
+24
+00:01:27,000 --> 00:01:32,000
+D'ou la nécessité évidente de standardiser tout cela à travers le monde entier.
+
+25
+00:01:33,000 --> 00:01:35,000
+Voici donc notre fameux modèle OSI.
+
+26
+00:01:35,000 --> 00:01:37,000
+Vous y voyez les sept couches?
+
+27
+00:01:37,000 --> 00:01:39,000
+L'idéal est de les lire de bas en haut.
+
+28
+00:01:39,000 --> 00:01:44,000
+On a tout en bas la couche qui s'appelle la couche physique, l'unité de cette couche et le bit, c'est
+
+29
+00:01:44,000 --> 00:01:46,000
+à dire zéro ou un.
+
+30
+00:01:46,000 --> 00:01:51,000
+Des signaux numériques ou analogiques sont transmis par câble ou par wifi par exemple.
+
+31
+00:01:51,000 --> 00:01:55,000
+C'est pour cela qu'on appelle cette couche la couche physique, car elle est très proche du matériel.
+
+32
+00:01:55,000 --> 00:01:59,000
+C'est techniquement du courant électrique qui passe ou qui ne passe pas zéro ou un.
+
+33
+00:02:00,000 --> 00:02:05,000
+Au niveau de cette couche, on a donc théoriquement toute une page web qui est transmise sous forme
+
+34
+00:02:05,000 --> 00:02:06,000
+de zéro et un.
+
+35
+00:02:06,000 --> 00:02:10,000
+Mais bien sûr, ce sont des millions de zéro et un en moins d'une seconde et très bien ordonnés.
+
+36
+00:02:11,000 --> 00:02:16,000
+Cette couche s'assure donc principalement du bon acheminement des zéro et des un entre équipements.
+
+37
+00:02:16,000 --> 00:02:19,000
+On passe à la couche au dessus qui est la couche liaison des données.
+
+38
+00:02:19,000 --> 00:02:24,000
+On utilise ici toujours les bits zéro et un, mais on fait une abstraction en utilisant cette fois des
+
+39
+00:02:24,000 --> 00:02:26,000
+séries de bits appelées des trames.
+
+40
+00:02:27,000 --> 00:02:32,000
+On utilise ici l'adressage dit physique, à ne pas confondre avec la couche physique et pour cela on
+
+41
+00:02:32,000 --> 00:02:38,000
+parle d'adresse MAC qui identifie de façon unique une carte réseau d'un périphérique Mac qui n'est pas
+
+42
+00:02:38,000 --> 00:02:41,000
+à confondre non plus avec l'ordinateur Apple Mac.
+
+43
+00:02:41,000 --> 00:02:47,000
+L'adresse Mac qui est en quelque sorte un numéro d'identification propre à une carte réseau et normalement
+
+44
+00:02:47,000 --> 00:02:50,000
+unique au monde, sauf si on la change délibérément.
+
+45
+00:02:50,000 --> 00:02:52,000
+Cette couche se limite au réseau local.
+
+46
+00:02:52,000 --> 00:02:57,000
+En somme, votre smartphone, votre ordinateur, votre tablette, votre box Internet ont des adresses
+
+47
+00:02:57,000 --> 00:03:01,000
+MAC permettant aux trames d'arriver à destination.
+
+48
+00:03:01,000 --> 00:03:06,000
+On monte encore d'une couche pour arriver sur une couche importante qui est la couche réseau.
+
+49
+00:03:06,000 --> 00:03:09,000
+Cette fois ci, on parle de paquet de paquets réseau.
+
+50
+00:03:09,000 --> 00:03:13,000
+Elle définit l'adressage dit logique avec les fameuses adresses IP.
+
+51
+00:03:13,000 --> 00:03:18,000
+Ici, on va chercher à communiquer entre ordinateurs à travers la planète et non pas juste dans le réseau
+
+52
+00:03:18,000 --> 00:03:19,000
+local.
+
+53
+00:03:20,000 --> 00:03:24,000
+Pour cela, il nous faut donc des adresses IP pour rejoindre un ordinateur distant.
+
+54
+00:03:24,000 --> 00:03:29,000
+On traite notamment ici tout ce qui est routage, c'est à dire sélectionner des chemins dans un réseau
+
+55
+00:03:29,000 --> 00:03:33,000
+pour acheminer correctement des données à un ou plusieurs destinataires.
+
+56
+00:03:33,000 --> 00:03:38,000
+Si l'on reprend l'exemple de notre visite à un site web, on cherche ici quels périphériques dans le
+
+57
+00:03:38,000 --> 00:03:44,000
+monde contient les pages web visitées et on se connecte à celui ci depuis notre périphérique, c'est
+
+58
+00:03:44,000 --> 00:03:46,000
+à dire le PC, la tablette ou n'importe quoi d'autre.
+
+59
+00:03:47,000 --> 00:03:50,000
+Et cela bien sûr, à travers ces fameuses adresses IP.
+
+60
+00:03:50,000 --> 00:03:55,000
+Le paquet IP, qui est transmis sous forme de zéro et également par les couches inférieures, contient
+
+61
+00:03:55,000 --> 00:04:00,000
+des informations comme justement l'adresse IP source, l'adresse IP de destination et divers autres
+
+62
+00:04:00,000 --> 00:04:02,000
+paramètres comme la version utilisée.
+
+63
+00:04:03,000 --> 00:04:07,000
+Encore au dessus se trouve la couche transport dans laquelle on parle de datagramme.
+
+64
+00:04:07,000 --> 00:04:12,000
+On s'assure ici que les données envoyées soient bien reçues en entier et soient correctes.
+
+65
+00:04:12,000 --> 00:04:17,000
+On vérifie qu'il n'y a pas eu de perte de modifications ou d'autres problèmes de transmission.
+
+66
+00:04:17,000 --> 00:04:20,000
+Les protocoles TCP et UDP se trouvent ici.
+
+67
+00:04:20,000 --> 00:04:26,000
+Eux aussi utilisent des paquets, donc des paquets TCP ou des paquets UDP contenant des informations
+
+68
+00:04:26,000 --> 00:04:30,000
+techniques au sujet notamment des ports source et destination.
+
+69
+00:04:30,000 --> 00:04:35,000
+On continue avec notre exemple du site visité, on a trouvé l'adresse IP des deux correspondants.
+
+70
+00:04:35,000 --> 00:04:39,000
+On envoie maintenant les données en s'assurant qu'il n'y ait pas d'erreur et on se connecte à un port
+
+71
+00:04:39,000 --> 00:04:43,000
+spécifique sur les machines ayant les adresses IP en question.
+
+72
+00:04:43,000 --> 00:04:49,000
+En l'occurrence, dans cet exemple précis du site web, on se connecte au port numéro 80 pour préparer
+
+73
+00:04:49,000 --> 00:04:54,000
+le transfert des données pour les protocoles plus haut dans la couche comme HTTP.
+
+74
+00:04:54,000 --> 00:04:59,000
+On arrive ensuite à la couche session, qui gère quant à elle les sessions entre applications par exemple.
+
+75
+00:05:00,000 --> 00:05:03,000
+Lorsqu'on donne un coup de fil à quelqu'un, on appelle un numéro.
+
+76
+00:05:03,000 --> 00:05:05,000
+Le destinataire répond On parle, on raccroche.
+
+77
+00:05:06,000 --> 00:05:08,000
+C'est une sorte de cession que l'on met en fait en place.
+
+78
+00:05:08,000 --> 00:05:12,000
+Et il y a une synchronisation dans ce cas là des communications.
+
+79
+00:05:12,000 --> 00:05:15,000
+Puis, sur la couche encore au dessus, on a la couche présentation.
+
+80
+00:05:15,000 --> 00:05:21,000
+Ici, on fait des opérations comme le chiffrement, on s'occupe des encodages, et cetera Pour notre
+
+81
+00:05:21,000 --> 00:05:25,000
+fameuse page web, on essaye ici de comprendre quel est son encodage par exemple.
+
+82
+00:05:25,000 --> 00:05:27,000
+Y a t il des caractères japonais déclarés?
+
+83
+00:05:27,000 --> 00:05:30,000
+Si oui, il faudra les afficher correctement.
+
+84
+00:05:30,000 --> 00:05:34,000
+Même chose de manière générale avec Unicode et tous les autres types d'encodage.
+
+85
+00:05:34,000 --> 00:05:41,000
+Et enfin, on tombe sur la couche application qui contient beaucoup de protocoles dont DNS, FTP, SMTP
+
+86
+00:05:41,000 --> 00:05:43,000
+et notre fameux HTTP.
+
+87
+00:05:43,000 --> 00:05:46,000
+C'est la couche en contact avec l'utilisateur.
+
+88
+00:05:46,000 --> 00:05:51,000
+C'est par exemple, juste après avoir tapé une URL dans le navigateur, que cette couche prend le relais.
+
+89
+00:05:51,000 --> 00:05:57,000
+Notre page Web ainsi tapé dans un navigateur va être transformée en entêtes HTTP pour savoir quelle
+
+90
+00:05:57,000 --> 00:05:59,000
+page doit être visitée.
+
+91
+00:05:59,000 --> 00:06:03,000
+Et toutes les couches du dessous que nous venons de voir vont se donner le relai jusqu'à la transmission
+
+92
+00:06:03,000 --> 00:06:07,000
+effective des bits, des zéros et des un sur le réseau.
+
+93
+00:06:08,000 --> 00:06:12,000
+On va rapidement parler des moyens mnémotechniques pour retenir ce modèle OSI.
+
+94
+00:06:12,000 --> 00:06:18,000
+Vous avez pour la route tu suit Pierre Alain avec en rouge les initiales représentant les couches.
+
+95
+00:06:18,000 --> 00:06:22,000
+Ou alors si vous préférez, on a le petit lapin rose trouvé à la SPA.
+
+96
+00:06:23,000 --> 00:06:25,000
+C'est selon ce que vous décidez de retenir.
+
+97
+00:06:26,000 --> 00:06:27,000
+Éventuellement, il y a d'autres moyens de le faire.
+
+98
+00:06:28,000 --> 00:06:29,000
+Mais ça, c'est pour la petite astuce.
+
+99
+00:06:30,000 --> 00:06:30,000
+Bien.
+
+100
+00:06:30,000 --> 00:06:33,000
+Parlons maintenant du modèle TCP IP.
+
+101
+00:06:33,000 --> 00:06:35,000
+C'est une simplification du modèle OSI.
+
+102
+00:06:36,000 --> 00:06:39,000
+Il est donc plus simple et en fait il est adapté à Internet.
+
+103
+00:06:39,000 --> 00:06:42,000
+Je donnais précédemment l'exemple d'une visite vers une page web.
+
+104
+00:06:42,000 --> 00:06:47,000
+Vous avez dû remarquer que je ne parlais pas systématiquement de cet exemple dans chaque couche.
+
+105
+00:06:47,000 --> 00:06:51,000
+C'est parce qu'on a plutôt le schéma TCP IP que nous allons donc voir.
+
+106
+00:06:51,000 --> 00:06:55,000
+Il y a dans celui ci quatre couches et comme je disais, internet est basé sur TCP IP.
+
+107
+00:06:56,000 --> 00:06:58,000
+Je vous montre les deux modèles sur la droite de l'écran.
+
+108
+00:06:58,000 --> 00:07:04,000
+Vous pouvez voir que les couches basses, donc un et deux du modèle OSI sont une seule couche en TCP
+
+109
+00:07:04,000 --> 00:07:06,000
+IP, une sorte de couche physique.
+
+110
+00:07:07,000 --> 00:07:11,000
+La couche network, donc réseau, est appelée la couche internet.
+
+111
+00:07:11,000 --> 00:07:16,000
+La couche transport reste la même et les autres forment la couche application.
+
+112
+00:07:16,000 --> 00:07:19,000
+Voyons un exemple d'application du modèle TCP IP.
+
+113
+00:07:19,000 --> 00:07:21,000
+Cette fois ci, on va faire l'inverse.
+
+114
+00:07:21,000 --> 00:07:24,000
+On va partir des couches hautes pour arriver aux couches basses.
+
+115
+00:07:24,000 --> 00:07:27,000
+On a donc tout d'abord la couche application avec http.
+
+116
+00:07:28,000 --> 00:07:33,000
+HTTP demande à TCP d'envoyer les informations que l'utilisateur lui donne, comme la création d'un compte
+
+117
+00:07:33,000 --> 00:07:35,000
+ou la simple visite d'une page, et cetera.
+
+118
+00:07:36,000 --> 00:07:39,000
+TCP sait quels ports utiliser et sait transmettre sans erreur.
+
+119
+00:07:39,000 --> 00:07:46,000
+Il demande à son tour à IP de trouver le chemin vers l'adresse IP du site et Ethernet reçoit les informations
+
+120
+00:07:46,000 --> 00:07:50,000
+à son tour et gère quant à lui la réception au niveau de la carte réseau.
+
+121
+00:07:50,000 --> 00:07:54,000
+Et bien sûr, la couche physique transfère enfin concrètement le tout en zéro et un.
+
+122
+00:07:55,000 --> 00:07:59,000
+J'ouvre une petite parenthèse sur la différence entre adresse MAC et adresse IP.
+
+123
+00:07:59,000 --> 00:08:04,000
+L'adresse MAC est normalement unique à et propre à une carte réseau et donc propre à un périphérique
+
+124
+00:08:04,000 --> 00:08:06,000
+s'il n'a qu'une seule carte réseau.
+
+125
+00:08:06,000 --> 00:08:10,000
+C'est vraiment comme un numéro d'identification et l'adresse IP, quant à elle, n'est pas strictement
+
+126
+00:08:10,000 --> 00:08:13,000
+associée à une carte réseau ou un périphérique.
+
+127
+00:08:13,000 --> 00:08:18,000
+Vous pouvez même avoir une adresse IP différente en redémarrant des fois votre box en fonction de votre
+
+128
+00:08:18,000 --> 00:08:19,000
+offre Internet.
+
+129
+00:08:19,000 --> 00:08:22,000
+Et bien sûr, si vous avez plusieurs cartes réseau dans votre ordinateur, c'est pareil.
+
+130
+00:08:22,000 --> 00:08:25,000
+Vous pouvez avoir plusieurs adresses IP pour un même périphérique.
+
+131
+00:08:26,000 --> 00:08:31,000
+Les adresses IP sont également séparées en adresses IP publiques, c'est à dire celles de votre box
+
+132
+00:08:31,000 --> 00:08:37,000
+qui est redoutable à travers Internet, et les adresses IP privées uniquement utilisables pour parler.
+
+133
+00:08:37,000 --> 00:08:42,000
+Pour communiquer au sein de votre réseau local, c'est à dire entre les périphériques connectés à une
+
+134
+00:08:42,000 --> 00:08:47,000
+même box Internet, donc votre ordinateur, votre smartphone, votre tablette.
+
+135
+00:08:47,000 --> 00:08:48,000
+Comme je le disais auparavant.
+
+136
+00:08:48,000 --> 00:08:52,000
+Et ces adresses IP ne sont pas accessibles depuis autre part dans le monde.
+
+137
+00:08:52,000 --> 00:08:56,000
+Je sais que si c'est une première pour vous, ça peut paraître un petit peu compliqué tout cela.
+
+138
+00:08:56,000 --> 00:09:00,000
+Rassurez vous, vous, vous n'avez pas besoin de tout connaître dans un détail pour apprendre le hacking.
+
+139
+00:09:01,000 --> 00:09:05,000
+Et de toute manière, en pratiquant au fil du temps ou vous allez un petit peu mettre tout cela en ordre
+
+140
+00:09:05,000 --> 00:09:09,000
+dans votre tête, et si jamais vous avez des questions, bien sûr, n'hésitez pas à opposer.
+
+141
+00:09:09,000 --> 00:09:11,000
+Nous allons à présent voir tout cela en pratique.
+
+142
+00:09:11,000 --> 00:09:15,000
+Pour cela, j'ai téléchargé l'analyseur de réseau Wireshark que vous pouvez télécharger sur le site
+
+143
+00:09:15,000 --> 00:09:18,000
+officiel qui est disponible sous Mac, Windows et Linux.
+
+144
+00:09:19,000 --> 00:09:23,000
+Il faudra par contre lancer en tant qu'administrateur si jamais vous ne voyez pas toutes vos interfaces
+
+145
+00:09:23,000 --> 00:09:26,000
+réseau et si vous n'arrivez pas à capturer correctement le trafic.
+
+146
+00:09:26,000 --> 00:09:29,000
+Dans mon cas, je devais donc commencer mon interface.
+
+147
+00:09:29,000 --> 00:09:30,000
+Ici c'est ethernet.
+
+148
+00:09:31,000 --> 00:09:32,000
+Je vais double cliquer dessus.
+
+149
+00:09:33,000 --> 00:09:34,000
+La capture commence.
+
+150
+00:09:35,000 --> 00:09:39,000
+Et pour cela, pour vous donner un exemple, je vais me rendre sur le site justement.
+
+151
+00:09:39,000 --> 00:09:40,000
+Exemple.
+
+152
+00:09:40,000 --> 00:09:45,000
+Comme je fais une requête, puis je viens au niveau de regards shark.
+
+153
+00:09:45,000 --> 00:09:47,000
+Et puis j'arrête la capture avec le petit bouton rouge.
+
+154
+00:09:48,000 --> 00:09:51,000
+Je tape ensuite dans le filtre en haut.
+
+155
+00:09:51,000 --> 00:09:54,000
+Dans la barre, je tape http et j'appuie sur entrée.
+
+156
+00:09:55,000 --> 00:09:57,000
+Vous voyez à présent les requêtes HTTP?
+
+157
+00:09:57,000 --> 00:10:01,000
+En fait, l'exemple du site exemple n'est pas un hasard.
+
+158
+00:10:01,000 --> 00:10:08,000
+C'est parce que comme ça j'ai pu vous montrer un site en http et non pas en https car en https justement.
+
+159
+00:10:08,000 --> 00:10:12,000
+Le but est de chiffrer tout cela et je ne pourrai pas vous montrer concrètement comment ça fonctionne.
+
+160
+00:10:13,000 --> 00:10:17,000
+Ici, on va donc trouver le site example com qui est celui ci.
+
+161
+00:10:17,000 --> 00:10:20,000
+Vous voyez que si j'appuie sur cette ligne on a host example.
+
+162
+00:10:21,000 --> 00:10:23,000
+Comme ma requête http est donc la suivante.
+
+163
+00:10:23,000 --> 00:10:30,000
+Vous voyez en fait ici les différentes couches du fameux modèle TCP IP ou vous avez la couche ici HTTP
+
+164
+00:10:30,000 --> 00:10:34,000
+Hypertext Transfert Protocol qui est en quelque sorte la couche application.
+
+165
+00:10:34,000 --> 00:10:39,000
+On a la couche TCP, la couche transport, on a la couche IP, il y a le couche réseau et la couche
+
+166
+00:10:39,000 --> 00:10:45,000
+Ethernet, la couche accès réseau ainsi que la partie physique avec les fameux bits.
+
+167
+00:10:46,000 --> 00:10:50,000
+Et vous voyez donc que la requête HTTP me montre me dit cela.
+
+168
+00:10:50,000 --> 00:10:56,000
+On fait une requête GET, c'est à dire qu'on veut juste récupérer la page en HTTP deux slash, c'est
+
+169
+00:10:56,000 --> 00:10:59,000
+à dire la page principale, la racine du site et example.
+
+170
+00:10:59,000 --> 00:11:01,000
+Com et si, si j'ai une page précise.
+
+171
+00:11:01,000 --> 00:11:08,000
+Il aurait été marqué ensuite et avec divers autres informations bien entendu l'agent utilisateur, l'encodage,
+
+172
+00:11:08,000 --> 00:11:09,000
+etc et cetera.
+
+173
+00:11:09,000 --> 00:11:10,000
+C'est comme ça que fonctionne HTTP.
+
+174
+00:11:10,000 --> 00:11:12,000
+On fournit donc les bonnes informations.
+
+175
+00:11:12,000 --> 00:11:14,000
+Ce sont les navigateurs qui sont en charge automatiquement.
+
+176
+00:11:14,000 --> 00:11:16,000
+Mais si on descend dans les couches.
+
+177
+00:11:16,000 --> 00:11:18,000
+Donc ici je vais monter parce qu'elles sont au dessus.
+
+178
+00:11:18,000 --> 00:11:19,000
+On arrive dans TCP.
+
+179
+00:11:20,000 --> 00:11:27,000
+Lui s'occupe des fameux paquets TCP que vous pouvez voir ici avec diverses informations dont on a pas
+
+180
+00:11:27,000 --> 00:11:32,000
+besoin de s'intéresser particulièrement à part le port, le fameux port 80 qui utilise HTTP.
+
+181
+00:11:32,000 --> 00:11:37,000
+Si on descend encore une fois, on arrive au paquet IP et donc à la couche qui utilise IP.
+
+182
+00:11:38,000 --> 00:11:39,000
+Elle a l'adresse IP source.
+
+183
+00:11:39,000 --> 00:11:41,000
+L'adresse IP de destination.
+
+184
+00:11:41,000 --> 00:11:42,000
+Ce sont les adresses IP V6 ici.
+
+185
+00:11:43,000 --> 00:11:49,000
+Et si on descend encore dans les couches, on arrive à Ethernet qui lui gère les adresses MAC que vous
+
+186
+00:11:49,000 --> 00:11:51,000
+voyez également source et destination.
+
+187
+00:11:51,000 --> 00:11:57,000
+Bien sur, je floute quand même un peu certaines informations assez sensibles et on arrive tout en haut,
+
+188
+00:11:57,000 --> 00:12:00,000
+donc tout en bas des couches ou au bit aux octets.
+
+189
+00:12:00,000 --> 00:12:05,000
+Ou vous voyez qu'on a ici la longueur, c'est à dire 4064 bits et d'autres informations notamment sur
+
+190
+00:12:05,000 --> 00:12:07,000
+les numéros de DRAM, et cetera.
+
+191
+00:12:07,000 --> 00:12:11,000
+Vous pouvez donc utiliser Wireshark pour voir concrètement tout cela.
+
+192
+00:12:11,000 --> 00:12:16,000
+Et vous là, vous l'avez ici sous les yeux, avec les bonnes informations, tous les détails sur les
+
+193
+00:12:16,000 --> 00:12:17,000
+paquets, et cetera.
+
+194
+00:12:17,000 --> 00:12:21,000
+Comme je le disais auparavant, vous n'avez pas besoin de tout savoir dans les détails, mais vous avez
+
+195
+00:12:21,000 --> 00:12:27,000
+ici l'exemple, la base fondamentale du fonctionnement des réseaux informatiques et notamment d'une
+
+196
+00:12:27,000 --> 00:12:30,000
+visite sur une page Web Internet, donc du modèle TCP IP.
+

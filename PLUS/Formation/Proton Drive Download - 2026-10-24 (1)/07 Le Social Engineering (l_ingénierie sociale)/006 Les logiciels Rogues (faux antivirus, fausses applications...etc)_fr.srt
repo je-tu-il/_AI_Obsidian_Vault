@@ -1,0 +1,360 @@
+1
+00:00:00,000 --> 00:00:02,000
+Parlons des logiciels Rogue.
+
+2
+00:00:02,000 --> 00:00:08,000
+Les logiciels Rogue sont des programmes qui font croire aux internautes qu'un logiciel malveillant est
+
+3
+00:00:08,000 --> 00:00:09,000
+présent sur leur PC.
+
+4
+00:00:10,000 --> 00:00:15,000
+Alors oui, ici on parle de logiciel et de PC, mais un rogue d'une manière générale, peut être une
+
+5
+00:00:15,000 --> 00:00:22,000
+publicité, ça peut être une application sur un mobile, et cetera On parlera uniquement ici des logiciels,
+
+6
+00:00:22,000 --> 00:00:24,000
+mais il faut savoir qu'il y a plein d autres types de rogue.
+
+7
+00:00:25,000 --> 00:00:30,000
+Le but pourtant est le même, c'est obtenir de l'argent ou éventuellement un service.
+
+8
+00:00:30,000 --> 00:00:36,000
+Principalement, on vous demandera de payer telle ou telle somme d'argent pour réparer des problèmes
+
+9
+00:00:36,000 --> 00:00:39,000
+imaginaires, pour supprimer des virus imaginaires.
+
+10
+00:00:41,000 --> 00:00:44,000
+Pour ce faire, bien entendu, le programme va jouer sur les émotions.
+
+11
+00:00:44,000 --> 00:00:50,000
+Il va par exemple nous faire peur en nous indiquant qu'il y a des milliers de virus, que nos données
+
+12
+00:00:50,000 --> 00:00:52,000
+ont déjà été dérobées, et cetera, et cetera.
+
+13
+00:00:52,000 --> 00:00:54,000
+Tout ça est bien sûr que mensonge.
+
+14
+00:00:54,000 --> 00:00:59,000
+Juste pour nous faire croire qu'il y a un gros problème et qu'il faut absolument payer leur soi disant
+
+15
+00:00:59,000 --> 00:01:02,000
+solution miracle pour résoudre nos problèmes.
+
+16
+00:01:03,000 --> 00:01:07,000
+Alors les pirates utilisent pour cela divers stratagèmes.
+
+17
+00:01:07,000 --> 00:01:14,000
+Donc le m advertising comme on l'a vu, il y a aussi le spam, éventuellement le black hat SEO.
+
+18
+00:01:14,000 --> 00:01:20,000
+Donc ça consiste à faire de l'optimisation pour les moteurs de recherche afin apparaître en tête de
+
+19
+00:01:20,000 --> 00:01:27,000
+liste des résultats de recherche, potentiellement devant les applications légitimes pour se faire passer
+
+20
+00:01:27,000 --> 00:01:32,000
+soit pour eux, soit pour une meilleure alternative, dans le but, là encore, de faire installer leur
+
+21
+00:01:32,000 --> 00:01:36,000
+programme à un maximum de monde et d'obtenir de l'argent en se faisant.
+
+22
+00:01:38,000 --> 00:01:40,000
+Alors un premier exemple de logiciel rogue.
+
+23
+00:01:41,000 --> 00:01:51,000
+Et bien le voici avec Fink, point qui ressemble on va dire à un logiciel antivirus classique avec beaucoup
+
+24
+00:01:51,000 --> 00:01:55,000
+beaucoup de problèmes qu'il trouve bizarrement sur notre ordinateur, tandis que notre antivirus classique
+
+25
+00:01:55,000 --> 00:01:57,000
+ne trouve pas ces problèmes.
+
+26
+00:01:58,000 --> 00:02:02,000
+Et il nous demande donc de faire un scan et cetera.
+
+27
+00:02:02,000 --> 00:02:08,000
+Ici tout semble correct jusqu'au moment ou on fait le scan, on trouve tous nos problèmes et on doit
+
+28
+00:02:08,000 --> 00:02:13,000
+bizarrement payer pour les résoudre alors que ces problèmes n'existent encore une fois pas du tout.
+
+29
+00:02:15,000 --> 00:02:21,000
+Un autre message d'erreur qui pourrait apparaitre donc avec Windows sur le disant Windows qui aurait
+
+30
+00:02:21,000 --> 00:02:27,000
+détecté plusieurs virus sur notre ordinateur et qu'il nous faut absolument les supprimer en téléchargeant
+
+31
+00:02:27,000 --> 00:02:33,000
+le super antivirus en question qui va miraculeusement nous guérir de tous les problèmes, mais pour
+
+32
+00:02:33,000 --> 00:02:35,000
+une modique somme de 59 € par mois.
+
+33
+00:02:37,000 --> 00:02:38,000
+Alors un deuxième exemple?
+
+34
+00:02:38,000 --> 00:02:42,000
+J'avais réalisé il y a déjà quelques temps, je tenais à vous le montrer ici aussi.
+
+35
+00:02:44,000 --> 00:02:51,000
+Le voici ou il s'agirait par exemple d'un site web avec une publicité par exemple, qui nous mènerait
+
+36
+00:02:51,000 --> 00:02:51,000
+à ce type de site.
+
+37
+00:02:52,000 --> 00:02:57,000
+Ou on nous dit qu'un scan de programmes a été terminé ou que des menaces de manière générale ont été
+
+38
+00:02:57,000 --> 00:03:04,000
+trouvées suite à une analyse ou suite à un test divers, avec éventuellement des messages d'alerte qui
+
+39
+00:03:04,000 --> 00:03:06,000
+s'affichent et qui nous bloquent l'accès à la page.
+
+40
+00:03:07,000 --> 00:03:11,000
+Si maintenant c'est une application mobile, eh bien on pourrait très bien être complètement bloquée
+
+41
+00:03:12,000 --> 00:03:14,000
+avec un téléphone qui vibre, et cetera.
+
+42
+00:03:14,000 --> 00:03:20,000
+J'ai même vu des pages web avec une femme qui expliqué Attention, votre ordinateur a été piraté!
+
+43
+00:03:20,000 --> 00:03:24,000
+Veuillez télécharger le super programme antivirus aussitôt que possible.
+
+44
+00:03:24,000 --> 00:03:30,000
+Fais très attention, vos données personnelles sont et cetera et cetera et donc bien sûr, tout le temps,
+
+45
+00:03:30,000 --> 00:03:34,000
+lorsqu'on clique pour résoudre les problèmes, comme je dis, c'est ici qu'on se fait avoir, c'est
+
+46
+00:03:34,000 --> 00:03:39,000
+ici qu'on paye et qu'on télécharge quelque chose qui résout des problèmes imaginaires.
+
+47
+00:03:44,000 --> 00:03:47,000
+Alors comment repérer ces logiciels rogues?
+
+48
+00:03:47,000 --> 00:03:51,000
+Eh bien habituellement, comme on l'a vu, il y a des messages d'infection qui sont plus nombreux.
+
+49
+00:03:51,000 --> 00:03:56,000
+On a beaucoup de problèmes, beaucoup de virus qui sont soi disant apparus sur notre ordinateur assez
+
+50
+00:03:56,000 --> 00:03:57,000
+rapidement.
+
+51
+00:03:57,000 --> 00:03:59,000
+C'est un premier signe.
+
+52
+00:03:59,000 --> 00:04:04,000
+On a ensuite des messages qui sont donc très marketing, avec des éléments visuels comme on l'a vu,
+
+53
+00:04:04,000 --> 00:04:11,000
+des téléphones qui vibrent, des boutons rouges qui clignotent, et cetera C'est vraiment très direct
+
+54
+00:04:11,000 --> 00:04:16,000
+et très orienté et très bien pensé pour nous faire télécharger au plus vite l'application Rogue.
+
+55
+00:04:18,000 --> 00:04:22,000
+On a pourtant des interfaces ou des messages qui paraissent peu professionnels.
+
+56
+00:04:22,000 --> 00:04:24,000
+Peut être avec l'exemple précédent avec Fink.
+
+57
+00:04:24,000 --> 00:04:24,000
+Point.
+
+58
+00:04:25,000 --> 00:04:29,000
+Vous vous êtes rendu compte que c'était peut être un petit peu illégitime puisque l'application on était
+
+59
+00:04:29,000 --> 00:04:32,000
+un petit peu, on va dire faites vite fait bien fait.
+
+60
+00:04:32,000 --> 00:04:36,000
+Ce n'était pas forcément quelque chose qui paraissait très professionnel.
+
+61
+00:04:36,000 --> 00:04:41,000
+Parfois, on trouve également des fautes d'orthographe ou des erreurs évidentes que des entreprises
+
+62
+00:04:41,000 --> 00:04:45,000
+ne feraient pas et qui nous mettent directement sur la piste du logiciel Rogue.
+
+63
+00:04:46,000 --> 00:04:52,000
+Un autre point facile à repérer, c'est lorsqu'on a rien fait de spécial pour recevoir ce type de message.
+
+64
+00:04:52,000 --> 00:04:57,000
+Si par exemple, on visite un site web et qu'on se trouve tout à coup avec un message qui nous indique
+
+65
+00:04:57,000 --> 00:05:04,000
+que nos données ont été dérobées ou qu'on s'est retrouvé avec 2000 virus bien que possible, c'est tout
+
+66
+00:05:04,000 --> 00:05:10,000
+de même très rare et pour le coup, c'est quand même un message qui peut paraître assez facilement suspect.
+
+67
+00:05:12,000 --> 00:05:15,000
+Alors comment on fait pour se protéger de ces logiciels rogue?
+
+68
+00:05:16,000 --> 00:05:20,000
+Eh bien, si jamais vous avez payé, vous pouvez faire opposition à un paiement, à un prélèvement.
+
+69
+00:05:21,000 --> 00:05:27,000
+Il faut savoir aussi que les banques elles mêmes, et peut être même la justice, limitent eux mêmes
+
+70
+00:05:27,000 --> 00:05:35,000
+les utilisations de comptes bancaires et de compte PayPal pour ces personnes lorsqu'elles ont été repérées.
+
+71
+00:05:35,000 --> 00:05:41,000
+Mais l'idéal, c'est, comme dit, de faire opposition vous même si jamais vous avez été prélevé pour
+
+72
+00:05:41,000 --> 00:05:46,000
+ce type de logiciel rogues, il faut également connaître les logiciels légitimes.
+
+73
+00:05:47,000 --> 00:05:51,000
+Non seulement le look du site peut paraître peu professionnel, le site peut être uniquement en anglais
+
+74
+00:05:51,000 --> 00:05:58,000
+ou mal traduit, avec pas de mentions légales, pas de numéro SIRET ou en tout cas pas d informations
+
+75
+00:05:58,000 --> 00:06:01,000
+qui prouvent que que l'entreprise existe vraiment.
+
+76
+00:06:02,000 --> 00:06:07,000
+Donc ça encore, c'est un bon signe pour voir que tel ou tel logiciel n'est pas légitime.
+
+77
+00:06:07,000 --> 00:06:10,000
+Encore qu'il faut se méfier, on peut très bien faire.
+
+78
+00:06:10,000 --> 00:06:14,000
+On peut très bien créer ces mentions légales et faire en sorte que tout se passe bien avec une très
+
+79
+00:06:14,000 --> 00:06:15,000
+belle traduction.
+
+80
+00:06:15,000 --> 00:06:17,000
+Donc c'est un point à observer.
+
+81
+00:06:17,000 --> 00:06:21,000
+Mais ça ne garantit pas non plus qu'on est sur un site absolument légitime.
+
+82
+00:06:22,000 --> 00:06:24,000
+Et bien sûr, bien réfléchir avant d'agir.
+
+83
+00:06:24,000 --> 00:06:29,000
+Si on voit qu'un site ou qu'un programme nous indique telle ou telle quantité de virus ou de programmes
+
+84
+00:06:29,000 --> 00:06:34,000
+malveillants et qui nous propose de télécharger quelque chose ou en tout cas de payer quelque chose
+
+85
+00:06:34,000 --> 00:06:38,000
+pour supprimer les programmes puisqu'on ne va pas forcément payer.
+
+86
+00:06:38,000 --> 00:06:42,000
+On peut aussi nous demander d'installer un antivirus gratuit et l'antivirus gratuit en question serait
+
+87
+00:06:42,000 --> 00:06:43,000
+un programme malveillant.
+
+88
+00:06:44,000 --> 00:06:50,000
+Donc dès lors, lorsqu'on nous dit qu'on a des menaces et qu'on lui demande de faire une action par
+
+89
+00:06:50,000 --> 00:06:54,000
+rapport à ça, de télécharger quelque chose ou de payer, il faut faire très attention à ce que c'est
+
+90
+00:06:54,000 --> 00:06:59,000
+éventuellement se renseigner avant de demander dans son entourage si jamais on a des doutes.
+

@@ -1,0 +1,81 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 6. Les Artéfacts.mp4
+# Généré le : 2026-10-26 16:06:25 via Faster-Whisper (base)
+# Durée audio : 06:49 | Langue : fr (1.00)
+======================================================================
+
+[00:01 -> 00:06] Alors mon premier prompt simple, la compétence la plus rentable, formule une demande claire
+[00:06 -> 00:11] pour obtenir une réponse utile, on va le voir que une fois que vous allez vraiment maîtriser
+[00:11 -> 00:16] la notion ici de prompt un generation, donc c'est vraiment la maîtrise de création d'un
+[00:16 -> 00:21] prompt efficace, vous allez gagner du temps et aussi vous allez moins consommer de crédit.
+[00:21 -> 00:26] Donc déjà c'est quoi un prompt ? Un prompt, c'est l'instruction que vous donnez à Claude
+[00:26 -> 00:33] et à un langage donc conversationnel d'une intelligence artificielle de manière un peu plus
+[00:33 -> 00:34] générale.
+[00:34 -> 00:38] La réglue d'or c'est que Claude ne dévine pas vos intentions, plus votre demande
+[00:38 -> 00:44] est précise et contextualisée, là le mot retenez le bien, on a la notion de contexte
+[00:44 -> 00:49] dans ce mot, qu'on va voir après dans Claude, plus la réponse sera utile.
+[00:49 -> 00:53] Une demande floue donne une réponse floue, voilà c'est tout ce qu'il faut retenir avant
+[00:54 -> 00:58] trop vague, par le mois du marketing, vous allez avoir une réponse générique,
+[00:58 -> 01:02] mieux donne-moi s'inquiéder de post-linked in, pour un coach sportif, là on a quelque chose
+[01:02 -> 01:10] de précis et ensuite encore plus précis, donne-moi s'inquiéder pour un coach sportif,
+[01:10 -> 01:14] Arène qui s'y bluit plus de 50 ans avec un ton mot divin et là c'est vraiment sur mesure.
+[01:14 -> 01:20] C'est vraiment ça dans l'idée après c'est possible que vous souhaitez avoir justement
+[01:20 -> 01:25] une réponse générique et vague, donc en fait, là vous en voyez juste quelques mots.
+[01:25 -> 01:32] La anatomie d'un bon pronte, le rôle, le contexte, la tâche, le format.
+[01:32 -> 01:38] Retenez bien ça, c'est une partie théorie super importante, vous allez gagner énormément
+[01:38 -> 01:43] de temps, consommer moins de ton cane, de toquien à l'avenir en retenant ici, c'est 4 lettres.
+[01:43 -> 01:50] Je ne sais pas comment les retenir de manière mémotechnique, c'est pas simple,
+[01:50 -> 01:59] c'était f, bon, retenez, rôle, contexte, tâche et format.
+[01:59 -> 02:09] Le rôle, comme son nom l'indique, il doit être clod, comment définir ici donc notre agent,
+[02:09 -> 02:15] ici notre intelligence artificielle en termes de rôle. Donc je l'ai mis ici, par exemple, tu
+[02:15 -> 02:19] es un expert comptable, agit comme un rédacteur web, voilà des exemples, on cadre ici l'expertise
+[02:19 -> 02:25] et le point de vue, le contexte. Donc en fait, quelle est la situation, c'est pour qui,
+[02:25 -> 02:30] pour quel but, pourquoi faire la tâche, donc qu'est-ce qui doit faire concrètement, notre intelligence
+[02:30 -> 02:37] artificielle, nous on a une utilité des verbes précis, on lui demande de rédiger, de comparer,
+[02:37 -> 02:43] de synthétiser, de traduire, etc., de coder aussi, et sous quel forme, ça c'est super important aussi,
+[02:43 -> 02:49] on l'oublie souvent, la forme, c'est-à-dire, ne dépasse pas par exemple sans son ligne de code,
+[02:49 -> 02:54] pour me faire ça. Bon bien entendu parfois c'est pas possible mais on peut lui demander, donne-moi
+[02:54 -> 02:59] cette réponse dans un ton, écrivez-moi ce mail, dans un ton très formel, car je dois répondre par
+[02:59 -> 03:08] exemple à mon directeur. Donc le gabarit à copier, c'est ça. Tu es ici responsable informatique,
+[03:08 -> 03:16] donc rôle par exemple, contexte. Donc là, la situation, on a des problèmes de sécurité par exemple de
+[03:16 -> 03:24] données d'entreprise, rédige, analyse ici par exemple un mail destiné à toute mon équipe sur ce
+[03:24 -> 03:32] sujet, donc sur les problèmes de sécurité de data et sous forme, ici, on va dire strict parce que
+[03:32 -> 03:40] voilà c'est un problème très sérieux et strict et formel. Et ne dépasse pas par exemple 300 mots
+[03:40 -> 03:50] ou 10 lignes de texte, va au plus court à l'essentiel, voilà un petit peu l'idée. Alors ici,
+[03:50 -> 03:54] qu'est-ce que j'ai mis le même besoin de prompt, alors j'ai fait un avant après avec un prompt
+[03:54 -> 03:59] de faible, écrivez un texte pour avoir un exemple, écrivez un texte pour vendre megato et ici,
+[03:59 -> 04:07] avec le prompt solid, j'ai respecté ici le contexte, le rôle, la tâche et le format, vous pouvez
+[04:07 -> 04:19] retrouver ici, le format, le rôle, le contexte et donc m'attache ici de rédaction avec le
+[04:19 -> 04:28] mot verbe, avec le mot rédige par exemple. Donc les 4 erreurs ici qui gâchent une réponse,
+[04:28 -> 04:32] et bien ici vous allez retrouver tout de monde et d'un coup, alors là c'est la principale erreur
+[04:32 -> 04:38] que j'ai vu par beaucoup de novices, de l'utilisation, de chat, en fait les personnes pensent bien utiliser
+[04:38 -> 04:43] un outil conversationnel d'un tigeant satisfiel, mais c'est faux, en fait ils demandent ce que j'ai vu
+[04:43 -> 04:49] souvent, ils demandent à l'IA de faire 5 tâches d'un coup, par exemple dans du code il faut
+[04:49 -> 04:55] avoir ces bien structurés, ces demandes, l'idée c'est de créer un plan avec justement le mode plan
+[04:55 -> 05:01] de code, de code code pour avoir déjà des tâches prédisposées, donc on les envoie ensuite une par une,
+[05:01 -> 05:06] non tout va être brouillon, rester vague pareil c'est un problème classique et ne pas hitterrer donc la
+[05:06 -> 05:11] première réponse est un brouillon, là c'est peut-être moins vrai surtout quand on a des grosses
+[05:11 -> 05:16] réponses hitterrées ça peut être très lourd, quand des choses génériques, ça peut être intéressant.
+[05:16 -> 05:22] Quatrième erreur abandonner après une réponse moyenne, bon, un bon résultat se construit en deux,
+[05:22 -> 05:27] trois lertours, s'il y vraiment vous avez un prompt de très structuré avec en fait une demande
+[05:27 -> 05:37] complexe, bah là éviter de faire des alertes. Mais en pratique, alors écrivez 3 pompes du flou
+[05:37 -> 05:43] au précis et regardez les différences, donc ici l'idée choisir une tâche de votre quotidien,
+[05:43 -> 05:51] Alors par exemple là je vous ai donné l'idée de rédaction d'un mail avec un responsable
+[05:51 -> 05:54] informatique, écrivez-la d'abord une phrase vague.
+[05:54 -> 05:59] L'idée c'est pas en je pourrais mettre ici, j'ai un problème d'ailleurs je me présente
+[05:59 -> 06:00] pas à l'IA par exemple.
+[06:00 -> 06:07] J'ai un problème de sécurité de donner dans l'entreprise rédigement un mail pour mon équipe.
+[06:07 -> 06:14] Et là vous voyez que c'est assez vague, on n'a pas défini le rôle, la situation elle est
+[06:14 -> 06:15] très vague.
+[06:15 -> 06:19] La rédaction rédigement un mail ça va, mais voilà, on n'a pas déterminé ni de format,
+[06:19 -> 06:21] ni longueur, ni de don, etc.
+[06:21 -> 06:25] Regardez cette structure et regardez de votre côté.
+[06:25 -> 06:30] Est-ce que ça donne ? Là pareil je passe rapidement, c'est pas un concret qui est forcément
+[06:30 -> 06:35] intéressant, c'est surtout intéressant de votre côté, en fait, de retenir rôle, donc
+[06:35 -> 06:38] rôle contexte ici, tâche et format.
+[06:38 -> 06:45] Alors qu'est-ce que j'ai fait ici ? Ah oui je suis passé directement.
+[06:45 -> 06:49] Hop, on va passer ensuite code et artefact.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors mon premier prompt simple, la compétence la plus rentable, formule une demande claire pour obtenir une réponse utile, on va le voir que une fois que vous allez vraiment maîtriser la notion ici de prompt un generation, donc c'est vraiment la maîtrise de création d'un prompt efficace, vous allez gagner du temps et aussi vous allez moins consommer de crédit. Donc déjà c'est quoi un prompt ? Un prompt, c'est l'instruction que vous donnez à Claude et à un langage donc conversationnel d'une intelligence artificielle de manière un peu plus générale. La réglue d'or c'est que Claude ne dévine pas vos intentions, plus votre demande est précise et contextualisée, là le mot retenez le bien, on a la notion de contexte dans ce mot, qu'on va voir après dans Claude, plus la réponse sera utile. Une demande floue donne une réponse floue, voilà c'est tout ce qu'il faut retenir avant trop vague, par le mois du marketing, vous allez avoir une réponse générique, mieux donne-moi s'inquiéder de post-linked in, pour un coach sportif, là on a quelque chose de précis et ensuite encore plus précis, donne-moi s'inquiéder pour un coach sportif, Arène qui s'y bluit plus de 50 ans avec un ton mot divin et là c'est vraiment sur mesure. C'est vraiment ça dans l'idée après c'est possible que vous souhaitez avoir justement une réponse générique et vague, donc en fait, là vous en voyez juste quelques mots. La anatomie d'un bon pronte, le rôle, le contexte, la tâche, le format. Retenez bien ça, c'est une partie théorie super importante, vous allez gagner énormément de temps, consommer moins de ton cane, de toquien à l'avenir en retenant ici, c'est 4 lettres. Je ne sais pas comment les retenir de manière mémotechnique, c'est pas simple, c'était f, bon, retenez, rôle, contexte, tâche et format. Le rôle, comme son nom l'indique, il doit être clod, comment définir ici donc notre agent, ici notre intelligence artificielle en termes de rôle. Donc je l'ai mis ici, par exemple, tu es un expert comptable, agit comme un rédacteur web, voilà des exemples, on cadre ici l'expertise et le point de vue, le contexte. Donc en fait, quelle est la situation, c'est pour qui, pour quel but, pourquoi faire la tâche, donc qu'est-ce qui doit faire concrètement, notre intelligence artificielle, nous on a une utilité des verbes précis, on lui demande de rédiger, de comparer, de synthétiser, de traduire, etc., de coder aussi, et sous quel forme, ça c'est super important aussi, on l'oublie souvent, la forme, c'est-à-dire, ne dépasse pas par exemple sans son ligne de code, pour me faire ça. Bon bien entendu parfois c'est pas possible mais on peut lui demander, donne-moi cette réponse dans un ton, écrivez-moi ce mail, dans un ton très formel, car je dois répondre par exemple à mon directeur. Donc le gabarit à copier, c'est ça. Tu es ici responsable informatique, donc rôle par exemple, contexte. Donc là, la situation, on a des problèmes de sécurité par exemple de données d'entreprise, rédige, analyse ici par exemple un mail destiné à toute mon équipe sur ce sujet, donc sur les problèmes de sécurité de data et sous forme, ici, on va dire strict parce que voilà c'est un problème très sérieux et strict et formel. Et ne dépasse pas par exemple 300 mots ou 10 lignes de texte, va au plus court à l'essentiel, voilà un petit peu l'idée. Alors ici, qu'est-ce que j'ai mis le même besoin de prompt, alors j'ai fait un avant après avec un prompt de faible, écrivez un texte pour avoir un exemple, écrivez un texte pour vendre megato et ici, avec le prompt solid, j'ai respecté ici le contexte, le rôle, la tâche et le format, vous pouvez retrouver ici, le format, le rôle, le contexte et donc m'attache ici de rédaction avec le mot verbe, avec le mot rédige par exemple. Donc les 4 erreurs ici qui gâchent une réponse, et bien ici vous allez retrouver tout de monde et d'un coup, alors là c'est la principale erreur que j'ai vu par beaucoup de novices, de l'utilisation, de chat, en fait les personnes pensent bien utiliser un outil conversationnel d'un tigeant satisfiel, mais c'est faux, en fait ils demandent ce que j'ai vu souvent, ils demandent à l'IA de faire 5 tâches d'un coup, par exemple dans du code il faut avoir ces bien structurés, ces demandes, l'idée c'est de créer un plan avec justement le mode plan de code, de code code pour avoir déjà des tâches prédisposées, donc on les envoie ensuite une par une, non tout va être brouillon, rester vague pareil c'est un problème classique et ne pas hitterrer donc la première réponse est un brouillon, là c'est peut-être moins vrai surtout quand on a des grosses réponses hitterrées ça peut être très lourd, quand des choses génériques, ça peut être intéressant. Quatrième erreur abandonner après une réponse moyenne, bon, un bon résultat se construit en deux, trois lertours, s'il y vraiment vous avez un prompt de très structuré avec en fait une demande complexe, bah là éviter de faire des alertes. Mais en pratique, alors écrivez 3 pompes du flou au précis et regardez les différences, donc ici l'idée choisir une tâche de votre quotidien, Alors par exemple là je vous ai donné l'idée de rédaction d'un mail avec un responsable informatique, écrivez-la d'abord une phrase vague. L'idée c'est pas en je pourrais mettre ici, j'ai un problème d'ailleurs je me présente pas à l'IA par exemple. J'ai un problème de sécurité de donner dans l'entreprise rédigement un mail pour mon équipe. Et là vous voyez que c'est assez vague, on n'a pas défini le rôle, la situation elle est très vague. La rédaction rédigement un mail ça va, mais voilà, on n'a pas déterminé ni de format, ni longueur, ni de don, etc. Regardez cette structure et regardez de votre côté. Est-ce que ça donne ? Là pareil je passe rapidement, c'est pas un concret qui est forcément intéressant, c'est surtout intéressant de votre côté, en fait, de retenir rôle, donc rôle contexte ici, tâche et format. Alors qu'est-ce que j'ai fait ici ? Ah oui je suis passé directement. Hop, on va passer ensuite code et artefact.

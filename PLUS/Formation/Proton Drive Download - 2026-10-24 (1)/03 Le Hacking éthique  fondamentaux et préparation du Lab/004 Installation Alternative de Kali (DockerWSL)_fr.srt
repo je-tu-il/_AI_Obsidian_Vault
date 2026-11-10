@@ -1,0 +1,604 @@
+1
+00:00:00,000 --> 00:00:07,000
+J'ajoute une dernière vidéo sur l'installation de Kali Linux, un peu en vrac et disons avec différentes
+
+2
+00:00:07,000 --> 00:00:09,000
+autres options d'installation.
+
+3
+00:00:09,000 --> 00:00:17,000
+Si vous en arrivez là, c'est soit que vous avez vraiment essayé d'installer Kali avec les étapes citées
+
+4
+00:00:17,000 --> 00:00:22,000
+précédemment sur votre système d'exploitation et que vraiment ça ne fonctionne pas.
+
+5
+00:00:22,000 --> 00:00:27,000
+Ou alors vous avez envie de voir un petit peu comment est ce que vous pourrez faire pour installer Kali
+
+6
+00:00:27,000 --> 00:00:28,000
+encore autrement.
+
+7
+00:00:28,000 --> 00:00:36,000
+Je vous joins pour cela directement ma vidéo sur YouTube où j'explique comment installer Kali sous Windows
+
+8
+00:00:36,000 --> 00:00:42,000
+avec WSL qui est une technologie Windows permettant en fait de lancer des machines virtuelles tout simplement
+
+9
+00:00:42,000 --> 00:00:44,000
+et notamment Kali.
+
+10
+00:00:44,000 --> 00:00:48,000
+Donc je ne vais pas ici vous remettre la vidéo dans ce cours.
+
+11
+00:00:48,000 --> 00:00:53,000
+Je vais tout simplement vous vous mettre un lien vers celle ci pour que vous puissiez la voir directement,
+
+12
+00:00:53,000 --> 00:01:00,000
+même si je vous recommande de me me fournir vos questions dans le cours Subrini directement pour que
+
+13
+00:01:00,000 --> 00:01:03,000
+je puisse vous répondre plus vite si besoin.
+
+14
+00:01:03,000 --> 00:01:08,000
+Cette vidéo là, en somme, vous demandera, vous montrera comment installer Kali en allant dans le
+
+15
+00:01:08,000 --> 00:01:11,000
+Microsoft Store que vous trouverez sous Windows dix.
+
+16
+00:01:11,000 --> 00:01:14,000
+Notamment, je sais pas si ça fonctionne sous Windows onze.
+
+17
+00:01:14,000 --> 00:01:18,000
+Note importante, mais en tout cas, sous Windows dix, vous tapez par exemple Kali dans la barre d'outils,
+
+18
+00:01:18,000 --> 00:01:20,000
+vous tombez sur application Kali Linux.
+
+19
+00:01:20,000 --> 00:01:24,000
+Une fois avoir tout installé, un jugement juste dans les grandes lignes, vous cliquez ici sur Ouvrir
+
+20
+00:01:24,000 --> 00:01:29,000
+et vous aurez en fait Kali qui s'ouvrira sous forme d'un vide de commande comme ça et qui ne sera pas
+
+21
+00:01:29,000 --> 00:01:33,000
+en interface graphique en tant que tel, qui sera d'ailleurs une installation dite nue.
+
+22
+00:01:33,000 --> 00:01:38,000
+Donc il faudra ensuite installer différentes autres choses et on pourra avoir un environnement bureau
+
+23
+00:01:38,000 --> 00:01:38,000
+également.
+
+24
+00:01:38,000 --> 00:01:44,000
+J'explique vraiment tout en vidéo et si jamais je vous donne également le lien officiel de Kali qui
+
+25
+00:01:44,000 --> 00:01:49,000
+vous montre un petit peu ce que je fais en vidéo avec les différentes commandes à taper, les différents
+
+26
+00:01:49,000 --> 00:01:54,000
+problèmes qu'il peut y avoir et je vais plus loin que leurs tutoriels en montrant vraiment, comme vous
+
+27
+00:01:54,000 --> 00:01:57,000
+le voyez ici, comment lancer Kali avec l'interface.
+
+28
+00:01:57,000 --> 00:01:59,000
+Donc ça c'est une première option.
+
+29
+00:01:59,000 --> 00:02:04,000
+La deuxième option, c'est d'installer Kali Linux, notamment avec Docker.
+
+30
+00:02:04,000 --> 00:02:09,000
+Donc si je retourne sur le lien ici dont on était avant, on avait vu le installeur qui est le fichier
+
+31
+00:02:09,000 --> 00:02:13,000
+officiel ISO comme un disque en fait, qu'on entre dans l'ordinateur.
+
+32
+00:02:13,000 --> 00:02:19,000
+On a ici les machines déjà prévues pour les machines virtuelles, pardon pour VirtualBox par exemple,
+
+33
+00:02:19,000 --> 00:02:21,000
+ça aussi c'est ce qu'on a vu, on a arm.
+
+34
+00:02:21,000 --> 00:02:25,000
+Ça c'est si vous avez par exemple un Raspberry, on a mobile.
+
+35
+00:02:25,000 --> 00:02:29,000
+Si vous souhaitez l'installer sur mobile, je ne vais pas faire un tutoriel détaillé sur ça, mais ça
+
+36
+00:02:29,000 --> 00:02:33,000
+s'appelle Netfilter et vous avez également ici des options pour l'installer.
+
+37
+00:02:33,000 --> 00:02:36,000
+C'est pas exactement la même chose que sur ordinateur aussi je.
+
+38
+00:02:36,000 --> 00:02:41,000
+De mémoire, vous avez le cloud, ça c'est si vous avez un peu plus de budget disons.
+
+39
+00:02:41,000 --> 00:02:44,000
+Vous pouvez par exemple l'installer directement sur L'inode.
+
+40
+00:02:44,000 --> 00:02:51,000
+Donc si vous cliquez ici, vous avez ici Deploy app et vous pouvez, je crois, avoir un essai gratuit.
+
+41
+00:02:51,000 --> 00:02:58,000
+En cliquant là dessus, vous créez un compte et puis vous aurez aussi 60 jours, je crois gratuits où
+
+42
+00:02:58,000 --> 00:03:04,000
+vous aurez en fait directement votre propre Kali Linux sur le cloud joignable avec une adresse IP.
+
+43
+00:03:04,000 --> 00:03:07,000
+C'est aussi faisable, mais c'est un peu le même principe qu'avec WSL.
+
+44
+00:03:07,000 --> 00:03:10,000
+Vous n'aurez pas une interface graphique de base en tout cas.
+
+45
+00:03:11,000 --> 00:03:14,000
+Vous avez ensuite les conteneurs.
+
+46
+00:03:14,000 --> 00:03:19,000
+Donc c'est là où je veux en venir pour la dernière solution, avec notamment Docker qui permet de faire
+
+47
+00:03:19,000 --> 00:03:23,000
+de la conteneurisation qui est un petit peu pareil que les machines virtuelles.
+
+48
+00:03:23,000 --> 00:03:27,000
+Je ne vais pas entrer dans les détails ici, mais vous pouvez installer Docker en allant sur le site
+
+49
+00:03:27,000 --> 00:03:32,000
+officiel docker com et directement il vous détectera votre système.
+
+50
+00:03:32,000 --> 00:03:37,000
+Et puis il vous dira que vous pouvez installer ce qu'on appelle docker desktop chez moi puisque j'ai
+
+51
+00:03:37,000 --> 00:03:37,000
+Windows.
+
+52
+00:03:37,000 --> 00:03:44,000
+Il me dira que je peux télécharger pour Windows si vous avez Mac OS X avec donc l'architecture Intel,
+
+53
+00:03:44,000 --> 00:03:45,000
+vous pouvez le télécharger ici.
+
+54
+00:03:45,000 --> 00:03:47,000
+Si vous avez M1 M2, vous téléchargez ici.
+
+55
+00:03:47,000 --> 00:03:52,000
+Si vous avez Linux, bien sûr, vous prenez Linux et donc vous aurez Docker desktop qui ressemblera
+
+56
+00:03:52,000 --> 00:03:53,000
+à ceci.
+
+57
+00:03:53,000 --> 00:03:55,000
+Et là, pareil, vous pourrez en fait tout simplement taper.
+
+58
+00:03:56,000 --> 00:03:57,000
+Je crois qu'il est là.
+
+59
+00:03:58,000 --> 00:04:03,000
+Vous avez tapé dans Docker Desktop, Kali Linux ou Kali Linux.
+
+60
+00:04:04,000 --> 00:04:10,000
+Tout attaché, vous allez récupérer celui ci, le Kali rolling et vous allez pouvoir l'installer sous
+
+61
+00:04:10,000 --> 00:04:12,000
+forme de conteneur Docker.
+
+62
+00:04:12,000 --> 00:04:15,000
+On vous dira à nouveau qu'il n'y a aucun outil installé par défaut.
+
+63
+00:04:15,000 --> 00:04:20,000
+C'est donc une image très légère et dans laquelle vous allez pouvoir taper.
+
+64
+00:04:20,000 --> 00:04:24,000
+Par exemple apt update et apt get y install.
+
+65
+00:04:24,000 --> 00:04:26,000
+Et là vous pouvez mettre les packages.
+
+66
+00:04:26,000 --> 00:04:31,000
+On vous dit par exemple kali Linux large pour installer tout plein d'outils par défaut et on vous donne
+
+67
+00:04:31,000 --> 00:04:31,000
+également.
+
+68
+00:04:31,000 --> 00:04:36,000
+Je crois que c'est ici les meta packages de Kali.
+
+69
+00:04:36,000 --> 00:04:42,000
+Ce sont en fait les différentes, les différentes options d'installation.
+
+70
+00:04:42,000 --> 00:04:47,000
+Comme vous avez pu le voir ici avec le large, vous pouvez aussi installer default les applications
+
+71
+00:04:47,000 --> 00:04:48,000
+par défaut.
+
+72
+00:04:48,000 --> 00:04:54,000
+Vous pouvez installer tout ce qui est ici Web, donc tout ce qui est pentest Web, tout ce qui est base
+
+73
+00:04:54,000 --> 00:04:55,000
+de données, tout ce qui est mot de passe.
+
+74
+00:04:55,000 --> 00:04:59,000
+Et vous pouvez vraiment choisir en fait ce que vous installez au lieu de tout installer par défaut.
+
+75
+00:05:00,000 --> 00:05:05,000
+Mais si tel est le cas, vous voyez, ici, vous retrouvez le large qui installe en fait un peu tout
+
+76
+00:05:05,000 --> 00:05:11,000
+les outils dans votre conteneur Docker et donc vous pourrez l'utiliser littéralement aussi sur Windows
+
+77
+00:05:11,000 --> 00:05:11,000
+Mac Linux.
+
+78
+00:05:11,000 --> 00:05:17,000
+Et ça fonctionnera aussi en sachant que je fais une précision par rapport à tout ce que je dis dans
+
+79
+00:05:17,000 --> 00:05:18,000
+cette vidéo.
+
+80
+00:05:18,000 --> 00:05:22,000
+C'est tout à fait possible qu'il y aura des choses à adapter, voire des choses qui ne fonctionnent
+
+81
+00:05:22,000 --> 00:05:27,000
+pas par la suite dans le cours, parce que nous on va se baser vraiment sur une installation sur VirtualBox.
+
+82
+00:05:27,000 --> 00:05:31,000
+Donc encore une fois, c'est pour que vous ayez quand même quelque chose sous la main qui fonctionne
+
+83
+00:05:31,000 --> 00:05:37,000
+à adapter si besoin, mais techniquement ça devrait toujours fonctionner, on devrait toujours retomber
+
+84
+00:05:37,000 --> 00:05:40,000
+sur nos pieds, même si c'est d'une façon alternative.
+
+85
+00:05:40,000 --> 00:05:43,000
+Et par rapport à ça, je ne vous montre pas ici Docker Desktop.
+
+86
+00:05:43,000 --> 00:05:48,000
+Desktop Tout simplement parce que si vous avez un compte Google, vous pouvez utiliser Cloud Shell qui
+
+87
+00:05:48,000 --> 00:05:54,000
+est un service gratuit, en fait une machine dans le cloud que Google offre gratuitement juste en possédant
+
+88
+00:05:54,000 --> 00:05:55,000
+un compte.
+
+89
+00:05:55,000 --> 00:06:00,000
+Et donc je vous mets le lien également, vous cliquez dessus et vous allez avoir une interface qui se
+
+90
+00:06:00,000 --> 00:06:01,000
+présente comme celle ci directement.
+
+91
+00:06:01,000 --> 00:06:07,000
+Vous voyez que je suis dans l'interface dans un terminal Linux comme on l'a vu avant avec Kali.
+
+92
+00:06:07,000 --> 00:06:12,000
+Et là dedans, pareil, je vais pouvoir retélécharger mes meta packages par exemple ici, je vais pouvoir
+
+93
+00:06:12,000 --> 00:06:21,000
+dire Alors avant de faire ça bien sûr, chose importante, je vais devoir récupérer l'image Docker de
+
+94
+00:06:21,000 --> 00:06:26,000
+Kali, je vais la mettre ici et dans l'image Docker, je vais installer les outils.
+
+95
+00:06:26,000 --> 00:06:28,000
+Donc il faut bien suivre l'ordre.
+
+96
+00:06:28,000 --> 00:06:32,000
+Je vais juste aller ici parce que j'avais noté, je crois, la commande un peu plus complète.
+
+97
+00:06:32,000 --> 00:06:36,000
+Elle est ici, hop, je la mets là.
+
+98
+00:06:36,000 --> 00:06:39,000
+Donc c'est Docker run pour lancer.
+
+99
+00:06:39,000 --> 00:06:41,000
+On appelle la machine Kali.
+
+100
+00:06:41,000 --> 00:06:46,000
+On lui fait un transfert de répertoire entre celui qui a ici et le home de Kali.
+
+101
+00:06:46,000 --> 00:06:48,000
+Donc le home pour home par exemple.
+
+102
+00:06:48,000 --> 00:06:53,000
+Vous en occuper, c'est juste si vous avez besoin de transférer des fichiers de votre interface ici
+
+103
+00:06:53,000 --> 00:06:55,000
+Google vers la machine.
+
+104
+00:06:55,000 --> 00:06:59,000
+Le conteneur pardon, Kali, ça, ça permettra de le faire.
+
+105
+00:06:59,000 --> 00:07:05,000
+Et ensuite on dit qu'on est en mode interactif et qu'on prend le Kali Linux Kali Rolling qui est celui
+
+106
+00:07:05,000 --> 00:07:07,000
+ci, celui que sur lequel j'ai cliqué.
+
+107
+00:07:08,000 --> 00:07:11,000
+Et on dit qu'on veut un terminal bin bash.
+
+108
+00:07:11,000 --> 00:07:15,000
+Donc je fais ceci, regardez bien, il me dit ah pour l'instant je ne connais pas ce calibre, et bien
+
+109
+00:07:15,000 --> 00:07:16,000
+je vais le télécharger.
+
+110
+00:07:16,000 --> 00:07:23,000
+Vous voyez qu'il prend 54 mégas donc il est hyper faible en terme de place.
+
+111
+00:07:23,000 --> 00:07:27,000
+J'ai vraiment pas beaucoup de de place qu'il prend sur le disque et vous voyez que j'ai le terminal
+
+112
+00:07:27,000 --> 00:07:27,000
+ici.
+
+113
+00:07:27,000 --> 00:07:34,000
+Kali Je suis donc littéralement sous Kali dans mon Google Cloud Shell en sachant que c'est maintenant
+
+114
+00:07:34,000 --> 00:07:37,000
+que se passe ici notre mise à jour de package.
+
+115
+00:07:37,000 --> 00:07:41,000
+Donc je vais essayer d'en trouver un qui n'est pas trop grand pour pouvoir vous montrer.
+
+116
+00:07:41,000 --> 00:07:45,000
+Par exemple, on va prendre celui ci avec les outils d'Odin.
+
+117
+00:07:45,000 --> 00:07:55,000
+Hop je fais apt update et apt install, je mets i pour dire yes, vas y, ne me demande pas de confirmer
+
+118
+00:07:55,000 --> 00:08:00,000
+les choses et je marque ceci Là, il va mettre à jour les paquets.
+
+119
+00:08:00,000 --> 00:08:07,000
+C'est comme on l'a vu et comme on va le voir souvent avec les mises à jour dans Kali et dans Linux.
+
+120
+00:08:07,000 --> 00:08:11,000
+De façon plus générale, il nous dit qu'il va installer tout ça, donc finalement ça me fait un peu
+
+121
+00:08:11,000 --> 00:08:11,000
+peur.
+
+122
+00:08:11,000 --> 00:08:14,000
+Je crois que ça va mettre beaucoup de temps.
+
+123
+00:08:14,000 --> 00:08:15,000
+Qu'est ce qu'il nous dit?
+
+124
+00:08:16,000 --> 00:08:17,000
+Il nous dit combien d'espace il y a?
+
+125
+00:08:17,000 --> 00:08:20,000
+Je sais pas s'il a déjà noté ou pas, donc bon.
+
+126
+00:08:20,000 --> 00:08:23,000
+Il continue parce que je lui ai dit de faire de tout installer.
+
+127
+00:08:23,000 --> 00:08:26,000
+Donc là je vais peut être mettre la vidéo en pause rapidement pour reprendre et vous montrer qu'on a
+
+128
+00:08:26,000 --> 00:08:28,000
+vraiment une installation de Kali fonctionnelle.
+
+129
+00:08:28,000 --> 00:08:30,000
+Bien, c'est à présent installé.
+
+130
+00:08:30,000 --> 00:08:38,000
+Je peux à présent faire utiliser par exemple l'outil Nmap en 127.0 point 0.1.
+
+131
+00:08:39,000 --> 00:08:42,000
+Je vais juste un petit peu agrandir peut être cette partie.
+
+132
+00:08:42,000 --> 00:08:48,000
+Vous voyez que l'outil n'a pas été installé et je peux ainsi utiliser enfin les outils de Kali en sachant,
+
+133
+00:08:48,000 --> 00:08:53,000
+en gardant en tête la remarque que je disais précédemment, que je ne vais pas pouvoir cibler mes machines
+
+134
+00:08:53,000 --> 00:08:58,000
+VirtualBox par exemple local à l'aide de ma machine Cloud.
+
+135
+00:08:58,000 --> 00:09:03,000
+Mais au moins comme ça, on peut utiliser et voir et comprendre les différents outils et peut être dans
+
+136
+00:09:03,000 --> 00:09:04,000
+d'autres scénarios.
+
+137
+00:09:04,000 --> 00:09:10,000
+Même au delà de ce cours, vous pourrez utiliser de cette façon Kali également.
+
+138
+00:09:10,000 --> 00:09:12,000
+Je m'arrête là avec Kali cette fois ci.
+
+139
+00:09:13,000 --> 00:09:13,000
+Les.
+
+140
+00:09:13,000 --> 00:09:19,000
+Il y a d'autres encore, d'autres installations encore avec la clé USB live, on l'avait vu avec éventuellement
+
+141
+00:09:19,000 --> 00:09:23,000
+un dual boot voir même si vous avez un autre ordinateur sous la main, vous pouvez installer Kali dessus.
+
+142
+00:09:23,000 --> 00:09:29,000
+Et puis votre autre ordinateur Windows va pouvoir attaquer parce qu'ils seront dans le même réseau local.
+
+143
+00:09:29,000 --> 00:09:33,000
+Ça sera exactement pareil que les machines virtuelles avec le mode par pont qu'on a vu.
+
+144
+00:09:33,000 --> 00:09:38,000
+Donc vraiment, essayez d'être souple, de voir Kali vraiment comme un outil qu'on peut installer un
+
+145
+00:09:38,000 --> 00:09:42,000
+peu partout et voir même dont on n'a pas forcément besoin.
+
+146
+00:09:42,000 --> 00:09:49,000
+Parce que finalement, Kali, ce n'est rien d'autre qu'une série d'outils déjà pré configuré et qu'on
+
+147
+00:09:49,000 --> 00:09:53,000
+peut utiliser, mais qui est basé sur une distribution Linux Debian.
+
+148
+00:09:53,000 --> 00:09:58,000
+Et donc on peut aussi se passer de Kali pour installer les outils à part, par exemple sous Windows
+
+149
+00:09:58,000 --> 00:09:59,000
+directement ou sous.
+
+150
+00:09:59,000 --> 00:10:00,000
+Notre système.
+
+151
+00:10:00,000 --> 00:10:03,000
+Donc soyez tout simplement souple par rapport à tout ça.
+

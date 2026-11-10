@@ -1,0 +1,90 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 13. Gestion des Droits.mp4
+# Généré le : 2026-10-26 16:09:36 via Faster-Whisper (base)
+# Durée audio : 04:46 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:05] Alors on passe maintenant à une deuxième notion très importante ce qu'on appelle ici les permissions.
+[00:05 -> 00:09] Avec la question de lui donner les clés ou pas.
+[00:09 -> 00:15] C'est un petit peu théorique tout de suite quand on va pas faire la pratique ce sera plus compréhensible d'enclôtes.
+[00:15 -> 00:22] Ce qu'il faut comprendre avec clôtes code aujourd'hui c'est que ce n'est pas juste un chat comme
+[00:22 -> 00:28] vous pouvez avoir avec chatGPT, avec GMI ni, voilà, avec des choses comme ça.
+[00:29 -> 00:32] Il va vraiment pouvoir agir sur votre ordinateur.
+[00:32 -> 00:36] Il va pouvoir créer des dossiers, modifier du code, lancer des scripts.
+[00:36 -> 00:43] Et donc là ça va poser une très grosse question sur tout ce qui est sécurité.
+[00:43 -> 00:46] On va avoir disposition plusieurs modes de réflexion.
+[00:46 -> 00:51] Donc le mode par défaut ici c'est celui qui est prudent c'est à dire que l'intelligence artificielle
+[00:51 -> 00:55] va nous demander l'autorisation avant de toucher à quoi que ce soit.
+[00:55 -> 01:00] Mais quand vous bossez pas en de ceux des petites tâches ça devient vite contraignant.
+[01:00 -> 01:06] En fait à chaque fois il va vous demander toutes les 15 secondes peut-être est-ce que vous autorisez ça ?
+[01:06 -> 01:07] Est-ce que vous autorisez ça ?
+[01:07 -> 01:10] Et là chaque fois il faut en revenir sur l'application évalider.
+[01:10 -> 01:14] Donc ça ça peut être assez contraignant.
+[01:14 -> 01:19] Mais bon si vous vous souhaitez garder la main sur le contrôle et la sécurité c'est peut-être la meilleure option.
+[01:19 -> 01:21] Ensuite on a le mode auto.
+[01:21 -> 01:23] Le mode auto il va faire sa vie.
+[01:23 -> 01:29] Là le but voilà c'est justement savoir gérer entre ces modes selon ce que vous souhaitez faire,
+[01:29 -> 01:36] selon ce que vous souhaitez créer et selon si vous êtes surtout en train de faire un truc plutôt risqué
+[01:36 -> 01:39] ou si c'est juste une correction rapide.
+[01:39 -> 01:43] On a le raccourci 5th tab pour changer ici de mode.
+[01:43 -> 01:52] Donc on va se retrouver tout de suite dans Claude et on va voir ensemble comment ça fonctionne.
+[01:52 -> 01:55] Donc regardez ici tout en bas du terminal tout simplement.
+[01:55 -> 02:01] Dans la barre d'état, on va voir ensemble qui y a écrit un mode par défaut,
+[02:01 -> 02:03] acceptez l'émodification.
+[02:03 -> 02:09] Demandez l'héritage de vous cliquer ici juste en dessous de la barre de chat
+[02:09 -> 02:11] et vous avez ici le mode Demandez l'éritage.
+[02:11 -> 02:13] Donc ça c'est le mode par défaut.
+[02:13 -> 02:15] Moi j'ai changé ici sur acceptez l'émodification
+[02:15 -> 02:18] et ensuite on a le mode planification qui est le mode plan.
+[02:18 -> 02:19] On va le voir ensuite après.
+[02:19 -> 02:25] Donc le acceptez l'émodification c'est le mode automatique.
+[02:25 -> 02:28] Donc ce qu'il faut avoir en tête, vous allez lancer un prompt.
+[02:28 -> 02:35] On importe quoi ? Mon prompt ajoute un nouveau fichier.
+[02:35 -> 02:37] Bon là je vais pas envoyer le prompt c'est pour l'exemple.
+[02:37 -> 02:40] Donc là vous écrivez un prompt, vous faites entrer.
+[02:40 -> 02:43] Là vous avez choisi l'option un, demandez les autorisations.
+[02:43 -> 02:46] Il va vous demander des autorisations de modification
+[02:46 -> 02:54] quand il va suspecter quelque chose qui peut avoir un impact sur de la sécurité notamment.
+[02:54 -> 02:56] Vous sur des modifications un peu plus importantes.
+[02:56 -> 02:59] Là vous allez autoriser, vous allez voir ce qui va vous demander d'autoriser
+[02:59 -> 03:00] et vous valider ou non.
+[03:00 -> 03:04] Ici acceptez l'émodification, le mode en automatique.
+[03:04 -> 03:06] Il va continuer sa vie jusqu'à créer,
+[03:06 -> 03:08] bien jusqu'à arriver au résultat.
+[03:08 -> 03:10] Et là ça peut poser des problèmes de sécurité.
+[03:10 -> 03:15] Si vous vraiment vous lancez des choses plus complexes.
+[03:15 -> 03:18] On va dire.
+[03:18 -> 03:23] Alors le raccourci, Shift Tab.
+[03:23 -> 03:28] Alors à ce que je l'ai toujours.
+[03:28 -> 03:31] Je ne vais pas Shift Tab, le raccourci, je vais plus raccourci en tête.
+[03:31 -> 03:33] C'est peut-être ici, contrôle M.
+[03:33 -> 03:35] Alors, contrôle M.
+[03:35 -> 03:38] Non, on peut importe un...
+[03:38 -> 03:40] Ah, Shift Control M, c'est de ça.
+[03:40 -> 03:45] Shift, Shift ici.
+[03:45 -> 03:47] Ah bon, non.
+[03:47 -> 03:49] J'ai pu l'entendre le raccourci, je crois que c'était...
+[03:49 -> 03:50] Ça peut-être changer ici.
+[03:50 -> 03:54] Voilà, donc vous pouvez le faire ici, vous pouvez modifier au clique tout simplement.
+[03:54 -> 03:58] Et à savoir que attention, donc dernière petite chose à savoir,
+[03:58 -> 04:01] même si vous êtes en mode automatique acceptée l'émodification,
+[04:01 -> 04:03] donc ça c'est le mode automatique.
+[04:03 -> 04:07] Si vous l'oubetez de l'ancien commande jugée à risque par Claude,
+[04:07 -> 04:10] donc il a tout un tas de commandes définies comme à risque,
+[04:10 -> 04:12] comme par exemple installer un gros paquet sur mon système
+[04:12 -> 04:15] avec une commande NPM install,
+[04:15 -> 04:19] qui va installer quelque chose d'externe,
+[04:19 -> 04:22] là il va quand même s'arrêter et vous demandez votre avis.
+[04:22 -> 04:27] Donc ne soyez pas étonnés, voilà, si vous laissez en mode, acceptez l'émodification,
+[04:27 -> 04:29] vous lancez un NPM install de quelque chose,
+[04:29 -> 04:31] une librairie au quelque chose comme ça,
+[04:31 -> 04:34] et vous vous dites bon, je reviens dans 5 minutes, ce sera fait,
+[04:34 -> 04:35] non, en fait, tu l'as raté de rien fait,
+[04:35 -> 04:38] parce que tu l'as attendu votre autorisation.
+[04:38 -> 04:40] Donc voilà, ça c'est une double sécurité,
+[04:40 -> 04:43] et il faut avoir ça en tête,
+[04:43 -> 04:46] que même en mode automatique, parfois il va vous demander votre autorisation.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors on passe maintenant à une deuxième notion très importante ce qu'on appelle ici les permissions. Avec la question de lui donner les clés ou pas. C'est un petit peu théorique tout de suite quand on va pas faire la pratique ce sera plus compréhensible d'enclôtes. Ce qu'il faut comprendre avec clôtes code aujourd'hui c'est que ce n'est pas juste un chat comme vous pouvez avoir avec chatGPT, avec GMI ni, voilà, avec des choses comme ça. Il va vraiment pouvoir agir sur votre ordinateur. Il va pouvoir créer des dossiers, modifier du code, lancer des scripts. Et donc là ça va poser une très grosse question sur tout ce qui est sécurité. On va avoir disposition plusieurs modes de réflexion. Donc le mode par défaut ici c'est celui qui est prudent c'est à dire que l'intelligence artificielle va nous demander l'autorisation avant de toucher à quoi que ce soit. Mais quand vous bossez pas en de ceux des petites tâches ça devient vite contraignant. En fait à chaque fois il va vous demander toutes les 15 secondes peut-être est-ce que vous autorisez ça ? Est-ce que vous autorisez ça ? Et là chaque fois il faut en revenir sur l'application évalider. Donc ça ça peut être assez contraignant. Mais bon si vous vous souhaitez garder la main sur le contrôle et la sécurité c'est peut-être la meilleure option. Ensuite on a le mode auto. Le mode auto il va faire sa vie. Là le but voilà c'est justement savoir gérer entre ces modes selon ce que vous souhaitez faire, selon ce que vous souhaitez créer et selon si vous êtes surtout en train de faire un truc plutôt risqué ou si c'est juste une correction rapide. On a le raccourci 5th tab pour changer ici de mode. Donc on va se retrouver tout de suite dans Claude et on va voir ensemble comment ça fonctionne. Donc regardez ici tout en bas du terminal tout simplement. Dans la barre d'état, on va voir ensemble qui y a écrit un mode par défaut, acceptez l'émodification. Demandez l'héritage de vous cliquer ici juste en dessous de la barre de chat et vous avez ici le mode Demandez l'éritage. Donc ça c'est le mode par défaut. Moi j'ai changé ici sur acceptez l'émodification et ensuite on a le mode planification qui est le mode plan. On va le voir ensuite après. Donc le acceptez l'émodification c'est le mode automatique. Donc ce qu'il faut avoir en tête, vous allez lancer un prompt. On importe quoi ? Mon prompt ajoute un nouveau fichier. Bon là je vais pas envoyer le prompt c'est pour l'exemple. Donc là vous écrivez un prompt, vous faites entrer. Là vous avez choisi l'option un, demandez les autorisations. Il va vous demander des autorisations de modification quand il va suspecter quelque chose qui peut avoir un impact sur de la sécurité notamment. Vous sur des modifications un peu plus importantes. Là vous allez autoriser, vous allez voir ce qui va vous demander d'autoriser et vous valider ou non. Ici acceptez l'émodification, le mode en automatique. Il va continuer sa vie jusqu'à créer, bien jusqu'à arriver au résultat. Et là ça peut poser des problèmes de sécurité. Si vous vraiment vous lancez des choses plus complexes. On va dire. Alors le raccourci, Shift Tab. Alors à ce que je l'ai toujours. Je ne vais pas Shift Tab, le raccourci, je vais plus raccourci en tête. C'est peut-être ici, contrôle M. Alors, contrôle M. Non, on peut importe un... Ah, Shift Control M, c'est de ça. Shift, Shift ici. Ah bon, non. J'ai pu l'entendre le raccourci, je crois que c'était... Ça peut-être changer ici. Voilà, donc vous pouvez le faire ici, vous pouvez modifier au clique tout simplement. Et à savoir que attention, donc dernière petite chose à savoir, même si vous êtes en mode automatique acceptée l'émodification, donc ça c'est le mode automatique. Si vous l'oubetez de l'ancien commande jugée à risque par Claude, donc il a tout un tas de commandes définies comme à risque, comme par exemple installer un gros paquet sur mon système avec une commande NPM install, qui va installer quelque chose d'externe, là il va quand même s'arrêter et vous demandez votre avis. Donc ne soyez pas étonnés, voilà, si vous laissez en mode, acceptez l'émodification, vous lancez un NPM install de quelque chose, une librairie au quelque chose comme ça, et vous vous dites bon, je reviens dans 5 minutes, ce sera fait, non, en fait, tu l'as raté de rien fait, parce que tu l'as attendu votre autorisation. Donc voilà, ça c'est une double sécurité, et il faut avoir ça en tête, que même en mode automatique, parfois il va vous demander votre autorisation.

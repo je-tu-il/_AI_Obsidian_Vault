@@ -1,0 +1,57 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 007 Le ClickJacking (Détournement de clics) et comment s_en protéger.mp4
+# Généré le : 2026-10-26 17:07:53 via Faster-Whisper (base)
+# Durée audio : 05:07 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:03] Venez nous en présents au click jacking.
+[00:03 -> 00:13] Le click jacking est une méthode permettant de détourner un click et donc de l'utiliser à d'autres fins très probablement malveillantes.
+[00:13 -> 00:22] Le but de l'attaque est donc en quelque sorte de se faire passer pour le tuisateur et d'utiliser son click pour effectuer une action quelconque.
+[00:22 -> 00:25] Le tuisateur va croire qu'il clique sur un lien, un bouton, etc.
+[00:25 -> 00:29] Mais en fin de compte, il va cliquer sur autre chose.
+[00:29 -> 00:31] On va tout de suite voir comment ça fonctionne.
+[00:31 -> 00:36] Alors forcément, le click jacking est indéctable par les antivirus,
+[00:36 -> 00:43] puisqu'il n'y a pas de moyen pour l'instant, en tout cas, de détecter de façon certaine ce type de menace.
+[00:43 -> 00:49] Alors voici pour l'exemple, c'est une image que j'ai tirée d'un autre site et qui explique plutôt bien le concept.
+[00:49 -> 00:54] Vous avez, en arrière-plan, un site qui pourrait être votre banque.
+[00:54 -> 01:01] Donc c'est celui que vous voyez et par dessus ce site, en toute transparence, il y a un autre site qu'on ne voit pas.
+[01:01 -> 01:04] Alors ici on le voit mais en temps d'un mal, on ne le voit pas.
+[01:04 -> 01:10] L'utilisateur vient donc, il a le site que vous voyez en arrière-plan et il clique sur les différents champs.
+[01:10 -> 01:13] Puis il entre son identifiant.
+[01:13 -> 01:17] Seulement la où il clique, c'est sur le site qui est devant le site transparent.
+[01:17 -> 01:21] Il entre son identifiant, il est entre son mot de passe,
+[01:21 -> 01:26] mais la où il clique et la où il entre ses informations, c'est sur le site invisible,
+[01:26 -> 01:32] se placer sur le site officiel qui récupère directement toutes ces données.
+[01:32 -> 01:39] Un peu comme avec les distributeurs de billets ou des pirates places des faux boîtiers sur le vrai boîtier.
+[01:39 -> 01:46] L'utilisateur vient, il t'appel son code sur le ce faux boîtier et non pas sur le vrai boîtier qui est en arrière-plan, qui est derrière.
+[01:49 -> 01:52] Faisons un exemple avec le like jacking.
+[01:52 -> 01:59] C'est une technique de clique jacking, mais il est à Facebook.
+[01:59 -> 02:08] Donc sur la page de démonstration et comme vous pouvez le voir, le bouton gène de Facebook suit ma souris.
+[02:08 -> 02:14] Le site ici est d'explication, ça pourrait être n'importe quel autre site, malveillant probablement.
+[02:14 -> 02:23] Par exemple, force utilisateur, entrez un message à cliquer sur un bouton sur un lien et lorsqu'on veut cliquer sur ce bouton,
+[02:23 -> 02:28] vous voyez on aime la page en Facebook en question.
+[02:28 -> 02:33] Ici on n'est pas connecté, donc on le voit, on la perceite de suite qui est faite, qui s'ouvre.
+[02:33 -> 02:38] Mais si maintenant je t'ai connecté à un compte Facebook, je clique sur gène et il ne se passe absolument rien.
+[02:38 -> 02:49] On voit juste saux-moins compte que gène une page en question.
+[02:49 -> 02:51] Alors je commence sans pré-munir.
+[02:51 -> 02:59] Et bien la méthode classique on va dire, ça serait de désactiver les scripts, ça ne permet d'éviter l'exécution de ce type d'attaque.
+[02:59 -> 03:04] Alors j'ai mis un propriétaire puisque forcément c'est pas très évident de désactiver tous les scripts sur internet,
+[03:04 -> 03:10] surtout quand on a presque toujours besoin sur des sites tout à fait légitime.
+[03:10 -> 03:19] On a une méthode un peu plus correcte, on va dire c'est l'extension de navigateur qui s'appelle Noscript et qui permet de simplement de désactiver les scripts.
+[03:19 -> 03:27] Mais ça le s'y a une option additionnelle qui ils ont appelé ClearClick et qui permet d'activer tous les scripts par défaut,
+[03:27 -> 03:33] mais d'utiliser en même temps cette technologie qui va détecter le click-jacking.
+[03:33 -> 03:37] Donc j'ai donné le lien où il explique un peu près comment ça fonctionne en anglais.
+[03:37 -> 03:45] Il est de prendre des captures d'écran sans transparence, en ce moment où on clique sur un lien ou sur un bouton par exemple,
+[03:45 -> 03:52] et une capture d'écran de la vraie page, donc de principale avec son URL et de comparer les deux versions.
+[03:52 -> 04:00] Donc la capture d'écran invisible et la vraie capture d'écran, et puis forcément s'il y a une différence qu'il y a eu un site par dessus l'autre.
+[04:02 -> 04:10] Alors du côté des sites web, si maintenant on est propilé terre d'instit et qu'on veut éviter que des utilisateurs se fassent piérater de cette manière,
+[04:10 -> 04:20] et bien on peut bloquer la fichage dans les riframes, donc des éléments HTML qui permettent justement de placer un site en transpense sur un autre site.
+[04:20 -> 04:28] Donc ici c'est un exemple avec la page le server web le plus utilisé ou l'on place une directive,
+[04:28 -> 04:40] donc hédères où l'on place l'option x-frame options, same origin, same origin dit en quelque sorte que on n'affiche pas le site si on n'est pas dans la vraie URL du site en question.
+[04:40 -> 04:47] Alors rappelez-vous avant on avait le site bancaire officiel et on avait un site malveillant qui était caché sur ce site.
+[04:47 -> 04:54] Le site était probablement malveillant lui-même donc il n'y aurait pas eu besoin de faire ça, mais à mettant que ce site soit un site aussi légitime,
+[04:54 -> 05:06] et bien on pourrait très bien bloquer la fichage en transparence de ce site en plaçant en cette option pour éviter que justement des personnes se fassent piérater par cette technique.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Venez nous en présents au click jacking. Le click jacking est une méthode permettant de détourner un click et donc de l'utiliser à d'autres fins très probablement malveillantes. Le but de l'attaque est donc en quelque sorte de se faire passer pour le tuisateur et d'utiliser son click pour effectuer une action quelconque. Le tuisateur va croire qu'il clique sur un lien, un bouton, etc. Mais en fin de compte, il va cliquer sur autre chose. On va tout de suite voir comment ça fonctionne. Alors forcément, le click jacking est indéctable par les antivirus, puisqu'il n'y a pas de moyen pour l'instant, en tout cas, de détecter de façon certaine ce type de menace. Alors voici pour l'exemple, c'est une image que j'ai tirée d'un autre site et qui explique plutôt bien le concept. Vous avez, en arrière-plan, un site qui pourrait être votre banque. Donc c'est celui que vous voyez et par dessus ce site, en toute transparence, il y a un autre site qu'on ne voit pas. Alors ici on le voit mais en temps d'un mal, on ne le voit pas. L'utilisateur vient donc, il a le site que vous voyez en arrière-plan et il clique sur les différents champs. Puis il entre son identifiant. Seulement la où il clique, c'est sur le site qui est devant le site transparent. Il entre son identifiant, il est entre son mot de passe, mais la où il clique et la où il entre ses informations, c'est sur le site invisible, se placer sur le site officiel qui récupère directement toutes ces données. Un peu comme avec les distributeurs de billets ou des pirates places des faux boîtiers sur le vrai boîtier. L'utilisateur vient, il t'appel son code sur le ce faux boîtier et non pas sur le vrai boîtier qui est en arrière-plan, qui est derrière. Faisons un exemple avec le like jacking. C'est une technique de clique jacking, mais il est à Facebook. Donc sur la page de démonstration et comme vous pouvez le voir, le bouton gène de Facebook suit ma souris. Le site ici est d'explication, ça pourrait être n'importe quel autre site, malveillant probablement. Par exemple, force utilisateur, entrez un message à cliquer sur un bouton sur un lien et lorsqu'on veut cliquer sur ce bouton, vous voyez on aime la page en Facebook en question. Ici on n'est pas connecté, donc on le voit, on la perceite de suite qui est faite, qui s'ouvre. Mais si maintenant je t'ai connecté à un compte Facebook, je clique sur gène et il ne se passe absolument rien. On voit juste saux-moins compte que gène une page en question. Alors je commence sans pré-munir. Et bien la méthode classique on va dire, ça serait de désactiver les scripts, ça ne permet d'éviter l'exécution de ce type d'attaque. Alors j'ai mis un propriétaire puisque forcément c'est pas très évident de désactiver tous les scripts sur internet, surtout quand on a presque toujours besoin sur des sites tout à fait légitime. On a une méthode un peu plus correcte, on va dire c'est l'extension de navigateur qui s'appelle Noscript et qui permet de simplement de désactiver les scripts. Mais ça le s'y a une option additionnelle qui ils ont appelé ClearClick et qui permet d'activer tous les scripts par défaut, mais d'utiliser en même temps cette technologie qui va détecter le click-jacking. Donc j'ai donné le lien où il explique un peu près comment ça fonctionne en anglais. Il est de prendre des captures d'écran sans transparence, en ce moment où on clique sur un lien ou sur un bouton par exemple, et une capture d'écran de la vraie page, donc de principale avec son URL et de comparer les deux versions. Donc la capture d'écran invisible et la vraie capture d'écran, et puis forcément s'il y a une différence qu'il y a eu un site par dessus l'autre. Alors du côté des sites web, si maintenant on est propilé terre d'instit et qu'on veut éviter que des utilisateurs se fassent piérater de cette manière, et bien on peut bloquer la fichage dans les riframes, donc des éléments HTML qui permettent justement de placer un site en transpense sur un autre site. Donc ici c'est un exemple avec la page le server web le plus utilisé ou l'on place une directive, donc hédères où l'on place l'option x-frame options, same origin, same origin dit en quelque sorte que on n'affiche pas le site si on n'est pas dans la vraie URL du site en question. Alors rappelez-vous avant on avait le site bancaire officiel et on avait un site malveillant qui était caché sur ce site. Le site était probablement malveillant lui-même donc il n'y aurait pas eu besoin de faire ça, mais à mettant que ce site soit un site aussi légitime, et bien on pourrait très bien bloquer la fichage en transparence de ce site en plaçant en cette option pour éviter que justement des personnes se fassent piérater par cette technique.

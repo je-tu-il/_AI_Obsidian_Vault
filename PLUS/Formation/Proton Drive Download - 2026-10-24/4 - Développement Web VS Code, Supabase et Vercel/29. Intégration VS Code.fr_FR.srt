@@ -1,0 +1,134 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.119
+Alors dans cette vidéo on va ajouter un outil à notre application, on va sécuriser notre projet
+
+2
+00:00:07.119 --> 00:00:14.039
+avec ce qu'on appelle l'outil SupaBase. Donc l'objectif ici est d'ajouter un système de
+
+3
+00:00:14.039 --> 00:00:21.360
+connexion à notre application pour qu'il soit sécurisé et privé. Donc pourquoi on l'utilise
+
+4
+00:00:21.360 --> 00:00:25.760
+ici ? Alors il y a d'autres outils, il y a notamment FireBase, mais aujourd'hui c'est
+
+5
+00:00:25.760 --> 00:00:32.599
+un outil SupaBase qui est très utilisé pour ce genre d'application. Pour gérer la connexion
+
+6
+00:00:32.599 --> 00:00:40.159
+des utilisateurs on aurait pu aussi utiliser un outil très connu comme Clerc. Donc Clerc est
+
+7
+00:00:40.159 --> 00:00:46.080
+très facile aussi à utiliser mais il a une limite, c'est qu'en fait il ne sert que pour
+
+8
+00:00:46.080 --> 00:00:53.080
+l'authentification, vérifier un email et un mot de passe, alors que nous ici avec SupaBase on va
+
+9
+00:00:53.080 --> 00:00:57.799
+avoir aussi besoin de sauvegarder des choses, les tâches à faire, les notes, les habitudes,
+
+10
+00:00:57.799 --> 00:01:03.040
+etc. Nous allons donc avoir besoin d'une base de données et c'est là justement qu'un outil
+
+11
+00:01:03.040 --> 00:01:08.400
+comme SupaBase va entrer en jeu et c'est ce qu'on appelle un Backend as a Service. C'est une boîte
+
+12
+00:01:08.400 --> 00:01:15.000
+à outils tout en un qui va nous fournir un système d'authentification sécurisé. Donc je
+
+13
+00:01:15.000 --> 00:01:22.319
+me rends directement sur le site. Donc un système d'authentification sécurisé, une base de données
+
+14
+00:01:22.360 --> 00:01:29.000
+professionnelle avec ici Postgre Database, vous le voyez ici sur le site. Donc l'authentification
+
+15
+00:01:29.000 --> 00:01:33.040
+ici. On va avoir d'autres fonctionnalités qu'on va pas forcément utiliser mais qui sont aussi
+
+16
+00:01:33.040 --> 00:01:42.199
+disponibles dans SupaBase. Donc vraiment en résumé c'est qu'en choisissant cet outil pour notre
+
+17
+00:01:42.199 --> 00:01:49.120
+projet en plus, on va avoir un système qui sera donc géré, donc tout le backend sera centralisé
+
+18
+00:01:49.120 --> 00:01:54.199
+au même endroit concernant le système d'authentification et la base de données. A
+
+19
+00:01:54.199 --> 00:02:00.440
+savoir que l'outil est entièrement gratuit pour les solutions. Je vais aller dans Pricing
+
+20
+00:02:00.440 --> 00:02:09.320
+ici. Vous avez déjà un espace de données important pour la version gratuite donc il n'y a pas du tout
+
+21
+00:02:09.320 --> 00:02:16.360
+besoin d'utiliser les versions payantes ici, notamment pour des projets petits jusqu'à
+
+22
+00:02:16.360 --> 00:02:24.320
+gros mais sans trop d'utilisateurs sur votre application. Alors maintenant que je vous
+
+23
+00:02:24.320 --> 00:02:28.800
+ai expliqué un petit peu l'outil, on va passer à la pratique. Donc on va se retrouver dans Visual
+
+24
+00:02:28.800 --> 00:02:34.080
+Studio Code une nouvelle fois. Donc je vous laisse ici ouvrir votre projet. On va se retrouver tout
+
+25
+00:02:34.080 --> 00:02:40.080
+de suite dans l'application. Donc de retour dans notre application, je vous laisse ici ouvrir votre
+
+26
+00:02:40.080 --> 00:02:44.800
+projet avec les différents fichiers qui doivent être ouverts ici dans Visual Studio Code. Je vous
+
+27
+00:02:44.800 --> 00:02:50.559
+laisse ouvrir ici le terminal pour avoir accès justement aux différentes commandes et instructions
+
+28
+00:02:50.559 --> 00:02:58.440
+pour le projet dans Visual Studio Code. Et on va commencer par créer notre projet sur SupaBase.
+
+29
+00:02:58.440 --> 00:03:04.559
+Donc l'idée ici est de créer un compte sur SupaBase et ensuite on va envoyer les instructions
+
+30
+00:03:04.559 --> 00:03:10.800
+ici dans Visual Studio Code pour pouvoir justement ajouter cet outil dans notre projet. Donc vous
+
+31
+00:03:10.800 --> 00:03:16.960
+avez ouvert vos deux fenêtres. Vous avez ici Visual Studio Code et ici SupaBase. On va créer
+
+32
+00:03:16.960 --> 00:03:22.080
+notre compte. Donc on va cliquer ici sur Start Your Project. Vous allez créer ici un compte.
+
+33
+00:03:22.080 --> 00:03:27.639
+Donc je vous laisse ici créer votre compte, soit à l'aide de GitHub, soit à l'aide d'une adresse email ici.
+

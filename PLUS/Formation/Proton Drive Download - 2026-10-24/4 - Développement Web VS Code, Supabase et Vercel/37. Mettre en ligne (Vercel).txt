@@ -1,0 +1,65 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 37. Mettre en ligne (Vercel).mp4
+# Généré le : 2026-10-26 16:21:25 via Faster-Whisper (base)
+# Durée audio : 03:51 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:06] Alors on se retrouve sur Google, on va taper versel ici, on va se rendre directement sur le site.
+[00:07 -> 00:11] Donc pourquoi on utilise ici cette outil ?
+[00:11 -> 00:18] Parce qu'en fait il va nous permettre de se synchroniser avec Cloud Code
+[00:18 -> 00:21] et on va avoir une fusion, une synergie qui fonctionne très bien.
+[00:21 -> 00:28] L'idée, c'est qu'on va demander une correction à Cloud sur GitHub,
+[00:28 -> 00:33] il va créer une branche et ensuite versel va nous générer instantanément à l'illien
+[00:33 -> 00:35] pour tester cette version avant d'accepter.
+[00:35 -> 00:38] Et ça c'est vraiment tout le flux à comprendre.
+[00:38 -> 00:45] Donc on va avoir dans le flux la demande d'une correction à Cloud,
+[00:45 -> 00:49] ensuite on va envoyer sur GitHub et ensuite il va créer une branche.
+[00:49 -> 00:54] Donc Cloud va créer une branche sur GitHub versel ensuite va nous générer un lien
+[00:54 -> 00:56] pour tester la version, on accepte tout nous.
+[00:56 -> 01:01] Et ça ça va correspondre à un flux qui va nous permettre d'envoyer des mises à jour
+[01:01 -> 01:03] sur notre application en direct sur l'anien.
+[01:03 -> 01:09] Donc vous allez ici sur versel.com, vous allez liquer sur Register Now.
+[01:09 -> 01:13] Et en fait à partir de là, alors peut-être sur Sign up pardon ici,
+[01:13 -> 01:20] vous allez sélectionner ici, donc personnel project, par exemple si je mets Test ici.
+[01:20 -> 01:24] Et là vous allez vous connecter avec votre compte GitHub.
+[01:24 -> 01:29] Et à partir de là, en fait il va synchroniser avec et bien votre projet.
+[01:30 -> 01:32] Donc vous allez sélectionner votre projet.
+[01:32 -> 01:40] Donc ici vous allez autoriser, donc vous connectez avec le compte GitHub
+[01:40 -> 01:44] que vous avez utilisé justement dans votre visual Studio Code,
+[01:44 -> 01:46] justement pour créer vos branches.
+[01:46 -> 01:56] Alors une fois ici, on va utiliser environnement variable.
+[01:56 -> 01:59] Donc environnement variable ici.
+[01:59 -> 02:08] Donc l'objectif ici c'est de copier coller chacune de vos clés
+[02:08 -> 02:13] qui sont disponibles dans le fichier.univ.local de votre application.
+[02:13 -> 02:17] Vous allez cliquer sur Ad environnement variable ici.
+[02:17 -> 02:21] Donc la clé, la valeur, vous pouvez en ajouter.
+[02:21 -> 02:25] Donc on va ajouter vraiment toutes celles qui sont disponibles dans notre projet.
+[02:25 -> 02:28] Donc on va retrouver l'URL Superbase.
+[02:28 -> 02:31] On va retrouver ce qu'on appelle la NONE KAY.
+[02:31 -> 02:34] Et surtout la database URL avec le mode Pass.
+[02:34 -> 02:36] Nous on a trois normalement.
+[02:36 -> 02:38] On va cliquer ensuite sur Save.
+[02:38 -> 02:42] Et une fois que c'est fait, vous allez pouvoir cliquer sur Desploie,
+[02:42 -> 02:46] donc déployez votre projet et verset elle va construire votre site.
+[02:46 -> 02:50] Et ensuite il sera mis en ligne.
+[02:50 -> 02:53] Donc ce qu'il faut comprendre avec cet outil verset,
+[02:53 -> 02:56] en fait c'est que ou ça devient intéressant,
+[02:56 -> 02:58] c'est qu'il va déployer.
+[02:58 -> 03:01] Donc il va pas seulement déployer votre branch principal,
+[03:01 -> 03:04] mais il va surveiller tout votre GitHub.
+[03:04 -> 03:07] Si vous créez une branch à peu près par exemple, test d'un bouton,
+[03:07 -> 03:11] verset elle va créer une URL de prévisualisation unique pour cette branch.
+[03:11 -> 03:14] Et ça veut dire que vous pouvez tester une fonctionnalité sans jamais toucher
+[03:14 -> 03:22] au site qui est déjà en ligne pour tout le monde en fait.
+[03:22 -> 03:26] Mais dans tous les cas, donc je précise que pour avoir vos liens de prévisualisation,
+[03:26 -> 03:30] ensuite verset, vous devez de connecter à votre compte verset,
+[03:30 -> 03:33] et vous allez ensuite valider au nom,
+[03:33 -> 03:36] les modifications pour les mettre en ligne sur votre site.
+[03:36 -> 03:40] Et justement ne plus avoir forcément une application qui reste en local,
+[03:40 -> 03:44] mais là vous allez avoir vraiment une application qui pourra être partagée
+[03:44 -> 03:46] et où vous allez pouvoir ajouter des modifications,
+[03:46 -> 03:50] voire même ajouter Stripe par exemple pour pouvoir vendre des choses, etc.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors on se retrouve sur Google, on va taper versel ici, on va se rendre directement sur le site. Donc pourquoi on utilise ici cette outil ? Parce qu'en fait il va nous permettre de se synchroniser avec Cloud Code et on va avoir une fusion, une synergie qui fonctionne très bien. L'idée, c'est qu'on va demander une correction à Cloud sur GitHub, il va créer une branche et ensuite versel va nous générer instantanément à l'illien pour tester cette version avant d'accepter. Et ça c'est vraiment tout le flux à comprendre. Donc on va avoir dans le flux la demande d'une correction à Cloud, ensuite on va envoyer sur GitHub et ensuite il va créer une branche. Donc Cloud va créer une branche sur GitHub versel ensuite va nous générer un lien pour tester la version, on accepte tout nous. Et ça ça va correspondre à un flux qui va nous permettre d'envoyer des mises à jour sur notre application en direct sur l'anien. Donc vous allez ici sur versel.com, vous allez liquer sur Register Now. Et en fait à partir de là, alors peut-être sur Sign up pardon ici, vous allez sélectionner ici, donc personnel project, par exemple si je mets Test ici. Et là vous allez vous connecter avec votre compte GitHub. Et à partir de là, en fait il va synchroniser avec et bien votre projet. Donc vous allez sélectionner votre projet. Donc ici vous allez autoriser, donc vous connectez avec le compte GitHub que vous avez utilisé justement dans votre visual Studio Code, justement pour créer vos branches. Alors une fois ici, on va utiliser environnement variable. Donc environnement variable ici. Donc l'objectif ici c'est de copier coller chacune de vos clés qui sont disponibles dans le fichier.univ.local de votre application. Vous allez cliquer sur Ad environnement variable ici. Donc la clé, la valeur, vous pouvez en ajouter. Donc on va ajouter vraiment toutes celles qui sont disponibles dans notre projet. Donc on va retrouver l'URL Superbase. On va retrouver ce qu'on appelle la NONE KAY. Et surtout la database URL avec le mode Pass. Nous on a trois normalement. On va cliquer ensuite sur Save. Et une fois que c'est fait, vous allez pouvoir cliquer sur Desploie, donc déployez votre projet et verset elle va construire votre site. Et ensuite il sera mis en ligne. Donc ce qu'il faut comprendre avec cet outil verset, en fait c'est que ou ça devient intéressant, c'est qu'il va déployer. Donc il va pas seulement déployer votre branch principal, mais il va surveiller tout votre GitHub. Si vous créez une branch à peu près par exemple, test d'un bouton, verset elle va créer une URL de prévisualisation unique pour cette branch. Et ça veut dire que vous pouvez tester une fonctionnalité sans jamais toucher au site qui est déjà en ligne pour tout le monde en fait. Mais dans tous les cas, donc je précise que pour avoir vos liens de prévisualisation, ensuite verset, vous devez de connecter à votre compte verset, et vous allez ensuite valider au nom, les modifications pour les mettre en ligne sur votre site. Et justement ne plus avoir forcément une application qui reste en local, mais là vous allez avoir vraiment une application qui pourra être partagée et où vous allez pouvoir ajouter des modifications, voire même ajouter Stripe par exemple pour pouvoir vendre des choses, etc.

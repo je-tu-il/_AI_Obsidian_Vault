@@ -1,0 +1,155 @@
+# TRANSCRIPTION AUDIO/VIDÉO : Comment créer une minature ultra-cliquable pour YouTube - Mon processus (1080p with 28fps).mp4
+# Date de génération : 2026-10-26 01:01:48
+# Durée audio : 06:41 | Langue détectée : fr (1.00)
+# Fichier source : D:\Formation\Copiwriting\Comment créer une minature ultra-cliquable pour YouTube - Mon processus (1080p with 28fps).mp4
+======================================================================
+
+[00:01 -> 00:05] Recemment, j'ai eu plusieurs de bonnes de retour de gens que de chez YouTube et j'avais à chaque fois
+[00:05 -> 00:07] de nez le conseil de faire de meilleures miniatures dans cette vidéo.
+[00:07 -> 00:11] Je vous vais vous montrer comment je crée une miniature à partir de 0.
+[00:11 -> 00:16] Ce qu'on voit là sur l'écran c'est la chaîne de Vincent.
+[00:16 -> 00:18] C'est une des personnes avec qui j'avais fait un retour.
+[00:18 -> 00:20] Voyez à quoi ces miniatures ressemblent.
+[00:20 -> 00:22] Je dis qu'ils pouvaient sans doute faire mieux.
+[00:22 -> 00:24] On a aussi vivien qui avait des miniatures qui étaient pas mal.
+[00:24 -> 00:28] Et je vous aussi dis qu'ils pouvaient peut-être les augmenter d'un cran et faire encore mieux.
+[00:29 -> 00:32] Sur le gars sur marketing-magnet en général j'ai une formule de miniature
+[00:32 -> 00:35] qui est très simple qui te rend parce qu'elle fonctionne pour moi.
+[00:35 -> 00:42] C'est un visage en gros en général sur la droite et une phrase d'accroche en blanc et à gauche
+[00:42 -> 00:46] avec un fond rouge et c'est à peu près à la formule que l'on utilise.
+[00:46 -> 00:50] Vous voyez avec des légères variantes mais c'est plus ou moins la formule que j'utilise
+[00:50 -> 00:51] à chaque fois.
+[00:51 -> 00:55] C'est assez rare que j'ai en dévie de manière significative comme ici par exemple.
+[00:55 -> 01:00] J'avais pas mis deux fonds rouge ici, j'avais mis une situation etc.
+[01:00 -> 01:04] Ceci étant dit, vous n'avez pas forcément la même formule que moi, vous avez besoin de trouver
+[01:04 -> 01:08] vos propres miniatures et moi dans mon propre cas, parfois il faut que je change pas de
+[01:08 -> 01:13] ma formule parce que je fais une vidéo qui se rend un peu décollabituelle.
+[01:13 -> 01:16] Donc, je vais en être fait un miniature qui est différente.
+[01:16 -> 01:21] Pour ça, on va passer maintenant dans Photoshop ici.
+[01:21 -> 01:25] J'ai fait cette nouvelle vidéo qui est pas encore sorti peut-être au moins voyez ça
+[01:25 -> 01:32] qui porte sur une conférence à laquelle j'ai été et qui a eu un gros impact sur ma vie.
+[01:32 -> 01:37] Donc, première étape, on a envie de prendre un élément qui rappelle le sujet de la vidéo.
+[01:37 -> 01:39] Donc ici, la salle de conférence, je vous l'ai mis.
+[01:39 -> 01:44] Vous voyez que ici, je l'ai un peu agrandi par rapport à la taille que c'était au début.
+[01:44 -> 01:46] Voilà, ça ressemble à au départ.
+[01:46 -> 01:51] Je l'ai ici copié et je l'ai agrandi pour que les éléments soit plus visibles,
+[01:51 -> 01:53] notamment les couleurs, etc.
+[01:53 -> 01:55] Ce sont des gros problèmes sur cette image.
+[01:55 -> 01:58] Ça ne peut pas être une bonne base parce qu'il manque du man.
+[01:58 -> 02:01] Il n'y a pas de visage, il se passe pas à cette chose.
+[02:01 -> 02:04] Donc, du coup, je vais aller chercher des visages.
+[02:04 -> 02:07] Ici, je prends une première image.
+[02:07 -> 02:09] J'ai mûre celle-là parce que l'émotion.
+[02:09 -> 02:12] L'émotion de la tête de Chris qui se trouva gauche ici était intéressante.
+[02:12 -> 02:15] Il y a un côté assez captivant dans son visage ici.
+[02:15 -> 02:18] Je pense quand même sur ce jote-là, c'est encore mieux.
+[02:18 -> 02:22] Ce jote-là, il y a un espèce de surprise et un truc dans sa vie.
+[02:22 -> 02:23] Il y a une émotion qui est intéressant.
+[02:23 -> 02:26] Donc ça va être intéressant pour capter la tension des gens sur la miniature.
+[02:26 -> 02:28] Le problème est que s'il va regarder mon visage ici,
+[02:28 -> 02:31] et j'ai une tête complètement nul.
+[02:31 -> 02:34] Et du coup, même en jouant un petit peu, donc du coup,
+[02:34 -> 02:36] je vais utiliser VLC pour le faire.
+[02:36 -> 02:40] Donc, dans VLC, vous avez une fonction qui vous permet de prendre une capture d'écran
+[02:40 -> 02:43] et en jouant sur les captures d'écran et sur les différentes images.
+[02:43 -> 02:46] J'arrive pas à avoir un moment où on a tous les deux
+[02:46 -> 02:47] une tête qui est intéressante.
+[02:47 -> 02:52] Et moi, en gros, sur ce plan-là, j'ai un peu toujours cette tête à la con.
+[02:52 -> 02:55] Donc, je vais chercher un autre plan qui est celui-ci
+[02:55 -> 02:57] ou j'ai une tête qui est intéressante.
+[02:57 -> 03:02] Ici, je lui rigole et je vais utiliser ça pour ma miniature.
+[03:02 -> 03:03] Donc, j'ai été cherché deux plans.
+[03:03 -> 03:05] Pourquoi est-ce que je n'ai pas pris les deux dans le même plan?
+[03:05 -> 03:07] Parce que ici, j'ai une tête qui est pas très intéressante.
+[03:07 -> 03:11] Alors, ici, j'ai une émotion et j'ai quelque chose qui est un peu plus fort.
+[03:11 -> 03:16] Maintenant, si on rassemble tout ça, vous ajoutez Chris,
+[03:16 -> 03:20] ce réuniment de son récon des touristes en blanc, vous rajoutez Stan,
+[03:20 -> 03:23] et donc vous avez un élément plus d'émotions.
+[03:23 -> 03:24] Mais, heureusement, aussi, mon image est pixelisée.
+[03:24 -> 03:27] Vous avez vu que je l'ai quand même pris dans une image
+[03:27 -> 03:29] qui était assez grand- blanc.
+[03:29 -> 03:33] Mais première chose que je fais toujours sur YouTube, c'est que je le dézoom.
+[03:33 -> 03:34] Et je vois un peu ce que ça va donner.
+[03:34 -> 03:37] Et vous voyez que même en petits sur YouTube, ça reste visuel,
+[03:37 -> 03:38] ça reste impactant, les têtes sont en grand.
+[03:38 -> 03:41] Et effectivement, ma tête est un peu pixelisée notamment par rapport à lui
+[03:41 -> 03:42] qui est un beaucoup plus grand.
+[03:42 -> 03:46] Mais je ne pense pas que ça va nous pénaliser en matière de clique
+[03:46 -> 03:48] qu'on peut espérer sur cette vidéo.
+[03:48 -> 03:51] Maintenant, le dernier élément qui va nous manquer, c'est l'angle de la vidéo,
+[03:51 -> 03:57] c'est la promesse, c'est le texte qui va être là,
+[03:57 -> 03:58] et puis bien sûr, le titre.
+[03:58 -> 04:00] Donc, en matière de texte, j'ai réfléchi un petit peu
+[04:00 -> 04:01] à ce que je pouvais dire comme conférence.
+[04:01 -> 04:03] C'est que j'avais pas mal de sujets, pas mal d'angles,
+[04:03 -> 04:06] mais qui ne sont pas les plus forts.
+[04:06 -> 04:08] Tantement, autour du fait que cette conférence a changé ma vie,
+[04:08 -> 04:10] ça c'était un élément qui est intéressant,
+[04:10 -> 04:13] c'est qu'on fait ça à changer ma vie, je vais vous raconter l'histoire,
+[04:13 -> 04:14] il y a un élément de storytelling, c'est pas mal.
+[04:14 -> 04:17] Le problème, c'est que c'est pas assez impliquant pour la personne
+[04:17 -> 04:19] qui va cliquer sur la vidéo.
+[04:19 -> 04:22] Donc le choix que j'ai fait ici, c'est ajouter ce texte-là,
+[04:22 -> 04:23] j'ai mis avec Tango le noir,
+[04:23 -> 04:25] changer de vie en deux jours.
+[04:25 -> 04:28] Il y a un problème sur ce que j'ai mis.
+[04:28 -> 04:31] Et changer de vie en deux jours, donc c'est la promesse de la vidéo.
+[04:31 -> 04:35] Et ça va être soutenu par un titre qui va être un petit peu différent,
+[04:35 -> 04:38] que je vais vous mettre ici.
+[04:38 -> 04:39] Donc on a un titre,
+[04:39 -> 04:42] l'histoire des deux jours qui ont changé ma vie.
+[04:42 -> 04:45] Et ça nous fait la vidéo donc titre plus miniature vague.
+[04:45 -> 04:47] Ici j'ai trouvé un angle qui est intéressant,
+[04:47 -> 04:51] plutôt que simplement vous raconter une petite histoire,
+[04:51 -> 04:55] je vais donner un angle qui est-ce que la ta vie peut changer en deux jours.
+[04:55 -> 04:59] Et je promets en dessous une histoire spécifique qui va être intéressante,
+[04:59 -> 05:00] si vous suivez ma chaîne,
+[05:00 -> 05:02] ou si vous savez un peu qui suis,
+[05:02 -> 05:05] ou peut-être potentiellement qui peut avoir un intérêt plus large
+[05:05 -> 05:08] et qui peut faire cliquer des gens qui voient cette vidéo et qui voient dire tient,
+[05:08 -> 05:12] peut-être que c'est intéressant ici la vidéo et forte dans les 30 premières secondes,
+[05:12 -> 05:14] ce que j'ai essayé de faire dans le script,
+[05:14 -> 05:16] ce que je sais de le faire dans tout, mais script,
+[05:16 -> 05:18] j'ai des choses de pouvoir convertir la personne.
+[05:18 -> 05:23] Donc là on est passé d'une vidéo qui n'était pas facile
+[05:23 -> 05:25] à traiter en miniature,
+[05:25 -> 05:26] parce que c'est une conférence,
+[05:26 -> 05:27] il se passe pas mal de choses,
+[05:27 -> 05:30] mais il n'y a pas partiellement d'image qui était impactante en soix,
+[05:30 -> 05:31] donc il a fallu que je la compose.
+[05:31 -> 05:32] Je voulais avoir une émotion,
+[05:32 -> 05:35] je voulais avoir un impact, je voulais avoir une promesse.
+[05:35 -> 05:36] Ici on a les trois,
+[05:36 -> 05:39] on a deux émotions avec l'Évisache et la miniature,
+[05:39 -> 05:40] on a la promesse des deux jours,
+[05:40 -> 05:43] et on a la promesse du Storytelling de l'histoire,
+[05:43 -> 05:48] et c'est comme ça que on peut composer une miniature qui a tous les ingrédients.
+[05:48 -> 05:49] Ce que cette miniature va performer,
+[05:49 -> 05:50] c'est que la vidéo va marcher.
+[05:50 -> 05:53] Je ne sais pas, elle n'est pas encore sortie,
+[05:53 -> 05:58] mais c'est le mieux de ce que je suis capable de faire par aux ingrédients que j'ai,
+[05:58 -> 06:03] et c'est le genre de formules qui attendent ça à très bien marcher pour moi sur YouTube
+[06:03 -> 06:05] et qui attendent ça à une marche en général,
+[06:06 -> 06:07] la manière dont moi j'ai étudi,
+[06:07 -> 06:08] ce qui fonctionne en matière de miniature,
+[06:08 -> 06:11] c'est pour moi, je regarde ce qui m'est recommandé sur YouTube,
+[06:11 -> 06:14] et je regarde ce que font les chaînes, que je suis,
+[06:14 -> 06:16] et quels sont leurs vidéos qui marchent le mieux,
+[06:16 -> 06:17] et ce genre de formules,
+[06:17 -> 06:19] émotions, promesses,
+[06:19 -> 06:21] mouvements quelque chose qui se passe de la miniature,
+[06:21 -> 06:21] les visages en grand,
+[06:21 -> 06:23] le texte et la miniature,
+[06:23 -> 06:26] plus le titre qui va venir soutenir ce texte
+[06:26 -> 06:28] à le potentiel de bien marcher,
+[06:28 -> 06:30] on va voir comment ça marche,
+[06:30 -> 06:32] en tout cas c'était mon processus de la flexion.
+[06:32 -> 06:34] Je vais faire que ça vous aura aidé,
+[06:34 -> 06:35] ou ça vous aura donné des pistes
+[06:35 -> 06:37] pour composer vos propres miniatures
+[06:37 -> 06:40] qui ont des chances de performer très bien sur YouTube.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Recemment, j'ai eu plusieurs de bonnes de retour de gens que de chez YouTube et j'avais à chaque fois de nez le conseil de faire de meilleures miniatures dans cette vidéo. Je vous vais vous montrer comment je crée une miniature à partir de 0. Ce qu'on voit là sur l'écran c'est la chaîne de Vincent. C'est une des personnes avec qui j'avais fait un retour. Voyez à quoi ces miniatures ressemblent. Je dis qu'ils pouvaient sans doute faire mieux. On a aussi vivien qui avait des miniatures qui étaient pas mal. Et je vous aussi dis qu'ils pouvaient peut-être les augmenter d'un cran et faire encore mieux. Sur le gars sur marketing-magnet en général j'ai une formule de miniature qui est très simple qui te rend parce qu'elle fonctionne pour moi. C'est un visage en gros en général sur la droite et une phrase d'accroche en blanc et à gauche avec un fond rouge et c'est à peu près à la formule que l'on utilise. Vous voyez avec des légères variantes mais c'est plus ou moins la formule que j'utilise à chaque fois. C'est assez rare que j'ai en dévie de manière significative comme ici par exemple. J'avais pas mis deux fonds rouge ici, j'avais mis une situation etc. Ceci étant dit, vous n'avez pas forcément la même formule que moi, vous avez besoin de trouver vos propres miniatures et moi dans mon propre cas, parfois il faut que je change pas de ma formule parce que je fais une vidéo qui se rend un peu décollabituelle. Donc, je vais en être fait un miniature qui est différente. Pour ça, on va passer maintenant dans Photoshop ici. J'ai fait cette nouvelle vidéo qui est pas encore sorti peut-être au moins voyez ça qui porte sur une conférence à laquelle j'ai été et qui a eu un gros impact sur ma vie. Donc, première étape, on a envie de prendre un élément qui rappelle le sujet de la vidéo. Donc ici, la salle de conférence, je vous l'ai mis. Vous voyez que ici, je l'ai un peu agrandi par rapport à la taille que c'était au début. Voilà, ça ressemble à au départ. Je l'ai ici copié et je l'ai agrandi pour que les éléments soit plus visibles, notamment les couleurs, etc. Ce sont des gros problèmes sur cette image. Ça ne peut pas être une bonne base parce qu'il manque du man. Il n'y a pas de visage, il se passe pas à cette chose. Donc, du coup, je vais aller chercher des visages. Ici, je prends une première image. J'ai mûre celle-là parce que l'émotion. L'émotion de la tête de Chris qui se trouva gauche ici était intéressante. Il y a un côté assez captivant dans son visage ici. Je pense quand même sur ce jote-là, c'est encore mieux. Ce jote-là, il y a un espèce de surprise et un truc dans sa vie. Il y a une émotion qui est intéressant. Donc ça va être intéressant pour capter la tension des gens sur la miniature. Le problème est que s'il va regarder mon visage ici, et j'ai une tête complètement nul. Et du coup, même en jouant un petit peu, donc du coup, je vais utiliser VLC pour le faire. Donc, dans VLC, vous avez une fonction qui vous permet de prendre une capture d'écran et en jouant sur les captures d'écran et sur les différentes images. J'arrive pas à avoir un moment où on a tous les deux une tête qui est intéressante. Et moi, en gros, sur ce plan-là, j'ai un peu toujours cette tête à la con. Donc, je vais chercher un autre plan qui est celui-ci ou j'ai une tête qui est intéressante. Ici, je lui rigole et je vais utiliser ça pour ma miniature. Donc, j'ai été cherché deux plans. Pourquoi est-ce que je n'ai pas pris les deux dans le même plan? Parce que ici, j'ai une tête qui est pas très intéressante. Alors, ici, j'ai une émotion et j'ai quelque chose qui est un peu plus fort. Maintenant, si on rassemble tout ça, vous ajoutez Chris, ce réuniment de son récon des touristes en blanc, vous rajoutez Stan, et donc vous avez un élément plus d'émotions. Mais, heureusement, aussi, mon image est pixelisée. Vous avez vu que je l'ai quand même pris dans une image qui était assez grand- blanc. Mais première chose que je fais toujours sur YouTube, c'est que je le dézoom. Et je vois un peu ce que ça va donner. Et vous voyez que même en petits sur YouTube, ça reste visuel, ça reste impactant, les têtes sont en grand. Et effectivement, ma tête est un peu pixelisée notamment par rapport à lui qui est un beaucoup plus grand. Mais je ne pense pas que ça va nous pénaliser en matière de clique qu'on peut espérer sur cette vidéo. Maintenant, le dernier élément qui va nous manquer, c'est l'angle de la vidéo, c'est la promesse, c'est le texte qui va être là, et puis bien sûr, le titre. Donc, en matière de texte, j'ai réfléchi un petit peu à ce que je pouvais dire comme conférence. C'est que j'avais pas mal de sujets, pas mal d'angles, mais qui ne sont pas les plus forts. Tantement, autour du fait que cette conférence a changé ma vie, ça c'était un élément qui est intéressant, c'est qu'on fait ça à changer ma vie, je vais vous raconter l'histoire, il y a un élément de storytelling, c'est pas mal. Le problème, c'est que c'est pas assez impliquant pour la personne qui va cliquer sur la vidéo. Donc le choix que j'ai fait ici, c'est ajouter ce texte-là, j'ai mis avec Tango le noir, changer de vie en deux jours. Il y a un problème sur ce que j'ai mis. Et changer de vie en deux jours, donc c'est la promesse de la vidéo. Et ça va être soutenu par un titre qui va être un petit peu différent, que je vais vous mettre ici. Donc on a un titre, l'histoire des deux jours qui ont changé ma vie. Et ça nous fait la vidéo donc titre plus miniature vague. Ici j'ai trouvé un angle qui est intéressant, plutôt que simplement vous raconter une petite histoire, je vais donner un angle qui est-ce que la ta vie peut changer en deux jours. Et je promets en dessous une histoire spécifique qui va être intéressante, si vous suivez ma chaîne, ou si vous savez un peu qui suis, ou peut-être potentiellement qui peut avoir un intérêt plus large et qui peut faire cliquer des gens qui voient cette vidéo et qui voient dire tient, peut-être que c'est intéressant ici la vidéo et forte dans les 30 premières secondes, ce que j'ai essayé de faire dans le script, ce que je sais de le faire dans tout, mais script, j'ai des choses de pouvoir convertir la personne. Donc là on est passé d'une vidéo qui n'était pas facile à traiter en miniature, parce que c'est une conférence, il se passe pas mal de choses, mais il n'y a pas partiellement d'image qui était impactante en soix, donc il a fallu que je la compose. Je voulais avoir une émotion, je voulais avoir un impact, je voulais avoir une promesse. Ici on a les trois, on a deux émotions avec l'Évisache et la miniature, on a la promesse des deux jours, et on a la promesse du Storytelling de l'histoire, et c'est comme ça que on peut composer une miniature qui a tous les ingrédients. Ce que cette miniature va performer, c'est que la vidéo va marcher. Je ne sais pas, elle n'est pas encore sortie, mais c'est le mieux de ce que je suis capable de faire par aux ingrédients que j'ai, et c'est le genre de formules qui attendent ça à très bien marcher pour moi sur YouTube et qui attendent ça à une marche en général, la manière dont moi j'ai étudi, ce qui fonctionne en matière de miniature, c'est pour moi, je regarde ce qui m'est recommandé sur YouTube, et je regarde ce que font les chaînes, que je suis, et quels sont leurs vidéos qui marchent le mieux, et ce genre de formules, émotions, promesses, mouvements quelque chose qui se passe de la miniature, les visages en grand, le texte et la miniature, plus le titre qui va venir soutenir ce texte à le potentiel de bien marcher, on va voir comment ça marche, en tout cas c'était mon processus de la flexion. Je vais faire que ça vous aura aidé, ou ça vous aura donné des pistes pour composer vos propres miniatures qui ont des chances de performer très bien sur YouTube.

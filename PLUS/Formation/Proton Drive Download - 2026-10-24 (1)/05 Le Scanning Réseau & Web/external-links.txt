@@ -1,0 +1,18 @@
+
+003 https-nmap.org-
+https://nmap.org/
+
+003 https-svn.nmap.org-nmap-docs-nmap.usage.txt
+https://svn.nmap.org/nmap/docs/nmap.usage.txt
+
+005 https-doc.ubuntu-fr.org-ufw
+https://doc.ubuntu-fr.org/ufw
+
+006 https-cirt.net-Nikto2
+https://cirt.net/Nikto2
+
+007 https-www.owasp.org-index.php-OWASP-Zed-Attack-Proxy-Project
+https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project
+
+007 https-github.com-zaproxy-zaproxy
+https://github.com/zaproxy/zaproxy

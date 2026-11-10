@@ -1,0 +1,248 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 002 Introduction à PGP.mp4
+# Généré le : 2026-10-26 17:22:54 via Faster-Whisper (base)
+# Durée audio : 11:20 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:06] Vous en avez déjà peut-être entendu parler, mais vous ne savez pas trop ce que c'est, nous allons parler de PGP.
+[00:06 -> 00:17] Alors PGP vient de Prodigood Privacy, plutôt bonne, vie privée en français, et c'est un programme de chiffrements qui a été développé en 1991 par Paul Zimmermann.
+[00:17 -> 00:24] PGP fournit toutes les caractéristiques d'un chiffrement asymmétrique, donc acclés public, de l'échange des clés,
+[00:24 -> 00:28] au signeur digital en passant par le chiffrement en lui-même.
+[00:28 -> 00:31] On a également des notions de clé PGP.
+[00:31 -> 00:34] Ces clés contiennent le nom, les divers butes,
+[00:34 -> 00:35] parce qu'elle s'est à la chiffrée,
+[00:35 -> 00:37] parce qu'elle s'est à la signer, on va en parler,
+[00:37 -> 00:40] et ainsi que l'algorithme de chiffrement qui est utilisé.
+[00:40 -> 00:43] On peut également y ajouter la date d'expiration par exemple.
+[00:43 -> 00:47] Alors comment fonctionne concrètement PGP ?
+[00:47 -> 00:49] Eh bien on stocke plusieurs clés.
+[00:49 -> 00:54] Alors il y a déjà sa propre clé privée avec sa propre clé publique.
+[00:54 -> 00:56] Donc la clé privée est sécurisée par un mot de passe,
+[00:56 -> 00:59] puisqu'elle est privée à ne pas être rendue publique,
+[00:59 -> 01:02] contrairement à la clé publique qui a les stockés en clair
+[01:02 -> 01:04] et qui a les partager aux publics.
+[01:04 -> 01:06] Donc je vous réfère à la vidéo sur la cryptographie
+[01:06 -> 01:09] dans laquelle je parle du chiffrement asymmétrique
+[01:09 -> 01:11] ou à clé publique dans laquelle j'explique un peu plus en détail
+[01:11 -> 01:14] comment cela fonctionne.
+[01:14 -> 01:16] PGP s'est également stocké des certificats,
+[01:16 -> 01:20] c'est à dire des copies des clés publics d'autres personnes
+[01:20 -> 01:22] qu'on a signés sur elle-même.
+[01:22 -> 01:25] Alors on a deux façons d'envoyer un message avec PGP.
+[01:25 -> 01:27] Surtant d'envoir un message signé,
+[01:27 -> 01:30] c'est à dire qu'on chiffre un H du message
+[01:30 -> 01:32] et on peut envoyer un message chiffré,
+[01:32 -> 01:34] c'est à dire qu'on va utiliser une clé publique
+[01:34 -> 01:36] du destinatère pour se faire.
+[01:36 -> 01:39] Alors je vais vous expliquer les deux fonctionnements en détail.
+[01:39 -> 01:41] PGP fonctionne de la façon siante.
+[01:41 -> 01:45] Donc ici je vous ai mis sur la colette de gauche le chiffrement.
+[01:45 -> 01:48] On a un message et on génère une clé alliatoire,
+[01:48 -> 01:49] une clé de session,
+[01:49 -> 01:52] c'est celle que vous voyez ici qui commence par TL
+[01:52 -> 01:54] et grâce à cette clé générée,
+[01:54 -> 01:57] on va chiffrer le message pour obtenir un message donc chiffré.
+[01:57 -> 02:00] On va également chiffrer la clé elle-même
+[02:00 -> 02:02] en utilisant la clé publique du destinatère.
+[02:02 -> 02:05] Donc on chiffre le message avec la clé générée
+[02:05 -> 02:09] et on chiffre cette même clé avec la clé publique du destinatère.
+[02:09 -> 02:12] On obtient donc un message chiffré et une clé chiffré.
+[02:12 -> 02:16] Grâce à ceci, on aura formé le message chiffré.
+[02:16 -> 02:17] On arrive au déchiffrement
+[02:17 -> 02:19] et on le reprend cette fois-ci le message chiffré.
+[02:19 -> 02:23] On extrait la clé chiffrée et le message chiffré.
+[02:23 -> 02:27] On va déchiffrer cette clé en utilisant la clé privée du destinatère.
+[02:27 -> 02:30] Donc notre clé privée admettons qu'on ressort le message
+[02:30 -> 02:33] et comme le message a été chiffré avec notre clé publique
+[02:33 -> 02:36] et bien on peut le déchiffrer avec notre clé privée.
+[02:36 -> 02:39] On déchiffre donc la clé avec notre clé privée
+[02:39 -> 02:41] et le message en question peut être redéchiffré
+[02:41 -> 02:47] avec la clé en question pour obtenir le message en clé.
+[02:47 -> 02:50] Lorsqu'on souhaite végifier une signature message,
+[02:50 -> 02:52] donc un message chiffré,
+[02:52 -> 02:53] et bien ça se passe comme ceci.
+[02:53 -> 02:55] D'abord vous avez la signature du message.
+[02:55 -> 02:59] On a de nouveau le message et on a notre propre clé privée
+[02:59 -> 03:03] qu'on utilise cette fois-ci pour chiffrer notre message.
+[03:03 -> 03:06] On signe donc notre message avec notre clé privée.
+[03:06 -> 03:10] Ensuite, si d'autres personnes veulent végifier le message qu'on a signé,
+[03:10 -> 03:14] ils peuvent utiliser notre clé publique pour déchiffrer le message
+[03:14 -> 03:17] et forcément aussi le message se déchiffre avec notre clé publique.
+[03:17 -> 03:20] C'est bel et bien qui a été chiffré avec notre clé privée.
+[03:20 -> 03:22] On végifie donc l'authenticité.
+[03:22 -> 03:26] On ne peut que déchiffrer le message avec la clé publique correspondante
+[03:26 -> 03:27] à la clé privée.
+[03:27 -> 03:29] Et ainsi on est sûr que la personne qui a signé le message
+[03:29 -> 03:31] est bel et bien ça a le fait qu'elle prête en tête.
+[03:31 -> 03:35] Alors voici de façon plus pratique comment on utilise PGP.
+[03:35 -> 03:38] J'ai pas eu si pris le logiciel PGP entre cutel,
+[03:38 -> 03:40] mais j'ai pris GPG for win
+[03:40 -> 03:42] qui permet d'utiliser toutes ces fonctionnalités
+[03:42 -> 03:45] sur un système Windows classique.
+[03:45 -> 03:48] Je vous rendue sur le site officiel GPG for win.org
+[03:48 -> 03:52] et on clique ici sur le bouton vert download
+[03:52 -> 03:55] et je vais sélectionner les 0 et download.
+[03:55 -> 04:10] Une fois que t'échargement terminé, on lance l'application.
+[04:10 -> 04:12] Je vais choisir la langue français.
+[04:12 -> 04:16] OK, suivant, suivant.
+[04:16 -> 04:18] Donc ici vous avez Cléopatra,
+[04:18 -> 04:21] qui est le logiciel qui permet de gérer les certificats.
+[04:21 -> 04:24] Vous savez également GPR comme on est installé.
+[04:24 -> 04:26] On va cliquer sur suivant.
+[04:26 -> 04:27] suivant.
+[04:27 -> 04:29] On va mettre sur le bureau.
+[04:29 -> 04:32] suivant.
+[04:32 -> 04:35] Et suivant, on n'affichera pas le fichier Rydmissime
+[04:35 -> 04:37] même si je vous conseille de le lire pour bien comprendre
+[04:37 -> 04:40] comment ça fonctionne et fermer.
+[04:40 -> 04:43] sur le bureau, on a donc GPR et Cléopatra.
+[04:43 -> 04:45] Alors j'ai commencé par lancer GPR.
+[04:45 -> 04:49] On nous dit qu'on n'a pas de clé privé maintenant.
+[04:49 -> 04:51] Donc c'est normal, on est juste de le lancer.
+[04:51 -> 04:53] Est-ce qu'on veut en générer une ?
+[04:53 -> 04:55] Eh bien on dit oui, donc on va en générer.
+[04:55 -> 04:57] On nous demande d'insérer notre nom complet
+[04:57 -> 04:59] que ce nom fera partie de la clé en question.
+[04:59 -> 05:02] Et ce sera plus facile pour les autres de nous identifier.
+[05:02 -> 05:04] Alors dans mon cache,
+[05:04 -> 05:07] Michel,
+[05:07 -> 05:09] LBDH, le blog du Accord,
+[05:09 -> 05:12] Farward, on lui demande d'entrer dans le tradhès Simale,
+[05:12 -> 05:19] on clique sur Farward,
+[05:19 -> 05:21] on lui demande si on veut créer une sauvegarde.
+[05:21 -> 05:23] Donc j'ai fait Rwixi,
+[05:23 -> 05:24] et on lui demande un mode pass.
+[05:24 -> 05:26] Donc ce mode passera protéger un notre clé privé.
+[05:26 -> 05:28] Il faut faire très attention à ce que ce mode passera.
+[05:28 -> 05:30] Sécuriser, soit bien solid,
+[05:30 -> 05:32] et bien sûr, on n'a pas le donné à qui que ce soit.
+[05:36 -> 05:38] Donc ici c'est pas du tout bon ce que je fais.
+[05:38 -> 05:40] On vous dit qu'il y a été de 60%,
+[05:40 -> 05:42] alors on peut rajouter encore des lettres,
+[05:42 -> 05:44] des caractères spéciaux, des symboles, etc.
+[05:44 -> 05:46] Pour un sang, je vais juste garder ça comme ça,
+[05:46 -> 05:49] et bien sûr, je vous conseille vivement d'avoir 100%.
+[05:49 -> 05:51] Puisqu'après on vous dira,
+[05:51 -> 05:55] que le mode pass n'est pas assez sécurisé,
+[05:55 -> 05:57] qu'il faut encore rajouter des caractères.
+[05:57 -> 05:59] Alors j'ai maître Tech-T1 and Nywai,
+[05:59 -> 06:04] et je vais y avoir une nouvelle entrée.
+[06:04 -> 06:06] Donc on peut sauvegarder après ça tout cela.
+[06:06 -> 06:08] Je vais mettre sur le bureau Save.
+[06:10 -> 06:12] Donc on nous dit que la copie de notre clé privée
+[06:12 -> 06:14] a été enregistrée dans ce fichier.
+[06:14 -> 06:15] On ferme,
+[06:15 -> 06:18] et on a présent la paire de clés qui est ici.
+[06:18 -> 06:21] Vous voyez, une partie publique et une partie privée.
+[06:21 -> 06:23] C'est ce dont on parlait depuis le début,
+[06:23 -> 06:25] avec le chiffre moi, un clé public.
+[06:25 -> 06:28] J'étais à tout le monde en pleine écran, ce sera plus facile.
+[06:28 -> 06:32] Vous pouvez également vous rendre en sélectionnant cette paire de clés.
+[06:32 -> 06:35] Vous rendez dans le menu keys, et puis cette Opener Trust.
+[06:35 -> 06:38] Ici vous pouvez en fait décider quand et comment croire
+[06:38 -> 06:39] cette clé.
+[06:39 -> 06:41] Ici c'est sur Ultimate,
+[06:41 -> 06:43] où l'on dit qu'on se croit les messages
+[06:43 -> 06:45] qui sont chiffrés par cet utilisateur.
+[06:45 -> 06:47] C'est la masse et notre propre clé.
+[06:47 -> 06:48] Si on ajoute d'autres clés,
+[06:48 -> 06:51] on peut décider de divers niveaux de confiance.
+[06:51 -> 06:55] Par exemple on ne sait pas trop si il faut la croire ou pas.
+[06:55 -> 06:57] On ne peut pas croire cette clé du tout pour vérifier
+[06:57 -> 07:00] la validité d'autres clés, etc.
+[07:00 -> 07:02] On est ici dans ce qu'on appelle la Toile de Confiance,
+[07:02 -> 07:05] c'est-à-dire collier d'avoir une autorité de certification
+[07:05 -> 07:07] qui nous certifie des personnes et des clés.
+[07:07 -> 07:10] Ici on fait confiance à certains utilisateurs.
+[07:10 -> 07:12] Par exemple on croit ce qui vient de,
+[07:12 -> 07:16] et on croit aussi les utilisateurs dont eux ont confiance.
+[07:16 -> 07:18] Donc pour ça qu'il y a une notion de Toile,
+[07:18 -> 07:20] on fait confiance à des personnes habituellement physiques
+[07:20 -> 07:23] et on fait confiance aux personnes dont elles font confiance.
+[07:23 -> 07:26] Ici vous avez l'ongler serveur,
+[07:26 -> 07:29] ou vous pouvez en fait envoyer des clés sur les serveurs.
+[07:29 -> 07:30] Si je n'ai pas le faire,
+[07:30 -> 07:32] vous pouvez le faire de façon à ce que ça soit plus facile
+[07:32 -> 07:34] pour vos correspondants de récupérer vos clés.
+[07:34 -> 07:36] Par aille vous pouvez les rechercher depuis le serveur.
+[07:36 -> 07:39] Vous pouvez également copier depuis le presse papier
+[07:39 -> 07:42] des clés qu'on vous donne pour chiffrer des messages.
+[07:42 -> 07:44] Par exemple les clés publics qu'on vous envoie
+[07:44 -> 07:47] et dont les dessinateurs en question sont justement ces mêmes personnes.
+[07:47 -> 07:50] Vous pouvez très bien re-générer d'autres clés,
+[07:50 -> 07:52] vous vous rendez dans qui, ici, et puis New Key.
+[07:52 -> 07:55] Je pourrais re-générer une autre clé,
+[07:55 -> 07:57] je peux en générer autant que je veux,
+[07:57 -> 07:58] et une fois qu'elles sont créées,
+[07:58 -> 07:59] vous en auriez une comme ici,
+[07:59 -> 08:02] vous pouvez l'exporter et l'envoyer à une personne.
+[08:02 -> 08:06] De votre choix, alors là je l'ai pas mis sur le bureau,
+[08:06 -> 08:12] je lui refaire export, bureau, ma clé.
+[08:12 -> 08:19] Vous voyez ici ce fichier-là,
+[08:19 -> 08:23] je vais juste l'ouvrir avec le bloc note.
+[08:23 -> 08:26] Vous voyez qu'on a le bloc en question
+[08:26 -> 08:28] que vous pouvez ensuite envoyer à des personnes
+[08:28 -> 08:32] et qui peuvent chiffrer un message avec votre clé public
+[08:32 -> 08:35] et dès lors que vous aurez un message chiffré avec votre clé public,
+[08:35 -> 08:40] vous pourrez retourner dans le outil et ainsi déchiffrer cette clé.
+[08:42 -> 08:46] Je vais à présent vous montrer avec Cléopatra.
+[08:46 -> 08:49] Vous voyez qu'ici, on a notre certificat
+[08:49 -> 08:52] qui a été créé juste au pas avant
+[08:52 -> 08:55] et on peut bien sûr importer des certificats
+[08:55 -> 08:59] ou exporter notre certificat.
+[08:59 -> 09:01] On peut également cliquer sur fichier
+[09:01 -> 09:05] et vous avez ici signé ou chiffré des fichiers.
+[09:05 -> 09:08] Alors, on metton maintenant que j'ai sur le bureau
+[09:08 -> 09:10] mon fichier Pouty.
+[09:10 -> 09:11] Ça va juste un exemple.
+[09:11 -> 09:15] Je l'ouvre et je décide tout d'abord de le signer.
+[09:15 -> 09:16] Donc je vais faire sûr.
+[09:16 -> 09:18] Je laisse tout ça porter faux.
+[09:18 -> 09:22] Je signe. Je donne le mode pass pour accéder à ma clé privée.
+[09:22 -> 09:27] Et on le dit qu'il a été signé avec succès.
+[09:27 -> 09:28] Je termine.
+[09:28 -> 09:31] Vous voyez qu'on a le fichier Pouty pour un exé qui est signé.
+[09:31 -> 09:33] Donc, la clé extension point sigue.
+[09:33 -> 09:36] Si je retourne sur le fichier,
+[09:36 -> 09:39] donc, elle metton maintenant que je sois un autre utilisateur
+[09:39 -> 09:43] et que je veux vérifier que ce fichier soit bien signé par Michel
+[09:43 -> 09:45] qui a créé ce fichier.
+[09:45 -> 09:48] Je m'en suisur des crypts value file.
+[09:48 -> 09:50] Et je prends mon fichier signature.
+[09:50 -> 09:51] Je l'ouvre.
+[09:51 -> 09:54] Je clique sur des crypts de magnifil et on le dit que la belle est bien
+[09:54 -> 09:57] signée par admin.le blog.feur.fr.
+[09:57 -> 10:02] On est donc sûr que ce fichier vient bien de ma personne.
+[10:02 -> 10:07] Par aille, on peut faire fichier signin crypt file.
+[10:07 -> 10:09] Et cette fois-ci, on va reprendre la même chose.
+[10:09 -> 10:11] Et on va choisir ici encrypt.
+[10:11 -> 10:12] Donc, chiffrer.
+[10:12 -> 10:14] Suivant.
+[10:14 -> 10:16] On s'électionne ce certificat.
+[10:16 -> 10:17] Donc, question d'en a que 1.
+[10:17 -> 10:19] Et on dit qu'on va chiffrer.
+[10:19 -> 10:23] Mais pour nous même, ici on aurait pu importer d'autres certificats, d'autres personnes,
+[10:23 -> 10:25] et décider qu'on va chiffrer quelque chose pour eux.
+[10:25 -> 10:28] Parce que là, seuls eux, pourront lire l'efficien question.
+[10:28 -> 10:30] Donc, ici, je le chiffre pour moi-même.
+[10:30 -> 10:31] Je clique sur chiffrer.
+[10:31 -> 10:35] Finich, vous voyez qu'on a le fichier pointe.gpg qui a été généré,
+[10:35 -> 10:36] qui est le fichier chiffré.
+[10:36 -> 10:40] Et à présent, seul le destinateur en question, ici mon même,
+[10:40 -> 10:42] peut lire ce fichier.
+[10:42 -> 10:44] Je vais à nouveau sur file.
+[10:44 -> 10:45] Des cryptes ici.
+[10:45 -> 10:48] Je sais à l'extrême, mon fichier gpg open.
+[10:48 -> 10:51] Et je demande à de décrypter.
+[10:51 -> 10:54] Donc, vu qu'il a été chiffré avec ma clé publique,
+[10:54 -> 10:57] c'est seulement ma clé privée correspondante qui pourra le déchiffrer.
+[10:57 -> 11:02] En l'occurrence, ici, il faut que je redonne mon haut de passe.
+[11:02 -> 11:05] Et est-ce que je fais, ok, vous voyez que, on veut dire que le fichier existe déjà,
+[11:05 -> 11:07] donc il va le réécrire si on le souhaite.
+[11:07 -> 11:12] Le chiffrement s'est fait accruxé et notre fichier est à nouveau ici déchiffré.
+[11:12 -> 11:15] Donc, on a un petit peu commencé à fonctionner cette histoire de pgpg,
+[11:15 -> 11:19] et la façon dont fonctionne la clé publique avec la clé privée.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Vous en avez déjà peut-être entendu parler, mais vous ne savez pas trop ce que c'est, nous allons parler de PGP. Alors PGP vient de Prodigood Privacy, plutôt bonne, vie privée en français, et c'est un programme de chiffrements qui a été développé en 1991 par Paul Zimmermann. PGP fournit toutes les caractéristiques d'un chiffrement asymmétrique, donc acclés public, de l'échange des clés, au signeur digital en passant par le chiffrement en lui-même. On a également des notions de clé PGP. Ces clés contiennent le nom, les divers butes, parce qu'elle s'est à la chiffrée, parce qu'elle s'est à la signer, on va en parler, et ainsi que l'algorithme de chiffrement qui est utilisé. On peut également y ajouter la date d'expiration par exemple. Alors comment fonctionne concrètement PGP ? Eh bien on stocke plusieurs clés. Alors il y a déjà sa propre clé privée avec sa propre clé publique. Donc la clé privée est sécurisée par un mot de passe, puisqu'elle est privée à ne pas être rendue publique, contrairement à la clé publique qui a les stockés en clair et qui a les partager aux publics. Donc je vous réfère à la vidéo sur la cryptographie dans laquelle je parle du chiffrement asymmétrique ou à clé publique dans laquelle j'explique un peu plus en détail comment cela fonctionne. PGP s'est également stocké des certificats, c'est à dire des copies des clés publics d'autres personnes qu'on a signés sur elle-même. Alors on a deux façons d'envoyer un message avec PGP. Surtant d'envoir un message signé, c'est à dire qu'on chiffre un H du message et on peut envoyer un message chiffré, c'est à dire qu'on va utiliser une clé publique du destinatère pour se faire. Alors je vais vous expliquer les deux fonctionnements en détail. PGP fonctionne de la façon siante. Donc ici je vous ai mis sur la colette de gauche le chiffrement. On a un message et on génère une clé alliatoire, une clé de session, c'est celle que vous voyez ici qui commence par TL et grâce à cette clé générée, on va chiffrer le message pour obtenir un message donc chiffré. On va également chiffrer la clé elle-même en utilisant la clé publique du destinatère. Donc on chiffre le message avec la clé générée et on chiffre cette même clé avec la clé publique du destinatère. On obtient donc un message chiffré et une clé chiffré. Grâce à ceci, on aura formé le message chiffré. On arrive au déchiffrement et on le reprend cette fois-ci le message chiffré. On extrait la clé chiffrée et le message chiffré. On va déchiffrer cette clé en utilisant la clé privée du destinatère. Donc notre clé privée admettons qu'on ressort le message et comme le message a été chiffré avec notre clé publique et bien on peut le déchiffrer avec notre clé privée. On déchiffre donc la clé avec notre clé privée et le message en question peut être redéchiffré avec la clé en question pour obtenir le message en clé. Lorsqu'on souhaite végifier une signature message, donc un message chiffré, et bien ça se passe comme ceci. D'abord vous avez la signature du message. On a de nouveau le message et on a notre propre clé privée qu'on utilise cette fois-ci pour chiffrer notre message. On signe donc notre message avec notre clé privée. Ensuite, si d'autres personnes veulent végifier le message qu'on a signé, ils peuvent utiliser notre clé publique pour déchiffrer le message et forcément aussi le message se déchiffre avec notre clé publique. C'est bel et bien qui a été chiffré avec notre clé privée. On végifie donc l'authenticité. On ne peut que déchiffrer le message avec la clé publique correspondante à la clé privée. Et ainsi on est sûr que la personne qui a signé le message est bel et bien ça a le fait qu'elle prête en tête. Alors voici de façon plus pratique comment on utilise PGP. J'ai pas eu si pris le logiciel PGP entre cutel, mais j'ai pris GPG for win qui permet d'utiliser toutes ces fonctionnalités sur un système Windows classique. Je vous rendue sur le site officiel GPG for win.org et on clique ici sur le bouton vert download et je vais sélectionner les 0 et download. Une fois que t'échargement terminé, on lance l'application. Je vais choisir la langue français. OK, suivant, suivant. Donc ici vous avez Cléopatra, qui est le logiciel qui permet de gérer les certificats. Vous savez également GPR comme on est installé. On va cliquer sur suivant. suivant. On va mettre sur le bureau. suivant. Et suivant, on n'affichera pas le fichier Rydmissime même si je vous conseille de le lire pour bien comprendre comment ça fonctionne et fermer. sur le bureau, on a donc GPR et Cléopatra. Alors j'ai commencé par lancer GPR. On nous dit qu'on n'a pas de clé privé maintenant. Donc c'est normal, on est juste de le lancer. Est-ce qu'on veut en générer une ? Eh bien on dit oui, donc on va en générer. On nous demande d'insérer notre nom complet que ce nom fera partie de la clé en question. Et ce sera plus facile pour les autres de nous identifier. Alors dans mon cache, Michel, LBDH, le blog du Accord, Farward, on lui demande d'entrer dans le tradhès Simale, on clique sur Farward, on lui demande si on veut créer une sauvegarde. Donc j'ai fait Rwixi, et on lui demande un mode pass. Donc ce mode passera protéger un notre clé privé. Il faut faire très attention à ce que ce mode passera. Sécuriser, soit bien solid, et bien sûr, on n'a pas le donné à qui que ce soit. Donc ici c'est pas du tout bon ce que je fais. On vous dit qu'il y a été de 60%, alors on peut rajouter encore des lettres, des caractères spéciaux, des symboles, etc. Pour un sang, je vais juste garder ça comme ça, et bien sûr, je vous conseille vivement d'avoir 100%. Puisqu'après on vous dira, que le mode pass n'est pas assez sécurisé, qu'il faut encore rajouter des caractères. Alors j'ai maître Tech-T1 and Nywai, et je vais y avoir une nouvelle entrée. Donc on peut sauvegarder après ça tout cela. Je vais mettre sur le bureau Save. Donc on nous dit que la copie de notre clé privée a été enregistrée dans ce fichier. On ferme, et on a présent la paire de clés qui est ici. Vous voyez, une partie publique et une partie privée. C'est ce dont on parlait depuis le début, avec le chiffre moi, un clé public. J'étais à tout le monde en pleine écran, ce sera plus facile. Vous pouvez également vous rendre en sélectionnant cette paire de clés. Vous rendez dans le menu keys, et puis cette Opener Trust. Ici vous pouvez en fait décider quand et comment croire cette clé. Ici c'est sur Ultimate, où l'on dit qu'on se croit les messages qui sont chiffrés par cet utilisateur. C'est la masse et notre propre clé. Si on ajoute d'autres clés, on peut décider de divers niveaux de confiance. Par exemple on ne sait pas trop si il faut la croire ou pas. On ne peut pas croire cette clé du tout pour vérifier la validité d'autres clés, etc. On est ici dans ce qu'on appelle la Toile de Confiance, c'est-à-dire collier d'avoir une autorité de certification qui nous certifie des personnes et des clés. Ici on fait confiance à certains utilisateurs. Par exemple on croit ce qui vient de, et on croit aussi les utilisateurs dont eux ont confiance. Donc pour ça qu'il y a une notion de Toile, on fait confiance à des personnes habituellement physiques et on fait confiance aux personnes dont elles font confiance. Ici vous avez l'ongler serveur, ou vous pouvez en fait envoyer des clés sur les serveurs. Si je n'ai pas le faire, vous pouvez le faire de façon à ce que ça soit plus facile pour vos correspondants de récupérer vos clés. Par aille vous pouvez les rechercher depuis le serveur. Vous pouvez également copier depuis le presse papier des clés qu'on vous donne pour chiffrer des messages. Par exemple les clés publics qu'on vous envoie et dont les dessinateurs en question sont justement ces mêmes personnes. Vous pouvez très bien re-générer d'autres clés, vous vous rendez dans qui, ici, et puis New Key. Je pourrais re-générer une autre clé, je peux en générer autant que je veux, et une fois qu'elles sont créées, vous en auriez une comme ici, vous pouvez l'exporter et l'envoyer à une personne. De votre choix, alors là je l'ai pas mis sur le bureau, je lui refaire export, bureau, ma clé. Vous voyez ici ce fichier-là, je vais juste l'ouvrir avec le bloc note. Vous voyez qu'on a le bloc en question que vous pouvez ensuite envoyer à des personnes et qui peuvent chiffrer un message avec votre clé public et dès lors que vous aurez un message chiffré avec votre clé public, vous pourrez retourner dans le outil et ainsi déchiffrer cette clé. Je vais à présent vous montrer avec Cléopatra. Vous voyez qu'ici, on a notre certificat qui a été créé juste au pas avant et on peut bien sûr importer des certificats ou exporter notre certificat. On peut également cliquer sur fichier et vous avez ici signé ou chiffré des fichiers. Alors, on metton maintenant que j'ai sur le bureau mon fichier Pouty. Ça va juste un exemple. Je l'ouvre et je décide tout d'abord de le signer. Donc je vais faire sûr. Je laisse tout ça porter faux. Je signe. Je donne le mode pass pour accéder à ma clé privée. Et on le dit qu'il a été signé avec succès. Je termine. Vous voyez qu'on a le fichier Pouty pour un exé qui est signé. Donc, la clé extension point sigue. Si je retourne sur le fichier, donc, elle metton maintenant que je sois un autre utilisateur et que je veux vérifier que ce fichier soit bien signé par Michel qui a créé ce fichier. Je m'en suisur des crypts value file. Et je prends mon fichier signature. Je l'ouvre. Je clique sur des crypts de magnifil et on le dit que la belle est bien signée par admin.le blog.feur.fr. On est donc sûr que ce fichier vient bien de ma personne. Par aille, on peut faire fichier signin crypt file. Et cette fois-ci, on va reprendre la même chose. Et on va choisir ici encrypt. Donc, chiffrer. Suivant. On s'électionne ce certificat. Donc, question d'en a que 1. Et on dit qu'on va chiffrer. Mais pour nous même, ici on aurait pu importer d'autres certificats, d'autres personnes, et décider qu'on va chiffrer quelque chose pour eux. Parce que là, seuls eux, pourront lire l'efficien question. Donc, ici, je le chiffre pour moi-même. Je clique sur chiffrer. Finich, vous voyez qu'on a le fichier pointe.gpg qui a été généré, qui est le fichier chiffré. Et à présent, seul le destinateur en question, ici mon même, peut lire ce fichier. Je vais à nouveau sur file. Des cryptes ici. Je sais à l'extrême, mon fichier gpg open. Et je demande à de décrypter. Donc, vu qu'il a été chiffré avec ma clé publique, c'est seulement ma clé privée correspondante qui pourra le déchiffrer. En l'occurrence, ici, il faut que je redonne mon haut de passe. Et est-ce que je fais, ok, vous voyez que, on veut dire que le fichier existe déjà, donc il va le réécrire si on le souhaite. Le chiffrement s'est fait accruxé et notre fichier est à nouveau ici déchiffré. Donc, on a un petit peu commencé à fonctionner cette histoire de pgpg, et la façon dont fonctionne la clé publique avec la clé privée.

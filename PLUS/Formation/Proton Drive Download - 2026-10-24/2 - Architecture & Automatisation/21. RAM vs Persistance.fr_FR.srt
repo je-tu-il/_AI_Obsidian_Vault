@@ -1,0 +1,282 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.559
+Alors, on arrive maintenant à la notion de contexte. On peut aussi l'appeler la mémoire
+
+2
+00:00:04.559 --> 00:00:10.359
+à court terme disponible dans Cloud. Donc imaginez que Cloud a un bureau devant lui.
+
+3
+00:00:10.359 --> 00:00:14.399
+Pour répondre à des questions sur votre fichier, donc sur un fichier en particulier,
+
+4
+00:00:14.399 --> 00:00:20.280
+exemple ici un fichier Excel, il doit poser le fichier, admettons, sur son bureau. Il lit les
+
+5
+00:00:20.280 --> 00:00:25.319
+pages, donc par exemple si le fichier fait trois pages, il va lire les trois pages. Par contre,
+
+6
+00:00:25.319 --> 00:00:32.560
+s'il fait 3000 pages, et bien il va recouvrir son bureau des 3000 pages. Donc admettons que
+
+7
+00:00:32.560 --> 00:00:39.319
+Cloud Code a un bureau immense, on va parler par exemple de 200000 tokens, alors ce qui fait
+
+8
+00:00:39.319 --> 00:00:44.360
+environ 150000 mots, mais c'est pas forcément infini, et à chaque fois qu'il va lire votre
+
+9
+00:00:44.360 --> 00:00:49.919
+fichier, que ce soit un fichier Excel ou autre, il va remplir sa mémoire. Le problème c'est que plus
+
+10
+00:00:49.919 --> 00:00:54.400
+son bureau va être encombré, plus il va mettre du temps à relire et relire ses notes avant de
+
+11
+00:00:54.439 --> 00:01:01.080
+vous répondre. Et c'est là où justement l'IA va commencer à ramer ou faire des erreurs. Donc la
+
+12
+00:01:01.080 --> 00:01:05.559
+question est de savoir quand est-ce qu'on sait que notre bureau, que le bureau de Cloud est rempli.
+
+13
+00:01:05.559 --> 00:01:11.120
+Donc là sur le PowerPoint, j'ai mis un moment à court terme, une jauge qui se remplit, plus on
+
+14
+00:01:11.120 --> 00:01:17.760
+parle, plus c'est lourd, et il faut vider la mémoire de temps en temps. Et là petit indice, c'est une
+
+15
+00:01:17.760 --> 00:01:21.519
+commande que j'ai utilisée tout à l'heure, que j'utilise de temps en temps, je vous ai dit que
+
+16
+00:01:21.519 --> 00:01:27.279
+c'était une commande à connaître. Mais on va déjà rentrer, on va revenir ici dans Cloud.
+
+17
+00:01:27.279 --> 00:01:35.879
+Donc pareil, j'ouvre une session, j'ouvre mon terminal ici à droite. Alors à savoir que dans
+
+18
+00:01:35.879 --> 00:01:41.879
+le terminal Cloud, l'info n'est pas affichée en permanence, voilà comme ça. On va devoir taper
+
+19
+00:01:42.000 --> 00:01:51.000
+stats. Donc si j'écris stats ici, on va avoir donc le récap des tokens utilisés. Donc ça va
+
+20
+00:01:51.000 --> 00:01:59.360
+concerner votre pourcentage ici. Par exemple si vous voyez alors ici, donc ici vous allez pouvoir
+
+21
+00:01:59.360 --> 00:02:09.160
+jouer avec le pavé directionnel de votre clavier. Donc j'ai les stats ici, total token consommé
+
+22
+00:02:09.960 --> 00:02:18.479
+sur ce compte, ici depuis le début. Donc je peux aller alors dans modèle ici. Là j'ai le détail
+
+23
+00:02:18.479 --> 00:02:25.720
+par modèle, donc sonnet opus à écout. Vous avez ici votre détail en pourcentage aussi. Donc
+
+24
+00:02:25.720 --> 00:02:33.320
+l'overview ici, total token 1.8 millions. Et ici si je reviens en haut, vous allez retrouver ici
+
+25
+00:02:33.559 --> 00:02:42.279
+la consommation en pourcentage de votre plan, notamment sur la session en cours et le week-end
+
+26
+00:02:42.279 --> 00:02:51.399
+ici aussi. Mais nous ce qui nous intéresse, alors on ne l'a pas en direct ici, en fait ça va être
+
+27
+00:02:51.399 --> 00:03:01.960
+la consommation de tokens par session. Donc ici je n'ai pas trouvé la commande pour le détail par
+
+28
+00:03:01.960 --> 00:03:06.360
+session, je pensais qu'elle existait mais en fait on ne l'a pas. On ne va pas pouvoir voir. Mais
+
+29
+00:03:06.360 --> 00:03:13.919
+par contre ici, donc ce que nous dit Claude, c'est ce qu'on voyait ici, la notion de contexte de
+
+30
+00:03:13.919 --> 00:03:18.759
+mémoire invisible de Claude. Donc comme il le stipule, chaque session maintient une fenêtre de
+
+31
+00:03:18.759 --> 00:03:22.960
+contexte, c'est ce qu'on dit. En fait il faut le voir comme une sorte de RAM et tout ce qui s'y
+
+32
+00:03:22.960 --> 00:03:28.160
+trouve est visible par Claude à chaque message. Ce que vous lui avez envoyé précédemment, les
+
+33
+00:03:28.160 --> 00:03:34.440
+fichiers lus, les résultats, les réponses, etc. Et là, donc c'est ce dont je vous parlais
+
+34
+00:03:34.440 --> 00:03:40.960
+auparavant. Donc la fenêtre à une taille limitée, environ 200000 tokens sur CloudSonnet 4.6. Et
+
+35
+00:03:40.960 --> 00:03:46.240
+quand elle va se remplir, le système compresse automatiquement les anciens messages et là vous
+
+36
+00:03:46.240 --> 00:03:50.639
+allez perdre du contexte potentiellement utile. Et là on va parler justement de la commande
+
+37
+00:03:50.759 --> 00:03:58.080
+slash clear, qu'on a déjà utilisée, qui va nous permettre de nettoyer régulièrement justement
+
+38
+00:03:58.080 --> 00:04:05.600
+notre session. Donc ici, pourquoi utiliser cette commande ? Chaque message envoie tout le contexte
+
+39
+00:04:05.600 --> 00:04:09.759
+accumulé à l'API. Si on a lu dix fichiers, donc si Claude a lu dix fichiers et par exemple fait
+
+40
+00:04:09.759 --> 00:04:15.119
+30 échanges, chaque nouveau message coûte cher en token, même pour une question simple. Donc
+
+41
+00:04:15.119 --> 00:04:19.239
+un vieux contexte peut polluer les réponses, c'est pour ça que je vous disais dans une précédente
+
+42
+00:04:19.399 --> 00:04:26.600
+vidéo, si vous changez de contexte, vous changez aussi du coup deux sessions. Et Claude donc peut
+
+43
+00:04:26.600 --> 00:04:30.480
+se souvenir d'une ancienne version d'un fichier, par exemple d'une décision abandonnée ou d'un
+
+44
+00:04:30.480 --> 00:04:36.040
+code qui a changé depuis. Ça c'est ce qu'il nous indique. Et enfin, donc ce qu'il faut retenir c'est
+
+45
+00:04:36.040 --> 00:04:39.399
+qu'en termes de performance, moins de contexte égale une réponse, des réponses plus rapides et
+
+46
+00:04:39.399 --> 00:04:46.000
+plus ciblées sur ce que vous lui envoyez à la fin. Donc les situations, on change de tâche, on a fini
+
+47
+00:04:46.079 --> 00:04:51.679
+par exemple une page, le blog, on a fini l'application, on a lu des fichiers, on veut
+
+48
+00:04:51.679 --> 00:04:56.640
+repartir sur une base propre, idem. Et là donc on a d'autres choses, par exemple on continue sur la
+
+49
+00:04:56.640 --> 00:05:04.079
+même tâche, là par contre on peut garder le contexte en cours. Et là on en vient à une
+
+50
+00:05:04.079 --> 00:05:08.839
+notion importante, la différence avec la mémoire persistante. La mémoire persistante, voyez-le,
+
+51
+00:05:08.839 --> 00:05:19.200
+comme votre fichier cloud.md qu'on a traité dans une vidéo précédente. On va avoir donc ici le
+
+52
+00:05:19.200 --> 00:05:25.519
+contexte, on a vu qu'il peut disparaître, donc on peut nettoyer avec la commande slash clear. Ça,
+
+53
+00:05:25.519 --> 00:05:29.959
+ça va être la mémoire vive comme un post-it. Une fois qu'on a fini de faire une tâche,
+
+54
+00:05:29.959 --> 00:05:35.239
+et bien on fait slash clear. Et la mémoire persistante, lorsque l'on souhaite que cloud
+
+55
+00:05:35.320 --> 00:05:42.399
+ici se souvienne toujours de ce que notre entreprise utilise et souhaite, et bien là on
+
+56
+00:05:42.399 --> 00:05:48.839
+utilise, qu'on a vu tout à l'heure, la mémoire persistante avec cloud.md. Et en résumé, donc
+
+57
+00:05:48.839 --> 00:05:54.559
+clear vide la RAM de la session, donc la mémoire fichier reste intacte. Et voilà, c'est comme
+
+58
+00:05:54.559 --> 00:05:59.880
+redémarrer une application sans perdre ses données sauvegardées. Si je fais slash clear ici, voilà,
+
+59
+00:06:00.119 --> 00:06:06.119
+j'ai nettoyé la session en cours, mais mon fichier de mémoire persistant avec cloud.md est toujours
+
+60
+00:06:06.679 --> 00:06:14.640
+à l'intérieur de mon application cloud. Et par contre, petite astuce, si vous ne voulez pas tout
+
+61
+00:06:14.640 --> 00:06:19.399
+effacer, par exemple si vous avez besoin que cloud se souvienne de certaines choses dans les dernières
+
+62
+00:06:19.399 --> 00:06:25.200
+discussions de la session en cours, on va utiliser ce qu'on appelle la notion de compaction. Ça va
+
+63
+00:06:25.200 --> 00:06:30.720
+être une fonction de nettoyage automatique qui va compresser les derniers prompts en un
+
+64
+00:06:30.720 --> 00:06:35.799
+résumé de quelques lignes. Donc on va tout simplement taper ici compact, vous voyez ici,
+
+65
+00:06:35.799 --> 00:06:42.359
+donc clear communication history, mais garde un résumé du contexte. Bon là j'ai rien du coup,
+
+66
+00:06:42.359 --> 00:06:47.000
+je peux faire, on va voir, donc là j'ai nettoyé avant donc il va pas le trouver, mais ça c'est
+
+67
+00:06:47.000 --> 00:06:53.200
+une petite astuce à connaître. Avant de faire un clear, vous pouvez faire un compact pour qu'il
+
+68
+00:06:53.239 --> 00:07:01.000
+vous résume, en fait qu'il garde quelques lignes résumées des conclusions qui ont été faites
+
+69
+00:07:01.000 --> 00:07:07.720
+précédemment. Tout en bien entendu libérant de l'espace dans la mémoire, et là le fameux
+
+70
+00:07:07.720 --> 00:07:13.359
+contexte ici, sans que cloud devienne complètement saturé de mémoire vive.
+

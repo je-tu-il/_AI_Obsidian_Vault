@@ -1,0 +1,166 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.519
+Donc j'ai simulé ici la création d'un compte, donc vous renseignez ici une adresse mail à vous,
+
+2
+00:00:05.519 --> 00:00:11.319
+un mot de passe, s'inscrire et vous allez vérifier votre compte ensuite sur votre email et ensuite
+
+3
+00:00:11.319 --> 00:00:17.680
+vous allez pouvoir vous connecter ici. Je vais pouvoir utiliser le compte que j'ai utilisé moi
+
+4
+00:00:17.680 --> 00:00:23.159
+ici. Alors une fois que vous êtes connecté, on va pouvoir nous rendre sur la page de dashboard
+
+5
+00:00:23.159 --> 00:00:29.600
+que nous venons de créer dans notre application. Alors ici on va retrouver la page,
+
+6
+00:00:29.600 --> 00:00:34.680
+alors tout ça c'était les différentes modifications.
+
+7
+00:00:40.240 --> 00:00:46.720
+Donc voilà, donc on va retrouver donc votre port ici localhost, donc pour moi c'est ce numéro,
+
+8
+00:00:46.720 --> 00:00:54.000
+slash dashboard, ou alors sinon vous faites dans un terminal powershell npm run dev et il va vous
+
+9
+00:00:54.000 --> 00:01:01.759
+donner du coup, alors on peut le faire ici, hop, je vais fermer celui-ci, new terminal, on va faire
+
+10
+00:01:01.759 --> 00:01:10.360
+npm run dev et on a ici, alors là on va passer pour 3001, normalement on va être bon, donc
+
+11
+00:01:10.360 --> 00:01:21.959
+ctrl, je vais cliquer dessus. Alors sur le 3000, qu'est ce qu'il me dit ? Là ça fonctionne, on va
+
+12
+00:01:21.959 --> 00:01:28.040
+aller sur la page dashboard, donc slash ici dashboard et nous voilà maintenant sur notre
+
+13
+00:01:28.040 --> 00:01:34.760
+application. Donc là on a créé la partie visuelle de notre application et c'est à partir de là
+
+14
+00:01:34.760 --> 00:01:39.559
+où justement les tâches vont être renseignées par la suite. Donc l'idée maintenant c'est qu'on
+
+15
+00:01:39.559 --> 00:01:47.519
+peut utiliser cloud pour lui demander d'ajouter des indications ou des fonctionnalités à notre
+
+16
+00:01:47.519 --> 00:01:55.720
+tableau de bord. Donc par exemple ici, maintenant qu'on a créé toute la base, toute la structure,
+
+17
+00:01:55.720 --> 00:02:01.319
+il ne nous reste plus qu'à déployer notre site et utiliser aussi github pour sauvegarder. Donc
+
+18
+00:02:01.319 --> 00:02:05.360
+je vais vous l'expliquer aussi un petit peu par la suite, mais je vais vous montrer aussi comment
+
+19
+00:02:05.360 --> 00:02:15.119
+on peut bien entendu modifier. Je vais fermer ici, rouvrir un terminal ici avec cloud, on va
+
+20
+00:02:15.119 --> 00:02:24.399
+partir de zéro et là je vais demander tout simplement d'ajouter la possibilité à un utilisateur d'ajouter
+
+21
+00:02:25.399 --> 00:02:35.759
+ses propres tâches sur son dashboard. Et là donc cloud va directement modifier la page
+
+22
+00:02:35.759 --> 00:02:41.399
+opérationnelle du dashboard et on va pouvoir avoir le résultat directement en live ensuite
+
+23
+00:02:41.399 --> 00:02:47.479
+une fois qu'il aura terminé. Donc normalement là il a terminé, donc mon conseil c'est lorsque
+
+24
+00:02:47.479 --> 00:02:54.199
+vous avez terminé et validé, donc validez bien ici une tâche, vous n'oubliez pas ici de le
+
+25
+00:02:54.479 --> 00:03:02.279
+mettre dans github ici directement avec source control en cliquant sur commit ici. Et donc vous
+
+26
+00:03:02.279 --> 00:03:07.320
+allez, si ce n'est pas déjà fait, vous allez vous connecter à vos comptes git et ça vous permet de
+
+27
+00:03:07.320 --> 00:03:16.320
+sauvegarder au fur et à mesure ici vos avancées. Alors on va pouvoir voir ça directement en direct.
+
+28
+00:03:16.320 --> 00:03:21.360
+Alors je vais revenir ici sur mon dashboard et voilà donc là il nous a ajouté tout simplement
+
+29
+00:03:22.160 --> 00:03:30.240
+et bien ce qu'on lui a demandé. Donc titre de la tâche par exemple ma tâche 1, ma description,
+
+30
+00:03:30.240 --> 00:03:37.360
+on va voir si ça fonctionne, ajouter. Donc là normalement si je sélectionne une date par
+
+31
+00:03:37.360 --> 00:03:50.119
+exemple le 11, alors aucune tâche à ajouter. Aucune tâche pour le... Alors si j'actualise par
+
+32
+00:03:50.119 --> 00:03:56.720
+exemple ici, je sélectionne 11, voilà donc là c'est bon. On a maintenant notre application qui
+
+33
+00:03:56.720 --> 00:04:02.199
+est fonctionnelle. Donc par exemple si je vais sur une autre date, on va sélectionner une date
+
+34
+00:04:02.240 --> 00:04:17.920
+à venir, 23 avril, affaire, donc affaire en urgence à 9 heures, on va ajouter. Ok donc on a la tâche
+
+35
+00:04:17.920 --> 00:04:22.559
+ici le 23 avril, je vais sélectionner notre date, ok elle disparaît et maintenant elle apparaît.
+
+36
+00:04:22.559 --> 00:04:27.119
+Donc voilà, ça c'était le côté fonctionnel. Vous allez pouvoir bien entendu faire ce que vous
+
+37
+00:04:27.119 --> 00:04:32.040
+souhaitez. C'était vraiment pour l'exemple, pour la création ici d'une application mais dans tous
+
+38
+00:04:32.040 --> 00:04:38.760
+les cas, peu importe ce que vous allez créer ici. Ce qui compte c'est la relation avec la base
+
+39
+00:04:38.760 --> 00:04:43.200
+de données et ce qu'on va voir tout de suite. Donc on va terminer ici par le déploiement avec
+
+40
+00:04:43.200 --> 00:04:48.799
+Vercel justement parce que jusqu'à présent notre application en fait ne marche que sur
+
+41
+00:04:48.799 --> 00:04:53.760
+notre ordinateur. Mais si on souhaite la mettre en ligne, on va ici utiliser l'outil Vercel.
+

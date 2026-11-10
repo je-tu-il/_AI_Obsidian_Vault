@@ -1,0 +1,154 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.260
+Alors là, petit problème, il nous dit qu'il n'a pas connaissance de l'adresse URL. Alors,
+
+2
+00:00:08.260 --> 00:00:14.000
+ce qu'on va faire ici, on va modifier notre fichier drizzle.config. Alors, est-ce qu'on
+
+3
+00:00:14.000 --> 00:00:21.860
+va le retrouver ici ? drizzle.config.ts. Normalement, vous l'avez ici, à la racine de votre projet,
+
+4
+00:00:21.860 --> 00:00:36.979
+et on va importer tout en haut. Alors, je vais écrire ici import' .env.config. On ferme avec
+
+5
+00:00:36.979 --> 00:00:43.979
+ici un point-virgule. Donc là, on dit en fait, à Drizzle, avant de démarrer, on va lire les
+
+6
+00:00:43.979 --> 00:00:52.740
+variables qui sont cachées dans mon fichier .env. Donc là, on va pouvoir cliquer sur File,
+
+7
+00:00:52.740 --> 00:00:59.979
+sauvegarder, on ferme. On va pouvoir relancer la commande. On va voir, il y aura peut-être
+
+8
+00:00:59.979 --> 00:01:07.379
+encore un petit problème. Donc là, qu'est-ce qu'on nous met ? Ok, donc c'est une petite
+
+9
+00:01:07.379 --> 00:01:11.099
+erreur de ma part. En fait, ici dans le fichier env local, tout à l'heure Claude nous a dit
+
+10
+00:01:11.099 --> 00:01:18.059
+d'ajouter là le lien URL. En fait, je n'ai pas modifié ce qu'il y avait encroché ici. En fait,
+
+11
+00:01:18.059 --> 00:01:24.019
+votre mot de passe de votre base de données ici de soupabase. C'est ici, vous enlevez ici toute
+
+12
+00:01:24.019 --> 00:01:27.699
+cette partie, peut-être que vous l'avez fait de votre côté, et vous mettez le mot de passe que
+
+13
+00:01:27.699 --> 00:01:33.540
+vous avez configuré justement pour la base de données. Normalement, c'est bon. Là, j'ai
+
+14
+00:01:33.540 --> 00:01:37.300
+retesté. Vous renvoyez ici votre commande. J'ai fait une petite erreur avant, c'est que j'avais
+
+15
+00:01:37.300 --> 00:01:41.580
+oublié de mettre le mot de passe de ma base de données soupabase dans la ligne ici de drizzle.
+
+16
+00:01:41.580 --> 00:01:47.139
+Vous mettez votre commande ici dans le terminal, et normalement, vous avez le petit message ici
+
+17
+00:01:47.139 --> 00:01:59.180
+injectenv from env local. Donc ça, ça veut dire qu'en fait, le courant passe jusqu'à soupabase.
+
+18
+00:01:59.180 --> 00:02:09.500
+Alors, on va pouvoir retourner dans soupabase, vérifier tout ça. La prochaine manipulation
+
+19
+00:02:09.500 --> 00:02:19.699
+ici, donc Claude nous indique qu'il nous manque en fait, alors si je reviens avant,
+
+20
+00:02:19.699 --> 00:02:28.300
+ici, migration à appliquer dans l'ESQL Editor soupabase. Nous, on a fait les modifications
+
+21
+00:02:28.419 --> 00:02:35.940
+avant. On va prendre ici la commande SQL, et on va avoir un message d'erreur. Moi,
+
+22
+00:02:35.940 --> 00:02:42.500
+j'ai juste vérifié avant. Je vous laisse ici migrer, donc utiliser ici cette commande à
+
+23
+00:02:42.500 --> 00:02:56.380
+appliquer dans l'ESQL Editor. Ensuite, on va avoir un message d'erreur. La colonne, en fait,
+
+24
+00:02:56.460 --> 00:03:02.940
+n'existe pas encore. Donc ça, c'est ce qu'il nous demande d'exécuter. Et après,
+
+25
+00:03:02.940 --> 00:03:11.699
+donc moi j'ai eu ici ce message d'erreur. Et là, il nous dit qu'il manque la migration initiale
+
+26
+00:03:11.699 --> 00:03:16.660
+qui crée la table. Seules les migrations de RLS et de colonne existent, mais pas la
+
+27
+00:03:16.660 --> 00:03:22.020
+create table. Je vais créer la migration de table. OK. Donc là, migration initiale,
+
+28
+00:03:22.020 --> 00:03:26.619
+création de la liste task. Et là, il nous demande d'appliquer ces trois migrations dans
+
+29
+00:03:26.619 --> 00:03:30.860
+l'ordre dans l'ESQL Editor soupabase. Donc l'objectif ici, c'est de créer la table.
+
+30
+00:03:30.860 --> 00:03:37.779
+Donc en fait, vous prenez ici toutes les informations. Vous allez ensuite dans soupabase.
+
+31
+00:03:37.779 --> 00:03:45.179
+Vous, ici, collez. Donc à gauche, vous avez SQL Editor. Vous mettez ici la commande SQL,
+
+32
+00:03:45.979 --> 00:03:54.259
+ici, pour lancer. Et vous avez ici un message vous disant que c'est OK. Donc là, on aura toujours
+
+33
+00:03:54.259 --> 00:04:02.179
+ici un petit message d'erreur. Donc on va corriger ça de suite. On peut maintenant se rendre dans le
+
+34
+00:04:02.179 --> 00:04:08.820
+deuxième onglet Table Editor. Et on va retrouver cette fois-ci Task avec ID, User ID, etc. Déjà,
+
+35
+00:04:08.820 --> 00:04:15.820
+on est mieux. On va pouvoir revenir sur la page d'accueil de notre application. Donc avec le lien
+
+36
+00:04:15.820 --> 00:04:22.500
+local ici. Donc j'avais ici créé un compte précédemment. On va refaire un compte. Donc
+
+37
+00:04:22.500 --> 00:04:28.899
+ce que je vais faire ici, hop, je vais cliquer sur se connecter, s'inscrire ici. On va créer
+
+38
+00:04:28.899 --> 00:04:33.299
+un compte pour pouvoir justement accéder, voir s'il y en a toujours le même problème.
+

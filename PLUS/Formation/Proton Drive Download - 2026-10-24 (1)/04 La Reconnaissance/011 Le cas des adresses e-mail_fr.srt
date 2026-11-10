@@ -1,0 +1,512 @@
+1
+00:00:00,000 --> 00:00:03,000
+Alors comme ça, vous aussi vous avez une adresse email?
+
+2
+00:00:03,000 --> 00:00:05,000
+Ou peut être même deux, voire trois?
+
+3
+00:00:05,000 --> 00:00:12,000
+Mais est ce que vous savez sur combien de sites différents vous êtes inscrits avec une seule et même
+
+4
+00:00:12,000 --> 00:00:13,000
+adresse email?
+
+5
+00:00:14,000 --> 00:00:16,000
+Très probablement pas.
+
+6
+00:00:16,000 --> 00:00:18,000
+Ou en tout cas, ça va être très difficile.
+
+7
+00:00:18,000 --> 00:00:24,000
+Si votre adresse email a notamment plusieurs années de service, le problème c'est bien là, c'est que
+
+8
+00:00:24,000 --> 00:00:29,000
+nous avons qu'une seule ou deux adresses email pour énormément de services et finalement c'est même
+
+9
+00:00:29,000 --> 00:00:34,000
+obligatoire d'avoir une adresse email non pas souvent pour écrire des emails, mais simplement pour
+
+10
+00:00:34,000 --> 00:00:36,000
+pouvoir justement s'inscrire sur des sites web.
+
+11
+00:00:36,000 --> 00:00:40,000
+L'adresse email, c'est un véritable portefeuille numérique aujourd'hui.
+
+12
+00:00:40,000 --> 00:00:46,000
+Et effectivement, si un pirate accède à votre adresse email, qu'elle soit personnelle ou professionnelle,
+
+13
+00:00:46,000 --> 00:00:52,000
+et bien il a aussi accès à tous les sites sur lesquels vous êtes inscrits avec cette adresse.
+
+14
+00:00:52,000 --> 00:00:56,000
+On n'y pense pas souvent, mais c'est extrêmement important à comprendre.
+
+15
+00:00:56,000 --> 00:00:57,000
+Ici.
+
+16
+00:00:57,000 --> 00:01:05,000
+J'ai un petit sondage quoique un peu flou, où on voit les candidats ici ont répondu sur la durée pendant
+
+17
+00:01:05,000 --> 00:01:10,000
+laquelle ils gardent leur adresse email et on a en fait à peu près 50 % des personnes qui les gardent
+
+18
+00:01:10,000 --> 00:01:14,000
+dix ans ou plus et 50 % qui les gardent du coup moins de dix ans.
+
+19
+00:01:14,000 --> 00:01:19,000
+Mais là, une question se pose que se passe t il si l'on ne garde plus son adresse email?
+
+20
+00:01:19,000 --> 00:01:20,000
+Est ce qu'elle expire?
+
+21
+00:01:20,000 --> 00:01:22,000
+Et si elle expire, qu'est ce qui va se passer ensuite?
+
+22
+00:01:22,000 --> 00:01:28,000
+Parce que effectivement, une adresse email qui n'est plus valide, qui n'est plus existante, et bien
+
+23
+00:01:28,000 --> 00:01:34,000
+qui empêche un pirate de se réinscrire avec cette même adresse email, de contacter ensuite les différents
+
+24
+00:01:34,000 --> 00:01:40,000
+sites, de faire mot de passe oublié et de récupérer ainsi les accès aux différents comptes.
+
+25
+00:01:40,000 --> 00:01:45,000
+Une adresse email expirée est extrêmement problématique d'un point de vue sécurité et je ne connais
+
+26
+00:01:45,000 --> 00:01:47,000
+pas ici tous les différents hébergeurs mail.
+
+27
+00:01:47,000 --> 00:01:52,000
+Je sais par contre que dans le passé, notamment chez Microsoft, il était possible que son adresse
+
+28
+00:01:52,000 --> 00:01:57,000
+email expire au bout d'un certain temps et qu'elle soit directement réutilisable.
+
+29
+00:01:57,000 --> 00:02:01,000
+Donc déjà un gros problème par rapport à ceci car on n'a même pas besoin de connaître votre mot de passe
+
+30
+00:02:01,000 --> 00:02:03,000
+finalement, si l'adresse est expirée.
+
+31
+00:02:03,000 --> 00:02:09,000
+Deuxième sondage ici c'est sur justement le nombre d'adresses que les personnes qui ont répondu ont
+
+32
+00:02:09,000 --> 00:02:17,000
+et on a à peu près 50 % qui ont répondu qu'elles ont une adresse email et très peu du coup qui en ont
+
+33
+00:02:17,000 --> 00:02:18,000
+trois et plus.
+
+34
+00:02:18,000 --> 00:02:23,000
+C'est ce que je disais au début de la vidéo on a tout centralisé en fin de compte sur un ou plusieurs
+
+35
+00:02:23,000 --> 00:02:25,000
+comptes et c'est bien ça le problème.
+
+36
+00:02:25,000 --> 00:02:31,000
+Au delà du problème de l'expiration de l'adresse email, on a aussi parfois et ici c'est un exemple
+
+37
+00:02:31,000 --> 00:02:38,000
+réel, quoiqu'un peu vieux, la possibilité pour un pirate de récupérer facilement, voire très facilement
+
+38
+00:02:38,000 --> 00:02:46,000
+les identifiants de l'adresse email, ou bien même le compte en question sans connaître les identifiants.
+
+39
+00:02:46,000 --> 00:02:49,000
+Ici, vous avez un exemple réel d'une faille.
+
+40
+00:02:49,000 --> 00:02:55,000
+Finalement dans Hotmail de Microsoft qui date maintenant peut être déjà d'il y a dix ans, mais pour
+
+41
+00:02:55,000 --> 00:03:02,000
+laquelle on pouvait littéralement répondre à une question de sécurité pour réinitialiser n'importe quel
+
+42
+00:03:02,000 --> 00:03:04,000
+compte Hotmail live.
+
+43
+00:03:04,000 --> 00:03:06,000
+Bref, des comptes Microsoft.
+
+44
+00:03:06,000 --> 00:03:13,000
+Et quand on sait que la réponse à la question c'était lieu de naissance de votre mère ou alors lieu
+
+45
+00:03:13,000 --> 00:03:17,000
+des études, ou alors nom du premier animal de compagnie.
+
+46
+00:03:17,000 --> 00:03:18,000
+Et là encore je vous donne des exemples réels.
+
+47
+00:03:18,000 --> 00:03:24,000
+Mais un pirate a très facilement fait de trouver à l'heure du tout numérique et du partage des données,
+
+48
+00:03:24,000 --> 00:03:26,000
+les réponses à ces questions.
+
+49
+00:03:26,000 --> 00:03:29,000
+Au pire, c'est une donnée qu'on estime même pas très privée.
+
+50
+00:03:29,000 --> 00:03:35,000
+On peut assez facilement, avec un contact un peu plus approfondi avec la victime, trouver l'information
+
+51
+00:03:35,000 --> 00:03:44,000
+et ainsi aller sur ce type de formulaire de récupération de compte, fournir la réponse et ainsi récupérer
+
+52
+00:03:44,000 --> 00:03:47,000
+le compte de la victime.
+
+53
+00:03:47,000 --> 00:03:52,000
+En tout cas, c'est ce qui était bel et bien possible de faire en sachant qu'il y a beaucoup d'alternatives
+
+54
+00:03:52,000 --> 00:03:53,000
+par rapport à ça.
+
+55
+00:03:53,000 --> 00:03:59,000
+Par exemple, le fait qu'il y ait une adresse email de récupération que des personnes ont fourni en
+
+56
+00:03:59,000 --> 00:04:01,000
+tapant un petit peu au hasard sur leur clavier.
+
+57
+00:04:01,000 --> 00:04:07,000
+Mais aujourd'hui, si le pirate récupère l'adresse en question l'enregistre et bien il peut tout simplement
+
+58
+00:04:07,000 --> 00:04:14,000
+redemander le mot de passe du compte sur l'adresse de récupération que lui cette fois ci maitrise détient
+
+59
+00:04:14,000 --> 00:04:15,000
+et à nouveau pirater le compte.
+
+60
+00:04:15,000 --> 00:04:18,000
+Là je vous donne que des exemples qui sont expirés.
+
+61
+00:04:18,000 --> 00:04:23,000
+Je n'aurais probablement pas le droit de le montrer de toute manière si c'était toujours actif.
+
+62
+00:04:23,000 --> 00:04:28,000
+Mais c'est pour vous montrer que il existe des vulnérabilités toujours par rapport à tout ceci.
+
+63
+00:04:28,000 --> 00:04:33,000
+Et lorsque on pirate un compte, c'est un compte mail devrais je préciser.
+
+64
+00:04:33,000 --> 00:04:36,000
+C'est c'est très très très problématique.
+
+65
+00:04:36,000 --> 00:04:41,000
+Donc vraiment ici, faire attention par rapport à ça et du côté du hacker éthique, et bien forcément
+
+66
+00:04:41,000 --> 00:04:47,000
+se renseigner sur les adresses email des victimes, et bien ça va évidemment être une piste très sérieuse
+
+67
+00:04:47,000 --> 00:04:50,000
+pour continuer son test d'intrusion.
+
+68
+00:04:50,000 --> 00:04:55,000
+Alors comment est ce qu'on fait pour se protéger de tout ceci, hormis évidemment la capacité de se
+
+69
+00:04:55,000 --> 00:04:57,000
+rendre compte de ceci et de soi même?
+
+70
+00:04:57,000 --> 00:04:59,000
+Faire attention, on a des solutions.
+
+71
+00:04:59,000 --> 00:05:03,000
+Technique de chiffrer, par exemple le contenu des emails.
+
+72
+00:05:04,000 --> 00:05:10,000
+Et ici je vous propose Enigmail qui permet notamment avec Openpgp de chiffrer les emails.
+
+73
+00:05:10,000 --> 00:05:15,000
+Ce qu'on vous dit ici, c'est est ce que vous aimeriez envoyer des emails non chiffrés comme avoir une
+
+74
+00:05:15,000 --> 00:05:17,000
+lettre à la poste qui est ouverte?
+
+75
+00:05:17,000 --> 00:05:21,000
+Et bien techniquement, on ne le fait pas, on ne fonctionne pas comme ça en vrai, on le met dans une
+
+76
+00:05:21,000 --> 00:05:22,000
+enveloppe.
+
+77
+00:05:22,000 --> 00:05:27,000
+Ici, c'est le même principe que on chiffre le contenu du mail et on l'envoie au destinataire que seul
+
+78
+00:05:27,000 --> 00:05:29,000
+lui peut ouvrir.
+
+79
+00:05:29,000 --> 00:05:30,000
+Comment est ce qu'on fait ça?
+
+80
+00:05:30,000 --> 00:05:37,000
+C'est le principe de PGP justement, où en fait on va chiffrer le message avec la clé de déchiffrement
+
+81
+00:05:37,000 --> 00:05:38,000
+en fin de compte du destinataire.
+
+82
+00:05:38,000 --> 00:05:44,000
+C'est comme si maintenant vous, vous avez votre propre clé, moi, je chiffre mon mail avec votre clé.
+
+83
+00:05:44,000 --> 00:05:46,000
+De ce fait, je vous envoie le mail.
+
+84
+00:05:46,000 --> 00:05:49,000
+Et puis puisque vous vous avez la clé pour le déchiffrer, et bien vous pouvez le faire.
+
+85
+00:05:49,000 --> 00:05:54,000
+Toutes les autres personnes qui auraient accès au mail pendant son transfert ou après pendant son stockage,
+
+86
+00:05:54,000 --> 00:05:59,000
+et bien il a forcément le contenu chiffré car il n'a pas votre clé.
+
+87
+00:05:59,000 --> 00:06:04,000
+Donc comme ça on valide non seulement l'authentification, donc le destinataire, mais en plus on chiffre
+
+88
+00:06:04,000 --> 00:06:04,000
+tout le contenu.
+
+89
+00:06:04,000 --> 00:06:09,000
+Seulement en pratique c'est pas fait sans installer un outil comme ici.
+
+90
+00:06:09,000 --> 00:06:14,000
+Enigmail Je crois d'ailleurs qu'il est en anglais, mais vous avez toutes les informations que je vous
+
+91
+00:06:14,000 --> 00:06:15,000
+donne si besoin.
+
+92
+00:06:15,000 --> 00:06:22,000
+Je souhaite également parler de cette machine qui est un site permettant de se connecter avec une adresse
+
+93
+00:06:22,000 --> 00:06:28,000
+email de votre choix et de tester quels sont les sites, les entreprises auprès desquelles vous êtes
+
+94
+00:06:28,000 --> 00:06:30,000
+inscrites avec cette adresse email.
+
+95
+00:06:30,000 --> 00:06:35,000
+Alors petite note par rapport à justement la transparence sur l'onglet sur lequel je suis.
+
+96
+00:06:35,000 --> 00:06:40,000
+Évidemment, il faut faire confiance à ces machines dans ce cas là, pour fournir en gros l'accès à
+
+97
+00:06:40,000 --> 00:06:46,000
+notre compte email, lui même va scanner les différents mails, etc pour essayer de trouver et de résumer
+
+98
+00:06:46,000 --> 00:06:48,000
+les comptes sur lequel on est inscrit.
+
+99
+00:06:48,000 --> 00:06:54,000
+Donc bon, difficile de recommander ce type de services dans une formation sur la sécurité informatique.
+
+100
+00:06:54,000 --> 00:06:58,000
+Ceci étant dit, je vous le donne quand même pour que vous sachiez que ça existe, pour éventuellement
+
+101
+00:06:58,000 --> 00:07:01,000
+essayer si vous le souhaitez vraiment sur vos propres comptes.
+
+102
+00:07:01,000 --> 00:07:07,000
+Et je vous joins également ici, toujours sur cette machine, la possibilité.
+
+103
+00:07:07,000 --> 00:07:14,000
+En fait, il montre tout simplement les sites web qui sont les plus corrects par rapport aux requêtes
+
+104
+00:07:14,000 --> 00:07:18,000
+sur les données personnelles, notamment les façons de supprimer vos données.
+
+105
+00:07:18,000 --> 00:07:22,000
+On voit qu'ici eBay met à peu près quatre jours pour répondre à vos requêtes.
+
+106
+00:07:22,000 --> 00:07:25,000
+Pourquoi est ce que je parle de ça par rapport aux adresses email ici?
+
+107
+00:07:25,000 --> 00:07:31,000
+Et bien c'est que justement le fait de se désinscrire et de faire supprimer nos données, adresse email,
+
+108
+00:07:31,000 --> 00:07:38,000
+y compris des sites qu'on n'utilise plus, c'est naturellement un moyen efficace de se protéger ensuite
+
+109
+00:07:38,000 --> 00:07:41,000
+de différentes fuites de données parce que les sites peuvent se faire pirater.
+
+110
+00:07:41,000 --> 00:07:45,000
+Et c'est ce qui arrive régulièrement où toutes les données sont balancées sur le dark Web.
+
+111
+00:07:45,000 --> 00:07:50,000
+Mais c'est aussi un moyen tout simplement de garder le contrôle sur nos données, notamment par rapport
+
+112
+00:07:50,000 --> 00:07:53,000
+aux différents règlements européens et français.
+
+113
+00:07:53,000 --> 00:07:57,000
+Donc là, vous voyez des sites qui sont un petit peu pour les remercier en fin de compte, que c'est
+
+114
+00:07:57,000 --> 00:08:06,000
+affiché ici, et autre façon de, disons, se protéger et éviter du spam, des attaques, etc.
+
+115
+00:08:06,000 --> 00:08:12,000
+C'est simplement aussi de cacher l'adresse email officielle en utilisant ce qu'on appelle des alias
+
+116
+00:08:12,000 --> 00:08:13,000
+de messagerie.
+
+117
+00:08:13,000 --> 00:08:17,000
+Il y a l'exemple avec Microsoft, il y a Google qui permet de le faire, Apple permet de le faire.
+
+118
+00:08:17,000 --> 00:08:20,000
+Beaucoup de prestataires connus permettent de le faire.
+
+119
+00:08:20,000 --> 00:08:25,000
+En somme, ce qui se passe, c'est que vous gardez votre propre adresse email, mais vous gardez vous
+
+120
+00:08:25,000 --> 00:08:30,000
+la gardez de façon confidentielle en fait surtout, et vous faites un alias, donc comme une autre adresse
+
+121
+00:08:30,000 --> 00:08:36,000
+email que vous fournissez par exemple seulement au côté professionnel, par rapport aux collègues,
+
+122
+00:08:36,000 --> 00:08:38,000
+à l'entreprise, etc.
+
+123
+00:08:38,000 --> 00:08:43,000
+Une autre adresse alias que vous utilisez pour vous inscrire sur les sites plus personnels et comme
+
+124
+00:08:43,000 --> 00:08:45,000
+ça vous avez comme séparé votre identité.
+
+125
+00:08:45,000 --> 00:08:49,000
+Et s'il se passe un problème par rapport à l'un ou l'autre des alias, et bien on peut le couper.
+
+126
+00:08:49,000 --> 00:08:55,000
+On peut éviter de recevoir d'autres messages et comme ça on a un peu plus de souplesse tout simplement.
+
+127
+00:08:55,000 --> 00:09:00,000
+Je vous joins également une vidéo YouTube que j'ai fait sur Simple login qui est aussi un service permettant
+
+128
+00:09:00,000 --> 00:09:02,000
+de mettre tout cela en place.
+

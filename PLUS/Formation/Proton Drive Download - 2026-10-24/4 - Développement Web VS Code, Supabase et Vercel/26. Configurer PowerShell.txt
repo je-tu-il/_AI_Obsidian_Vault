@@ -1,0 +1,123 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 26. Configurer PowerShell.mp4
+# Généré le : 2026-10-26 16:16:37 via Faster-Whisper (base)
+# Durée audio : 08:26 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:05] Alors dans cette vidéo maintenant que nous avons installé Cloud Code,
+[00:05 -> 00:09] ici la Clode version desktop pour notre machine,
+[00:09 -> 00:13] nous allons utiliser maintenant Windows PowerShell.
+[00:13 -> 00:18] Alors là c'est sur la version Windows, on va utiliser le terminal Windows PowerShell
+[00:18 -> 00:21] pour installer, configurer Cloud aussi.
+[00:21 -> 00:26] Là vous allez me demander pourquoi s'enbêter à installer Cloud dans notre terminal
+[00:26 -> 00:31] alors qu'on peut utiliser ici notre application Clode,
+[00:31 -> 00:34] en fait desktop, pour lui donner aussi accès à nos dossiers
+[00:34 -> 00:36] et créer des applications avec Cloud Code.
+[00:36 -> 00:41] Donc l'application de bureau peut effectivement lire et modifier vos fichiers
+[00:41 -> 00:43] comme nous allons voir.
+[00:43 -> 00:48] Vous allez voir ici que nous pouvons donner accès à des dossiers
+[00:48 -> 00:52] ou des fichiers en particulier directement depuis l'application desktop,
+[00:52 -> 00:56] donc ordinateur ici de Cloud Code et aussi depuis la version,
+[00:56 -> 01:00] donc ici depuis Windows PowerShell.
+[01:00 -> 01:03] Donc la différence majeure c'est qu'avec le terminal de PowerShell
+[01:03 -> 01:07] pour un développeur c'est vraiment la différence entre un assistant
+[01:07 -> 01:11] qui vous donne des plans et un assistant qui va construire la maison avec vous.
+[01:11 -> 01:15] Avec Cloud Code vous allez pouvoir, comme je vous l'ai dit, modifier un fichier
+[01:15 -> 01:18] mais il ne va pas pouvoir entre guillemets le tester.
+[01:18 -> 01:21] Si il fait une erreur, c'est à vous de lancer le code,
+[01:21 -> 01:25] de voir si ça plante, de copier le message d'erreur et de lui envoyer.
+[01:25 -> 01:32] Avec ici Cloud Code donc dans le terminal, il ne va pas faire que lire et écrire.
+[01:32 -> 01:34] Il va aussi lancer des commandes.
+[01:34 -> 01:38] Donc en fait il va pouvoir taper lui-même les commandes pour tester votre projet
+[01:38 -> 01:41] et lire les messages d'erreur tout seul s'il y en a,
+[01:41 -> 01:46] corriger ses propres bugs, relancer des tests.
+[01:46 -> 01:50] Voilà, c'est vraiment un gain de temps absolu et surtout cela vous évite de passer
+[01:50 -> 01:56] sans arrêt d'une fenêtre à l'autre.
+[01:56 -> 02:00] Donc je vous laisse ici pour les utilisateurs Windows,
+[02:00 -> 02:04] donc Windows lancé ici dans votre barre de recherche.
+[02:04 -> 02:08] Vous t'appez PowerShell et vous pouvez lancer ici le terminal PowerShell.
+[02:08 -> 02:14] Donc ça c'est la version moderne en fait de l'ancien de ce qu'on appelait avant
+[02:14 -> 02:17] l'invite de commande sur Windows.
+[02:17 -> 02:22] Donc pour installer Cloud Code ici dans le terminal PowerShell, c'est très simple.
+[02:22 -> 02:28] Donc on va utiliser ici une commande qui est disponible directement
+[02:28 -> 02:32] en fait sur la documentation, dans la documentation code.
+[02:32 -> 02:40] Donc Code.Clood.com, vous allez taper ici IRM HTTPS de qui point.
+[02:40 -> 02:45] Donc deux slages, Claude.ai, slage install.ps1.
+[02:45 -> 02:49] Ici vous allez mettre une petite barre verticale.
+[02:49 -> 02:57] Donc ça vous allez retrouver en fait l'instruction directement sur code.Clood.com et à la fin,
+[02:57 -> 02:59] donc IeX.
+[02:59 -> 03:08] Vous allez pouvoir ici appuyer ensuite sur Entrée et vous allez avoir ici un message
+[03:08 -> 03:12] qui dit que Claude Code est en train d'installer sa dernière version.
+[03:12 -> 03:15] Donc moi j'ai déjà Claude Code donc je ne sais pas comment il va gérer ça,
+[03:15 -> 03:17] mais normalement voilà.
+[03:17 -> 03:21] Bon il me dit que du coup ça existe déjà par amant.
+[03:21 -> 03:22] Voilà donc peu importe.
+[03:22 -> 03:26] En tout les cas vous vous renseignez ici cette instruction et vous allez avoir maintenant
+[03:26 -> 03:33] l'installation ensuite avec un message, installation, complète.
+[03:33 -> 03:38] Et maintenant donc attention pour pouvoir lancer Claude depuis le terminal ici Windows PowerShell
+[03:38 -> 03:41] et une petite manipulation. Donc soyez ici attentif.
+[03:41 -> 03:42] Pardon.
+[03:42 -> 03:45] Si vous lisez en fait les notes qui s'affiche à la fin de l'installation ici,
+[03:45 -> 03:47] vous allez voir un message.
+[03:47 -> 03:52] Vous demandant d'ajouter un dossier spécifique à vos variables d'environnement passent.
+[03:52 -> 03:56] Donc qu'est ce que c'est ? En fait c'est le carnet d'adresse de Windows.
+[03:56 -> 04:01] Si vous tapez ici le mot, alors je vais taper Claude.
+[04:01 -> 04:06] Maintenant vous allez avoir ici un message d'erreur et c'est normal en fait.
+[04:06 -> 04:10] Donc ici un message en rouge car il ne sait pas dans quelle dossier cherchez ce nouveau programme.
+[04:10 -> 04:15] Nous devons donc lui donner l'adresse et pour ajouter cette adresse donc étapes par étape
+[04:15 -> 04:18] dans le texte de votre fenêtre ici PowerShell.
+[04:18 -> 04:24] Vous allez repérer et copier l'adresse du répertoire qui vous est indiqué à la fin de l'installation.
+[04:24 -> 04:30] Donc à la fin d'installation ici du message dans PowerShell, on va pouvoir le sélectionner.
+[04:30 -> 04:36] Alors moi j'ai mal localisation ici.
+[04:36 -> 04:38] Vous allez retrouver en fait de l'instruction ici.
+[04:38 -> 04:42] Là vous avez la note de version, la dernière version, la localisation.
+[04:42 -> 04:46] Et ensuite il vous demande de lancer Claude tout simplement avec une commande L.
+[04:46 -> 04:49] Si vous souhaitez avoir un petit peu d'aide au départ.
+[04:49 -> 04:58] Donc pour ma part pour ici prendre le l'emplacement de Claude,
+[04:58 -> 05:08] ici ça va s'arrêter ici en fait après le dernier anti-slash, je vais appuyer sur entrée.
+[05:08 -> 05:11] Donc là on a un petit message d'erreur, c'est normal.
+[05:11 -> 05:18] Donc on doit coller, en fait copier ce code dans les propriétés du système avant de rentrer directement dans PowerShell.
+[05:18 -> 05:21] Donc je vais vous montrer ici la manipulation.
+[05:21 -> 05:27] Donc vous allez ouvrir ici la petite fenêtre propriété système.
+[05:27 -> 05:31] Donc pour ce faire vous tapez dans votre barre de recherche système.
+[05:31 -> 05:35] Et une fois que vous êtes sur votre page de système,
+[05:35 -> 05:39] en fait vous avez un petit bouton parametre système, parametre avancé du système.
+[05:39 -> 05:45] Et en cliquant dessus ça va ouvrir cette petite fenêtre de propriété et bien système.
+[05:45 -> 05:56] À partir de là, alors je vais juste reprendre derrière, on va reprendre ici la localisation.
+[05:56 -> 06:03] Donc on va aller dans les propriétés et on va cliquer ici sur Variable d'environnement.
+[06:03 -> 06:06] Donc ça va nous ouvrir ici une nouvelle fenêtre.
+[06:06 -> 06:12] Et à partir de là on va cliquer tout simplement ici sur Pass.
+[06:12 -> 06:16] On va en voir encore une nouvelle fenêtre ici qui va s'ouvrir.
+[06:17 -> 06:20] Et à partir de là, nous allons pouvoir renseigner en fait la ligne.
+[06:20 -> 06:24] Voilà comme ceci sans le dernier antislash ici.
+[06:24 -> 06:28] On va pouvoir cliquer sur OK, OK donc on termine ici.
+[06:28 -> 06:37] Et normalement à partir de là, nous avons Windows qui a la bonne adresse dans son carnet ici.
+[06:37 -> 06:41] Donc le terminal a besoin ici d'être redémarré pour s'en rendre compte.
+[06:41 -> 06:45] Donc on va fermer ici Windows PowerShell tout simplement.
+[06:48 -> 06:50] Et on va le ouvrir.
+[06:50 -> 06:53] Voilà comme ceci.
+[06:53 -> 06:57] Et on va simplement maintenant taper Claude.
+[06:57 -> 07:01] Et là donc il nous demande l'autorisation pour accéder au dossier.
+[07:01 -> 07:03] Donc moi je clique sur oui.
+[07:03 -> 07:08] Et nous voilà maintenant dans Claude depuis notre terminal ici PowerShell.
+[07:08 -> 07:13] Donc on en a terminé maintenant avec des installations techniques.
+[07:13 -> 07:16] Dans la prochaine leçon, nous allons fin passer à la partie pratique.
+[07:16 -> 07:20] On va générer notre projet de A à Z.
+[07:20 -> 07:25] Et on va commencer justement à discuter ici avec Claude code pour construire notre application.
+[07:25 -> 07:29] Donc on se retrouve tout de suite.
+[07:29 -> 07:38] Alors à partir de cette vidéo, nous allons voir ensemble la puissance justement de Claude code pour et bien créer notre application de A à Z.
+[07:38 -> 07:42] Donc nous allons poser les fondations de notre application.
+[07:42 -> 07:47] Donc j'ai devant moi ici notre terminal PowerShell.
+[07:47 -> 07:51] Donc j'ai ouvert ici PowerShell en appelant tout simplement la commande Claude.
+[07:51 -> 08:00] Donc je vous laisse ici appelé Claude pour avoir ici ce terminal ouvert.
+[08:00 -> 08:02] Et on va voir maintenant.
+[08:02 -> 08:04] Beaucoup d'ouvrir aussi visual studio code.
+[08:04 -> 08:07] Donc je vous ai fait installer au par avant.
+[08:07 -> 08:09] Donc je vous laisse l'ouvrir aussi.
+[08:09 -> 08:12] Et donc maintenant nous avons aussi visual studio code d'ouvert.
+[08:12 -> 08:17] Nous allons pouvoir donner lors d'inquiètes à notre ordinateur de créer la structure de notre projet.
+[08:17 -> 08:25] Donc là vous allez me demander pourquoi ne pas demander à Claude code de le faire directement sans passer par visual studio code.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors dans cette vidéo maintenant que nous avons installé Cloud Code, ici la Clode version desktop pour notre machine, nous allons utiliser maintenant Windows PowerShell. Alors là c'est sur la version Windows, on va utiliser le terminal Windows PowerShell pour installer, configurer Cloud aussi. Là vous allez me demander pourquoi s'enbêter à installer Cloud dans notre terminal alors qu'on peut utiliser ici notre application Clode, en fait desktop, pour lui donner aussi accès à nos dossiers et créer des applications avec Cloud Code. Donc l'application de bureau peut effectivement lire et modifier vos fichiers comme nous allons voir. Vous allez voir ici que nous pouvons donner accès à des dossiers ou des fichiers en particulier directement depuis l'application desktop, donc ordinateur ici de Cloud Code et aussi depuis la version, donc ici depuis Windows PowerShell. Donc la différence majeure c'est qu'avec le terminal de PowerShell pour un développeur c'est vraiment la différence entre un assistant qui vous donne des plans et un assistant qui va construire la maison avec vous. Avec Cloud Code vous allez pouvoir, comme je vous l'ai dit, modifier un fichier mais il ne va pas pouvoir entre guillemets le tester. Si il fait une erreur, c'est à vous de lancer le code, de voir si ça plante, de copier le message d'erreur et de lui envoyer. Avec ici Cloud Code donc dans le terminal, il ne va pas faire que lire et écrire. Il va aussi lancer des commandes. Donc en fait il va pouvoir taper lui-même les commandes pour tester votre projet et lire les messages d'erreur tout seul s'il y en a, corriger ses propres bugs, relancer des tests. Voilà, c'est vraiment un gain de temps absolu et surtout cela vous évite de passer sans arrêt d'une fenêtre à l'autre. Donc je vous laisse ici pour les utilisateurs Windows, donc Windows lancé ici dans votre barre de recherche. Vous t'appez PowerShell et vous pouvez lancer ici le terminal PowerShell. Donc ça c'est la version moderne en fait de l'ancien de ce qu'on appelait avant l'invite de commande sur Windows. Donc pour installer Cloud Code ici dans le terminal PowerShell, c'est très simple. Donc on va utiliser ici une commande qui est disponible directement en fait sur la documentation, dans la documentation code. Donc Code.Clood.com, vous allez taper ici IRM HTTPS de qui point. Donc deux slages, Claude.ai, slage install.ps1. Ici vous allez mettre une petite barre verticale. Donc ça vous allez retrouver en fait l'instruction directement sur code.Clood.com et à la fin, donc IeX. Vous allez pouvoir ici appuyer ensuite sur Entrée et vous allez avoir ici un message qui dit que Claude Code est en train d'installer sa dernière version. Donc moi j'ai déjà Claude Code donc je ne sais pas comment il va gérer ça, mais normalement voilà. Bon il me dit que du coup ça existe déjà par amant. Voilà donc peu importe. En tout les cas vous vous renseignez ici cette instruction et vous allez avoir maintenant l'installation ensuite avec un message, installation, complète. Et maintenant donc attention pour pouvoir lancer Claude depuis le terminal ici Windows PowerShell et une petite manipulation. Donc soyez ici attentif. Pardon. Si vous lisez en fait les notes qui s'affiche à la fin de l'installation ici, vous allez voir un message. Vous demandant d'ajouter un dossier spécifique à vos variables d'environnement passent. Donc qu'est ce que c'est ? En fait c'est le carnet d'adresse de Windows. Si vous tapez ici le mot, alors je vais taper Claude. Maintenant vous allez avoir ici un message d'erreur et c'est normal en fait. Donc ici un message en rouge car il ne sait pas dans quelle dossier cherchez ce nouveau programme. Nous devons donc lui donner l'adresse et pour ajouter cette adresse donc étapes par étape dans le texte de votre fenêtre ici PowerShell. Vous allez repérer et copier l'adresse du répertoire qui vous est indiqué à la fin de l'installation. Donc à la fin d'installation ici du message dans PowerShell, on va pouvoir le sélectionner. Alors moi j'ai mal localisation ici. Vous allez retrouver en fait de l'instruction ici. Là vous avez la note de version, la dernière version, la localisation. Et ensuite il vous demande de lancer Claude tout simplement avec une commande L. Si vous souhaitez avoir un petit peu d'aide au départ. Donc pour ma part pour ici prendre le l'emplacement de Claude, ici ça va s'arrêter ici en fait après le dernier anti-slash, je vais appuyer sur entrée. Donc là on a un petit message d'erreur, c'est normal. Donc on doit coller, en fait copier ce code dans les propriétés du système avant de rentrer directement dans PowerShell. Donc je vais vous montrer ici la manipulation. Donc vous allez ouvrir ici la petite fenêtre propriété système. Donc pour ce faire vous tapez dans votre barre de recherche système. Et une fois que vous êtes sur votre page de système, en fait vous avez un petit bouton parametre système, parametre avancé du système. Et en cliquant dessus ça va ouvrir cette petite fenêtre de propriété et bien système. À partir de là, alors je vais juste reprendre derrière, on va reprendre ici la localisation. Donc on va aller dans les propriétés et on va cliquer ici sur Variable d'environnement. Donc ça va nous ouvrir ici une nouvelle fenêtre. Et à partir de là on va cliquer tout simplement ici sur Pass. On va en voir encore une nouvelle fenêtre ici qui va s'ouvrir. Et à partir de là, nous allons pouvoir renseigner en fait la ligne. Voilà comme ceci sans le dernier antislash ici. On va pouvoir cliquer sur OK, OK donc on termine ici. Et normalement à partir de là, nous avons Windows qui a la bonne adresse dans son carnet ici. Donc le terminal a besoin ici d'être redémarré pour s'en rendre compte. Donc on va fermer ici Windows PowerShell tout simplement. Et on va le ouvrir. Voilà comme ceci. Et on va simplement maintenant taper Claude. Et là donc il nous demande l'autorisation pour accéder au dossier. Donc moi je clique sur oui. Et nous voilà maintenant dans Claude depuis notre terminal ici PowerShell. Donc on en a terminé maintenant avec des installations techniques. Dans la prochaine leçon, nous allons fin passer à la partie pratique. On va générer notre projet de A à Z. Et on va commencer justement à discuter ici avec Claude code pour construire notre application. Donc on se retrouve tout de suite. Alors à partir de cette vidéo, nous allons voir ensemble la puissance justement de Claude code pour et bien créer notre application de A à Z. Donc nous allons poser les fondations de notre application. Donc j'ai devant moi ici notre terminal PowerShell. Donc j'ai ouvert ici PowerShell en appelant tout simplement la commande Claude. Donc je vous laisse ici appelé Claude pour avoir ici ce terminal ouvert. Et on va voir maintenant. Beaucoup d'ouvrir aussi visual studio code. Donc je vous ai fait installer au par avant. Donc je vous laisse l'ouvrir aussi. Et donc maintenant nous avons aussi visual studio code d'ouvert. Nous allons pouvoir donner lors d'inquiètes à notre ordinateur de créer la structure de notre projet. Donc là vous allez me demander pourquoi ne pas demander à Claude code de le faire directement sans passer par visual studio code.

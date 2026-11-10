@@ -1,0 +1,3296 @@
+1
+00:00:00,000 --> 00:00:06,000
+Les premiers étudiants ont réussi leur certification avec grand succès et avec des niveaux avancés et
+
+2
+00:00:06,000 --> 00:00:07,000
+experts.
+
+3
+00:00:07,000 --> 00:00:12,000
+Je souhaitais donc recueillir leurs témoignages pour qu'ils partagent leur passion de la cybersécurité
+
+4
+00:00:12,000 --> 00:00:18,000
+avec vous et pour que cela vous donne des idées de reconversion ou de parcours à suivre à votre tour
+
+5
+00:00:18,000 --> 00:00:20,000
+pour votre propre carrière.
+
+6
+00:00:20,000 --> 00:00:24,000
+Sur Cipriani, il y a tout type de profilage et diplômes.
+
+7
+00:00:24,000 --> 00:00:27,000
+Tout le monde peut monter en compétence.
+
+8
+00:00:27,000 --> 00:00:30,000
+Vous verrez d'ailleurs que les trois profils d'intervenants sont très différents.
+
+9
+00:00:30,000 --> 00:00:36,000
+Il y a donc d'abord un Maxime Freelance, développeur web, puis Sébastien, un ex commercial qui a
+
+10
+00:00:36,000 --> 00:00:42,000
+créé sa société spécialisée en Kinetic, et enfin Guillaume, responsable sécurité physique dans la
+
+11
+00:00:42,000 --> 00:00:46,000
+grande distribution, qui s'est mis à la sécurité informatique.
+
+12
+00:00:46,000 --> 00:00:49,000
+Cette fois, on a discuté de beaucoup de choses super intéressantes.
+
+13
+00:00:49,000 --> 00:00:51,000
+Merci vraiment à eux pour leur temps.
+
+14
+00:00:51,000 --> 00:00:56,000
+Alors c'est certes assez long, mais je vous invite vraiment à suivre les trois interviews pour ne rien
+
+15
+00:00:56,000 --> 00:00:57,000
+rater.
+
+16
+00:00:57,000 --> 00:00:58,000
+Ne perdons pas de temps.
+
+17
+00:00:58,000 --> 00:00:58,000
+C'est parti!
+
+18
+00:00:59,000 --> 00:00:59,000
+Bonjour Maxime.
+
+19
+00:00:59,000 --> 00:01:05,000
+Merci d'avoir accepté de témoigner par rapport à la certification et la formation en cybersécurité.
+
+20
+00:01:05,000 --> 00:01:10,000
+Est ce que tu peux d'abord te présenter et indiquer qui tu es, ton âge, et cetera?
+
+21
+00:01:11,000 --> 00:01:11,000
+Bonjour Michel.
+
+22
+00:01:11,000 --> 00:01:14,000
+Déjà merci de m'accueillir pour ce témoignage.
+
+23
+00:01:14,000 --> 00:01:17,000
+Je suis Maxime Pons, j'ai 27 ans.
+
+24
+00:01:18,000 --> 00:01:21,000
+Actuellement, je suis freelance en développeur développeur web.
+
+25
+00:01:21,000 --> 00:01:23,000
+Très bien, voilà.
+
+26
+00:01:23,000 --> 00:01:27,000
+Donc j'ai récemment attaqué la formation sur Cyber Inis.
+
+27
+00:01:28,000 --> 00:01:34,000
+Concernant la cybersécurité, je suppose que j'ai pu connaître un petit peu avant via des formations
+
+28
+00:01:34,000 --> 00:01:35,000
+sur mesure.
+
+29
+00:01:35,000 --> 00:01:36,000
+Il est mis d'accord.
+
+30
+00:01:36,000 --> 00:01:42,000
+Donc c'est pour ça que grâce à YouTube, j'ai pu m'orienter directement sur Cyber et NIS et entamer
+
+31
+00:01:42,000 --> 00:01:45,000
+cette formation justement qui s'est super bien passée.
+
+32
+00:01:45,000 --> 00:01:49,000
+Super, tu me suivait déjà alors sur you demi et auparavant et sur YouTube alors?
+
+33
+00:01:49,000 --> 00:01:54,000
+Exactement parce qu'en fait j'ai voulu un peu me perfectionner par rapport à mon métier du développement
+
+34
+00:01:54,000 --> 00:01:54,000
+web.
+
+35
+00:01:54,000 --> 00:01:59,000
+Sachant que je suis junior, je voulais un peu me perfectionner et être un peu au courant de de certaines
+
+36
+00:02:00,000 --> 00:02:06,000
+techniques pour accéder à des sites web pour justement m'en parler en tant que développeur.
+
+37
+00:02:06,000 --> 00:02:12,000
+Et en fait, je me suis pris clairement de passion pour ça et c'est pour ça que je me suis orienté vraiment
+
+38
+00:02:12,000 --> 00:02:18,000
+sur le sujet et j'ai continué à pousser, et cetera Jusqu'à en venir à aujourd'hui ou j'ai pu passer
+
+39
+00:02:18,000 --> 00:02:19,000
+la certification.
+
+40
+00:02:19,000 --> 00:02:24,000
+Ce qui m'amène à un bon tremplin qui me donne quand même un petit bagage, je crois.
+
+41
+00:02:24,000 --> 00:02:26,000
+J'ai envie de dire et voilà.
+
+42
+00:02:26,000 --> 00:02:27,000
+Super!
+
+43
+00:02:27,000 --> 00:02:31,000
+Ben tu fais bien de dire que justement tu es en formation, tu?
+
+44
+00:02:31,000 --> 00:02:36,000
+Tu évolue dans le développement web parce que c'est un peu ça aussi l'origine de cyber chimie que lorsque
+
+45
+00:02:36,000 --> 00:02:38,000
+moi j'étais aussi étudiant dans l'informatique.
+
+46
+00:02:38,000 --> 00:02:42,000
+Dans les réseaux informatiques, on apprend évidemment tout ce qui est web.
+
+47
+00:02:42,000 --> 00:02:45,000
+Par exemple, dans ton cas, les développements Web, la programmation.
+
+48
+00:02:45,000 --> 00:02:49,000
+Mais trop souvent, dans les formations universitaires, il n'y avait pas de cybersécurité.
+
+49
+00:02:49,000 --> 00:02:50,000
+On apprenait à faire des beaux sites.
+
+50
+00:02:50,000 --> 00:02:55,000
+J'ai envie de dire, mais malheureusement il manquait cet aspect sécurité et beaucoup de personnes l'ont
+
+51
+00:02:55,000 --> 00:02:56,000
+confirmé par la suite.
+
+52
+00:02:57,000 --> 00:03:01,000
+Et c'est pour ça au final qu'avoir des compétences additionnelles au Web elles sont.
+
+53
+00:03:01,000 --> 00:03:07,000
+Elles sont en fin de compte fondamentales et tout à fait compatibles avec ce qu'avec ce métier exactement
+
+54
+00:03:07,000 --> 00:03:07,000
+alors.
+
+55
+00:03:08,000 --> 00:03:12,000
+Du coup, je n'ai pas passé ma formation en tant que développeur en université.
+
+56
+00:03:12,000 --> 00:03:14,000
+Je l'ai passé via une école en ligne.
+
+57
+00:03:15,000 --> 00:03:19,000
+D'accord parce que je peux citer le nom, mais pas de souci sur open classroom.
+
+58
+00:03:19,000 --> 00:03:21,000
+D'accord, donc je l'ai eu en début d'année.
+
+59
+00:03:22,000 --> 00:03:23,000
+Donc oui, exactement vraiment.
+
+60
+00:03:23,000 --> 00:03:27,000
+On n'aborde pas vraiment aucun sujet sur comment se protéger, et cetera.
+
+61
+00:03:27,000 --> 00:03:30,000
+Moi j'ai suivi la formation ou du moins le cursus PHP.
+
+62
+00:03:31,000 --> 00:03:34,000
+Et on vraiment on vous signale le rien.
+
+63
+00:03:34,000 --> 00:03:36,000
+En quoi donc la formation?
+
+64
+00:03:36,000 --> 00:03:37,000
+Je suis allé la chercher de moi même.
+
+65
+00:03:37,000 --> 00:03:40,000
+On ne doit pas être vraiment à développer, et cetera donc.
+
+66
+00:03:40,000 --> 00:03:41,000
+Donc voilà.
+
+67
+00:03:41,000 --> 00:03:46,000
+D'accord, donc vraiment rien du tout de cybersécurité alors en rien du tout, donc rien du tout.
+
+68
+00:03:46,000 --> 00:03:51,000
+C'est ça qui est un peu problématique en fin de compte, c'est que les personnes qui créent les sites,
+
+69
+00:03:51,000 --> 00:03:56,000
+les systèmes qu'on utilise tous en fait tous les jours ben ont potentiellement des trous de sécurité.
+
+70
+00:03:56,000 --> 00:04:01,000
+Si on n'a pas été sensibilisés dès le début à faire des sites qui sont ben justement sécurisés, qui
+
+71
+00:04:01,000 --> 00:04:06,000
+nous évitent de par exemple mener à des fuites de données parce que c'est assez populaire en ce moment
+
+72
+00:04:06,000 --> 00:04:08,000
+et donc c'est pour ça que c'est vraiment indispensable.
+
+73
+00:04:08,000 --> 00:04:14,000
+Et du coup, ben tu, tu as bien fait je pense, d'acquérir cette double casquette rien que pour ton
+
+74
+00:04:14,000 --> 00:04:18,000
+ton futur professionnel, pour pouvoir dire que tu connais la programmation, le développement web d'un
+
+75
+00:04:18,000 --> 00:04:21,000
+côté, mais aussi que tu es sensibilisé en cybersécurité.
+
+76
+00:04:22,000 --> 00:04:23,000
+Exactement?
+
+77
+00:04:23,000 --> 00:04:24,000
+Très bien.
+
+78
+00:04:24,000 --> 00:04:29,000
+Je voulais aussi te demander du coup pourquoi tu étais intéressé par une formation professionnelle.
+
+79
+00:04:29,000 --> 00:04:31,000
+Qu'est ce que tu attendais en fait de cette formation?
+
+80
+00:04:31,000 --> 00:04:34,000
+Non seulement en cybersécurité, mais en plus professionnel.
+
+81
+00:04:35,000 --> 00:04:41,000
+Alors en fait, moi, quand j'ai commencé cyber, il dit donc comme je l'ai dit, j'ai commencé sur
+
+82
+00:04:41,000 --> 00:04:42,000
+base sur euh.
+
+83
+00:04:42,000 --> 00:04:43,000
+Des mis avec des formations.
+
+84
+00:04:44,000 --> 00:04:48,000
+Après j'ai vu la fameuse vidéo YouTube qui présente justement cette formation sur Cyber Mini.
+
+85
+00:04:48,000 --> 00:04:53,000
+Je crois que j'ai fait partie des premiers à commenter, m'inscrire de suite parce que vraiment j'ai
+
+86
+00:04:53,000 --> 00:04:54,000
+sauté sur l'occasion.
+
+87
+00:04:54,000 --> 00:04:59,000
+En plus de ça, c'est que c'est financé via mon compte de formation parce que compte personnel de formation.
+
+88
+00:05:00,000 --> 00:05:01,000
+C'est super, ça, c'est allé très vite.
+
+89
+00:05:02,000 --> 00:05:08,000
+En deux clics, j'étais inscrit, donc c'était génial en plus m'a directement expliqué la procédure.
+
+90
+00:05:08,000 --> 00:05:10,000
+Les dates, vraiment top.
+
+91
+00:05:11,000 --> 00:05:18,000
+Donc comme j'ai dit vraiment, je me suis pris de passion sur le sujet dans le domaine et j'aimerais
+
+92
+00:05:18,000 --> 00:05:21,000
+vraiment m'orienter professionnellement.
+
+93
+00:05:21,000 --> 00:05:27,000
+Du moins, j'aimerais vraiment m'orienter à l'avenir dans l'open testing, dans les tests de pénétration,
+
+94
+00:05:27,000 --> 00:05:29,000
+si j'aimerais vraiment faire carrière.
+
+95
+00:05:29,000 --> 00:05:35,000
+Actuellement, j'en travaille, je travaille vraiment sur, sur des plateformes CTF, et cetera pour
+
+96
+00:05:35,000 --> 00:05:37,000
+tout simplement acquérir toutes les toutes les bases.
+
+97
+00:05:38,000 --> 00:05:41,000
+Et Cyber INIS justement, comment dire?
+
+98
+00:05:41,000 --> 00:05:48,000
+Ma formée au préalable m'a vraiment introduit à cet univers et pas plus qu'introduire quand même.
+
+99
+00:05:48,000 --> 00:05:50,000
+Il faut faut quand même le souligner.
+
+100
+00:05:51,000 --> 00:05:56,000
+Et vraiment, si c'est pour moi, c'est un on va dire mon premier bagage.
+
+101
+00:05:56,000 --> 00:06:04,000
+Mon premier tremplin a passé et c'est si c'est un gros plus, très bien par rapport à la certification.
+
+102
+00:06:04,000 --> 00:06:10,000
+Justement parce que pour pour rappel, la formation mène à une certification Tosa Cyber Citizen Tosa.
+
+103
+00:06:10,000 --> 00:06:14,000
+Pour ceux qui ne savent pas, c'est un centre d'examen.
+
+104
+00:06:14,000 --> 00:06:19,000
+C'est une certification de certification TOSA qui existe depuis plusieurs années, qui est française
+
+105
+00:06:19,000 --> 00:06:25,000
+et qui initialement était dans tout ce qui est bureautique, certification pour Word, pour Excel,
+
+106
+00:06:25,000 --> 00:06:26,000
+PowerPoint.
+
+107
+00:06:26,000 --> 00:06:31,000
+Je crois qu'ils ont aussi fait récemment WordPress et ils se développent un peu dans d'autres domaines.
+
+108
+00:06:31,000 --> 00:06:36,000
+Et justement, par rapport à ça, on a fait un petit partenariat pour établir une certification cybersécurité,
+
+109
+00:06:37,000 --> 00:06:38,000
+celle que tu as passée.
+
+110
+00:06:38,000 --> 00:06:41,000
+Est ce que tu peux du coup donner ton score?
+
+111
+00:06:41,000 --> 00:06:45,000
+Et après on parlera de comment tu as vécu cette certification en fait.
+
+112
+00:06:46,000 --> 00:06:49,000
+Alors mon score, j'ai eu 833 sur 1000.
+
+113
+00:06:49,000 --> 00:06:54,000
+Donc c'est noté sur 1000 points, c'est au stade avancé.
+
+114
+00:06:55,000 --> 00:06:56,000
+Je crois qu'il y a quatre stades.
+
+115
+00:06:56,000 --> 00:06:58,000
+Si je ne dis pas de bêtises, il y a l'expert.
+
+116
+00:06:58,000 --> 00:07:00,000
+C'est le maximum avancé.
+
+117
+00:07:00,000 --> 00:07:02,000
+C'est juste avant et après les deux premiers.
+
+118
+00:07:02,000 --> 00:07:04,000
+Je, je me rappelle plus exactement les termes exacts.
+
+119
+00:07:06,000 --> 00:07:09,000
+La formation s'est vraiment, vraiment bien placée.
+
+120
+00:07:09,000 --> 00:07:10,000
+Passer pardon?
+
+121
+00:07:10,000 --> 00:07:14,000
+Leur outil de passage.
+
+122
+00:07:14,000 --> 00:07:17,000
+L'examen, si je puis dire, est vraiment intuitif.
+
+123
+00:07:18,000 --> 00:07:18,000
+Vraiment.
+
+124
+00:07:18,000 --> 00:07:20,000
+L'avantage, c'est qu'on peut.
+
+125
+00:07:21,000 --> 00:07:27,000
+On peut faire un examen blanc avant avec 20, 20 questions, c'est ça et on peut juste pour précision,
+
+126
+00:07:27,000 --> 00:07:31,000
+il faut juste préciser que l'examen de certification s'est passé entièrement en ligne.
+
+127
+00:07:31,000 --> 00:07:34,000
+Et tu voilà, tu as eu en fait un logiciel à installer.
+
+128
+00:07:34,000 --> 00:07:36,000
+Est ce que tu peux nous raconter comment ça s'est passé cet examen?
+
+129
+00:07:36,000 --> 00:07:40,000
+D'abord, qu'est ce que tu as dû installer et comment ça s'est déroulé?
+
+130
+00:07:41,000 --> 00:07:46,000
+Alors j'ai dû installer un logiciel, ce logiciel, avant de passer l'examen.
+
+131
+00:07:46,000 --> 00:07:54,000
+Que ce soit l'examen blanc ou l'examen normal, il nous demande de filmer notre notre poste de travail
+
+132
+00:07:54,000 --> 00:07:57,000
+pour voir vraiment si on n'a pas de documents ou un autre ordinateur.
+
+133
+00:07:57,000 --> 00:08:00,000
+Personne te souffle les réponses sous le bureau exactement.
+
+134
+00:08:00,000 --> 00:08:04,000
+Moi comme j'ai un PC portable et j'ai la cam sur moi sur l'ordinateur.
+
+135
+00:08:04,000 --> 00:08:08,000
+Je suis comme ça dans l'appartement en train de filmer en 360.
+
+136
+00:08:09,000 --> 00:08:11,000
+Ça il y a un des il me semble.
+
+137
+00:08:11,000 --> 00:08:18,000
+Ils font encore un enregistrement de notre de notre écran pour voir également si on va pas chercher
+
+138
+00:08:18,000 --> 00:08:19,000
+l'information ailleurs.
+
+139
+00:08:22,000 --> 00:08:26,000
+Donc en plus, c'est assez simple, il faut aussi prendre en photo sa carte d'identité.
+
+140
+00:08:28,000 --> 00:08:30,000
+Et voilà, ça c'est simple en savoir, ça va se faire rapidement.
+
+141
+00:08:30,000 --> 00:08:33,000
+En cinq minutes, c'est, c'est fait.
+
+142
+00:08:33,000 --> 00:08:37,000
+On peut directement passer la certification juste après, donc directement en suivant les instructions.
+
+143
+00:08:37,000 --> 00:08:43,000
+Montrer, montrez le autour de soi, en fait la pièce et puis ensuite ça filme l'écran.
+
+144
+00:08:44,000 --> 00:08:46,000
+C'est vraiment cadré et très bien, très simple.
+
+145
+00:08:47,000 --> 00:08:50,000
+Et donc la certification en elle même, bien sûr, sans donner les réponses.
+
+146
+00:08:50,000 --> 00:08:51,000
+Mais comment est ce que ça s'est passé?
+
+147
+00:08:51,000 --> 00:08:53,000
+Est ce que tu as été stressé?
+
+148
+00:08:53,000 --> 00:08:55,000
+Est ce que c'était plutôt facile pour toi?
+
+149
+00:08:55,000 --> 00:08:58,000
+Est ce que c'est en accord avec ce que tu as d'abord appris sur Sabrina?
+
+150
+00:08:59,000 --> 00:09:00,000
+Alors oui, complètement.
+
+151
+00:09:01,000 --> 00:09:05,000
+Alors si vraiment on suit bien l'information sur Sibérie, ni bien sûr qu'on prend des notes parce qu'au
+
+152
+00:09:05,000 --> 00:09:09,000
+cours de la formation quand même, il y a énormément d'informations en France, il est important de
+
+153
+00:09:09,000 --> 00:09:16,000
+prendre certaines notes ou même faire un check up juste avant de faire la certification, comme j'ai
+
+154
+00:09:16,000 --> 00:09:17,000
+dit juste avant.
+
+155
+00:09:17,000 --> 00:09:19,000
+Et en fait, il y a un examen blanc qu'on peut passer.
+
+156
+00:09:19,000 --> 00:09:20,000
+On ne peut le passer qu'une seule fois.
+
+157
+00:09:20,000 --> 00:09:27,000
+Il y a 20 questions à l'examen blanc et l'examen final par le réexamen, c'est 30 questions.
+
+158
+00:09:28,000 --> 00:09:30,000
+Et durant cet examen blanc en.
+
+159
+00:09:30,000 --> 00:09:34,000
+Il y a déjà un peu vraiment certaines questions qui peuvent arriver à l'examen.
+
+160
+00:09:34,000 --> 00:09:40,000
+Donc donc après, avec Sabrina, on a abordé vraiment tous les sujets.
+
+161
+00:09:40,000 --> 00:09:45,000
+Donc si on a bien suivi la certification, la formation radon, si vraiment on a pris des notes, et
+
+162
+00:09:45,000 --> 00:09:47,000
+cetera, tout est dit, il n'y a pas de mauvaises surprises.
+
+163
+00:09:47,000 --> 00:09:49,000
+Moi du moins, je n'ai pas eu de mauvaise surprise.
+
+164
+00:09:49,000 --> 00:09:49,000
+Très bien.
+
+165
+00:09:51,000 --> 00:09:53,000
+Donc voilà, tout, c'est tout s'est super bien passé.
+
+166
+00:09:53,000 --> 00:09:54,000
+Il n'y a pas de quoi stresser.
+
+167
+00:09:54,000 --> 00:09:55,000
+On peut se préparer avant.
+
+168
+00:09:56,000 --> 00:09:59,000
+Il y a vraiment pas de quoi stresser super bien du coup.
+
+169
+00:09:59,000 --> 00:10:04,000
+Félicitations une nouvelle fois pour avoir passé cette certification avec succès.
+
+170
+00:10:04,000 --> 00:10:10,000
+Et est ce que tu peux dire à présent ce que tu penses faire pour le futur, notamment avec cette certification
+
+171
+00:10:10,000 --> 00:10:11,000
+et cette formation?
+
+172
+00:10:11,000 --> 00:10:16,000
+Qu'est ce que tu aimerais dans les, dans les dans la prochaine année et peut être un prêt plus à long
+
+173
+00:10:16,000 --> 00:10:18,000
+terme dans cinq ou dix ans?
+
+174
+00:10:18,000 --> 00:10:21,000
+Qu'est ce que tu aimerais faire dans le domaine et notamment grâce à tout ce que tu as appris?
+
+175
+00:10:22,000 --> 00:10:25,000
+Alors moi, j'aimerais me spécialiser dans l'open testing.
+
+176
+00:10:25,000 --> 00:10:30,000
+Donc ce que je vais faire, c'est continuum, former, me former à la fois sur Sibériens.
+
+177
+00:10:30,000 --> 00:10:37,000
+Car une fois qu'on a passé la fin du mois la formation avec le programme pour avoir la certification
+
+178
+00:10:37,000 --> 00:10:44,000
+TOSA sur Cyber Inis, on a accès à une tonne de formations, donc de cours vidéo, et cetera fait par
+
+179
+00:10:44,000 --> 00:10:49,000
+par mes soins, donc je vais continuer à me former tout seul via ces formations.
+
+180
+00:10:49,000 --> 00:10:51,000
+Et à côté, je vais voir.
+
+181
+00:10:52,000 --> 00:10:56,000
+On apprend tout, tout, toute la vie en fait, et c'est ce que c'est ce qu'on me demande souvent.
+
+182
+00:10:56,000 --> 00:10:59,000
+Est ce que, à la fin de la formation, je saurai faire ceci ou cela?
+
+183
+00:10:59,000 --> 00:11:04,000
+Oui, certes, c'est le but que d'avoir d'obtenir quelque chose de la formation et de la certification.
+
+184
+00:11:04,000 --> 00:11:10,000
+Mais en cybersécurité, tout évolue tout le temps, tout le temps et très vite et naturellement on apprend.
+
+185
+00:11:10,000 --> 00:11:15,000
+On est tous en fait en train d'apprendre pendant toute la vie, et c'est ainsi que le veut le sujet.
+
+186
+00:11:15,000 --> 00:11:16,000
+En fait, le domaine?
+
+187
+00:11:16,000 --> 00:11:17,000
+Exactement.
+
+188
+00:11:17,000 --> 00:11:20,000
+C'est pour ça qu'il est important de continuellement s'entraîner.
+
+189
+00:11:20,000 --> 00:11:22,000
+C'est un peu comme comme un bodybuilder.
+
+190
+00:11:22,000 --> 00:11:25,000
+Il doit s'entraîner sept jours pour pour prendre du muscle.
+
+191
+00:11:25,000 --> 00:11:28,000
+Et je pense que dans ce domaine là, c'est pareil.
+
+192
+00:11:28,000 --> 00:11:30,000
+C'est la même chose, c'est s'entraîner tous les jours.
+
+193
+00:11:30,000 --> 00:11:36,000
+Il y a différentes façons de faire la même chose, donc vraiment se connaître bien chaque, chaque outil,
+
+194
+00:11:36,000 --> 00:11:38,000
+vraiment se former.
+
+195
+00:11:38,000 --> 00:11:44,000
+Donc je pense qu'il faut une formation solide avec de la recherche individuelle à faire.
+
+196
+00:11:44,000 --> 00:11:48,000
+C'est obligatoire et en plus grâce à tes formations.
+
+197
+00:11:48,000 --> 00:11:53,000
+Donc moi, j'ai beaucoup accroché à ta pédagogie, donc je préfère pour le moment rester à rester là
+
+198
+00:11:53,000 --> 00:11:53,000
+dessus.
+
+199
+00:11:53,000 --> 00:11:58,000
+Donc donc, il y a vraiment important de continuellement se former et d'apprendre.
+
+200
+00:11:58,000 --> 00:12:03,000
+Et dans l'avenir, j'aimerais justement me spécialiser et en faire mon métier pour mon but.
+
+201
+00:12:03,000 --> 00:12:04,000
+Il est là.
+
+202
+00:12:04,000 --> 00:12:05,000
+Super!
+
+203
+00:12:05,000 --> 00:12:11,000
+Ça serait avec plaisir de reparler lorsque tu auras justement, pourquoi pas passer d'autres certifications.
+
+204
+00:12:11,000 --> 00:12:17,000
+Et en tout cas, lorsque tu auras atteint ton métier, ton but final, ça serait avec plaisir de pouvoir
+
+205
+00:12:17,000 --> 00:12:21,000
+en reparler et de voir ce que ce que tu fais actuellement.
+
+206
+00:12:21,000 --> 00:12:25,000
+Et d'expliquer en fait ta situation et tout le déroulement.
+
+207
+00:12:25,000 --> 00:12:30,000
+Peut être à ce moment là, à partir du moment ou tu vas commencer ta forme, ta formation en développement
+
+208
+00:12:30,000 --> 00:12:32,000
+web jusqu'à devenir à peine testeur.
+
+209
+00:12:32,000 --> 00:12:34,000
+Et c'est d'ailleurs tout ce que je te souhaite.
+
+210
+00:12:34,000 --> 00:12:39,000
+C'est le métier un peu à la mode que tout le monde a envie de faire et c'est une bonne chose parce qu'effectivement
+
+211
+00:12:39,000 --> 00:12:43,000
+il y a une grosse grosse demande de la part des entreprises à ce sujet là.
+
+212
+00:12:43,000 --> 00:12:48,000
+Et ce n'est pas près de s'arrêter avec toutes les évolutions comme on l'a vu, qui vont encore revenir.
+
+213
+00:12:49,000 --> 00:12:53,000
+Oui, je fabrique avec grand plaisir plaisir partagé.
+
+214
+00:12:54,000 --> 00:12:58,000
+Si tu voulais encore dire un mot pour la fin, Maxime, bien fais toi plaisir.
+
+215
+00:12:58,000 --> 00:13:02,000
+Peut être que tu veux parler d'autre chose aux personnes qui nous écoutent.
+
+216
+00:13:04,000 --> 00:13:05,000
+J'ai envie de dire bon courage.
+
+217
+00:13:05,000 --> 00:13:12,000
+J'incite vraiment les personnes à A, que ce soit dans un but de carrière ou dans un but tout simplement
+
+218
+00:13:13,000 --> 00:13:14,000
+d'information de se tenir au courant.
+
+219
+00:13:15,000 --> 00:13:18,000
+Il est vraiment important de se former sur le sujet cyber.
+
+220
+00:13:18,000 --> 00:13:23,000
+Il n'y a pas vraiment tous les bons points, les points principaux et très importants.
+
+221
+00:13:23,000 --> 00:13:28,000
+Donc, j'incite vraiment toute personne à se former, se tenir au moins au courant des des choses principales
+
+222
+00:13:28,000 --> 00:13:30,000
+qui est liée à la cybersécurité.
+
+223
+00:13:30,000 --> 00:13:31,000
+Et voilà.
+
+224
+00:13:33,000 --> 00:13:36,000
+Merci beaucoup Maxime pour ton témoignage de rien.
+
+225
+00:13:36,000 --> 00:13:39,000
+Merci à toi et au plaisir de te retrouver alors sur site.
+
+226
+00:13:39,000 --> 00:13:39,000
+Au plaisir!
+
+227
+00:13:40,000 --> 00:13:41,000
+Bonjour Sébastien.
+
+228
+00:13:41,000 --> 00:13:47,000
+Merci d'avoir accepté cette petite discussion par rapport à la formation et la certification en cybersécurité.
+
+229
+00:13:48,000 --> 00:13:52,000
+Est ce que tu peux commencer par présenter ton profil, ton parcours actuel?
+
+230
+00:13:52,000 --> 00:13:54,000
+Et puis qui tu es de façon générale?
+
+231
+00:13:54,000 --> 00:13:56,000
+Yes écoute!
+
+232
+00:13:56,000 --> 00:13:56,000
+Salut Michel!
+
+233
+00:13:56,000 --> 00:14:00,000
+C'est un plaisir en tout cas de de faire cette vidéo avec toi.
+
+234
+00:14:01,000 --> 00:14:02,000
+Donc moi, je suis Sébastien Gourdon.
+
+235
+00:14:04,000 --> 00:14:05,000
+J'ai un profil assez atypique.
+
+236
+00:14:05,000 --> 00:14:09,000
+Je suis issu d'un d'une prouvé, un profil plutôt plus orienté commerce.
+
+237
+00:14:11,000 --> 00:14:14,000
+Voilà, j'ai 32 ans et je suis le papa d'une petite fille.
+
+238
+00:14:14,000 --> 00:14:15,000
+Très bien.
+
+239
+00:14:15,000 --> 00:14:16,000
+Félicitations.
+
+240
+00:14:17,000 --> 00:14:17,000
+Merci.
+
+241
+00:14:17,000 --> 00:14:20,000
+Donc tu évolue dans le commerce à l'heure actuellement?
+
+242
+00:14:21,000 --> 00:14:22,000
+Ou plus à la base?
+
+243
+00:14:24,000 --> 00:14:27,000
+A la base, je suis issu de la filière commerciale.
+
+244
+00:14:28,000 --> 00:14:36,000
+Pour le coup, au niveau des cours, je me suis arrêté à un BTS négociation relation client et je me
+
+245
+00:14:36,000 --> 00:14:44,000
+suis rapproché de la cybersécurité par un passage de quasiment huit années auprès d'un opérateur spécialisé
+
+246
+00:14:44,000 --> 00:14:45,000
+dans le monde de l'entreprise.
+
+247
+00:14:45,000 --> 00:14:51,000
+Ou on commercialisait tout type de solutions qu'une entreprise a besoin pour pour communiquer.
+
+248
+00:14:51,000 --> 00:14:58,000
+Donc donc voilà, c'est de là ou j'ai touché la partie cyber cybersécurité et que j'ai voulu passer
+
+249
+00:14:58,000 --> 00:15:00,000
+effectivement cette certification là.
+
+250
+00:15:00,000 --> 00:15:01,000
+Très bien.
+
+251
+00:15:01,000 --> 00:15:07,000
+C'était justement ma question suivante par rapport au lien avec ton projet actuel ou passé et la cybersécurité,
+
+252
+00:15:07,000 --> 00:15:13,000
+comment tu peux raconter un petit peu comment est venue l'idée de te former en cyber sécurité et d'ailleurs
+
+253
+00:15:13,000 --> 00:15:14,000
+de rejoindre Ciba-Geigy?
+
+254
+00:15:14,000 --> 00:15:22,000
+Pour cela, l'US Open, j'ai décidé de rejoindre Thierry et de suivre cette cette formation parce.
+
+255
+00:15:23,000 --> 00:15:32,000
+En parallèle de cette formation, j'ai créé une société spécialisée en hacking éthique et notamment
+
+256
+00:15:32,000 --> 00:15:41,000
+panthéiste qui s'appelle Pirate, qui regroupe une communauté de hackers éthiques qui travaillent pour
+
+257
+00:15:41,000 --> 00:15:45,000
+moi sur des missions pour des PME et ETI.
+
+258
+00:15:46,000 --> 00:15:47,000
+Super donc.
+
+259
+00:15:47,000 --> 00:15:52,000
+Ce n'est pas toi en tant que tel qui fait les plantes sur place.
+
+260
+00:15:52,000 --> 00:15:55,000
+Tu as carrément une équipe dédiée pour cela, alors complètement.
+
+261
+00:15:56,000 --> 00:15:57,000
+Super quand vous atteignez des performances.
+
+262
+00:15:58,000 --> 00:16:00,000
+Aujourd'hui, on est trois parce qu'on est en lançant.
+
+263
+00:16:01,000 --> 00:16:10,000
+Mais demain, si l'aventure est belle, ce pourrait être potentiellement six, sept, dix hackers éthiques
+
+264
+00:16:10,000 --> 00:16:11,000
+qui pourraient bosser.
+
+265
+00:16:11,000 --> 00:16:15,000
+Effectivement, pour moi, la plupart du temps, ce sont des personnes qui sont déjà en poste et déjà
+
+266
+00:16:18,000 --> 00:16:25,000
+comment dire expérimentés, qui sont aussi des buggenhout teurs souvent et qui, en complément de leur
+
+267
+00:16:25,000 --> 00:16:31,000
+activité en bug bounty, cherchent effectivement des missions de tests en direct avec des clients.
+
+268
+00:16:31,000 --> 00:16:36,000
+Et c'est là ou effectivement je suis en mesure de leur apporter effectivement des missions complémentaires
+
+269
+00:16:36,000 --> 00:16:38,000
+à leurs activités du quotidien.
+
+270
+00:16:38,000 --> 00:16:45,000
+Et dans tout cela, la formation que tu as souhaité suivre sur Cipollini t'a permis d'asseoir tes compétences
+
+271
+00:16:45,000 --> 00:16:48,000
+dans le domaine de pouvoir les partager à tes collaborateurs.
+
+272
+00:16:48,000 --> 00:16:51,000
+Comment ça se conçoit ce lien en fait.
+
+273
+00:16:52,000 --> 00:16:57,000
+Alors c'était surtout pour pour moi, pour le groupe plus que pour mes collaborateurs qui connaissent
+
+274
+00:16:57,000 --> 00:16:59,000
+déjà toutes tout ce monde là et toutes ces techniques là.
+
+275
+00:17:01,000 --> 00:17:05,000
+Je travaille sur ce projet depuis un peu plus un peu plus d'un an, donc j'ai passé la certification
+
+276
+00:17:05,000 --> 00:17:07,000
+et la formation la dernière.
+
+277
+00:17:07,000 --> 00:17:12,000
+Mais j'ai fait aussi toutes les autres formations que tu peux donner sur Cyber Unis et notamment là
+
+278
+00:17:12,000 --> 00:17:19,000
+la plus complète sur lequel j'ai appris du coup les fondamentaux du hacking éthique et qui m'ont permis
+
+279
+00:17:20,000 --> 00:17:26,000
+effectivement de me former et de connaître ce monde là beaucoup plus que ce que je le connaissais avant
+
+280
+00:17:26,000 --> 00:17:27,000
+de passer les formations très bien.
+
+281
+00:17:28,000 --> 00:17:33,000
+Est ce que tu peux parler à présent justement de la certification parce que tu as eu un excellent score?
+
+282
+00:17:33,000 --> 00:17:35,000
+Est ce que tu peux nous dire ton score?
+
+283
+00:17:35,000 --> 00:17:39,000
+Et puis nous parler un petit peu plus après de comment s'est déroulée la certification?
+
+284
+00:17:39,000 --> 00:17:44,000
+Si c'était stressant, facile pour toi, si c'était en accord aussi avec le contenu que tu as vu auparavant
+
+285
+00:17:44,000 --> 00:17:45,000
+sur Silvagni.
+
+286
+00:17:46,000 --> 00:17:49,000
+Et est ce qu'on peut pas dire que je suis effectivement très content?
+
+287
+00:17:49,000 --> 00:17:52,000
+Ce que j'ai eu une note de 909 sur sur 1000 qui me donne un status expert.
+
+288
+00:17:52,000 --> 00:17:53,000
+Donc félicitations.
+
+289
+00:17:54,000 --> 00:17:55,000
+C'est très, c'est très valorisant.
+
+290
+00:17:55,000 --> 00:17:57,000
+C'est ce que je cherchais au travers de cette certification là.
+
+291
+00:17:58,000 --> 00:18:02,000
+C'était de pouvoir valoriser mes, mes, mes connaissances et mon savoir sur ce, sur ce domaine.
+
+292
+00:18:03,000 --> 00:18:07,000
+Donc, le passage de la certification se fait pour le coup très très simplement.
+
+293
+00:18:08,000 --> 00:18:16,000
+On reçoit effectivement un mail de la certification TOSA qui nous propose effectivement de de passer
+
+294
+00:18:16,000 --> 00:18:25,000
+déjà une première étape, une évaluation, on va dire de tests pour se préparer à la véritable certification.
+
+295
+00:18:26,000 --> 00:18:29,000
+Donc j'ai passé le test très très simplement.
+
+296
+00:18:30,000 --> 00:18:34,000
+Ça m'a donné un peu de confiance parce que du coup, j'avais plutôt bien réussi l'évaluation de tests.
+
+297
+00:18:35,000 --> 00:18:36,000
+Donc, dans la foulée, je me suis.
+
+298
+00:18:36,000 --> 00:18:43,000
+Je me suis inscrit à cette école, à cette certification du coût réel.
+
+299
+00:18:44,000 --> 00:18:49,000
+Donc, effectivement, il faut rentrer dans le jeu ou notre écran est enregistré.
+
+300
+00:18:50,000 --> 00:18:56,000
+C'est ça les tous les outils informatiques qu'on peut avoir dans notre, dans notre bureau, puis effectivement
+
+301
+00:18:56,000 --> 00:19:02,000
+enfermer tout, tous nos, nos logiciels, nos choses qui sont ouvertes sur sur notre ordinateur et
+
+302
+00:19:02,000 --> 00:19:04,000
+plus ensuite en avant.
+
+303
+00:19:05,000 --> 00:19:06,000
+Ça se passe très très simplement, très franchement.
+
+304
+00:19:06,000 --> 00:19:10,000
+Il ne faut pas y aller avec de la crainte ou du stress.
+
+305
+00:19:10,000 --> 00:19:12,000
+Ça, ça roule, ça roule tout seul.
+
+306
+00:19:12,000 --> 00:19:19,000
+Et pour répondre à ta question sur le le fait que la formation était vraiment en lien avec la certification
+
+307
+00:19:19,000 --> 00:19:21,000
+complètement complètement.
+
+308
+00:19:21,000 --> 00:19:24,000
+Puisqu'on retrouve énormément d'informations qu'on a, qu'on a appris.
+
+309
+00:19:24,000 --> 00:19:30,000
+Même la totalité des informations qui sont effectivement demandées lors de la certification sont présentes
+
+310
+00:19:30,000 --> 00:19:31,000
+dans la formation.
+
+311
+00:19:31,000 --> 00:19:35,000
+Donc ça colle parfaitement bien avec avec ça très bien.
+
+312
+00:19:35,000 --> 00:19:37,000
+Bah merci beaucoup pour tous ces détails apportés.
+
+313
+00:19:37,000 --> 00:19:40,000
+Et juste une petite question par rapport à la surveillance justement.
+
+314
+00:19:40,000 --> 00:19:46,000
+Est ce que tu penses que c'est quand même plus facile d'être surveillé avec une webcam en montrant ton
+
+315
+00:19:46,000 --> 00:19:48,000
+ton, ton bureau à ton environnement?
+
+316
+00:19:48,000 --> 00:19:51,000
+Ou est ce que tu penses que ça aurait été mieux ou plus stressant?
+
+317
+00:19:51,000 --> 00:19:55,000
+Qu'il y ait une personne physique qui te qui te surveille en fin de compte à travers la webcam ou même
+
+318
+00:19:55,000 --> 00:19:55,000
+dans des locaux.
+
+319
+00:19:57,000 --> 00:20:00,000
+Pour nous, je pense que c'est plus facile de le faire comme ça.
+
+320
+00:20:00,000 --> 00:20:03,000
+D'une part, la certification, on la passe à n'importe quel moment.
+
+321
+00:20:03,000 --> 00:20:06,000
+On a simplement besoin de se authentifié.
+
+322
+00:20:06,000 --> 00:20:08,000
+Et à partir de là, on passe la certification.
+
+323
+00:20:08,000 --> 00:20:09,000
+Donc ça peut être deux jours, ça peut être de nuit.
+
+324
+00:20:10,000 --> 00:20:15,000
+Ça peut être à n'importe quel moment puisque la session est enregistrée et deux ou trois jours après,
+
+325
+00:20:15,000 --> 00:20:25,000
+on reçoit effectivement la la note réelle et la vraie certification après que la vidéo de l'examen soit
+
+326
+00:20:26,000 --> 00:20:28,000
+effectivement validée par par TOSA.
+
+327
+00:20:28,000 --> 00:20:33,000
+Donc moi je te dirai c'est beaucoup plus simple comme ça puisqu'il n'y a pas forcément d'heure précise.
+
+328
+00:20:35,000 --> 00:20:38,000
+On décide quand est ce qu'on le passe et je pense que c'est un plus.
+
+329
+00:20:38,000 --> 00:20:40,000
+Du coup, on arrive peut être un peu plus bleu, un peu plus relax.
+
+330
+00:20:41,000 --> 00:20:41,000
+Exactement.
+
+331
+00:20:41,000 --> 00:20:44,000
+C'est tout le but de S'y Nguini d'être souple, relax.
+
+332
+00:20:45,000 --> 00:20:51,000
+Comme tu le dis ça, ça convient parfaitement parce qu'on ne veut pas passer 8 h par jour dans des locaux,
+
+333
+00:20:51,000 --> 00:20:55,000
+puis avoir une certification tout de suite après, qui rend les choses en fait stressantes.
+
+334
+00:20:55,000 --> 00:21:00,000
+J'ai envie de dire assez inutilement et en apprenant à ton rythme les étudiants, puisqu'ils peuvent
+
+335
+00:21:00,000 --> 00:21:05,000
+être beaucoup plus souples, ils ont le temps de suivre la formation pendant un mois et en plus après,
+
+336
+00:21:05,000 --> 00:21:08,000
+comme tu l'as dit, la certification on peut la passer et même quelques mois après.
+
+337
+00:21:09,000 --> 00:21:11,000
+On peut dire même une année après et si besoin.
+
+338
+00:21:11,000 --> 00:21:17,000
+Le tout pour être vraiment le plus souple possible et pour être à l'aise pour passer la certification,
+
+339
+00:21:17,000 --> 00:21:18,000
+tout simplement.
+
+340
+00:21:19,000 --> 00:21:23,000
+Pour autant, je pense qu'il faut surtout la passer quand on se sent prêt de le faire.
+
+341
+00:21:23,000 --> 00:21:28,000
+Et quitte à reprendre certains cours, quitte à aller se documenter sur d'autres sources également pour
+
+342
+00:21:28,000 --> 00:21:35,000
+compléter ses connaissances, pour effectivement monter en compétence et se sentir prêt au moment du
+
+343
+00:21:35,000 --> 00:21:36,000
+passage de la certification.
+
+344
+00:21:36,000 --> 00:21:36,000
+Complètement.
+
+345
+00:21:37,000 --> 00:21:43,000
+Qu'est ce que tu penses faire dans la prochaine année ou dans les cinq prochaines années vis à vis de
+
+346
+00:21:43,000 --> 00:21:46,000
+cette formation et vis à vis de ton activité professionnelle à présent?
+
+347
+00:21:47,000 --> 00:21:54,000
+Très clairement, moi, aujourd'hui, l'idée que j'essaie de pérenniser la société que j'ai créé.
+
+348
+00:21:54,000 --> 00:22:00,000
+Donc l'idée de passer cette certification, c'était de valoriser les connaissances que j'avais dans
+
+349
+00:22:00,000 --> 00:22:01,000
+le domaine.
+
+350
+00:22:02,000 --> 00:22:09,000
+Mais dans les années qui viennent, c'est effectivement de de promouvoir et surtout de démocratiser
+
+351
+00:22:09,000 --> 00:22:16,000
+l'open test qui souvent est et un peu vu comme quelque chose de très très compliqué.
+
+352
+00:22:17,000 --> 00:22:23,000
+Alors que finalement, en l'expliquant avec des mots simples, en expliquant très clairement comment
+
+353
+00:22:23,000 --> 00:22:23,000
+ça se passe.
+
+354
+00:22:24,000 --> 00:22:32,000
+Finalement, les entreprises comprennent le sens de cette action là et finalement ont envie, ont envie
+
+355
+00:22:32,000 --> 00:22:40,000
+de de tenter l'aventure pour effectivement lever le maximum de loups et se sentir peut être un peu plus
+
+356
+00:22:40,000 --> 00:22:43,000
+sécurisé que ce qu'ils le sont à l'heure actuelle.
+
+357
+00:22:43,000 --> 00:22:49,000
+Donc, ma mission au travers de la création de pirates, c'est effectivement ça, c'est de promouvoir
+
+358
+00:22:49,000 --> 00:22:57,000
+cette cette activité et puis également de mettre en lumière des talents puisqu'aujourd'hui les personnes
+
+359
+00:22:57,000 --> 00:23:03,000
+qui qui sont partenaires pirate les les trois, les trois hackers éthiques qui font partie de la communauté
+
+360
+00:23:03,000 --> 00:23:12,000
+ont du talent et je pense qu'il faut aussi mettre en lumière leurs connaissances et et leur passion
+
+361
+00:23:12,000 --> 00:23:15,000
+également dans ce domaine juste pour ceux qui nous écoutent.
+
+362
+00:23:15,000 --> 00:23:20,000
+Pirates donc c'est avec deux i le nom de ta société, c'est pas avec Guintoli exactement.
+
+363
+00:23:20,000 --> 00:23:25,000
+Depuis 2001, il y a un site internet qui est en cours de construction pour suivre les actualités de
+
+364
+00:23:25,000 --> 00:23:26,000
+pirates.
+
+365
+00:23:26,000 --> 00:23:29,000
+Bah rien de plus simple que LinkedIn pour le coup.
+
+366
+00:23:29,000 --> 00:23:35,000
+Ou alors effectivement on a une page qui donne quelques infos, donc n'hésitez pas à cliquer pour poursuivre.
+
+367
+00:23:35,000 --> 00:23:35,000
+Très bien.
+
+368
+00:23:35,000 --> 00:23:38,000
+Barre, on mettra le lien si tu pouvais me l'envoyer dans la description.
+
+369
+00:23:38,000 --> 00:23:40,000
+Si jamais le comme ça avec plusieurs.
+
+370
+00:23:40,000 --> 00:23:42,000
+Si des gens sont intéressés, ce serait avec plaisir.
+
+371
+00:23:43,000 --> 00:23:47,000
+Et comment tu vois du coup ce métier de PEN testé dans l'avenir?
+
+372
+00:23:47,000 --> 00:23:52,000
+Est ce que tu penses que cela va être en explosion totale ou est ce que tu penses que ça risque de changer
+
+373
+00:23:52,000 --> 00:23:54,000
+en fonction de la situation?
+
+374
+00:23:54,000 --> 00:23:58,000
+Parce qu'on se pose souvent la question est ce que Pen testeur, c'est vraiment un job d'avenir ou est
+
+375
+00:23:58,000 --> 00:24:01,000
+ce que ça va être surchargé parce que trop de monde va faire ça?
+
+376
+00:24:01,000 --> 00:24:03,000
+Tu penses que ce sont de toi?
+
+377
+00:24:03,000 --> 00:24:05,000
+Il y aurait trop de monde qui souhaite faire plein testeur?
+
+378
+00:24:08,000 --> 00:24:12,000
+Je ne pense pas qu'il y ait trop de monde qui veulent être open testeur.
+
+379
+00:24:12,000 --> 00:24:19,000
+Je pense au contraire qu'aujourd'hui il y a une pénurie de talents ou parfois même, on sait pas forcément
+
+380
+00:24:19,000 --> 00:24:20,000
+que les talents ne sont pas là.
+
+381
+00:24:21,000 --> 00:24:27,000
+C'est parfois simplement que les talents ne rencontrent pas les entreprises et que parfois il peut y
+
+382
+00:24:27,000 --> 00:24:33,000
+avoir un fossé entre les deux et mais qui à un moment donné, je pense que cela va se réunir et que
+
+383
+00:24:34,000 --> 00:24:41,000
+le monde de l'informatique est fait de diverses activités diverses et variées.
+
+384
+00:24:41,000 --> 00:24:52,000
+Et je pense que le panthéiste va devenir très clairement une partie prenante pour pour les entreprises,
+
+385
+00:24:52,000 --> 00:24:55,000
+j'en suis certain, je pense qu'il va y avoir de plus en plus de besoins.
+
+386
+00:24:57,000 --> 00:25:03,000
+Si aujourd'hui il y a peut être allez sans exagérer peut être 10 % des entreprises qui pratiquent du
+
+387
+00:25:03,000 --> 00:25:11,000
+PEN tests aujourd'hui, je pense que c'est le grand maximum et on est déjà en pénurie de talents.
+
+388
+00:25:11,000 --> 00:25:16,000
+Donc au contraire, je pense qu'il va y avoir de plus en plus de besoins.
+
+389
+00:25:17,000 --> 00:25:19,000
+Tu as tout à fait raison, c'est aussi ce que moi je pense.
+
+390
+00:25:20,000 --> 00:25:24,000
+Et quand tu dis qu'il y a un petit défaut en fait, entre les besoins des entreprises qui cherchent
+
+391
+00:25:24,000 --> 00:25:27,000
+des compétences mais qui n'en trouve pas de l'autre côté.
+
+392
+00:25:27,000 --> 00:25:32,000
+Et mon rôle à moi et des organismes de formation, c'est justement de faire un petit peu le lien, de
+
+393
+00:25:32,000 --> 00:25:37,000
+former les personnes qui aiment ce métier mais qui n'ont pas les compétences attendues par les entreprises.
+
+394
+00:25:37,000 --> 00:25:42,000
+Et ainsi de faciliter cette espèce de pont pour qu'un maximum de gens puissent amorcer ce métier ou
+
+395
+00:25:42,000 --> 00:25:45,000
+tous les métiers d'ailleurs annexes à la cybersécurité.
+
+396
+00:25:45,000 --> 00:25:50,000
+Et ça, c'est toujours basé sur mon exemple personnel parce que quand j'étais étudiant en master d'informatique,
+
+397
+00:25:50,000 --> 00:25:53,000
+de réseaux informatiques, on n'avait aucun cours de cyber sécurité.
+
+398
+00:25:53,000 --> 00:25:55,000
+Et ça, c'est un peu le fondement.
+
+399
+00:25:55,000 --> 00:25:59,000
+L'origine de Sibi Henni, je me suis dit mais comment est ce que c'est possible qu'on construise des
+
+400
+00:25:59,000 --> 00:26:05,000
+réseaux informatiques ou même des sites ou peu importe et qu'au final on n'a pas d'aspect sécurité là
+
+401
+00:26:05,000 --> 00:26:05,000
+dessus.
+
+402
+00:26:05,000 --> 00:26:11,000
+Donc c'est même grave selon moi, parce qu'on construit des systèmes que les autres utilisent et là
+
+403
+00:26:11,000 --> 00:26:12,000
+il peut y avoir des vulnérabilités.
+
+404
+00:26:13,000 --> 00:26:18,000
+Donc effectivement, il y a cet aspect Pantheon super important et tout cet aspect formation qui permet
+
+405
+00:26:18,000 --> 00:26:23,000
+en fin de compte de sécuriser tout le monde numérique et qui est un projet totalement d'avenir et basé
+
+406
+00:26:23,000 --> 00:26:26,000
+sur les cinq, dix 20 ans à venir.
+
+407
+00:26:26,000 --> 00:26:27,000
+Complètement.
+
+408
+00:26:28,000 --> 00:26:29,000
+Très bien.
+
+409
+00:26:29,000 --> 00:26:34,000
+Sébastien, est ce que tu as encore peut être un dernier mot pour les pour les étudiants qui souhaiteraient
+
+410
+00:26:34,000 --> 00:26:36,000
+aussi se former, rejoindre le métier?
+
+411
+00:26:36,000 --> 00:26:37,000
+Est ce que tu aurais un petit conseil pré?
+
+412
+00:26:37,000 --> 00:26:41,000
+Sonel a leurs données pour booster par exemple leurs compétences pour donner quelque chose qui leur
+
+413
+00:26:41,000 --> 00:26:43,000
+qui leur servirait pour leurs futures.
+
+414
+00:26:44,000 --> 00:26:47,000
+Voilà donc que rien n'est rien n'est impossible.
+
+415
+00:26:48,000 --> 00:26:53,000
+Quand je prends mon profil aujourd'hui, je n'ai absolument rien à voir à la base avec le monde de l'informatique
+
+416
+00:26:53,000 --> 00:26:54,000
+et le hacking éthique.
+
+417
+00:26:54,000 --> 00:26:59,000
+Et pourtant j'ai créé une société sur sur cette activité là.
+
+418
+00:26:59,000 --> 00:27:05,000
+Donc je pense que rien n'est impossible en se donnant la la peine, avec un peu de un peu de travail,
+
+419
+00:27:05,000 --> 00:27:06,000
+un peu de passion, on peut y arriver.
+
+420
+00:27:06,000 --> 00:27:12,000
+Donc j'encourage tout le monde à faire cette formation et puis également à passer cette certification
+
+421
+00:27:12,000 --> 00:27:17,000
+derrière qui dans tous les cas valorisera leurs compétences et potentiellement leur permettront également
+
+422
+00:27:17,000 --> 00:27:19,000
+de décrocher, de décrocher des jobs.
+
+423
+00:27:20,000 --> 00:27:20,000
+Très bien.
+
+424
+00:27:20,000 --> 00:27:23,000
+Tu as tu tout à fait raison par rapport à ça?
+
+425
+00:27:23,000 --> 00:27:27,000
+On me demande souvent si c'est problématique d'être débutant lorsqu'on soit de se former, et je dis
+
+426
+00:27:27,000 --> 00:27:29,000
+justement que ce n'est pas grave du tout.
+
+427
+00:27:29,000 --> 00:27:31,000
+C'est même très bien d'être débutant.
+
+428
+00:27:31,000 --> 00:27:33,000
+Tout le monde d'ailleurs l'est un jour.
+
+429
+00:27:33,000 --> 00:27:37,000
+Mais si, en devenant débutant, en étant d'abord débutants, qu'on se forme et que justement on progresse,
+
+430
+00:27:37,000 --> 00:27:42,000
+les personnes qui ont déjà des bac plus cinq en cybersécurité, qui ont déjà un job, n'ont effectivement
+
+431
+00:27:42,000 --> 00:27:44,000
+pas autant d'utilité de se former, tout simplement.
+
+432
+00:27:47,000 --> 00:27:53,000
+Eh ben Sébastien, je te remercie pour ton temps et pour cette discussion, je l'espère intéressante
+
+433
+00:27:53,000 --> 00:27:55,000
+pour les personnes qui nous écoutent.
+
+434
+00:27:56,000 --> 00:27:56,000
+Merci Michel.
+
+435
+00:27:57,000 --> 00:27:57,000
+À la prochaine.
+
+436
+00:27:58,000 --> 00:27:59,000
+Crochet.
+
+437
+00:27:59,000 --> 00:28:00,000
+Bonjour Guillaume.
+
+438
+00:28:01,000 --> 00:28:07,000
+Merci d'avoir accepté cette conversation au sujet des formations et des certifications Ciba-Geigy.
+
+439
+00:28:07,000 --> 00:28:12,000
+Est ce que tu peux pour commencer te présenter, indiquer à ton profil ta situation actuelle?
+
+440
+00:28:14,000 --> 00:28:15,000
+Donc moi, c'est Guillaume.
+
+441
+00:28:15,000 --> 00:28:25,000
+Je travaille depuis à peu près quinze ans dans la sécurité, sécurité humaine, sécurité des lieux,
+
+442
+00:28:27,000 --> 00:28:29,000
+sécurité des biens notamment.
+
+443
+00:28:29,000 --> 00:28:31,000
+Et il me manquait un peu.
+
+444
+00:28:32,000 --> 00:28:34,000
+Je voulais voir ce que c'était que la sécurité informatique.
+
+445
+00:28:34,000 --> 00:28:36,000
+Très bien ça que j'ai.
+
+446
+00:28:36,000 --> 00:28:37,000
+J'ai voulu faire cette formation.
+
+447
+00:28:40,000 --> 00:28:44,000
+J'ai, je connais un chef d'entreprise qui s'est fait, qui s'est fait pirater.
+
+448
+00:28:45,000 --> 00:28:52,000
+Fraude aux dirigeants, hackers qui a fini de couper son identité, etc et cetera.
+
+449
+00:28:52,000 --> 00:28:58,000
+Pas mal, ça lui a mis un bon coup au moral et du coup une grosse perte pour la société et derrière.
+
+450
+00:28:59,000 --> 00:29:01,000
+Pas possible de récupérer les fonds donc.
+
+451
+00:29:02,000 --> 00:29:03,000
+D'accord donc.
+
+452
+00:29:03,000 --> 00:29:06,000
+C'est pour ça que j'ai voulu passer cette cette certification.
+
+453
+00:29:06,000 --> 00:29:08,000
+Cette formation, puis cette certification.
+
+454
+00:29:09,000 --> 00:29:15,000
+Euh pour la suite pourquoi pas aider les gens, les sociétés a
+
+455
+00:29:18,000 --> 00:29:19,000
+comment dire?
+
+456
+00:29:20,000 --> 00:29:28,000
+EU à découvrir ce monde et à ceux à se sécuriser par rapport à essayer du moins ce se sécuriser par
+
+457
+00:29:28,000 --> 00:29:29,000
+rapport à tout ça.
+
+458
+00:29:29,000 --> 00:29:33,000
+Donc si on sait que la faille existe, existe malheureusement.
+
+459
+00:29:33,000 --> 00:29:36,000
+Mais que s'en prémunir en tout cas au maximum?
+
+460
+00:29:36,000 --> 00:29:37,000
+Très bien.
+
+461
+00:29:37,000 --> 00:29:41,000
+Donc en fait il y a quand même un certain rapport entre la sécurité physique comme tu sais quoi.
+
+462
+00:29:41,000 --> 00:29:43,000
+En fait, c'est un petit peu comme agent de sécurité, c'est ça?
+
+463
+00:29:43,000 --> 00:29:45,000
+Par rapport à la sécurité des lieux.
+
+464
+00:29:46,000 --> 00:29:46,000
+Ouais, j'ai été.
+
+465
+00:29:47,000 --> 00:29:53,000
+J'étais responsable sécurité dans la grande distribution pour Géant Casino, pour Système U, et cetera
+
+466
+00:29:54,000 --> 00:29:56,000
+Pour La Fayette aussi, et cetera.
+
+467
+00:29:56,000 --> 00:30:03,000
+D'accord, c'est intéressant comme pardon et j'ai travaillé beaucoup dans la grande distribution avec
+
+468
+00:30:03,000 --> 00:30:07,000
+tout ce qui était vidéo, gardiennage, et cetera.
+
+469
+00:30:07,000 --> 00:30:08,000
+D'accord.
+
+470
+00:30:08,000 --> 00:30:10,000
+Et donc est ce que est ce qu'on voit des liens?
+
+471
+00:30:10,000 --> 00:30:13,000
+Assez évident que la sécurité informatique est ce qu'il y a des mêmes procédés qu'on pourrait justement
+
+472
+00:30:13,000 --> 00:30:16,000
+appliquer entre les deux ou c'est quand même des choses qui sont assez différentes?
+
+473
+00:30:18,000 --> 00:30:21,000
+Euh non, non, non, il y a quand même des similitudes.
+
+474
+00:30:22,000 --> 00:30:26,000
+Le voleur, quand il va arriver en magasin, il va avoir un certain comportement, il va aller dans
+
+475
+00:30:26,000 --> 00:30:32,000
+certains endroits pareil que pour pour quelqu'un qui veut faire, qui veut attaquer un système va forcément
+
+476
+00:30:32,000 --> 00:30:39,000
+essayer d'aller voir une certaine faille, et cetera L'ingénierie aussi sociale qui joue beaucoup,
+
+477
+00:30:39,000 --> 00:30:41,000
+et cetera On le voit beaucoup.
+
+478
+00:30:41,000 --> 00:30:47,000
+Par exemple, la personne qui est en caisse va beaucoup parler avec la caissière, essayer de l'amadouer,
+
+479
+00:30:47,000 --> 00:30:52,000
+essayer de la distraire pour pour pouvoir faire, comme par exemple en ingénierie sociale, sur.
+
+480
+00:30:53,000 --> 00:30:55,000
+Sur le hacking, on dit effectivement, il y a des similitudes.
+
+481
+00:30:55,000 --> 00:31:03,000
+On dit que la cybersécurité est basée sur ce fameux slogan d'apprendre l'attaque pour se défendre et
+
+482
+00:31:03,000 --> 00:31:08,000
+qui est aussi basée sur tout ce qui est sécurité, incendie ou on va essayer de déclencher les alarmes,
+
+483
+00:31:08,000 --> 00:31:11,000
+de de comprendre comment est ce que le problème peut arriver.
+
+484
+00:31:12,000 --> 00:31:16,000
+Dans l'armée également, on essaie d'étudier les ennemis, en fin de compte, leurs méthodes pour bien
+
+485
+00:31:16,000 --> 00:31:17,000
+se protéger.
+
+486
+00:31:17,000 --> 00:31:18,000
+Et là, du coup, c'est le même principe.
+
+487
+00:31:18,000 --> 00:31:21,000
+Alors c'était ça exactement super.
+
+488
+00:31:21,000 --> 00:31:24,000
+Et donc tu peux en dire plus sur ton besoin.
+
+489
+00:31:24,000 --> 00:31:27,000
+Alors vraiment, pourquoi est ce que tu as rejoint une formation?
+
+490
+00:31:27,000 --> 00:31:28,000
+Donc tu as un petit peu expliquer.
+
+491
+00:31:28,000 --> 00:31:32,000
+Mais pourquoi est ce que tu as décidé de te former du coup et de te certifier qu'est ce que tu vois
+
+492
+00:31:33,000 --> 00:31:37,000
+dans ton avenir, par exemple par rapport à cette formation et certifications?
+
+493
+00:31:37,000 --> 00:31:42,000
+Et c'est ce que je disais un peu tout à l'heure, c'était pour pouvoir aider les entreprises, les,
+
+494
+00:31:43,000 --> 00:31:45,000
+les particuliers aussi.
+
+495
+00:31:45,000 --> 00:31:48,000
+Et je pense ca au jour d'aujourd'hui.
+
+496
+00:31:48,000 --> 00:31:52,000
+Pour faire confiance à une personne, il faut qu'il y ait au moins cette certification.
+
+497
+00:31:53,000 --> 00:31:56,000
+Quand on va avoir quelqu'un, on va dire bon voilà, on se connaît pas.
+
+498
+00:31:56,000 --> 00:32:01,000
+J'ai des compétences en informatique, mais j'ai aucun, aucune certification, aucun diplôme.
+
+499
+00:32:01,000 --> 00:32:03,000
+Les gens ont beaucoup plus de mal à faire confiance.
+
+500
+00:32:03,000 --> 00:32:05,000
+Donc donc voilà, donc pour moi c'était.
+
+501
+00:32:05,000 --> 00:32:06,000
+Puis c'était aussi
+
+502
+00:32:09,000 --> 00:32:13,000
+une reconnaissance du travail que d'avoir appris certaines choses, et cetera.
+
+503
+00:32:13,000 --> 00:32:20,000
+Et et au final avoir l'examen pour, pour savoir, aussi, pour, pour savoir à quel niveau je.
+
+504
+00:32:20,000 --> 00:32:24,000
+Je suis très bien par rapport à ce que j'ai appris, parce que des fois on peut apprendre des choses
+
+505
+00:32:24,000 --> 00:32:25,000
+et mal comprendre et vice versa.
+
+506
+00:32:26,000 --> 00:32:26,000
+Là, ça a permis.
+
+507
+00:32:26,000 --> 00:32:31,000
+Il y a aussi de de voir ou je me situer par rapport à tout ça, très bien.
+
+508
+00:32:31,000 --> 00:32:36,000
+Et donc tu aimerais évoluer purement dans la cybersécurité par la suite ou faire encore un oui?
+
+509
+00:32:36,000 --> 00:32:37,000
+Ben oui, tout à fait tout à fait.
+
+510
+00:32:38,000 --> 00:32:40,000
+On continuer après la formation?
+
+511
+00:32:40,000 --> 00:32:45,000
+Effectivement, on voit pas mal de choses, on voit les différents langages peut exister, on voit,
+
+512
+00:32:46,000 --> 00:32:47,000
+mais tout ça on voit que c'est lié, mais il n'y a rien.
+
+513
+00:32:47,000 --> 00:32:55,000
+Donc essaie, il faut quand même continuer à apprendre, continuer, continuer à exactement ça, c'est
+
+514
+00:32:55,000 --> 00:32:57,000
+toujours ça, continuer à apprendre et c'est ça qui est intéressant.
+
+515
+00:32:57,000 --> 00:33:01,000
+Justement, c'est un domaine ou je le dis souvent, on apprend toute la vie.
+
+516
+00:33:01,000 --> 00:33:05,000
+En fin de compte, lorsque, lorsque des personnes disent moi je suis débutant, je connais rien, mais
+
+517
+00:33:05,000 --> 00:33:09,000
+en fin de compte, c'est pas grave, on est tous à un moment débutant et on est tous en train de progresser,
+
+518
+00:33:09,000 --> 00:33:11,000
+donc c'est tout à fait tout à fait normal.
+
+519
+00:33:12,000 --> 00:33:15,000
+Est ce qu'on peut parler un peu de ton résultat à cette certification?
+
+520
+00:33:15,000 --> 00:33:16,000
+Est ce que tu peux dire ton score?
+
+521
+00:33:16,000 --> 00:33:19,000
+Et puis parler ensuite un peu de comment tu l'as vécu?
+
+522
+00:33:19,000 --> 00:33:22,000
+Si c'était facile, difficile, stressant.
+
+523
+00:33:24,000 --> 00:33:26,000
+Alors j'ai eu 889 sur 1000.
+
+524
+00:33:27,000 --> 00:33:29,000
+Félicitation votre père, merci.
+
+525
+00:33:30,000 --> 00:33:32,000
+Donc oui, je suis plutôt content.
+
+526
+00:33:34,000 --> 00:33:39,000
+Après la certification, le jour de l'examen, comment ça s'est passé?
+
+527
+00:33:40,000 --> 00:33:43,000
+On demande d'installer des outils, on sait très bien, très bien expliquer.
+
+528
+00:33:43,000 --> 00:33:54,000
+C'est très très facile d'utilisation et très simple pour arriver jusque jusqu'à jusqu'aux questions.
+
+529
+00:33:54,000 --> 00:34:00,000
+Après, les questions sont il faut prendre son temps, il faut lire, il y a, on a largement le temps,
+
+530
+00:34:00,000 --> 00:34:01,000
+les l'heure.
+
+531
+00:34:01,000 --> 00:34:06,000
+L'heure est largement suffisante pour pouvoir répondre aux questions en tout temps.
+
+532
+00:34:06,000 --> 00:34:10,000
+Normalement, 1 h de certification et tu sais combien de temps tu as fait pour finir?
+
+533
+00:34:10,000 --> 00:34:12,000
+J'ai mis 20 minutes pour ça.
+
+534
+00:34:12,000 --> 00:34:15,000
+Très rapide alors oui, très rapide, très rapide.
+
+535
+00:34:15,000 --> 00:34:17,000
+Mais je pense que c'est le stress aussi car ca fait ça vite vite.
+
+536
+00:34:18,000 --> 00:34:21,000
+A savoir quelles sont les questions après, et cetera et cetera.
+
+537
+00:34:21,000 --> 00:34:26,000
+Je me suis mis un peu trop de pression mais mais c'est pour ça que je dis que en 1 h, il était largement
+
+538
+00:34:26,000 --> 00:34:27,000
+faisable.
+
+539
+00:34:27,000 --> 00:34:31,000
+On peut prendre son temps, on peut répondre facilement.
+
+540
+00:34:31,000 --> 00:34:37,000
+Et puis, et puis les questions vont des simples questions à des questions un peu plus poussées.
+
+541
+00:34:37,000 --> 00:34:40,000
+Donc voilà, c'est ça en secret, plus de 20 ans.
+
+542
+00:34:41,000 --> 00:34:42,000
+En fait, le système.
+
+543
+00:34:42,000 --> 00:34:45,000
+Il analyse en temps réel les réponses, les bonnes réponses et les mauvaises réponses.
+
+544
+00:34:45,000 --> 00:34:47,000
+Et donc, il fait une sorte de graphique.
+
+545
+00:34:47,000 --> 00:34:53,000
+Si on répond par exemple bien à une question de niveau, je ne sais pas avancer et bien il donnera une
+
+546
+00:34:53,000 --> 00:34:57,000
+question d'un niveau supérieur et ainsi de suite jusqu'au niveau expert.
+
+547
+00:34:57,000 --> 00:35:01,000
+Et au contraire, si on répond mal, eh bien il redescend le niveau pour au final jauger et réussir
+
+548
+00:35:01,000 --> 00:35:05,000
+à obtenir le niveau final de la certification.
+
+549
+00:35:06,000 --> 00:35:06,000
+C'est très bien.
+
+550
+00:35:06,000 --> 00:35:08,000
+Je trouve que c'est très bien, c'est pas mal super.
+
+551
+00:35:09,000 --> 00:35:12,000
+Et donc je crois que dans cette certification, il y avait.
+
+552
+00:35:12,000 --> 00:35:14,000
+Il y avait donc des QCM principalement.
+
+553
+00:35:14,000 --> 00:35:16,000
+Et tu as aussi de la pratique à faire ça.
+
+554
+00:35:16,000 --> 00:35:18,000
+Ça s'est bien passé également.
+
+555
+00:35:18,000 --> 00:35:19,000
+Les questions pratiques?
+
+556
+00:35:20,000 --> 00:35:24,000
+Oui, oui, oui, non, il n'y a pas de c'est très accompagné, donc il n'y a pas de.
+
+557
+00:35:24,000 --> 00:35:26,000
+Il n'y a pas de souci sur sur ça.
+
+558
+00:35:28,000 --> 00:35:28,000
+Voilà.
+
+559
+00:35:28,000 --> 00:35:29,000
+Après, c'est.
+
+560
+00:35:29,000 --> 00:35:32,000
+Il y a des fois du temps sur du temps, sur des questions.
+
+561
+00:35:33,000 --> 00:35:37,000
+Alors on a un temps global pour pour toutes les questions.
+
+562
+00:35:37,000 --> 00:35:40,000
+Et après, sur certaines questions, on a aussi un temps de réponse.
+
+563
+00:35:41,000 --> 00:35:41,000
+D'accord.
+
+564
+00:35:42,000 --> 00:35:43,000
+Très bien donc.
+
+565
+00:35:43,000 --> 00:35:44,000
+Voilà dans les sources.
+
+566
+00:35:45,000 --> 00:35:46,000
+Deux sur le côté pratique.
+
+567
+00:35:46,000 --> 00:35:50,000
+Mais non, non, c'est c'est assez, c'est assez ludique et assez simple d'utilisation.
+
+568
+00:35:51,000 --> 00:35:53,000
+Est ce que tu penses que ça aurait été?
+
+569
+00:35:54,000 --> 00:35:59,000
+C'est plus facile qu'un examen qui aurait été en physique, par exemple avec une personne qui surveille.
+
+570
+00:35:59,000 --> 00:36:02,000
+Ou est ce que tu penses que c'est vraiment l'idéal de passer un examen comme ça en ligne?
+
+571
+00:36:02,000 --> 00:36:07,000
+Une formation déjà en ligne à ton rythme, et ensuite une certification que là aussi tu peux choisir
+
+572
+00:36:07,000 --> 00:36:09,000
+la date et en plus la passer en ligne.
+
+573
+00:36:09,000 --> 00:36:13,000
+Bah c'est déjà pour revenir sur la formation.
+
+574
+00:36:14,000 --> 00:36:18,000
+Ce qui est bien c'est qu'effectivement elle est en ligne, donc c'est H24 sept jours sur sept.
+
+575
+00:36:18,000 --> 00:36:21,000
+Donc on peut y aller aussi bien le soir que le dimanche.
+
+576
+00:36:22,000 --> 00:36:26,000
+Donc c'est quand on a du temps libre, donc c'est plutôt c'est plutôt agréable.
+
+577
+00:36:26,000 --> 00:36:35,000
+Le fait de le passer aussi à la maison à distance, je trouve ça bien parce qu'on a quand on va passer
+
+578
+00:36:35,000 --> 00:36:40,000
+un examen, on a quand même le stress d'aller jusque jusqu'au lieu d'accréditation, le stress de savoir
+
+579
+00:36:40,000 --> 00:36:42,000
+comment ça s'est passé, même si on a la personne en face.
+
+580
+00:36:42,000 --> 00:36:43,000
+Est ce qu'on fait bien?
+
+581
+00:36:43,000 --> 00:36:43,000
+Est ce qu'on ne fait pas bien?
+
+582
+00:36:43,000 --> 00:36:44,000
+Et cetera etc.
+
+583
+00:36:45,000 --> 00:36:48,000
+Le fait d'être à la maison déjà on s'enlève ce stress de déplacement, de dire est ce que je vais arriver
+
+584
+00:36:48,000 --> 00:36:51,000
+à l'heure et de ce lieu?
+
+585
+00:36:51,000 --> 00:36:53,000
+Donc c'est plutôt pas mal et c'est très bien accompagné.
+
+586
+00:36:53,000 --> 00:37:02,000
+Donc non, moi j'ai trouvé ça plutôt agréable parce que même à la rigueur bien, je ne suis pas obligée
+
+587
+00:37:02,000 --> 00:37:04,000
+de poser une journée de repos pour pouvoir aller passer le test.
+
+588
+00:37:04,000 --> 00:37:07,000
+Je vais le passer un soir, je peux le passer un soir, je peux passer la journée, je vais passer la
+
+589
+00:37:07,000 --> 00:37:10,000
+journée donc c'est pour ça que c'est très très bien.
+
+590
+00:37:10,000 --> 00:37:11,000
+C'était en tout cas une super idée.
+
+591
+00:37:12,000 --> 00:37:16,000
+C'était un peu le but de Ciba-Geigy d'être vraiment souple parce qu'effectivement, il y a beaucoup
+
+592
+00:37:16,000 --> 00:37:20,000
+de personnes qui sont en poste, qui souhaitent faire des reconversions comme toi et qui elles ont leur
+
+593
+00:37:20,000 --> 00:37:23,000
+travail et donc elles ne le peuvent pas en même temps se former.
+
+594
+00:37:23,000 --> 00:37:26,000
+Sauf bien sûr s'il y aurait eu un partenariat avec le recruteur.
+
+595
+00:37:26,000 --> 00:37:27,000
+Mais ici, c'est vraiment ça.
+
+596
+00:37:27,000 --> 00:37:30,000
+Le but, c'est que comme ça, on puisse apprendre de façon la plus souple possible.
+
+597
+00:37:30,000 --> 00:37:33,000
+Et du coup, est ce que tu peux expliquer pourquoi est ce que tu as choisi Cyber Guinée en particulier?
+
+598
+00:37:33,000 --> 00:37:36,000
+Pourquoi cette formation et cette certification là?
+
+599
+00:37:38,000 --> 00:37:43,000
+Euh bien, en fin de compte, moi je te suis depuis un petit moment déjà, notamment je t'ai connu grâce
+
+600
+00:37:43,000 --> 00:37:44,000
+à huit d'amis.
+
+601
+00:37:45,000 --> 00:37:46,000
+J'ai pris quelques cours.
+
+602
+00:37:48,000 --> 00:37:52,000
+Douter de tes apprentissages, c'est gentil donc.
+
+603
+00:37:52,000 --> 00:37:52,000
+Donc voilà.
+
+604
+00:37:52,000 --> 00:37:54,000
+Et puis j'aimais bien ton discours.
+
+605
+00:37:54,000 --> 00:37:56,000
+Je te suis un peu sur, sur YouTube aussi.
+
+606
+00:37:56,000 --> 00:38:02,000
+Et quand il y avait posté, il y avait qui avait mis à un moment donné justement on est allé peut être
+
+607
+00:38:02,000 --> 00:38:04,000
+mettre ceci en certification, et cetera.
+
+608
+00:38:04,000 --> 00:38:06,000
+Arrête, t'étais sur le projet, et cetera et cetera.
+
+609
+00:38:06,000 --> 00:38:07,000
+Si ça intéresser du monde.
+
+610
+00:38:08,000 --> 00:38:10,000
+Moi j'avais répondu que ça m'intéressait à l'époque.
+
+611
+00:38:10,000 --> 00:38:14,000
+Et donc je me suis dit ouais, c'est le moment.
+
+612
+00:38:14,000 --> 00:38:19,000
+En plus, on ne trouve pas de certification justement à distance, c'est beaucoup.
+
+613
+00:38:19,000 --> 00:38:21,000
+Il faut faire des études, il faut faut passer.
+
+614
+00:38:22,000 --> 00:38:23,000
+Donc donc voilà.
+
+615
+00:38:23,000 --> 00:38:27,000
+Donc j'ai trouvé ça intéressant pour des gens comme moi qui souhaitent justement se reconverti.
+
+616
+00:38:27,000 --> 00:38:34,000
+Et montrer quand même que ce n'est pas parce que je ne l'ai pas fait des études dans l'informatique
+
+617
+00:38:34,000 --> 00:38:38,000
+ou dans la sécurité informatique que je ne connais rien, bien au contraire.
+
+618
+00:38:38,000 --> 00:38:42,000
+Donc voilà, donc voilà pourquoi je suis.
+
+619
+00:38:43,000 --> 00:38:47,000
+J'ai adhéré très bien au projet et à la suite.
+
+620
+00:38:47,000 --> 00:38:53,000
+Ben ça fait partie du but principal de Steve Albini que de justement offrir des compétences et plus
+
+621
+00:38:53,000 --> 00:38:57,000
+que des compétences, même des certifications aux personnes comme toi.
+
+622
+00:38:57,000 --> 00:39:02,000
+En ce moment, je crois que la majorité des étudiants ou des stagiaires, comme on les appelle dans
+
+623
+00:39:02,000 --> 00:39:08,000
+le milieu de la formation, sont justement des personnes en reconversion qui n'ont pas étudié dans l'informatique,
+
+624
+00:39:08,000 --> 00:39:11,000
+qui qui viennent de tous les milieux, mais dont tu disais que tu es dans la sécurité physique.
+
+625
+00:39:11,000 --> 00:39:16,000
+Il y a des personnes qui étaient par exemple des ex militaires, ex policier, également ex infirmier.
+
+626
+00:39:17,000 --> 00:39:20,000
+La situation du Koweït qu'on a tous vécu, il y a eu beaucoup de reconversion.
+
+627
+00:39:21,000 --> 00:39:24,000
+J'ai envie de dire un peu malheureusement de ce type de personnels qui ont décidé de changer de métier
+
+628
+00:39:24,000 --> 00:39:29,000
+parce qu'ils en pouvaient plus du leur et qui souhaitent du coup se former en cyber sécurité.
+
+629
+00:39:29,000 --> 00:39:31,000
+Et donc c'est vraiment ouvert à tous.
+
+630
+00:39:31,000 --> 00:39:32,000
+Et effectivement, il manquait aussi.
+
+631
+00:39:33,000 --> 00:39:39,000
+Je trouve qu'il manque un petit peu non seulement de formation à l'université en cybersécurité et il
+
+632
+00:39:39,000 --> 00:39:41,000
+manque aussi des certifications vraiment françaises.
+
+633
+00:39:41,000 --> 00:39:47,000
+Le but c'est pas là de de proposer comme comme alternative aux certifications techniques américaines,
+
+634
+00:39:47,000 --> 00:39:53,000
+mais au moins de proposer quelque chose de supplémentaire et d'utile au niveau local, c'est ça?
+
+635
+00:39:53,000 --> 00:39:54,000
+Ouais non, mais c'est très bien.
+
+636
+00:39:54,000 --> 00:40:02,000
+Et puis nous, en général stagiaires, on a passé une formation, on est certifiés et si demain on veut
+
+637
+00:40:02,000 --> 00:40:09,000
+aller dans ce monde là, chez un, dans une entreprise en tout cas, on a un moyen de montrer qu'on
+
+638
+00:40:09,000 --> 00:40:10,000
+a les compétences.
+
+639
+00:40:10,000 --> 00:40:15,000
+Justement, à ce sujet, est ce que comment tu vois maintenant ton avenir à court ou à moyen terme?
+
+640
+00:40:15,000 --> 00:40:19,000
+Est ce que tu penses que tu peux ou tu vas déjà postuler par rapport à un job cybersécurité?
+
+641
+00:40:19,000 --> 00:40:21,000
+Et si oui, lequel et comment?
+
+642
+00:40:21,000 --> 00:40:24,000
+Est ce que tu compte continuer ta carrière dans ce domaine?
+
+643
+00:40:25,000 --> 00:40:31,000
+Alors moi au jour d'aujourd'hui j'ai un presta en informatique.
+
+644
+00:40:31,000 --> 00:40:37,000
+Vous faites toutes les prestations informatiques et et je discute depuis un petit moment avec lui de
+
+645
+00:40:37,000 --> 00:40:43,000
+cyber sécurité parce que je dis il n'y a aucun, on nous fait des rapports sur sur la maintenance des
+
+646
+00:40:43,000 --> 00:40:47,000
+serveurs, la maintenance réseau, et cetera mais à rien sur la cybersécurité.
+
+647
+00:40:48,000 --> 00:40:53,000
+Donc en discutant avec lui, et cetera etc, il dit effectivement c'est un gros problème, même au niveau
+
+648
+00:40:53,000 --> 00:40:58,000
+formation préventive de la cybersécurité et il n'y en a pas, il n'y a pas beaucoup de gens qui le font,
+
+649
+00:40:58,000 --> 00:41:04,000
+et cetera Et que nous, on essaye, on voudrait mettre ça en place et en discutant avec avec ce dirigeant
+
+650
+00:41:04,000 --> 00:41:09,000
+d'entreprise, il me disait que lui souhaiterait ouvrir une filiale, justement cybersécurité.
+
+651
+00:41:09,000 --> 00:41:11,000
+Donc voilà, on réfléchit.
+
+652
+00:41:11,000 --> 00:41:14,000
+Si ensemble on peut, on peut faire quelque chose à ce niveau là.
+
+653
+00:41:15,000 --> 00:41:22,000
+Donc vous voilà donc d'ouvrir une, une, une société ou au moins être être avec lui dans sa filiale
+
+654
+00:41:23,000 --> 00:41:24,000
+cybersécurité.
+
+655
+00:41:24,000 --> 00:41:30,000
+C'est tout ce que je te souhaite prévention, prévention et veille et éveil sécuritaire.
+
+656
+00:41:30,000 --> 00:41:31,000
+Très bien donc c'est encore en cours.
+
+657
+00:41:31,000 --> 00:41:33,000
+Alors pour l'instant il n'y a pas encore d'entreprise qui est créée.
+
+658
+00:41:33,000 --> 00:41:35,000
+Ou si déjà quand même alors?
+
+659
+00:41:35,000 --> 00:41:40,000
+Non, non, non lui il fait que sur la cybersécurité à proprement dit, il a rien du tout.
+
+660
+00:41:40,000 --> 00:41:46,000
+Il voudrait les faire parce qu'il s'aperçoit qu'il y a beaucoup de ses clients qui demandent et à chaque
+
+661
+00:41:46,000 --> 00:41:50,000
+fois il doit intervenir un peu en urgence sur certaines choses.
+
+662
+00:41:51,000 --> 00:41:59,000
+Donc voilà, et c'est pas le but, c'est aussi de de démontrer aux gens que mine de rien, même si parce
+
+663
+00:41:59,000 --> 00:42:04,000
+que c'est un peu les choses qu'on entend maintenant, non, je suis juste à l'accueil.
+
+664
+00:42:05,000 --> 00:42:08,000
+Ça ne sert à rien que je verrouille ma session, ça, sans que je mette un mot de passe sécurisé parce
+
+665
+00:42:08,000 --> 00:42:10,000
+que je vois alors on ne viendra pas me pirater.
+
+666
+00:42:11,000 --> 00:42:18,000
+Voilà donc voilà un peu et c'est un peu ce genre de discours que je souhaiterais qu'on qu'on enlève.
+
+667
+00:42:18,000 --> 00:42:23,000
+Et donc du coup, quand il m'a parlé de ça, on a dit à l'ego on se laisse la fin d'année là pour,
+
+668
+00:42:23,000 --> 00:42:25,000
+on arrive sur les faits, donc ça a été un peu compliqué.
+
+669
+00:42:26,000 --> 00:42:28,000
+Mais on ne s'en reparle en début d'année pour essayer de faire quelque chose.
+
+670
+00:42:28,000 --> 00:42:29,000
+Excellent point.
+
+671
+00:42:30,000 --> 00:42:31,000
+Et qui convient?
+
+672
+00:42:31,000 --> 00:42:32,000
+Qui, quoi?
+
+673
+00:42:32,000 --> 00:42:37,000
+Qui correspond à ma propre expérience?
+
+674
+00:42:37,000 --> 00:42:41,000
+Parce qu'il y a déjà plusieurs années, quand je commençais à peine dans la sécurité informatique,
+
+675
+00:42:42,000 --> 00:42:50,000
+j'avais fait une réunion auprès d'une pépinière d'entreprises ou il y avait une dizaine d'entrepreneurs
+
+676
+00:42:50,000 --> 00:42:51,000
+de tous types différents.
+
+677
+00:42:51,000 --> 00:42:57,000
+Et justement donc je parlais par exemple des failles web du fait, comme tu disais, que toutes les
+
+678
+00:42:57,000 --> 00:43:02,000
+personnes d'une entreprise doivent être sensibilisées un minimum parce que le pirate, il le sait très
+
+679
+00:43:02,000 --> 00:43:07,000
+bien, que les personnes, telle personne, tel poste n'est pas trop trop sensibilisé et il va passer
+
+680
+00:43:07,000 --> 00:43:09,000
+par ces gens là pour entrer dans l'entreprise.
+
+681
+00:43:10,000 --> 00:43:15,000
+Et ce que là ou j'ai été assez déçu, c'est qu'au final, en faisant cette présentation à ces personnes
+
+682
+00:43:15,000 --> 00:43:20,000
+là, et bien il y en a une à la fin qui est venue me voir et qui m'a dit Écoutez Michel, c'était c'était
+
+683
+00:43:20,000 --> 00:43:21,000
+intéressant.
+
+684
+00:43:21,000 --> 00:43:22,000
+Votre discours?
+
+685
+00:43:22,000 --> 00:43:23,000
+Je comprends tout à fait.
+
+686
+00:43:23,000 --> 00:43:26,000
+Mais moi, en tant que chef d'entreprise, ce n'est pas mon rôle.
+
+687
+00:43:26,000 --> 00:43:26,000
+La cyber, c'est.
+
+688
+00:43:27,000 --> 00:43:31,000
+Ça, c'est les personnes qui travaillent là dedans qui doivent s'en occuper.
+
+689
+00:43:31,000 --> 00:43:36,000
+Et puis lui, en gros, il n'était pas concerné par la présentation et je trouve dommage de penser ça,
+
+690
+00:43:36,000 --> 00:43:40,000
+même si effectivement on se dit bon, moi je suis tel ou tel poste et puis ça me concerne pas.
+
+691
+00:43:41,000 --> 00:43:46,000
+Je peux comprendre le discours, mais le problème c'est que en pensant ça et bien on se rend faillible
+
+692
+00:43:46,000 --> 00:43:52,000
+l'air de rien, et on risque d'être la cible justement privilégiée des pirates qui eux, quand je le
+
+693
+00:43:52,000 --> 00:43:55,000
+disais, savent très bien que telle ou telle personne se disent moi, ça me concerne pas.
+
+694
+00:43:55,000 --> 00:44:01,000
+Eh bien, ça fait des cibles parfaites et qui ont des conséquences très problématiques, notamment avec
+
+695
+00:44:01,000 --> 00:44:03,000
+les rançongiciel cons qu'on connaît bien.
+
+696
+00:44:04,000 --> 00:44:08,000
+Et même pour aller juste un peu plus loin, c'est que même certaines personnes se disent oui, je sais
+
+697
+00:44:08,000 --> 00:44:10,000
+que je peux me faire hacké, je sais qu'on peut me pirater.
+
+698
+00:44:11,000 --> 00:44:14,000
+J'ai mis un mot de passe super fort.
+
+699
+00:44:15,000 --> 00:44:17,000
+Mais quand je quitte mon bureau, par contre, je laisse ma session ouverte.
+
+700
+00:44:17,000 --> 00:44:20,000
+Donc il y aussi de pas de mesures.
+
+701
+00:44:20,000 --> 00:44:26,000
+Et puis ils savent très bien qu'ils peuvent se faire pirater mais y mettent qu'une partie des solutions
+
+702
+00:44:26,000 --> 00:44:29,000
+en place de continuer sur cette lancée là.
+
+703
+00:44:29,000 --> 00:44:30,000
+Donc il y a tout ça aussi.
+
+704
+00:44:30,000 --> 00:44:35,000
+La faille humaine, c'est ce qu'on dit toujours, c'est c'est vraiment ce qu'exploitent les pirates
+
+705
+00:44:35,000 --> 00:44:36,000
+par défaut, on pense.
+
+706
+00:44:36,000 --> 00:44:42,000
+On pense souvent aux super hackers hyper calés en technologie techniquement parlant.
+
+707
+00:44:42,000 --> 00:44:44,000
+Alors c'est vrai, ça existe aussi.
+
+708
+00:44:44,000 --> 00:44:48,000
+Mais la plupart des piratages réussis se passent en fin de compte avec un simple mail.
+
+709
+00:44:48,000 --> 00:44:52,000
+J'ai presque envie de dire ou on envoie une pièce jointe à quelqu'un ou on lui fait croire quelque chose.
+
+710
+00:44:53,000 --> 00:44:54,000
+Et puis ça fonctionne, ça suffit.
+
+711
+00:44:54,000 --> 00:45:00,000
+Et c'est pour ça que la sensibilisation et la formation en cybersécurité, elle, est indispensable
+
+712
+00:45:00,000 --> 00:45:01,000
+à tous.
+
+713
+00:45:01,000 --> 00:45:06,000
+Et c'est d'autant plus grave qu'en formation d'informatique, lorsqu'on fait vraiment des diplômes d'informatique,
+
+714
+00:45:07,000 --> 00:45:11,000
+finalement, on n'a pas cette sensibilisation alors qu'on construit des systèmes que tout le monde utiliserait
+
+715
+00:45:11,000 --> 00:45:13,000
+ensuite, c'est ça.
+
+716
+00:45:13,000 --> 00:45:16,000
+Et puis même pour aller un peu plus loin qu'on faisait tout à l'heure, le comparatif avec des voleurs
+
+717
+00:45:16,000 --> 00:45:22,000
+en magasin et des hackers, c'est que le voleur, même si, si on ne l'attrape pas de suite, on l'a
+
+718
+00:45:22,000 --> 00:45:22,000
+quand même en vidéo.
+
+719
+00:45:22,000 --> 00:45:27,000
+Il reviendra, on ne l'attrape pas et on pourra récupérer un peu le préjudice, c'est ça?
+
+720
+00:45:28,000 --> 00:45:31,000
+Sauf que hacker le préjudice, tu ne le récupère jamais.
+
+721
+00:45:33,000 --> 00:45:34,000
+C'est ça aussi la problématique?
+
+722
+00:45:35,000 --> 00:45:38,000
+Exactement, ça, c'est un très très bon point.
+
+723
+00:45:38,000 --> 00:45:41,000
+Et notamment avec les vols de carte bancaire effectivement.
+
+724
+00:45:41,000 --> 00:45:42,000
+Ou les gens se.
+
+725
+00:45:42,000 --> 00:45:44,000
+Des fois, tu as tout à fait raison.
+
+726
+00:45:44,000 --> 00:45:47,000
+On a l'impression qu'ils se sentent qui se disent bon, c'est pas grave.
+
+727
+00:45:47,000 --> 00:45:51,000
+Si on pirate ma carte, je vais demander à mon conseiller à la banque et puis je vais lui dire de faire
+
+728
+00:45:51,000 --> 00:45:52,000
+opposition.
+
+729
+00:45:52,000 --> 00:45:53,000
+Et puis je vais récupérer mon argent.
+
+730
+00:45:53,000 --> 00:45:57,000
+On a une sorte de laxisme qui s'instaure des fois ou les gens pensent que bon, c'est pas très grave,
+
+731
+00:45:57,000 --> 00:45:57,000
+on récupère.
+
+732
+00:45:57,000 --> 00:46:02,000
+Il faut bien qu'ils comprennent que ce que tu viens de dire non, c'est dans bien des cas on n'arrive
+
+733
+00:46:02,000 --> 00:46:03,000
+pas.
+
+734
+00:46:03,000 --> 00:46:08,000
+C'est malheureux à dire, mais on n'arrive pas à remonter les pistes et à retrouver les auteurs des
+
+735
+00:46:08,000 --> 00:46:09,000
+des piratages.
+
+736
+00:46:09,000 --> 00:46:12,000
+Quoique c'est pour ça qu'on peut même essayer de piéger nos systèmes.
+
+737
+00:46:12,000 --> 00:46:16,000
+Je ne sais pas si t'as vu dans les cours ou dans les formations que je donne, je montre un petit peu
+
+738
+00:46:16,000 --> 00:46:18,000
+des des solutions alternatives en fin de compte.
+
+739
+00:46:19,000 --> 00:46:20,000
+Ben oui, voilà tout à fait.
+
+740
+00:46:22,000 --> 00:46:23,000
+Ben très bien Guillaume.
+
+741
+00:46:23,000 --> 00:46:26,000
+Peut être encore un dernier point sur le.
+
+742
+00:46:27,000 --> 00:46:33,000
+Qu'est ce que tu recommanderais à des personnes qui souhaiteraient se lancer dans cette formation dans
+
+743
+00:46:33,000 --> 00:46:37,000
+dans un an, dans une future carrière en cybersécurité, est ce que tu aurais des conseils à leur donner
+
+744
+00:46:37,000 --> 00:46:38,000
+par rapport à ça?
+
+745
+00:46:40,000 --> 00:46:44,000
+Pas à suivre une formation ou par rapport au fait de suivre.
+
+746
+00:46:44,000 --> 00:46:45,000
+Est ce que ça te sert à toi?
+
+747
+00:46:46,000 --> 00:46:47,000
+Est ce que tu penses l'utiliser dans le futur?
+
+748
+00:46:47,000 --> 00:46:50,000
+Et qu'est ce que tu donnerais comme conseil par rapport à ça?
+
+749
+00:46:50,000 --> 00:46:53,000
+Alors oui, d'avoir suivi la formation.
+
+750
+00:46:53,000 --> 00:46:56,000
+C'est très bien d'avoir passé la certification, c'est très bien.
+
+751
+00:46:56,000 --> 00:46:59,000
+Mais comme on le disait tout à l'heure, ça ne s'arrête pas là parce que ça continue.
+
+752
+00:47:00,000 --> 00:47:01,000
+Il faut continuer à apprendre.
+
+753
+00:47:01,000 --> 00:47:04,000
+Les logiciels évoluent et les failles évoluent.
+
+754
+00:47:04,000 --> 00:47:06,000
+Il faut que les pirates évoluent aussi.
+
+755
+00:47:06,000 --> 00:47:09,000
+Donc il faut évoluer en même temps, il faut tout le temps apprendre.
+
+756
+00:47:09,000 --> 00:47:13,000
+Donc c'est, c'est ce qu'il faut se dire.
+
+757
+00:47:13,000 --> 00:47:15,000
+C'est la certification de faire la formation.
+
+758
+00:47:15,000 --> 00:47:17,000
+La certification, ce n'est que le début.
+
+759
+00:47:17,000 --> 00:47:19,000
+Ce n'est pas, ce n'est pas la fin justement.
+
+760
+00:47:19,000 --> 00:47:20,000
+Bien au contraire.
+
+761
+00:47:20,000 --> 00:47:23,000
+Quand des fois on passe des examens, on se dit c'est la fin, ça y est, j'ai fini et donc c'est le
+
+762
+00:47:23,000 --> 00:47:24,000
+début.
+
+763
+00:47:24,000 --> 00:47:28,000
+Mais à mon avis, en tout cas, c'est le début d'une belle avec une belle expérience.
+
+764
+00:47:28,000 --> 00:47:31,000
+Mais en tout cas, c'est tout ce que je te souhaite et tout ce que je souhaite aux personnes qui souhaitent
+
+765
+00:47:31,000 --> 00:47:32,000
+se former et se certifier.
+
+766
+00:47:32,000 --> 00:47:34,000
+C'est tout à fait vrai.
+
+767
+00:47:34,000 --> 00:47:38,000
+On apprend toute la vie en cybersécurité, c'est un peu ce qui rend le domaine palpitant.
+
+768
+00:47:38,000 --> 00:47:42,000
+En fin de compte, on a toujours des nouvelles choses à apprendre, mais il ne faut pas se s'arrêter,
+
+769
+00:47:42,000 --> 00:47:46,000
+c'est vrai en se disant moi, j'ai ça et j'ai ça et c'est fini.
+
+770
+00:47:46,000 --> 00:47:51,000
+Il y a des personnes parfois qui me contactent et qui ont qui étaient expertes en informatique, peut
+
+771
+00:47:51,000 --> 00:47:53,000
+être même en cybersécurité.
+
+772
+00:47:53,000 --> 00:47:56,000
+Il y a 30 ans, 40 ans et elles se sont arrêtées.
+
+773
+00:47:56,000 --> 00:47:58,000
+Et justement, aujourd'hui, elles viennent me contacter.
+
+774
+00:47:58,000 --> 00:48:02,000
+Et puis ils me disent tout qui a changé, tout est différent, il faut que je me remettre à jour.
+
+775
+00:48:02,000 --> 00:48:05,000
+Et effectivement, ça c'est la cybersécurité.
+
+776
+00:48:05,000 --> 00:48:08,000
+Typiquement de se se remettre à jour, c'est ça?
+
+777
+00:48:08,000 --> 00:48:13,000
+C'est comme comme tu parles de mettre à jour les logiciels etc dans les formations, mais c'est exactement
+
+778
+00:48:13,000 --> 00:48:13,000
+pareil.
+
+779
+00:48:13,000 --> 00:48:15,000
+Pour nous, c'est exactement pareil.
+
+780
+00:48:15,000 --> 00:48:20,000
+Il faut qu'on se mettre à jour régulièrement, exactement pour pouvoir suivre un peu les trucs.
+
+781
+00:48:20,000 --> 00:48:21,000
+Exactement.
+
+782
+00:48:22,000 --> 00:48:26,000
+Guillaume, je te souhaite une bonne continuation au niveau professionnel et si jamais on a l'occasion.
+
+783
+00:48:27,000 --> 00:48:32,000
+Si jamais tu as un local, on a l'occasion de se reparler un jour parce que tu auras réussi et tu auras
+
+784
+00:48:32,000 --> 00:48:34,000
+atteint encore un niveau supplémentaire dans le sujet.
+
+785
+00:48:34,000 --> 00:48:39,000
+Peut être que tu auras fait un métier et une entreprise, peu importe selon ce que tu voulais faire.
+
+786
+00:48:39,000 --> 00:48:40,000
+Ce serait au plaisir d'en reparler.
+
+787
+00:48:40,000 --> 00:48:43,000
+Puis d'expliquer cette mise à jour, justement.
+
+788
+00:48:43,000 --> 00:48:45,000
+Ouais, ouais, ça va, ça va.
+
+789
+00:48:45,000 --> 00:48:47,000
+En tout cas ce que j'ai bien aimé sur.
+
+790
+00:48:47,000 --> 00:48:51,000
+Sauf sur ce très court, il y a eu la partie formation, la partie certification.
+
+791
+00:48:51,000 --> 00:49:01,000
+Après, tu as rajouté d'autres cours sur le sucre, sur le citron, sur ta page ou web, sur ta page
+
+792
+00:49:04,000 --> 00:49:05,000
+tibias unis.
+
+793
+00:49:06,000 --> 00:49:06,000
+Et
+
+794
+00:49:09,000 --> 00:49:12,000
+est ce que ce qui est pas mal?
+
+795
+00:49:14,000 --> 00:49:18,000
+J'ai entendu Michel dans un bar par mois être content, ça ok, ça rame.
+
+796
+00:49:18,000 --> 00:49:19,000
+Ouais, c'est bon là.
+
+797
+00:49:20,000 --> 00:49:24,000
+Je te disais que sur la deuxième partie des cours, est ce que j'avais.
+
+798
+00:49:24,000 --> 00:49:27,000
+Ce que j'aime bien, c'est les challenges, ce que tu as mis.
+
+799
+00:49:27,000 --> 00:49:29,000
+Tu sais que ta partie théorique.
+
+800
+00:49:29,000 --> 00:49:33,000
+Et puis après, tu mets le challenge pour essayer de trouver, mettre en application ce qu'on a vu un
+
+801
+00:49:33,000 --> 00:49:33,000
+peu plus haut.
+
+802
+00:49:34,000 --> 00:49:34,000
+Je trouve ça.
+
+803
+00:49:34,000 --> 00:49:37,000
+Je trouve ça pas mal et j'ai suivi un de tes conseils.
+
+804
+00:49:37,000 --> 00:49:42,000
+Je me suis mis sur route, mis aussi pour pour pratiquer.
+
+805
+00:49:42,000 --> 00:49:46,000
+C'est plutôt plutôt intéressant parce qu'on apprend pas mal de choses aussi sur route.
+
+806
+00:49:46,000 --> 00:49:52,000
+Donc c'est un conseil qu'on pourrait donner aux étudiants que de justement, il y a forcément toujours
+
+807
+00:49:53,000 --> 00:49:55,000
+une partie théorique à savoir.
+
+808
+00:49:55,000 --> 00:50:00,000
+Mais c'est vrai qu'en cybersécurité il convient de pratiquer et je compte encore ajouter des challenges
+
+809
+00:50:00,000 --> 00:50:01,000
+sur Cipollini pour justement.
+
+810
+00:50:02,000 --> 00:50:05,000
+Déjà ça rend la chose un peu plus intéressante parce qu'on a un but à atteindre.
+
+811
+00:50:05,000 --> 00:50:08,000
+Et puis on est content quand on réussit et en plus on pratique.
+
+812
+00:50:08,000 --> 00:50:10,000
+Donc c'est vraiment tout bénéfique.
+
+813
+00:50:10,000 --> 00:50:16,000
+Et si en plus on peut utiliser des machines virtuelles et autres systèmes vulnérables sur mesure, c'est,
+
+814
+00:50:16,000 --> 00:50:18,000
+je pense effectivement un bon moyen d'apprendre.
+
+815
+00:50:19,000 --> 00:50:20,000
+Ouais, tout à fait tout à fait.
+
+816
+00:50:21,000 --> 00:50:26,000
+Voilà, c'était pour le point aussi tout à fait positif de la gueule de tes formations.
+
+817
+00:50:26,000 --> 00:50:26,000
+Voilà, merci.
+
+818
+00:50:26,000 --> 00:50:27,000
+Merci Guillaume.
+
+819
+00:50:28,000 --> 00:50:29,000
+Je crois que c'est tout pour.
+
+820
+00:50:29,000 --> 00:50:30,000
+Sauf si tu voulais encore rajouter un dernier mot.
+
+821
+00:50:30,000 --> 00:50:31,000
+Je crois que c'est bon en tout.
+
+822
+00:50:31,000 --> 00:50:32,000
+C'est bon, c'est bon.
+
+823
+00:50:32,000 --> 00:50:34,000
+Eh bien, je te remercie beaucoup Guillaume.
+
+824
+00:50:34,000 --> 00:50:35,000
+Et puis il y a la prochaine.
+

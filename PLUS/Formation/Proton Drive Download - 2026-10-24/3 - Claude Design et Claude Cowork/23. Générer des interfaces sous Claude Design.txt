@@ -1,0 +1,257 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 23. Générer des interfaces sous Claude Design.mp4
+# Généré le : 2026-10-26 16:13:38 via Faster-Whisper (base)
+# Durée audio : 25:25 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:05] Alors c'est parti dans cette vidéo, nous allons apprendre à manipuler directement dans
+[00:05 -> 00:06] clôt de design.
+[00:06 -> 00:10] Donc nous allons effectuer des tâches concrètes, ici moi pas par les théories, on va
+[00:10 -> 00:15] ici voir en détail comment se compose l'interface et à quoi ça sert concrètement.
+[00:15 -> 00:22] Donc je vous laisse vous en ici sur le lien clôt de point a, y, slash design et vous
+[00:22 -> 00:25] allez attérir ici dans cette interface.
+[00:25 -> 00:31] À savoir que cet élément, donc c'est outil et disponible seulement à ce jour pour
+[00:31 -> 00:36] les versions payantes parce que vous allez devoir utiliser le modèle aupus 4.7, il me
+[00:36 -> 00:40] semble que les autres modèles de clôt d'ici ne sont pas disponibles.
+[00:40 -> 00:46] Donc on va voir concrètement dans ce vidéo comme je vous le disais, exactement comment
+[00:46 -> 00:48] ça marche pas à pas en partant 2.0.
+[00:48 -> 00:53] Donc je vais vous expliquer ou cliquer ce que chaque bouton fait et surtout pourquoi c'est
+[00:53 -> 00:59] outil et différent de tout ce qu'on a vu jusqu'ici de la part des différents modèles
+[00:59 -> 01:04] d'intelligence artificielle qu'on a ce jour comme j'ai mis ni, tu as le GPT etc.
+[01:04 -> 01:12] Donc avant de rentrer dans la partie pratique et la création de quelque chose de fonctionnel,
+[01:12 -> 01:16] quelques mots sur clôt de design pour bien comprendre dans un premier temps ce que c'est.
+[01:16 -> 01:21] Clôt de design c'est un espace de création visuelle qui tourne sur clôt de, où le modèle
+[01:21 -> 01:23] d'intelligence artificielle d'entropique.
+[01:24 -> 01:28] Mais contrairement ici un simple chat, ici vous êtes dans un environnement de design.
+[01:28 -> 01:34] Vous allez pouvoir voir ce que vous crée en direct, modifier les couleurs, tester des variants
+[01:34 -> 01:37] et surtout exporter ensuite votre résultat.
+[01:37 -> 01:43] Et ce qui est le rang unique à ce jour, c'est que de sous, en fait on utilise clôt de
+[01:43 -> 01:44] code.
+[01:44 -> 01:49] Donc le moteur de code d'entropique, ça veut dire que ce n'est pas juste un générateur de
+[01:49 -> 01:55] joli interface, en fait de joli élément visuelle, ce que vous allez créer, c'est vraiment
+[01:55 -> 02:00] du code fonctionnel que vous allez pouvoir récupérer et utiliser directement par la suite.
+[02:00 -> 02:07] Donc je vous ai montré ici le lien pour y accéder clôt de point a, y, slash design.
+[02:07 -> 02:12] Je crois qu'il n'y a pas de boutons actuellement encore, ça va venir toute façon dans l'interface.
+[02:12 -> 02:19] Donc il va falloir un abonnement premium, donc le modèle pro ou le plan entreprise et vous
+[02:19 -> 02:22] allez pouvoir attirer en cette interface.
+[02:22 -> 02:27] Alors dans la partie pratique, moi pour cette vidéo j'ai choisi de créer quelque chose
+[02:27 -> 02:31] de concret, on va créer un portefolio personnel pour un designer frileance.
+[02:31 -> 02:37] Voilà, c'est un bon exemple ici pratique parce que c'est visuel, on va avoir du contenu et
+[02:37 -> 02:41] surtout on va vouloir plusieurs pages, une page d'accueil, une page projet, une page
+[02:41 -> 02:43] contact.
+[02:43 -> 02:47] Donc quand vous arrivez ici sur clôt de design, vous avez en bas de l'écran un bouton,
+[02:47 -> 02:48] vous allez créer un nouveau projet.
+[02:48 -> 02:53] Donc en fait tout simplement vous allez retrouver en détail dans cette colonne de gauche ici
+[02:53 -> 02:58] la création de votre projet, vous allez avoir quatre options, le prototype.
+[02:58 -> 03:02] Alors ça va être plutôt tout ce qui est site et application, on va retrouver tout ce qui est
+[03:02 -> 03:07] présentation ici dans l'onglet slide deck, on va retrouver from template, ça veut dire
+[03:07 -> 03:12] que ça partit d'un modèle existant et ici on va voir autre.
+[03:12 -> 03:16] Donc voilà, là c'est autre type, on va voir un peu un fort tout ici.
+[03:17 -> 03:21] Donc le projet name, ça va être le nom de votre projet, le design système, ça va
+[03:21 -> 03:25] être ici en fait le fait de choisir un système de design existant à appliquer.
+[03:25 -> 03:30] Donc design système, pour le moment par défaut, on a que celui-ci.
+[03:30 -> 03:36] Si vous en avez déjà créé, vous allez les retrouver dans ce menu des roulants.
+[03:36 -> 03:42] On retrouve ensuite Weyerframe et hideFidelity ici, ce sont deux modes de rendu.
+[03:42 -> 03:48] En fait ici celui de gauche veut dire que c'est un squelette en niveau de gris,
+[03:48 -> 03:51] juste la structure et à droite ici c'est un rendu visuel avec des couleurs,
+[03:51 -> 03:55] une police, des images, voilà.
+[03:55 -> 04:00] Donc on va voir, je pense qu'on va utiliser ce modèle, c'est plus sympa et on va voir
+[04:00 -> 04:05] un rendu qui sera vraiment propre aussi visuellement, c'est tout l'intérêt justement de ce design.
+[04:05 -> 04:10] En haut, sinon on retrouve quatre éléments ici, alors je vais passer rapidement
+[04:10 -> 04:12] récent, ça va être des derniers projets,
+[04:12 -> 04:15] your design ici, ça va être tous vos projets.
+[04:15 -> 04:19] Les exemples ici, vous allez retrouver en fait des exemples fournies par anthropique
+[04:19 -> 04:21] pour pouvoir vous inspirer tout simplement.
+[04:21 -> 04:29] Vous voyez ici Up and Boding, ici je ne sais pas si on joue de cartes ou non, ici c'est
+[04:29 -> 04:32] pour créer des visuels de cartes interactives.
+[04:32 -> 04:36] Donc voilà, et là vous allez retrouver tout un tas d'éléments en fait disponibles par anthropique.
+[04:37 -> 04:42] Ensuite, vous avez design système, là ça va être vos designs sauvegardés tout simplement.
+[04:42 -> 04:49] Donc c'est parti, on va créer ici notre petite application, on reste ici dans prototype.
+[04:49 -> 04:55] Vous allez ici affecter un nom à votre application, par exemple, mon application,
+[04:55 -> 05:02] design système on va laisser par défaut, on va choisir height fidelity ici et on va tout simplement
+[05:02 -> 05:07] cliquer sur create. C'est à partir de là qu'on va dire que justement un clod,
+[05:07 -> 05:12] c'est que l'on souhaite concrètement dans notre projet. Donc on a plusieurs possibilités.
+[05:12 -> 05:17] Soit on ajoute ici des captures d'écran de choses existantes. Donc pour vous inspirer ici,
+[05:17 -> 05:23] demander à clod par exemple de vous inspirer de choses existantes. Vous allez pouvoir ici lui
+[05:23 -> 05:30] donner du code ici, existant d'une application, ici un fichier Figma et ici, alors ici ça va être
+[05:30 -> 05:34] tout ce qui est système de design existant en fait.
+[05:35 -> 05:39] C'est notamment si vous avez déjà une charte graphique définie dans clod, vous allez pouvoir
+[05:39 -> 05:46] la lier ici et vous allez retrouver la barque classique de prompt à savoir que ici vous allez
+[05:46 -> 05:53] consommer du détocaine avec oppus 4.7 actuellement. Donc attention ça consomme pas mal.
+[05:53 -> 05:58] Donc je vous conseille de vérifier de temps en temps un petit peu l'utilisation. Donc on va ici
+[05:58 -> 06:09] lancer notre projet. Alors je veux créer, donc on va être ici, on va détailler très, on va bien
+[06:09 -> 06:15] détailler ici notre premier prompt, l'objectif c'est d'avoir un premier résultat sympa des le
+[06:15 -> 06:21] premier prompt. Donc pour ma part ici je veux créer un portfolio pour un designer, un freelance spécialisé
+[06:21 -> 06:39] en identité de marque. Le ton doit être élégant et minimaliste avec une palette sombre.
+[06:39 -> 06:49] Donc là on va lui spécifier qu'il me faut donc il me faut donc qu'une page d'accueil avec une
+[06:49 -> 07:06] phrase d'accroche et une liste de services, une page hogé avec des vignettes et une page de contact.
+[07:06 -> 07:14] On va pouvoir lancer directement ces parties. Donc on va avoir clod code ici qui vient
+[07:14 -> 07:22] qui va venir interagir avec notre code design ici. Donc il va vous poser des questions. Vous allez
+[07:22 -> 07:27] vous allez avoir ici un portfolio designer freelance, quelques questions non du designer ici,
+[07:27 -> 07:33] ce qui apparaîtra sur le portfolio, on va retrer la phrase accroche, la liste des services, ici
+[07:33 -> 07:39] sur fonsombre, quel touche de couleur vous parle plus, le style ici, le nombre de projets etc.
+[07:39 -> 07:46] Nous là c'est quelque chose qui se différencie concrètement par rapport à un clod code. Toutes ces questions en
+[07:46 -> 07:52] fait vous n'allez pas les avoir dans un clod code classique et c'est ce qui va créer justement un
+[07:52 -> 08:00] système vraiment unique donc le design ici. Donc c'est parti on va essayer de remplir ça assez rapidement donc non du
+[08:00 -> 08:10] designer alors là je mette un exemple studio, je mette mon studio ici en phrase d'accroche on va me
+[08:10 -> 08:22] noter alors designer d'identité de marque qui donne envie de regarder de fois. On va retrouver ensuite
+[08:22 -> 08:35] la liste des services donc là vous allez é numérer la liste de vos services, identité de marque logo logo type,
+[08:35 -> 08:43] qu'est ce qu'on va mettre d'autres chartes graphiques, direction artistique.
+[08:43 -> 08:51] Coulard accent ici alors pour quelque chose de délégant et sombre je vais recommander ici alors
+[08:51 -> 08:56] comment ça s'appelait ici on a hors chaud blanc assez, ter brûlé je pense ter brûlé pas mal,
+[08:56 -> 09:03] là c'est quelque chose de chaud sinon on a hors chaud qui peut être pas mal justement en style typographique
+[09:03 -> 09:10] on va utiliser cerif élégant ici donc là c'est vraiment parfait pour notre identité
+[09:10 -> 09:17] visuelle ça c'est quelque chose de très bien le nombre de projets à afficher alors en fait ici on
+[09:17 -> 09:23] va en afficher 6 voilà on va pas surcharger non plus le style de mise en page on va rester sur
+[09:23 -> 09:30] éditorial ici en fait ça va être le style qui impressionne notamment pour ce qui est portefolio
+[09:30 -> 09:36] de design voilà je vais je vous laisse en tout cas si vous souhaitez tester différents styles vous
+[09:36 -> 09:43] allez pouvoir modifier aussi par la suite sans souci donc voilà pour le portefolio ici moi je
+[09:43 -> 09:50] vais utiliser ce style on retrouve ensuite non de projet alors là c'est optionnel vous voyez donc là on
+[09:50 -> 09:58] va pas mettre un faute contact alors on va mettre contact à rebas mon studio mon studio point et
+[09:58 -> 10:03] faire et éléments supplémentaires qu'est ce qu'on peut cocher ici par exemple une section
+[10:03 -> 10:13] à propos à le mode de animation d'entrée mode clair sombre ça c'est intéressant on va mettre aussi
+[10:13 -> 10:24] animation d'entrée élaborer et là vous allez avoir quelque chose vraiment de très intéressant le reste on
+[10:24 -> 10:28] peut mettre les deux là finalement aussi tout à son bon même si on n'a pas de témoignage et là on va
+[10:28 -> 10:32] pouvoir cliquer sur continuer et là clode code va pouvoir commencer la création directement de son
+[10:32 -> 10:41] design vous allez pouvoir suivre en direct le process à gauche il va cocher ici une fois que et bien
+[10:41 -> 10:45] les différentes étapes seront terminées donc là il est en train d'écrire vous voyez il est en train d'écrire
+[10:45 -> 10:56] le fichier ici portefolio point html donc là on va se retrouver directement dans le dans le résultat donc
+[10:56 -> 11:01] nous y voilà ici clode à terminée de charger ce qu'on lui a demandé de faire donc on va voir
+[11:01 -> 11:07] récapicier avec les pages interactives détail de finition etc donc il va même nous suggérer ici
+[11:07 -> 11:13] différentes choses vous allez retrouver ici une fenêtre de prévisualisation au centre de l'écran donc
+[11:13 -> 11:19] là c'est pas juste une image c'est vraiment votre site c'est vraiment votre site qui va tourner vous
+[11:19 -> 11:25] voyez ici donc il est vraiment fonctionnel et complet par rapport à ce qu'on lui a demandé on a donc un
+[11:25 -> 11:32] anglais accueille notre anglais projet ici et notre anglais contact première fonctionnalité très
+[11:32 -> 11:37] sympathique c'est ce qu'on appelle le panneau twix vous allez le retrouver ici donc par défaut il est
+[11:37 -> 11:42] cocher et en fait vous allez avoir ici un petit temps cadré avec des modifs que vous allez pouvoir
+[11:42 -> 11:50] directement est bien incorporé à votre design les choix qui sont ici montrés ce sont les choix
+[11:50 -> 11:56] que clode a fait pendant la génération vous pouvez les modifier instantanément sans retaper ici
+[11:56 -> 12:01] quoi que ce soit dans le chat donc par exemple si je sélectionne une nouvelle couleur avec un ton
+[12:01 -> 12:09] violet vous voyez on voit toute la la modification en direct dans notre design la typographie c'est pareil
+[12:09 -> 12:15] donc là par exemple si je change de typographie vous voyez ça change concrètement sur notre site et
+[12:15 -> 12:21] vous allez retrouver ici le layout du projet donc on peut tester si tout est fonctionnel on lui a
+[12:21 -> 12:26] demandé un mode sombre et clair vous voyez ici on clique dessus avec un petit un petit effet en fait
+[12:26 -> 12:32] quand on change du mode ici donc c'est vraiment très sympathique on a vraiment des sites qui font
+[12:32 -> 12:39] très professionnels et qui demandaient au par avant vraiment des techniques assez poucet justement
+[12:39 -> 12:44] pour pouvoir arriver à ce genre de résultats donc encore une fois la puissance du twix c'est si c'est que
+[12:44 -> 12:51] vous pouvez modifier certaines choses notamment ici la couleur prédominante de votre site la typographie
+[12:51 -> 12:57] sans repasser par le chat donc ça ne consomme pas ici de toquien donc on retrouve quoi comme
+[12:57 -> 13:03] autre option on va retrouver ici dans l'interface un petit bouton pour revenir en arrière là ça va
+[13:03 -> 13:09] revenir ici dans le chat en arrière ici vous allez avoir un petit message pour recharger en fait ça va
+[13:09 -> 13:15] recharger votre prompt pour avoir ici une nouvelle idée en fait ça va clôt va vous proposer une
+[13:15 -> 13:21] nouvelle idée par rapport au prompt initial ensuite donc twix on l'a vu on a commune ici c'est pour
+[13:21 -> 13:27] ajouter des petits postites tout simplement des postites virtuels ici donc c'est utile si vous
+[13:27 -> 13:33] travaillez notamment en équipe ou si vous voulez noter des retours voilà par exemple ici et vous tapé
+[13:33 -> 13:41] un commentaire on va taper ici c'est une toute l'ode et maintenant alors là ce qui nous a
+[13:41 -> 13:46] fait c'est qu'il nous a modifié la ligne d'accroche avec le texte que j'ai tapé donc si je
+[13:46 -> 13:52] recharge ici la version on va avoir la dernière version voilà avec mon commentaire ici bon ça n'a
+[13:52 -> 13:58] plus de sens mais c'est pas grave on retrouve ensuite le mode d'édition direct donc si je clique dessus
+[13:58 -> 14:04] ici vous allez pouvoir en fait expliquer sur n'importe quel texte de la page puis le modifier
+[14:05 -> 14:11] voilà par par un autre très un autre texte pardon ajuster sa phrase voyez donc par exemple si je
+[14:11 -> 14:18] clique ici sur designer disantité je vais avoir ici toutes les options de mon texte vraiment comme un
+[14:18 -> 14:24] constructeur ici de site internet avec tous les options disponibles sans passer par du code vous avez
+[14:24 -> 14:31] ici la police la taille la couleur etc etc et ça vraiment pour tous les éléments de votre site on
+[14:31 -> 14:36] retrouve ensuite le mode de dessin alors ici c'est un mode de dessin à m'a lever vous allez
+[14:36 -> 14:41] pouvoir dessiner un cercle des flèches des éléments et ensuite taper dans le chat en fait ce que vous
+[14:41 -> 14:54] voulez changer à ces trois droits précis admettons ici hop je l'entourais hop voir les projets je
+[14:54 -> 15:02] peux appuyer sur donc cent ici pour envoyer donc là il a trouvé le lien il va nous demander je pense qu'est
+[15:02 -> 15:09] ce qu'on souhaite faire donc il a une entraîne d'analyzer l'image donc ça c'est vraiment voilà le
+[15:09 -> 15:15] mode dessin c'est pour montrer un élément à Claude donc là voilà il a détecté que c'était voir le
+[15:15 -> 15:21] projet ok et par contre là il voilà il joue le transformé ce bouton en remplacant le sim solien par un
+[15:21 -> 15:26] contour oval donc là il nous a proposé de modifier une modification il n'est pas forcément demandé on
+[15:26 -> 15:31] peut annuler on peut revenir en arrière si on souhaite mais en tout cas ce mode dessin est très sympathique en
+[15:31 -> 15:37] fait ça permet d'éviter dans le chat de dire à cet endroit il y a un texte qui me plaît pas je
+[15:37 -> 15:45] le modifie etc c'est plus rapide on va voir le niveau de zoom ici du hop de votre site on part des
+[15:45 -> 15:54] faux on est sur 100% donc bon on va laisser sur 100% ici à droite on va voir un mode alors il est un
+[15:54 -> 16:00] menu avec plusieurs options d'affichage vous allez retrouver donc full screen pour plein écran vous allez
+[16:00 -> 16:06] retrouver new tab pour nouvelle anglais vu mobile aussi alors ici si je clique par exemple sur full
+[16:06 -> 16:12] screen donc là bon là ça va rien changer pour vous du tout à son et voilà c'est pour avoir votre
+[16:12 -> 16:18] votre site en plein écran ici vous allez retrouver nouvelle anglais ici et en fait vous allez avoir
+[16:18 -> 16:25] votre site ici dans un nouvel anglais là on va pouvoir le voir directement en direct donc est-ce
+[16:25 -> 16:31] que tout est fonctionnel les boutons sont cliquables ici tout est cliquable c'est rapide c'est réactif
+[16:31 -> 16:39] et puis il a respecté ce que je lui ai demandé à savoir ici donc quelque chose qui ressemble à
+[16:39 -> 16:45] importe folieux à l'univers sombre ici avec ma couleur violet voilà globalement un petit peu les
+[16:45 -> 16:50] différentes options qu'on a dans ce menu concernant nos modifications alors on va voir maintenant la
+[16:50 -> 16:54] notion de système de design donc là ça va être intéressant en fait si vous avez quelque chose qui
+[16:54 -> 16:59] vous plaît ici en termes de design à savoir la typographie on va retrouver tout ce qui est
+[16:59 -> 17:05] les couleurs utilisées les tailles du texte des textes ici les styles des boutons etc donc ce qu'on
+[17:05 -> 17:16] peut faire ici on peut demander tout simplement à Claude de générer alors génère un système
+[17:16 -> 17:29] de design à partir de ce porte folieux on va pouvoir envoyer donc Claude va analyser tout le
+[17:29 -> 17:34] design qu'on a fait donc il a fait plutôt il va regarder les couleurs utilisées parce que la pas
+[17:34 -> 17:40] exemple j'utilisez du violet donc j'ai modifié ici la couleur les polies les styles de composants
+[17:40 -> 17:45] et il va construire automatiquement le système de design qui correspond qui va pouvoir être ensuite
+[17:45 -> 17:52] réutilisé par la suite en définition ici un système de design en fait c'est un document de
+[17:52 -> 17:57] référence qui va regrouper les règles visuels d'un projet donc vous allez retrouver dedans tout ce
+[17:57 -> 18:06] qui est couleur je vous comme je le disais les polies les styles de boutons etc donc là il est en
+[18:06 -> 18:11] train de faire son travail l'idée c'est que nous allons ensuite aller dans la page d'accueil et en
+[18:11 -> 18:16] fait on va retrouver tous les designs systèmes qu'on a créé et sauf garder et ça va nous permettre
+[18:16 -> 18:20] justement de les utiliser pour d'autres projets bien son d'autres projets créés à partir d'un
+[18:20 -> 18:27] design système existant et nous voilà donc avec le résultat donc le résultat est sous la forme ici en
+[18:27 -> 18:36] fait de dongle qui regroupe en fait les designs donc le design ici de votre application donc de
+[18:36 -> 18:41] votre projet on va retrouver ici tout ce qui touche au logo et à la marque donc ici avec des
+[18:41 -> 18:47] différentes tailles de logo tout ce qui touche à l'invigation au bouton ici au label on va retrouver
+[18:47 -> 18:54] les composants donc les composants de formulaire car de service vignettes témoignages statistiques et bien
+[18:54 -> 18:59] entendu tout ça ça va être adaptable selon votre projet par exemple ici moi j'ai carte de service
+[18:59 -> 19:04] parce que dans mon projet j'avais dicté que je souhaitais des cartes de service mais c'est pas le cas
+[19:04 -> 19:10] pour tout le monde les statistiques typographies ici et bien entendu vous allez pouvoir ensuite demander à
+[19:10 -> 19:16] Claude de par exemple modifier un élément dans un élément particulier par exemple ici mon
+[19:16 -> 19:22] formulaire si je souhaite avoir une autre type de police je peux lui stipuler de modifier dans mon
+[19:22 -> 19:29] design système la police en question donc maintenant que vous avez créé votre propre design système
+[19:29 -> 19:35] vous allez pouvoir le l'importer par défaut dans votre page d'accueil et maintenant quand vous
+[19:35 -> 19:39] allez créer un projet vous allez pouvoir l'utiliser donc pour se faire vous allez cliquer sur
+[19:39 -> 19:47] export ici et on va télécharger en fait le projet dans un fichier zip ici on revient sur
+[19:47 -> 19:54] l'appage d'accueil on clique sur design système create ici et en fait ici vous allez pouvoir sélectionner
+[19:54 -> 20:01] un dossier donc moi je vais sélectionner alors je vais tout simplement déplacer le fichier ici mon
+[20:01 -> 20:09] application proto point zip donc ici logo à 7 font donc ici tout ce qui est police etc on va
+[20:09 -> 20:14] cliquer sur continuez pour générer et alors ici ça met un petit peu de temps donc vous allez
+[20:14 -> 20:19] pouvoir cliquer sur générer ensuite et vous allez avoir ensuite votre design système qui va être
+[20:19 -> 20:26] intégrée en fait et bien directement à votre Claude design donc ici j'ai passé un élément important
+[20:26 -> 20:31] c'est tout ce qui est export vous allez pouvoir exporter votre projet en fichier zip donc tout le
+[20:31 -> 20:37] projet que ce soit html css et javascript donc tout le code du projet ici dans un seul dossier et
+[20:37 -> 20:44] ensuite le déposer par exemple sur votre hébergeur au steamer ou un autre hébergeur et ensuite
+[20:44 -> 20:50] vous allez pouvoir mettre en ligne votre site votre application ensuite on a ici export à spdf donc
+[20:50 -> 20:55] ça va être une version statique page par page donc là c'est intéressant si par exemple vous souhaitez
+[20:55 -> 21:01] envoyer une maquette un client avant de passer directement à la validation le powerpoint donc là ça va
+[21:01 -> 21:08] être donc ça va être des slides quand va ici ça va être donc si vous continuez à travailler là
+[21:08 -> 21:13] bas notamment pour tout ce qui est mis en forme final et Claude code ici notamment ça va nous permettre
+[21:13 -> 21:21] justement d'utiliser Claude pour améliorer et créer d'autres fonctionnités pour notre site donc en
+[21:21 -> 21:30] pratique ici si je clique sur hduff tout Claude code en fait vous allez avoir ici une commande
+[21:30 -> 21:36] spécial générée par Claude donc sur une sorte d'instruction qui dit à Claude code lisse
+[21:36 -> 21:42] officier de design récupère les informations donc couleur police etc et utilise les comes références
+[21:42 -> 21:51] pour coder et bien la vraie application donc beaucoup de personnes en fait utilisent vont utiliser je
+[21:51 -> 21:58] pense Claude design pour tout ce qui est justement design et ensuite ils vont importer le design de leur
+[21:58 -> 22:05] application d'un Claude code pour passer un développement un peu plus poussé de leur application et
+[22:05 -> 22:14] comme ça on n'a vraiment pas de perte d'informations entre les deux sinon là l'option que moi que j'utilise
+[22:14 -> 22:19] là que j'ai déjà utilisé c'est vraiment l'export en fichés zip et ensuite d'un Claude code en fait tout
+[22:19 -> 22:26] simplement je vais intégrer mon fichés zip d'un Claude donc là par exemple je peux le faire et donc là je
+[22:26 -> 22:33] ouvert une fenêtre Claude code je vais pouvoir lui intégrer directement le et bien le projet donc je
+[22:33 -> 22:40] lui envoie ici le fichés zip et l'intérêt ici justement c'est que et bien je vais pouvoir travailler en
+[22:40 -> 22:47] local directement depuis ici mon terminal et je vais pouvoir continuer à développer dessus avec des
+[22:47 -> 22:53] instructions à donner ici à Claude code et tant que je suis ici dans Claude code je vais pouvoir aussi
+[22:53 -> 23:01] vous montrer quelque chose qui est important alors à connaître donc je vais ouvrir les paramètres de mon
+[23:01 -> 23:08] compte ici utilisation et en fait ce qu'il faut savoir pour Claude design c'est que vous allez utiliser un
+[23:08 -> 23:16] cota séparé de votre abonnement Claude habituel donc c'est pas le même compteur que les conversations
+[23:16 -> 23:22] classiques en fait vous pouvez voir votre utilisation ici dans les paramètres directement donc c'est dans
+[23:22 -> 23:28] l'application pardon ordinateur je sais pas si sur le site vous avez accès et dans les paramètres
+[23:28 -> 23:39] ici dans utilisation mais à savoir garder en tête que ici en fait donc les deux quotas ne se
+[23:39 -> 23:45] cannibalise pas si vous épuisez ici votre cota de Claude design vous pouvez quand même accéder à
+[23:45 -> 23:52] Claude normal sans problème donc pour finir pour conclure comme je vous le disais en début de vidéo
+[23:52 -> 23:59] attention à la consommation de Claude design il utilise aux plus quatre points 7 ici j'ai utilisé
+[23:59 -> 24:06] alors là c'est un compte ici pour la c'est un autre compte que j'utilise pour Claude il a utilisé 50%
+[24:06 -> 24:11] juste en truc qui m'est pour la génération du projet qu'on a fait pour cette vidéo donc c'est vraiment
+[24:11 -> 24:17] pour vous montrer oui c'est puissant mais attention vous allez vraiment vite atteindre ici la limite
+[24:17 -> 24:27] alors là ça risette je sais pas tous les cométences ici on peut cliquer alors là c'est une limite
+[24:27 -> 24:33] ép de madaire en plus vous voyez donc j'ai l'impression que ça consomme énormément de token
+[24:33 -> 24:39] donc mon conseil c'est lorsque vous commencez à un projet lancé d'abord une version simple on va l'idée
+[24:39 -> 24:45] la direction globale avant de rentrer dans les décilles et les variantes vous allez économiser du
+[24:45 -> 24:52] quota donc pour le moment en fait moi je fonctionnais un petit peu comme ça et sinon ce que j'ai
+[24:52 -> 24:58] dit en conclusion c'est que globalement donc c'est un très bon outil Claude design ça va faire
+[24:58 -> 25:04] sauter un petit peu toutes les phases de prototype à génial de certains projets pour arriver directement
+[25:04 -> 25:08] à quelque chose d'exploitable aujourd'hui je sais pas si c'est parfait il y a forcément des
+[25:08 -> 25:16] imperfections déjà ça consomme énormément sur votre plan d'abonnement mais globalement le rapport
+[25:16 -> 25:22] en résultat est quand même impressionnant pour avoir des vous lavez vu si en direct des résultats
+[25:22 -> 25:25] très satisfaisant rapidement
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors c'est parti dans cette vidéo, nous allons apprendre à manipuler directement dans clôt de design. Donc nous allons effectuer des tâches concrètes, ici moi pas par les théories, on va ici voir en détail comment se compose l'interface et à quoi ça sert concrètement. Donc je vous laisse vous en ici sur le lien clôt de point a, y, slash design et vous allez attérir ici dans cette interface. À savoir que cet élément, donc c'est outil et disponible seulement à ce jour pour les versions payantes parce que vous allez devoir utiliser le modèle aupus 4.7, il me semble que les autres modèles de clôt d'ici ne sont pas disponibles. Donc on va voir concrètement dans ce vidéo comme je vous le disais, exactement comment ça marche pas à pas en partant 2.0. Donc je vais vous expliquer ou cliquer ce que chaque bouton fait et surtout pourquoi c'est outil et différent de tout ce qu'on a vu jusqu'ici de la part des différents modèles d'intelligence artificielle qu'on a ce jour comme j'ai mis ni, tu as le GPT etc. Donc avant de rentrer dans la partie pratique et la création de quelque chose de fonctionnel, quelques mots sur clôt de design pour bien comprendre dans un premier temps ce que c'est. Clôt de design c'est un espace de création visuelle qui tourne sur clôt de, où le modèle d'intelligence artificielle d'entropique. Mais contrairement ici un simple chat, ici vous êtes dans un environnement de design. Vous allez pouvoir voir ce que vous crée en direct, modifier les couleurs, tester des variants et surtout exporter ensuite votre résultat. Et ce qui est le rang unique à ce jour, c'est que de sous, en fait on utilise clôt de code. Donc le moteur de code d'entropique, ça veut dire que ce n'est pas juste un générateur de joli interface, en fait de joli élément visuelle, ce que vous allez créer, c'est vraiment du code fonctionnel que vous allez pouvoir récupérer et utiliser directement par la suite. Donc je vous ai montré ici le lien pour y accéder clôt de point a, y, slash design. Je crois qu'il n'y a pas de boutons actuellement encore, ça va venir toute façon dans l'interface. Donc il va falloir un abonnement premium, donc le modèle pro ou le plan entreprise et vous allez pouvoir attirer en cette interface. Alors dans la partie pratique, moi pour cette vidéo j'ai choisi de créer quelque chose de concret, on va créer un portefolio personnel pour un designer frileance. Voilà, c'est un bon exemple ici pratique parce que c'est visuel, on va avoir du contenu et surtout on va vouloir plusieurs pages, une page d'accueil, une page projet, une page contact. Donc quand vous arrivez ici sur clôt de design, vous avez en bas de l'écran un bouton, vous allez créer un nouveau projet. Donc en fait tout simplement vous allez retrouver en détail dans cette colonne de gauche ici la création de votre projet, vous allez avoir quatre options, le prototype. Alors ça va être plutôt tout ce qui est site et application, on va retrouver tout ce qui est présentation ici dans l'onglet slide deck, on va retrouver from template, ça veut dire que ça partit d'un modèle existant et ici on va voir autre. Donc voilà, là c'est autre type, on va voir un peu un fort tout ici. Donc le projet name, ça va être le nom de votre projet, le design système, ça va être ici en fait le fait de choisir un système de design existant à appliquer. Donc design système, pour le moment par défaut, on a que celui-ci. Si vous en avez déjà créé, vous allez les retrouver dans ce menu des roulants. On retrouve ensuite Weyerframe et hideFidelity ici, ce sont deux modes de rendu. En fait ici celui de gauche veut dire que c'est un squelette en niveau de gris, juste la structure et à droite ici c'est un rendu visuel avec des couleurs, une police, des images, voilà. Donc on va voir, je pense qu'on va utiliser ce modèle, c'est plus sympa et on va voir un rendu qui sera vraiment propre aussi visuellement, c'est tout l'intérêt justement de ce design. En haut, sinon on retrouve quatre éléments ici, alors je vais passer rapidement récent, ça va être des derniers projets, your design ici, ça va être tous vos projets. Les exemples ici, vous allez retrouver en fait des exemples fournies par anthropique pour pouvoir vous inspirer tout simplement. Vous voyez ici Up and Boding, ici je ne sais pas si on joue de cartes ou non, ici c'est pour créer des visuels de cartes interactives. Donc voilà, et là vous allez retrouver tout un tas d'éléments en fait disponibles par anthropique. Ensuite, vous avez design système, là ça va être vos designs sauvegardés tout simplement. Donc c'est parti, on va créer ici notre petite application, on reste ici dans prototype. Vous allez ici affecter un nom à votre application, par exemple, mon application, design système on va laisser par défaut, on va choisir height fidelity ici et on va tout simplement cliquer sur create. C'est à partir de là qu'on va dire que justement un clod, c'est que l'on souhaite concrètement dans notre projet. Donc on a plusieurs possibilités. Soit on ajoute ici des captures d'écran de choses existantes. Donc pour vous inspirer ici, demander à clod par exemple de vous inspirer de choses existantes. Vous allez pouvoir ici lui donner du code ici, existant d'une application, ici un fichier Figma et ici, alors ici ça va être tout ce qui est système de design existant en fait. C'est notamment si vous avez déjà une charte graphique définie dans clod, vous allez pouvoir la lier ici et vous allez retrouver la barque classique de prompt à savoir que ici vous allez consommer du détocaine avec oppus 4.7 actuellement. Donc attention ça consomme pas mal. Donc je vous conseille de vérifier de temps en temps un petit peu l'utilisation. Donc on va ici lancer notre projet. Alors je veux créer, donc on va être ici, on va détailler très, on va bien détailler ici notre premier prompt, l'objectif c'est d'avoir un premier résultat sympa des le premier prompt. Donc pour ma part ici je veux créer un portfolio pour un designer, un freelance spécialisé en identité de marque. Le ton doit être élégant et minimaliste avec une palette sombre. Donc là on va lui spécifier qu'il me faut donc il me faut donc qu'une page d'accueil avec une phrase d'accroche et une liste de services, une page hogé avec des vignettes et une page de contact. On va pouvoir lancer directement ces parties. Donc on va avoir clod code ici qui vient qui va venir interagir avec notre code design ici. Donc il va vous poser des questions. Vous allez vous allez avoir ici un portfolio designer freelance, quelques questions non du designer ici, ce qui apparaîtra sur le portfolio, on va retrer la phrase accroche, la liste des services, ici sur fonsombre, quel touche de couleur vous parle plus, le style ici, le nombre de projets etc. Nous là c'est quelque chose qui se différencie concrètement par rapport à un clod code. Toutes ces questions en fait vous n'allez pas les avoir dans un clod code classique et c'est ce qui va créer justement un système vraiment unique donc le design ici. Donc c'est parti on va essayer de remplir ça assez rapidement donc non du designer alors là je mette un exemple studio, je mette mon studio ici en phrase d'accroche on va me noter alors designer d'identité de marque qui donne envie de regarder de fois. On va retrouver ensuite la liste des services donc là vous allez é numérer la liste de vos services, identité de marque logo logo type, qu'est ce qu'on va mettre d'autres chartes graphiques, direction artistique. Coulard accent ici alors pour quelque chose de délégant et sombre je vais recommander ici alors comment ça s'appelait ici on a hors chaud blanc assez, ter brûlé je pense ter brûlé pas mal, là c'est quelque chose de chaud sinon on a hors chaud qui peut être pas mal justement en style typographique on va utiliser cerif élégant ici donc là c'est vraiment parfait pour notre identité visuelle ça c'est quelque chose de très bien le nombre de projets à afficher alors en fait ici on va en afficher 6 voilà on va pas surcharger non plus le style de mise en page on va rester sur éditorial ici en fait ça va être le style qui impressionne notamment pour ce qui est portefolio de design voilà je vais je vous laisse en tout cas si vous souhaitez tester différents styles vous allez pouvoir modifier aussi par la suite sans souci donc voilà pour le portefolio ici moi je vais utiliser ce style on retrouve ensuite non de projet alors là c'est optionnel vous voyez donc là on va pas mettre un faute contact alors on va mettre contact à rebas mon studio mon studio point et faire et éléments supplémentaires qu'est ce qu'on peut cocher ici par exemple une section à propos à le mode de animation d'entrée mode clair sombre ça c'est intéressant on va mettre aussi animation d'entrée élaborer et là vous allez avoir quelque chose vraiment de très intéressant le reste on peut mettre les deux là finalement aussi tout à son bon même si on n'a pas de témoignage et là on va pouvoir cliquer sur continuer et là clode code va pouvoir commencer la création directement de son design vous allez pouvoir suivre en direct le process à gauche il va cocher ici une fois que et bien les différentes étapes seront terminées donc là il est en train d'écrire vous voyez il est en train d'écrire le fichier ici portefolio point html donc là on va se retrouver directement dans le dans le résultat donc nous y voilà ici clode à terminée de charger ce qu'on lui a demandé de faire donc on va voir récapicier avec les pages interactives détail de finition etc donc il va même nous suggérer ici différentes choses vous allez retrouver ici une fenêtre de prévisualisation au centre de l'écran donc là c'est pas juste une image c'est vraiment votre site c'est vraiment votre site qui va tourner vous voyez ici donc il est vraiment fonctionnel et complet par rapport à ce qu'on lui a demandé on a donc un anglais accueille notre anglais projet ici et notre anglais contact première fonctionnalité très sympathique c'est ce qu'on appelle le panneau twix vous allez le retrouver ici donc par défaut il est cocher et en fait vous allez avoir ici un petit temps cadré avec des modifs que vous allez pouvoir directement est bien incorporé à votre design les choix qui sont ici montrés ce sont les choix que clode a fait pendant la génération vous pouvez les modifier instantanément sans retaper ici quoi que ce soit dans le chat donc par exemple si je sélectionne une nouvelle couleur avec un ton violet vous voyez on voit toute la la modification en direct dans notre design la typographie c'est pareil donc là par exemple si je change de typographie vous voyez ça change concrètement sur notre site et vous allez retrouver ici le layout du projet donc on peut tester si tout est fonctionnel on lui a demandé un mode sombre et clair vous voyez ici on clique dessus avec un petit un petit effet en fait quand on change du mode ici donc c'est vraiment très sympathique on a vraiment des sites qui font très professionnels et qui demandaient au par avant vraiment des techniques assez poucet justement pour pouvoir arriver à ce genre de résultats donc encore une fois la puissance du twix c'est si c'est que vous pouvez modifier certaines choses notamment ici la couleur prédominante de votre site la typographie sans repasser par le chat donc ça ne consomme pas ici de toquien donc on retrouve quoi comme autre option on va retrouver ici dans l'interface un petit bouton pour revenir en arrière là ça va revenir ici dans le chat en arrière ici vous allez avoir un petit message pour recharger en fait ça va recharger votre prompt pour avoir ici une nouvelle idée en fait ça va clôt va vous proposer une nouvelle idée par rapport au prompt initial ensuite donc twix on l'a vu on a commune ici c'est pour ajouter des petits postites tout simplement des postites virtuels ici donc c'est utile si vous travaillez notamment en équipe ou si vous voulez noter des retours voilà par exemple ici et vous tapé un commentaire on va taper ici c'est une toute l'ode et maintenant alors là ce qui nous a fait c'est qu'il nous a modifié la ligne d'accroche avec le texte que j'ai tapé donc si je recharge ici la version on va avoir la dernière version voilà avec mon commentaire ici bon ça n'a plus de sens mais c'est pas grave on retrouve ensuite le mode d'édition direct donc si je clique dessus ici vous allez pouvoir en fait expliquer sur n'importe quel texte de la page puis le modifier voilà par par un autre très un autre texte pardon ajuster sa phrase voyez donc par exemple si je clique ici sur designer disantité je vais avoir ici toutes les options de mon texte vraiment comme un constructeur ici de site internet avec tous les options disponibles sans passer par du code vous avez ici la police la taille la couleur etc etc et ça vraiment pour tous les éléments de votre site on retrouve ensuite le mode de dessin alors ici c'est un mode de dessin à m'a lever vous allez pouvoir dessiner un cercle des flèches des éléments et ensuite taper dans le chat en fait ce que vous voulez changer à ces trois droits précis admettons ici hop je l'entourais hop voir les projets je peux appuyer sur donc cent ici pour envoyer donc là il a trouvé le lien il va nous demander je pense qu'est ce qu'on souhaite faire donc il a une entraîne d'analyzer l'image donc ça c'est vraiment voilà le mode dessin c'est pour montrer un élément à Claude donc là voilà il a détecté que c'était voir le projet ok et par contre là il voilà il joue le transformé ce bouton en remplacant le sim solien par un contour oval donc là il nous a proposé de modifier une modification il n'est pas forcément demandé on peut annuler on peut revenir en arrière si on souhaite mais en tout cas ce mode dessin est très sympathique en fait ça permet d'éviter dans le chat de dire à cet endroit il y a un texte qui me plaît pas je le modifie etc c'est plus rapide on va voir le niveau de zoom ici du hop de votre site on part des faux on est sur 100% donc bon on va laisser sur 100% ici à droite on va voir un mode alors il est un menu avec plusieurs options d'affichage vous allez retrouver donc full screen pour plein écran vous allez retrouver new tab pour nouvelle anglais vu mobile aussi alors ici si je clique par exemple sur full screen donc là bon là ça va rien changer pour vous du tout à son et voilà c'est pour avoir votre votre site en plein écran ici vous allez retrouver nouvelle anglais ici et en fait vous allez avoir votre site ici dans un nouvel anglais là on va pouvoir le voir directement en direct donc est-ce que tout est fonctionnel les boutons sont cliquables ici tout est cliquable c'est rapide c'est réactif et puis il a respecté ce que je lui ai demandé à savoir ici donc quelque chose qui ressemble à importe folieux à l'univers sombre ici avec ma couleur violet voilà globalement un petit peu les différentes options qu'on a dans ce menu concernant nos modifications alors on va voir maintenant la notion de système de design donc là ça va être intéressant en fait si vous avez quelque chose qui vous plaît ici en termes de design à savoir la typographie on va retrouver tout ce qui est les couleurs utilisées les tailles du texte des textes ici les styles des boutons etc donc ce qu'on peut faire ici on peut demander tout simplement à Claude de générer alors génère un système de design à partir de ce porte folieux on va pouvoir envoyer donc Claude va analyser tout le design qu'on a fait donc il a fait plutôt il va regarder les couleurs utilisées parce que la pas exemple j'utilisez du violet donc j'ai modifié ici la couleur les polies les styles de composants et il va construire automatiquement le système de design qui correspond qui va pouvoir être ensuite réutilisé par la suite en définition ici un système de design en fait c'est un document de référence qui va regrouper les règles visuels d'un projet donc vous allez retrouver dedans tout ce qui est couleur je vous comme je le disais les polies les styles de boutons etc donc là il est en train de faire son travail l'idée c'est que nous allons ensuite aller dans la page d'accueil et en fait on va retrouver tous les designs systèmes qu'on a créé et sauf garder et ça va nous permettre justement de les utiliser pour d'autres projets bien son d'autres projets créés à partir d'un design système existant et nous voilà donc avec le résultat donc le résultat est sous la forme ici en fait de dongle qui regroupe en fait les designs donc le design ici de votre application donc de votre projet on va retrouver ici tout ce qui touche au logo et à la marque donc ici avec des différentes tailles de logo tout ce qui touche à l'invigation au bouton ici au label on va retrouver les composants donc les composants de formulaire car de service vignettes témoignages statistiques et bien entendu tout ça ça va être adaptable selon votre projet par exemple ici moi j'ai carte de service parce que dans mon projet j'avais dicté que je souhaitais des cartes de service mais c'est pas le cas pour tout le monde les statistiques typographies ici et bien entendu vous allez pouvoir ensuite demander à Claude de par exemple modifier un élément dans un élément particulier par exemple ici mon formulaire si je souhaite avoir une autre type de police je peux lui stipuler de modifier dans mon design système la police en question donc maintenant que vous avez créé votre propre design système vous allez pouvoir le l'importer par défaut dans votre page d'accueil et maintenant quand vous allez créer un projet vous allez pouvoir l'utiliser donc pour se faire vous allez cliquer sur export ici et on va télécharger en fait le projet dans un fichier zip ici on revient sur l'appage d'accueil on clique sur design système create ici et en fait ici vous allez pouvoir sélectionner un dossier donc moi je vais sélectionner alors je vais tout simplement déplacer le fichier ici mon application proto point zip donc ici logo à 7 font donc ici tout ce qui est police etc on va cliquer sur continuez pour générer et alors ici ça met un petit peu de temps donc vous allez pouvoir cliquer sur générer ensuite et vous allez avoir ensuite votre design système qui va être intégrée en fait et bien directement à votre Claude design donc ici j'ai passé un élément important c'est tout ce qui est export vous allez pouvoir exporter votre projet en fichier zip donc tout le projet que ce soit html css et javascript donc tout le code du projet ici dans un seul dossier et ensuite le déposer par exemple sur votre hébergeur au steamer ou un autre hébergeur et ensuite vous allez pouvoir mettre en ligne votre site votre application ensuite on a ici export à spdf donc ça va être une version statique page par page donc là c'est intéressant si par exemple vous souhaitez envoyer une maquette un client avant de passer directement à la validation le powerpoint donc là ça va être donc ça va être des slides quand va ici ça va être donc si vous continuez à travailler là bas notamment pour tout ce qui est mis en forme final et Claude code ici notamment ça va nous permettre justement d'utiliser Claude pour améliorer et créer d'autres fonctionnités pour notre site donc en pratique ici si je clique sur hduff tout Claude code en fait vous allez avoir ici une commande spécial générée par Claude donc sur une sorte d'instruction qui dit à Claude code lisse officier de design récupère les informations donc couleur police etc et utilise les comes références pour coder et bien la vraie application donc beaucoup de personnes en fait utilisent vont utiliser je pense Claude design pour tout ce qui est justement design et ensuite ils vont importer le design de leur application d'un Claude code pour passer un développement un peu plus poussé de leur application et comme ça on n'a vraiment pas de perte d'informations entre les deux sinon là l'option que moi que j'utilise là que j'ai déjà utilisé c'est vraiment l'export en fichés zip et ensuite d'un Claude code en fait tout simplement je vais intégrer mon fichés zip d'un Claude donc là par exemple je peux le faire et donc là je ouvert une fenêtre Claude code je vais pouvoir lui intégrer directement le et bien le projet donc je lui envoie ici le fichés zip et l'intérêt ici justement c'est que et bien je vais pouvoir travailler en local directement depuis ici mon terminal et je vais pouvoir continuer à développer dessus avec des instructions à donner ici à Claude code et tant que je suis ici dans Claude code je vais pouvoir aussi vous montrer quelque chose qui est important alors à connaître donc je vais ouvrir les paramètres de mon compte ici utilisation et en fait ce qu'il faut savoir pour Claude design c'est que vous allez utiliser un cota séparé de votre abonnement Claude habituel donc c'est pas le même compteur que les conversations classiques en fait vous pouvez voir votre utilisation ici dans les paramètres directement donc c'est dans l'application pardon ordinateur je sais pas si sur le site vous avez accès et dans les paramètres ici dans utilisation mais à savoir garder en tête que ici en fait donc les deux quotas ne se cannibalise pas si vous épuisez ici votre cota de Claude design vous pouvez quand même accéder à Claude normal sans problème donc pour finir pour conclure comme je vous le disais en début de vidéo attention à la consommation de Claude design il utilise aux plus quatre points 7 ici j'ai utilisé alors là c'est un compte ici pour la c'est un autre compte que j'utilise pour Claude il a utilisé 50% juste en truc qui m'est pour la génération du projet qu'on a fait pour cette vidéo donc c'est vraiment pour vous montrer oui c'est puissant mais attention vous allez vraiment vite atteindre ici la limite alors là ça risette je sais pas tous les cométences ici on peut cliquer alors là c'est une limite ép de madaire en plus vous voyez donc j'ai l'impression que ça consomme énormément de token donc mon conseil c'est lorsque vous commencez à un projet lancé d'abord une version simple on va l'idée la direction globale avant de rentrer dans les décilles et les variantes vous allez économiser du quota donc pour le moment en fait moi je fonctionnais un petit peu comme ça et sinon ce que j'ai dit en conclusion c'est que globalement donc c'est un très bon outil Claude design ça va faire sauter un petit peu toutes les phases de prototype à génial de certains projets pour arriver directement à quelque chose d'exploitable aujourd'hui je sais pas si c'est parfait il y a forcément des imperfections déjà ça consomme énormément sur votre plan d'abonnement mais globalement le rapport en résultat est quand même impressionnant pour avoir des vous lavez vu si en direct des résultats très satisfaisant rapidement

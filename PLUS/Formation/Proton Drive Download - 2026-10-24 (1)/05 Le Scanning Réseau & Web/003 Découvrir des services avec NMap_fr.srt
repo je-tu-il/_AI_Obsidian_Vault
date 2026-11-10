@@ -1,0 +1,1380 @@
+1
+00:00:01,000 --> 00:00:07,000
+Dans cette vidéo, nous allons voir comment utiliser l'un des outils les plus populaires dans le domaine
+
+2
+00:00:07,000 --> 00:00:09,000
+de la cybersécurité et du hacking.
+
+3
+00:00:09,000 --> 00:00:11,000
+J'ai nommé N map.
+
+4
+00:00:11,000 --> 00:00:13,000
+Alors qu'est ce que ce nmap?
+
+5
+00:00:14,000 --> 00:00:16,000
+Et bien c'est un scanneur réseau.
+
+6
+00:00:16,000 --> 00:00:18,000
+Comme je l'ai dit parmi les plus populaires au monde.
+
+7
+00:00:18,000 --> 00:00:22,000
+Alors scanneurs réseau parce que nmap vient de Network Mapper.
+
+8
+00:00:22,000 --> 00:00:24,000
+Et qu'est ce que ça signifie?
+
+9
+00:00:24,000 --> 00:00:30,000
+Ça signifie que l'on va essayer de récupérer des informations sur des machines, que ce soit dans le
+
+10
+00:00:30,000 --> 00:00:34,000
+réseau local, par exemple sur tous les équipements connectés à votre box Internet.
+
+11
+00:00:34,000 --> 00:00:38,000
+Ou alors à travers Internet et donc sur des machines distantes.
+
+12
+00:00:38,000 --> 00:00:41,000
+On appelle donc ces machines des hôtes des autres.
+
+13
+00:00:41,000 --> 00:00:49,000
+Ce sont simplement des machines qui répondent sur le réseau et ou alors et ou des services sur ces autres.
+
+14
+00:00:49,000 --> 00:00:52,000
+Des services, ce sont par exemple des programmes qui répondent à des requêtes.
+
+15
+00:00:53,000 --> 00:00:56,000
+La façon la plus simple de comprendre, c'est que vous avez une machine à distance.
+
+16
+00:00:56,000 --> 00:01:02,000
+Une entreprise, par exemple, détient une machine qui est un serveur Web, au sens ou il y a sur cette
+
+17
+00:01:02,000 --> 00:01:07,000
+machine un outil, un service qui va répondre aux demandes des internautes.
+
+18
+00:01:07,000 --> 00:01:12,000
+Par exemple, quand on lui dit Affiche moi si beignet comme il vient, il va dire pas de soucis, j'ai
+
+19
+00:01:12,000 --> 00:01:13,000
+la page, la voici.
+
+20
+00:01:13,000 --> 00:01:16,000
+Il y a donc un service, quelque chose qui fonctionne pour faire cela.
+
+21
+00:01:16,000 --> 00:01:20,000
+Et avec Nmap, on va donc scanner le serveur et récupérer des informations.
+
+22
+00:01:20,000 --> 00:01:25,000
+Par exemple sur ce serveur web qui va me dire moi je suis tel ou tel serveur, de telle ou telle version,
+
+23
+00:01:25,000 --> 00:01:30,000
+et cetera Rassurez vous, on va voir tout ça en pratique dans un instant.
+
+24
+00:01:30,000 --> 00:01:35,000
+Alors on ne va pas parler deux AMAP, mais je tiens à le préciser au cas ou c'est une interface graphique
+
+25
+00:01:35,000 --> 00:01:38,000
+en fin de compte de l'outil Nmap qui lui est en ligne de commande.
+
+26
+00:01:38,000 --> 00:01:41,000
+C'est juste pour information, vous n'avez pas besoin ici de vous en occuper.
+
+27
+00:01:41,000 --> 00:01:45,000
+On ne va pas en parler dans ce cours et elle mappe également et heureusement.
+
+28
+00:01:45,000 --> 00:01:48,000
+Contient une documentation assez importante, assez fournie.
+
+29
+00:01:48,000 --> 00:01:51,000
+On va voir dans un instant celle ci.
+
+30
+00:01:51,000 --> 00:01:56,000
+En tout cas, sachez déjà que par défaut, lorsque on ne sait pas utiliser un outil sous Linux, kali
+
+31
+00:01:56,000 --> 00:01:57,000
+Linux, peu importe.
+
+32
+00:01:57,000 --> 00:02:03,000
+Eh bien, il convient de s'intéresser à la documentation qui finalement répond assez souvent à nos questions.
+
+33
+00:02:04,000 --> 00:02:11,000
+Voici la documentation en question sur le site officiel EDM app org qui est en anglais et qui vous indique
+
+34
+00:02:11,000 --> 00:02:12,000
+donc comment tout cela fonctionne.
+
+35
+00:02:13,000 --> 00:02:18,000
+Nous, ce qu'on va notamment utiliser, ce sont ici les différents paramètres et les différents exemples
+
+36
+00:02:18,000 --> 00:02:22,000
+que l'on peut utiliser pour lancer des commandes.
+
+37
+00:02:22,000 --> 00:02:26,000
+Edma Je ne vais pas ici vous lire la documentation, on va directement passer à la pratique.
+
+38
+00:02:27,000 --> 00:02:29,000
+Voici donc quelques commandes basiques de Nmap.
+
+39
+00:02:30,000 --> 00:02:35,000
+Note encore avant de continuer Aide Maps est un outil complet qui peut prendre un cours entier.
+
+40
+00:02:35,000 --> 00:02:40,000
+Et d'ailleurs, à ce propos, vous en trouverez un complet sur le hacking éthique réseau sur cible fini
+
+41
+00:02:40,000 --> 00:02:42,000
+ou l'on voit en détail cet outil ici.
+
+42
+00:02:42,000 --> 00:02:47,000
+Je vais vous donner les bases pour que vous sachiez comment l'utiliser et on va alors commencer par
+
+43
+00:02:47,000 --> 00:02:55,000
+la commande n map tirer s pour scan, p pour ping et suivi d'une adresse IP ou d'une plage.
+
+44
+00:02:55,000 --> 00:02:56,000
+Adresse IP à utiliser.
+
+45
+00:02:56,000 --> 00:03:02,000
+Cette commande va simplement scanner des machines parmi les adresses IP que l'on lui donne et nous dire
+
+46
+00:03:02,000 --> 00:03:07,000
+si elles sont présentes, si elles répondent sur le réseau D ou le nom ping.
+
+47
+00:03:07,000 --> 00:03:09,000
+Je suis donc ici sous Kali Linux.
+
+48
+00:03:09,000 --> 00:03:11,000
+À nouveau une petite note.
+
+49
+00:03:11,000 --> 00:03:14,000
+Il est possible que l'interface de Qualys change à travers le cours.
+
+50
+00:03:14,000 --> 00:03:18,000
+En effet, ce cours a été fait sur plusieurs années.
+
+51
+00:03:18,000 --> 00:03:19,000
+Il est régulièrement mis à jour.
+
+52
+00:03:19,000 --> 00:03:24,000
+Cette vidéo, par exemple, est mise à jour cinq ans après sa première sortie et donc il est possible
+
+53
+00:03:24,000 --> 00:03:28,000
+que l'interface change sans pour autant en changer les explications.
+
+54
+00:03:28,000 --> 00:03:32,000
+Il y a quelques adaptations bien sûr à faire, mais cela, je vous le dit au fur et à mesure et par
+
+55
+00:03:32,000 --> 00:03:38,000
+rapport à cela, vous voyez par exemple ici que j'ai une autre interface de Kali, plus récente mais
+
+56
+00:03:38,000 --> 00:03:39,000
+qui me plait un peu moins.
+
+57
+00:03:39,000 --> 00:03:44,000
+Je trouve que l'interface précédente est plus facile d'explication et je vais donc rester sur celle
+
+58
+00:03:44,000 --> 00:03:44,000
+ci.
+
+59
+00:03:44,000 --> 00:03:48,000
+Vous voyez que dans celle ci je suis connecté en tant que root, c'est à dire en tant qu'administrateur
+
+60
+00:03:48,000 --> 00:03:49,000
+sur la machine.
+
+61
+00:03:49,000 --> 00:03:55,000
+Si ce n'est pas le cas, si votre machine actuelle par exemple si vous avez Kali hat Kali, il faudra
+
+62
+00:03:55,000 --> 00:03:57,000
+taper les commandes qui suivent avec sudo.
+
+63
+00:03:57,000 --> 00:04:01,000
+C'est pour ça que par défaut je vais vous donner la commande qui devrait fonctionner partout.
+
+64
+00:04:02,000 --> 00:04:03,000
+Bien donc assez parlé.
+
+65
+00:04:03,000 --> 00:04:08,000
+On tape donc sudo pour obtenir les droits d'administrateur sur la commande que l'on va taper et on dit
+
+66
+00:04:09,000 --> 00:04:14,000
+n map tirez s ramper et là on fournit une adresse IP.
+
+67
+00:04:14,000 --> 00:04:16,000
+Alors on va commencer par faire très simple.
+
+68
+00:04:16,000 --> 00:04:23,000
+On va scanner une adresse IP locale et pour ce faire, j'ai ma machine méta potable qui est lancée ici
+
+69
+00:04:23,000 --> 00:04:29,000
+en parallèle et dont l'adresse IP et 192.168 point 0.27.
+
+70
+00:04:29,000 --> 00:04:35,000
+Je vais donc pouvoir scanner cette machine en particulier en tapant 192 168 point 0.27.
+
+71
+00:04:35,000 --> 00:04:36,000
+Commande à adapter bien sûr.
+
+72
+00:04:36,000 --> 00:04:41,000
+De votre côté, on appuie sur Entrée et on laisse n maps faire son travail.
+
+73
+00:04:41,000 --> 00:04:42,000
+Là, vous voyez qu'il me dit.
+
+74
+00:04:42,000 --> 00:04:48,000
+Il nous dit tout simplement il démarre edma version machin à telle ou telle heure et il nous fait un
+
+75
+00:04:48,000 --> 00:04:53,000
+rapport en huit portes ici ou il nous dit ostie up, c'est à dire l'autre est en ligne.
+
+76
+00:04:53,000 --> 00:04:58,000
+Eh bien oui, on veut justement faire un ping ESP, donc il nous dit OK, mais celui ci il est bel et
+
+77
+00:04:58,000 --> 00:04:59,000
+bien en ligne.
+
+78
+00:04:59,000 --> 00:05:01,000
+Et voici son adresse mac etc.
+
+79
+00:05:01,000 --> 00:05:02,000
+C'est fini le scan.
+
+80
+00:05:02,000 --> 00:05:04,000
+On a eu une adresse qui est en ligne et c'est tout.
+
+81
+00:05:04,000 --> 00:05:09,000
+Si maintenant on fait un autre test avec une autre adresse IP, et bien là il nous dit vous voyez le
+
+82
+00:05:09,000 --> 00:05:15,000
+host sim dorne, il parait pas en ligne et il nous dit par contre s'il est tout de même en ligne, il
+
+83
+00:05:15,000 --> 00:05:18,000
+peut être qu'il y a quelque chose qui bloque les ping.
+
+84
+00:05:18,000 --> 00:05:20,000
+On peut essayer une autre option tirer VPN.
+
+85
+00:05:20,000 --> 00:05:24,000
+Il ne dit j'ai pas l'essayer parce que tout simplement vous avez l'exemple d'une machine qui est bel
+
+86
+00:05:24,000 --> 00:05:27,000
+et bien en ligne et une machine qui n'est pas en ligne.
+
+87
+00:05:28,000 --> 00:05:32,000
+Deuxième commande la commande tirer ès grand S.
+
+88
+00:05:32,000 --> 00:05:36,000
+Scan sine qui fait en fait un TCP sine.
+
+89
+00:05:36,000 --> 00:05:42,000
+C'est par rapport à la poignée de main en trois temps d'une connexion réseau classique avec TCP.
+
+90
+00:05:42,000 --> 00:05:43,000
+Et pourquoi est ce qu'on fait cela?
+
+91
+00:05:44,000 --> 00:05:48,000
+C'est en fait un scan qui est plus discret parce que ce type de scan avec un nmap peut tout à fait être
+
+92
+00:05:48,000 --> 00:05:55,000
+repéré sur une machine distante et bloquée et donc dans ce but là de processus dans le hacking éthique.
+
+93
+00:05:55,000 --> 00:05:59,000
+Eh bien, on va essayer de ne pas faire la poignée de main en trois temps totalement.
+
+94
+00:05:59,000 --> 00:06:04,000
+C'est à dire qu'on va juste dire j'essaye de me connecter et on ne va pas attendre que la machine nous
+
+95
+00:06:04,000 --> 00:06:10,000
+dise ok, voici machin, on se connecte et va couper la connexion pour en fait être un peu plus discrete
+
+96
+00:06:10,000 --> 00:06:11,000
+sous Kali.
+
+97
+00:06:11,000 --> 00:06:14,000
+Je vais donc reprendre ma commande précédente et on va taper le simplement.
+
+98
+00:06:14,000 --> 00:06:15,000
+Est ce courant est.
+
+99
+00:06:18,000 --> 00:06:19,000
+Et voici le résultat.
+
+100
+00:06:19,000 --> 00:06:20,000
+C'est à peu près la même chose.
+
+101
+00:06:21,000 --> 00:06:24,000
+C'est la même chose qui s'affiche ici parce qu'on a la 28.
+
+102
+00:06:24,000 --> 00:06:29,000
+Mais si je prends la 27, et bien regardez, on a quelque chose qui s'affiche de façon plus concrète.
+
+103
+00:06:29,000 --> 00:06:37,000
+Et là, vous voyez un résultat de scan classique de nmap qui affiche un tableau et qui en fait a scanné
+
+104
+00:06:37,000 --> 00:06:39,000
+les 1000 ports par défaut.
+
+105
+00:06:39,000 --> 00:06:46,000
+Donc ce n'est pas de 0 à 1000, mais ce sont les ports les plus populaires que l nmap a dans son programme
+
+106
+00:06:46,000 --> 00:06:48,000
+et qui nous affichent donc ce résultat.
+
+107
+00:06:48,000 --> 00:06:49,000
+Il nous dit le port en question.
+
+108
+00:06:49,000 --> 00:06:53,000
+Port 21 sur TCP 22 23 et cetera.
+
+109
+00:06:53,000 --> 00:06:54,000
+l'État state.
+
+110
+00:06:54,000 --> 00:06:55,000
+Est ce que le port est ouvert?
+
+111
+00:06:55,000 --> 00:06:57,000
+Open ou autre chose?
+
+112
+00:06:57,000 --> 00:06:59,000
+Il pourrait être fermé, filtré par exemple.
+
+113
+00:06:59,000 --> 00:07:01,000
+Et ensuite le service en question.
+
+114
+00:07:01,000 --> 00:07:05,000
+Rappelez vous, on voulait savoir quels services fonctionnent sur telle ou telle machine.
+
+115
+00:07:05,000 --> 00:07:09,000
+Et bien là, sur notre méta spybot, il nous dit par exemple ce matin c'est peut être à bugs.
+
+116
+00:07:09,000 --> 00:07:14,000
+J'ai trouvé le port numéro 21 avec TCP qui est ouvert et un service répond.
+
+117
+00:07:14,000 --> 00:07:16,000
+C'est le service FTP.
+
+118
+00:07:16,000 --> 00:07:17,000
+Il nous dit pareil.
+
+119
+00:07:17,000 --> 00:07:20,000
+Vous reconnaîtrez probablement le port 80 http.
+
+120
+00:07:20,000 --> 00:07:23,000
+On a donc un serveur web qui répond sur ce port.
+
+121
+00:07:23,000 --> 00:07:26,000
+Sur la machine, mais pas pour les tables, et cetera.
+
+122
+00:07:26,000 --> 00:07:28,000
+On a de divers autres ports qui s'affichent ici.
+
+123
+00:07:28,000 --> 00:07:32,000
+C'est un affichage très concis, très simple parce qu'on n'a pas demandé de savoir plus.
+
+124
+00:07:33,000 --> 00:07:40,000
+Justement pour en savoir plus, on a la commande tirer s grand V pour version ou là on va lui dire c'est
+
+125
+00:07:40,000 --> 00:07:43,000
+bien, donne moi les services, mais donne moi aussi les versions de ces services.
+
+126
+00:07:43,000 --> 00:07:45,000
+On reprend donc un niveau notre commande.
+
+127
+00:07:45,000 --> 00:07:52,000
+On met un S grand V cette fois ci et il peut mettre plus ou moins de temps en fonction, bien sûr,
+
+128
+00:07:52,000 --> 00:07:54,000
+des arguments qu'on lui demande.
+
+129
+00:07:56,000 --> 00:07:57,000
+Et voici à nouveau le résultat.
+
+130
+00:07:57,000 --> 00:08:02,000
+Voyez que cette fois ci, on a toujours notre même tableau, mais on a version qui s'est rajouté.
+
+131
+00:08:02,000 --> 00:08:08,000
+Et là, il commence à donner des informations importantes pour un cœur éthique et pour un pirate informatique.
+
+132
+00:08:08,000 --> 00:08:15,000
+Notamment le fait que notre service FTP dont on parlait avant, eh bien c'est en fait vs ftp des versions
+
+133
+00:08:15,000 --> 00:08:18,000
+deux point 3.4 qui fonctionnent sur cette machine.
+
+134
+00:08:18,000 --> 00:08:19,000
+Meta plus iptables.
+
+135
+00:08:19,000 --> 00:08:21,000
+Pareil sur le port 80.
+
+136
+00:08:21,000 --> 00:08:23,000
+HTTP dont on parlait également est bien.
+
+137
+00:08:23,000 --> 00:08:28,000
+On a le serveur Apache httpd deux point 2.8.
+
+138
+00:08:28,000 --> 00:08:34,000
+Et là, ces informations là peuvent servir en fait dans le cadre d'un test d'intrusion aux hackers éthiques
+
+139
+00:08:34,000 --> 00:08:39,000
+pour savoir s'il y a des vulnérabilités ensuite dans telle ou telle version et ainsi pouvoir éventuellement
+
+140
+00:08:39,000 --> 00:08:43,000
+attaquer la machine en entrant dans ce service vulnérable.
+
+141
+00:08:44,000 --> 00:08:49,000
+Petite note que je n'ai pas précisé pour l'instant, mais on peut définir plusieurs plages d'adresses
+
+142
+00:08:49,000 --> 00:08:49,000
+IP différentes.
+
+143
+00:08:50,000 --> 00:08:50,000
+Je vais faire un contrôle.
+
+144
+00:08:50,000 --> 00:08:53,000
+Elles pour afficher quelque chose de façon plus propre.
+
+145
+00:08:54,000 --> 00:08:59,000
+Donc on va refaire un tire s grand s et là on va pouvoir spécifier par exemple.
+
+146
+00:08:59,000 --> 00:09:01,000
+On ne va pas faire ce grand test.
+
+147
+00:09:01,000 --> 00:09:05,000
+On va faire un SP avec un simple ping pour voir si la machine répond sur le réseau, ça sera plus rapide
+
+148
+00:09:06,000 --> 00:09:08,000
+et ici on va pouvoir le dire.
+
+149
+00:09:08,000 --> 00:09:10,000
+Je veux la machine un jusqu'à tirer.
+
+150
+00:09:10,000 --> 00:09:12,000
+Eh bien la machine 20 par exemple.
+
+151
+00:09:12,000 --> 00:09:13,000
+Et si l'on fait entrer?
+
+152
+00:09:14,000 --> 00:09:18,000
+Eh bien bon, alors ici c'est toujours assez concis, mais regardez bien ce qui s'affiche.
+
+153
+00:09:18,000 --> 00:09:21,000
+Il nous dit la zéro onze, elle a répondu Elle est up.
+
+154
+00:09:21,000 --> 00:09:23,000
+L'adresse mac, c'est la suivante c'est la Freebox.
+
+155
+00:09:24,000 --> 00:09:26,000
+Il nous dit également que la 0.6 est up.
+
+156
+00:09:26,000 --> 00:09:32,000
+Il ne sait pas laquelle il s'agit, mais en fait on a comme ça spécifié une plage.
+
+157
+00:09:32,000 --> 00:09:35,000
+On peut faire également le caractère joker à la place Etoile.
+
+158
+00:09:35,000 --> 00:09:40,000
+On lui dit de l'adresse 192 168 zéro et puis tout ce qui va derrière.
+
+159
+00:09:40,000 --> 00:09:47,000
+Dans ce cas là, il va nous faire un scan général de l'adresse 0.1 à l'adresse 0.255 et vous voyez ici
+
+160
+00:09:47,000 --> 00:09:53,000
+le résultat qui s'affiche avec les différences d'équipements qui sont connectés actuellement à Ma Box.
+
+161
+00:09:53,000 --> 00:09:55,000
+Dans mon réseau local, on a ensuite.
+
+162
+00:09:55,000 --> 00:10:01,000
+Est ce tirer tirer s grand l pour liste qui va en fait lister les cibles?
+
+163
+00:10:01,000 --> 00:10:06,000
+Alors ici en fait on ne va pas envoyer de données de réseau pour le scan, il va tout simplement lister
+
+164
+00:10:06,000 --> 00:10:10,000
+les adresses IP qu'on lui demande et puis essayer de trouver le nom des machines.
+
+165
+00:10:10,000 --> 00:10:13,000
+C'est ce qu'on vient juste de voir à l'instant en fait, mais n'y a pas avec cette commande.
+
+166
+00:10:14,000 --> 00:10:16,000
+Si je la reprends donc pareillement avec.
+
+167
+00:10:16,000 --> 00:10:18,000
+Est ce tirer grand l?
+
+168
+00:10:18,000 --> 00:10:19,000
+Ont fait ceci.
+
+169
+00:10:19,000 --> 00:10:24,000
+Voilà, là vous voyez bien ligne par ligne chacune des adresses IP qui sont testées puisque pour rappel
+
+170
+00:10:24,000 --> 00:10:26,000
+je veux juste remonter un petit peu ici.
+
+171
+00:10:26,000 --> 00:10:32,000
+J'ai fait un caractère joker donc qui dit ok on commence de zéro et on va jusqu'à 255 et il affiche
+
+172
+00:10:32,000 --> 00:10:33,000
+ensuite ce résultat.
+
+173
+00:10:33,000 --> 00:10:35,000
+Alors là, il se trouve que là il n'a pas trouvé les noms.
+
+174
+00:10:35,000 --> 00:10:40,000
+Normalement il aurait dû me remettre les noms, notamment à la 27 de méta sprite Hubble qui aurait du
+
+175
+00:10:40,000 --> 00:10:42,000
+s'afficher à la place d'adresse IP.
+
+176
+00:10:42,000 --> 00:10:43,000
+Ça c'est sans doute due à ma bogue.
+
+177
+00:10:43,000 --> 00:10:46,000
+Soit ma configuration qui ne trouve pas le nom.
+
+178
+00:10:46,000 --> 00:10:48,000
+Il est possible que chez vous ça s'affiche.
+
+179
+00:10:48,000 --> 00:10:52,000
+En tout cas, vous voyez comment utiliser cette commande et je vous fais une petite note supplémentaire
+
+180
+00:10:52,000 --> 00:10:55,000
+pour que vous ayez toutes les différentes possibilités sous la main.
+
+181
+00:10:55,000 --> 00:10:59,000
+On peut aussi faire par exemple 0.1 0.0.
+
+182
+00:10:59,000 --> 00:11:07,000
+Peu importe, on met en également Slash 24 et regardez ce que ça donne le même résultat de 0 à 255.
+
+183
+00:11:07,000 --> 00:11:08,000
+Pourquoi est ce qu'on met ce slash 24?
+
+184
+00:11:08,000 --> 00:11:10,000
+Qu'est ce que ça veut dire concrètement?
+
+185
+00:11:10,000 --> 00:11:13,000
+Eh bien, rien de mieux que de prendre notre bloc note.
+
+186
+00:11:13,000 --> 00:11:18,000
+Et ici, voici une adresse IP de façon binaire avec des octets.
+
+187
+00:11:18,000 --> 00:11:24,000
+Ici en a huit un, ici un nouveau huit, ici un niveau huit et ici à nouveau huit pour 32 bits.
+
+188
+00:11:24,000 --> 00:11:25,000
+Parce que le reste en tout 32 bits.
+
+189
+00:11:25,000 --> 00:11:26,000
+IPv4, je précise.
+
+190
+00:11:27,000 --> 00:11:28,000
+Et si vous comptez les un?
+
+191
+00:11:28,000 --> 00:11:29,000
+Donc on en a huit.
+
+192
+00:11:30,000 --> 00:11:32,000
+Ensuite on en a huit, ça fait seize.
+
+193
+00:11:32,000 --> 00:11:34,000
+Ensuite 24 et puis 32.
+
+194
+00:11:35,000 --> 00:11:36,000
+Donc nous on dit cela.
+
+195
+00:11:36,000 --> 00:11:36,000
+24.
+
+196
+00:11:36,000 --> 00:11:41,000
+Eh bien, on dit tout ceci, tu me le garde et tu changes la dernière partie.
+
+197
+00:11:41,000 --> 00:11:43,000
+Et qu'est ce que c'est ces dernières parties?
+
+198
+00:11:43,000 --> 00:11:50,000
+Eh bien regardez, on a comme 192, 168 zéro un, et cetera jusqu'à 255.
+
+199
+00:11:50,000 --> 00:11:54,000
+Et si on peut avoir des nombres de 0 à 255 en fait.
+
+200
+00:11:54,000 --> 00:11:56,000
+Et donc on va faire varier ceci.
+
+201
+00:11:56,000 --> 00:11:59,000
+C'est pour ça que vous pouvez mettre Slash 23, slash, et cetera.
+
+202
+00:11:59,000 --> 00:12:01,000
+Slash seize si vous voulez Slash huit.
+
+203
+00:12:01,000 --> 00:12:06,000
+Et ça va donc changer ici les différentes parties des adresses IP.
+
+204
+00:12:07,000 --> 00:12:12,000
+Enfin, on peut préciser le port avec tiret p pour scanner un port spécifique.
+
+205
+00:12:12,000 --> 00:12:16,000
+On va pouvoir reprendre ce qu'on avait vu auparavant avec je vais nouveau faire ceci.
+
+206
+00:12:17,000 --> 00:12:22,000
+On avait vu avec tiret grand V les versions qui nous affichaient toutes les versions tout le tableau
+
+207
+00:12:22,000 --> 00:12:27,000
+un pour rappel et on peut dire tire épée, je veux juste le port 80 pour aller plus vite déjà et puis
+
+208
+00:12:27,000 --> 00:12:29,000
+pour voir juste ce que je cherche.
+
+209
+00:12:30,000 --> 00:12:33,000
+Et là vous voyez que notre tableau a été raccourci.
+
+210
+00:12:33,000 --> 00:12:38,000
+Il me met juste le port 80 que j'ai demandé avec la version en question puisque c'est S tiret grand
+
+211
+00:12:38,000 --> 00:12:38,000
+V.
+
+212
+00:12:40,000 --> 00:12:42,000
+Enfin, vous pouvez exporter si vous le souhaitez.
+
+213
+00:12:42,000 --> 00:12:45,000
+Le résultat avec ça c'est pas une commande n map spécifique.
+
+214
+00:12:45,000 --> 00:12:52,000
+Ce chevron là, c'est plutôt pour Linux ou le on dit qu'au lieu d'afficher dans le terminal le résultat,
+
+215
+00:12:52,000 --> 00:12:54,000
+on l'exporte dans un fichier par exemple.
+
+216
+00:12:54,000 --> 00:12:54,000
+Scan.
+
+217
+00:12:55,000 --> 00:12:55,000
+TXT.
+
+218
+00:12:55,000 --> 00:12:57,000
+Je reprends celle ci.
+
+219
+00:12:57,000 --> 00:12:58,000
+Je mets tout simplement à la fin ceci.
+
+220
+00:12:58,000 --> 00:13:01,000
+Et puis je dis scan point log pointer txt.
+
+221
+00:13:01,000 --> 00:13:02,000
+Peu importe, on va faire.
+
+222
+00:13:02,000 --> 00:13:03,000
+TXT aussi.
+
+223
+00:13:03,000 --> 00:13:03,000
+Hop!
+
+224
+00:13:04,000 --> 00:13:06,000
+Et là on va attendre donc que la commande se termine.
+
+225
+00:13:08,000 --> 00:13:10,000
+Et voyez qu'elle ne retourne plus rien dans le terminal.
+
+226
+00:13:10,000 --> 00:13:13,000
+Oui, on lui a dit donne moi ça dans le fichier scan txt.
+
+227
+00:13:14,000 --> 00:13:18,000
+Et donc là on peut faire ca pour afficher un contenu scan pointer txt.
+
+228
+00:13:18,000 --> 00:13:21,000
+Et voici le contenu du fichier scan txt.
+
+229
+00:13:23,000 --> 00:13:26,000
+On le retrouve également tout simplement dans notre dossier.
+
+230
+00:13:27,000 --> 00:13:28,000
+Ici il est scanne txt.
+
+231
+00:13:28,000 --> 00:13:31,000
+Vous voyez, on peut l'ouvrir également avec un bloc notes.
+
+232
+00:13:34,000 --> 00:13:40,000
+Bien une petite note importante sur l'état des ports que reconnu que reconnait et qu'affiche Al MAP.
+
+233
+00:13:40,000 --> 00:13:42,000
+On a ouvert Open, c'est ce qu'on a vu, c'était le port.
+
+234
+00:13:43,000 --> 00:13:45,000
+C'était l'option la plus simple à comprendre.
+
+235
+00:13:45,000 --> 00:13:48,000
+On a également fermé closed qui peut s'afficher.
+
+236
+00:13:48,000 --> 00:13:51,000
+On ne l'a pas vu ici, mais c'est simplement si il n'y a pas de service qui répond.
+
+237
+00:13:51,000 --> 00:13:53,000
+On estime que le port est fermé.
+
+238
+00:13:54,000 --> 00:13:59,000
+Il y a également le port filtré, c'est à dire qu'il y a eu un parefeu qui a bloqué l'affichage et il
+
+239
+00:13:59,000 --> 00:14:01,000
+ne permet pas à une map de savoir s'il est ouvert ou fermé.
+
+240
+00:14:01,000 --> 00:14:06,000
+Il y a eu un filtre et il y a un port, un état de port qui est un peu plus compliqué à comprendre,
+
+241
+00:14:06,000 --> 00:14:07,000
+qui est non filtré.
+
+242
+00:14:07,000 --> 00:14:11,000
+C'est simplement l map qui dit ce n'est pas filtré mais on n'a pas.
+
+243
+00:14:11,000 --> 00:14:17,000
+J'ai pas trouvé si c'est ouvert ou si c'est fermé et donc il indiquera non filtré et là c'est que on
+
+244
+00:14:17,000 --> 00:14:23,000
+ne le sait pas et c'est à nous en fin de compte de trouver autre option de nmap.
+
+245
+00:14:23,000 --> 00:14:24,000
+Elle m'a tiré v.
+
+246
+00:14:24,000 --> 00:14:26,000
+V avec l'adresse IP.
+
+247
+00:14:26,000 --> 00:14:30,000
+C'est tout à fait un cumulable avec ce qu'on a vu que permet de faire ce type rêver.
+
+248
+00:14:30,000 --> 00:14:34,000
+Et bien c'est simplement pour Verbeuse qui veut dire en français verbeux.
+
+249
+00:14:34,000 --> 00:14:37,000
+En fait c'est pour afficher plus de détails sur le rapport.
+
+250
+00:14:37,000 --> 00:14:42,000
+Si je mets juste un tiret V, eh bien vous voyez déjà qu'il y a beaucoup plus d'informations qui s'affichent.
+
+251
+00:14:43,000 --> 00:14:48,000
+Il nous donne en fait une sorte de débogage ou nous dit alors j'ai fait un hard ping scan à sept à ce
+
+252
+00:14:48,000 --> 00:14:51,000
+moment précis qui a duré tel ou tel temps.
+
+253
+00:14:51,000 --> 00:14:53,000
+J'ai ensuite fait ceci, cela et cetera.
+
+254
+00:14:53,000 --> 00:14:59,000
+On peut, si on le veut, ajouter encore plus d'informations en rajoutant un V et on peut rajouter jusqu'à
+
+255
+00:14:59,000 --> 00:15:00,000
+trois V.
+
+256
+00:15:00,000 --> 00:15:04,000
+Par exemple, je vais regarder, j'ai mis tirer VVV et cette fois ci il va vraiment nous dire tout ce
+
+257
+00:15:04,000 --> 00:15:05,000
+qu'il peut.
+
+258
+00:15:05,000 --> 00:15:07,000
+Bien sûr, en fonction des commandes en question.
+
+259
+00:15:07,000 --> 00:15:13,000
+Mais là, vous voyez qu'on a un affichage vraiment complet, quoique il n'est peut être pas aussi juste
+
+260
+00:15:13,000 --> 00:15:14,000
+comparé par rapport à l'autre.
+
+261
+00:15:14,000 --> 00:15:18,000
+Oui, vous voyez qu'on a quand même un petit peu plus d'informations, mais bon, c'est juste pour savoir
+
+262
+00:15:18,000 --> 00:15:22,000
+vous même que ça existe et que si jamais vous avez des problèmes avec des commandes, vous pouvez taper
+
+263
+00:15:22,000 --> 00:15:24,000
+ceci pour voir concrètement ce qui se passe.
+
+264
+00:15:26,000 --> 00:15:29,000
+On a également le tiret grand A pour agressif ou en map.
+
+265
+00:15:30,000 --> 00:15:32,000
+Il va un peu augmenter justement son agressivité.
+
+266
+00:15:32,000 --> 00:15:35,000
+Il va essayer de récupérer de façon plus poussée des détails.
+
+267
+00:15:35,000 --> 00:15:36,000
+Ça peut servir.
+
+268
+00:15:36,000 --> 00:15:40,000
+Si jamais vous avez vraiment envie de trouver des informations que vous n'avez pas eu dans une commande
+
+269
+00:15:40,000 --> 00:15:43,000
+précédente, alors je vais faire à la place du V ici.
+
+270
+00:15:43,000 --> 00:15:43,000
+Tirer.
+
+271
+00:15:43,000 --> 00:15:46,000
+Kenta Vous voyez aussi que je mets les paramètres un peu n'importe comment.
+
+272
+00:15:46,000 --> 00:15:49,000
+Il n'y a pas d'ordre très précis, sauf bien sûr par exemple IRPP.
+
+273
+00:15:49,000 --> 00:15:51,000
+Et bien il faut que le 80 suive le tir.
+
+274
+00:15:51,000 --> 00:15:56,000
+Mais dans l'idéal, on met souvent l'adresse IP soit au début, soit à la fin pour pouvoir comprendre
+
+275
+00:15:56,000 --> 00:15:58,000
+quand même correctement ce qu'on fait.
+
+276
+00:15:58,000 --> 00:16:02,000
+Donc ici ce n'est pas trop top ce que je vous montre, mais vous avez compris le principe et vous voyez
+
+277
+00:16:02,000 --> 00:16:07,000
+que le tirer grand tas puisqu'il a essayé plus agressivement de trouver des détails, eh bien justement,
+
+278
+00:16:07,000 --> 00:16:09,000
+on en a un petit peu plus.
+
+279
+00:16:09,000 --> 00:16:12,000
+Par exemple, une dire on a trouvé le titre Meta Flight Hubble deux.
+
+280
+00:16:12,000 --> 00:16:17,000
+Il a trouvé ici également la version Linux qui est utilisée, donc toujours de méta.
+
+281
+00:16:17,000 --> 00:16:20,000
+C'est peut être Hubble et en somme on a plus de détails.
+
+282
+00:16:21,000 --> 00:16:26,000
+On a également tiré six pour faire un scan pour une adresse IP v6 puisque tout ce qu'on a vu pour l'instant
+
+283
+00:16:26,000 --> 00:16:27,000
+c'était IPv4.
+
+284
+00:16:27,000 --> 00:16:29,000
+Donc ça je vous passe les détails.
+
+285
+00:16:29,000 --> 00:16:36,000
+Simplement il faut rajouter un tiret six et on a également le tirer s grancey pour utiliser des scripts
+
+286
+00:16:36,000 --> 00:16:37,000
+n mop.
+
+287
+00:16:37,000 --> 00:16:38,000
+Et là vous allez comprendre.
+
+288
+00:16:38,000 --> 00:16:45,000
+Toute la force de cet outil, c'est qu'on peut effectivement utiliser le NS, le map scripting engine
+
+289
+00:16:46,000 --> 00:16:48,000
+ou l'on va pouvoir avoir différents scripts par exemple.
+
+290
+00:16:49,000 --> 00:16:50,000
+Je ne sais pas, j'en ai une.
+
+291
+00:16:51,000 --> 00:16:52,000
+Un exemple très bête.
+
+292
+00:16:52,000 --> 00:16:58,000
+On chercherait par exemple a trouver des vulnérabilités sur un service précis et donc on peut trouver.
+
+293
+00:16:58,000 --> 00:17:01,000
+Il existe un script qui va lui essayer.
+
+294
+00:17:02,000 --> 00:17:07,000
+D'étendre les fonctionnalités de Nmap pour trouver précisément des informations ou des vulnérabilités
+
+295
+00:17:07,000 --> 00:17:09,000
+par rapport à un programme donné.
+
+296
+00:17:09,000 --> 00:17:12,000
+Il faut savoir que la commande tirer laisse penser par défaut.
+
+297
+00:17:12,000 --> 00:17:15,000
+Inclu déjà des scripts, mais on peut l'étendre.
+
+298
+00:17:15,000 --> 00:17:17,000
+On peut utiliser d'autres scripts en fin de compte.
+
+299
+00:17:17,000 --> 00:17:20,000
+Si, si, je vais reprendre ce qu'on a vu.
+
+300
+00:17:20,000 --> 00:17:24,000
+Tirer S grand c a toujours le port 80.
+
+301
+00:17:24,000 --> 00:17:29,000
+Bon ici on n'a pas beaucoup de résultats supplémentaires, mais ce qu'on va faire par exemple, je vais
+
+302
+00:17:29,000 --> 00:17:31,000
+essayer de trouver quelque chose dans un documentation.
+
+303
+00:17:31,000 --> 00:17:35,000
+Vous voyez ici ça, c'est ce qu'on a fait avec les scripts par défaut.
+
+304
+00:17:35,000 --> 00:17:38,000
+On a également, donc on peut cumuler d'autres commandes.
+
+305
+00:17:38,000 --> 00:17:43,000
+Ici, on a également celle ci en fait tirer, tirer un script et là vous pouvez donner un nom de script
+
+306
+00:17:43,000 --> 00:17:46,000
+en question pour essayer de trouver plus d'informations.
+
+307
+00:17:46,000 --> 00:17:49,000
+Alors ici, je n'ai pas vraiment d'exemple sous la main, mais il faut savoir tout simplement que ça
+
+308
+00:17:49,000 --> 00:17:53,000
+existe et que vous pouvez spécifier ce type de scripts si besoin.
+
+309
+00:17:53,000 --> 00:17:58,000
+On va finir également cette cette pratique, cette démonstration avec ici un nom de domaine.
+
+310
+00:17:58,000 --> 00:18:01,000
+Vous voyez que pour l'instant on a utilisé des adresses IP.
+
+311
+00:18:01,000 --> 00:18:06,000
+C'est ce que je disais au tout début de cette vidéo lorsque je parlais de nmap qui peut scanner notre
+
+312
+00:18:06,000 --> 00:18:07,000
+réseau local.
+
+313
+00:18:07,000 --> 00:18:11,000
+Donc on a nos adresses 192 comme celles ci.
+
+314
+00:18:11,000 --> 00:18:13,000
+Eh bien, on peut également faire tout simplement un nom de domaine.
+
+315
+00:18:14,000 --> 00:18:16,000
+Alors là, il faut savoir un point important sur les lois.
+
+316
+00:18:16,000 --> 00:18:22,000
+Vous n'avez théoriquement pas le droit de scanner des machines qui ne vous appartiennent pas à travers
+
+317
+00:18:22,000 --> 00:18:22,000
+Internet.
+
+318
+00:18:22,000 --> 00:18:26,000
+Cela peut être considéré comme une tentative de tests d'intrusion.
+
+319
+00:18:26,000 --> 00:18:31,000
+Je vous avertis donc bien là dessus, ne le faites pas sur des machines dont vous n'avez pas l'autorisation.
+
+320
+00:18:31,000 --> 00:18:34,000
+Vous avez cependant l'autorisation de le faire sur scan.
+
+321
+00:18:34,000 --> 00:18:35,000
+My justement.
+
+322
+00:18:35,000 --> 00:18:36,000
+Scan et moi.
+
+323
+00:18:36,000 --> 00:18:38,000
+Nmap org tout simplement.
+
+324
+00:18:38,000 --> 00:18:45,000
+Elle m'a pas fait un serveur pour justement avoir un exemple pour pouvoir tester vos commandes et donc
+
+325
+00:18:45,000 --> 00:18:47,000
+je peux faire la même chose sur celui ci.
+
+326
+00:18:48,000 --> 00:18:52,000
+Et donc cette fois ci, on n'est plus dans notre réseau local ou on contrôle nos machines.
+
+327
+00:18:52,000 --> 00:18:53,000
+Cette fois ci on le fait à distance.
+
+328
+00:18:53,000 --> 00:18:57,000
+On va tout simplement le faire sur adresse IP suivante 45, et cetera.
+
+329
+00:18:57,000 --> 00:19:02,000
+C'est surement une machine hébergée aux États-Unis qu'on vient juste de scanner et qui nous affiche
+
+330
+00:19:02,000 --> 00:19:04,000
+un niveau des informations avec.
+
+331
+00:19:04,000 --> 00:19:08,000
+Voyez, il nous a mis un petit titre allez y scanner moi.
+
+332
+00:19:08,000 --> 00:19:14,000
+Voilà donc pour l'exemple complet de cet outil et nmap qui encore une fois a beaucoup de fonctionnalités
+
+333
+00:19:14,000 --> 00:19:14,000
+comme ça.
+
+334
+00:19:14,000 --> 00:19:18,000
+Mais au moins vous avez vu toutes les bases dans cette vidéo et j'ai pas tout à fait fini.
+
+335
+00:19:18,000 --> 00:19:22,000
+J'ai également juste pour vous préciser d'autres alternatives ou compléments.
+
+336
+00:19:22,000 --> 00:19:26,000
+Il existe sous Windows notamment Super Scan, Auto Scan.
+
+337
+00:19:26,000 --> 00:19:28,000
+Il existe aussi Angry IP Scanner.
+
+338
+00:19:28,000 --> 00:19:32,000
+Bref, il y a plein d'alternatives à End Maps qui sont souvent sous forme d'interface graphique.
+
+339
+00:19:32,000 --> 00:19:37,000
+D'ailleurs, c'est juste histoire que vous sachiez, mais elles maps tout de même un peu l'outil de
+
+340
+00:19:37,000 --> 00:19:38,000
+référence.
+
+341
+00:19:39,000 --> 00:19:44,000
+Et au final, on aime bien sous Linux avoir un outil en ligne de commande très simple d'utilisation
+
+342
+00:19:44,000 --> 00:19:45,000
+et pas chargé.
+
+343
+00:19:45,000 --> 00:19:48,000
+Un gros outil au niveau graphique.
+
+344
+00:19:48,000 --> 00:19:50,000
+Voilà vraiment pour les détails.
+
+345
+00:19:50,000 --> 00:19:52,000
+Et voilà pour cette vidéo.
+

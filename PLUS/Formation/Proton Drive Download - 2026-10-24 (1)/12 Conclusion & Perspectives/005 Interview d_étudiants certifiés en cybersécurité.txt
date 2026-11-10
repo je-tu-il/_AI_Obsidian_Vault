@@ -1,0 +1,863 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 005 Interview d_étudiants certifiés en cybersécurité.mp4
+# Généré le : 2026-10-26 17:25:00 via Faster-Whisper (base)
+# Durée audio : 50:36 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:07] Les premiers étudiants ont réussi leur certification avec grand succès et avec des niveaux avancés et experts.
+[00:07 -> 00:13] Je souhaite donc recueillir leur témoignage pour qu'ils partagent l'air passion de la cyber-sécurité avec vous
+[00:13 -> 00:20] et pour que cela vous donne des idées de reconversion ou de parcours à suivre à votre tour pour votre propre carrière.
+[00:20 -> 00:24] Sur Stiba-Linie, il y a tout type de profils, âges et diplômes.
+[00:24 -> 00:30] Tout le monde peut monter en compétence, vous verrez que les trois profils d'intervenants sont très différents.
+[00:30 -> 00:38] Il y a donc d'abord un maximum frillant ce développeur web, puis Sébastien, un ex commercial qui a créé sa société spécialisée en kinétique
+[00:38 -> 00:46] et enfin Guillaume, responsable, sécurité, physique dans la grande distribution qui s'est mis à la sécurité informatique cette fois.
+[00:46 -> 00:49] On a discuté de beaucoup de choses super intéressantes.
+[00:49 -> 00:51] Merci vraiment à eux pour leur temps.
+[00:51 -> 00:56] C'est certes assez long, mais je vous invite vraiment à suivre les trois interviews pour ne rien arrêter.
+[00:56 -> 00:58] Ne perdons pas de temps, c'est parti.
+[00:58 -> 01:05] Bonjour Maxime, merci d'avoir accepté de témoigner par rapport à la certification et la formation en cyber-sécurité.
+[01:05 -> 01:10] Est-ce que tu peux d'abord te présenter et indiquer qui tu est, ton âge, etc ?
+[01:10 -> 01:14] Bonjour Michel, déjà merci de m'accueillir ce témoignage.
+[01:14 -> 01:17] Je suis Maxime von, je suis 27 ans.
+[01:17 -> 01:21] Actuellement, je suis frillaine sans développeur web.
+[01:21 -> 01:22] Très bien.
+[01:22 -> 01:29] J'ai récemment attaqué la formation sur cyber-sécurité,
+[01:29 -> 01:35] chose que j'ai pu connaître un petit peu avant via des formations sur righémis.
+[01:35 -> 01:43] C'est pour ça que grâce à Youtube, j'ai pu m'orienter directement sur cyber-sécurité et entamer cette formation,
+[01:43 -> 01:45] qui s'est super bien passé.
+[01:45 -> 01:48] Tu me suivis déjà sur Youtube, sur Youtube et au port avant ?
+[01:48 -> 01:54] Exactement, parce que j'ai voulu me perpricionner par rapport à mon métier du développement web.
+[01:54 -> 02:02] Je suis junior, je voulais me perpricionner et être courant de certaines techniques pour accéder à des sites web,
+[02:02 -> 02:06] pour justement m'en parrir en tant que développeur.
+[02:06 -> 02:09] Je me suis pris un clairement de passion pour ça.
+[02:09 -> 02:14] C'est pour ça que je me suis orienté sur le sujet et j'ai continué à pousser, etc.
+[02:14 -> 02:20] J'ai pu passer la certification, ce qui m'amène à un bon tremplin,
+[02:20 -> 02:25] qui me donne un petit bagage, je crois, j'ai envie de dire.
+[02:25 -> 02:26] Et voilà.
+[02:26 -> 02:32] Super, tu fais bien de dire que je te rends en formation d'évolue dans le développement web,
+[02:32 -> 02:35] parce que c'était aussi l'origine de cyber-sécurité,
+[02:35 -> 02:39] lorsque moi j'étais aussi étudiant dans les réseaux en formatique,
+[02:39 -> 02:43] on apprend évidemment tout ce qui est web, par exemple dans ton cas,
+[02:43 -> 02:47] les développements web, la programmation, mais trop souvent dans les formations universitaires,
+[02:47 -> 02:49] il n'y avait pas de cyber-sécurité.
+[02:49 -> 02:52] On a prenait à faire des beaux sites, il y a envie de dire, mais malheureusement,
+[02:52 -> 02:56] il vengait cette aspect de sécurité et beaucoup de personnes l'ont comprimé par la suite.
+[02:56 -> 03:01] Et c'est pour ça en finale que avoir des compétences additionnelles au web,
+[03:01 -> 03:06] elles sont fondamentales et tout à fait compatibles avec ce métier.
+[03:06 -> 03:11] Exactement, alors moi du coup, j'ai pas passé ma formation en développement en université,
+[03:11 -> 03:16] j'ai passé via une école en ligne, parce que je possité le nom,
+[03:16 -> 03:21] mais sur Open Classroom, je l'ai eu en début de l'année.
+[03:21 -> 03:24] Oui, exactement, on n'a vraiment pas...
+[03:24 -> 03:30] Aucun sujet, je suis là, la formation du moins le cursus PHP.
+[03:30 -> 03:32] D'accord.
+[03:32 -> 03:35] Et vraiment, il n'y a rien à faire.
+[03:35 -> 03:40] La formation, je suis allée à chercher de moi-même, on nous apprend vraiment à développer, etc.
+[03:40 -> 03:41] Donc voilà.
+[03:41 -> 03:44] D'accord, vraiment, rien du tout de cyber-sécurité, alors.
+[03:44 -> 03:45] Non, rien du tout.
+[03:45 -> 03:48] C'est ça qui est un peu problématique, enfin de compte,
+[03:48 -> 03:52] c'est que les personnes qui créent les sites, les systèmes qu'on utilise tous,
+[03:52 -> 03:55] en fait, tous les jours, on potentiellement détrouille des trous de sécurité
+[03:55 -> 03:59] si on n'a pas été sensibilisé dès le début à faire des sites qui sont,
+[03:59 -> 04:02] justement, sécurisés, qui nous évidentent, par exemple,
+[04:02 -> 04:05] mener à des fluides de données, parce que ça, c'est assez populaire,
+[04:05 -> 04:08] donc c'est pour ça que c'est vraiment indispensable.
+[04:08 -> 04:12] Du coup, tu as bien fait, je pense, d'accélir cette double casquette,
+[04:12 -> 04:16] rien que pour ton futur professionnel, pour pouvoir dire que tu connais
+[04:16 -> 04:18] la programmation, le développement web d'un côté,
+[04:18 -> 04:21] mais aussi que tu es sensibilisé en cyber-sécurité.
+[04:21 -> 04:23] On vient le comment ?
+[04:23 -> 04:24] Très bien.
+[04:24 -> 04:26] Je voulais aussi te demander, du coup, pourquoi tu étais intéressé
+[04:26 -> 04:28] par une formation professionnelle ?
+[04:28 -> 04:31] Qu'est-ce que tu as attendée en fait de cette formation non seulement
+[04:31 -> 04:34] en cyber-sécurité mais en plus professionnelle ?
+[04:34 -> 04:39] Alors, en fait, moi, quand j'ai commencé cyber-initi,
+[04:39 -> 04:43] donc comme j'ai dit, j'ai commencé sur le ruide et mis avec tes formations.
+[04:43 -> 04:47] Après, j'ai vu la fameuse vidéo YouTube qui présente justement ces formations
+[04:47 -> 04:48] sur cyber-initi.
+[04:48 -> 04:50] J'ai fait partie des premiers à commenter,
+[04:50 -> 04:53] ce qui me suit, parce que vraiment, je sautais sur l'occasion.
+[04:53 -> 04:56] En plus de ça, c'est financé,
+[04:56 -> 04:59] c'est le monde de formation, parce que c'est personnel de formation.
+[04:59 -> 05:01] C'est super.
+[05:01 -> 05:02] Ça a l'écrélite.
+[05:02 -> 05:05] En deux cliques, j'étais inscrit, donc c'était génial.
+[05:05 -> 05:08] En plus, tu m'as directement expliqué la procédure,
+[05:08 -> 05:10] les dates, vraiment, top.
+[05:10 -> 05:16] Donc, comme j'ai dit, moi, je me suis pris passion sur le sujet dans le domaine.
+[05:16 -> 05:21] Et j'aimerais, pardon, vraiment m'orienter professionnellement du moins,
+[05:21 -> 05:25] j'aimerais vraiment m'orienter à l'avenir dans le pen testing.
+[05:25 -> 05:29] Dans les tests de pénétration, si j'aimerais vraiment faire carrière,
+[05:29 -> 05:33] donc actuellement, j'en travaille vraiment sur des plateformes,
+[05:33 -> 05:37] CETF, etc., pour plus simplement acquérir toutes les bases.
+[05:37 -> 05:42] Et cyber-initi, justement, m'a formé au préalable,
+[05:42 -> 05:45] vraiment introduit à cette univers,
+[05:45 -> 05:50] et plus qu'un produit, quand même, il faut quand même ne souligner.
+[05:50 -> 05:56] Et vraiment, donc voilà, c'est pour moi, on va dire mon premier bagage,
+[05:56 -> 06:01] mon premier tremplin à passer et c'est un groupe plus.
+[06:01 -> 06:02] Très bien.
+[06:02 -> 06:04] Par rapport à l'insertification, justement,
+[06:04 -> 06:08] parce que pour rappel, la formation mène à une certification,
+[06:08 -> 06:12] Tosa, cyber-city-dzen, Tosa, pour ceux qui ne savent pas,
+[06:12 -> 06:15] c'est un centre d'examen, c'est une certification,
+[06:15 -> 06:18] en fait, certification Tosa, qui existe depuis plusieurs années,
+[06:18 -> 06:21] qui est française et qui, initialement,
+[06:21 -> 06:24] était dans tout ce qui est bureaucrique, certification pour Word,
+[06:24 -> 06:26] pour Excel, pour PowerPoint.
+[06:26 -> 06:29] Je crois qu'ils ont aussi fait récemment WordPress et ils se développent
+[06:29 -> 06:31] un petit peu dans d'autres domaines.
+[06:31 -> 06:34] Et justement, par rapport à ça, on a fait un petit partenariat
+[06:34 -> 06:37] pour établir une certification cyber-sécurité,
+[06:37 -> 06:38] celle que tu as passé.
+[06:38 -> 06:42] Est-ce que tu peux, du coup, donner ton score et, après, on parlera
+[06:42 -> 06:45] de comment tu as vécu cette certification, en fait ?
+[06:46 -> 06:49] Bon, ce score, j'ai eu 833 sur 1000.
+[06:49 -> 06:54] Donc, c'est noté sur 1000 points, c'est au stade avancée.
+[06:54 -> 06:57] Je crois qu'il y a 4 stades, si je n'y dis pas de bêtises,
+[06:57 -> 07:01] il y a experts, c'est de maximum, avancé, c'est juste avant.
+[07:01 -> 07:04] Et après, les deux premiers, je ne m'en rappelle plus exactement les termes exacts.
+[07:04 -> 07:09] La formation, c'est vraiment bien passé, pardon,
+[07:10 -> 07:17] le routif de passage d'examen, si je puis dire, est vraiment intuitif.
+[07:17 -> 07:23] La vantage, c'est qu'on peut faire un examen blanc avant avec 20 questions.
+[07:23 -> 07:25] Et on peut me...
+[07:25 -> 07:29] J'ai souhaité pour préciser que l'examen de certification
+[07:29 -> 07:31] ne s'est passé entièrement en ligne.
+[07:31 -> 07:34] Tu as eu un logiciel à installer, ce que tu pourrais nous raconter.
+[07:34 -> 07:36] Comment ça s'est passé ?
+[07:36 -> 07:40] C'est un examen d'abord, qu'est-ce que tu as dû installer et comment ça s'est déroulé ?
+[07:40 -> 07:43] J'ai dû installer un logiciel.
+[07:43 -> 07:49] Ce logiciel avant de passer l'examen, que ce soit l'examen blanc ou l'examen normal,
+[07:49 -> 07:57] il demande de filmer notre poste de travail pour vraiment si on n'a pas de document ou un ordinateur.
+[07:57 -> 07:59] Que personne te soute les réponses sous le bureau.
+[07:59 -> 08:00] Exactement.
+[08:00 -> 08:03] Moi, comme j'ai un PC portable, j'ai la cam sur l'ordinateur.
+[08:03 -> 08:08] J'étais comme ça dans la partie de l'enfer de filmer en 360.
+[08:08 -> 08:14] Ça, il me semble qu'ils font une récorde un enregistrement,
+[08:14 -> 08:21] par exemple de notre écran pour voir également si on ne va pas chercher l'information ailleurs.
+[08:21 -> 08:26] Donc, après, c'est simple, il faut aussi prendre en photo sa carimentité.
+[08:26 -> 08:28] Et voilà, oui.
+[08:28 -> 08:32] Ça va être assez simple, ça va être rapidement quand 5 minutes c'est fait.
+[08:32 -> 08:35] On peut directement passer la certification juste après.
+[08:35 -> 08:40] Donc directement, si on les instructions montrait le autour de soi,
+[08:40 -> 08:43] la pièce et puis ensuite ça va falloir qu'elle est réconnus.
+[08:43 -> 08:46] C'est vraiment cadré et très bien.
+[08:46 -> 08:50] Et donc la certification n'a même bien sûr sans donner les réponses,
+[08:50 -> 08:53] mais comment est-ce que ça s'est passé ? Est-ce que tu a été stressé ?
+[08:53 -> 08:56] Est-ce que c'était plutôt fastil pour toi ? Est-ce que c'était en accord ?
+[08:56 -> 08:59] Est-ce que tu as d'abord appris sur Cyberini ?
+[08:59 -> 09:01] Alors oui, complètement.
+[09:01 -> 09:03] Alors si vraiment on suit bien la formation sur Cyberini,
+[09:03 -> 09:06] bien sûr qu'on prend des notes parce qu'au cours de la formation,
+[09:06 -> 09:08] quand même, il y a énormément d'informations,
+[09:08 -> 09:12] donc c'est bien important de prendre certaines notes ou même faire un ticket
+[09:12 -> 09:15] juste avant de faire la certification.
+[09:15 -> 09:19] Comme j'ai dit juste avant, et en fait, il y a un examen blanc qu'on peut passer,
+[09:19 -> 09:23] qu'on peut passer qu'une seule fois, il y a 20 questions à l'examen blanc
+[09:23 -> 09:27] et l'examen final, un vrai examen, c'est 30 questions.
+[09:27 -> 09:32] Et durant cet examen blanc, il y a déjà un peu vraiment certaines questions
+[09:32 -> 09:34] qui peuvent arriver à l'examen.
+[09:34 -> 09:39] Donc après avec Cyberini, on a abordé vraiment tous les sujets.
+[09:39 -> 09:43] Donc si on a bien suivi la certification, la formation, pardon,
+[09:43 -> 09:45] si vraiment on a pris des notes, etc.
+[09:45 -> 09:47] Tout est dit. Voilà, il n'y a pas de mauvais surprises.
+[09:47 -> 09:49] Moi, du moins, je n'ai pas eu de mauvais surprises.
+[09:50 -> 09:52] Donc voilà, tout c'est super bien passé.
+[09:52 -> 09:55] Il n'y a pas de constressions, on peut se préparer avant.
+[09:55 -> 09:57] Il n'y a vraiment pas de constressés.
+[09:57 -> 09:58] Super.
+[09:58 -> 10:00] Du coup, félicitations.
+[10:00 -> 10:01] Il ne va le voir.
+[10:01 -> 10:03] Pour avoir passé cette certification avec succès.
+[10:03 -> 10:07] Est-ce que tu peux dire à présence que tu penses faire pour le futur,
+[10:07 -> 10:10] notamment avec cette certification et cette formation?
+[10:10 -> 10:16] Qu'est-ce que tu aimerais dans la prochaine année et vous êtes après plus à long terme,
+[10:16 -> 10:19] dans 5 ou 10 ans, qu'est-ce que tu aimerais faire dans le domaine?
+[10:19 -> 10:21] Et notamment grâce à tout ce que tu as appris.
+[10:21 -> 10:25] Alors moi, j'ai même spécialisé dans le pen testing.
+[10:25 -> 10:28] Donc ce que je vais faire, c'est continuer à me former.
+[10:28 -> 10:30] Me former à la fois sur Cyberini,
+[10:30 -> 10:36] que une fois qu'on a passé la certification, du moins la formation avec le programme
+[10:36 -> 10:40] pour avoir la certification Tosa sur Cyberini, on a accès à une tonne de formation.
+[10:40 -> 10:43] Donc de corrido, etc.
+[10:43 -> 10:45] C'est pas par tes soins.
+[10:45 -> 10:49] Donc je vais continuer à me former à tout seul bien ces formations.
+[10:49 -> 10:52] Très à côté, je vais être très important.
+[10:52 -> 10:55] On apprend toute la vie en fait.
+[10:55 -> 10:57] Et c'est ce qu'on me demande souvent.
+[10:57 -> 10:59] Est-ce que la fin de la formation, je serai faire ce stue solaire.
+[10:59 -> 11:04] Oui, certes c'est le cas que d'avoir d'obtenir quelque chose de la formation et de la certification.
+[11:04 -> 11:08] Mais en cyber sécurité, tout est volu de tout le temps, tout le temps, est très vite.
+[11:08 -> 11:13] Et naturellement, on apprend, on est tous en train d'apprendre pendant toute la vie.
+[11:13 -> 11:16] Et c'est ainsi que le sujet en fait, le domaine.
+[11:16 -> 11:20] Exactement, c'est pour ça qu'il est important de continuer à s'entraîner.
+[11:20 -> 11:22] C'est un peu comme un beau-dibuleur.
+[11:22 -> 11:25] Il doit s'entraîner toujours pour prendre du musque.
+[11:25 -> 11:28] Je pense que dans ce domaine là, c'est pareil.
+[11:28 -> 11:29] C'est la même chose.
+[11:29 -> 11:30] C'est s'entraîner tous les jours.
+[11:30 -> 11:32] Il y a différentes façons de faire la même chose.
+[11:32 -> 11:36] Donc vraiment, je connaitre chaque outil,
+[11:36 -> 11:38] vraiment se former.
+[11:38 -> 11:44] Donc je pense qu'il y a une formation seule avec de la recherche individuelle à faire.
+[11:44 -> 11:46] C'est obligatoire.
+[11:46 -> 11:48] Et en plus, ça a grâce à ta formation.
+[11:48 -> 11:51] Donc moi, j'ai beaucoup accroché à sa pédagogie.
+[11:51 -> 11:53] Donc je peux faire qu'on en restait là-dessus.
+[11:53 -> 11:59] Donc voilà, il est vraiment important de continuer à se former et d'apprendre.
+[11:59 -> 12:04] Dans l'avenir, j'aimerais justement me spécialiser et en faire mon métier, comme mon but il est là.
+[12:04 -> 12:05] Super.
+[12:05 -> 12:09] Et ben, c'est vrai avec plaisir de reparler lorsqu'il y aura justement
+[12:09 -> 12:11] pourquoi pas passer d'autres certifications.
+[12:11 -> 12:16] Et en tout cas, lorsqu'il y aura atteint ton métier, ton but final,
+[12:16 -> 12:23] ça serait avec plaisir de pouvoir en reparler et de voir ce que tu fais actuellement et d'expliquer en fait ta situation.
+[12:23 -> 12:30] Et tout le déroulement peut être à ce moment-là, à partir du moment où tu as commencé ta formation en développement web,
+[12:30 -> 12:34] jusqu'à devenir un pain tester et c'est d'ailleurs tout ce que je te souhaite.
+[12:34 -> 12:37] C'est le métier un petit peu à la mode que tu m'as envie de faire.
+[12:37 -> 12:43] Et c'est une bonne chose parce qu'effectivement, il y a une grosse, grosse demande de la part d'entreprise à ce sujet-là
+[12:43 -> 12:48] et c'est pas prêt de s'arrêter avec toutes les évolutions qu'on a vu qui vont encore venir.
+[12:48 -> 12:51] Oui, avec grand plaisir.
+[12:51 -> 12:53] C'est bien plaisir de partager.
+[12:53 -> 12:56] Si tu voulais encore dire un mot pour la fin, maximum,
+[12:56 -> 13:02] fais toi plaisir, peut-être que tu veux parler d'autre chose aux personnes qui nous écoutent.
+[13:02 -> 13:05] J'ai envie de dire bon courage.
+[13:05 -> 13:14] J'insille vraiment les personnes à que ce soit dans un but de carrière ou dans un but tout simplement d'informations de ce tenir au courant.
+[13:14 -> 13:17] Il est vraiment important de se former sur le sujet.
+[13:17 -> 13:20] Sibarin, il y a encore vraiment tous les bons points.
+[13:20 -> 13:22] Les points principaux et très importants.
+[13:22 -> 13:31] J'insille vraiment toute personne à se former et se tenir au moins en courant des choses principales qui est liées à la cyber-sécurité.
+[13:31 -> 13:35] Merci beaucoup Maxime pour tenter maignage.
+[13:35 -> 13:37] De rien, merci à toi.
+[13:37 -> 13:39] Et au plédire de se retrouver alors sur SIP.
+[13:39 -> 13:41] Bonjour, c'est Vassien.
+[13:41 -> 13:47] Merci d'avoir accepté cette petite discussion par rapport à la formation et la certification en cyber-sécurité.
+[13:47 -> 13:52] Est-ce que tu peux commencer par présenter un petit peu ton profil, ton parcours actuel et puis qui tu es.
+[13:52 -> 13:59] Oui, c'est un plaisir en tout cas de faire cette vidéo avec toi.
+[13:59 -> 14:02] Donc moi, je suis Sébastien Gourdon.
+[14:02 -> 14:09] Je suis un profil de la SATIP, je suis d'une profil plutôt orientée, commerce.
+[14:09 -> 14:14] Je suis 32 ans, je ne suis pas pas d'une petite fille.
+[14:14 -> 14:16] Très bien, félicitations.
+[14:16 -> 14:17] Merci.
+[14:17 -> 14:21] Donc tu évolues dans commerce alors actuellement ou puis...
+[14:21 -> 14:30] À la base, je suis du tout de la filière commerciale pour le cours.
+[14:30 -> 14:35] Pour le niveau des cours, je me suis arrêté à un BTS négociation à la soufliant.
+[14:35 -> 14:45] Et je me suis rapproché de la cyber-sécurité par un passage de quasiment 8 années auprès d'un opérateur spécialisé dans le monde de l'entreprise,
+[14:45 -> 14:51] ou commercialisé toute type de solution qui n'entreprise à besoin pour communauté.
+[14:51 -> 15:00] Donc voilà, c'est de là où j'ai touché la particilaire cyber-sécurité et que j'ai voulu passer cette certification.
+[15:00 -> 15:07] Très bien, c'était justement mon question suivante par rapport au lien avec ton projet actuel ou passé et la cyber-sécurité.
+[15:07 -> 15:14] Comment tu racontes un petit peu comment t'es venu du coup l'idée de te former en cyber-sécurité et de rejoindre cyber-gigny pour cela ?
+[15:14 -> 15:26] En fait, j'ai décidé de rejoindre cyber-sécurité par rapport à ce moment-là, parce qu'en parallèle de cette formation,
+[15:26 -> 15:35] je vais créer une société spécialisée en Akig et notamment en Pelletest qui s'appelle Pirate,
+[15:35 -> 15:44] qui regroupe une communauté de hacker-éthique qui travaille pour moi sur des missions pour des PME,
+[15:44 -> 15:52] et EOT. Super, donc c'est pas toi en tant que tel qui fait les penntesses sur place,
+[15:52 -> 15:54] toi carrément une équipe dédiée pour cela alors.
+[15:54 -> 15:55] Complètement.
+[15:55 -> 15:57] Super, vous êtes de l'autre personnal.
+[15:57 -> 16:04] Aujourd'hui, on est trois parce qu'on est en lancement, mais demain, si l'aventure est belle,
+[16:04 -> 16:12] ce pourrait être potentiellement 6, 7, 10 hacker-éthiques qui pourraient bosser effectivement pour moi.
+[16:12 -> 16:19] La plupart du temps, ce sont des personnes qui sont déjà en poste et déjà expérimentées,
+[16:19 -> 16:25] qui sont aussi des baguetteurs souvent et qui ont complètement de leur activité en bug-bunty,
+[16:25 -> 16:30] cherchent effectivement des missions de penntesses direct avec des clients,
+[16:30 -> 16:37] et c'est là où effectivement, je suis en mesure de leur apporter des missions complémentaires à leur activité du quotidien.
+[16:38 -> 16:42] Dans tout cela, la formation que tu as souhaitée suivre sur Cyberini,
+[16:42 -> 16:45] t'as permis de se souert tes compétences dans le domaine,
+[16:45 -> 16:48] de pouvoir les repartager à tes collaborateurs.
+[16:48 -> 16:50] Comment ça se conçoit ce lien en fait ?
+[16:50 -> 16:54] C'était surtout pour moi, pour le coup,
+[16:54 -> 16:59] puisque pour les collaborateurs qui connaissent déjà tout ce qu'on a là et toutes ces techniques-là,
+[16:59 -> 17:03] je travaille sur ce projet de plus un peu plus d'un an.
+[17:03 -> 17:07] Effectivement, j'ai passé la certification et la formation la dernière,
+[17:07 -> 17:11] mais j'ai fait aussi toutes les autres formations que tu peux donner sur Cyberini,
+[17:11 -> 17:17] et notamment la plus complète sur lequel j'ai appris les fondamentaux du hacking biétique,
+[17:17 -> 17:26] et qui m'ont permis, effectivement, de me former et de connaître ce monde-là beaucoup plus que ce que je le connaissais avant de passer des formations.
+[17:26 -> 17:30] Très bien. Est-ce que tu peux parler à présent de la certification ?
+[17:30 -> 17:34] Parce que tu as eu un excellent score. Est-ce que tu peux nous dire ?
+[17:34 -> 17:38] Et puis, nous parler un peu plus après de comment cette dérouille la certification,
+[17:38 -> 17:46] si c'était stressant, facile pour toi, si c'était en accord aussi avec le contenu que tu as vu au péravent sur Cyberini ?
+[17:46 -> 17:51] Oui, est-ce complètement ? Je suis effectivement très content ce que j'ai eu une note de 999 sur 1000,
+[17:51 -> 17:54] qui donne un statut expert en présentation ?
+[17:54 -> 17:58] C'est très valorisant, c'est ce que je cherchais au travers de cette certification.
+[17:58 -> 18:03] C'était de pouvoir valoriser mes connaissances et mon savoir sur ce domaine.
+[18:03 -> 18:08] Le passage de la certification se fait pour le coûter très simplement.
+[18:08 -> 18:13] On reçoit effectivement un mail de la certification Tosa,
+[18:13 -> 18:26] qui nous propose effectivement de passer déjà une première étape, une évaluation de tests pour s'appréparer à la véritable certification.
+[18:26 -> 18:30] Donc, j'ai passé le test très simplement.
+[18:30 -> 18:35] Ça m'a donné un peu de confiance parce que du coup, j'avais plutôt bien réussi l'évaluation de tests.
+[18:35 -> 18:44] Dans la foulée, je me suis inscrit à cette certification réelle.
+[18:44 -> 18:50] Il faut rentrer dans le jeu où notre écran est enregistré.
+[18:50 -> 18:55] Les outils informatiques, on peut avoir dans notre bureau,
+[18:55 -> 19:02] effectivement, fermé tout nos logiciels, nos choses qui sont ouvertes sur notre ordinateur.
+[19:02 -> 19:06] Et puis ensuite, en avant, ça se passe très simplement.
+[19:06 -> 19:10] Il faut pas y aller avec de la crainte ou du stress.
+[19:10 -> 19:12] Ça roule tout seul.
+[19:12 -> 19:19] Et pour répondre à ta question, la formation était vraiment en lien avec la certification.
+[19:19 -> 19:24] Complètement, puisqu'on retrouve énormément d'informations qu'on a appuie,
+[19:24 -> 19:31] mais la totalité des informations qui sont demandées lors de la certification sont présentes dans la formation.
+[19:31 -> 19:34] Donc ça colle parfaitement bien avec ça.
+[19:34 -> 19:35] Très bien.
+[19:35 -> 19:37] Merci beaucoup pour tous ces détails apporter.
+[19:37 -> 19:40] Et juste une petite question par rapport à la surveillance.
+[19:40 -> 19:48] Est-ce que tu penses que c'est quand même plus facile d'être surveillé avec une webcam en montrant ton bureau, ton environnement?
+[19:48 -> 19:53] Ou est-ce que tu penses que ça aurait été mieux ou plus traissant qu'une personne physique qui te surveille,
+[19:53 -> 19:56] enfin compte, à travers la webcam ou même dans des locaux?
+[19:56 -> 20:00] Je pense que c'est plus facile de le faire comme ça.
+[20:00 -> 20:03] J'ai déjà dit de la certification, on la passe à n'importe quel moment.
+[20:03 -> 20:08] On a simplement besoin de se identifier et à partir de là, on passe la certification,
+[20:08 -> 20:10] donc ça peut être de lui.
+[20:10 -> 20:13] Ça peut être à n'importe quel moment puisque la session est enregistrée.
+[20:13 -> 20:28] Et deux ou trois jours après, on reçoit effectivement la noterie et la vraie certification après que la vidéo de l'examen soit effectivement validée par Tosa.
+[20:28 -> 20:34] Donc moi je te dirais c'est beaucoup plus simple comme ça parce qu'il n'y a pas forcément d'heures précises.
+[20:34 -> 20:38] On décide quand est-ce qu'on ne passe et je pense que c'est un plus.
+[20:38 -> 20:41] Donc on arrive peut-être un peu plus relax.
+[20:41 -> 20:51] C'est tout le but de cyber-initi d'être souple relax quand tu le dis ça s'accombiens parfaitement parce qu'on ne veut pas passer 8 heures par jour dans des locaux,
+[20:51 -> 20:55] puis avoir une certification tout de suite après qui rend les choses stressantes.
+[20:55 -> 20:59] J'ai envie d'y rasser une utilement et en apprenant à ton rythme,
+[20:59 -> 21:05] les étudiants peuvent être beaucoup plus souples, ils ont le temps de suivre la formation pendant un mois.
+[21:05 -> 21:09] Plus après quand tu l'as dit la certification on peut la passer même quelques mois après,
+[21:09 -> 21:18] on peut dire même une année après si besoin, le tout pourrait être vraiment le plus souple possible pour être à l'aise pour passer la certification tout simplement.
+[21:18 -> 21:25] Je pense qu'il faut surtout la passer quand on se sent près de le faire et qu'il t'a reprends certains cours,
+[21:25 -> 21:30] qu'il t'a allé s'ocumenter sur d'autres sources également pour compléter ses connaissances.
+[21:30 -> 21:35] Pour l'application, non plus, on peut l'appeler à l'aise pour l'application.
+[21:35 -> 21:40] Qu'est-ce que tu penses faire dans la prochaine année ou dans les cinq prochaines années,
+[21:40 -> 21:44] vis-à-vis cette formation et vis-à-vis de ton activité professionnelle après-donc ?
+[21:44 -> 21:52] Très clairement, aujourd'hui l'idée que j'ai de pérenniser la société que j'ai créée,
+[21:52 -> 22:00] l'idée de passer cette certification, c'était de valoriser les connaissances que j'avais dans le domaine,
+[22:00 -> 22:09] mais dans les années qui viennent c'est effectivement de promouvoir et puis surtout de démocratiser le pen test
+[22:09 -> 22:15] qui souvent est un peu vu comme quelque chose de très compliqué.
+[22:15 -> 22:19] Alors que finalement, on l'expliquait avec des mots simples,
+[22:19 -> 22:23] en expliquant très clairement comment ça se passe.
+[22:23 -> 22:34] Finalement, les entreprises comprennent le sens de cette action-là et finalement, on a envie de tenter l'aventure
+[22:34 -> 22:40] pour le vis-à-vis de la maximale de l'eau et ce sentir peut-être un peu plus sécurisé
+[22:40 -> 22:47] que ce qui ne sont à l'heure actuelle. Donc, mission au travers de l'accration de pirates,
+[22:47 -> 22:55] c'est effectivement ça, c'est de promouvoir cette activité et puis également de mettre en lumière des talents,
+[22:55 -> 22:59] puisque aujourd'hui les personnes qui sont partenées à pirates,
+[22:59 -> 23:08] les trois aéctriques qui font partie de la communauté ont du talent et je pense qu'il faut aussi mettre en lumière
+[23:08 -> 23:13] leur connaissance et leur passion.
+[23:13 -> 23:19] J'ai pour ceux qui nous écoutent pirates donc c'est avec deuxi, le nom de ta société c'est pas avec un seul nom.
+[23:19 -> 23:26] Exactement, deuxi, deuxi et un S, il y a un site internet qui en cours de construction pour suivre les actualités de pirates.
+[23:26 -> 23:32] Rien de plus simple que l'inguin pour le coup ou effectivement on a une page qui donne quelques infos
+[23:32 -> 23:35] en qu'ils n'étaient pas appliqués pour se dire.
+[23:35 -> 23:40] Bon, on mettra le lien si tu peux me l'envoyer dans la description si jamais je suis comme ça.
+[23:40 -> 23:42] Si des gens sont intéressés, ça serait avec plaisir.
+[23:42 -> 23:49] Comment tu vois du coup ce métier de Pentester dans l'avenir ? Est-ce que tu penses que ça va être en explosion total
+[23:49 -> 23:53] ou est-ce que tu penses que ça risque de changer en fonction de la situation ?
+[23:53 -> 23:58] Parce qu'on se pose souvent la question est-ce que Pentester c'est vraiment un job d'avenir
+[23:58 -> 24:01] ou est-ce que ça va être surchargé parce que trop de monde va faire ça.
+[24:01 -> 24:07] Tu penses que ce sont de toi, il y aurait trop de monde qui soit de faire Pentester ?
+[24:07 -> 24:12] Je ne pense pas qu'il y ait trop de monde qui va l'être Pentester.
+[24:12 -> 24:16] Je pense au contraire qu'aujourd'hui il y a une pénurie de talent.
+[24:16 -> 24:21] Ou parfois même, c'est pas forcément que les talents ne sont pas là.
+[24:21 -> 24:26] C'est parfois simplement que les talents ne rencontrent pas les entreprises.
+[24:26 -> 24:29] Et que parfois il peut y avoir un fossé entre les deux.
+[24:29 -> 24:30] Exactement.
+[24:30 -> 24:33] Mais qu'à un moment donné, je pense que ça va se réunir
+[24:33 -> 24:41] et que le monde, l'informatique, est fait de divers activités, diverses évarillées.
+[24:41 -> 24:52] Et je pense que le Pentester va devenir très clairement une partie prudente pour les entreprises.
+[24:52 -> 24:56] Je suis certain, je pense qu'il y va y avoir de plus en plus de besoin.
+[24:56 -> 25:02] Si aujourd'hui il y a peut-être, on se exageraient peut-être 10% des entreprises
+[25:02 -> 25:05] qui pratiquent du Pentester aujourd'hui.
+[25:05 -> 25:07] Je pense que c'est le grand maximum.
+[25:07 -> 25:10] Et on est déjà en pédurie et de talent.
+[25:10 -> 25:16] Donc au contraire, je pense qu'il y va y avoir de plus en plus de besoin.
+[25:16 -> 25:19] Tu as tout à fait raison, c'est aussi ce que moi je pense.
+[25:19 -> 25:24] Et quand tu dis qu'il y a un petit défaut entre les besoins des entreprises
+[25:24 -> 25:27] qui cherchent des compétences, mais qui n'en trouve pas de l'autre côté.
+[25:27 -> 25:30] Et mon rôle à moi est des organismes de formation.
+[25:30 -> 25:34] C'est justement de faire un petit peu le lien de former les personnes qui aime se métier
+[25:34 -> 25:38] mais qui n'ont pas les compétences attendus par exemple, prise et ainsi de faciliter
+[25:38 -> 25:42] cette espèce de pont pour que un maximum de gens puisse amorcer ce métier
+[25:42 -> 25:45] ou tous les métiers d'ailleurs annexent à la cyber-sécurité.
+[25:45 -> 25:47] Et ça, c'est toujours basé sur mon exemple, le personnel,
+[25:47 -> 25:51] parce que quand j'étais étudiant en master d'informatique, de réseaux informatiques,
+[25:51 -> 25:53] on n'avait aucun cours de cyber-sécurité.
+[25:53 -> 25:56] Et ça, c'est un petit peu fondement l'origine de cyber-initi.
+[25:56 -> 26:00] Je me suis dit, mais comment est-ce que c'est possible qu'on construise des réseaux informatiques
+[26:00 -> 26:05] ou même des sites ou peu importe et qu'au final, on n'a pas d'aspé sécurité là-dessus ?
+[26:05 -> 26:10] Donc c'est même grave selon moi parce qu'on construit des systèmes que les autres utilisent
+[26:10 -> 26:12] et là il peut y avoir des vulnérabilités.
+[26:12 -> 26:15] Donc effectivement, il y a cet aspect de testing super important
+[26:15 -> 26:20] et tout cet aspect de formation qui permet, enfin de compte, de sécuriser tout le monde numérique
+[26:20 -> 26:23] et qui est un projet totalement d'al miré,
+[26:23 -> 26:26] et basé sur les 5, 10, 20 ans à venir.
+[26:26 -> 26:32] Très bien, ben à côté de Sébastien, est-ce que tu as encore peut-être un dernier mot
+[26:32 -> 26:36] pour les étudiants qui souhaiteraient aussi se former, rejoindre le métier,
+[26:36 -> 26:40] ce que tu aurais un petit conseil personnel à leur donner pour booster, par exemple, leur compétence,
+[26:40 -> 26:43] pour le donner quelque chose qui leur servira pour leur future ?
+[26:43 -> 26:46] Donc, rien est impossible.
+[26:47 -> 26:53] Quand je prends mon profil aujourd'hui, je n'ai absolument rien à voir à la base
+[26:53 -> 26:55] avec le monde de la formatique et le acquis vétique.
+[26:55 -> 26:59] Et pourtant, j'ai créé une société sur cette activité là.
+[26:59 -> 27:06] Donc je pense que rien n'est impossible en se donnant la peine avec un peu de travail, un peu de passion.
+[27:06 -> 27:10] On peut y arriver donc, j'encourage tout le monde à faire cette formation
+[27:10 -> 27:13] et puis également à passer cette certification derrière,
+[27:13 -> 27:17] qui dans tous les cas valorisera leur compétence et potentiellement leur permettront également
+[27:17 -> 27:20] de décrocher des jobs.
+[27:20 -> 27:22] Très bien, tu as tout à fait raison.
+[27:22 -> 27:26] On ne par rapport à ça, on me demande souvent si c'est problématique d'être débutant
+[27:26 -> 27:27] lorsqu'on se fait se former.
+[27:27 -> 27:31] Et je dis justement que c'est pas grave du tout, c'est même très bien d'être débutant tout le monde,
+[27:31 -> 27:33] d'ailleurs l'aide un jour.
+[27:33 -> 27:37] Mais si on devra en débutant, on est en d'abord débutant qu'on se forme et que justement on progresse,
+[27:37 -> 27:40] les personnes qui ont déjà des bacs plus 5 en divers sécurité,
+[27:40 -> 27:45] qui ont déjà un job, non effectivement pas autant d'utilité de se former tout simplement.
+[27:45 -> 27:51] Et bien, c'est parti hein, je te remercie pour ton temps et pour cette discussion,
+[27:51 -> 27:54] je j'espère intéressante pour les personnes qui nous écoutent.
+[27:54 -> 27:57] Merci Michel.
+[27:57 -> 27:58] À la prochaine.
+[27:58 -> 27:59] À la prochaine.
+[27:59 -> 28:01] Bonjour Guillaume.
+[28:01 -> 28:07] Merci d'avoir accepté cette conversation au sujet des formations et des certifications civagni.
+[28:07 -> 28:11] Est-ce que tu peux pour commencer te présenter, indiquer un petit peu ton profil,
+[28:11 -> 28:13] ta situation actuelle ?
+[28:13 -> 28:15] Moi, c'est Guillaume.
+[28:15 -> 28:20] Je travaille depuis à peu près 15 ans dans la sécurité.
+[28:20 -> 28:29] Alors, sécurité humaine, sécurité des lieux, sécurité des biens, notamment.
+[28:29 -> 28:34] Et il me manquait un peu, je voulais voir ce que c'est des classiques sécurité informatiques.
+[28:34 -> 28:37] Très bien ça, que j'ai voulu faire cette formation.
+[28:38 -> 28:47] J'ai connu un chat d'entreprise qui s'est fait pirater, fraude au dirigeant,
+[28:47 -> 28:51] qui a fait de la plus de la identité, etc.
+[28:51 -> 28:57] Pas mal, ça lui a mis un bon coup au moral et du coup, une grosse perte pour la société
+[28:57 -> 29:00] et derrière, pas possible de récupérer les fonds.
+[29:00 -> 29:02] Donc voilà.
+[29:02 -> 29:07] Donc c'est pourquoi j'ai voulu passer cette formation, puis cette certification
+[29:07 -> 29:16] pour la suite pourquoi pas aider les gens, les sociétés à...
+[29:16 -> 29:26] à comment dire, à découvrir ce monde et à se sécuriser par rapport à essayer du moins,
+[29:26 -> 29:29] se sécuriser par rapport à tout ça.
+[29:29 -> 29:33] Donc, c'est que la faille existe, malheureusement,
+[29:33 -> 29:36] mais que sans préminir, en tout cas, au maximum, très bien.
+[29:36 -> 29:40] Donc en fait, il y a quand même un certain rapport entre la sécurité physique,
+[29:40 -> 29:43] quand tu l'idées, c'est quoi, en fait, c'est un petit peu comme agente sécurité,
+[29:43 -> 29:45] c'est ça, par rapport à la sécurité des lieux.
+[29:45 -> 29:48] Ouais, j'étais responsable sécurité,
+[29:48 -> 29:53] dans la grande distribution pour Géan Casino, pour le système U, etc.
+[29:53 -> 29:56] Pour la faillette aussi, d'accord.
+[29:56 -> 29:59] C'est intéressant, pardon.
+[30:00 -> 30:04] J'ai travaillé beaucoup dans la grande distribution avec tout ce qui était vidéo,
+[30:04 -> 30:07] gardie et neige, etc.
+[30:07 -> 30:10] D'accord. Et donc, est-ce qu'on voit des liens assez évidentes,
+[30:10 -> 30:14] la sécurité informatique, est-ce qu'il y a des mêmes procédés qu'on pourrait justement appliquer entre les deux,
+[30:14 -> 30:18] ou c'est quand même des choses qui sont assez différentes ?
+[30:18 -> 30:22] Non, non, non, il y a quand même des similitudes, le voleur,
+[30:22 -> 30:25] quand il va arriver en magasin, il va avoir un symptembre comportement,
+[30:25 -> 30:27] il va aller dans certains endroits,
+[30:27 -> 30:31] pareil, pour quelqu'un qui veut hacker un système,
+[30:31 -> 30:34] va forcément essayer d'aller voir une certaine faye, etc.
+[30:34 -> 30:39] L'ingénierie aussi sociale, tout à fait, il joue beaucoup, etc.
+[30:39 -> 30:43] On le voit beaucoup, par exemple, la personne qui est en casse,
+[30:43 -> 30:45] va beaucoup parler avec sa quescière,
+[30:45 -> 30:51] essayer de l'amadouer, essayer de la distraire pour pouvoir faire comme, par exemple,
+[30:51 -> 30:54] en ingénierie sociale sur la kignée.
+[30:54 -> 30:56] On dit effectivement qu'il y a des similitudes.
+[30:56 -> 31:01] C'est effectivement oui que la cyber-sécurité est basée sur ce fameux slogan
+[31:01 -> 31:05] d'apprendre l'attaque pour se défendre et qui est aussi basée sur tout ce qui est
+[31:05 -> 31:08] sécurité incendie, où on va essayer de déclencher les alarmes,
+[31:08 -> 31:12] de comprendre comment est-ce que le problème peut arriver dans l'armée également.
+[31:12 -> 31:15] On essaie d'étudier les ennemis, enfin de compte,
+[31:15 -> 31:19] leur méthode pour bien se protéger, et là, du coup, c'est le même principe alors.
+[31:19 -> 31:20] C'est ça, exactement.
+[31:20 -> 31:21] Super.
+[31:21 -> 31:24] Et donc, tu peux en dire plus sur ton besoin,
+[31:24 -> 31:27] alors, vraiment, pourquoi est-ce que tu as rejoint une formation,
+[31:27 -> 31:30] donc tu as un petit peu expliqué, mais pourquoi est-ce que tu as décidé de te former,
+[31:30 -> 31:33] du coup, et de te certifier, qu'est-ce que tu vois dans ton avenir,
+[31:33 -> 31:37] par exemple, par rapport à cette formation et certification ?
+[31:37 -> 31:39] C'est ce que je disais un peu de tâleur.
+[31:39 -> 31:44] C'était beaucoup de variedé les entreprises, les particuliers aussi,
+[31:44 -> 31:49] et je pense que, aujourd'hui, pour faire confiance à une personne,
+[31:49 -> 31:53] il faut qu'il y ait au moins cette certification,
+[31:53 -> 31:56] qu'on va avoir quelqu'un, on va dire, on se connaît pas,
+[31:56 -> 32:00] j'ai des compétences informatiques, mais j'ai aucune certification,
+[32:00 -> 32:03] qu'un diplôme, et j'en ont beaucoup plus de mal à faire confiance.
+[32:03 -> 32:11] Donc, pour moi, c'était aussi une reconnaissance du travail
+[32:11 -> 32:14] d'avoir appris certaines choses, etc.
+[32:14 -> 32:21] Et au final, avoir l'examen pour savoir aussi pour savoir à quel niveau je suis très bien,
+[32:21 -> 32:24] par rapport à ce que j'ai appris, parce que des fois, on va prendre des choses
+[32:24 -> 32:29] et mal comprendre, et bien ça, ça a permis aussi de voir où je me suis tué,
+[32:29 -> 32:30] par rapport à tout ça.
+[32:30 -> 32:31] Très bien.
+[32:31 -> 32:34] Et donc, tu es un révolué purement de la cybersaccurité par la suite,
+[32:34 -> 32:37] où vous faire encore un « ouais, ouais, tout à fait ».
+[32:37 -> 32:41] On continue, après, la formation, effectivement, on voit pas mal de choses,
+[32:41 -> 32:45] on voit les différents langages que tu peux exister, on voit,
+[32:45 -> 32:47] mais tout ça, on voit que c'est lié, il n'y a rien,
+[32:47 -> 32:55] et il faut quand même continuer à apprendre, continuer, continuer à apprendre.
+[32:55 -> 32:57] Et c'est ça qui est intéressant, justement.
+[32:57 -> 33:00] C'est un domaine où je l'ai souvent apprend toute la vie,
+[33:00 -> 33:07] lorsqu'on est pas grave, on est tous à un moment débutant,
+[33:07 -> 33:11] et on est tous en train de progresser, donc c'est tout à fait normal.
+[33:11 -> 33:14] Est-ce qu'on peut parler un peu de ton résultat à cette certification,
+[33:14 -> 33:17] parce que tu peux dire ton score, et puis, par exemple,
+[33:17 -> 33:22] un petit peu, comment tu l'avais pu si c'était facile, difficile, stressant ?
+[33:22 -> 33:26] Alors, j'ai eu 899 sur 1000.
+[33:26 -> 33:28] Fais attention.
+[33:28 -> 33:29] Donc, très bon, super.
+[33:29 -> 33:30] Merci.
+[33:30 -> 33:33] Donc, ouais, je suis plutôt content.
+[33:33 -> 33:38] Après, la certification, alors le jour de l'examen,
+[33:38 -> 33:41] comment ça s'est passé, on demande d'installer les outils.
+[33:41 -> 33:48] C'est très bien expliqué, c'est très facile d'utilisation.
+[33:48 -> 33:49] D'accord.
+[33:49 -> 33:50] C'est très simple.
+[33:50 -> 33:54] Pour arriver jusqu'à l'examen, jusqu'à question.
+[33:54 -> 33:56] Après, les questions sont...
+[33:56 -> 33:58] Voilà, on faut prendre son temps, il faut lire.
+[33:58 -> 34:04] On a largement le temps, et l'heure est largement suffisante
+[34:04 -> 34:06] pour pouvoir répondre aux questions.
+[34:06 -> 34:08] Normalement, une heure de certification.
+[34:08 -> 34:10] Est-ce que tu sais comment tu as fait pour finir ?
+[34:10 -> 34:12] J'ai mis 20 minutes pour faire.
+[34:12 -> 34:14] Très rapide, alors.
+[34:14 -> 34:16] Très rapide, mais je pense que c'est le stress aussi,
+[34:16 -> 34:18] qu'à faire ça, vite vite.
+[34:18 -> 34:21] Là, savoir, quelle sont les questions après, etc., etc.,
+[34:21 -> 34:25] je me suis mis un peu trop de pression, mais c'est pour ça que je dis que, en une heure,
+[34:25 -> 34:27] il est largement exhaustable.
+[34:27 -> 34:30] On peut prendre son temps, on peut...
+[34:30 -> 34:34] Après, quand facilement, et puis les questions vont...
+[34:34 -> 34:37] Des simples questions, à des questions un peu plus poussées.
+[34:37 -> 34:41] Donc voilà, c'est ça, en ce cas, c'est intéressant.
+[34:41 -> 34:44] En fait, le système, il analyse en temps réel les réponses,
+[34:44 -> 34:46] les bonnes réponses et les mauvaises réponses.
+[34:46 -> 34:48] Et donc, il fait une sorte de graphique.
+[34:48 -> 34:51] Si on répond, par exemple, bien à une question de niveau,
+[34:51 -> 34:53] je ne sais pas, avancer.
+[34:53 -> 34:56] Et bien, il donnera une question d'un niveau supérieur
+[34:56 -> 34:58] et ainsi de suite, du scone niveau expert.
+[34:58 -> 35:01] Et au contraire, si on répond mal, il redescent le niveau pour au final,
+[35:01 -> 35:05] jogé et réussir à obtenir le niveau final de la certification.
+[35:05 -> 35:07] Ouais, c'est très bien.
+[35:07 -> 35:09] Je trouve que c'est très bien.
+[35:09 -> 35:10] Super.
+[35:10 -> 35:12] Et donc, je crois, dans cette certification,
+[35:12 -> 35:14] il y avait donc des cussèmes principalement,
+[35:14 -> 35:16] et qui a aussi de la pratique à faire.
+[35:16 -> 35:19] Ça, c'est bien passé également les questions pratiques.
+[35:19 -> 35:22] Oui, oui, oui, oui, non, il n'y a pas de...
+[35:22 -> 35:26] C'est très accompagné, donc il n'y a pas de souci sur ça.
+[35:26 -> 35:32] Voilà, après, il y a des fois du temps sur des questions.
+[35:32 -> 35:36] On a un temps global pour toutes les questions.
+[35:36 -> 35:40] Et après, sur certaines questions, on a aussi un temps de réponse.
+[35:40 -> 35:41] D'accord.
+[35:41 -> 35:43] Très bien, donc.
+[35:43 -> 35:44] Voilà.
+[35:44 -> 35:46] Il y a une source de souci sur le côté pratique.
+[35:46 -> 35:47] Ok.
+[35:47 -> 35:50] Mais non, c'est assez ludique et assez simple d'utilisation.
+[35:50 -> 35:51] C'est très bien.
+[35:51 -> 35:53] Est-ce que tu penses que ça aurait été...
+[35:53 -> 35:56] C'est plus facile qu'un examen qui aurait été en physique,
+[35:56 -> 35:58] par exemple, avec une personne qui surveille,
+[35:58 -> 36:01] ou est-ce que tu penses que c'est vraiment l'idéal de passer un examen
+[36:01 -> 36:04] comme ça en ligne, une formation déjà en ligne à ton rythme,
+[36:04 -> 36:07] et ensuite, une certification que là aussi, tu peux choisir la date
+[36:07 -> 36:09] et en plus, la passer en ligne.
+[36:09 -> 36:10] Mais c'est...
+[36:10 -> 36:14] Alors, déjà pour revenir sur la formation, ce qui est bien,
+[36:14 -> 36:17] c'est qu'effectivement, elle est en ligne, donc c'est H24,
+[36:17 -> 36:21] c'est le jour sur 7, donc on peut y aller aussi bien le soir que le dimanche.
+[36:21 -> 36:22] Donc c'est...
+[36:22 -> 36:25] Quand on a dû en ligne, donc c'est plutôt agréable.
+[36:25 -> 36:29] Le fait de le passer aussi à la maison,
+[36:29 -> 36:32] à la maison, à distance, je trouve ça bien,
+[36:32 -> 36:34] parce qu'on a...
+[36:34 -> 36:37] Quand on va passer un examen, on a quand même le stress d'aller
+[36:37 -> 36:39] jusqu'au lieu d'examen,
+[36:39 -> 36:41] de stress de savoir comment ça se passait,
+[36:41 -> 36:43] mais si on a la personne en face, on a l'a fait bien,
+[36:43 -> 36:45] elle ne se fait pas bien, etc.
+[36:45 -> 36:47] Le fait d'être à la maison, on est déjà au sein-là,
+[36:47 -> 36:49] ce stress de déplacement, de dire à ce que je parlais à l'heure,
+[36:49 -> 36:53] et de ce lieu, c'est plutôt pas mal, et c'est très bien accompagné.
+[36:53 -> 36:57] Donc, non, moi, j'ai trouvé ça plutôt rien,
+[36:57 -> 36:59] parce que même à l'heure,
+[36:59 -> 37:03] je ne suis pas obligé de poser une autre journée de gros pot
+[37:03 -> 37:05] pour pouvoir aller passer le test,
+[37:05 -> 37:07] je peux le passer un soir, je peux passer un soir,
+[37:07 -> 37:09] je peux l'agirner, je le passer à l'ongler.
+[37:09 -> 37:11] C'est pour ça que c'est très très vite.
+[37:11 -> 37:13] C'était en tout cas une super idée.
+[37:13 -> 37:15] C'était un petit peu le but de Sid Agni,
+[37:15 -> 37:16] d'être vraiment souple,
+[37:16 -> 37:18] parce qu'effectivement, il y a beaucoup de personnes qui sont en poste,
+[37:18 -> 37:20] qui souhaitent faire des reconversions,
+[37:20 -> 37:22] et qui sont leur travail,
+[37:22 -> 37:24] et donc elle ne peuvent pas en même temps se former,
+[37:24 -> 37:26] saut bien sûr, si il y aurait eu un partenariat avec le recuteur,
+[37:26 -> 37:28] et ici c'est vraiment ça le but,
+[37:28 -> 37:30] c'est que comme ça, on puisse apprendre
+[37:30 -> 37:32] de faire son appel plus souple et possible.
+[37:32 -> 37:34] Et du coup, est-ce que tu peux expliquer pourquoi
+[37:34 -> 37:36] tu as choisi Sid Agni en particulier,
+[37:36 -> 37:39] pourquoi cette formation et cette certification-là ?
+[37:39 -> 37:41] En fait, contre moi, je te suis depuis un petit moment.
+[37:41 -> 37:42] D'accord.
+[37:42 -> 37:45] Notamment, je t'ai connu grâce à lui-demi.
+[37:45 -> 37:51] J'avais pris le cours de tes apprentissages, c'est gentil.
+[37:51 -> 37:55] Donc voilà, et puis j'ai aimé bien ton discours.
+[37:55 -> 37:57] C'est un peu sur YouTube aussi.
+[37:57 -> 38:01] Et quand tu as mis à un moment donné,
+[38:01 -> 38:04] tu allais peut-être pêtre ceci en certification,
+[38:04 -> 38:06] etc., c'était sur le projet, etc., etc., etc.,
+[38:06 -> 38:08] si c'est intéressé du monde,
+[38:08 -> 38:11] moi, j'avais raccouré que ça m'intéressait à l'époque.
+[38:11 -> 38:14] Et donc je me suis dit, oui, est-ce que c'est le moment ?
+[38:14 -> 38:18] En plus, on ne trouve pas de certification à distance.
+[38:18 -> 38:22] C'est beaucoup, il faut faire des études, il faut passer.
+[38:22 -> 38:24] Donc voilà, donc j'ai trouvé ça intéressant
+[38:24 -> 38:27] pour des gens comme moi qui souhaitent justement se reconvertir
+[38:27 -> 38:31] et montrer quand même que c'est pas parce que je n'ai pas fait des études
+[38:31 -> 38:35] dans l'informatique ou dans la sécurité informatique,
+[38:35 -> 38:38] que je ne connais rien, bien au contraire.
+[38:38 -> 38:39] Absolument.
+[38:39 -> 38:44] Donc voilà, donc c'est voilà pourquoi je suis j'ai adhéré.
+[38:44 -> 38:45] Très bien.
+[38:45 -> 38:47] Pour poser et à la suite.
+[38:47 -> 38:50] Ça fait partie du but principal de Sylvain Gnique
+[38:50 -> 38:53] que de justement offrir des compétences
+[38:53 -> 38:56] et plus que des compétences, même des certifications,
+[38:56 -> 39:00] aux personnes comme toi, en ce moment, je crois que la majorité des étudiants
+[39:00 -> 39:04] ou des stagiaires comme on les appelle dans le milieu de la formation,
+[39:04 -> 39:07] sont justement des personnes de reconversion qui n'ont pas étudiées
+[39:07 -> 39:10] dans l'informatique, qui viennent de tous les milieux,
+[39:10 -> 39:12] mais en tout disait que tu es dans la sécurité physique,
+[39:12 -> 39:15] et des personnes qui étaient par exemple des ex-militaires expolisiées,
+[39:15 -> 39:18] également ex infirmiées, la situation du COVID,
+[39:18 -> 39:21] quand on a tous vécu, il y a eu beaucoup de reconversions.
+[39:21 -> 39:23] J'ai envie d'y avoir un peu malheureusement de ce type de personnel
+[39:23 -> 39:25] qui ont décidé de changer de métier,
+[39:25 -> 39:27] parce qu'ils ont pouvait plus du leur,
+[39:27 -> 39:30] et qui souhaitent du coup se former en cyber-sécurité,
+[39:30 -> 39:32] et donc c'est vraiment ouvert à tous.
+[39:32 -> 39:35] Et effectivement, il manquait aussi, je trouve qu'il manque un petit peu
+[39:35 -> 39:39] non seulement de formation à l'université, en cyber-sécurité,
+[39:39 -> 39:42] et il manque aussi des certifications vraiment françaises.
+[39:42 -> 39:48] Le but c'est pas de se proposer comme alternative aux certifications techniques américaines,
+[39:48 -> 39:52] et de se proposer quelque chose de supplémentaire et du tils au niveau local.
+[39:52 -> 39:57] Oui, c'est très bien qu'il nous, en général,
+[39:57 -> 40:00] c'est agir, on n'a pas assez de formation, on est certifiés,
+[40:00 -> 40:04] et si demain on veut aller dans ce monde-là,
+[40:04 -> 40:08] dans une entreprise, en tout cas, on a moyen de montrer
+[40:08 -> 40:10] qu'on a les compétences.
+[40:10 -> 40:15] Justement à ce sujet, comment tu vois maintenant ton avenir à cour ou à moyen terme,
+[40:15 -> 40:18] est-ce que tu penses que tu peux ou tu vas déjà postuler
+[40:18 -> 40:21] par rapport à un job cyber-sécurité et si oui lequel,
+[40:21 -> 40:25] et comment ce que tu comptes continuer à ta carrière, on va dire, dans ce domaine.
+[40:25 -> 40:31] Alors, aujourd'hui, j'ai un prestin informatique,
+[40:31 -> 40:34] vous faites toutes les prestations informatiques,
+[40:34 -> 40:38] et je discute depuis un petit moment avec lui de cyber-sécurité.
+[40:38 -> 40:40] C'est-à-dire qu'il n'y a aucun en fait,
+[40:40 -> 40:44] qu'il n'y a pas de rapport sur la maintenance des serveurs,
+[40:44 -> 40:48] la maintenance réseau, etc., mais rien sur la cyber-sécurité.
+[40:48 -> 40:52] Donc, en discutant avec lui, etc., il dit, effectivement, c'est un gros problème,
+[40:52 -> 40:55] même au niveau formation préventive de la cyber-sécurité.
+[40:55 -> 40:59] Il n'y a pas beaucoup de gens qui le font, etc.,
+[40:59 -> 41:02] nous on essaye de vous remettre ça en place,
+[41:02 -> 41:04] et en discutant avec ce dirigeant d'entreprise,
+[41:04 -> 41:07] il disait que lui, souhaiter très ouvrir une file,
+[41:07 -> 41:09] justement, cyber-sécurité.
+[41:09 -> 41:14] Voilà, on réfléchit si on semble on peut faire quelque chose à ce niveau-là.
+[41:14 -> 41:21] Donc, voilà, de l'ouvrir une société ou au moins être avec lui
+[41:21 -> 41:23] dans sa file, le cyber-sécurité.
+[41:23 -> 41:25] C'est tout ce que je suis sûr.
+[41:25 -> 41:28] C'est très venu et va y.
+[41:28 -> 41:31] C'est encore en cours, alors, pour l'instant,
+[41:31 -> 41:33] il n'y a pas encore d'entreprise qui est créée,
+[41:33 -> 41:35] ou si il est déjà quand même, alors ?
+[41:35 -> 41:37] Non, non, non, lui, il fait que sur la cyber-sécurité,
+[41:37 -> 41:40] la cyber-sécurité a proprement dit, il n'a rien du tout.
+[41:40 -> 41:42] Donc, il vous voudrait faire parce qu'il s'aperçoit
+[41:42 -> 41:45] qu'il y a beaucoup de ces clients qui demandent,
+[41:45 -> 41:50] et à chaque fois, il doit intervenir un peu en urgence sur certains choses.
+[41:50 -> 41:55] Donc, voilà, et ce n'est pas le but, c'est aussi de démontrer aux gens
+[41:55 -> 41:58] que minérya me n'aimes si,
+[41:58 -> 42:01] parce que c'est un peu les choses qu'on entend.
+[42:01 -> 42:04] Maintenant, moi, je suis juste à la queue,
+[42:04 -> 42:06] ça sert à rien que je vais rouler ma session,
+[42:06 -> 42:08] ça sert à rien que je vais mettre un mot bas sécurisé,
+[42:08 -> 42:10] parce que je... on n'y va, on n'y va, on n'y va, on n'y va, on n'y va.
+[42:10 -> 42:12] On n'y va pas me quitter, voilà, un peu,
+[42:12 -> 42:17] et c'était un peu ce genre de discours que je souhaiterais qu'on enlève.
+[42:17 -> 42:21] Et donc, du coup, quand il m'a parlé de ça, on a dit bon, on l'aéga,
+[42:21 -> 42:24] on se laisse la fin d'année, et on arrive sur les fêtes,
+[42:24 -> 42:26] donc ça a été un peu compliqué, mais on s'en rend pas
+[42:26 -> 42:28] l'en début d'année pour essayer de faire quelque chose.
+[42:28 -> 42:31] Excellent point, et qui convient à...
+[42:31 -> 42:36] qui correspond à ma propre expérience,
+[42:36 -> 42:38] parce qu'il y a déjà plusieurs années,
+[42:38 -> 42:41] quand je commençais à peine dans un secrutien formatique,
+[42:41 -> 42:46] j'avais fait une réunion auprès de une pépignère d'entreprise,
+[42:46 -> 42:50] où il y avait, je crois, une dizaine d'entrepreneurs de tout type différents,
+[42:50 -> 42:54] et justement, donc je parlais par exemple des faiwebs,
+[42:54 -> 42:58] du fait que tu disais que toutes les personnes d'une entreprise
+[42:58 -> 43:00] doivent être sensibilisées à minimum,
+[43:00 -> 43:02] parce que le pirate, il le sait très bien,
+[43:02 -> 43:06] que les personnes telles personnes telles postes n'aient pas trop trop sensibilisé,
+[43:06 -> 43:09] et il va passer par ces gens-là pour rentrer dans l'entreprise.
+[43:09 -> 43:12] Et ce que là où j'ai été assez déçu, c'est qu'au final,
+[43:12 -> 43:15] en faisant cette présentation à ces personnes-là,
+[43:15 -> 43:18] et bien il y en a une à la fin, qui est venue me voir, et qui m'a dit,
+[43:18 -> 43:21] « Bah, écoutez Michel, c'était intéressant, votre discours,
+[43:21 -> 43:24] je comprends tout à fait, mais moi en tant que chef d'entreprise,
+[43:24 -> 43:26] c'est pas mon rôle, la cyber-sécurité,
+[43:26 -> 43:29] c'est les personnes qui travaillent là-dedans,
+[43:29 -> 43:31] qui doivent s'en occuper, et puis lui, en gros,
+[43:31 -> 43:33] il n'était pas concerné par la présentation.
+[43:33 -> 43:35] Et j'ai trouvé dommage de penser ça,
+[43:35 -> 43:38] même si effectivement on se dit, bon, moi, je suis telle telle poste,
+[43:38 -> 43:42] et puis ça ne concerne pas, je peux comprendre le discours,
+[43:42 -> 43:44] mais le problème, c'est que on pense en ça,
+[43:44 -> 43:48] et bien on se rend faillible l'air de rien, et on risque d'être la cible
+[43:48 -> 43:50] justement, prie de lui léger des pirates,
+[43:50 -> 43:53] qui eux, quand je l'idée, savent très bien que telle telle telle personne
+[43:53 -> 43:56] se dise, moi, ça ne concerne pas, et bien ça fait,
+[43:56 -> 44:00] des cibles parfaites, et qui, après, ont des conséquences très problématiques,
+[44:00 -> 44:03] notamment avec les rangs sombicels qu'on connaît.
+[44:03 -> 44:04] C'est bien.
+[44:04 -> 44:07] Et même pour aller juste un peu plus loin, c'est que même certaines personnes se disent,
+[44:07 -> 44:10] oui, je sais que je peux me faire hacker, je sais qu'on peut me pirater,
+[44:10 -> 44:14] j'ai mis un mot de passe super fort, absolument.
+[44:14 -> 44:17] Mais quand je clique mon bureau, par contre, je laisse ma session ouverte.
+[44:17 -> 44:22] Il y a aussi de poids de mesure, et puis il s'arrête qui peut se faire pirater,
+[44:22 -> 44:26] mais il mette qu'une partie des solutions en place,
+[44:26 -> 44:28] de continuer sur cette lancerie-là.
+[44:28 -> 44:30] Donc il y a tout ça aussi.
+[44:30 -> 44:33] La Fai Humaine, c'est ce qu'on dit toujours, c'est vraiment que c'est que
+[44:33 -> 44:34] exploite les pirates.
+[44:34 -> 44:40] Par défaut, on pense souvent au super hacker, hyper calé en technologie,
+[44:40 -> 44:41] techniquement parlant.
+[44:41 -> 44:45] Alors c'est vrai, ça existe aussi, mais la plupart des pirates réusent ici,
+[44:45 -> 44:47] se passent en fin de compte avec un simple mail,
+[44:47 -> 44:50] j'ai presque envie d'y dire, où on en voit une pièce joint à quelqu'un,
+[44:50 -> 44:54] où on lui fait croire quelque chose, et puis ça fonctionne, ça suffit.
+[44:54 -> 44:58] Et c'est pour ça que l'essentibilisation et la formation en diverses sécurité
+[44:58 -> 45:00] est indispensable à tous.
+[45:00 -> 45:03] Et c'est d'autant plus grave que en formation d'informatique,
+[45:03 -> 45:06] lorsqu'on fait vraiment des diplômes d'informatique,
+[45:06 -> 45:09] évidemment on n'a pas cette sensibilisation à la concontruide et système
+[45:09 -> 45:11] que tout le monde utilisait ensuite.
+[45:11 -> 45:12] C'est ça.
+[45:12 -> 45:15] Et puis même pour aller un peu plus loin quand on faisait tout à l'heure le comparatif
+[45:15 -> 45:18] avec des voleurs en magasin et des hackers,
+[45:18 -> 45:20] c'est que le voleur, même si on ne la trappe pas dessus,
+[45:20 -> 45:26] on la quand même en vidéo, on la trappera et on pourra récupérer un peu le préjudice.
+[45:26 -> 45:27] C'est ça.
+[45:27 -> 45:31] Sauf que un cœur, le préjudice tu ne récupères jamais.
+[45:31 -> 45:32] Absolument.
+[45:32 -> 45:34] C'est ça aussi la problématique.
+[45:34 -> 45:35] Exactement.
+[45:35 -> 45:38] Ça c'est un très très bon point,
+[45:38 -> 45:40] notamment avec les vols de carb-bancur,
+[45:40 -> 45:43] effectivement, où les gens se défend, tu as tout à fait raison,
+[45:43 -> 45:45] on a l'impression qu'ils se sentent,
+[45:45 -> 45:47] qu'ils se disent, bon, c'est pas grave.
+[45:47 -> 45:50] Si on pire à te ma carte, je vais demander à mon conseiller à la banque
+[45:50 -> 45:52] et puis je vais le dire de faire opposition et puis je vais récupérer mon argent.
+[45:52 -> 45:54] On a une sorte de l'accesse, donc il s'insture des fois,
+[45:54 -> 45:57] où les gens pensent que bon, c'est pas très grave, on récupère.
+[45:57 -> 45:59] Il faut bien qu'ils comprennent que ce que tu viens de dire.
+[45:59 -> 46:02] Non, c'est dans bien des cas, on n'arrive pas.
+[46:02 -> 46:05] C'est malheureux à dire, mais on n'arrive pas à remonter les pistes
+[46:05 -> 46:08] et à retrouver les auteurs des pires à tâches.
+[46:08 -> 46:11] Quoi que c'est pour ça qu'on peut même laisser de piéger nos systèmes.
+[46:11 -> 46:14] Je sais pas si ça a vu dans les cours et dans les formations que je donne.
+[46:15 -> 46:18] On peut faire un peu des solutions alternatives, enfin le compte.
+[46:18 -> 46:21] Oui, oui.
+[46:21 -> 46:29] Bien, bien, qui est peut-être encore un dernier point sur le qu'est-ce que tu recommandrais
+[46:29 -> 46:34] à des personnes qui soient très se lancées dans cette formation, dans une futur carrière,
+[46:34 -> 46:39] en cyber sécurité, est-ce que tu aurais des conseils à leur donner par rapport à ça?
+[46:39 -> 46:45] À suivre une formation ou au fait de suivre, est-ce que tu serres à toi?
+[46:45 -> 46:47] Est-ce que tu penses l'utiliser dans le futur?
+[46:47 -> 46:50] Et qu'est-ce que tu donnerais comme conseils par rapport à ça?
+[46:50 -> 46:54] Oui, d'avoir suivi la formation, c'est très bien.
+[46:54 -> 46:56] D'avoir passé un certification, c'est très bien.
+[46:56 -> 46:58] Comme on disait tout à l'heure, ça ne s'arrête pas là.
+[46:58 -> 47:01] Parce que ça a exotinus, il faut continuer à apprendre.
+[47:01 -> 47:04] Il est logici à l'évolue et les failles évoluent.
+[47:04 -> 47:06] Il faut que les pirates évoluent aussi.
+[47:06 -> 47:09] Il faut évoluer à l'entendre, il faut tout le temps apprendre.
+[47:09 -> 47:12] Donc c'est ce qu'il faut se lire.
+[47:12 -> 47:15] C'est la certification de faire la formation, la certification.
+[47:15 -> 47:17] Ce n'est que le début.
+[47:17 -> 47:19] Ce n'est pas la fin justement, bien au contraire.
+[47:19 -> 47:21] Quand on ne passe des égaminants, on dit c'est la fin, ça y est.
+[47:21 -> 47:23] C'est le début.
+[47:23 -> 47:27] Mais à mon avis, en tout cas, c'est le début d'une belle expérience.
+[47:27 -> 47:29] En tout cas, c'est tout ce que je le souhaite.
+[47:29 -> 47:32] Et tout ce que je souhaite aux personnes qui souhaitent se former, se certifier.
+[47:32 -> 47:33] C'est tout à fait vrai.
+[47:33 -> 47:35] On apprend toute la vie en cyber sécurité.
+[47:35 -> 47:37] C'est un peu ce qui rentre domaines pas le pittant.
+[47:37 -> 47:39] En fin de compte, on a toujours des nouvelles choses à apprendre.
+[47:39 -> 47:42] Mais il ne faut pas s'arrêter.
+[47:42 -> 47:45] C'est vrai, on se dit, j'ai ça et j'ai ça et c'est fini.
+[47:45 -> 47:49] Il y a des personnes parfois qui me contactent et qui ont été experts.
+[47:49 -> 47:52] On informatique, peut-être même en cyber sécurité.
+[47:52 -> 47:54] Il y a 30 ans, 40 ans.
+[47:54 -> 47:56] Et il y a ces personnes à arrêter.
+[47:56 -> 47:58] Et justement, aujourd'hui, elle vient me contacter et puis il me dit,
+[47:58 -> 48:00] il me dit tout qui a changé, tout est différent.
+[48:00 -> 48:02] Il faut que je me remette à jour.
+[48:02 -> 48:06] Et effectivement, ça, c'est la cyber sécurité, typiquement, de se remettre à jour.
+[48:06 -> 48:08] C'est ça.
+[48:08 -> 48:12] C'est comme tu parles de mettre à jour les logiciels, etc.
+[48:12 -> 48:13] Dans les formations.
+[48:13 -> 48:14] C'est exactement pareil pour nous.
+[48:14 -> 48:15] C'est exactement pareil.
+[48:15 -> 48:17] Il faut consmetter à jour régulièrement.
+[48:17 -> 48:18] Exactement.
+[48:18 -> 48:20] Pour voir suivre un peu.
+[48:20 -> 48:21] Exactement.
+[48:21 -> 48:24] Mais à quoi que dit homme, je te souhaite une bonne continuation
+[48:24 -> 48:25] de au niveau professionnel.
+[48:25 -> 48:30] Et si jamais on a l'occasion de se reparler un jour,
+[48:30 -> 48:34] parce que tu aurais réussi et tu aurais atteint encore un niveau supplémentaire dans le sujet,
+[48:34 -> 48:37] peut-être que tu aurais fait un métier, une entreprise,
+[48:37 -> 48:39] peu importe selon ce que tu voulais faire.
+[48:39 -> 48:43] Ça serait un peu plaisir d'en reparler puis d'expliquer cette mise à jour justement.
+[48:43 -> 48:44] Ouais, ouais.
+[48:44 -> 48:45] Ça va, ça va.
+[48:45 -> 48:48] En tout cas, ce que j'ai bien aimé sur ce recours,
+[48:48 -> 48:51] il y a eu la partie formation, la partie certification.
+[48:51 -> 48:59] Après, tu as rajouté d'autres cours sur le sur ces jours-là, sur ta page ou...
+[48:59 -> 49:01] Ouais, sur ta page.
+[49:02 -> 49:07] Tu veux un mini et...
+[49:07 -> 49:10] Est-ce que...
+[49:10 -> 49:11] Est-ce qu'il y a des skis ?
+[49:11 -> 49:12] Ah, mal.
+[49:12 -> 49:15] Tu m'entends une échelle ?
+[49:15 -> 49:17] Parfois, par exemple, la contente, ça va bien.
+[49:17 -> 49:19] Ouais, c'est bon, là.
+[49:19 -> 49:23] Je te disais que sur la deuxième partie des cours,
+[49:23 -> 49:26] ce que j'aime bien, c'est les challenges.
+[49:26 -> 49:29] Ce que tu as mis, tu sais, tu as ta partie théorique et puis après,
+[49:29 -> 49:32] tu mets le challenge pour essayer de trouver, mettre en application,
+[49:32 -> 49:34] on a vu un peu plus haut.
+[49:34 -> 49:36] Je trouve ça pas mal.
+[49:36 -> 49:40] Et j'ai suivi un de tes conseils, je me suis mis sur Routemy aussi,
+[49:40 -> 49:43] pour pratiquer et c'est plutôt intéressant,
+[49:43 -> 49:46] parce qu'on a pris un pas mal de choses aussi sur Routemy.
+[49:46 -> 49:50] C'est un conseil qu'on pourrait donner aux étudiants,
+[49:50 -> 49:54] que de justement, il y a forcément toujours une partie théorique à savoir,
+[49:54 -> 49:57] mais c'est vrai qu'en cyber-sécurité, qu'on vient de pratiquer.
+[49:57 -> 50:01] Et je compte encore ajouter des challenges effectivement sur Sybaini
+[50:01 -> 50:04] pour justement déjà savoir un chose un peu plus intéressant,
+[50:04 -> 50:07] parce qu'on a un but à atteindre, et puis on est content quand on réussit,
+[50:07 -> 50:10] et en plus, on pratique, donc c'est vraiment tout bénéfique.
+[50:10 -> 50:13] Et si en plus, on peut utiliser des machines virtuelles et autres systèmes
+[50:13 -> 50:15] comme ça vulnérables sur mesure,
+[50:15 -> 50:19] je pense effectivement un bon moyen d'apprendre.
+[50:19 -> 50:21] Ouais, tout à fait.
+[50:21 -> 50:23] Voilà, c'est pour le point aussi.
+[50:23 -> 50:25] Tout à fait, merci.
+[50:25 -> 50:26] De t'éformation.
+[50:26 -> 50:27] Merci.
+[50:27 -> 50:28] Merci Guillaume.
+[50:28 -> 50:30] Je crois que c'est tout pour sauve-ci tout le encore rajouter un d'animo.
+[50:30 -> 50:31] Je crois que c'est bon.
+[50:31 -> 50:32] Bon, c'est bon.
+[50:32 -> 50:35] Et bah j'étais au merci beaucoup, Guillaume, et puis à la soirée.
+[50:35 -> 50:36] Et là, c'est bon.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Les premiers étudiants ont réussi leur certification avec grand succès et avec des niveaux avancés et experts. Je souhaite donc recueillir leur témoignage pour qu'ils partagent l'air passion de la cyber-sécurité avec vous et pour que cela vous donne des idées de reconversion ou de parcours à suivre à votre tour pour votre propre carrière. Sur Stiba-Linie, il y a tout type de profils, âges et diplômes. Tout le monde peut monter en compétence, vous verrez que les trois profils d'intervenants sont très différents. Il y a donc d'abord un maximum frillant ce développeur web, puis Sébastien, un ex commercial qui a créé sa société spécialisée en kinétique et enfin Guillaume, responsable, sécurité, physique dans la grande distribution qui s'est mis à la sécurité informatique cette fois. On a discuté de beaucoup de choses super intéressantes. Merci vraiment à eux pour leur temps. C'est certes assez long, mais je vous invite vraiment à suivre les trois interviews pour ne rien arrêter. Ne perdons pas de temps, c'est parti. Bonjour Maxime, merci d'avoir accepté de témoigner par rapport à la certification et la formation en cyber-sécurité. Est-ce que tu peux d'abord te présenter et indiquer qui tu est, ton âge, etc ? Bonjour Michel, déjà merci de m'accueillir ce témoignage. Je suis Maxime von, je suis 27 ans. Actuellement, je suis frillaine sans développeur web. Très bien. J'ai récemment attaqué la formation sur cyber-sécurité, chose que j'ai pu connaître un petit peu avant via des formations sur righémis. C'est pour ça que grâce à Youtube, j'ai pu m'orienter directement sur cyber-sécurité et entamer cette formation, qui s'est super bien passé. Tu me suivis déjà sur Youtube, sur Youtube et au port avant ? Exactement, parce que j'ai voulu me perpricionner par rapport à mon métier du développement web. Je suis junior, je voulais me perpricionner et être courant de certaines techniques pour accéder à des sites web, pour justement m'en parrir en tant que développeur. Je me suis pris un clairement de passion pour ça. C'est pour ça que je me suis orienté sur le sujet et j'ai continué à pousser, etc. J'ai pu passer la certification, ce qui m'amène à un bon tremplin, qui me donne un petit bagage, je crois, j'ai envie de dire. Et voilà. Super, tu fais bien de dire que je te rends en formation d'évolue dans le développement web, parce que c'était aussi l'origine de cyber-sécurité, lorsque moi j'étais aussi étudiant dans les réseaux en formatique, on apprend évidemment tout ce qui est web, par exemple dans ton cas, les développements web, la programmation, mais trop souvent dans les formations universitaires, il n'y avait pas de cyber-sécurité. On a prenait à faire des beaux sites, il y a envie de dire, mais malheureusement, il vengait cette aspect de sécurité et beaucoup de personnes l'ont comprimé par la suite. Et c'est pour ça en finale que avoir des compétences additionnelles au web, elles sont fondamentales et tout à fait compatibles avec ce métier. Exactement, alors moi du coup, j'ai pas passé ma formation en développement en université, j'ai passé via une école en ligne, parce que je possité le nom, mais sur Open Classroom, je l'ai eu en début de l'année. Oui, exactement, on n'a vraiment pas... Aucun sujet, je suis là, la formation du moins le cursus PHP. D'accord. Et vraiment, il n'y a rien à faire. La formation, je suis allée à chercher de moi-même, on nous apprend vraiment à développer, etc. Donc voilà. D'accord, vraiment, rien du tout de cyber-sécurité, alors. Non, rien du tout. C'est ça qui est un peu problématique, enfin de compte, c'est que les personnes qui créent les sites, les systèmes qu'on utilise tous, en fait, tous les jours, on potentiellement détrouille des trous de sécurité si on n'a pas été sensibilisé dès le début à faire des sites qui sont, justement, sécurisés, qui nous évidentent, par exemple, mener à des fluides de données, parce que ça, c'est assez populaire, donc c'est pour ça que c'est vraiment indispensable. Du coup, tu as bien fait, je pense, d'accélir cette double casquette, rien que pour ton futur professionnel, pour pouvoir dire que tu connais la programmation, le développement web d'un côté, mais aussi que tu es sensibilisé en cyber-sécurité. On vient le comment ? Très bien. Je voulais aussi te demander, du coup, pourquoi tu étais intéressé par une formation professionnelle ? Qu'est-ce que tu as attendée en fait de cette formation non seulement en cyber-sécurité mais en plus professionnelle ? Alors, en fait, moi, quand j'ai commencé cyber-initi, donc comme j'ai dit, j'ai commencé sur le ruide et mis avec tes formations. Après, j'ai vu la fameuse vidéo YouTube qui présente justement ces formations sur cyber-initi. J'ai fait partie des premiers à commenter, ce qui me suit, parce que vraiment, je sautais sur l'occasion. En plus de ça, c'est financé, c'est le monde de formation, parce que c'est personnel de formation. C'est super. Ça a l'écrélite. En deux cliques, j'étais inscrit, donc c'était génial. En plus, tu m'as directement expliqué la procédure, les dates, vraiment, top. Donc, comme j'ai dit, moi, je me suis pris passion sur le sujet dans le domaine. Et j'aimerais, pardon, vraiment m'orienter professionnellement du moins, j'aimerais vraiment m'orienter à l'avenir dans le pen testing. Dans les tests de pénétration, si j'aimerais vraiment faire carrière, donc actuellement, j'en travaille vraiment sur des plateformes, CETF, etc., pour plus simplement acquérir toutes les bases. Et cyber-initi, justement, m'a formé au préalable, vraiment introduit à cette univers, et plus qu'un produit, quand même, il faut quand même ne souligner. Et vraiment, donc voilà, c'est pour moi, on va dire mon premier bagage, mon premier tremplin à passer et c'est un groupe plus. Très bien. Par rapport à l'insertification, justement, parce que pour rappel, la formation mène à une certification, Tosa, cyber-city-dzen, Tosa, pour ceux qui ne savent pas, c'est un centre d'examen, c'est une certification, en fait, certification Tosa, qui existe depuis plusieurs années, qui est française et qui, initialement, était dans tout ce qui est bureaucrique, certification pour Word, pour Excel, pour PowerPoint. Je crois qu'ils ont aussi fait récemment WordPress et ils se développent un petit peu dans d'autres domaines. Et justement, par rapport à ça, on a fait un petit partenariat pour établir une certification cyber-sécurité, celle que tu as passé. Est-ce que tu peux, du coup, donner ton score et, après, on parlera de comment tu as vécu cette certification, en fait ? Bon, ce score, j'ai eu 833 sur 1000. Donc, c'est noté sur 1000 points, c'est au stade avancée. Je crois qu'il y a 4 stades, si je n'y dis pas de bêtises, il y a experts, c'est de maximum, avancé, c'est juste avant. Et après, les deux premiers, je ne m'en rappelle plus exactement les termes exacts. La formation, c'est vraiment bien passé, pardon, le routif de passage d'examen, si je puis dire, est vraiment intuitif. La vantage, c'est qu'on peut faire un examen blanc avant avec 20 questions. Et on peut me... J'ai souhaité pour préciser que l'examen de certification ne s'est passé entièrement en ligne. Tu as eu un logiciel à installer, ce que tu pourrais nous raconter. Comment ça s'est passé ? C'est un examen d'abord, qu'est-ce que tu as dû installer et comment ça s'est déroulé ? J'ai dû installer un logiciel. Ce logiciel avant de passer l'examen, que ce soit l'examen blanc ou l'examen normal, il demande de filmer notre poste de travail pour vraiment si on n'a pas de document ou un ordinateur. Que personne te soute les réponses sous le bureau. Exactement. Moi, comme j'ai un PC portable, j'ai la cam sur l'ordinateur. J'étais comme ça dans la partie de l'enfer de filmer en 360. Ça, il me semble qu'ils font une récorde un enregistrement, par exemple de notre écran pour voir également si on ne va pas chercher l'information ailleurs. Donc, après, c'est simple, il faut aussi prendre en photo sa carimentité. Et voilà, oui. Ça va être assez simple, ça va être rapidement quand 5 minutes c'est fait. On peut directement passer la certification juste après. Donc directement, si on les instructions montrait le autour de soi, la pièce et puis ensuite ça va falloir qu'elle est réconnus. C'est vraiment cadré et très bien. Et donc la certification n'a même bien sûr sans donner les réponses, mais comment est-ce que ça s'est passé ? Est-ce que tu a été stressé ? Est-ce que c'était plutôt fastil pour toi ? Est-ce que c'était en accord ? Est-ce que tu as d'abord appris sur Cyberini ? Alors oui, complètement. Alors si vraiment on suit bien la formation sur Cyberini, bien sûr qu'on prend des notes parce qu'au cours de la formation, quand même, il y a énormément d'informations, donc c'est bien important de prendre certaines notes ou même faire un ticket juste avant de faire la certification. Comme j'ai dit juste avant, et en fait, il y a un examen blanc qu'on peut passer, qu'on peut passer qu'une seule fois, il y a 20 questions à l'examen blanc et l'examen final, un vrai examen, c'est 30 questions. Et durant cet examen blanc, il y a déjà un peu vraiment certaines questions qui peuvent arriver à l'examen. Donc après avec Cyberini, on a abordé vraiment tous les sujets. Donc si on a bien suivi la certification, la formation, pardon, si vraiment on a pris des notes, etc. Tout est dit. Voilà, il n'y a pas de mauvais surprises. Moi, du moins, je n'ai pas eu de mauvais surprises. Donc voilà, tout c'est super bien passé. Il n'y a pas de constressions, on peut se préparer avant. Il n'y a vraiment pas de constressés. Super. Du coup, félicitations. Il ne va le voir. Pour avoir passé cette certification avec succès. Est-ce que tu peux dire à présence que tu penses faire pour le futur, notamment avec cette certification et cette formation? Qu'est-ce que tu aimerais dans la prochaine année et vous êtes après plus à long terme, dans 5 ou 10 ans, qu'est-ce que tu aimerais faire dans le domaine? Et notamment grâce à tout ce que tu as appris. Alors moi, j'ai même spécialisé dans le pen testing. Donc ce que je vais faire, c'est continuer à me former. Me former à la fois sur Cyberini, que une fois qu'on a passé la certification, du moins la formation avec le programme pour avoir la certification Tosa sur Cyberini, on a accès à une tonne de formation. Donc de corrido, etc. C'est pas par tes soins. Donc je vais continuer à me former à tout seul bien ces formations. Très à côté, je vais être très important. On apprend toute la vie en fait. Et c'est ce qu'on me demande souvent. Est-ce que la fin de la formation, je serai faire ce stue solaire. Oui, certes c'est le cas que d'avoir d'obtenir quelque chose de la formation et de la certification. Mais en cyber sécurité, tout est volu de tout le temps, tout le temps, est très vite. Et naturellement, on apprend, on est tous en train d'apprendre pendant toute la vie. Et c'est ainsi que le sujet en fait, le domaine. Exactement, c'est pour ça qu'il est important de continuer à s'entraîner. C'est un peu comme un beau-dibuleur. Il doit s'entraîner toujours pour prendre du musque. Je pense que dans ce domaine là, c'est pareil. C'est la même chose. C'est s'entraîner tous les jours. Il y a différentes façons de faire la même chose. Donc vraiment, je connaitre chaque outil, vraiment se former. Donc je pense qu'il y a une formation seule avec de la recherche individuelle à faire. C'est obligatoire. Et en plus, ça a grâce à ta formation. Donc moi, j'ai beaucoup accroché à sa pédagogie. Donc je peux faire qu'on en restait là-dessus. Donc voilà, il est vraiment important de continuer à se former et d'apprendre. Dans l'avenir, j'aimerais justement me spécialiser et en faire mon métier, comme mon but il est là. Super. Et ben, c'est vrai avec plaisir de reparler lorsqu'il y aura justement pourquoi pas passer d'autres certifications. Et en tout cas, lorsqu'il y aura atteint ton métier, ton but final, ça serait avec plaisir de pouvoir en reparler et de voir ce que tu fais actuellement et d'expliquer en fait ta situation. Et tout le déroulement peut être à ce moment-là, à partir du moment où tu as commencé ta formation en développement web, jusqu'à devenir un pain tester et c'est d'ailleurs tout ce que je te souhaite. C'est le métier un petit peu à la mode que tu m'as envie de faire. Et c'est une bonne chose parce qu'effectivement, il y a une grosse, grosse demande de la part d'entreprise à ce sujet-là et c'est pas prêt de s'arrêter avec toutes les évolutions qu'on a vu qui vont encore venir. Oui, avec grand plaisir. C'est bien plaisir de partager. Si tu voulais encore dire un mot pour la fin, maximum, fais toi plaisir, peut-être que tu veux parler d'autre chose aux personnes qui nous écoutent. J'ai envie de dire bon courage. J'insille vraiment les personnes à que ce soit dans un but de carrière ou dans un but tout simplement d'informations de ce tenir au courant. Il est vraiment important de se former sur le sujet. Sibarin, il y a encore vraiment tous les bons points. Les points principaux et très importants. J'insille vraiment toute personne à se former et se tenir au moins en courant des choses principales qui est liées à la cyber-sécurité. Merci beaucoup Maxime pour tenter maignage. De rien, merci à toi. Et au plédire de se retrouver alors sur SIP. Bonjour, c'est Vassien. Merci d'avoir accepté cette petite discussion par rapport à la formation et la certification en cyber-sécurité. Est-ce que tu peux commencer par présenter un petit peu ton profil, ton parcours actuel et puis qui tu es. Oui, c'est un plaisir en tout cas de faire cette vidéo avec toi. Donc moi, je suis Sébastien Gourdon. Je suis un profil de la SATIP, je suis d'une profil plutôt orientée, commerce. Je suis 32 ans, je ne suis pas pas d'une petite fille. Très bien, félicitations. Merci. Donc tu évolues dans commerce alors actuellement ou puis... À la base, je suis du tout de la filière commerciale pour le cours. Pour le niveau des cours, je me suis arrêté à un BTS négociation à la soufliant. Et je me suis rapproché de la cyber-sécurité par un passage de quasiment 8 années auprès d'un opérateur spécialisé dans le monde de l'entreprise, ou commercialisé toute type de solution qui n'entreprise à besoin pour communauté. Donc voilà, c'est de là où j'ai touché la particilaire cyber-sécurité et que j'ai voulu passer cette certification. Très bien, c'était justement mon question suivante par rapport au lien avec ton projet actuel ou passé et la cyber-sécurité. Comment tu racontes un petit peu comment t'es venu du coup l'idée de te former en cyber-sécurité et de rejoindre cyber-gigny pour cela ? En fait, j'ai décidé de rejoindre cyber-sécurité par rapport à ce moment-là, parce qu'en parallèle de cette formation, je vais créer une société spécialisée en Akig et notamment en Pelletest qui s'appelle Pirate, qui regroupe une communauté de hacker-éthique qui travaille pour moi sur des missions pour des PME, et EOT. Super, donc c'est pas toi en tant que tel qui fait les penntesses sur place, toi carrément une équipe dédiée pour cela alors. Complètement. Super, vous êtes de l'autre personnal. Aujourd'hui, on est trois parce qu'on est en lancement, mais demain, si l'aventure est belle, ce pourrait être potentiellement 6, 7, 10 hacker-éthiques qui pourraient bosser effectivement pour moi. La plupart du temps, ce sont des personnes qui sont déjà en poste et déjà expérimentées, qui sont aussi des baguetteurs souvent et qui ont complètement de leur activité en bug-bunty, cherchent effectivement des missions de penntesses direct avec des clients, et c'est là où effectivement, je suis en mesure de leur apporter des missions complémentaires à leur activité du quotidien. Dans tout cela, la formation que tu as souhaitée suivre sur Cyberini, t'as permis de se souert tes compétences dans le domaine, de pouvoir les repartager à tes collaborateurs. Comment ça se conçoit ce lien en fait ? C'était surtout pour moi, pour le coup, puisque pour les collaborateurs qui connaissent déjà tout ce qu'on a là et toutes ces techniques-là, je travaille sur ce projet de plus un peu plus d'un an. Effectivement, j'ai passé la certification et la formation la dernière, mais j'ai fait aussi toutes les autres formations que tu peux donner sur Cyberini, et notamment la plus complète sur lequel j'ai appris les fondamentaux du hacking biétique, et qui m'ont permis, effectivement, de me former et de connaître ce monde-là beaucoup plus que ce que je le connaissais avant de passer des formations. Très bien. Est-ce que tu peux parler à présent de la certification ? Parce que tu as eu un excellent score. Est-ce que tu peux nous dire ? Et puis, nous parler un peu plus après de comment cette dérouille la certification, si c'était stressant, facile pour toi, si c'était en accord aussi avec le contenu que tu as vu au péravent sur Cyberini ? Oui, est-ce complètement ? Je suis effectivement très content ce que j'ai eu une note de 999 sur 1000, qui donne un statut expert en présentation ? C'est très valorisant, c'est ce que je cherchais au travers de cette certification. C'était de pouvoir valoriser mes connaissances et mon savoir sur ce domaine. Le passage de la certification se fait pour le coûter très simplement. On reçoit effectivement un mail de la certification Tosa, qui nous propose effectivement de passer déjà une première étape, une évaluation de tests pour s'appréparer à la véritable certification. Donc, j'ai passé le test très simplement. Ça m'a donné un peu de confiance parce que du coup, j'avais plutôt bien réussi l'évaluation de tests. Dans la foulée, je me suis inscrit à cette certification réelle. Il faut rentrer dans le jeu où notre écran est enregistré. Les outils informatiques, on peut avoir dans notre bureau, effectivement, fermé tout nos logiciels, nos choses qui sont ouvertes sur notre ordinateur. Et puis ensuite, en avant, ça se passe très simplement. Il faut pas y aller avec de la crainte ou du stress. Ça roule tout seul. Et pour répondre à ta question, la formation était vraiment en lien avec la certification. Complètement, puisqu'on retrouve énormément d'informations qu'on a appuie, mais la totalité des informations qui sont demandées lors de la certification sont présentes dans la formation. Donc ça colle parfaitement bien avec ça. Très bien. Merci beaucoup pour tous ces détails apporter. Et juste une petite question par rapport à la surveillance. Est-ce que tu penses que c'est quand même plus facile d'être surveillé avec une webcam en montrant ton bureau, ton environnement? Ou est-ce que tu penses que ça aurait été mieux ou plus traissant qu'une personne physique qui te surveille, enfin compte, à travers la webcam ou même dans des locaux? Je pense que c'est plus facile de le faire comme ça. J'ai déjà dit de la certification, on la passe à n'importe quel moment. On a simplement besoin de se identifier et à partir de là, on passe la certification, donc ça peut être de lui. Ça peut être à n'importe quel moment puisque la session est enregistrée. Et deux ou trois jours après, on reçoit effectivement la noterie et la vraie certification après que la vidéo de l'examen soit effectivement validée par Tosa. Donc moi je te dirais c'est beaucoup plus simple comme ça parce qu'il n'y a pas forcément d'heures précises. On décide quand est-ce qu'on ne passe et je pense que c'est un plus. Donc on arrive peut-être un peu plus relax. C'est tout le but de cyber-initi d'être souple relax quand tu le dis ça s'accombiens parfaitement parce qu'on ne veut pas passer 8 heures par jour dans des locaux, puis avoir une certification tout de suite après qui rend les choses stressantes. J'ai envie d'y rasser une utilement et en apprenant à ton rythme, les étudiants peuvent être beaucoup plus souples, ils ont le temps de suivre la formation pendant un mois. Plus après quand tu l'as dit la certification on peut la passer même quelques mois après, on peut dire même une année après si besoin, le tout pourrait être vraiment le plus souple possible pour être à l'aise pour passer la certification tout simplement. Je pense qu'il faut surtout la passer quand on se sent près de le faire et qu'il t'a reprends certains cours, qu'il t'a allé s'ocumenter sur d'autres sources également pour compléter ses connaissances. Pour l'application, non plus, on peut l'appeler à l'aise pour l'application. Qu'est-ce que tu penses faire dans la prochaine année ou dans les cinq prochaines années, vis-à-vis cette formation et vis-à-vis de ton activité professionnelle après-donc ? Très clairement, aujourd'hui l'idée que j'ai de pérenniser la société que j'ai créée, l'idée de passer cette certification, c'était de valoriser les connaissances que j'avais dans le domaine, mais dans les années qui viennent c'est effectivement de promouvoir et puis surtout de démocratiser le pen test qui souvent est un peu vu comme quelque chose de très compliqué. Alors que finalement, on l'expliquait avec des mots simples, en expliquant très clairement comment ça se passe. Finalement, les entreprises comprennent le sens de cette action-là et finalement, on a envie de tenter l'aventure pour le vis-à-vis de la maximale de l'eau et ce sentir peut-être un peu plus sécurisé que ce qui ne sont à l'heure actuelle. Donc, mission au travers de l'accration de pirates, c'est effectivement ça, c'est de promouvoir cette activité et puis également de mettre en lumière des talents, puisque aujourd'hui les personnes qui sont partenées à pirates, les trois aéctriques qui font partie de la communauté ont du talent et je pense qu'il faut aussi mettre en lumière leur connaissance et leur passion. J'ai pour ceux qui nous écoutent pirates donc c'est avec deuxi, le nom de ta société c'est pas avec un seul nom. Exactement, deuxi, deuxi et un S, il y a un site internet qui en cours de construction pour suivre les actualités de pirates. Rien de plus simple que l'inguin pour le coup ou effectivement on a une page qui donne quelques infos en qu'ils n'étaient pas appliqués pour se dire. Bon, on mettra le lien si tu peux me l'envoyer dans la description si jamais je suis comme ça. Si des gens sont intéressés, ça serait avec plaisir. Comment tu vois du coup ce métier de Pentester dans l'avenir ? Est-ce que tu penses que ça va être en explosion total ou est-ce que tu penses que ça risque de changer en fonction de la situation ? Parce qu'on se pose souvent la question est-ce que Pentester c'est vraiment un job d'avenir ou est-ce que ça va être surchargé parce que trop de monde va faire ça. Tu penses que ce sont de toi, il y aurait trop de monde qui soit de faire Pentester ? Je ne pense pas qu'il y ait trop de monde qui va l'être Pentester. Je pense au contraire qu'aujourd'hui il y a une pénurie de talent. Ou parfois même, c'est pas forcément que les talents ne sont pas là. C'est parfois simplement que les talents ne rencontrent pas les entreprises. Et que parfois il peut y avoir un fossé entre les deux. Exactement. Mais qu'à un moment donné, je pense que ça va se réunir et que le monde, l'informatique, est fait de divers activités, diverses évarillées. Et je pense que le Pentester va devenir très clairement une partie prudente pour les entreprises. Je suis certain, je pense qu'il y va y avoir de plus en plus de besoin. Si aujourd'hui il y a peut-être, on se exageraient peut-être 10% des entreprises qui pratiquent du Pentester aujourd'hui. Je pense que c'est le grand maximum. Et on est déjà en pédurie et de talent. Donc au contraire, je pense qu'il y va y avoir de plus en plus de besoin. Tu as tout à fait raison, c'est aussi ce que moi je pense. Et quand tu dis qu'il y a un petit défaut entre les besoins des entreprises qui cherchent des compétences, mais qui n'en trouve pas de l'autre côté. Et mon rôle à moi est des organismes de formation. C'est justement de faire un petit peu le lien de former les personnes qui aime se métier mais qui n'ont pas les compétences attendus par exemple, prise et ainsi de faciliter cette espèce de pont pour que un maximum de gens puisse amorcer ce métier ou tous les métiers d'ailleurs annexent à la cyber-sécurité. Et ça, c'est toujours basé sur mon exemple, le personnel, parce que quand j'étais étudiant en master d'informatique, de réseaux informatiques, on n'avait aucun cours de cyber-sécurité. Et ça, c'est un petit peu fondement l'origine de cyber-initi. Je me suis dit, mais comment est-ce que c'est possible qu'on construise des réseaux informatiques ou même des sites ou peu importe et qu'au final, on n'a pas d'aspé sécurité là-dessus ? Donc c'est même grave selon moi parce qu'on construit des systèmes que les autres utilisent et là il peut y avoir des vulnérabilités. Donc effectivement, il y a cet aspect de testing super important et tout cet aspect de formation qui permet, enfin de compte, de sécuriser tout le monde numérique et qui est un projet totalement d'al miré, et basé sur les 5, 10, 20 ans à venir. Très bien, ben à côté de Sébastien, est-ce que tu as encore peut-être un dernier mot pour les étudiants qui souhaiteraient aussi se former, rejoindre le métier, ce que tu aurais un petit conseil personnel à leur donner pour booster, par exemple, leur compétence, pour le donner quelque chose qui leur servira pour leur future ? Donc, rien est impossible. Quand je prends mon profil aujourd'hui, je n'ai absolument rien à voir à la base avec le monde de la formatique et le acquis vétique. Et pourtant, j'ai créé une société sur cette activité là. Donc je pense que rien n'est impossible en se donnant la peine avec un peu de travail, un peu de passion. On peut y arriver donc, j'encourage tout le monde à faire cette formation et puis également à passer cette certification derrière, qui dans tous les cas valorisera leur compétence et potentiellement leur permettront également de décrocher des jobs. Très bien, tu as tout à fait raison. On ne par rapport à ça, on me demande souvent si c'est problématique d'être débutant lorsqu'on se fait se former. Et je dis justement que c'est pas grave du tout, c'est même très bien d'être débutant tout le monde, d'ailleurs l'aide un jour. Mais si on devra en débutant, on est en d'abord débutant qu'on se forme et que justement on progresse, les personnes qui ont déjà des bacs plus 5 en divers sécurité, qui ont déjà un job, non effectivement pas autant d'utilité de se former tout simplement. Et bien, c'est parti hein, je te remercie pour ton temps et pour cette discussion, je j'espère intéressante pour les personnes qui nous écoutent. Merci Michel. À la prochaine. À la prochaine. Bonjour Guillaume. Merci d'avoir accepté cette conversation au sujet des formations et des certifications civagni. Est-ce que tu peux pour commencer te présenter, indiquer un petit peu ton profil, ta situation actuelle ? Moi, c'est Guillaume. Je travaille depuis à peu près 15 ans dans la sécurité. Alors, sécurité humaine, sécurité des lieux, sécurité des biens, notamment. Et il me manquait un peu, je voulais voir ce que c'est des classiques sécurité informatiques. Très bien ça, que j'ai voulu faire cette formation. J'ai connu un chat d'entreprise qui s'est fait pirater, fraude au dirigeant, qui a fait de la plus de la identité, etc. Pas mal, ça lui a mis un bon coup au moral et du coup, une grosse perte pour la société et derrière, pas possible de récupérer les fonds. Donc voilà. Donc c'est pourquoi j'ai voulu passer cette formation, puis cette certification pour la suite pourquoi pas aider les gens, les sociétés à... à comment dire, à découvrir ce monde et à se sécuriser par rapport à essayer du moins, se sécuriser par rapport à tout ça. Donc, c'est que la faille existe, malheureusement, mais que sans préminir, en tout cas, au maximum, très bien. Donc en fait, il y a quand même un certain rapport entre la sécurité physique, quand tu l'idées, c'est quoi, en fait, c'est un petit peu comme agente sécurité, c'est ça, par rapport à la sécurité des lieux. Ouais, j'étais responsable sécurité, dans la grande distribution pour Géan Casino, pour le système U, etc. Pour la faillette aussi, d'accord. C'est intéressant, pardon. J'ai travaillé beaucoup dans la grande distribution avec tout ce qui était vidéo, gardie et neige, etc. D'accord. Et donc, est-ce qu'on voit des liens assez évidentes, la sécurité informatique, est-ce qu'il y a des mêmes procédés qu'on pourrait justement appliquer entre les deux, ou c'est quand même des choses qui sont assez différentes ? Non, non, non, il y a quand même des similitudes, le voleur, quand il va arriver en magasin, il va avoir un symptembre comportement, il va aller dans certains endroits, pareil, pour quelqu'un qui veut hacker un système, va forcément essayer d'aller voir une certaine faye, etc. L'ingénierie aussi sociale, tout à fait, il joue beaucoup, etc. On le voit beaucoup, par exemple, la personne qui est en casse, va beaucoup parler avec sa quescière, essayer de l'amadouer, essayer de la distraire pour pouvoir faire comme, par exemple, en ingénierie sociale sur la kignée. On dit effectivement qu'il y a des similitudes. C'est effectivement oui que la cyber-sécurité est basée sur ce fameux slogan d'apprendre l'attaque pour se défendre et qui est aussi basée sur tout ce qui est sécurité incendie, où on va essayer de déclencher les alarmes, de comprendre comment est-ce que le problème peut arriver dans l'armée également. On essaie d'étudier les ennemis, enfin de compte, leur méthode pour bien se protéger, et là, du coup, c'est le même principe alors. C'est ça, exactement. Super. Et donc, tu peux en dire plus sur ton besoin, alors, vraiment, pourquoi est-ce que tu as rejoint une formation, donc tu as un petit peu expliqué, mais pourquoi est-ce que tu as décidé de te former, du coup, et de te certifier, qu'est-ce que tu vois dans ton avenir, par exemple, par rapport à cette formation et certification ? C'est ce que je disais un peu de tâleur. C'était beaucoup de variedé les entreprises, les particuliers aussi, et je pense que, aujourd'hui, pour faire confiance à une personne, il faut qu'il y ait au moins cette certification, qu'on va avoir quelqu'un, on va dire, on se connaît pas, j'ai des compétences informatiques, mais j'ai aucune certification, qu'un diplôme, et j'en ont beaucoup plus de mal à faire confiance. Donc, pour moi, c'était aussi une reconnaissance du travail d'avoir appris certaines choses, etc. Et au final, avoir l'examen pour savoir aussi pour savoir à quel niveau je suis très bien, par rapport à ce que j'ai appris, parce que des fois, on va prendre des choses et mal comprendre, et bien ça, ça a permis aussi de voir où je me suis tué, par rapport à tout ça. Très bien. Et donc, tu es un révolué purement de la cybersaccurité par la suite, où vous faire encore un « ouais, ouais, tout à fait ». On continue, après, la formation, effectivement, on voit pas mal de choses, on voit les différents langages que tu peux exister, on voit, mais tout ça, on voit que c'est lié, il n'y a rien, et il faut quand même continuer à apprendre, continuer, continuer à apprendre. Et c'est ça qui est intéressant, justement. C'est un domaine où je l'ai souvent apprend toute la vie, lorsqu'on est pas grave, on est tous à un moment débutant, et on est tous en train de progresser, donc c'est tout à fait normal. Est-ce qu'on peut parler un peu de ton résultat à cette certification, parce que tu peux dire ton score, et puis, par exemple, un petit peu, comment tu l'avais pu si c'était facile, difficile, stressant ? Alors, j'ai eu 899 sur 1000. Fais attention. Donc, très bon, super. Merci. Donc, ouais, je suis plutôt content. Après, la certification, alors le jour de l'examen, comment ça s'est passé, on demande d'installer les outils. C'est très bien expliqué, c'est très facile d'utilisation. D'accord. C'est très simple. Pour arriver jusqu'à l'examen, jusqu'à question. Après, les questions sont... Voilà, on faut prendre son temps, il faut lire. On a largement le temps, et l'heure est largement suffisante pour pouvoir répondre aux questions. Normalement, une heure de certification. Est-ce que tu sais comment tu as fait pour finir ? J'ai mis 20 minutes pour faire. Très rapide, alors. Très rapide, mais je pense que c'est le stress aussi, qu'à faire ça, vite vite. Là, savoir, quelle sont les questions après, etc., etc., je me suis mis un peu trop de pression, mais c'est pour ça que je dis que, en une heure, il est largement exhaustable. On peut prendre son temps, on peut... Après, quand facilement, et puis les questions vont... Des simples questions, à des questions un peu plus poussées. Donc voilà, c'est ça, en ce cas, c'est intéressant. En fait, le système, il analyse en temps réel les réponses, les bonnes réponses et les mauvaises réponses. Et donc, il fait une sorte de graphique. Si on répond, par exemple, bien à une question de niveau, je ne sais pas, avancer. Et bien, il donnera une question d'un niveau supérieur et ainsi de suite, du scone niveau expert. Et au contraire, si on répond mal, il redescent le niveau pour au final, jogé et réussir à obtenir le niveau final de la certification. Ouais, c'est très bien. Je trouve que c'est très bien. Super. Et donc, je crois, dans cette certification, il y avait donc des cussèmes principalement, et qui a aussi de la pratique à faire. Ça, c'est bien passé également les questions pratiques. Oui, oui, oui, oui, non, il n'y a pas de... C'est très accompagné, donc il n'y a pas de souci sur ça. Voilà, après, il y a des fois du temps sur des questions. On a un temps global pour toutes les questions. Et après, sur certaines questions, on a aussi un temps de réponse. D'accord. Très bien, donc. Voilà. Il y a une source de souci sur le côté pratique. Ok. Mais non, c'est assez ludique et assez simple d'utilisation. C'est très bien. Est-ce que tu penses que ça aurait été... C'est plus facile qu'un examen qui aurait été en physique, par exemple, avec une personne qui surveille, ou est-ce que tu penses que c'est vraiment l'idéal de passer un examen comme ça en ligne, une formation déjà en ligne à ton rythme, et ensuite, une certification que là aussi, tu peux choisir la date et en plus, la passer en ligne. Mais c'est... Alors, déjà pour revenir sur la formation, ce qui est bien, c'est qu'effectivement, elle est en ligne, donc c'est H24, c'est le jour sur 7, donc on peut y aller aussi bien le soir que le dimanche. Donc c'est... Quand on a dû en ligne, donc c'est plutôt agréable. Le fait de le passer aussi à la maison, à la maison, à distance, je trouve ça bien, parce qu'on a... Quand on va passer un examen, on a quand même le stress d'aller jusqu'au lieu d'examen, de stress de savoir comment ça se passait, mais si on a la personne en face, on a l'a fait bien, elle ne se fait pas bien, etc. Le fait d'être à la maison, on est déjà au sein-là, ce stress de déplacement, de dire à ce que je parlais à l'heure, et de ce lieu, c'est plutôt pas mal, et c'est très bien accompagné. Donc, non, moi, j'ai trouvé ça plutôt rien, parce que même à l'heure, je ne suis pas obligé de poser une autre journée de gros pot pour pouvoir aller passer le test, je peux le passer un soir, je peux passer un soir, je peux l'agirner, je le passer à l'ongler. C'est pour ça que c'est très très vite. C'était en tout cas une super idée. C'était un petit peu le but de Sid Agni, d'être vraiment souple, parce qu'effectivement, il y a beaucoup de personnes qui sont en poste, qui souhaitent faire des reconversions, et qui sont leur travail, et donc elle ne peuvent pas en même temps se former, saut bien sûr, si il y aurait eu un partenariat avec le recuteur, et ici c'est vraiment ça le but, c'est que comme ça, on puisse apprendre de faire son appel plus souple et possible. Et du coup, est-ce que tu peux expliquer pourquoi tu as choisi Sid Agni en particulier, pourquoi cette formation et cette certification-là ? En fait, contre moi, je te suis depuis un petit moment. D'accord. Notamment, je t'ai connu grâce à lui-demi. J'avais pris le cours de tes apprentissages, c'est gentil. Donc voilà, et puis j'ai aimé bien ton discours. C'est un peu sur YouTube aussi. Et quand tu as mis à un moment donné, tu allais peut-être pêtre ceci en certification, etc., c'était sur le projet, etc., etc., etc., si c'est intéressé du monde, moi, j'avais raccouré que ça m'intéressait à l'époque. Et donc je me suis dit, oui, est-ce que c'est le moment ? En plus, on ne trouve pas de certification à distance. C'est beaucoup, il faut faire des études, il faut passer. Donc voilà, donc j'ai trouvé ça intéressant pour des gens comme moi qui souhaitent justement se reconvertir et montrer quand même que c'est pas parce que je n'ai pas fait des études dans l'informatique ou dans la sécurité informatique, que je ne connais rien, bien au contraire. Absolument. Donc voilà, donc c'est voilà pourquoi je suis j'ai adhéré. Très bien. Pour poser et à la suite. Ça fait partie du but principal de Sylvain Gnique que de justement offrir des compétences et plus que des compétences, même des certifications, aux personnes comme toi, en ce moment, je crois que la majorité des étudiants ou des stagiaires comme on les appelle dans le milieu de la formation, sont justement des personnes de reconversion qui n'ont pas étudiées dans l'informatique, qui viennent de tous les milieux, mais en tout disait que tu es dans la sécurité physique, et des personnes qui étaient par exemple des ex-militaires expolisiées, également ex infirmiées, la situation du COVID, quand on a tous vécu, il y a eu beaucoup de reconversions. J'ai envie d'y avoir un peu malheureusement de ce type de personnel qui ont décidé de changer de métier, parce qu'ils ont pouvait plus du leur, et qui souhaitent du coup se former en cyber-sécurité, et donc c'est vraiment ouvert à tous. Et effectivement, il manquait aussi, je trouve qu'il manque un petit peu non seulement de formation à l'université, en cyber-sécurité, et il manque aussi des certifications vraiment françaises. Le but c'est pas de se proposer comme alternative aux certifications techniques américaines, et de se proposer quelque chose de supplémentaire et du tils au niveau local. Oui, c'est très bien qu'il nous, en général, c'est agir, on n'a pas assez de formation, on est certifiés, et si demain on veut aller dans ce monde-là, dans une entreprise, en tout cas, on a moyen de montrer qu'on a les compétences. Justement à ce sujet, comment tu vois maintenant ton avenir à cour ou à moyen terme, est-ce que tu penses que tu peux ou tu vas déjà postuler par rapport à un job cyber-sécurité et si oui lequel, et comment ce que tu comptes continuer à ta carrière, on va dire, dans ce domaine. Alors, aujourd'hui, j'ai un prestin informatique, vous faites toutes les prestations informatiques, et je discute depuis un petit moment avec lui de cyber-sécurité. C'est-à-dire qu'il n'y a aucun en fait, qu'il n'y a pas de rapport sur la maintenance des serveurs, la maintenance réseau, etc., mais rien sur la cyber-sécurité. Donc, en discutant avec lui, etc., il dit, effectivement, c'est un gros problème, même au niveau formation préventive de la cyber-sécurité. Il n'y a pas beaucoup de gens qui le font, etc., nous on essaye de vous remettre ça en place, et en discutant avec ce dirigeant d'entreprise, il disait que lui, souhaiter très ouvrir une file, justement, cyber-sécurité. Voilà, on réfléchit si on semble on peut faire quelque chose à ce niveau-là. Donc, voilà, de l'ouvrir une société ou au moins être avec lui dans sa file, le cyber-sécurité. C'est tout ce que je suis sûr. C'est très venu et va y. C'est encore en cours, alors, pour l'instant, il n'y a pas encore d'entreprise qui est créée, ou si il est déjà quand même, alors ? Non, non, non, lui, il fait que sur la cyber-sécurité, la cyber-sécurité a proprement dit, il n'a rien du tout. Donc, il vous voudrait faire parce qu'il s'aperçoit qu'il y a beaucoup de ces clients qui demandent, et à chaque fois, il doit intervenir un peu en urgence sur certains choses. Donc, voilà, et ce n'est pas le but, c'est aussi de démontrer aux gens que minérya me n'aimes si, parce que c'est un peu les choses qu'on entend. Maintenant, moi, je suis juste à la queue, ça sert à rien que je vais rouler ma session, ça sert à rien que je vais mettre un mot bas sécurisé, parce que je... on n'y va, on n'y va, on n'y va, on n'y va, on n'y va. On n'y va pas me quitter, voilà, un peu, et c'était un peu ce genre de discours que je souhaiterais qu'on enlève. Et donc, du coup, quand il m'a parlé de ça, on a dit bon, on l'aéga, on se laisse la fin d'année, et on arrive sur les fêtes, donc ça a été un peu compliqué, mais on s'en rend pas l'en début d'année pour essayer de faire quelque chose. Excellent point, et qui convient à... qui correspond à ma propre expérience, parce qu'il y a déjà plusieurs années, quand je commençais à peine dans un secrutien formatique, j'avais fait une réunion auprès de une pépignère d'entreprise, où il y avait, je crois, une dizaine d'entrepreneurs de tout type différents, et justement, donc je parlais par exemple des faiwebs, du fait que tu disais que toutes les personnes d'une entreprise doivent être sensibilisées à minimum, parce que le pirate, il le sait très bien, que les personnes telles personnes telles postes n'aient pas trop trop sensibilisé, et il va passer par ces gens-là pour rentrer dans l'entreprise. Et ce que là où j'ai été assez déçu, c'est qu'au final, en faisant cette présentation à ces personnes-là, et bien il y en a une à la fin, qui est venue me voir, et qui m'a dit, « Bah, écoutez Michel, c'était intéressant, votre discours, je comprends tout à fait, mais moi en tant que chef d'entreprise, c'est pas mon rôle, la cyber-sécurité, c'est les personnes qui travaillent là-dedans, qui doivent s'en occuper, et puis lui, en gros, il n'était pas concerné par la présentation. Et j'ai trouvé dommage de penser ça, même si effectivement on se dit, bon, moi, je suis telle telle poste, et puis ça ne concerne pas, je peux comprendre le discours, mais le problème, c'est que on pense en ça, et bien on se rend faillible l'air de rien, et on risque d'être la cible justement, prie de lui léger des pirates, qui eux, quand je l'idée, savent très bien que telle telle telle personne se dise, moi, ça ne concerne pas, et bien ça fait, des cibles parfaites, et qui, après, ont des conséquences très problématiques, notamment avec les rangs sombicels qu'on connaît. C'est bien. Et même pour aller juste un peu plus loin, c'est que même certaines personnes se disent, oui, je sais que je peux me faire hacker, je sais qu'on peut me pirater, j'ai mis un mot de passe super fort, absolument. Mais quand je clique mon bureau, par contre, je laisse ma session ouverte. Il y a aussi de poids de mesure, et puis il s'arrête qui peut se faire pirater, mais il mette qu'une partie des solutions en place, de continuer sur cette lancerie-là. Donc il y a tout ça aussi. La Fai Humaine, c'est ce qu'on dit toujours, c'est vraiment que c'est que exploite les pirates. Par défaut, on pense souvent au super hacker, hyper calé en technologie, techniquement parlant. Alors c'est vrai, ça existe aussi, mais la plupart des pirates réusent ici, se passent en fin de compte avec un simple mail, j'ai presque envie d'y dire, où on en voit une pièce joint à quelqu'un, où on lui fait croire quelque chose, et puis ça fonctionne, ça suffit. Et c'est pour ça que l'essentibilisation et la formation en diverses sécurité est indispensable à tous. Et c'est d'autant plus grave que en formation d'informatique, lorsqu'on fait vraiment des diplômes d'informatique, évidemment on n'a pas cette sensibilisation à la concontruide et système que tout le monde utilisait ensuite. C'est ça. Et puis même pour aller un peu plus loin quand on faisait tout à l'heure le comparatif avec des voleurs en magasin et des hackers, c'est que le voleur, même si on ne la trappe pas dessus, on la quand même en vidéo, on la trappera et on pourra récupérer un peu le préjudice. C'est ça. Sauf que un cœur, le préjudice tu ne récupères jamais. Absolument. C'est ça aussi la problématique. Exactement. Ça c'est un très très bon point, notamment avec les vols de carb-bancur, effectivement, où les gens se défend, tu as tout à fait raison, on a l'impression qu'ils se sentent, qu'ils se disent, bon, c'est pas grave. Si on pire à te ma carte, je vais demander à mon conseiller à la banque et puis je vais le dire de faire opposition et puis je vais récupérer mon argent. On a une sorte de l'accesse, donc il s'insture des fois, où les gens pensent que bon, c'est pas très grave, on récupère. Il faut bien qu'ils comprennent que ce que tu viens de dire. Non, c'est dans bien des cas, on n'arrive pas. C'est malheureux à dire, mais on n'arrive pas à remonter les pistes et à retrouver les auteurs des pires à tâches. Quoi que c'est pour ça qu'on peut même laisser de piéger nos systèmes. Je sais pas si ça a vu dans les cours et dans les formations que je donne. On peut faire un peu des solutions alternatives, enfin le compte. Oui, oui. Bien, bien, qui est peut-être encore un dernier point sur le qu'est-ce que tu recommandrais à des personnes qui soient très se lancées dans cette formation, dans une futur carrière, en cyber sécurité, est-ce que tu aurais des conseils à leur donner par rapport à ça? À suivre une formation ou au fait de suivre, est-ce que tu serres à toi? Est-ce que tu penses l'utiliser dans le futur? Et qu'est-ce que tu donnerais comme conseils par rapport à ça? Oui, d'avoir suivi la formation, c'est très bien. D'avoir passé un certification, c'est très bien. Comme on disait tout à l'heure, ça ne s'arrête pas là. Parce que ça a exotinus, il faut continuer à apprendre. Il est logici à l'évolue et les failles évoluent. Il faut que les pirates évoluent aussi. Il faut évoluer à l'entendre, il faut tout le temps apprendre. Donc c'est ce qu'il faut se lire. C'est la certification de faire la formation, la certification. Ce n'est que le début. Ce n'est pas la fin justement, bien au contraire. Quand on ne passe des égaminants, on dit c'est la fin, ça y est. C'est le début. Mais à mon avis, en tout cas, c'est le début d'une belle expérience. En tout cas, c'est tout ce que je le souhaite. Et tout ce que je souhaite aux personnes qui souhaitent se former, se certifier. C'est tout à fait vrai. On apprend toute la vie en cyber sécurité. C'est un peu ce qui rentre domaines pas le pittant. En fin de compte, on a toujours des nouvelles choses à apprendre. Mais il ne faut pas s'arrêter. C'est vrai, on se dit, j'ai ça et j'ai ça et c'est fini. Il y a des personnes parfois qui me contactent et qui ont été experts. On informatique, peut-être même en cyber sécurité. Il y a 30 ans, 40 ans. Et il y a ces personnes à arrêter. Et justement, aujourd'hui, elle vient me contacter et puis il me dit, il me dit tout qui a changé, tout est différent. Il faut que je me remette à jour. Et effectivement, ça, c'est la cyber sécurité, typiquement, de se remettre à jour. C'est ça. C'est comme tu parles de mettre à jour les logiciels, etc. Dans les formations. C'est exactement pareil pour nous. C'est exactement pareil. Il faut consmetter à jour régulièrement. Exactement. Pour voir suivre un peu. Exactement. Mais à quoi que dit homme, je te souhaite une bonne continuation de au niveau professionnel. Et si jamais on a l'occasion de se reparler un jour, parce que tu aurais réussi et tu aurais atteint encore un niveau supplémentaire dans le sujet, peut-être que tu aurais fait un métier, une entreprise, peu importe selon ce que tu voulais faire. Ça serait un peu plaisir d'en reparler puis d'expliquer cette mise à jour justement. Ouais, ouais. Ça va, ça va. En tout cas, ce que j'ai bien aimé sur ce recours, il y a eu la partie formation, la partie certification. Après, tu as rajouté d'autres cours sur le sur ces jours-là, sur ta page ou... Ouais, sur ta page. Tu veux un mini et... Est-ce que... Est-ce qu'il y a des skis ? Ah, mal. Tu m'entends une échelle ? Parfois, par exemple, la contente, ça va bien. Ouais, c'est bon, là. Je te disais que sur la deuxième partie des cours, ce que j'aime bien, c'est les challenges. Ce que tu as mis, tu sais, tu as ta partie théorique et puis après, tu mets le challenge pour essayer de trouver, mettre en application, on a vu un peu plus haut. Je trouve ça pas mal. Et j'ai suivi un de tes conseils, je me suis mis sur Routemy aussi, pour pratiquer et c'est plutôt intéressant, parce qu'on a pris un pas mal de choses aussi sur Routemy. C'est un conseil qu'on pourrait donner aux étudiants, que de justement, il y a forcément toujours une partie théorique à savoir, mais c'est vrai qu'en cyber-sécurité, qu'on vient de pratiquer. Et je compte encore ajouter des challenges effectivement sur Sybaini pour justement déjà savoir un chose un peu plus intéressant, parce qu'on a un but à atteindre, et puis on est content quand on réussit, et en plus, on pratique, donc c'est vraiment tout bénéfique. Et si en plus, on peut utiliser des machines virtuelles et autres systèmes comme ça vulnérables sur mesure, je pense effectivement un bon moyen d'apprendre. Ouais, tout à fait. Voilà, c'est pour le point aussi. Tout à fait, merci. De t'éformation. Merci. Merci Guillaume. Je crois que c'est tout pour sauve-ci tout le encore rajouter un d'animo. Je crois que c'est bon. Bon, c'est bon. Et bah j'étais au merci beaucoup, Guillaume, et puis à la soirée. Et là, c'est bon.

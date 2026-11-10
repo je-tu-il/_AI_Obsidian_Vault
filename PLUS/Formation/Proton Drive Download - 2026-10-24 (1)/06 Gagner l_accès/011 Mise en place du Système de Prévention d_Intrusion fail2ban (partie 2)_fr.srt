@@ -1,0 +1,908 @@
+1
+00:00:00,000 --> 00:00:08,000
+J'ai d'abord commencé par me rendre dans le dossier UTC fail to bone et je vais faire la fameuse méthode
+
+2
+00:00:08,000 --> 00:00:10,000
+avec toch jail.
+
+3
+00:00:11,000 --> 00:00:12,000
+Local.
+
+4
+00:00:12,000 --> 00:00:14,000
+J'aurais pu faire nano directement.
+
+5
+00:00:15,000 --> 00:00:23,000
+J'ai oublié d'utiliser sudo aléatoire sudo nano jail pw local.
+
+6
+00:00:24,000 --> 00:00:25,000
+Le fichier est donc vide.
+
+7
+00:00:25,000 --> 00:00:26,000
+C'est tout à fait normal.
+
+8
+00:00:26,000 --> 00:00:32,000
+On va pouvoir copier ici les différentes prisons qu'on a vu dans le fichier précédemment et en fin de
+
+9
+00:00:32,000 --> 00:00:32,000
+faillite.
+
+10
+00:00:32,000 --> 00:00:38,000
+To bone va lire ce fichier et va utiliser ce qu'on a là dedans pour activer ou désactiver des prisons
+
+11
+00:00:38,000 --> 00:00:40,000
+ainsi que les paramètres qu'il faut.
+
+12
+00:00:41,000 --> 00:00:45,000
+On va par exemple faire Apache et NoScript.
+
+13
+00:00:46,000 --> 00:00:51,000
+Donc la prison dont on parlait avant on met enabled through.
+
+14
+00:00:52,000 --> 00:00:56,000
+Vous devez obligatoirement mettre ça à chaque fois pour activer une prison en question.
+
+15
+00:00:57,000 --> 00:01:01,000
+Dans le fichier précédent, vous avez vu qu'il n'y avait aucunement marqué enabled.
+
+16
+00:01:01,000 --> 00:01:05,000
+Ou tout simplement puisque par défaut toutes les prisons sont désactivées.
+
+17
+00:01:05,000 --> 00:01:06,000
+Et si je l'active?
+
+18
+00:01:06,000 --> 00:01:10,000
+Si je ne touche plus à rien, c'est à dire si je ne change pas d'autres paramètres par rapport à ceci.
+
+19
+00:01:11,000 --> 00:01:14,000
+Bien ils seront pris par défaut dans le fichier jail conf.
+
+20
+00:01:14,000 --> 00:01:17,000
+En l'occurrence, les paramètres par défaut suffisent.
+
+21
+00:01:17,000 --> 00:01:19,000
+Mais je peux également dire si j'ai envie.
+
+22
+00:01:20,000 --> 00:01:21,000
+Que les tentatives.
+
+23
+00:01:21,000 --> 00:01:22,000
+Etc.
+
+24
+00:01:22,000 --> 00:01:22,000
+Six.
+
+25
+00:01:22,000 --> 00:01:25,000
+Si je me rappelle bien, je dis que cette fois ci je vends tout.
+
+26
+00:01:25,000 --> 00:01:26,000
+Oui, seulement deux.
+
+27
+00:01:27,000 --> 00:01:28,000
+Donc max oui, oui.
+
+28
+00:01:28,000 --> 00:01:29,000
+Égal tout.
+
+29
+00:01:30,000 --> 00:01:31,000
+Là je peux continuer.
+
+30
+00:01:31,000 --> 00:01:32,000
+Si je mélange de mettre d'autres.
+
+31
+00:01:33,000 --> 00:01:35,000
+D'autres prisons.
+
+32
+00:01:35,000 --> 00:01:38,000
+Alors je me souviens plus exactement des noms et je sais qu'il y avait sshd.
+
+33
+00:01:39,000 --> 00:01:42,000
+Ici c'est pareil, on va dire qu'on l'active.
+
+34
+00:01:44,000 --> 00:01:47,000
+Max rentree, je vais mettre aussi deux.
+
+35
+00:01:51,000 --> 00:01:53,000
+Et je crois qu'on peut aussi spécifier le porc.
+
+36
+00:01:53,000 --> 00:02:00,000
+Si par exemple vous avez la connection par ssh se fait sur un port différent que 22, ce qui est souvent
+
+37
+00:02:00,000 --> 00:02:00,000
+recommandé.
+
+38
+00:02:01,000 --> 00:02:04,000
+Par mesure de sécurité, vous pouvez ici spécifier le port.
+
+39
+00:02:07,000 --> 00:02:12,000
+Voilà, je vais faire contrôles aux entrées et contrôles X pour sauvegarder notre fichier.
+
+40
+00:02:13,000 --> 00:02:16,000
+Il ne reste plus qu'à essayer et à voir si ça fonctionne comme ça.
+
+41
+00:02:18,000 --> 00:02:19,000
+Je vais faire service.
+
+42
+00:02:20,000 --> 00:02:23,000
+Failed to bone restart.
+
+43
+00:02:26,000 --> 00:02:27,000
+Et comme d'habitude, j'oublie sudo.
+
+44
+00:02:29,000 --> 00:02:32,000
+On donne le mot de passe, on l'a fait.
+
+45
+00:02:32,000 --> 00:02:33,000
+Tout bon a démarré.
+
+46
+00:02:33,000 --> 00:02:36,000
+On peut faire fail to bend.
+
+47
+00:02:37,000 --> 00:02:37,000
+Tirer.
+
+48
+00:02:37,000 --> 00:02:43,000
+Client statut avec un S entrée pour savoir avec sudo.
+
+49
+00:02:43,000 --> 00:02:46,000
+Toujours pour savoir le nombre de prisons qui sont actives.
+
+50
+00:02:46,000 --> 00:02:49,000
+Et vous voyez ici on nous dit number of day too.
+
+51
+00:02:49,000 --> 00:02:53,000
+Donc deux sell combien de faire apache, noscript et sshd?
+
+52
+00:02:54,000 --> 00:02:55,000
+En théorie, on a donc fait tout bon.
+
+53
+00:02:55,000 --> 00:02:56,000
+Qui fonctionne bien.
+
+54
+00:02:57,000 --> 00:03:00,000
+Il lit les scripts définis dans le fichier jail conf.
+
+55
+00:03:00,000 --> 00:03:04,000
+Et nous, dans local, on a activé ces deux prisons.
+
+56
+00:03:05,000 --> 00:03:14,000
+On peut également ajouter après status sshd par exemple pour avoir des infos sur la prison, sshd en
+
+57
+00:03:14,000 --> 00:03:14,000
+l'occurrence.
+
+58
+00:03:14,000 --> 00:03:18,000
+Ici il nous dit qu'aucune faille et aucune action.
+
+59
+00:03:19,000 --> 00:03:21,000
+Et le fichier log, vous le voyez ici, c'est bel et bien.
+
+60
+00:03:21,000 --> 00:03:24,000
+Var log OS log.
+
+61
+00:03:24,000 --> 00:03:31,000
+Je vais faire pareil avec Apache NoScript et voir que c'est le fichier que je vous ai montré avant.
+
+62
+00:03:31,000 --> 00:03:33,000
+Var log apache2 error log.
+
+63
+00:03:34,000 --> 00:03:38,000
+Ici il n'y a rien pour l'instant c'est normal et c'est le bon comportement.
+
+64
+00:03:39,000 --> 00:03:40,000
+Maintenant on va se rendre dans Kali.
+
+65
+00:03:46,000 --> 00:03:46,000
+Et.
+
+66
+00:03:51,000 --> 00:03:54,000
+On va essayer d'attaquer cette fameuse machine Ubuntu.
+
+67
+00:03:54,000 --> 00:03:57,000
+Alors avec ma mémoire, je ne me souviens plus exactement de l'adresse IP.
+
+68
+00:03:57,000 --> 00:03:59,000
+C'était dix zéro deux quinze.
+
+69
+00:04:00,000 --> 00:04:08,000
+Essayons par exemple de se connecter en ssh au dix dix point 0.2.
+
+70
+00:04:08,000 --> 00:04:09,000
+Quinze.
+
+71
+00:04:19,000 --> 00:04:20,000
+Voilà donc les machines se ping pas.
+
+72
+00:04:20,000 --> 00:04:22,000
+Donc je vais mettre la vidéo en pause.
+
+73
+00:04:22,000 --> 00:04:25,000
+Je vais régler ce problème et je reviens tout de suite.
+
+74
+00:04:30,000 --> 00:04:32,000
+Voilà qui a été le problème dans VirtualBox.
+
+75
+00:04:33,000 --> 00:04:39,000
+Dans l'onglet dans les configurations de la machine et dans l'onglet réseau, il faut que toutes les
+
+76
+00:04:39,000 --> 00:04:41,000
+deux soient par accès par pont.
+
+77
+00:04:41,000 --> 00:04:44,000
+Ici, c'est ma carte réseau avec tout autoriser.
+
+78
+00:04:44,000 --> 00:04:45,000
+Câble branché.
+
+79
+00:04:45,000 --> 00:04:51,000
+Et du coup j'ai du faire service networking restart sur ma machine Ubuntu Server.
+
+80
+00:04:51,000 --> 00:04:56,000
+L'adresse IP à changer est devenue 192.168 point 1.50.
+
+81
+00:04:56,000 --> 00:05:00,000
+Et cette fois ci, elle peut pinguer la machine Kali qui est la 1.56.
+
+82
+00:05:02,000 --> 00:05:08,000
+De retour dans Kali et j'ai donc accès à la page par défaut d'Apache de la machine Ubuntu Server.
+
+83
+00:05:08,000 --> 00:05:09,000
+J'arrive à pinguer.
+
+84
+00:05:10,000 --> 00:05:17,000
+Je peux refermer ça et je vais donc pouvoir me connecter en ssh à la bonne adresse.
+
+85
+00:05:17,000 --> 00:05:21,000
+192 168.1 point 50.
+
+86
+00:05:22,000 --> 00:05:24,000
+Cette fois ci ça fonctionne, on met Yes!
+
+87
+00:05:24,000 --> 00:05:26,000
+Et maintenant imaginons qu'on se trompe de mot de passe.
+
+88
+00:05:29,000 --> 00:05:31,000
+A permission refusée.
+
+89
+00:05:32,000 --> 00:05:34,000
+On retourne dans Ubuntu Server.
+
+90
+00:05:34,000 --> 00:05:39,000
+Je verrai afficher les statuts avec sshd.
+
+91
+00:05:39,000 --> 00:05:41,000
+Et vous voyez comment?
+
+92
+00:05:41,000 --> 00:05:42,000
+Directement bani?
+
+93
+00:05:42,000 --> 00:05:45,000
+On m'a dit il y a eu deux essais ratés.
+
+94
+00:05:45,000 --> 00:05:46,000
+Une IP bannie.
+
+95
+00:05:46,000 --> 00:05:50,000
+La 192 168 1.56 qui est la machine Kali?
+
+96
+00:05:51,000 --> 00:05:55,000
+Si maintenant j'essaye de faire quoi que ce soit, vous voyez qu'on me répond en plus.
+
+97
+00:05:55,000 --> 00:06:01,000
+Je suis bloqué et je suis bloqué durant le banc time qui était par défaut de 600 secondes.
+
+98
+00:06:02,000 --> 00:06:05,000
+Que je n'ai d'ailleurs pas éditer dans mon fichier GID local.
+
+99
+00:06:05,000 --> 00:06:11,000
+J'aurais pu le faire et voilà que maintenant on n'arrive plus du tout à atteindre la machine.
+
+100
+00:06:12,000 --> 00:06:13,000
+Je vais même réessayer.
+
+101
+00:06:18,000 --> 00:06:19,000
+Un ping.
+
+102
+00:06:23,000 --> 00:06:25,000
+Donc c'est le 1.50.
+
+103
+00:06:26,000 --> 00:06:28,000
+Le ping fonctionne toujours sans.
+
+104
+00:06:32,000 --> 00:06:36,000
+Je vais maintenant essayer, comme je le disais depuis le début, d'accéder à une page d'administration
+
+105
+00:06:36,000 --> 00:06:37,000
+fictive.
+
+106
+00:06:38,000 --> 00:06:40,000
+Admettons Ad mine not found.
+
+107
+00:06:42,000 --> 00:06:47,000
+On retourne dans le statut dans Apache.
+
+108
+00:06:48,000 --> 00:06:49,000
+Nos scripts.
+
+109
+00:06:52,000 --> 00:06:52,000
+Alors on a rien dit.
+
+110
+00:06:52,000 --> 00:06:56,000
+C'est peut être parce que j'ai pris un dossier chez le maître à mine PHP.
+
+111
+00:06:57,000 --> 00:07:02,000
+On va essayer et voyez qu'on a juste ici eu un fail.
+
+112
+00:07:02,000 --> 00:07:06,000
+Personne a été banni puisqu'on peut réessayer deux fois avant.
+
+113
+00:07:06,000 --> 00:07:07,000
+Il y a eu un fait, il y a eu deux failles.
+
+114
+00:07:07,000 --> 00:07:09,000
+Alors j'ai fait juste un seul essai.
+
+115
+00:07:09,000 --> 00:07:11,000
+Mais c'est possible qu'il y ait eu deux.
+
+116
+00:07:14,000 --> 00:07:15,000
+Deux essais qui ont été comptés.
+
+117
+00:07:15,000 --> 00:07:20,000
+Alors je ne sais pas exactement comment, mais c'est pour ça qu'il faut toujours adapter les max retraits.
+
+118
+00:07:21,000 --> 00:07:24,000
+Parfois on, sans vouloir le faire exprès, on n'arrive même pas.
+
+119
+00:07:26,000 --> 00:07:31,000
+On risque de faire, de se faire bannir ou de bannir quelqu'un sans vouloir.
+
+120
+00:07:32,000 --> 00:07:36,000
+Il faut donc savoir bien doser et marquer ses retrouvailles en essayant comme je viens de le faire ici.
+
+121
+00:07:36,000 --> 00:07:41,000
+En l'occurrence, on aurait pu mettre cinq ou des choses comme ça pour s'assurer qu'on se bat ni pas
+
+122
+00:07:41,000 --> 00:07:42,000
+nous même.
+
+123
+00:07:42,000 --> 00:07:44,000
+Juste en voulant se tromper, il ne se fait pas de mot de passe, voilà.
+
+124
+00:07:47,000 --> 00:07:47,000
+Ici.
+
+125
+00:07:47,000 --> 00:07:48,000
+En l'occurrence, je ne suis pas banni.
+
+126
+00:07:52,000 --> 00:07:59,000
+Si je fais une deuxième fois, je suis aussi banni puisque mon Mac rit.
+
+127
+00:07:59,000 --> 00:08:00,000
+Travaille était de deux.
+
+128
+00:08:01,000 --> 00:08:07,000
+Je peux voir dans le fichier quatre un fichier log apache2 error log.
+
+129
+00:08:08,000 --> 00:08:11,000
+Et vous voyez tout à la fin c'est les deux dernières commandes.
+
+130
+00:08:11,000 --> 00:08:16,000
+Vous avez script Admin point php not found or un appel to state deux fois de suite.
+
+131
+00:08:17,000 --> 00:08:23,000
+C'est ces deux lignes là que Fatou Ben vient de lire et il vient d'exécuter des actions en conséquence
+
+132
+00:08:23,000 --> 00:08:26,000
+en bannissant l'adresse IP pendant 600 secondes.
+
+133
+00:08:27,000 --> 00:08:28,000
+Alors plusieurs choses avant de terminer.
+
+134
+00:08:29,000 --> 00:08:35,000
+Vous l'avez vu, on a été banni via SSH mais ensuite on a pu toujours accéder au site web.
+
+135
+00:08:35,000 --> 00:08:40,000
+Il est donc légitime de se demander mais attendez que je sache, on a banni l'IP et pourtant on peut
+
+136
+00:08:40,000 --> 00:08:42,000
+quand même encore y accéder via le site web.
+
+137
+00:08:42,000 --> 00:08:44,000
+En fait, ça dépend du fonctionnement de failles.
+
+138
+00:08:44,000 --> 00:08:44,000
+Tout bon.
+
+139
+00:08:45,000 --> 00:08:47,000
+Déjà, il y a deux deux réponses à cela.
+
+140
+00:08:47,000 --> 00:08:51,000
+La première, c'est que le fameux banc time est trop court.
+
+141
+00:08:51,000 --> 00:08:58,000
+En l'occurrence, il s'agirait d'avoir été déjà des bannis entre le moment ou on a fait le test SSH
+
+142
+00:08:58,000 --> 00:09:00,000
+et le test avec le site web.
+
+143
+00:09:00,000 --> 00:09:01,000
+Ici, je ne pense pas que ce soit le cas.
+
+144
+00:09:02,000 --> 00:09:08,000
+Il y a l'autre raison, c'est qu'en fait les actions qui sont faites par Faith ou Bane suite à un bannissement
+
+145
+00:09:09,000 --> 00:09:10,000
+sont spécifiques.
+
+146
+00:09:11,000 --> 00:09:15,000
+Par exemple, lorsqu'on a été banni sur SSH, on a juste été banni.
+
+147
+00:09:15,000 --> 00:09:20,000
+Pour le port SSH, on n'a pas été banni pour le port 80, donc l'accès aux sites web.
+
+148
+00:09:21,000 --> 00:09:26,000
+Inversement, si on a été banni du site web, on peut toujours utiliser ssh tout bas.
+
+149
+00:09:26,000 --> 00:09:29,000
+On ne bannit pas forcément le globalement une adresse IP.
+
+150
+00:09:30,000 --> 00:09:33,000
+Et justement, à propos de ça, je vous ai trouvé.
+
+151
+00:09:34,000 --> 00:09:36,000
+J'aurais peut être dû le faire depuis le début.
+
+152
+00:09:36,000 --> 00:09:39,000
+Je peux ici vous montrer l'arborescence du fichier.
+
+153
+00:09:39,000 --> 00:09:41,000
+En tout cas du dossier slash TC.
+
+154
+00:09:41,000 --> 00:09:42,000
+Fatou.
+
+155
+00:09:42,000 --> 00:09:44,000
+Bonne de mon serveur Ubuntu.
+
+156
+00:09:45,000 --> 00:09:47,000
+Et vous voyez ici les fameux dossiers dont je parlais au début.
+
+157
+00:09:47,000 --> 00:09:49,000
+Avec le fichier jail conf.
+
+158
+00:09:49,000 --> 00:09:50,000
+Ça sera beaucoup plus facile de l'ouvrir comme ça.
+
+159
+00:09:50,000 --> 00:09:56,000
+Avec Notepad, vous avez le fichier jail local et vous avez d'autres fichiers de configuration.
+
+160
+00:09:56,000 --> 00:10:01,000
+Vous avez le fameux fichier filter D dont je parlais au début de la première vidéo.
+
+161
+00:10:02,000 --> 00:10:07,000
+Et ici vous avez en fait toutes les filtres, tous les filtres que Faitout Ban prend en compte.
+
+162
+00:10:07,000 --> 00:10:09,000
+Vous pouvez bien entendu en ajouter.
+
+163
+00:10:09,000 --> 00:10:13,000
+C'est un peu plus difficile à faire puisqu'il vous faudra mettre en place des expressions régulières,
+
+164
+00:10:13,000 --> 00:10:14,000
+et cetera.
+
+165
+00:10:14,000 --> 00:10:17,000
+Mais vous avez par exemple le fichier noscript conf.
+
+166
+00:10:19,000 --> 00:10:23,000
+Et vous voyez ici qu'on a des commandes, il y en a included.
+
+167
+00:10:23,000 --> 00:10:24,000
+Il n'est pas obligatoire.
+
+168
+00:10:24,000 --> 00:10:28,000
+Mais ici on dit qu'on inclut le fichier apache common.
+
+169
+00:10:28,000 --> 00:10:35,000
+Allons dans le fichier apache common et vous voyez qu'il définit en fait une variable Apache error cliente
+
+170
+00:10:35,000 --> 00:10:40,000
+qui est une expression régulière ici, dont on vous donne des exemples suivant les versions d'Apache.
+
+171
+00:10:41,000 --> 00:10:45,000
+En l'occurrence, les erreurs d'Apache commencent souvent par ce type de lignes.
+
+172
+00:10:45,000 --> 00:10:49,000
+La date un faut erreur ce qui s'est passé.
+
+173
+00:10:49,000 --> 00:10:52,000
+L'identifiant du processus apache en question.
+
+174
+00:10:52,000 --> 00:10:55,000
+Le client, donc l'adresse IP qui a généré l'erreur.
+
+175
+00:10:55,000 --> 00:10:59,000
+Et en sous ici vous avez un exemple encore plus complet avec le fameux script not found.
+
+176
+00:11:00,000 --> 00:11:06,000
+Qui nous dit qu'on a essayé d'accéder à Team Tumblr PHP et qui n'a pas été trouvé ici?
+
+177
+00:11:06,000 --> 00:11:13,000
+On trouve donc cette définition de ce CET en tête si vous voulez du message d'erreur qu'on appelle dans
+
+178
+00:11:13,000 --> 00:11:21,000
+le fichier apache noscript et qu'on utilise ici ou on nous dit cette fois ci on a ce message d'erreur
+
+179
+00:11:21,000 --> 00:11:25,000
+et ensuite on a potentiellement un numéro ici et on a la chaîne de caractères.
+
+180
+00:11:25,000 --> 00:11:30,000
+Field does not exist ou script not found or unable to start.
+
+181
+00:11:30,000 --> 00:11:37,000
+C'est là que vous pouvez voir que ce fichier d'expressions régulières va en fait être testé.
+
+182
+00:11:40,000 --> 00:11:43,000
+Envers le fichier d'erreur d'Apache.
+
+183
+00:11:43,000 --> 00:11:47,000
+Et si des lignes correspondent à cela, on exécute les actions en question.
+
+184
+00:11:47,000 --> 00:11:51,000
+Alors je viens dans le dossier action point D.
+
+185
+00:11:51,000 --> 00:11:57,000
+Et ici vous avez toute une sorte toute une panoplie d'actions dont forcément iptables qui permet de
+
+186
+00:11:57,000 --> 00:12:03,000
+générer des règles iptables pour bannir des adresses IP, pour bloquer des personnes sur tel ou tel
+
+187
+00:12:03,000 --> 00:12:05,000
+port, et cetera.
+
+188
+00:12:05,000 --> 00:12:13,000
+Vous avez aussi mail ou vous pouvez recevoir un email dès lors qu'une personne a généré telle ou telle
+
+189
+00:12:13,000 --> 00:12:15,000
+action, tel ou tel message d'erreur.
+
+190
+00:12:21,000 --> 00:12:27,000
+Et vous avez un fichier par défaut dans jail d qui est similaire au fichier local.
+
+191
+00:12:27,000 --> 00:12:28,000
+Qu'on avait juste avant.
+
+192
+00:12:29,000 --> 00:12:33,000
+Vous pouvez l'utiliser, mais on recommande plutôt de faire un fichier jail local.
+
+193
+00:12:33,000 --> 00:12:36,000
+Et à ce propos, ici, vous pouvez ajouter.
+
+194
+00:12:37,000 --> 00:12:41,000
+Défaut donc pour toutes les configurations par défaut qui s'activeront à toutes les prisons.
+
+195
+00:12:42,000 --> 00:12:42,000
+Ben time.
+
+196
+00:12:43,000 --> 00:12:45,000
+1 h ou vous pouvez mettre autre chose si vous voulez.
+
+197
+00:12:45,000 --> 00:12:48,000
+Inspirez vous systématiquement du fichier jail conf.
+
+198
+00:12:48,000 --> 00:12:49,000
+Tous ces paramètres là.
+
+199
+00:12:49,000 --> 00:12:57,000
+Je me répète, mais tous ces paramètres là, vous pouvez les éditer en copiant et en les modifiant dans
+
+200
+00:12:57,000 --> 00:12:57,000
+le fichier jet.
+
+201
+00:12:57,000 --> 00:12:58,000
+Le point local.
+
+202
+00:12:59,000 --> 00:12:59,000
+En l'occurrence.
+
+203
+00:12:59,000 --> 00:13:01,000
+Ici j'ai modifié Ben time.
+
+204
+00:13:01,000 --> 00:13:06,000
+Je pouvais aussi modifier find time et les essais par défaut qui sont à cinq.
+
+205
+00:13:06,000 --> 00:13:09,000
+Je fais juste ça pour l'instant je sauvegarde et bien entendu.
+
+206
+00:13:09,000 --> 00:13:13,000
+A chaque fois que vous faites des modifications, n'oubliez pas de taper service Fatou.
+
+207
+00:13:13,000 --> 00:13:16,000
+Banc, restart ou Reload.
+
+208
+00:13:18,000 --> 00:13:22,000
+Et enfin, je ne veux pas faire une vidéo trop longue, mais ça, c'est très important.
+
+209
+00:13:22,000 --> 00:13:27,000
+Vous pouvez en fait vérifier les règles sur vos fichiers logs pour voir si elles fonctionnent bien et
+
+210
+00:13:27,000 --> 00:13:31,000
+éviter que vous lancer du bagne pendant des années alors que ça ne sert à rien.
+
+211
+00:13:32,000 --> 00:13:37,000
+Pour cela, vous avez en fait la commande fail to bend tirée.
+
+212
+00:13:37,000 --> 00:13:40,000
+Regex tirée v.
+
+213
+00:13:40,000 --> 00:13:43,000
+Le fichier que vous voulez tester ici.
+
+214
+00:13:43,000 --> 00:13:49,000
+G var log apache2 error log et le fichier de filtre en question.
+
+215
+00:13:49,000 --> 00:13:53,000
+En l'occurence ils sont dans le dossier Filter point D.
+
+216
+00:13:53,000 --> 00:13:55,000
+Et ici je teste apache noscript conf.
+
+217
+00:13:56,000 --> 00:14:04,000
+Donc je tape entrée et on voit en bas de l'écran qu'on a 34 lignes qui ont été matcher et qui ont donc
+
+218
+00:14:04,000 --> 00:14:05,000
+été trouvées dans ce fichier.
+
+219
+00:14:05,000 --> 00:14:12,000
+Log et qui viennent donc de personnes ayant voulu accéder à un script qui n'existait pas et qui ont
+
+220
+00:14:12,000 --> 00:14:14,000
+donc généré un bannissement.
+
+221
+00:14:14,000 --> 00:14:15,000
+Et vous avez en haut de l'écran.
+
+222
+00:14:16,000 --> 00:14:21,000
+Encore une fois, je m'excuse mais je n'arrive pas à remonter dans dans l'interface.
+
+223
+00:14:21,000 --> 00:14:26,000
+Mais vous voyez les deux dernières deux dernières lignes avec les adresses IP locales de Kani, l'adresse
+
+224
+00:14:26,000 --> 00:14:33,000
+IP locale de Kali, la 1.56 qui a généré deux fois ce problème et qui a donc été bannie.
+
+225
+00:14:35,000 --> 00:14:40,000
+Je vous donne en ressources de cette vidéo diverses autres informations pour pouvoir mettre en place
+
+226
+00:14:40,000 --> 00:14:43,000
+correctement en fait tout bon et surtout pour comprendre comment il fonctionne.
+
+227
+00:14:43,000 --> 00:14:50,000
+C'est très efficace pour se protéger contre diverses attaques qu'on pourrait initier envers votre serveur.
+

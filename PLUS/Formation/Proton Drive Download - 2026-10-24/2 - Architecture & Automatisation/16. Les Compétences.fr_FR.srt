@@ -1,0 +1,154 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.319
+Alors, on passe maintenant à Cloud Skills. C'est très important de comprendre la différence entre
+
+2
+00:00:08.319 --> 00:00:15.399
+chat GPT sur internet et Cloud Code dans votre terminal. Sur internet, l'IA est entre guillemets
+
+3
+00:00:15.399 --> 00:00:21.120
+aveugle. Si vous ne lui donnez pas le texte, elle ne sait entre guillemets rien faire. Cloud Code,
+
+4
+00:00:21.120 --> 00:00:25.319
+lui, a des outils intégrés. C'est ce qu'on appelle ses skills. Il est capable d'utiliser
+
+5
+00:00:25.559 --> 00:00:30.360
+des commandes de votre ordinateur pour fouiller, ouvrir des dossiers, lister des fichiers,
+
+6
+00:00:30.360 --> 00:00:34.919
+chercher un mot spécifique, plein de choses comme ça. C'est pour ça qu'on dit qu'il est
+
+7
+00:00:34.919 --> 00:00:40.400
+quand même autonome aujourd'hui, à partir du moment où vous lui avez donné les bonnes
+
+8
+00:00:40.400 --> 00:00:46.040
+instructions. Donc, il ne va pas se contenter de deviner. Il va mener des vraies enquêtes dans
+
+9
+00:00:46.040 --> 00:00:55.240
+votre disque dur avant de vous répondre. Nous, on va partir d'un exemple qui va
+
+10
+00:00:55.240 --> 00:01:00.520
+parler, je pense, à tout le monde. On va utiliser un petit fichier Excel pour l'exemple. Je vais
+
+11
+00:01:00.520 --> 00:01:08.839
+vous partager ici mon fichier Excel. Ici, j'ai volontairement choisi un fichier Excel où j'ai
+
+12
+00:01:08.839 --> 00:01:13.639
+beaucoup d'onglets. Vous voyez ici, j'ai peut-être... Je ne sais plus comment on voit mon nombre d'onglets
+
+13
+00:01:13.639 --> 00:01:21.919
+total. Peu importe. En tout cas, j'ai beaucoup d'onglets. J'ai dans un onglet, ici, écrit le
+
+14
+00:01:21.919 --> 00:01:27.279
+texte « Je suis ici », tout simplement, dans une cellule. Le but, ici, ça va être de demander à
+
+15
+00:01:27.279 --> 00:01:33.760
+Claude de me dire dans mon dossier où est contenu ce fichier, dans quelles cellules et quels onglets
+
+16
+00:01:33.760 --> 00:01:39.400
+se trouve le texte « Je suis ici ». On va se retrouver... Je ferme ici et on va se retrouver
+
+17
+00:01:39.400 --> 00:01:46.720
+sur Claude. Je fais ici « Nouvelle session ». On reste ici sur « Claude Code ». On va juste, ici,
+
+18
+00:01:46.760 --> 00:01:51.559
+cliquer sur le petit bouton « Plus », « Ajouter un dossier ». Là, vous allez sélectionner le
+
+19
+00:01:51.559 --> 00:01:59.639
+dossier qui contient le fichier ou les fichiers où vous avez des questions. Moi, c'est tout
+
+20
+00:01:59.639 --> 00:02:06.760
+simplement dans mon dossier de téléchargement. Je vais lui demander dans mon fichier... Non,
+
+21
+00:02:06.760 --> 00:02:19.960
+je ne vais même pas lui préciser le nom du fichier. Donc, dis-moi dans quels onglets et
+
+22
+00:02:19.960 --> 00:02:34.360
+quelles cellules se trouve mon texte « Je suis ici ». Là, j'espère qu'il est bien...
+
+23
+00:02:37.559 --> 00:02:48.039
+Il est toujours dans mon document « Bulk docs ». Je vais arrêter et je vais lui sélectionner. Je
+
+24
+00:02:48.039 --> 00:02:52.960
+fais « Plus » ici, « Ajouter un dossier ». Je sélectionne le dossier en question. Et là,
+
+25
+00:02:52.960 --> 00:02:58.919
+j'ai changé de dossier pour lui donner déjà le bon endroit pour ne pas qu'il cherche partout sur
+
+26
+00:02:58.919 --> 00:03:02.559
+le disque dur. C'est vraiment pour gagner du temps parce que si vous le faites chercher partout sur
+
+27
+00:03:02.559 --> 00:03:08.320
+un disque dur, il va consommer beaucoup plus de tokens. Déjà, si vous lui amenez « la
+
+28
+00:03:08.320 --> 00:03:14.639
+localisation », ça permet de moins consommer de tokens. Et là, il a trouvé concrètement en 10
+
+29
+00:03:14.639 --> 00:03:18.279
+secondes. Je pense que là, ça a vraiment été fait en 10 secondes. Donc, le texte « Je suis ici » se
+
+30
+00:03:18.279 --> 00:03:25.639
+trouve en onglet Feuille 13, cellule F11. On peut vérifier. Je vais prendre mon fichier. Je l'ai
+
+31
+00:03:25.639 --> 00:03:35.559
+fermé. Donc, onglet Feuille 13, cellule F11. Là, on est bon. Et ce qui est intéressant ici,
+
+32
+00:03:35.559 --> 00:03:43.559
+justement, c'est que vous voyez ici le petit mot « Utilise skills ». Et là, il a utilisé
+
+33
+00:03:43.559 --> 00:03:51.559
+« xlsx » pour pouvoir lire dans un fichier Excel. Et là, on vient d'utiliser une notion de skills
+
+34
+00:03:51.639 --> 00:03:56.080
+disponibles dans Cloud. Là, l'exemple, c'était pour un fichier Excel. Mais à savoir qu'il a
+
+35
+00:03:56.080 --> 00:04:03.679
+vraiment une multitude de skills. Donc, ce sont des outils intégrés ici à Cloud. Et il est
+
+36
+00:04:03.679 --> 00:04:10.240
+capable ensuite d'utiliser des commandes de votre ordinateur pour fouiller, ouvrir des dossiers,
+
+37
+00:04:10.240 --> 00:04:15.039
+lister des fichiers, chercher un mot spécifique, toutes sortes de choses comme ça. Et ça va le
+
+38
+00:04:15.039 --> 00:04:16.239
+rendre, justement, autonome.
+

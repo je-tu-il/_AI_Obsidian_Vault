@@ -1,0 +1,304 @@
+1
+00:00:00,000 --> 00:00:02,000
+Venons en à présent au click jacking.
+
+2
+00:00:03,000 --> 00:00:10,000
+Le click jacking est une méthode permettant de détourner un clic et donc de l'utiliser à d'autres fins,
+
+3
+00:00:10,000 --> 00:00:11,000
+très probablement malveillantes.
+
+4
+00:00:13,000 --> 00:00:18,000
+Le but de l'attaque est donc en quelque sorte de se faire passer pour l'utilisateur et d'utiliser son
+
+5
+00:00:18,000 --> 00:00:21,000
+clic pour effectuer une action quelconque.
+
+6
+00:00:21,000 --> 00:00:26,000
+L'utilisateur va croire qu'il clique sur un lien, un bouton, et cetera Mais en fin de compte, il
+
+7
+00:00:26,000 --> 00:00:28,000
+va cliquer sur autre chose.
+
+8
+00:00:29,000 --> 00:00:30,000
+On va tout de suite voir comment ça fonctionne.
+
+9
+00:00:31,000 --> 00:00:38,000
+Alors forcément, le clic jacking est indétectable par les antivirus puisqu'il n'y a pas de moyen,
+
+10
+00:00:38,000 --> 00:00:42,000
+pour l'instant en tout cas, de détecter de façon certaine ce type de menace.
+
+11
+00:00:43,000 --> 00:00:45,000
+Alors voici pour l'exemple.
+
+12
+00:00:45,000 --> 00:00:49,000
+C'est une image que j'ai tirée d'un autre site et qui explique plutôt bien le concept.
+
+13
+00:00:50,000 --> 00:00:56,000
+Vous avez en arrière plan un site qui pourrait être votre banque, donc c'est celui que vous voyez.
+
+14
+00:00:56,000 --> 00:01:01,000
+Et par dessus ce site, en toute transparence, il y a un autre site qu'on ne voit pas.
+
+15
+00:01:01,000 --> 00:01:04,000
+Alors ici, on le voit, mais en temps normal, on ne le voit pas.
+
+16
+00:01:04,000 --> 00:01:06,000
+L'utilisateur vient donc.
+
+17
+00:01:06,000 --> 00:01:11,000
+Il a le site que vous voyez en arrière plan et il clique sur les différents champs.
+
+18
+00:01:11,000 --> 00:01:13,000
+Puis il entre son identifiant.
+
+19
+00:01:13,000 --> 00:01:18,000
+Seulement là ou il clique, c'est sur le site qui est devant le site transparent.
+
+20
+00:01:18,000 --> 00:01:24,000
+Il entre sans son identifiant, il est entre son mot de passe, mais là ou il clique et là ou il entre
+
+21
+00:01:24,000 --> 00:01:24,000
+ces informations.
+
+22
+00:01:24,000 --> 00:01:31,000
+Et puis, en fin de compte, c'est sur le site invisible placé sur le site officiel qui récupère directement
+
+23
+00:01:31,000 --> 00:01:32,000
+toutes ces données.
+
+24
+00:01:33,000 --> 00:01:36,000
+Un peu comme avec les distributeurs de billets ou des pirates.
+
+25
+00:01:36,000 --> 00:01:39,000
+Place des faux boîtiers sur le vrai boîtier.
+
+26
+00:01:40,000 --> 00:01:45,000
+L'utilisateur vient, il tape son code sur ce faux boîtier et non pas sur le vrai boîtier qui est en
+
+27
+00:01:45,000 --> 00:01:45,000
+arrière plan.
+
+28
+00:01:45,000 --> 00:01:46,000
+Qui est derrière?
+
+29
+00:01:48,000 --> 00:01:51,000
+Alors faisons un exemple avec le like jacking.
+
+30
+00:01:51,000 --> 00:01:56,000
+Donc c'est une technique de click jacking, mais tout simplement liée à Facebook.
+
+31
+00:01:59,000 --> 00:02:02,000
+Nous voici donc sur la page de démonstration.
+
+32
+00:02:02,000 --> 00:02:07,000
+Et comme vous pouvez le voir, le bouton J'aime de Facebook suit ma souris.
+
+33
+00:02:08,000 --> 00:02:11,000
+Alors le site ici est un site d'explication.
+
+34
+00:02:11,000 --> 00:02:14,000
+Ce pourrait être n'importe quel autre site malveillant, probablement.
+
+35
+00:02:14,000 --> 00:02:19,000
+Qui, par exemple, force l'utilisateur à entrer un message, à cliquer sur un bouton, sur un lien.
+
+36
+00:02:20,000 --> 00:02:26,000
+Et lorsqu'on veut cliquer sur ce bouton, eh bien, en fin de compte, vous voyez, on aime la page
+
+37
+00:02:26,000 --> 00:02:27,000
+Facebook en question.
+
+38
+00:02:28,000 --> 00:02:30,000
+Ici, on n'est pas connecté, donc il n'y a.
+
+39
+00:02:30,000 --> 00:02:32,000
+On le voit, on l'aperçoit tout de suite.
+
+40
+00:02:32,000 --> 00:02:33,000
+Il y a une fenêtre qui s'ouvre.
+
+41
+00:02:33,000 --> 00:02:36,000
+Mais si j'étais connecté à un compte Facebook, je clique sur J'aime.
+
+42
+00:02:36,000 --> 00:02:37,000
+Il ne se passe absolument rien.
+
+43
+00:02:38,000 --> 00:02:40,000
+On voit juste sur mon compte que j'aime une page.
+
+44
+00:02:41,000 --> 00:02:42,000
+La page en question.
+
+45
+00:02:49,000 --> 00:02:50,000
+Alors comment s'en prémunir?
+
+46
+00:02:50,000 --> 00:02:55,000
+Eh bien, la méthode classique, on va dire ça serait de désactiver les scripts.
+
+47
+00:02:55,000 --> 00:02:59,000
+Ça nous permet d'éviter l'exécution de ce type d'attaque.
+
+48
+00:02:59,000 --> 00:03:03,000
+Alors j'ai mis entre parenthèses puisque forcément, ce n'est pas très évident de désactiver tous les
+
+49
+00:03:03,000 --> 00:03:04,000
+scripts sur Internet.
+
+50
+00:03:04,000 --> 00:03:09,000
+Surtout qu'on en a souvent et presque toujours besoin sur des sites tout à fait légitime.
+
+51
+00:03:10,000 --> 00:03:15,000
+On a une méthode un peu plus correcte, on va dire c'est l'extension de navigateur qui s'appelle NoScript
+
+52
+00:03:16,000 --> 00:03:19,000
+et qui permet tout simplement de désactiver les scripts.
+
+53
+00:03:19,000 --> 00:03:26,000
+Mais celle ci a une option additionnelle qu'ils ont appelée clear click et qui permet justement d'activer
+
+54
+00:03:26,000 --> 00:03:32,000
+tous les scripts par défaut, mais d'utiliser en même temps cette technologie qui va détecter le click
+
+55
+00:03:32,000 --> 00:03:32,000
+jacking.
+
+56
+00:03:33,000 --> 00:03:37,000
+Donc j'ai donné le lien ou il explique à peu près comment ça fonctionne en anglais.
+
+57
+00:03:37,000 --> 00:03:43,000
+L'idée, c'est de prendre des captures d'écran sans transparence entre le moment ou on clique sur un
+
+58
+00:03:43,000 --> 00:03:50,000
+lien ou sur un bouton par exemple, et une capture d'écran de la vraie page de principal avec son URL
+
+59
+00:03:50,000 --> 00:03:52,000
+et de comparer les deux versions.
+
+60
+00:03:52,000 --> 00:03:56,000
+Donc la capture d'écran invisible et la vraie capture d'écran.
+
+61
+00:03:56,000 --> 00:04:00,000
+Et puis forcément, s'il y a une différence, c'est qu'il y a eu un site par dessus l'autre.
+
+62
+00:04:02,000 --> 00:04:05,000
+Alors du côté des sites web.
+
+63
+00:04:05,000 --> 00:04:09,000
+Si maintenant on est les propriétaires d'un site et qu'on veut éviter que des utilisateurs se fassent
+
+64
+00:04:10,000 --> 00:04:16,000
+piratés de cette manière, on peut bloquer l'affichage dans les iFrame, donc des éléments HTML qui
+
+65
+00:04:16,000 --> 00:04:20,000
+permettent justement de placer un site en transparence sur un autre site.
+
+66
+00:04:21,000 --> 00:04:26,000
+Donc ici c'est un exemple avec Apache, le serveur web le plus utilisé.
+
+67
+00:04:26,000 --> 00:04:31,000
+Ou l'on place une directive header ou l?
+
+68
+00:04:31,000 --> 00:04:33,000
+On place l option x frame options.
+
+69
+00:04:33,000 --> 00:04:35,000
+Same origin same origine.
+
+70
+00:04:35,000 --> 00:04:41,000
+Dit en quelque sorte qu on n'affiche pas le site si on n'est pas dans la vraie URL du site en question.
+
+71
+00:04:42,000 --> 00:04:47,000
+Rappelez vous avant on avait le site bancaire officiel et on avait un site malveillant qui était caché
+
+72
+00:04:47,000 --> 00:04:48,000
+sur ce site.
+
+73
+00:04:48,000 --> 00:04:52,000
+Le site était probablement malveillant lui même, donc il n'aurait pas eu besoin de faire ça.
+
+74
+00:04:52,000 --> 00:04:58,000
+Mais admettons que ce site soit un site aussi légitime et bien on pourrait très bien bloquer l'affichage
+
+75
+00:04:58,000 --> 00:05:05,000
+en transparence de ce site en plaçant cette option pour éviter que justement des personnes se fassent
+
+76
+00:05:05,000 --> 00:05:06,000
+pirater par cette technique.
+

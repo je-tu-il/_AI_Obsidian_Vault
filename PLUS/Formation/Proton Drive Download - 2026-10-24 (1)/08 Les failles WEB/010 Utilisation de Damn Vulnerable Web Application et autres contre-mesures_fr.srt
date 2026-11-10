@@ -1,0 +1,492 @@
+1
+00:00:00,000 --> 00:00:05,000
+Je tenais à présent à vous montrer dans Vulnerable Web Application, avec mon accent français, bien
+
+2
+00:00:05,000 --> 00:00:05,000
+sûr.
+
+3
+00:00:06,000 --> 00:00:13,000
+C'est une application qui a été créée exprès pour me portable et qui va nous permettre de tester toutes
+
+4
+00:00:13,000 --> 00:00:15,000
+les vulnérabilités web comme on vient de le faire.
+
+5
+00:00:15,000 --> 00:00:20,000
+Alors je vous ai offert un site tout fait ou vous pouvez tester diverses choses, histoire d'avoir vraiment
+
+6
+00:00:20,000 --> 00:00:22,000
+la main sur le code et de garder juste l'essentiel.
+
+7
+00:00:23,000 --> 00:00:26,000
+Mais vous pouvez très bien le faire aussi avec des PWA.
+
+8
+00:00:26,000 --> 00:00:29,000
+Donc c'est Days Vulnerable Web Application.
+
+9
+00:00:29,000 --> 00:00:34,000
+Vous lancez donc votre site Meta Portable et vous vous rendez ici sur des VW.
+
+10
+00:00:35,000 --> 00:00:41,000
+Là, vous auriez une page de logging ou on vous dit en bas que le nom d'utilisateur par défaut c'est
+
+11
+00:00:41,000 --> 00:00:44,000
+Admin et le mot de passe c'est password.
+
+12
+00:00:44,000 --> 00:00:47,000
+Alors connectons nous à cette application vulnérable.
+
+13
+00:00:48,000 --> 00:00:49,000
+Password.
+
+14
+00:00:49,000 --> 00:00:51,000
+Si je l'ai écrit correctement, c'est bon.
+
+15
+00:00:52,000 --> 00:00:55,000
+Vous avez donc un menu à la base qui vous indique qu'il faut faire attention.
+
+16
+00:00:55,000 --> 00:01:00,000
+Il faut surtout pas le ploguer sur votre propre site, que vous êtes suicidaire et que vous avez envie
+
+17
+00:01:00,000 --> 00:01:00,000
+qu'on vous pirate.
+
+18
+00:01:00,000 --> 00:01:05,000
+Vous avez les instructions ici, vous avez le setup, donc vous pouvez créer une base de données ici.
+
+19
+00:01:05,000 --> 00:01:07,000
+Donc je ne vais pas le faire, je n'aurais pas besoin.
+
+20
+00:01:07,000 --> 00:01:12,000
+Vous avez les niveaux de sécurité que vous pouvez définir ici puisque l'application peut être définie
+
+21
+00:01:12,000 --> 00:01:14,000
+à divers niveaux de sécurité.
+
+22
+00:01:14,000 --> 00:01:19,000
+Et donc vous pouvez tester les différentes vulnérabilités avec ces niveaux de sécurité et observer ce
+
+23
+00:01:19,000 --> 00:01:21,000
+que l'application fait alors.
+
+24
+00:01:21,000 --> 00:01:24,000
+Utiliser et mettre sur l'eau stupide.
+
+25
+00:01:27,000 --> 00:01:33,000
+Et vous avez donc ce que j'ai montré déjà avec XSS, avec SQL et avec CSS.
+
+26
+00:01:33,000 --> 00:01:37,000
+Je vais pas toutes les passer en revue par exemple Brute Force.
+
+27
+00:01:37,000 --> 00:01:42,000
+Eh bien tout simplement, c'est qu'on peut donner des mots de passe sans qu'il n'y ait jamais aucun
+
+28
+00:01:42,000 --> 00:01:43,000
+problème, aucune limite.
+
+29
+00:01:44,000 --> 00:01:49,000
+Donc avec des outils spécialisés, je pense par exemple a Hydra et bien vous pouvez envoyer des mots
+
+30
+00:01:49,000 --> 00:01:51,000
+de passe, des mots de passe, des mots de passe, des mots de passe différents et puis tester jusqu'à
+
+31
+00:01:51,000 --> 00:01:53,000
+ce que vous pouvez vous connecter.
+
+32
+00:01:53,000 --> 00:01:55,000
+On a ensuite l'injection de commandes.
+
+33
+00:01:55,000 --> 00:01:58,000
+C'est là, je n'en ai pas parlé, mais c'est également une faille énorme.
+
+34
+00:01:59,000 --> 00:02:01,000
+Admettons qu'on puisse pinguer une adresse IP.
+
+35
+00:02:01,000 --> 00:02:02,000
+Donc je vais leur donner une.
+
+36
+00:02:02,000 --> 00:02:05,000
+Ça va être l'adresse IP de Kali Linux.
+
+37
+00:02:07,000 --> 00:02:07,000
+Ce mythe.
+
+38
+00:02:09,000 --> 00:02:12,000
+Voilà donc on a pinguer ça bien ça fonctionne.
+
+39
+00:02:12,000 --> 00:02:16,000
+Mais le problème, c'est que si le code n'est pas corrigé derrière, eh bien on peut injecter n'importe
+
+40
+00:02:16,000 --> 00:02:19,000
+quelle commande à la suite par exemple.
+
+41
+00:02:19,000 --> 00:02:21,000
+Je ne sais pas s'il faut en point virgule, mais je pense.
+
+42
+00:02:24,000 --> 00:02:24,000
+Voilà.
+
+43
+00:02:24,000 --> 00:02:31,000
+Donc vous voyez qu'ici on a la commande pwd qui s'est exécuté et qui affiche le répertoire courant.
+
+44
+00:02:31,000 --> 00:02:36,000
+À partir de là, on peut exécuter n'importe quelle commande sur le système en question, avec les droits
+
+45
+00:02:36,000 --> 00:02:38,000
+en question par rapport au serveur Web.
+
+46
+00:02:38,000 --> 00:02:40,000
+Et il faut donc absolument corriger cela.
+
+47
+00:02:40,000 --> 00:02:43,000
+On va voir un peu plus tard dans le code comment on peut faire pour corriger ça.
+
+48
+00:02:44,000 --> 00:02:50,000
+En attendant, vous parlez de l'autre chose dont on n'a pas encore parlé, c'est la faille upload.
+
+49
+00:02:50,000 --> 00:02:55,000
+Donc on parlait de la faille par rapport à l'inclusion de fichiers dans les URL ou vous pouvez récupérer
+
+50
+00:02:55,000 --> 00:02:56,000
+les fichiers par exemple.
+
+51
+00:02:56,000 --> 00:03:04,000
+Passe WD et bien ici on peut uploader un fichier alors qu'aucune sécurité n'est mise en place par rapport
+
+52
+00:03:04,000 --> 00:03:04,000
+à ce fichier.
+
+53
+00:03:04,000 --> 00:03:06,000
+Alors vous allez comprendre comment ça fonctionne.
+
+54
+00:03:06,000 --> 00:03:10,000
+Je vais par exemple uploader ce qu'on appelle un shell php.
+
+55
+00:03:10,000 --> 00:03:15,000
+C'est un fichier php qui va tout simplement prendre des commandes en argument directement à travers
+
+56
+00:03:15,000 --> 00:03:18,000
+le site web et les exécuter et nous afficher le résultat.
+
+57
+00:03:19,000 --> 00:03:20,000
+Alors j'en ai pris un pour exemple.
+
+58
+00:03:20,000 --> 00:03:21,000
+Je vais juste vous montrer.
+
+59
+00:03:21,000 --> 00:03:27,000
+Vous voyez, c'est très simple, on lui dit que si un paramètre cmd pour la requête a été fourni, eh
+
+60
+00:03:27,000 --> 00:03:31,000
+bien avec la commande system on l'exécute et on affiche ici.
+
+61
+00:03:31,000 --> 00:03:32,000
+Je n'ai même pas l'afficher.
+
+62
+00:03:33,000 --> 00:03:33,000
+Voilà.
+
+63
+00:03:36,000 --> 00:03:39,000
+Et je vais donc mettre ce fichier en ligne.
+
+64
+00:03:39,000 --> 00:03:45,000
+J'ai l'upload et vous voyez qu'on a même le nom complet du fichier uploadé qui est affiché.
+
+65
+00:03:45,000 --> 00:03:49,000
+Donc là encore une énorme erreur puisqu'il ne faut surtout pas afficher le répertoire complet de ce
+
+66
+00:03:49,000 --> 00:03:50,000
+fichier.
+
+67
+00:03:50,000 --> 00:03:52,000
+Car à présent je peux l'utiliser.
+
+68
+00:03:53,000 --> 00:03:56,000
+Je faire copier tout simplement et je vais le mettre ici à la suite.
+
+69
+00:03:57,000 --> 00:04:00,000
+Nous voici donc sous notre shell qu'on vient juste d uploader.
+
+70
+00:04:00,000 --> 00:04:04,000
+A présent je peux taper des commandes donc avec le paramètre cmd.
+
+71
+00:04:05,000 --> 00:04:05,000
+Admettons.
+
+72
+00:04:06,000 --> 00:04:10,000
+PWD et vous voyez qu'on se trouve dans le répertoire a câble?
+
+73
+00:04:10,000 --> 00:04:11,000
+Upload.
+
+74
+00:04:12,000 --> 00:04:15,000
+Je peux afficher la liste des processus mais avec des arguments à huit.
+
+75
+00:04:16,000 --> 00:04:20,000
+Voila et je peux donc supprimer des fichiers et faire à peu près tout ce que je pourrais faire si j'étais
+
+76
+00:04:20,000 --> 00:04:22,000
+connecté directement au système.
+
+77
+00:04:22,000 --> 00:04:25,000
+Avec encore une fois les droits en question.
+
+78
+00:04:25,000 --> 00:04:33,000
+Donc si l'on change la sécurité ici en high, et bien on ne peut plus faire ses injections.
+
+79
+00:04:34,000 --> 00:04:36,000
+Si moi je refais ça ce 12 h.
+
+80
+00:04:36,000 --> 00:04:37,000
+Voyez, on teste.
+
+81
+00:04:37,000 --> 00:04:41,000
+Cette fois ci, bien qu'on ait une adresse IP, on a bel et bien corrigé tout cela.
+
+82
+00:04:41,000 --> 00:04:43,000
+Pareil avec la faille upload.
+
+83
+00:04:43,000 --> 00:04:45,000
+Si je réessaie d'uploader mon shell.
+
+84
+00:04:47,000 --> 00:04:53,000
+Voila, on vérifie que ce soit bien une image et on nous refuse le code.
+
+85
+00:04:53,000 --> 00:04:57,000
+Si ce n'est pas le cas, on va se rendre dans le code pour voir comment ça fonctionne.
+
+86
+00:04:57,000 --> 00:05:03,000
+Vous avez en fait ici View Source, donc vous cliquez dessus et vous voyez le code corrigé tout simplement.
+
+87
+00:05:05,000 --> 00:05:12,000
+Vous voyez que l'extension a uploadé et est ici dans cette variable ou l'on fait une vérification en
+
+88
+00:05:12,000 --> 00:05:18,000
+coupant l'extension avec le point et en vérifiant qu'il s'agit de jpg en majuscules en minuscules jpg
+
+89
+00:05:18,000 --> 00:05:19,000
+également.
+
+90
+00:05:21,000 --> 00:05:25,000
+Et cetera On vérifie également que la taille est inférieure à une certaine donnée, puisqu'on pourrait
+
+91
+00:05:25,000 --> 00:05:29,000
+faire des dénis de service en mettant des fichiers énormes et en surchargeant le site et le serveur.
+
+92
+00:05:34,000 --> 00:05:36,000
+On déplace ensuite le fichier dans un dossier.
+
+93
+00:05:37,000 --> 00:05:42,000
+Et si ça fonctionne et bien c'est qu'on sait qu'on la fiche, que ça fonctionne bien, sinon ce n'est
+
+94
+00:05:42,000 --> 00:05:43,000
+pas possible.
+
+95
+00:05:43,000 --> 00:05:44,000
+L'image n'a pas été mise à jour.
+
+96
+00:05:44,000 --> 00:05:48,000
+Donc c'est un peu le même principe de protection qu'avec la faille include.
+
+97
+00:05:52,000 --> 00:05:55,000
+Et si je viens ici sur l'exécution de commande pareil, je fais vi ou source.
+
+98
+00:05:59,000 --> 00:06:05,000
+Et ici vous voyez en split directement l'adresse IP par le point, on vérifie chacune des quatre parties
+
+99
+00:06:05,000 --> 00:06:08,000
+de l'adresse IP et numérique avec la fonction X numérique.
+
+100
+00:06:08,000 --> 00:06:13,000
+Si c'est le cas, on reconstruit la chaîne, donc c'est une façon de tester une adresse IP de façon
+
+101
+00:06:13,000 --> 00:06:19,000
+assez simple, même si du coup ça fonctionnerait si on met des 255 des 256 260?
+
+102
+00:06:19,000 --> 00:06:21,000
+Je suppose, on va tester.
+
+103
+00:06:21,000 --> 00:06:26,000
+Et ensuite vous voyez qu'on exécute la commande ping nous mêmes à la main dans le code au lieu de prendre
+
+104
+00:06:26,000 --> 00:06:29,000
+directement la commande que l'utilisateur nous donne.
+
+105
+00:06:29,000 --> 00:06:31,000
+Alors je veux juste essayer quelque chose.
+
+106
+00:06:36,000 --> 00:06:41,000
+Ça ne fonctionne pas, mais je pense que c'est dû à la fonction Shell exec qui est utilisée et qui ne
+
+107
+00:06:41,000 --> 00:06:43,000
+renvoie rien si on a justement une erreur.
+
+108
+00:06:44,000 --> 00:06:47,000
+Voilà donc pour ce qui est de DVD w.a..
+
+109
+00:06:47,000 --> 00:06:53,000
+Si vous voulez tester diverses autres vulnérabilités, surtout celles qu'on a déjà vues, et bien n'hésitez
+
+110
+00:06:53,000 --> 00:06:55,000
+pas, vous pouvez le faire ici.
+
+111
+00:06:55,000 --> 00:06:58,000
+Et comme dit, vous pouvez à chaque fois voir la source ici.
+
+112
+00:06:58,000 --> 00:07:02,000
+Vous voyez que j'ai bien utilisé MySQL et Skype string, donc ils ont fait pareil.
+
+113
+00:07:03,000 --> 00:07:05,000
+Vous pouvez utiliser les requêtes préparées, et cetera.
+
+114
+00:07:06,000 --> 00:07:07,000
+Avec qui que ce soit, c'est pareil.
+
+115
+00:07:07,000 --> 00:07:13,000
+Vous avez probablement la fonction HTML Special Share qui est utilisée ici.
+
+116
+00:07:14,000 --> 00:07:16,000
+C'est à peu près la même chose que HTML.
+
+117
+00:07:16,000 --> 00:07:16,000
+L'antithèse.
+
+118
+00:07:16,000 --> 00:07:18,000
+Vous pouvez utiliser l'une ou l'autre.
+
+119
+00:07:18,000 --> 00:07:21,000
+Il n'y a pas beaucoup, beaucoup de différences je pense.
+
+120
+00:07:21,000 --> 00:07:26,000
+Vous voyez qu'ici on fait bien attention, on enlève les slash, on fait un mysql via les string et
+
+121
+00:07:26,000 --> 00:07:29,000
+ensuite on fait encore un html special share.
+
+122
+00:07:29,000 --> 00:07:34,000
+Et on fait ça bien entendu pour les deux champs composts puisqu'on a réussi à faire la faille SQL et
+
+123
+00:07:34,000 --> 00:07:36,000
+à la faille XSS en même temps.
+

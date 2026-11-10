@@ -1,0 +1,71 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 16. Les Compétences.mp4
+# Généré le : 2026-10-26 16:10:41 via Faster-Whisper (base)
+# Durée audio : 04:17 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Alors, on passe maintenant à Claude skills.
+[00:04 -> 00:11] Donc, c'est très important de comprendre la différence entre chatGPT sur internet et Claude code
+[00:11 -> 00:12] dans votre terminal.
+[00:12 -> 00:18] Sur internet, Lya est en truc qui met aveugle, si vous ne lui donnez pas le texte, elle ne
+[00:18 -> 00:20] sait en truc qui met rien faire.
+[00:20 -> 00:24] Claude lui a des outils intégrés, c'est ce qu'on appelle, c'est skills.
+[00:24 -> 00:28] Donc il est capable d'utiliser des commandes de votre ordinateur pour fouiller, ouvrir des
+[00:28 -> 00:33] dossiers, lister des fichiers, chercher un mot spécifique, voilà, plein de choses comme ça.
+[00:33 -> 00:38] Et pour ça, on dit qu'il est quand même autonome aujourd'hui, à partir du moment où
+[00:38 -> 00:41] je vous l'ai dit, il n'y avait bien entendu donner les bonnes instructions.
+[00:41 -> 00:46] Donc, il ne va pas se contenter de deviner, il va mener des vrais enquêtes dans votre
+[00:46 -> 00:48] discuteur avant de vous répondre.
+[00:48 -> 00:57] Nous, on va partir d'un exemple qui va parler, je pense, à tout le monde, on va utiliser
+[00:57 -> 00:59] un petit fichier excel ici pour l'exemple.
+[01:00 -> 01:05] Je vais partager ici mon fichier excel, au milieu.
+[01:05 -> 01:09] Donc ici, j'ai volontairement choisi un fichier excel où j'ai beaucoup d'onglais.
+[01:09 -> 01:16] Ici, j'ai peut-être… je sais plus comment voir mon nom de google est totale, mon peu importe.
+[01:16 -> 01:17] En tout cas, j'ai beaucoup d'onglais.
+[01:17 -> 01:25] J'ai dans un anglais ici, hop, écrit le texte, je suis ici, tout simplement, dans une cellule.
+[01:25 -> 01:30] Le but ici, ça va être de demander à Claude, de me dire dans mon dossier,
+[01:30 -> 01:36] où est contenu ce fichier, dans quel cellule et quel anglais se trouvent le texte, je suis ici.
+[01:36 -> 01:41] Donc, on va se retrouver, je ferme ici, et on va se retrouver sur Claude.
+[01:41 -> 01:45] Donc, je fais ici une nouvelle session, on reste ici sur ClaudeCode.
+[01:45 -> 01:50] On va juste ici, pliquer sur le petit bouton plus, ajouter un dossier.
+[01:50 -> 01:54] Et là, vous allez sélectionner le dossier, et bien qui contient, en fait,
+[01:54 -> 01:59] tout simplement le fichier ou les fichiers où vous avez des questions.
+[01:59 -> 02:05] Moi, c'est tout simplement dans mon dossier téléchargement, et je vais lui demander dans mon fichier…
+[02:05 -> 02:09] Non, je ne me suis même pas lui précisé le fichier.
+[02:09 -> 02:30] Donc, dis-moi où se trouve, donc dis-moi dans quel anglais, plutôt, et quel cellule se trouve mon texte, je suis ici.
+[02:31 -> 02:32] Là, normalement, je lui ai bien donné.
+[02:32 -> 02:35] Alors, là, j'espère qu'il est bien…
+[02:35 -> 02:37] Hop !
+[02:37 -> 02:40] En train de regarder, non, il est toujours dans mon document ici, Bulldox.
+[02:40 -> 02:42] Alors, je vais juste…
+[02:42 -> 02:47] Hop, on va lui remettre, et en fait, je vais arrêter, et je vais lui sélectionner.
+[02:47 -> 02:51] Donc, je fais plus ici, ajouter un dossier.
+[02:51 -> 02:54] Je sélectionne le dossier, et là, j'ai changé de dossier,
+[02:54 -> 02:57] pour lui donner déjà le bon endroit,
+[02:57 -> 02:59] ou pas qui cherche partout sur les disciplines d'huile.
+[02:59 -> 03:03] Là, c'est vraiment pour gagner du temps, parce que, si vous le faites chercher partout sur un dyspidieu,
+[03:03 -> 03:05] il va consommer beaucoup plus de tonk token,
+[03:05 -> 03:12] déjà, si vous lui amener, entre guillemets, la localisation, ça permet de moins consommer de token.
+[03:12 -> 03:15] Voilà, et là, il a trouvé concrètement en 10 secondes.
+[03:15 -> 03:16] Je pense que là, ça a vraiment été fait en 10 secondes.
+[03:16 -> 03:20] Donc, le texte je fais ici se trouve en anglais, F113, cellule F11.
+[03:20 -> 03:24] On peut vérifier, je prends de mon fichier, alors, à ce que…
+[03:24 -> 03:25] Non, bien sûr, je vais…
+[03:25 -> 03:27] Je l'ai fermé…
+[03:27 -> 03:28] Hop !
+[03:28 -> 03:32] Donc, on glafeuil13, cellule F11.
+[03:32 -> 03:34] Voilà, on est bon.
+[03:34 -> 03:37] Et ce qui est intéressant ici, justement, c'est que vous voyez ici,
+[03:37 -> 03:41] le petit mot, ici, utilise skills,
+[03:41 -> 03:45] skills, entrepics, skills, et là, il a utilisé xLSX,
+[03:45 -> 03:48] justement, pour pouvoir lire dans un fichier Excel,
+[03:48 -> 03:53] et là, on vient d'utiliser une notion de skills disponibles, donc l'ode.
+[03:53 -> 03:59] Là, l'exemple, c'était pour un fichier Excel, mais à savoir qu'il a vraiment une multitude de skills.
+[03:59 -> 04:03] Donc, ce sont des outils intégrés ici à Claude,
+[04:03 -> 04:08] et il est capable ensuite, donc ici, d'utiliser, en fait, des commandes de votre ennemi,
+[04:08 -> 04:12] pour fouiller, ouvrir des dossiers, lister des fichiers, chercher un mot spécifique,
+[04:12 -> 04:16] voilà, toute sorte de chose comme ça, et ça va le rendre, justement, autonomes.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors, on passe maintenant à Claude skills. Donc, c'est très important de comprendre la différence entre chatGPT sur internet et Claude code dans votre terminal. Sur internet, Lya est en truc qui met aveugle, si vous ne lui donnez pas le texte, elle ne sait en truc qui met rien faire. Claude lui a des outils intégrés, c'est ce qu'on appelle, c'est skills. Donc il est capable d'utiliser des commandes de votre ordinateur pour fouiller, ouvrir des dossiers, lister des fichiers, chercher un mot spécifique, voilà, plein de choses comme ça. Et pour ça, on dit qu'il est quand même autonome aujourd'hui, à partir du moment où je vous l'ai dit, il n'y avait bien entendu donner les bonnes instructions. Donc, il ne va pas se contenter de deviner, il va mener des vrais enquêtes dans votre discuteur avant de vous répondre. Nous, on va partir d'un exemple qui va parler, je pense, à tout le monde, on va utiliser un petit fichier excel ici pour l'exemple. Je vais partager ici mon fichier excel, au milieu. Donc ici, j'ai volontairement choisi un fichier excel où j'ai beaucoup d'onglais. Ici, j'ai peut-être… je sais plus comment voir mon nom de google est totale, mon peu importe. En tout cas, j'ai beaucoup d'onglais. J'ai dans un anglais ici, hop, écrit le texte, je suis ici, tout simplement, dans une cellule. Le but ici, ça va être de demander à Claude, de me dire dans mon dossier, où est contenu ce fichier, dans quel cellule et quel anglais se trouvent le texte, je suis ici. Donc, on va se retrouver, je ferme ici, et on va se retrouver sur Claude. Donc, je fais ici une nouvelle session, on reste ici sur ClaudeCode. On va juste ici, pliquer sur le petit bouton plus, ajouter un dossier. Et là, vous allez sélectionner le dossier, et bien qui contient, en fait, tout simplement le fichier ou les fichiers où vous avez des questions. Moi, c'est tout simplement dans mon dossier téléchargement, et je vais lui demander dans mon fichier… Non, je ne me suis même pas lui précisé le fichier. Donc, dis-moi où se trouve, donc dis-moi dans quel anglais, plutôt, et quel cellule se trouve mon texte, je suis ici. Là, normalement, je lui ai bien donné. Alors, là, j'espère qu'il est bien… Hop ! En train de regarder, non, il est toujours dans mon document ici, Bulldox. Alors, je vais juste… Hop, on va lui remettre, et en fait, je vais arrêter, et je vais lui sélectionner. Donc, je fais plus ici, ajouter un dossier. Je sélectionne le dossier, et là, j'ai changé de dossier, pour lui donner déjà le bon endroit, ou pas qui cherche partout sur les disciplines d'huile. Là, c'est vraiment pour gagner du temps, parce que, si vous le faites chercher partout sur un dyspidieu, il va consommer beaucoup plus de tonk token, déjà, si vous lui amener, entre guillemets, la localisation, ça permet de moins consommer de token. Voilà, et là, il a trouvé concrètement en 10 secondes. Je pense que là, ça a vraiment été fait en 10 secondes. Donc, le texte je fais ici se trouve en anglais, F113, cellule F11. On peut vérifier, je prends de mon fichier, alors, à ce que… Non, bien sûr, je vais… Je l'ai fermé… Hop ! Donc, on glafeuil13, cellule F11. Voilà, on est bon. Et ce qui est intéressant ici, justement, c'est que vous voyez ici, le petit mot, ici, utilise skills, skills, entrepics, skills, et là, il a utilisé xLSX, justement, pour pouvoir lire dans un fichier Excel, et là, on vient d'utiliser une notion de skills disponibles, donc l'ode. Là, l'exemple, c'était pour un fichier Excel, mais à savoir qu'il a vraiment une multitude de skills. Donc, ce sont des outils intégrés ici à Claude, et il est capable ensuite, donc ici, d'utiliser, en fait, des commandes de votre ennemi, pour fouiller, ouvrir des dossiers, lister des fichiers, chercher un mot spécifique, voilà, toute sorte de chose comme ça, et ça va le rendre, justement, autonomes.

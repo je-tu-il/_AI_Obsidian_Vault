@@ -1,0 +1,238 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.760
+Alors avant de lancer le prompt ici, on va avoir une petite manipulation à faire technique. Donc
+
+2
+00:00:05.760 --> 00:00:12.119
+l'objectif ici est de trouver le dossier d'installation qui a été généré par Visual
+
+3
+00:00:12.119 --> 00:00:18.719
+Studio Code. Alors moi il se trouve dans mon disque C, Utilisateur, le nom ici de mon utilisateur,
+
+4
+00:00:18.719 --> 00:00:25.559
+et ensuite je vais entrer ici dans VS Code. Donc c'est .VSCode. Vous allez trouver ici
+
+5
+00:00:25.559 --> 00:00:30.319
+Extensions, et dans les extensions vous allez retrouver ici donc celle qu'on a installé,
+
+6
+00:00:30.319 --> 00:00:36.520
+Analysis Service Power BI Modeling MCP. Vous cliquez dessus, et à partir de là,
+
+7
+00:00:36.520 --> 00:00:43.279
+on va cliquer sur Serveur, et on va devoir prendre le chemin, donc avec un clic droit ici,
+
+8
+00:00:43.279 --> 00:00:49.319
+le chemin du fichier exécutable ici. Clic droit, Propriétés. Alors je vais vous partager aussi,
+
+9
+00:00:49.319 --> 00:00:58.680
+voilà comme ceci, et là vous allez copier tout ce chemin. Donc CTRL-C ici. On va revenir ensuite
+
+10
+00:00:58.680 --> 00:01:04.120
+donc dans Cloud, et à partir de là vous allez cliquer sur les trois petites barres horizontales
+
+11
+00:01:04.120 --> 00:01:13.919
+à gauche. Alors ça va être Fichier, Paramètres. Vous allez dans la section Développeurs, et en
+
+12
+00:01:13.919 --> 00:01:19.000
+fait c'est à partir d'ici qu'on va ajouter des MCP locaux. Donc on va pouvoir les gérer
+
+13
+00:01:19.080 --> 00:01:24.319
+à partir justement de ce mode, de cette extension Développeurs. Alors je ne sais pas si dans Cloud
+
+14
+00:01:24.319 --> 00:01:29.160
+sur navigateur vous avez accès à ça, j'ai un doute. C'est pour ça que moi je passe par Cloud
+
+15
+00:01:29.160 --> 00:01:35.199
+Code Desktop en fait, donc Cloud Code pour ordinateur. Et c'est là qu'on va avoir besoin
+
+16
+00:01:35.199 --> 00:01:41.559
+donc de VSCode encore une fois. Donc on va cliquer sur Modifier la config, et on va devoir
+
+17
+00:01:41.720 --> 00:01:51.000
+retrouver un fichier. Alors ici on va utiliser le fichier cloud-desktop-config, donc clique droit,
+
+18
+00:01:51.000 --> 00:01:57.800
+et vous allez l'ouvrir avec Visual Studio Code. Donc clique droit, ouvrir avec Visual Studio Code.
+
+19
+00:01:57.800 --> 00:02:05.040
+On va se retrouver tout de suite donc dans Visual Studio. Nous voilà donc dans Visual Studio Code,
+
+20
+00:02:05.160 --> 00:02:12.160
+vous allez ici intégrer donc ce code. Donc la portion de code ici, vous allez écrire une
+
+21
+00:02:12.160 --> 00:02:17.919
+accolade, ici donc une tabulation MCPServer, une tabulation donc avec une accolade avant,
+
+22
+00:02:17.919 --> 00:02:25.399
+gardez bien ici attention l'écriture. Power BI commande ici, et c'est ici que vous allez renseigner
+
+23
+00:02:25.399 --> 00:02:31.399
+donc la propriété, le dossier que vous avez ajouté auparavant. Ensuite vous cliquez sur File,
+
+24
+00:02:31.479 --> 00:02:37.679
+et vous enregistrez ici votre fichier. Donc maintenant ce qu'on va faire c'est qu'on va
+
+25
+00:02:37.679 --> 00:02:43.199
+redémarrer Cloud. Donc on ferme et je vais le redémarrer tout de suite. Et nous voilà maintenant
+
+26
+00:02:43.199 --> 00:02:50.240
+avec le fichier qui tourne. Vous allez avoir le petit message ici Running pour le fichier qu'on
+
+27
+00:02:50.240 --> 00:02:56.039
+vient d'ajouter ici dans nos paramètres de Cloud. Et c'est maintenant qu'on va pouvoir donc envoyer
+
+28
+00:02:56.039 --> 00:03:02.160
+le prompt qu'on a écrit juste auparavant. Donc tout simplement utilise ton MCP pour te connecter
+
+29
+00:03:02.160 --> 00:03:10.639
+à testcloud.pbx, ça c'est le nom de mon fichier. Ici ça va être le nom de votre fichier dans
+
+30
+00:03:10.639 --> 00:03:18.160
+Power BI Desktop. Moi j'utilise le mode Sonnet 4.6, normalement ça marche très bien. Donc hop je vais
+
+31
+00:03:18.160 --> 00:03:24.119
+pouvoir envoyer le prompt ici. Et voilà donc là on a le message de confirmation, instance trouvée,
+
+32
+00:03:24.119 --> 00:03:30.080
+testcloud, je me connecte, connecté avec succès, testcloud.pbx, que voudrais-tu faire avec ce
+
+33
+00:03:30.080 --> 00:03:36.360
+modèle ? Donc on va ouvrir notre fichier, je vais l'ouvrir en parallèle. Normalement je vais
+
+34
+00:03:36.360 --> 00:03:46.360
+pouvoir vous le partager en même temps ici sur le même écran. Voilà comme ceci, je vais un petit
+
+35
+00:03:46.399 --> 00:03:54.160
+peu le mettre sur le côté. Et à partir de là, tout simplement on va pouvoir lui demander d'effectuer
+
+36
+00:03:54.160 --> 00:04:00.320
+des modifications dans mon fichier par exemple. Alors ici qu'est-ce que j'ai en donné déjà ? Je
+
+37
+00:04:00.320 --> 00:04:08.399
+vais juste regarder. Donc j'ai une table des dates de vente, ok. Je peux lui demander tout
+
+38
+00:04:08.399 --> 00:04:14.199
+simplement de me créer ici une table, un histogramme avec mon chiffre d'affaires. Alors là je fais en
+
+39
+00:04:14.199 --> 00:04:26.480
+fonction de ce que j'ai et mes produits par exemple. Créer moi un histogramme avec mes données
+
+40
+00:04:26.480 --> 00:04:37.239
+de chiffres d'affaires et de produits. Là on va le laisser un petit peu travailler. Donc là il est
+
+41
+00:04:37.239 --> 00:04:42.000
+en train d'explorer tout le modèle. On autorise un petit peu les différentes choses ici pour
+
+42
+00:04:42.000 --> 00:04:47.959
+qu'il puisse accéder au modèle de données. Donc là il a détecté les 11 colonnes de données de
+
+43
+00:04:47.959 --> 00:04:54.119
+base du fichier Excel. Alors on peut regarder ici directement. Donc normalement ça correspond ici.
+
+44
+00:04:54.119 --> 00:05:02.399
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11. Donc là on est bon. Donc là je vois les colonnes produits et chiffres
+
+45
+00:05:02.399 --> 00:05:07.519
+d'affaires. Ok donc il nous demande une autorisation. Donc il va créer ici une mesure chiffre d'affaires
+
+46
+00:05:07.519 --> 00:05:12.239
+totale parce que là on a juste importé une colonne avec un chiffre d'affaires mais on n'a
+
+47
+00:05:12.239 --> 00:05:17.440
+pas le total. Donc on n'a pas de mesure en direct. Donc lui il va le créer. Il va exécuter une requête
+
+48
+00:05:17.440 --> 00:05:23.920
+d'axe. Donc voici les données par produit. Il a créé aussi total chiffre d'affaires dans le modèle
+
+49
+00:05:23.920 --> 00:05:30.679
+ici en euros. Alors pour créer l'histogramme, donc là il agit uniquement sur le modèle et ensuite on
+
+50
+00:05:30.679 --> 00:05:37.119
+va pouvoir l'utiliser. Donc là on a les commandes. Maintenant on a ce qu'il faut. On a le total du
+
+51
+00:05:37.119 --> 00:05:41.920
+chiffre d'affaires ici qui a été ajouté. Alors qu'est-ce qu'il nous a ajouté d'autre ? Donc il
+
+52
+00:05:41.920 --> 00:05:49.679
+nous a créé la mesure total chiffre d'affaires. Ah oui bah ici j'ai la somme. Donc là on a la
+
+53
+00:05:49.679 --> 00:05:54.760
+somme du chiffre d'affaires qui a été générée automatiquement. Et il nous a créé aussi la
+
+54
+00:05:54.760 --> 00:06:03.119
+mesure total chiffre d'affaires. Alors qu'est-ce qu'il nous a mis ? Là il nous a mis le récap et
+
+55
+00:06:03.200 --> 00:06:06.959
+j'ai créé donc pour créer l'histogramme. Non bah c'est bon parce qu'en fait il avait juste besoin
+
+56
+00:06:06.959 --> 00:06:11.279
+de la mesure total chiffre d'affaires pour l'exemple que je lui ai demandé. Voilà donc
+
+57
+00:06:11.279 --> 00:06:16.000
+comme il l'a stipulé ici, aujourd'hui donc le mcp agit uniquement sur le modèle de données,
+
+58
+00:06:16.000 --> 00:06:20.720
+mesures, tables, relations. La création de visuel sur le canevas de rapport doit se faire manuellement.
+
+59
+00:06:20.720 --> 00:06:23.279
+Et là il nous met un petit peu le mode d'emploi.
+

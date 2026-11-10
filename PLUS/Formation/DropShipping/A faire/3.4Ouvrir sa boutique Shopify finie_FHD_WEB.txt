@@ -1,0 +1,195 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 3.4Ouvrir sa boutique Shopify finie_FHD_WEB.mp4
+# Date de génération : 2026-10-26 01:02:33
+# Durée audio : 09:29 | Langue détectée : fr (1.00)
+# Fichier source : D:\Formation\DropShipping\A faire\3.4Ouvrir sa boutique Shopify finie_FHD_WEB.mp4
+======================================================================
+
+[00:00 -> 00:08] Donc, vous vous êtes déjà dans l'adresse mail, mais vous êtes resté sur cette page.
+[00:08 -> 00:13] Je vous ai mis un lien dans lequel vous aurez 14 jours des CFR.
+[00:13 -> 00:18] Donc imaginez en 14 jours, vous pouvez déjà avoir une boutique qui est prête avant de commencer à payer.
+[00:18 -> 00:25] Et encore, vous allez payer presque que val, je veux dire par rapport à ce que c'était au niveau du EICOMERZ.
+[00:25 -> 00:28] Là, les prix, c'est vraiment...
+[00:28 -> 00:31] Enfin, c'est une révolution, c'est un truc de malade.
+[00:31 -> 00:34] C'est bon ça, je dis souvent qu'il y a un qui font les enfants gâtés,
+[00:34 -> 00:37] parce que je pense qu'ils ont pas connu l'internet,
+[00:37 -> 00:39] l'internet, il y a quelques années.
+[00:39 -> 00:42] Donc là aujourd'hui, on peut avoir une boutique en ligne,
+[00:42 -> 00:45] configurer de AZ avec ce qu'on appelle Shopify,
+[00:45 -> 00:49] pour ceux qui ne connaissent pas, même si je pense que vous êtes déjà enseigné avant d'interrer chez moi,
+[00:49 -> 00:51] sur cette formation.
+[00:52 -> 00:55] Donc, en gros, voilà comment démarrer Shopify,
+[00:55 -> 00:57] c'est pas vraiment compliqué.
+[00:57 -> 01:00] De manière générale, je vais vous montrer comment nous voulons une boutique,
+[01:00 -> 01:02] comment la configure, etc.
+[01:02 -> 01:04] Mais il y a un tas de tutos, etc.
+[01:04 -> 01:07] sur YouTube ou autre.
+[01:07 -> 01:09] Et vraiment, on voit ce programme avancer.
+[01:09 -> 01:13] Je voudrais vraiment que vous en sortiez avec une connaissance égue des différentes stratégies
+[01:13 -> 01:16] et un feeling GIGOMERZ, vraiment égue.
+[01:16 -> 01:19] C'est pour ça que bien entendu, on va travailler là-dessus,
+[01:19 -> 01:24] mais on va essayer d'enchaîner le plus vite possible avec les différentes stratégies.
+[01:24 -> 01:26] Notamment, on va passer par la suite,
+[01:26 -> 01:31] on va passer par tout ce qui est publicité, Instagram, Facebook, etc.
+[01:31 -> 01:35] Et on en rend encore de la stratégie avec les derniers modules,
+[01:35 -> 01:39] la stratégie globale qui pour moi représente à près 80%.
+[01:39 -> 01:42] Là, je vais vous montrer grosso modo comment cliquer sur des boutons.
+[01:42 -> 01:46] Je vais le faire pour ceux qui n'ont jamais fait.
+[01:46 -> 01:49] Mais ça, c'est pas ce qui est le plus compliqué.
+[01:49 -> 01:52] Vous allez voir, c'est très, très intuitif.
+[01:52 -> 01:54] Vous avez votre 14 jours, vous rentrez votre mail,
+[01:54 -> 01:57] vous ne faites pas sport le nombre de boutiques et vous créez votre store.
+[01:57 -> 01:59] OK, donc Address Mail.
+[01:59 -> 02:01] Ne vous passe pas non de la boutique,
+[02:01 -> 02:03] qu'on pique pour un coin de metton.
+[02:03 -> 02:06] Je ne vais pas le créer parce que je vais pas le créer,
+[02:06 -> 02:08] par exemple, j'ai déjà une boutique,
+[02:08 -> 02:10] je suis en train de créer avec vous.
+[02:10 -> 02:13] C'est un nouveau shop que je lance pour les spécialiser,
+[02:13 -> 02:15] pour les entrepreneurs,
+[02:15 -> 02:17] je vais vous montrer ce shop.
+[02:17 -> 02:21] Et puis, vous verrez, je sais pas quelle date vous regardez cette vidéo,
+[02:21 -> 02:23] mais peut-être que le store est déjà bien développé,
+[02:23 -> 02:26] parce que je suis quelqu'un qui a un plaiement assez vite.
+[02:26 -> 02:31] Donc voilà, ce qu'on va faire,
+[02:31 -> 02:34] ça, vous mettez le nom, vous créez votre store,
+[02:34 -> 02:36] il va se créer et la charger en quelques minutes.
+[02:36 -> 02:39] OK, et ensuite, vous allez à la terreur directement.
+[02:39 -> 02:44] Je vais retourner sur le module de collection.
+[02:44 -> 02:47] Voilà, login,
+[02:47 -> 02:49] Benjamin, tirer, gassie,
+[02:49 -> 02:52] et point, my shopify.com.
+[02:52 -> 02:54] Mon mode passe, on a dress mail,
+[02:54 -> 02:59] se souvenir de moi, OK.
+[02:59 -> 03:09] Donc là, maintenant vous êtes ici,
+[03:09 -> 03:12] voilà, on a préparé notre shopify.
+[03:12 -> 03:15] Du coup, comment ça fonctionne, donc, grosso modo.
+[03:15 -> 03:18] Ce qui est bien, c'est que vous arrivez sur la première page,
+[03:18 -> 03:20] la page d'accueil.
+[03:20 -> 03:22] Faites un site magique-ma,
+[03:22 -> 03:24] ça ne l'entraîne pas sous-l'est,
+[03:24 -> 03:27] c'est interromp, je vais l'en acheter une note tout à l'heure.
+[03:27 -> 03:29] Donc en fait, vous avez ce qui est bien,
+[03:29 -> 03:31] c'est que vous avez une checklist.
+[03:31 -> 03:35] Donc là, il va vous parler de tout ce que vous avez encore à faire.
+[03:35 -> 03:37] Il faut sélectionner un plan.
+[03:37 -> 03:41] OK, donc là, il me reste trois jours
+[03:41 -> 03:43] pour la fin de ma période d'effet.
+[03:43 -> 03:46] Donc je vais sélectionner un plan.
+[03:46 -> 03:48] Le plan, c'est quoi ? C'est l'abonnement.
+[03:48 -> 03:50] Vous avez, par exemple, le basic shopify.
+[03:50 -> 03:52] Vous choisissez ce plan,
+[03:52 -> 03:54] pour ça, sur toutes les transactions effectuées.
+[03:54 -> 03:56] Vous pouvez mettre deux personnes dans le staff,
+[03:56 -> 03:58] au début, vous n'avez pas besoin,
+[03:58 -> 03:59] vous n'avez pas beaucoup délégué,
+[03:59 -> 04:01] mais si vous voulez mettre votre femme, votre sœur, votre frère, etc.
+[04:01 -> 04:03] pour faire les commandes ou autres,
+[04:03 -> 04:05] si vous voulez faire ça en famille, ça peut être sympa.
+[04:05 -> 04:07] Même si vous pouvez se connecter sur votre compte,
+[04:07 -> 04:09] mais bon, voilà, vous pouvez leur attribuer,
+[04:09 -> 04:11] commencer à travailler de manière professionnelle
+[04:11 -> 04:13] et à vous organiser clairement, déjà dès le départ,
+[04:13 -> 04:14] c'est déjà bien.
+[04:14 -> 04:16] C'est pas mal pour commencer le store,
+[04:16 -> 04:18] et ensuite, après, une fois qu'on aura un certain nombre de ventes,
+[04:18 -> 04:20] on va pouvoir passer à ce plan-là,
+[04:20 -> 04:22] puis là, en fait, la rentabilité entre les deux,
+[04:22 -> 04:28] et grosso modo, sur ce plan-là, on a plus qu'1% de taxes
+[04:28 -> 04:30] sur les... pardon, sur les...
+[04:30 -> 04:34] on a 1% de taxes à son, voilà, sur les ventes.
+[04:34 -> 04:37] Vous pouvez mettre 5 personnes en staff,
+[04:37 -> 04:39] et là, vous avez le gros montant,
+[04:39 -> 04:41] c'est 0,5, et 15 pour le staff, c'est bon,
+[04:41 -> 04:43] pour les très grosses machines.
+[04:43 -> 04:48] Donc là, on va choisir ce plan pour Benjamin Gassi,
+[04:48 -> 04:50] donc pour mon shop entrepreneur,
+[04:50 -> 04:53] là, on va rentrer les numéros de cartes, etc.
+[04:53 -> 04:58] Pour ceux qui, voilà, c'est une adresse,
+[04:58 -> 05:00] ça s'arrête d'aller me chercher la barre.
+[05:00 -> 05:03] Je ne suis pas, c'est un appartement que j'ai en location.
+[05:03 -> 05:06] Je vous parlerai d'immobilier, mais voilà, c'est 4.
+[05:06 -> 05:09] Donc voilà, j'ai aimé en résidence principal pour bopper trop d'impôts.
+[05:09 -> 05:13] Donc ici, vous rentrez votre carte bleu, etc.
+[05:13 -> 05:15] Moi, je vais faire mes deux mon côtés,
+[05:15 -> 05:17] comme ça, vous n'avez pas besoin de voir le minimum de cartes bleus,
+[05:17 -> 05:19] j'aurais pas besoin de flouiter, etc.
+[05:19 -> 05:21] Parce que quand je floue, vous voyez plus rien.
+[05:21 -> 05:23] Donc ici, voilà, vous mettez votre nom, prenons,
+[05:23 -> 05:25] voilà, on va pas y passer non plus des tonnes de temps,
+[05:25 -> 05:28] parce que c'est un assez grand pour ça, je pense.
+[05:28 -> 05:32] Si vous êtes arrivé jusqu'ici, c'est que vous êtes un cédébrouillard.
+[05:32 -> 05:35] Voilà, donc confirmer les charges.
+[05:35 -> 05:38] Donc là, typiquement, voilà, je vais pas rentrer la...
+[05:38 -> 05:41] Il faudrait que je rentre ma carte bleu.
+[05:41 -> 05:43] Comme j'ai pas envie de couper la vidéo,
+[05:43 -> 05:46] ce que je vais faire, je vais continuer à vous présenter
+[05:46 -> 05:50] la boutique, et en fait, entre temps, je vais rentrer toutes mes données,
+[05:50 -> 05:55] et je vais lancer le plan pour qu'on puisse intégrer les produits ensemble, etc.
+[05:55 -> 05:59] J'ai eu à vous faire un cas pratique avec la création de ce shop-là.
+[05:59 -> 06:02] Voilà, donc en fait, grosso modo,
+[06:02 -> 06:06] là, on a ouvert notre shop-y-fi.
+[06:06 -> 06:09] On va sélectionner un plan,
+[06:09 -> 06:12] je sélectionne dans deux petites minutes pour entrer ma carte bleu ici.
+[06:12 -> 06:16] Juste ma esteme, donc personnalisez votre thème.
+[06:16 -> 06:19] Voilà, ici, donc en commençant, c'est ça qui est bien,
+[06:19 -> 06:21] il vous donne le tableau de bord, et vous donne ce que vous avez à faire ici.
+[06:21 -> 06:23] On est dans Thème, OK ?
+[06:23 -> 06:25] Online Store, ici on est dans Thème.
+[06:25 -> 06:27] Ici, vous avez vos différentes pages de navigation,
+[06:27 -> 06:30] les préférences par rapport au shop, etc.
+[06:30 -> 06:33] Bon, on va faire ça au fur et à mesure d'abord, on custe mises notre thème.
+[06:33 -> 06:39] Vous voyez, pour customise notre thème, on a des thèmes prédéfinis pour personnalise notre thème.
+[06:39 -> 06:44] Vous voyez, ici, j'avais déjà choisi un thème.
+[06:44 -> 06:46] Je ne sais pas si j'avais... Je vais voir si j'avais choisi un thème.
+[06:46 -> 06:49] En fait, on rentre dans le module de personnalisation.
+[06:49 -> 06:52] Vous avez vu, c'est très intuitif, très simple.
+[06:52 -> 06:55] Je vous présente après de toute façon, on va le faire.
+[06:55 -> 06:59] On a un module exprès pour le choix du thème et sur d'intégration.
+[06:59 -> 07:03] Là, vous avez les thèmes gratuites, mais on verra ça,
+[07:03 -> 07:06] dans ces deux trois leçons, juste après, il me semble, je ne sais plus.
+[07:06 -> 07:08] Mais vous inquiétez pas, on va couvrir ça.
+[07:08 -> 07:12] C'est vraiment pas mal, je vais vous faire une création de thème on dirait que ça peut être sympa,
+[07:12 -> 07:13] avoir pour vous.
+[07:14 -> 07:19] Donc voilà, donc là, notre Shopify, il est à peu près installé pour cette étape,
+[07:19 -> 07:21] et on va passer à l'étape suivante.
+[07:21 -> 07:25] Vous pouvez acheter votre nombre de domaines ici.
+[07:25 -> 07:26] Voilà.
+[07:26 -> 07:31] Donc là, je vous fais seulement la queue et un Shopify, et juste après, on va développer un peu.
+[07:31 -> 07:36] Donc là, vous pouvez acheter votre nombre de domaines ici.
+[07:36 -> 07:39] Ah, exacting domaines.
+[07:39 -> 07:42] Donc si vous avez déjà un domaines existants, vous pouvez les connecter.
+[07:42 -> 07:44] Je vous conseille, parce que des fois, c'est là un peu la garelle,
+[07:44 -> 07:46] pour les connecter, je vous conseille dans l'acheter un.
+[07:46 -> 07:49] Voilà, faites ça bien, acheter votre nombre de domaines.
+[07:49 -> 07:51] Là, vous pouvez voir la disponibilité, il va vous les donner.
+[07:51 -> 07:56] Par exemple, si je mets Benjamin Gassi.com, normalement, il n'est pas dispôt.
+[07:56 -> 08:05] Il n'est pas dispôt, parce que je l'ai déjà, c'est le site sur lequel vous êtes devenu me voir.
+[08:05 -> 08:11] Par exemple, je peux mettre, voilà, Benjamin Gassi.
+[08:11 -> 08:14] C'est le shop de Benjamin Gassi, ok ?
+[08:14 -> 08:16] Ah, c'est pas mal.
+[08:16 -> 08:19] C'est pareil, je vais aller l'acheter après, je vais acheter celui-là, je pense.
+[08:19 -> 08:22] Et donc j'ai vraiment très bien eu le numéro de carte bleue, comme ça.
+[08:22 -> 08:25] J'ai pas besoin de vous fouter tous les écrans.
+[08:25 -> 08:28] On revient à la page d'accueil, tout simplement, c'est un guide.
+[08:28 -> 08:31] Voilà, pour nous dire ce qui nous reste à faire.
+[08:31 -> 08:37] Là, vous avez pour ajouter un produit, donc pour entrer dans le vide du sujet,
+[08:37 -> 08:39] on va le faire juste après aussi également.
+[08:39 -> 08:42] Donc voilà, là, on est ok pour notre shop.
+[08:42 -> 08:49] Vous avez votre profil, Shopify, Elpite Hunter, voilà, communauté sur les forums, etc.
+[08:49 -> 08:55] Voilà, si vous allez sur votre profil, sa vos clients ne renvoie pas.
+[08:55 -> 08:57] C'est votre profil Shopify.
+[08:57 -> 09:01] Et c'est OK, si vous avez un staff pour communiquer l'interrompre de votre staff,
+[09:01 -> 09:03] vous mettez une belle photo, etc.
+[09:03 -> 09:06] Pour montrer que c'est vous, pas trop.
+[09:06 -> 09:09] Le vote de biographie, si vous voulez, voilà, t'acc, t'acc, t'acc, etc.
+[09:09 -> 09:12] Ça dépend comment le personne vous avez sur le site.
+[09:12 -> 09:17] Pour le blog, pour tout ce qui est parti blog, ça peut être intéressant.
+[09:17 -> 09:19] Votre numéro de téléphone, sans fuir.
+[09:19 -> 09:21] Voilà, donc là, vous avez votre profil.
+[09:21 -> 09:26] Allez, on passe à la vidéo suivante et on va se lancer sur Shopify.
+[09:26 -> 09:29] Je vais rentrer tous mes codes de carte bleu, on se retrouve juste après.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Donc, vous vous êtes déjà dans l'adresse mail, mais vous êtes resté sur cette page. Je vous ai mis un lien dans lequel vous aurez 14 jours des CFR. Donc imaginez en 14 jours, vous pouvez déjà avoir une boutique qui est prête avant de commencer à payer. Et encore, vous allez payer presque que val, je veux dire par rapport à ce que c'était au niveau du EICOMERZ. Là, les prix, c'est vraiment... Enfin, c'est une révolution, c'est un truc de malade. C'est bon ça, je dis souvent qu'il y a un qui font les enfants gâtés, parce que je pense qu'ils ont pas connu l'internet, l'internet, il y a quelques années. Donc là aujourd'hui, on peut avoir une boutique en ligne, configurer de AZ avec ce qu'on appelle Shopify, pour ceux qui ne connaissent pas, même si je pense que vous êtes déjà enseigné avant d'interrer chez moi, sur cette formation. Donc, en gros, voilà comment démarrer Shopify, c'est pas vraiment compliqué. De manière générale, je vais vous montrer comment nous voulons une boutique, comment la configure, etc. Mais il y a un tas de tutos, etc. sur YouTube ou autre. Et vraiment, on voit ce programme avancer. Je voudrais vraiment que vous en sortiez avec une connaissance égue des différentes stratégies et un feeling GIGOMERZ, vraiment égue. C'est pour ça que bien entendu, on va travailler là-dessus, mais on va essayer d'enchaîner le plus vite possible avec les différentes stratégies. Notamment, on va passer par la suite, on va passer par tout ce qui est publicité, Instagram, Facebook, etc. Et on en rend encore de la stratégie avec les derniers modules, la stratégie globale qui pour moi représente à près 80%. Là, je vais vous montrer grosso modo comment cliquer sur des boutons. Je vais le faire pour ceux qui n'ont jamais fait. Mais ça, c'est pas ce qui est le plus compliqué. Vous allez voir, c'est très, très intuitif. Vous avez votre 14 jours, vous rentrez votre mail, vous ne faites pas sport le nombre de boutiques et vous créez votre store. OK, donc Address Mail. Ne vous passe pas non de la boutique, qu'on pique pour un coin de metton. Je ne vais pas le créer parce que je vais pas le créer, par exemple, j'ai déjà une boutique, je suis en train de créer avec vous. C'est un nouveau shop que je lance pour les spécialiser, pour les entrepreneurs, je vais vous montrer ce shop. Et puis, vous verrez, je sais pas quelle date vous regardez cette vidéo, mais peut-être que le store est déjà bien développé, parce que je suis quelqu'un qui a un plaiement assez vite. Donc voilà, ce qu'on va faire, ça, vous mettez le nom, vous créez votre store, il va se créer et la charger en quelques minutes. OK, et ensuite, vous allez à la terreur directement. Je vais retourner sur le module de collection. Voilà, login, Benjamin, tirer, gassie, et point, my shopify.com. Mon mode passe, on a dress mail, se souvenir de moi, OK. Donc là, maintenant vous êtes ici, voilà, on a préparé notre shopify. Du coup, comment ça fonctionne, donc, grosso modo. Ce qui est bien, c'est que vous arrivez sur la première page, la page d'accueil. Faites un site magique-ma, ça ne l'entraîne pas sous-l'est, c'est interromp, je vais l'en acheter une note tout à l'heure. Donc en fait, vous avez ce qui est bien, c'est que vous avez une checklist. Donc là, il va vous parler de tout ce que vous avez encore à faire. Il faut sélectionner un plan. OK, donc là, il me reste trois jours pour la fin de ma période d'effet. Donc je vais sélectionner un plan. Le plan, c'est quoi ? C'est l'abonnement. Vous avez, par exemple, le basic shopify. Vous choisissez ce plan, pour ça, sur toutes les transactions effectuées. Vous pouvez mettre deux personnes dans le staff, au début, vous n'avez pas besoin, vous n'avez pas beaucoup délégué, mais si vous voulez mettre votre femme, votre sœur, votre frère, etc. pour faire les commandes ou autres, si vous voulez faire ça en famille, ça peut être sympa. Même si vous pouvez se connecter sur votre compte, mais bon, voilà, vous pouvez leur attribuer, commencer à travailler de manière professionnelle et à vous organiser clairement, déjà dès le départ, c'est déjà bien. C'est pas mal pour commencer le store, et ensuite, après, une fois qu'on aura un certain nombre de ventes, on va pouvoir passer à ce plan-là, puis là, en fait, la rentabilité entre les deux, et grosso modo, sur ce plan-là, on a plus qu'1% de taxes sur les... pardon, sur les... on a 1% de taxes à son, voilà, sur les ventes. Vous pouvez mettre 5 personnes en staff, et là, vous avez le gros montant, c'est 0,5, et 15 pour le staff, c'est bon, pour les très grosses machines. Donc là, on va choisir ce plan pour Benjamin Gassi, donc pour mon shop entrepreneur, là, on va rentrer les numéros de cartes, etc. Pour ceux qui, voilà, c'est une adresse, ça s'arrête d'aller me chercher la barre. Je ne suis pas, c'est un appartement que j'ai en location. Je vous parlerai d'immobilier, mais voilà, c'est 4. Donc voilà, j'ai aimé en résidence principal pour bopper trop d'impôts. Donc ici, vous rentrez votre carte bleu, etc. Moi, je vais faire mes deux mon côtés, comme ça, vous n'avez pas besoin de voir le minimum de cartes bleus, j'aurais pas besoin de flouiter, etc. Parce que quand je floue, vous voyez plus rien. Donc ici, voilà, vous mettez votre nom, prenons, voilà, on va pas y passer non plus des tonnes de temps, parce que c'est un assez grand pour ça, je pense. Si vous êtes arrivé jusqu'ici, c'est que vous êtes un cédébrouillard. Voilà, donc confirmer les charges. Donc là, typiquement, voilà, je vais pas rentrer la... Il faudrait que je rentre ma carte bleu. Comme j'ai pas envie de couper la vidéo, ce que je vais faire, je vais continuer à vous présenter la boutique, et en fait, entre temps, je vais rentrer toutes mes données, et je vais lancer le plan pour qu'on puisse intégrer les produits ensemble, etc. J'ai eu à vous faire un cas pratique avec la création de ce shop-là. Voilà, donc en fait, grosso modo, là, on a ouvert notre shop-y-fi. On va sélectionner un plan, je sélectionne dans deux petites minutes pour entrer ma carte bleu ici. Juste ma esteme, donc personnalisez votre thème. Voilà, ici, donc en commençant, c'est ça qui est bien, il vous donne le tableau de bord, et vous donne ce que vous avez à faire ici. On est dans Thème, OK ? Online Store, ici on est dans Thème. Ici, vous avez vos différentes pages de navigation, les préférences par rapport au shop, etc. Bon, on va faire ça au fur et à mesure d'abord, on custe mises notre thème. Vous voyez, pour customise notre thème, on a des thèmes prédéfinis pour personnalise notre thème. Vous voyez, ici, j'avais déjà choisi un thème. Je ne sais pas si j'avais... Je vais voir si j'avais choisi un thème. En fait, on rentre dans le module de personnalisation. Vous avez vu, c'est très intuitif, très simple. Je vous présente après de toute façon, on va le faire. On a un module exprès pour le choix du thème et sur d'intégration. Là, vous avez les thèmes gratuites, mais on verra ça, dans ces deux trois leçons, juste après, il me semble, je ne sais plus. Mais vous inquiétez pas, on va couvrir ça. C'est vraiment pas mal, je vais vous faire une création de thème on dirait que ça peut être sympa, avoir pour vous. Donc voilà, donc là, notre Shopify, il est à peu près installé pour cette étape, et on va passer à l'étape suivante. Vous pouvez acheter votre nombre de domaines ici. Voilà. Donc là, je vous fais seulement la queue et un Shopify, et juste après, on va développer un peu. Donc là, vous pouvez acheter votre nombre de domaines ici. Ah, exacting domaines. Donc si vous avez déjà un domaines existants, vous pouvez les connecter. Je vous conseille, parce que des fois, c'est là un peu la garelle, pour les connecter, je vous conseille dans l'acheter un. Voilà, faites ça bien, acheter votre nombre de domaines. Là, vous pouvez voir la disponibilité, il va vous les donner. Par exemple, si je mets Benjamin Gassi.com, normalement, il n'est pas dispôt. Il n'est pas dispôt, parce que je l'ai déjà, c'est le site sur lequel vous êtes devenu me voir. Par exemple, je peux mettre, voilà, Benjamin Gassi. C'est le shop de Benjamin Gassi, ok ? Ah, c'est pas mal. C'est pareil, je vais aller l'acheter après, je vais acheter celui-là, je pense. Et donc j'ai vraiment très bien eu le numéro de carte bleue, comme ça. J'ai pas besoin de vous fouter tous les écrans. On revient à la page d'accueil, tout simplement, c'est un guide. Voilà, pour nous dire ce qui nous reste à faire. Là, vous avez pour ajouter un produit, donc pour entrer dans le vide du sujet, on va le faire juste après aussi également. Donc voilà, là, on est ok pour notre shop. Vous avez votre profil, Shopify, Elpite Hunter, voilà, communauté sur les forums, etc. Voilà, si vous allez sur votre profil, sa vos clients ne renvoie pas. C'est votre profil Shopify. Et c'est OK, si vous avez un staff pour communiquer l'interrompre de votre staff, vous mettez une belle photo, etc. Pour montrer que c'est vous, pas trop. Le vote de biographie, si vous voulez, voilà, t'acc, t'acc, t'acc, etc. Ça dépend comment le personne vous avez sur le site. Pour le blog, pour tout ce qui est parti blog, ça peut être intéressant. Votre numéro de téléphone, sans fuir. Voilà, donc là, vous avez votre profil. Allez, on passe à la vidéo suivante et on va se lancer sur Shopify. Je vais rentrer tous mes codes de carte bleu, on se retrouve juste après.

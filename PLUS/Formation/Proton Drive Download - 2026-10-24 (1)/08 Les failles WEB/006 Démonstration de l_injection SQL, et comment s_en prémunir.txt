@@ -1,0 +1,168 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 006 Démonstration de l_injection SQL, et comment s_en prémunir.mp4
+# Généré le : 2026-10-26 17:12:19 via Faster-Whisper (base)
+# Durée audio : 13:50 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:07] Nous passons dans cette vidéo à une autre grosse file web populaire qui s'appelle l'injection SQL.
+[00:07 -> 00:11] Je suis postré dans cette vidéo et dans l'assurance que vous avez installé Vulner web
+[00:11 -> 00:16] et que tout fonctionne de votre côté sans quoi vous aurez un petit peu de mal à suivre.
+[00:16 -> 00:21] Et si jamais c'est le cas n'hésitez pas à revenir dans un vidéo de mise en place de ce site vulnérable.
+[00:21 -> 00:23] Il devrait s'afficher comme ce site sur votre écran.
+[00:23 -> 00:29] Vous devriez avoir une barre de menus ici, si on ne s'affiche pas vous avez les trois petites bars pour l'afficher.
+[00:29 -> 00:35] Et justement j'en ai besoin car ici on a le menu admin avec un formulaire de connexion
+[00:35 -> 00:39] pour se connecter à l'espace-administrateur de Vulner web.
+[00:39 -> 00:44] Très bien, essayons de ne connecter avec l'identifiant admin par exemple.
+[00:44 -> 00:48] Mais comme je ne connais pas le motespace, si je t'appasse ce connecté, vous voyez qu'on nous dit
+[00:48 -> 00:54] mauvais non du utilisateur ou mot de passe à priori, c'est un formulaire de connexion basique
+[00:54 -> 00:56] comme on ne rencontre sur internet.
+[00:56 -> 00:59] Mais maintenant on vit qu'on va parler d'injection SQL.
+[00:59 -> 01:03] Il faut commencer par cointer un peu de code SQL et en SQL,
+[01:03 -> 01:07] on sait notamment qu'on a un caractère spécial qui est le guillomé simple.
+[01:07 -> 01:11] Alors regardez, je vais entrer un nom du utilisateur un petit peu spécifique.
+[01:11 -> 01:16] Un peu comment le faisir avec la file XSS où on injecte un script près défini dans les champs.
+[01:16 -> 01:22] Et bien là on va aussi injecter un script mais qui va communiquer directement avec la base de données SQL.
+[01:22 -> 01:28] En l'occurrence, le code que vous voyez, c'est un code SQL que je construis spécifiquement
+[01:28 -> 01:29] et vous allez voir pourquoi.
+[01:29 -> 01:33] Je t'en j'entre donc ceci, hors un été galain avec un dies et le mot de passe est bien
+[01:33 -> 01:35] peu importe, j'ai même pas besoin d'en mettre.
+[01:35 -> 01:38] Je clique sur ce connecté et regardez bien.
+[01:38 -> 01:42] Je suis connecté à mon tableau de bord administrateur en tant que admine.
+[01:42 -> 01:47] Là vous imaginez à quel point cette file risque de faire des dégâts quand on n'a pas besoin
+[01:47 -> 01:52] de connaître ni le nom du utilisateur ni le mot de passe, on a juste injecté un code spécifique
+[01:52 -> 01:53] dans le formulaire.
+[01:54 -> 01:58] Et nous voici connecter, on peut donc tout faire comme si on était connecté en tant
+[01:58 -> 02:02] de administratére car à vrai dire on est connecté en tant qu'administratére.
+[02:02 -> 02:09] Je me déconnecte à nouveau, je me rends nouveau ce formulaire de connexion et avant ça
+[02:09 -> 02:12] je vais juste vous montrer dans le code où se situe le problème.
+[02:12 -> 02:19] En l'occurrence ici, j'ai ouvert le fichier d'émot admine index.php, il est ici.
+[02:19 -> 02:25] Et je me suis rendu à la ligne 13 dans le requête SQL en question qui est ici select
+[02:25 -> 02:31] et toi le from admine où est le nom du utilisateur et le dollar post ici, c'est
+[02:31 -> 02:33] ce que l'utilisateur fournie.
+[02:33 -> 02:39] En fait ce qui fournie là, ça sera le dollar post non du utilisateur et ici ça sera le
+[02:39 -> 02:41] dollar post mot de passe.
+[02:41 -> 02:46] Ces deux données vont donc être inclus ici et là.
+[02:46 -> 02:52] Et maintenant si je reprends ce que j'ai tapé et je fais comme si le code était exécuté
+[02:52 -> 02:58] avec, je vais t'àvendre tel cas que j'ai tapé hors un été gala 1 et 10.
+[02:58 -> 03:04] Et vous voyez que cela construit en fait une injection SQL tout à fait valid pour le programme.
+[03:04 -> 03:09] Et qu'est ce qu'elle nous dit à nous dire de sélectionner tout ce qu'il faut de la table
+[03:09 -> 03:16] administrateur dont le nom du utilisateur est égal à vide puisqu'il n'y en a rien ou alors
+[03:16 -> 03:22] 1 est égal à 1 et le dièse devine quoi il commence tout le reste de notre instruction
+[03:22 -> 03:25] en son, il va ignorer tout cela.
+[03:25 -> 03:30] Ce qui fait que cette instruction est valid, il nous dit ok on sélectionne ce qui nous
+[03:30 -> 03:35] faut de la table administrateur et comme un été égal à 1, c'est valid, ok il nous
+[03:35 -> 03:39] renvoie tout ce qu'il faut et on est donc connecté en tant qu'administratéur.
+[03:39 -> 03:43] Alors je reviens en arrière, on va remettre le code comme il était, on verra petit peu après
+[03:43 -> 03:49] comment le code g, en attendant vu que ce site est faible du point de vue à SQL, et bien
+[03:49 -> 03:54] le pirate pourrait faire beaucoup de choses, vous vous en doutez bien il n'est pas la question
+[03:54 -> 03:59] d'exploiter de A, Z, d'incité, de voir comment concrètement récupère des mots de pass etc.
+[03:59 -> 04:03] Le but c'est avant tout de comprendre comment cela fonctionne et surtout de comprendre comment
+[04:03 -> 04:04] s'en protéger.
+[04:04 -> 04:08] Cela dit, j'ai ici préparé un petit fish et texte qui reprend un peu ce que l'on peut
+[04:08 -> 04:10] taper dans ce champ non du utilisateur.
+[04:11 -> 04:15] On a ce qu'on vient de voir ici avec le ordre était 1, c'est égal à 1, on peut aussi
+[04:15 -> 04:18] appréhender le nombre de colonnes.
+[04:18 -> 04:23] Et oui parce qu'il y a une colonne donnée qui est faible, en l'occurrence dans mon code,
+[04:23 -> 04:29] ici on a non du utilisateur, on sait qu'il y a cette colonne là, mais le pirate de ce côté
+[04:29 -> 04:33] là ne sera pas combien de colonnes il y a ni dans quel colonnes se trouvent le problème.
+[04:33 -> 04:40] Alors vous allez tout de suite comprendre si maintenant on fait ceci ordre de rebah et on met ici
+[04:40 -> 04:46] un 1, on teste, on peut se connecter, c'est qu'il y a au moins une colonne, on va
+[04:46 -> 04:53] à nouveau réessayer, on met, à une fois ci, un 2, on arrive à se connecter, je répète
+[04:53 -> 05:04] encore les tapes avec 3 c'est toujours bon et on essaye à présent avec 4 et ici vous
+[05:04 -> 05:08] voyez qu'on a un message derrière qui signifie qu'il n'y a pas 4 colonnes mais qu'il y en
+[05:08 -> 05:09] a 3.
+[05:09 -> 05:13] Le pirate sera donc qu'il y a 3 colonnes dans la base et d'ailleurs si je me rends ici dans
+[05:13 -> 05:21] ma casque elle et puis je tape select et toile from admin qui est la table en question,
+[05:21 -> 05:26] vous voyez qu'il a bien 3 colonnes, idées non utilisateurs et mot de passe, c'est ce qu'on
+[05:26 -> 05:31] voit dans notre code non utilisateurs il est ici mot de passe il est là et idées on ne le récupère
+[05:31 -> 05:32] pas.
+[05:32 -> 05:36] Le pirate cherera donc à savoir comment se présente cette table et il essaiera d'automir
+[05:36 -> 05:39] les informations sensibles dont ici le mot de passe.
+[05:41 -> 05:45] Une fois qu'il sait combien il y a de colonnes, il va, alors ici je recoursi un petit
+[05:45 -> 05:47] peu et essayer de trouver dans quel colonnes se situe le problème.
+[05:47 -> 05:53] En l'occurrence ici vous voyez qu'on a 0,1 quelque chose, c'est son autre 3 colonnes,
+[05:53 -> 06:00] idées non utilisateurs et mot de passe puisque non utilisateurs est faible, on pourrait ici
+[06:00 -> 06:01] tester d'abord l'idée etc.
+[06:01 -> 06:07] comme je dis je recoursi mais là on va pouvoir injecter à la place du nom du utilisateur
+[06:07 -> 06:13] à robot à robot version qui est un mot créé spécifique maïesquuel permettant d'obtenir
+[06:13 -> 06:15] la version de la base de données.
+[06:15 -> 06:19] On ajoute également ordre by id pour être sûr qu'on obtient qu'un seul résultat et
+[06:19 -> 06:23] pour ne pas avoir de bug en suite, on garde toujours le dies pour commenter la suite et on
+[06:23 -> 06:29] a toujours le or et un google, un ici et on a rajouté au début union select, union par
+[06:29 -> 06:33] lui en fait de faire une deuxième requête select car dans notre code ici on en fait un
+[06:33 -> 06:37] là select et en temps normal c'est tout ce qu'on peut faire, on est déjà entré
+[06:37 -> 06:42] dans un select à partir du moment où on injecte du code ici mais grâce à union on peut
+[06:42 -> 06:46] refaire ensuite d'autres requêtes dans cette même requête puisque vous en doutez on ne peut
+[06:46 -> 06:50] pas aller beaucoup plus loin ensuite le code s'arrête là, c'est pour cela que grâce
+[06:50 -> 06:54] à ce mot clé on va pouvoir injecter encore des requêtes et encore des requêtes.
+[06:54 -> 07:00] Je me connecte comme ceci et regardez maintenant on a le nom de la base de données et surtout
+[07:00 -> 07:07] sa version qui s'affiche à la place du nom admine et puis car notre code ici a
+[07:07 -> 07:12] échangeé et avant d'interment sélectionner la base de données en temps que non du
+[07:12 -> 07:15] tutorataire à la place du nom du tutorataire classique.
+[07:15 -> 07:21] En fait je n'ai pas précisé mais on a 0 quelque chose de parce qu'on fait on prend ici
+[07:21 -> 07:27] dans le code un peu plus tard le 1 qui vaut la deuxième colonne et cela on dit que ce sera
+[07:27 -> 07:37] le nom du tutorataire et puis tard encore ici on affiche le nom du tutorataire admistratire
+[07:37 -> 07:45] et c'est donc ce session admine qui est définie là qui est récupéré du SQL qui s'infiche
+[07:45 -> 07:49] sur la page c'est pour cela que nous on s'intéresse à cette deuxième colonne non du tutorataire
+[07:49 -> 07:54] et c'est pour cela qu'on fait des selects avec le 0,1 les choses qu'on veut là et puis
+[07:54 -> 07:55] 1,2.
+[07:55 -> 08:02] Je me déconnecte à nouveau le pirate pourra ainsi potentiellement continuer et chercher
+[08:02 -> 08:07] obtenir le nom des tables alors là dès cette fois-ci il va taper cela on garde comme
+[08:07 -> 08:11] ce qu'on avait avant une et on selecte un toujours notre 0 un toujours notre colonne
+[08:11 -> 08:16] faible qui est ici où on fait un groupe concat table name on va donc concatener tout le nom
+[08:16 -> 08:23] de toutes les tables et on dit à partir de la information schema ça c'est une base spécifique
+[08:23 -> 08:29] à SQL qui récupère justement qui contient justement le nom des tables et on lui dit dont le
+[08:29 -> 08:34] table est lié à la base de données en question et on fait un ordre by 1 pour l'attression
+[08:34 -> 08:39] qu'on ne obtient tout en une seule ligne une seule commande si je me connecte c'est bien
+[08:39 -> 08:44] vous voyez qu'on a récupéré admine article commentaire il y a donc 3 tables dans notre base
+[08:44 -> 08:52] de données avec ces noms très bien le pirate pourra ainsi continuer par exemple en cherchant
+[08:52 -> 08:56] en tenir le nom des colonnes c'est voici c'est quasiment un chose que par avant sauf qu'on
+[08:56 -> 09:04] va chercher le nom des colonnes de la table admine et on les a idées non utilisateurs mode pass c'est
+[09:04 -> 09:09] ce qu'on avait là il est non utilisateur mode pass quand je lis avant le pirate va essayer de
+[09:09 -> 09:15] déterminer notre schéma de table ici et ainsi le pouvoir précisément ensuite chercher les données
+[09:15 -> 09:21] qui souhaitent maintenant imaginons qu'il a donc le nom de table admine il a le nom des colonnes et
+[09:21 -> 09:29] il vient de trouver qu'il vient de colonnes mode pass ils peuvent faire ce ci ils sélectionnent
+[09:29 -> 09:36] mode pass qu'il connaît présent de la table admine qu'il connaît aussi et regardez on a ici le mode pass
+[09:36 -> 09:43] administrateur qui s'affiche directement sur le site et puis là il y a une petite subtilité car malgré
+[09:43 -> 09:49] notre site vune et web très très peu sécurisée on a fait le même ici à mode pass qui est achet c'est à
+[09:49 -> 09:57] dire qu'une fonction de recherche notamment MD5 comme on peut le voir là qui est utilisée pour ne pas
+[09:57 -> 10:02] mettre le mode pass en clair dans la base de données ça c'est un standard convoi souvent sur le web à
+[10:02 -> 10:09] cela prêts que la fonction de recherche MD5 n'est plus utilisée car elle est aussi faible dans le
+[10:09 -> 10:15] sens où n'importe qui peut générer de nombreux hmd5 et les comparer à la valeur utilisée pour les
+[10:15 -> 10:20] générer pour ainsi retrouver le mode pass initial je m'explique un petit peu je vais mettre là dans le
+[10:20 -> 10:32] commentaire si maintenant on a donné que le hmd5 de mdp pour mode pass était équivalent à à à à c'est à
+[10:32 -> 10:41] dire que si ici je fais MD5 de mode pass c'était galah à à on s'ouvre donc ce à à dans la base
+[10:41 -> 10:47] de données et lorsque l'utilisateur donne un mode pass s'il donne md1 et bien on aura un autre h qui
+[10:47 -> 10:53] sera calculé automatiquement par exemple à à et il va comparer à à avec notre à à de la base
+[10:53 -> 10:57] de données il va dire à bon on sait pas ça c'est pas le bon haut pass par contre s'il du
+[10:57 -> 11:03] dataire donne bien mdp et bien on aura à à qui est le h la base de données et la collection sera donc
+[11:03 -> 11:10] valid mais n'importe quel site pour récemiser à calculer justement ici les hmd5 de tout plein de
+[11:10 -> 11:17] textes différents dont mdp est ainsi pour réce dire si jamais quelqu'un trouve à à et bien nous
+[11:17 -> 11:21] on sait on a trouvé en tapant mdp pour qu'on se trouve à la base de mode pass avec un
+[11:21 -> 11:31] nom on prend notre h ici je vais essayer de le copier comme cela et revient des bien je vais tout
+[11:31 -> 11:36] simplement le taper sur internet et on tombe sur plusieurs sites qui font justement ces
+[11:36 -> 11:40] rivières ces fonctions dont je viens de parler où il calcula l'avance les hmd5 et regarder il
+[11:40 -> 11:47] nous dit ce hmd5 il correspond à la chaîne de caractère aserci cette fois ci on a bien trouvé
+[11:47 -> 11:53] le mode pass admisateur qui est totalement sécurisé c'est à dire que c'est aserci testons le
+[11:53 -> 12:03] on va dans admin le nom c'est donc admine le mode pass aserci et là on est aussi connecté comme
+[12:03 -> 12:10] l'admisateur sera éconnecté en temps normal voilà donc comment exploiter une injection SQL d'un
+[12:10 -> 12:15] site vulnérables on va présenter comment s'en défendre et pour cela je vais notamment repartir sur
+[12:15 -> 12:20] cette instruction là et en fait il y a un moyen relativement simple avec ma
+[12:20 -> 12:27] SQL e où l'on va utiliser la fonction real escape string qui va en fait échapper les caractères
+[12:27 -> 12:33] spéciaux SQL qui pour rappel poser problème avec ce guillem et simple que l'on va en fait échapper
+[12:33 -> 12:40] c'est à dire qu'il ne sera plus interprété comme une commande alors regardez je vais utiliser ceci à la
+[12:40 -> 12:46] place de notre instruction précédente on fait les attentes pareil en fait on reprend toujours
+[12:46 -> 12:53] ce que l'udiatère donne dans le formulaire mais on passe à ce nom du diateur la fonction suivante
+[12:53 -> 12:58] pour en faire de même avec tout le reste du code il est encore beaucoup dans droit où le code est
+[12:58 -> 13:05] vulnérables si maintenant je le sauvegarde je me déconnecte un nouveau et maintenant regardez je vais
+[13:05 -> 13:12] refaire ce qu'on avait fait au début avec or un éteigel à un et puis on n'arrive plus à se
+[13:12 -> 13:20] connecter car le code a été échappé le caractère SQL n'est plus prise en compte ça c'est donc un
+[13:20 -> 13:26] exemple classique basique est facile à retenir pour se protéger contre l'injection SQL il faut savoir
+[13:26 -> 13:34] qu'il existe également d'autres méthodes comme les requêtes préparées dont tout le code ici serait
+[13:34 -> 13:40] à changer où l'on va d'abord bien faire attention à ce que l'udiatère peut donner à quel type c etc etc
+[13:40 -> 13:44] je veux juste dire par là qu'il n'y a pas juste une seule façon de se protéger contre cette
+[13:44 -> 13:50] injection SQL mais pour le coup ici vous avez l'exemple typique classique et qui fonctionne bien
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Nous passons dans cette vidéo à une autre grosse file web populaire qui s'appelle l'injection SQL. Je suis postré dans cette vidéo et dans l'assurance que vous avez installé Vulner web et que tout fonctionne de votre côté sans quoi vous aurez un petit peu de mal à suivre. Et si jamais c'est le cas n'hésitez pas à revenir dans un vidéo de mise en place de ce site vulnérable. Il devrait s'afficher comme ce site sur votre écran. Vous devriez avoir une barre de menus ici, si on ne s'affiche pas vous avez les trois petites bars pour l'afficher. Et justement j'en ai besoin car ici on a le menu admin avec un formulaire de connexion pour se connecter à l'espace-administrateur de Vulner web. Très bien, essayons de ne connecter avec l'identifiant admin par exemple. Mais comme je ne connais pas le motespace, si je t'appasse ce connecté, vous voyez qu'on nous dit mauvais non du utilisateur ou mot de passe à priori, c'est un formulaire de connexion basique comme on ne rencontre sur internet. Mais maintenant on vit qu'on va parler d'injection SQL. Il faut commencer par cointer un peu de code SQL et en SQL, on sait notamment qu'on a un caractère spécial qui est le guillomé simple. Alors regardez, je vais entrer un nom du utilisateur un petit peu spécifique. Un peu comment le faisir avec la file XSS où on injecte un script près défini dans les champs. Et bien là on va aussi injecter un script mais qui va communiquer directement avec la base de données SQL. En l'occurrence, le code que vous voyez, c'est un code SQL que je construis spécifiquement et vous allez voir pourquoi. Je t'en j'entre donc ceci, hors un été galain avec un dies et le mot de passe est bien peu importe, j'ai même pas besoin d'en mettre. Je clique sur ce connecté et regardez bien. Je suis connecté à mon tableau de bord administrateur en tant que admine. Là vous imaginez à quel point cette file risque de faire des dégâts quand on n'a pas besoin de connaître ni le nom du utilisateur ni le mot de passe, on a juste injecté un code spécifique dans le formulaire. Et nous voici connecter, on peut donc tout faire comme si on était connecté en tant de administratére car à vrai dire on est connecté en tant qu'administratére. Je me déconnecte à nouveau, je me rends nouveau ce formulaire de connexion et avant ça je vais juste vous montrer dans le code où se situe le problème. En l'occurrence ici, j'ai ouvert le fichier d'émot admine index.php, il est ici. Et je me suis rendu à la ligne 13 dans le requête SQL en question qui est ici select et toi le from admine où est le nom du utilisateur et le dollar post ici, c'est ce que l'utilisateur fournie. En fait ce qui fournie là, ça sera le dollar post non du utilisateur et ici ça sera le dollar post mot de passe. Ces deux données vont donc être inclus ici et là. Et maintenant si je reprends ce que j'ai tapé et je fais comme si le code était exécuté avec, je vais t'àvendre tel cas que j'ai tapé hors un été gala 1 et 10. Et vous voyez que cela construit en fait une injection SQL tout à fait valid pour le programme. Et qu'est ce qu'elle nous dit à nous dire de sélectionner tout ce qu'il faut de la table administrateur dont le nom du utilisateur est égal à vide puisqu'il n'y en a rien ou alors 1 est égal à 1 et le dièse devine quoi il commence tout le reste de notre instruction en son, il va ignorer tout cela. Ce qui fait que cette instruction est valid, il nous dit ok on sélectionne ce qui nous faut de la table administrateur et comme un été égal à 1, c'est valid, ok il nous renvoie tout ce qu'il faut et on est donc connecté en tant qu'administratéur. Alors je reviens en arrière, on va remettre le code comme il était, on verra petit peu après comment le code g, en attendant vu que ce site est faible du point de vue à SQL, et bien le pirate pourrait faire beaucoup de choses, vous vous en doutez bien il n'est pas la question d'exploiter de A, Z, d'incité, de voir comment concrètement récupère des mots de pass etc. Le but c'est avant tout de comprendre comment cela fonctionne et surtout de comprendre comment s'en protéger. Cela dit, j'ai ici préparé un petit fish et texte qui reprend un peu ce que l'on peut taper dans ce champ non du utilisateur. On a ce qu'on vient de voir ici avec le ordre était 1, c'est égal à 1, on peut aussi appréhender le nombre de colonnes. Et oui parce qu'il y a une colonne donnée qui est faible, en l'occurrence dans mon code, ici on a non du utilisateur, on sait qu'il y a cette colonne là, mais le pirate de ce côté là ne sera pas combien de colonnes il y a ni dans quel colonnes se trouvent le problème. Alors vous allez tout de suite comprendre si maintenant on fait ceci ordre de rebah et on met ici un 1, on teste, on peut se connecter, c'est qu'il y a au moins une colonne, on va à nouveau réessayer, on met, à une fois ci, un 2, on arrive à se connecter, je répète encore les tapes avec 3 c'est toujours bon et on essaye à présent avec 4 et ici vous voyez qu'on a un message derrière qui signifie qu'il n'y a pas 4 colonnes mais qu'il y en a 3. Le pirate sera donc qu'il y a 3 colonnes dans la base et d'ailleurs si je me rends ici dans ma casque elle et puis je tape select et toile from admin qui est la table en question, vous voyez qu'il a bien 3 colonnes, idées non utilisateurs et mot de passe, c'est ce qu'on voit dans notre code non utilisateurs il est ici mot de passe il est là et idées on ne le récupère pas. Le pirate cherera donc à savoir comment se présente cette table et il essaiera d'automir les informations sensibles dont ici le mot de passe. Une fois qu'il sait combien il y a de colonnes, il va, alors ici je recoursi un petit peu et essayer de trouver dans quel colonnes se situe le problème. En l'occurrence ici vous voyez qu'on a 0,1 quelque chose, c'est son autre 3 colonnes, idées non utilisateurs et mot de passe puisque non utilisateurs est faible, on pourrait ici tester d'abord l'idée etc. comme je dis je recoursi mais là on va pouvoir injecter à la place du nom du utilisateur à robot à robot version qui est un mot créé spécifique maïesquuel permettant d'obtenir la version de la base de données. On ajoute également ordre by id pour être sûr qu'on obtient qu'un seul résultat et pour ne pas avoir de bug en suite, on garde toujours le dies pour commenter la suite et on a toujours le or et un google, un ici et on a rajouté au début union select, union par lui en fait de faire une deuxième requête select car dans notre code ici on en fait un là select et en temps normal c'est tout ce qu'on peut faire, on est déjà entré dans un select à partir du moment où on injecte du code ici mais grâce à union on peut refaire ensuite d'autres requêtes dans cette même requête puisque vous en doutez on ne peut pas aller beaucoup plus loin ensuite le code s'arrête là, c'est pour cela que grâce à ce mot clé on va pouvoir injecter encore des requêtes et encore des requêtes. Je me connecte comme ceci et regardez maintenant on a le nom de la base de données et surtout sa version qui s'affiche à la place du nom admine et puis car notre code ici a échangeé et avant d'interment sélectionner la base de données en temps que non du tutorataire à la place du nom du tutorataire classique. En fait je n'ai pas précisé mais on a 0 quelque chose de parce qu'on fait on prend ici dans le code un peu plus tard le 1 qui vaut la deuxième colonne et cela on dit que ce sera le nom du tutorataire et puis tard encore ici on affiche le nom du tutorataire admistratire et c'est donc ce session admine qui est définie là qui est récupéré du SQL qui s'infiche sur la page c'est pour cela que nous on s'intéresse à cette deuxième colonne non du tutorataire et c'est pour cela qu'on fait des selects avec le 0,1 les choses qu'on veut là et puis 1,2. Je me déconnecte à nouveau le pirate pourra ainsi potentiellement continuer et chercher obtenir le nom des tables alors là dès cette fois-ci il va taper cela on garde comme ce qu'on avait avant une et on selecte un toujours notre 0 un toujours notre colonne faible qui est ici où on fait un groupe concat table name on va donc concatener tout le nom de toutes les tables et on dit à partir de la information schema ça c'est une base spécifique à SQL qui récupère justement qui contient justement le nom des tables et on lui dit dont le table est lié à la base de données en question et on fait un ordre by 1 pour l'attression qu'on ne obtient tout en une seule ligne une seule commande si je me connecte c'est bien vous voyez qu'on a récupéré admine article commentaire il y a donc 3 tables dans notre base de données avec ces noms très bien le pirate pourra ainsi continuer par exemple en cherchant en tenir le nom des colonnes c'est voici c'est quasiment un chose que par avant sauf qu'on va chercher le nom des colonnes de la table admine et on les a idées non utilisateurs mode pass c'est ce qu'on avait là il est non utilisateur mode pass quand je lis avant le pirate va essayer de déterminer notre schéma de table ici et ainsi le pouvoir précisément ensuite chercher les données qui souhaitent maintenant imaginons qu'il a donc le nom de table admine il a le nom des colonnes et il vient de trouver qu'il vient de colonnes mode pass ils peuvent faire ce ci ils sélectionnent mode pass qu'il connaît présent de la table admine qu'il connaît aussi et regardez on a ici le mode pass administrateur qui s'affiche directement sur le site et puis là il y a une petite subtilité car malgré notre site vune et web très très peu sécurisée on a fait le même ici à mode pass qui est achet c'est à dire qu'une fonction de recherche notamment MD5 comme on peut le voir là qui est utilisée pour ne pas mettre le mode pass en clair dans la base de données ça c'est un standard convoi souvent sur le web à cela prêts que la fonction de recherche MD5 n'est plus utilisée car elle est aussi faible dans le sens où n'importe qui peut générer de nombreux hmd5 et les comparer à la valeur utilisée pour les générer pour ainsi retrouver le mode pass initial je m'explique un petit peu je vais mettre là dans le commentaire si maintenant on a donné que le hmd5 de mdp pour mode pass était équivalent à à à à c'est à dire que si ici je fais MD5 de mode pass c'était galah à à on s'ouvre donc ce à à dans la base de données et lorsque l'utilisateur donne un mode pass s'il donne md1 et bien on aura un autre h qui sera calculé automatiquement par exemple à à et il va comparer à à avec notre à à de la base de données il va dire à bon on sait pas ça c'est pas le bon haut pass par contre s'il du dataire donne bien mdp et bien on aura à à qui est le h la base de données et la collection sera donc valid mais n'importe quel site pour récemiser à calculer justement ici les hmd5 de tout plein de textes différents dont mdp est ainsi pour réce dire si jamais quelqu'un trouve à à et bien nous on sait on a trouvé en tapant mdp pour qu'on se trouve à la base de mode pass avec un nom on prend notre h ici je vais essayer de le copier comme cela et revient des bien je vais tout simplement le taper sur internet et on tombe sur plusieurs sites qui font justement ces rivières ces fonctions dont je viens de parler où il calcula l'avance les hmd5 et regarder il nous dit ce hmd5 il correspond à la chaîne de caractère aserci cette fois ci on a bien trouvé le mode pass admisateur qui est totalement sécurisé c'est à dire que c'est aserci testons le on va dans admin le nom c'est donc admine le mode pass aserci et là on est aussi connecté comme l'admisateur sera éconnecté en temps normal voilà donc comment exploiter une injection SQL d'un site vulnérables on va présenter comment s'en défendre et pour cela je vais notamment repartir sur cette instruction là et en fait il y a un moyen relativement simple avec ma SQL e où l'on va utiliser la fonction real escape string qui va en fait échapper les caractères spéciaux SQL qui pour rappel poser problème avec ce guillem et simple que l'on va en fait échapper c'est à dire qu'il ne sera plus interprété comme une commande alors regardez je vais utiliser ceci à la place de notre instruction précédente on fait les attentes pareil en fait on reprend toujours ce que l'udiatère donne dans le formulaire mais on passe à ce nom du diateur la fonction suivante pour en faire de même avec tout le reste du code il est encore beaucoup dans droit où le code est vulnérables si maintenant je le sauvegarde je me déconnecte un nouveau et maintenant regardez je vais refaire ce qu'on avait fait au début avec or un éteigel à un et puis on n'arrive plus à se connecter car le code a été échappé le caractère SQL n'est plus prise en compte ça c'est donc un exemple classique basique est facile à retenir pour se protéger contre l'injection SQL il faut savoir qu'il existe également d'autres méthodes comme les requêtes préparées dont tout le code ici serait à changer où l'on va d'abord bien faire attention à ce que l'udiatère peut donner à quel type c etc etc je veux juste dire par là qu'il n'y a pas juste une seule façon de se protéger contre cette injection SQL mais pour le coup ici vous avez l'exemple typique classique et qui fonctionne bien

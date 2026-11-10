@@ -1,0 +1,374 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 24. Améliorer sa productivité avec Claude Cowork.mp4
+# Généré le : 2026-10-26 16:15:11 via Faster-Whisper (base)
+# Durée audio : 20:46 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:06] Dans cette vidéo, on va parler de clod de co-work et la différence avec clod.
+[00:06 -> 00:14] Déjà, il faut comprendre que clod, donc l'agent conversationnel et clod de co-work sont
+[00:14 -> 00:15] de choses bien différentes.
+[00:15 -> 00:17] On a aussi bien entendu clod de code.
+[00:17 -> 00:24] Ici, d'un co-work, on va avoir un agent qui va agir concrètement en lui demandant de
+[00:24 -> 00:25] faire détach.
+[00:25 -> 00:31] Il va pouvoir rouvrir des fichiers sur votre ordinateur, lire vos mails, remplir des tableaux,
+[00:31 -> 00:33] naviguer sur des sites web, etc.
+[00:33 -> 00:38] Il va vraiment pouvoir le faire de façon automatique à une heure que vous avez choisi et même
+[00:38 -> 00:39] quand vous n'êtes pas là.
+[00:39 -> 00:44] Dans cette vidéo, je vais vous montrer tout ça à pas à pas avec un exemple concrets que
+[00:44 -> 00:45] tout le monde va pouvoir comprendre.
+[00:45 -> 00:51] Donc pas besoin d'être développeur et donc pas besoin de toucher à du code.
+[00:51 -> 00:56] Donc avant de vous lancer, donc ici, moi, je suis sur clod de co-work sur la version
+[00:56 -> 00:57] desktop.
+[00:57 -> 01:00] Donc je vais clarifier tout de suite une chose.
+[01:00 -> 01:06] C'est que ici, vous allez avoir besoin d'un plan professionnel, donc le plan à 20 $
+[01:06 -> 01:09] par mois ou le plan au dessus.
+[01:09 -> 01:14] Je sais plus le plan entreprise étant donné que c'est une fonctionnité disponible que
+[01:14 -> 01:18] pour les utilisateurs ici du plan premium.
+[01:19 -> 01:23] Peut-être que ça va évoluer par le futur, je ne sais pas, mais en tout cas actuellement,
+[01:23 -> 01:24] c'est comme ça.
+[01:24 -> 01:33] Donc en résumé, petite partie théorie comparatif entre clod chat, code et co-work, clod chat
+[01:33 -> 01:36] c'est celui que vous utilisez pour vos questions.
+[01:36 -> 01:41] Il va répondre, il va vous donner du texte, il va résumer, c'est une conversation.
+[01:41 -> 01:43] Clod code, c'est un outil pour les développeurs.
+[01:43 -> 01:48] Donc on l'a vu, il va écrire du code, il exécute dans un terminal, c'est très puissant
+[01:48 -> 01:53] et si vous n'êtes pas forcément à l'aise avec des lignes de commande, par contre,
+[01:53 -> 01:54] c'est pas forcément votre meilleur ami.
+[01:54 -> 01:56] Et là, on retrouve co-work.
+[01:56 -> 01:58] On veut dire que c'est un pont entre les deux.
+[01:58 -> 02:05] Il a la capacité de réflexion d'un clod chat, puisqu'on va retrouver les modèles ici,
+[02:05 -> 02:07] existants, sonnettes, opus, etc.
+[02:07 -> 02:12] Et en plus de ça, il peut passer à l'action comme un clod code, mais dans une interface
+[02:12 -> 02:14] qui reste à ce que c'est possible à tout le monde.
+[02:14 -> 02:19] Donc pas besoin de terminal, pas besoin de code, juste des instructions en français et il
+[02:19 -> 02:20] va les exécuter.
+[02:20 -> 02:28] Donc, clod code, c'est pour pouvoir lire et organiser des fichiers, se connecter à vos outils,
+[02:28 -> 02:34] gérer, drive, calanda, etc., naviguer sur des sites web, créer des documents, programmer
+[02:34 -> 02:35] des tâches, etc.
+[02:35 -> 02:38] Toutes ces choses pour un effet d'enclod code.
+[02:38 -> 02:44] Donc je vous laisse ici vous rendre directement sur l'application desktop-clod, donc pas sur
+[02:44 -> 02:50] la version web, je crois que clod code, c'est comme clod code n'existe pas sur la version
+[02:50 -> 02:52] web.
+[02:52 -> 02:58] Donc en bonne pratique, je vous conseille déjà de travailler ici dans un projet dédié
+[02:58 -> 02:59] à clod code.
+[02:59 -> 03:05] Donc sur votre ordinateur, vous créez tout simplement un dossier clod code, ou clod code
+[03:05 -> 03:09] code, tout simplement peu importe tant que c'est clair pour vous, et ça vous permet justement
+[03:09 -> 03:14] de lui donner les instructions dans un dossier bien précis lié à clod code.
+[03:14 -> 03:21] Nous on va lui injecter ici un fichier Excel de travail dans un dossier ici et bien que
+[03:21 -> 03:24] j'ai appelé tout simplement code work.
+[03:24 -> 03:31] Donc première chose ici, c'est de sélectionner justement ce dossier de travail qui est bien
+[03:31 -> 03:37] disposé, soit de fichier, soit de délément qui vont pouvoir vous servir par la suite.
+[03:37 -> 03:41] Ici vous allez autoriser l'accès à votre dossier.
+[03:43 -> 03:46] Donc pourquoi on travaille sur un dossier, parce qu'en fait c'est là que justement
+[03:46 -> 03:52] rentre tout l'intérêt de code work, il va pouvoir déposer des fichiers, ses résultats,
+[03:52 -> 03:58] ses rapports et travailler à partir des fichiers qui sont disponibles dans un dossier en question.
+[03:58 -> 04:02] On va retrouver tout ce qui est connecteur aussi.
+[04:02 -> 04:09] Donc ici avec le petit bouton plus, on va retrouver les connecteurs pour pouvoir justement
+[04:09 -> 04:11] autoriser code work à se brancher à vos applications.
+[04:12 -> 04:17] Donc par exemple, gmail, on va pouvoir ici cliquer sur ajouter un connecteur, on clique
+[04:17 -> 04:19] ici. Donc dans mon exemple, on va prendre un exemple tout simple.
+[04:19 -> 04:22] On va rester ici sur gmail.
+[04:22 -> 04:28] Donc on va cliquer ici sur, alors moi je me connecte ici à mon compte tout simplement
+[04:28 -> 04:31] pour que clod et les droits ici.
+[04:31 -> 04:38] Normalement ça va être bon, connecte à gmail donc on a un petit message de confirmation.
+[04:38 -> 04:44] Alors si je ferme ici, je vais revenir ici dans...
+[04:44 -> 04:50] Ah j'arrive pas, on est dans code work ici.
+[04:50 -> 04:59] Donc on retourne dans code work et normalement donc là on a bien le dossier, connecteur,
+[04:59 -> 05:00] gérer les connecteurs.
+[05:00 -> 05:04] Alors ici gmail, il met non connecté.
+[05:04 -> 05:12] Alors pourtant je me suis bien connecté, je avait fait une dernière fois.
+[05:12 -> 05:17] Donc je lui donne les autorisations, je clique sur ouvrir clod et normalement...
+[05:17 -> 05:19] Voilà, donc là c'est bon, connecter à gmail.
+[05:19 -> 05:24] On va pouvoir revenir ici sur l'écran d'accueil.
+[05:24 -> 05:29] Donc il va pouvoir vous lire des mails, créer des bruyons, envoyer des mails.
+[05:29 -> 05:35] Voilà, tout ça, ça va être disponible dans code work à savoir que là moi j'utilise gmail.
+[05:35 -> 05:40] Mais bien entendu, vous avez tout le panel ici d'application qui sont disponibles aussi pour
+[05:40 -> 05:42] travailler avec code work.
+[05:42 -> 05:46] Donc tout ça, ce sont vraiment des choses qui peuvent être ajoutées dans code,
+[05:46 -> 05:49] pour pouvoir travailler dessus.
+[05:49 -> 05:52] Vous voyez ici, par exemple, l'ast minute ça va permettre de comparer, de lui demander,
+[05:52 -> 05:54] de comparer des vols et des hôtels.
+[05:54 -> 06:01] Donc c'est très puissant, on va retrouver vraiment une multitude d'applications ici.
+[06:01 -> 06:04] Donc, première qu'à concrets, on va prendre un exemple.
+[06:04 -> 06:07] Imaginez que vous gerez le recrutement d'une entreprise.
+[06:07 -> 06:10] Chaque semaine vous recevez des candidateurs par mail.
+[06:10 -> 06:13] Vous devez les lire, les noter, les mètres dans un tableur.
+[06:13 -> 06:15] Et ensuite, envoyez un résumé en responsable.
+[06:15 -> 06:17] Donc c'est répétitif, ça prend du temps.
+[06:17 -> 06:21] Et c'est exactement ce genre de tâche que code work va pouvoir très bien gérer.
+[06:21 -> 06:25] Donc vous donnez ici accès à un dossier de travail.
+[06:25 -> 06:31] Donc moi, je lui ai déposé ici un fichier Excel avec des columns non post date, email et
+[06:31 -> 06:32] statue.
+[06:32 -> 06:37] Et on va lui demander ici dans le chat, ouvre le fichier.
+[06:37 -> 06:52] Alors, il s'appelle candidature semaine.xlx dans le dossier code work et dit moi ce qu'il
+[06:52 -> 06:53] contient.
+[06:53 -> 06:59] Donc ici, code work va tout simplement chercher de fichier, l'ouvrir et me lister tout
+[06:59 -> 07:00] ce qu'il y a dedans.
+[07:00 -> 07:03] Donc les noms, les colonnes.
+[07:03 -> 07:07] Alors ici, choisir un dossier, normalement je lui ai donné.
+[07:07 -> 07:10] Donc peut-être parce qu'il n'avait pas en tête.
+[07:10 -> 07:11] Donc bon, peu importe ici.
+[07:11 -> 07:13] On va retrouver ici la progression à droite.
+[07:13 -> 07:19] Voilà, ici vous avez un fichier code.md pour tout ce qui est instruction, le contexte.
+[07:19 -> 07:25] Donc ici, il a mis des compétences, donc de ce qu'il concerne en des fichiers Excel.
+[07:25 -> 07:28] Et là, il a trouvé le fichier, il n'est le contenu.
+[07:28 -> 07:33] Donc il a trouvé des candidatures, 12 candidats, je rajoute une communication, un système
+[07:33 -> 07:34] et un rach, etc.
+[07:34 -> 07:36] Et il nous décrit le contenu du fichier.
+[07:36 -> 07:37] Donc là, c'est très bien.
+[07:37 -> 07:45] L'objectif maintenant, c'est d'aller plus loin et on va lui demander ici d'aller dans
+[07:45 -> 07:46] Gmail, cette fois-ci.
+[07:46 -> 07:56] Donc va dans Gmail et cherche les emails reçus cette semaine avec le mot.
+[07:56 -> 08:02] Donc on va lui mettre candidature dans l'objet.
+[08:02 -> 08:04] On va lui demander.
+[08:04 -> 08:15] Donc liste-moi l'expéditeur, l'objet et la date du mail.
+[08:15 -> 08:21] Donc là, j'ai juste envoyé un email test pour qu'on voit déjà si c'est bien relié
+[08:21 -> 08:22] ici avec mon compte mail.
+[08:22 -> 08:27] Normalement, comme je l'ai conneceté, qu'au work va directement.
+[08:27 -> 08:32] Donc là, dans ma boîte mail, il filtre les emails, il cherche ici l'objet candidature.
+[08:32 -> 08:36] Il en a trouvé un, l'expéditeur, l'objet, la date.
+[08:36 -> 08:43] Et maintenant, la partie intéressante, c'est on va lui demander pour chaque nouvelle
+[08:43 -> 08:54] candidature ouver dans Gmail qui n'est pas encore dans le fichier Excel.
+[08:54 -> 09:04] Ajoute une ligne avec le nom, le poste mentionné, la date et l'imail.
+[09:04 -> 09:12] Et on va lui demander mais le statut a été.
+[09:12 -> 09:18] Et là, c'est vraiment la force de coworker, c'est qu'il va pouvoir j'ongler entre
+[09:18 -> 09:19] plusieurs applications.
+[09:19 -> 09:25] Donc il va croiser les deux sources, le fichier Excel et les emails est complété, en fait,
+[09:25 -> 09:27] le tableur automatiquement.
+[09:27 -> 09:31] Donc ce qui prenait, par exemple, 20 minutes à faire à la main, ça va prendre quelques secondes.
+[09:31 -> 09:36] Bien entendu, là, ça marche dans des exemples où vous avez des choses qui sont répétitifs.
+[09:36 -> 09:37] Voilà.
+[09:37 -> 09:41] Et donc là, on va retrouver le processus.
+[09:41 -> 09:43] Donc l'imail est peu détaillé.
+[09:43 -> 09:44] Voilà, il n'y a pas de nom, pas de poste.
+[09:44 -> 09:45] Il a l'adresse email.
+[09:45 -> 09:48] Ça, c'est une nouvelle entrée, nous dit.
+[09:48 -> 09:49] Et donc il nous dit, c'est fait.
+[09:49 -> 09:51] J'ai ajouté une ligne dans le fichier pour ce nouvel mail.
+[09:51 -> 09:53] Cela dit, l'imail était très vain.
+[09:53 -> 09:55] Quand disait-tu un test, voilà.
+[09:55 -> 09:57] Aucun nom, l'école a non.
+[09:57 -> 09:58] OK.
+[09:58 -> 10:01] Et donc là, on va pouvoir je vais lancer le fichier de mon côté.
+[10:01 -> 10:03] Je vais vous le partager aussi.
+[10:03 -> 10:08] Ça va être intéressant, justement, de voir ça aussi en direct.
+[10:11 -> 10:18] Donc si je ouvris ici mon fichier Excel, voilà.
+[10:18 -> 10:20] Là, je vous le partage à l'écran aussi.
+[10:20 -> 10:24] Et vous voyez ici, cette ligne a été ajoutée dans le statut atrété.
+[10:24 -> 10:27] Il n'a pas gardé la mise en forme, faudrait lui demander de garder la mise en forme.
+[10:27 -> 10:30] Il a mis une petite note, email reçue sans nom ni poste à compléter.
+[10:30 -> 10:32] Mais on a bien dit la date et l'imail.
+[10:32 -> 10:38] Et on peut bien entendu imaginer tout un tas d'autres choses.
+[10:38 -> 10:42] Par exemple, on peut continuer une processus et demander ici à Claude
+[10:42 -> 10:46] de rédiger un mail de résumé à destination d'un responsable,
+[10:46 -> 10:49] d'indiquer le nombre de nouvelles candidatures reçues,
+[10:49 -> 10:52] telle ou telle jour, telle ou telle semaine, l'épose concernée,
+[10:52 -> 10:56] et de mettre aussi le fichier Excel en piège juin.
+[10:56 -> 10:59] Et là, on peut lui demander de préparer le mail sans l'envoyer.
+[10:59 -> 11:03] Donc en brouillon et on va vérifier ensuite ensuite.
+[11:03 -> 11:06] Donc en fait, Claude va pouvoir rédiger un mail,
+[11:06 -> 11:09] préparer le mail avec un brouillon, injecter le fichier,
+[11:09 -> 11:14] et nous proposer le brouillon.
+[11:14 -> 11:20] Et on peut pousser encore une fois l'analyse,
+[11:20 -> 11:21] donc Claude Co-Wart.
+[11:21 -> 11:24] Donc ce qu'on vient de faire manuellement,
+[11:24 -> 11:25] on peut le programmer pour qu'en fait,
+[11:25 -> 11:27] il se répète tout seul chaque semaine.
+[11:27 -> 11:31] Donc on va transformer, on vient de faire en skill,
+[11:31 -> 11:33] c'est à dire une recette réutilisable.
+[11:33 -> 11:36] Par exemple, ici, alors j'ai préparé un petit prompt,
+[11:36 -> 11:42] comme ça, on va gagner un petit peu de temps.
+[11:42 -> 11:45] Donc transforme ce qu'on vient de faire en skill,
+[11:45 -> 11:47] aller chercher les nouvelles candidatures dans le gmail,
+[11:47 -> 11:49] les ajouter au fichier excellent dans le dosie Co-Wart,
+[11:49 -> 11:54] puis préparer ici un mail de résumé en brouillon
+[11:54 -> 11:56] pour responsable à re-bas dans le prise point FR.
+[11:56 -> 11:59] L'objectif ici, c'est que Co-Wart crée le skill,
+[11:59 -> 12:02] le test pour vérifier qu'il fonctionne, le sauvegane ensuite,
+[12:02 -> 12:04] et vous allez pouvoir retrouver tout ce qu'il ensuite
+[12:04 -> 12:07] dans Paramet de compétences,
+[12:07 -> 12:09] et vous allez pouvoir appeler justement ce skill,
+[12:09 -> 12:10] comme vous voulez.
+[12:10 -> 12:14] Par exemple, rapport ici candidature.
+[12:14 -> 12:16] Et on va pouvoir aller plus loin,
+[12:16 -> 12:20] et dire demander à Co-Wart ici
+[12:20 -> 12:24] de déclencher cette tâche, ce skill,
+[12:24 -> 12:27] tous les lundis à 8 heures.
+[12:27 -> 12:29] On va retrouver dans Co-Wart qu'en fait,
+[12:29 -> 12:32] une section tâche programmée.
+[12:32 -> 12:36] Donc j'attend ici déjà que, alors, qui termine,
+[12:36 -> 12:40] je commence par étudier la structure d'exclure ici.
+[12:40 -> 12:42] Donc là, il est en train d'écrire,
+[12:42 -> 12:45] vous voyez ici, le flux de travail de la conversation,
+[12:45 -> 12:47] et ensuite, on va aller dans chez Dual ici,
+[12:47 -> 12:50] et ça va nous permettre justement de créer une tâche programmée
+[12:50 -> 12:55] avec le skill qui est écrée par Claude.
+[12:55 -> 12:57] Donc on va attendre ici un petit peu.
+[12:57 -> 12:58] Donc Claude a fini de charger,
+[12:58 -> 13:01] donc ce qui nous a mis ici, le skill est prêt.
+[13:01 -> 13:02] Voilà ce qui est fait,
+[13:02 -> 13:05] on va pouvoir retrouver notre skill suivi candidature,
+[13:05 -> 13:09] automatise, donc il va automatiser le flux de travail en trois étapes.
+[13:09 -> 13:12] Il va rechercher les emails avec candidature dans l'objet,
+[13:12 -> 13:15] les 7 derniers jours, il va extraire,
+[13:15 -> 13:17] il va bien le fichier, il va comparer,
+[13:17 -> 13:19] et ajouter les lignes, ensuite, avec A-trété,
+[13:19 -> 13:21] et va préparer un mail de brouillon ici.
+[13:21 -> 13:26] Donc il a ajouté des petites améliorations ici.
+[13:26 -> 13:29] Donc pour installer, c'est très simple.
+[13:29 -> 13:32] On va juste avant passer à l'étape,
+[13:32 -> 13:36] donc de la programmation, on va cliquer sur chez Dual ici.
+[13:36 -> 13:40] Alors ici, on peut le mettre, alors, on peut lui dire,
+[13:40 -> 13:44] de seulement lancer lorsque le computer,
+[13:44 -> 13:46] donc l'ordinateur est actif.
+[13:46 -> 13:48] On peut ici activer ou non.
+[13:48 -> 13:52] On peut cliquer sur NewTask ici,
+[13:52 -> 13:57] et ici, on va pouvoir créer notre tâche programmée.
+[13:57 -> 14:00] Alors on va juste peut-être finalement installer avant,
+[14:00 -> 14:03] donc on va aller dans Customize,
+[14:03 -> 14:09] et on va ici aller dans Cray de nouvelles compétences ici,
+[14:09 -> 14:15] et on va retrouver chez Dual ici.
+[14:15 -> 14:18] Et là, vous allez tout simplement téléverser votre compétence.
+[14:18 -> 14:20] Donc c'est le skill qui est été créé.
+[14:20 -> 14:22] Le petit bouton plus, Cray de compétences,
+[14:22 -> 14:24] téléverser une compétence.
+[14:24 -> 14:28] Et là, vous allez pouvoir déposer le fichier point skill,
+[14:28 -> 14:31] qui est été créé par Claude.
+[14:31 -> 14:34] Donc ici, je retrouve suivi candidature.
+[14:34 -> 14:37] Automatise, le suivi des conduit rach en trois états.
+[14:37 -> 14:38] Vous avez le détail ici.
+[14:38 -> 14:40] Voilà, le suivi.
+[14:40 -> 14:45] Tout le détail est ici avec le détail du process.
+[14:45 -> 14:52] Donc maintenant, on a ici installé notre skill.
+[14:52 -> 14:55] Vous pouvez retrouver ici le déclencheur, en fait,
+[14:55 -> 14:57] vous voyez ici, donc apparaît dans le menu Slag.
+[14:57 -> 14:59] Donc si vous faites une commande avec un Slag,
+[14:59 -> 15:02] vous allez retrouver en fait votre skill qui est été créé.
+[15:02 -> 15:05] Et Claude peut également l'exécuter automatiquement,
+[15:05 -> 15:08] si pertinents comme inlendique.
+[15:08 -> 15:12] Donc concrètement, ça veut dire qu'ici que Co-work reconnaît
+[15:12 -> 15:14] automatiquement quand vous parlez de candidature,
+[15:14 -> 15:18] même si vous ne dites pas ici le nom exact du skill.
+[15:18 -> 15:20] Par exemple, si vous dites, vous pouvez dire,
+[15:20 -> 15:23] 5 gros candidatures cette semaine, j'ai reçu des CV,
+[15:23 -> 15:29] et il va comprendre que ce skill va falloir lancer ce skill.
+[15:29 -> 15:32] Et voilà, et dans la description en dessous ici,
+[15:32 -> 15:35] vous vous allez retrouver le résumé en trois étapes.
+[15:35 -> 15:36] Donc chercher les mails dans les mails,
+[15:36 -> 15:39] le mettre à jour ici, le Excel,
+[15:39 -> 15:41] et préparer le bruyon.
+[15:41 -> 15:44] Ça, c'est le flux de travail entier.
+[15:44 -> 15:48] Donc maintenant, on va retourner sur la programmation de la tâche.
+[15:48 -> 15:50] Donc on revient ici dans le schedule,
+[15:50 -> 15:55] et on va cliquer sur NewTask,
+[15:55 -> 16:00] et on va cliquer ici, alors, on va pas...
+[16:00 -> 16:03] Donc non, et bien là, vous voulez mettre par exemple
+[16:03 -> 16:09] tout simplement tâches, recurantes, candidatures.
+[16:09 -> 16:11] La description, donc pareil,
+[16:11 -> 16:13] on va faire un truc ici rapide,
+[16:13 -> 16:15] ce que nous intéressons, c'est la fréquence.
+[16:15 -> 16:20] Donc par exemple, moi, je dis jour de la semaine,
+[16:20 -> 16:25] ou alors hebdomadaire, le lundi ici à huit heures.
+[16:25 -> 16:31] En instruction, on va mettre ici 5 gros candidatures,
+[16:31 -> 16:33] 7 semaines.
+[16:33 -> 16:34] Donc là, il va très bien comprendre,
+[16:34 -> 16:37] il va utiliser le skill que l'on vient de créer.
+[16:37 -> 16:40] Et surtout, le dossier ici, vous sélectionnez bien
+[16:40 -> 16:43] le dossier de travail ici avec cowork.
+[16:43 -> 16:45] Donc modèle par défaut,
+[16:45 -> 16:48] là, bon, un vouloir, je vous conseille d'utiliser sonnette
+[16:48 -> 16:50] pour consommer ici moins de token,
+[16:50 -> 16:52] et vous allez pouvoir valider.
+[16:52 -> 16:55] Cliquer sur enregistrer, et à partir de ce moment,
+[16:55 -> 16:57] chaque l'a dit matin à huit heures,
+[16:57 -> 16:59] pendant que vous prenez votre café,
+[16:59 -> 17:01] cowork va faire le tour de vomail,
+[17:01 -> 17:06] mettre un jour de tableur et préparer, en fait, le brouillon d'immail.
+[17:06 -> 17:09] Donc toute vautage programmée sont visibles ici,
+[17:09 -> 17:13] dans chez Dule, vous pouvez les modifier, les supprimer,
+[17:13 -> 17:15] les mettre en pause, changer la fréquence aussi.
+[17:15 -> 17:19] Voilà, tout est faisable ici à partir de ce modèle.
+[17:19 -> 17:23] Donc on va aussi parler, là, je vais parler ici d'un,
+[17:23 -> 17:25] de quelque chose qui est intéressant.
+[17:25 -> 17:27] Un dernier point que je veux vous montrer ici,
+[17:27 -> 17:30] avec Claude cowork, c'est que cowork peut naviguer
+[17:30 -> 17:32] sur les sidouets à votre place.
+[17:32 -> 17:37] Donc, justement ici, vous avez donc ici les connecteurs,
+[17:37 -> 17:40] alors ici, vous avez parcourir les plugins,
+[17:40 -> 17:43] connecteurs ici, et vous allez trouver un plugin,
+[17:43 -> 17:46] donc un connecteur pardon, qui s'appelle Chrome.
+[17:46 -> 17:48] Google Chrome ici, vous pouvez l'activer,
+[17:48 -> 17:51] et cowork ici va pouvoir ouvrir votre navigateur,
+[17:51 -> 17:53] aller sur n'importe quel page,
+[17:53 -> 17:56] cliquer sur des boutons, remplir des formules, etc.
+[17:56 -> 17:57] Donc pourquoi c'est utile, parce qu'en fait,
+[17:57 -> 18:01] tous les sites ne se connectent pas à des outils externes.
+[18:01 -> 18:04] Certains sites n'ont pas de connecteurs pour tout,
+[18:04 -> 18:07] mais une personne peut aller sur le site écliquer
+[18:07 -> 18:09] et cowork, donc peut le faire.
+[18:09 -> 18:11] Exemple, par exemple, dans notre cas,
+[18:11 -> 18:14] imaginons que notre entreprise utilise un portagant ligne
+[18:14 -> 18:16] pour publier des offres en emploi.
+[18:16 -> 18:18] Le portag n'a pas de connecteur ici disponible,
+[18:18 -> 18:21] et bien on peut utiliser pas en Chrome
+[18:22 -> 18:25] pour dire juste va sur le portail
+[18:25 -> 18:27] dont le site est portail RH,
+[18:27 -> 18:31] pointment d'entreprise.fr, connecte-toi et publie une offre
+[18:31 -> 18:33] pour le poste de chargé, par exemple, de communication.
+[18:33 -> 18:35] Et là, il va ouvrir Chrome,
+[18:35 -> 18:40] il va aller sur le site, remplir chaque champ et publier l'offre.
+[18:40 -> 18:44] Donc, dernière chose importante pour tout ce qui étage programmé
+[18:44 -> 18:48] et navigation Chrome, votre ordinateur doit rester allumé.
+[18:48 -> 18:51] cowork agit sur votre machine physiquement,
+[18:51 -> 18:53] il ne peut pas le faire si c'est éteint,
+[18:53 -> 18:55] si votre machine était tint.
+[18:55 -> 18:57] Et dernière fonctionnalité aussi pour en finir
+[18:57 -> 18:59] avec clôt de cowork, on va revenir ici,
+[18:59 -> 19:01] vous avez dispatch ici.
+[19:01 -> 19:04] En fait, cette fonctionnalité,
+[19:04 -> 19:07] et bien, c'est une fonctionnalité très sympa.
+[19:07 -> 19:09] Si vous l'activiez, vous allez pouvoir déclencher cowork
+[19:09 -> 19:11] sur votre téléphone.
+[19:11 -> 19:14] Donc, même quand vous n'êtes pas devant votre ordinateur,
+[19:14 -> 19:15] donc imaginons vous aider dans les transports,
+[19:15 -> 19:16] vous pensez un truc à faire,
+[19:16 -> 19:19] vous ouvrez l'application clôt sur votre téléphone
+[19:19 -> 19:21] et vous pouvez envoyer l'instruction,
+[19:22 -> 19:24] l'instruction et en fait, votre ordinateur au bureau
+[19:24 -> 19:26] va exécuter la tâche.
+[19:26 -> 19:29] Donc, pour que ça marche, vous devez ici maintenir actif,
+[19:29 -> 19:32] en fait, activer l'option, maintenir actif
+[19:32 -> 19:35] dans les paramètres de clôt de cowork.
+[19:35 -> 19:38] Donc, si je reviens ici en arrière,
+[19:38 -> 19:42] ici, vous devez cliquer sur maintenir actif
+[19:42 -> 19:45] et ça va garder votre machine disponible en arrière plan.
+[19:45 -> 19:47] Et ensuite, dans dispatch, vous allez pouvoir
+[19:47 -> 19:50] associer votre téléphone en quelques secondes
+[19:50 -> 19:52] et après ça, votre ordinateur va devenir
+[19:52 -> 19:54] en fait un insistant à distance
+[19:54 -> 19:56] que vous pouvez actionner depuis n'importe où.
+[19:56 -> 19:56] Voilà.
+[19:56 -> 19:58] Là, j'ai passé en revue un petit peu
+[19:58 -> 19:59] tous les options qui sont disponibles
+[19:59 -> 20:01] à ce jour dans clôt de cowork.
+[20:01 -> 20:03] Donc, on a configuré cowork.
+[20:03 -> 20:06] On a connecté une application gmail.
+[20:06 -> 20:08] On lui a donné ici
+[20:08 -> 20:11] un fichial ir et un maître à jour automatiquement.
+[20:11 -> 20:14] Un mail ici a préparé donc un brouillon
+[20:14 -> 20:15] sans écrême seule ligne
+[20:16 -> 20:18] et on a transformé tout ça dans un skill
+[20:18 -> 20:21] qui est réutilisable, programmable
+[20:21 -> 20:22] et qui va se déclencher.
+[20:22 -> 20:27] Donc, ici, tous les lundi matin par exemple.
+[20:27 -> 20:29] Donc voilà, mon conseil,
+[20:29 -> 20:30] si vous voulez tester clôt de cowork,
+[20:30 -> 20:32] commencez par détach simple.
+[20:32 -> 20:35] Voilà, comme par exemple, un fichial ir, gmail, etc.
+[20:35 -> 20:38] Ça vous permet de vraiment comprendre le mécanisme
+[20:38 -> 20:42] et de ne pas consommer des tokens avant d'utiliser,
+[20:42 -> 20:44] de demander des choses un peu plus complexes
+[20:44 -> 20:46] à clôt d'ici, donc, clôt de cowork.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, on va parler de clod de co-work et la différence avec clod. Déjà, il faut comprendre que clod, donc l'agent conversationnel et clod de co-work sont de choses bien différentes. On a aussi bien entendu clod de code. Ici, d'un co-work, on va avoir un agent qui va agir concrètement en lui demandant de faire détach. Il va pouvoir rouvrir des fichiers sur votre ordinateur, lire vos mails, remplir des tableaux, naviguer sur des sites web, etc. Il va vraiment pouvoir le faire de façon automatique à une heure que vous avez choisi et même quand vous n'êtes pas là. Dans cette vidéo, je vais vous montrer tout ça à pas à pas avec un exemple concrets que tout le monde va pouvoir comprendre. Donc pas besoin d'être développeur et donc pas besoin de toucher à du code. Donc avant de vous lancer, donc ici, moi, je suis sur clod de co-work sur la version desktop. Donc je vais clarifier tout de suite une chose. C'est que ici, vous allez avoir besoin d'un plan professionnel, donc le plan à 20 $ par mois ou le plan au dessus. Je sais plus le plan entreprise étant donné que c'est une fonctionnité disponible que pour les utilisateurs ici du plan premium. Peut-être que ça va évoluer par le futur, je ne sais pas, mais en tout cas actuellement, c'est comme ça. Donc en résumé, petite partie théorie comparatif entre clod chat, code et co-work, clod chat c'est celui que vous utilisez pour vos questions. Il va répondre, il va vous donner du texte, il va résumer, c'est une conversation. Clod code, c'est un outil pour les développeurs. Donc on l'a vu, il va écrire du code, il exécute dans un terminal, c'est très puissant et si vous n'êtes pas forcément à l'aise avec des lignes de commande, par contre, c'est pas forcément votre meilleur ami. Et là, on retrouve co-work. On veut dire que c'est un pont entre les deux. Il a la capacité de réflexion d'un clod chat, puisqu'on va retrouver les modèles ici, existants, sonnettes, opus, etc. Et en plus de ça, il peut passer à l'action comme un clod code, mais dans une interface qui reste à ce que c'est possible à tout le monde. Donc pas besoin de terminal, pas besoin de code, juste des instructions en français et il va les exécuter. Donc, clod code, c'est pour pouvoir lire et organiser des fichiers, se connecter à vos outils, gérer, drive, calanda, etc., naviguer sur des sites web, créer des documents, programmer des tâches, etc. Toutes ces choses pour un effet d'enclod code. Donc je vous laisse ici vous rendre directement sur l'application desktop-clod, donc pas sur la version web, je crois que clod code, c'est comme clod code n'existe pas sur la version web. Donc en bonne pratique, je vous conseille déjà de travailler ici dans un projet dédié à clod code. Donc sur votre ordinateur, vous créez tout simplement un dossier clod code, ou clod code code, tout simplement peu importe tant que c'est clair pour vous, et ça vous permet justement de lui donner les instructions dans un dossier bien précis lié à clod code. Nous on va lui injecter ici un fichier Excel de travail dans un dossier ici et bien que j'ai appelé tout simplement code work. Donc première chose ici, c'est de sélectionner justement ce dossier de travail qui est bien disposé, soit de fichier, soit de délément qui vont pouvoir vous servir par la suite. Ici vous allez autoriser l'accès à votre dossier. Donc pourquoi on travaille sur un dossier, parce qu'en fait c'est là que justement rentre tout l'intérêt de code work, il va pouvoir déposer des fichiers, ses résultats, ses rapports et travailler à partir des fichiers qui sont disponibles dans un dossier en question. On va retrouver tout ce qui est connecteur aussi. Donc ici avec le petit bouton plus, on va retrouver les connecteurs pour pouvoir justement autoriser code work à se brancher à vos applications. Donc par exemple, gmail, on va pouvoir ici cliquer sur ajouter un connecteur, on clique ici. Donc dans mon exemple, on va prendre un exemple tout simple. On va rester ici sur gmail. Donc on va cliquer ici sur, alors moi je me connecte ici à mon compte tout simplement pour que clod et les droits ici. Normalement ça va être bon, connecte à gmail donc on a un petit message de confirmation. Alors si je ferme ici, je vais revenir ici dans... Ah j'arrive pas, on est dans code work ici. Donc on retourne dans code work et normalement donc là on a bien le dossier, connecteur, gérer les connecteurs. Alors ici gmail, il met non connecté. Alors pourtant je me suis bien connecté, je avait fait une dernière fois. Donc je lui donne les autorisations, je clique sur ouvrir clod et normalement... Voilà, donc là c'est bon, connecter à gmail. On va pouvoir revenir ici sur l'écran d'accueil. Donc il va pouvoir vous lire des mails, créer des bruyons, envoyer des mails. Voilà, tout ça, ça va être disponible dans code work à savoir que là moi j'utilise gmail. Mais bien entendu, vous avez tout le panel ici d'application qui sont disponibles aussi pour travailler avec code work. Donc tout ça, ce sont vraiment des choses qui peuvent être ajoutées dans code, pour pouvoir travailler dessus. Vous voyez ici, par exemple, l'ast minute ça va permettre de comparer, de lui demander, de comparer des vols et des hôtels. Donc c'est très puissant, on va retrouver vraiment une multitude d'applications ici. Donc, première qu'à concrets, on va prendre un exemple. Imaginez que vous gerez le recrutement d'une entreprise. Chaque semaine vous recevez des candidateurs par mail. Vous devez les lire, les noter, les mètres dans un tableur. Et ensuite, envoyez un résumé en responsable. Donc c'est répétitif, ça prend du temps. Et c'est exactement ce genre de tâche que code work va pouvoir très bien gérer. Donc vous donnez ici accès à un dossier de travail. Donc moi, je lui ai déposé ici un fichier Excel avec des columns non post date, email et statue. Et on va lui demander ici dans le chat, ouvre le fichier. Alors, il s'appelle candidature semaine.xlx dans le dossier code work et dit moi ce qu'il contient. Donc ici, code work va tout simplement chercher de fichier, l'ouvrir et me lister tout ce qu'il y a dedans. Donc les noms, les colonnes. Alors ici, choisir un dossier, normalement je lui ai donné. Donc peut-être parce qu'il n'avait pas en tête. Donc bon, peu importe ici. On va retrouver ici la progression à droite. Voilà, ici vous avez un fichier code.md pour tout ce qui est instruction, le contexte. Donc ici, il a mis des compétences, donc de ce qu'il concerne en des fichiers Excel. Et là, il a trouvé le fichier, il n'est le contenu. Donc il a trouvé des candidatures, 12 candidats, je rajoute une communication, un système et un rach, etc. Et il nous décrit le contenu du fichier. Donc là, c'est très bien. L'objectif maintenant, c'est d'aller plus loin et on va lui demander ici d'aller dans Gmail, cette fois-ci. Donc va dans Gmail et cherche les emails reçus cette semaine avec le mot. Donc on va lui mettre candidature dans l'objet. On va lui demander. Donc liste-moi l'expéditeur, l'objet et la date du mail. Donc là, j'ai juste envoyé un email test pour qu'on voit déjà si c'est bien relié ici avec mon compte mail. Normalement, comme je l'ai conneceté, qu'au work va directement. Donc là, dans ma boîte mail, il filtre les emails, il cherche ici l'objet candidature. Il en a trouvé un, l'expéditeur, l'objet, la date. Et maintenant, la partie intéressante, c'est on va lui demander pour chaque nouvelle candidature ouver dans Gmail qui n'est pas encore dans le fichier Excel. Ajoute une ligne avec le nom, le poste mentionné, la date et l'imail. Et on va lui demander mais le statut a été. Et là, c'est vraiment la force de coworker, c'est qu'il va pouvoir j'ongler entre plusieurs applications. Donc il va croiser les deux sources, le fichier Excel et les emails est complété, en fait, le tableur automatiquement. Donc ce qui prenait, par exemple, 20 minutes à faire à la main, ça va prendre quelques secondes. Bien entendu, là, ça marche dans des exemples où vous avez des choses qui sont répétitifs. Voilà. Et donc là, on va retrouver le processus. Donc l'imail est peu détaillé. Voilà, il n'y a pas de nom, pas de poste. Il a l'adresse email. Ça, c'est une nouvelle entrée, nous dit. Et donc il nous dit, c'est fait. J'ai ajouté une ligne dans le fichier pour ce nouvel mail. Cela dit, l'imail était très vain. Quand disait-tu un test, voilà. Aucun nom, l'école a non. OK. Et donc là, on va pouvoir je vais lancer le fichier de mon côté. Je vais vous le partager aussi. Ça va être intéressant, justement, de voir ça aussi en direct. Donc si je ouvris ici mon fichier Excel, voilà. Là, je vous le partage à l'écran aussi. Et vous voyez ici, cette ligne a été ajoutée dans le statut atrété. Il n'a pas gardé la mise en forme, faudrait lui demander de garder la mise en forme. Il a mis une petite note, email reçue sans nom ni poste à compléter. Mais on a bien dit la date et l'imail. Et on peut bien entendu imaginer tout un tas d'autres choses. Par exemple, on peut continuer une processus et demander ici à Claude de rédiger un mail de résumé à destination d'un responsable, d'indiquer le nombre de nouvelles candidatures reçues, telle ou telle jour, telle ou telle semaine, l'épose concernée, et de mettre aussi le fichier Excel en piège juin. Et là, on peut lui demander de préparer le mail sans l'envoyer. Donc en brouillon et on va vérifier ensuite ensuite. Donc en fait, Claude va pouvoir rédiger un mail, préparer le mail avec un brouillon, injecter le fichier, et nous proposer le brouillon. Et on peut pousser encore une fois l'analyse, donc Claude Co-Wart. Donc ce qu'on vient de faire manuellement, on peut le programmer pour qu'en fait, il se répète tout seul chaque semaine. Donc on va transformer, on vient de faire en skill, c'est à dire une recette réutilisable. Par exemple, ici, alors j'ai préparé un petit prompt, comme ça, on va gagner un petit peu de temps. Donc transforme ce qu'on vient de faire en skill, aller chercher les nouvelles candidatures dans le gmail, les ajouter au fichier excellent dans le dosie Co-Wart, puis préparer ici un mail de résumé en brouillon pour responsable à re-bas dans le prise point FR. L'objectif ici, c'est que Co-Wart crée le skill, le test pour vérifier qu'il fonctionne, le sauvegane ensuite, et vous allez pouvoir retrouver tout ce qu'il ensuite dans Paramet de compétences, et vous allez pouvoir appeler justement ce skill, comme vous voulez. Par exemple, rapport ici candidature. Et on va pouvoir aller plus loin, et dire demander à Co-Wart ici de déclencher cette tâche, ce skill, tous les lundis à 8 heures. On va retrouver dans Co-Wart qu'en fait, une section tâche programmée. Donc j'attend ici déjà que, alors, qui termine, je commence par étudier la structure d'exclure ici. Donc là, il est en train d'écrire, vous voyez ici, le flux de travail de la conversation, et ensuite, on va aller dans chez Dual ici, et ça va nous permettre justement de créer une tâche programmée avec le skill qui est écrée par Claude. Donc on va attendre ici un petit peu. Donc Claude a fini de charger, donc ce qui nous a mis ici, le skill est prêt. Voilà ce qui est fait, on va pouvoir retrouver notre skill suivi candidature, automatise, donc il va automatiser le flux de travail en trois étapes. Il va rechercher les emails avec candidature dans l'objet, les 7 derniers jours, il va extraire, il va bien le fichier, il va comparer, et ajouter les lignes, ensuite, avec A-trété, et va préparer un mail de brouillon ici. Donc il a ajouté des petites améliorations ici. Donc pour installer, c'est très simple. On va juste avant passer à l'étape, donc de la programmation, on va cliquer sur chez Dual ici. Alors ici, on peut le mettre, alors, on peut lui dire, de seulement lancer lorsque le computer, donc l'ordinateur est actif. On peut ici activer ou non. On peut cliquer sur NewTask ici, et ici, on va pouvoir créer notre tâche programmée. Alors on va juste peut-être finalement installer avant, donc on va aller dans Customize, et on va ici aller dans Cray de nouvelles compétences ici, et on va retrouver chez Dual ici. Et là, vous allez tout simplement téléverser votre compétence. Donc c'est le skill qui est été créé. Le petit bouton plus, Cray de compétences, téléverser une compétence. Et là, vous allez pouvoir déposer le fichier point skill, qui est été créé par Claude. Donc ici, je retrouve suivi candidature. Automatise, le suivi des conduit rach en trois états. Vous avez le détail ici. Voilà, le suivi. Tout le détail est ici avec le détail du process. Donc maintenant, on a ici installé notre skill. Vous pouvez retrouver ici le déclencheur, en fait, vous voyez ici, donc apparaît dans le menu Slag. Donc si vous faites une commande avec un Slag, vous allez retrouver en fait votre skill qui est été créé. Et Claude peut également l'exécuter automatiquement, si pertinents comme inlendique. Donc concrètement, ça veut dire qu'ici que Co-work reconnaît automatiquement quand vous parlez de candidature, même si vous ne dites pas ici le nom exact du skill. Par exemple, si vous dites, vous pouvez dire, 5 gros candidatures cette semaine, j'ai reçu des CV, et il va comprendre que ce skill va falloir lancer ce skill. Et voilà, et dans la description en dessous ici, vous vous allez retrouver le résumé en trois étapes. Donc chercher les mails dans les mails, le mettre à jour ici, le Excel, et préparer le bruyon. Ça, c'est le flux de travail entier. Donc maintenant, on va retourner sur la programmation de la tâche. Donc on revient ici dans le schedule, et on va cliquer sur NewTask, et on va cliquer ici, alors, on va pas... Donc non, et bien là, vous voulez mettre par exemple tout simplement tâches, recurantes, candidatures. La description, donc pareil, on va faire un truc ici rapide, ce que nous intéressons, c'est la fréquence. Donc par exemple, moi, je dis jour de la semaine, ou alors hebdomadaire, le lundi ici à huit heures. En instruction, on va mettre ici 5 gros candidatures, 7 semaines. Donc là, il va très bien comprendre, il va utiliser le skill que l'on vient de créer. Et surtout, le dossier ici, vous sélectionnez bien le dossier de travail ici avec cowork. Donc modèle par défaut, là, bon, un vouloir, je vous conseille d'utiliser sonnette pour consommer ici moins de token, et vous allez pouvoir valider. Cliquer sur enregistrer, et à partir de ce moment, chaque l'a dit matin à huit heures, pendant que vous prenez votre café, cowork va faire le tour de vomail, mettre un jour de tableur et préparer, en fait, le brouillon d'immail. Donc toute vautage programmée sont visibles ici, dans chez Dule, vous pouvez les modifier, les supprimer, les mettre en pause, changer la fréquence aussi. Voilà, tout est faisable ici à partir de ce modèle. Donc on va aussi parler, là, je vais parler ici d'un, de quelque chose qui est intéressant. Un dernier point que je veux vous montrer ici, avec Claude cowork, c'est que cowork peut naviguer sur les sidouets à votre place. Donc, justement ici, vous avez donc ici les connecteurs, alors ici, vous avez parcourir les plugins, connecteurs ici, et vous allez trouver un plugin, donc un connecteur pardon, qui s'appelle Chrome. Google Chrome ici, vous pouvez l'activer, et cowork ici va pouvoir ouvrir votre navigateur, aller sur n'importe quel page, cliquer sur des boutons, remplir des formules, etc. Donc pourquoi c'est utile, parce qu'en fait, tous les sites ne se connectent pas à des outils externes. Certains sites n'ont pas de connecteurs pour tout, mais une personne peut aller sur le site écliquer et cowork, donc peut le faire. Exemple, par exemple, dans notre cas, imaginons que notre entreprise utilise un portagant ligne pour publier des offres en emploi. Le portag n'a pas de connecteur ici disponible, et bien on peut utiliser pas en Chrome pour dire juste va sur le portail dont le site est portail RH, pointment d'entreprise.fr, connecte-toi et publie une offre pour le poste de chargé, par exemple, de communication. Et là, il va ouvrir Chrome, il va aller sur le site, remplir chaque champ et publier l'offre. Donc, dernière chose importante pour tout ce qui étage programmé et navigation Chrome, votre ordinateur doit rester allumé. cowork agit sur votre machine physiquement, il ne peut pas le faire si c'est éteint, si votre machine était tint. Et dernière fonctionnalité aussi pour en finir avec clôt de cowork, on va revenir ici, vous avez dispatch ici. En fait, cette fonctionnalité, et bien, c'est une fonctionnalité très sympa. Si vous l'activiez, vous allez pouvoir déclencher cowork sur votre téléphone. Donc, même quand vous n'êtes pas devant votre ordinateur, donc imaginons vous aider dans les transports, vous pensez un truc à faire, vous ouvrez l'application clôt sur votre téléphone et vous pouvez envoyer l'instruction, l'instruction et en fait, votre ordinateur au bureau va exécuter la tâche. Donc, pour que ça marche, vous devez ici maintenir actif, en fait, activer l'option, maintenir actif dans les paramètres de clôt de cowork. Donc, si je reviens ici en arrière, ici, vous devez cliquer sur maintenir actif et ça va garder votre machine disponible en arrière plan. Et ensuite, dans dispatch, vous allez pouvoir associer votre téléphone en quelques secondes et après ça, votre ordinateur va devenir en fait un insistant à distance que vous pouvez actionner depuis n'importe où. Voilà. Là, j'ai passé en revue un petit peu tous les options qui sont disponibles à ce jour dans clôt de cowork. Donc, on a configuré cowork. On a connecté une application gmail. On lui a donné ici un fichial ir et un maître à jour automatiquement. Un mail ici a préparé donc un brouillon sans écrême seule ligne et on a transformé tout ça dans un skill qui est réutilisable, programmable et qui va se déclencher. Donc, ici, tous les lundi matin par exemple. Donc voilà, mon conseil, si vous voulez tester clôt de cowork, commencez par détach simple. Voilà, comme par exemple, un fichial ir, gmail, etc. Ça vous permet de vraiment comprendre le mécanisme et de ne pas consommer des tokens avant d'utiliser, de demander des choses un peu plus complexes à clôt d'ici, donc, clôt de cowork.

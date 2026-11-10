@@ -1,0 +1,95 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 7. Exemple de code pour un site web.mp4
+# Généré le : 2026-10-26 16:07:02 via Faster-Whisper (base)
+# Durée audio : 08:45 | Langue : fr (1.00)
+======================================================================
+
+[00:01 -> 00:07] Alors le code et les artefacts, là on va vraiment une première partie initiation au code qu'est ce qu'on peut en faire avec
+[00:07 -> 00:15] et pareil pour les artefacts, donc là déjà on va passer un cap, Claude ne se contente plus de répond, il va nous créer de vrais choses
+[00:15 -> 00:18] livrables dans un panneau dédié.
+[00:18 -> 00:22] Aucune compétence technique n'est dédié, n'est riquise, pardon ici.
+[00:22 -> 00:25] Donc, qu'est-ce que j'ai mis ? Ouais, ok.
+[00:25 -> 00:28] Un artefacte, est-ce que c'est ici déjà définition ?
+[00:28 -> 00:34] Ça va être un livrable que Claude crée dans un panneau séparé à droite de la conversation.
+[00:34 -> 00:39] En fait, au lieu de raconter le résultat dans le chat, Claude va le construire à part entière,
+[00:39 -> 00:47] ça va être un espace où l'objet va vivre, se tester et se mettre à jour pour donc dans chacun des échanges.
+[00:47 -> 00:52] Donc, on le voit vivre ici, le document où la prise affichant vraie,
+[00:52 -> 00:57] on le modifie en dialogant, par exemple, change la couleur et on va voir directement l'artéfact se mettre à jour,
+[00:57 -> 01:07] on le réutilise, on peut le copier, le télécharger, le publier, le partager avec un simple lien.
+[01:07 -> 01:12] Tu vous pouvez faire avec des artefacts, la liste est bien entendu non exhaustive, j'ai mis ici de documents,
+[01:12 -> 01:18] des rapports, procédures, du courrier, tout ce qui est tableau de datat, page et bloc web.
+[01:18 -> 01:23] Donc des blocs HTML, par exemple, prêts à être intégrés sur ainsi, tout ce qui est mini-application,
+[01:23 -> 01:26] tout ce qui est visual simple, avec des diagrammes, des endocs gagnagrames ici,
+[01:26 -> 01:32] et bien entendu tout ce qui est code utile.
+[01:32 -> 01:36] Donc, construire par iteration, la méthode, c'est vraiment de hiterrer,
+[01:36 -> 01:43] on va décrire dans un premier dans un premier dans ici pour la première version, être plutôt simple,
+[01:43 -> 01:49] et une toudoliest où je peux ajouter, cacher des tâches, ne cherchez pas ici la perfection tout de suite,
+[01:49 -> 01:56] alors je prends ici mon petit exemple, on va aller, je vais ouvrir mon petit Claude,
+[01:56 -> 02:07] donc je vais grandir un peu, ça peut être intéressant, je vais mettre Claude ici sur...
+[02:07 -> 02:14] pour toute la partie des crans, on a moins besoin du Powerpoint, même si tout de suite je vais quand même l'utiliser.
+[02:14 -> 02:20] Donc Claude ici, vous voyez, j'ai cliqué sur artefacts, on clique ici sur « Nouvelle Artéfacts »,
+[02:20 -> 02:26] vous choisissez ici, je choisissez une catégorie d'artéfacts ou commencez à vous construire votre idée à partir 2.0.
+[02:27 -> 02:33] Alors ici, on va aller le plus logique, une toudoliest où je peux ajouter et coucher des listes,
+[02:33 -> 02:43] c'est plutôt simple, je vais retourner dans ma liste, ça peut être un outil de productivité, projet créatif aussi,
+[02:43 -> 02:57] hop, on va choisir ça, je lui mette ma phrase, et on va lui envoyer ensuite,
+[02:57 -> 03:04] alors on va lui mettre autre chose et on lui envoie, on va mettre pas en perso quotidien,
+[03:04 -> 03:09] alors on choisit, il repose des questions, donc le style visual, quelque chose de sub-bord,
+[03:09 -> 03:16] et on le laisse, en attendant, je vais continuer, moi de mon côté, à regarder ça, donc regarder, tester,
+[03:16 -> 03:20] voilà, donc là on va c'est ce que j'ai fait, essayer, repérer ce qui m'enquant suite,
+[03:20 -> 03:26] demander une amélioration à la fois, on va le faire ensuite, on va lui demander d'ajouter une date d'échéance,
+[03:26 -> 03:31] on va peut-être pas faire toutes les autres, hop, et répéter jusqu'au bon résultat.
+[03:31 -> 03:37] L'idée c'est vraiment une première version simple, imprompte, là vous pourrez commencer,
+[03:37 -> 03:44] en fait, étonnée, on est sur une notion d'artéfact, vous allez avoir en fait un livrable qui
+[03:44 -> 03:49] sera fait en plusieurs prontes, donc là c'est pas nécessaire d'avoir le premier pronte parfait, bien
+[03:49 -> 03:55] optimisé, ça c'est le cas lorsque vous souhaitez vraiment avoir la réponse d'un coup, là on est sur
+[03:55 -> 04:00] la construction de choses avec des notions et des tâches qui peuvent être séparées, par exemple ici,
+[04:00 -> 04:05] ajouter une date d'échéance, on peut très bien le séparer de la notion de couleur sans
+[04:05 -> 04:11] problème, donc je sais pour ça que je l'ai mis ici, le piège, donc les piège à éviter, vouloir
+[04:11 -> 04:18] tout décrire dans un seul pronte, et là on s'y perd, alors on va retourner sur Claude, on va
+[04:18 -> 04:25] voir ce qu'on a eu, alors, vous laille nous amie le plan, les fonctionnalités, la palette,
+[04:25 -> 04:32] livrable, un fichier HTML, et l'identumente, ok, je lui met tout simplement ouigo, est-ce que je lui mets
+[04:32 -> 04:36] à jouter une date, non, on va le faire après, on va commencer à modifier, donc là, mais
+[04:36 -> 04:41] ouigo, on va voir d'actoma après, je vais pouvoir dérouler aussi ici, vous pouvez aussi faire de votre
+[04:41 -> 04:49] côté un artefact, je l'ai mis aussi un exemple d'application, là, j'ai souhaité prendre mon
+[04:49 -> 04:54] exemple avec la tout douleur, en fait ça demande moins de tokenition à la création, mais en fait tout simplement
+[04:54 -> 05:00] vous pouvez au faire ici une tout douleur de l'interactive avec des tâches, les cauchées quand
+[05:00 -> 05:05] elles sont faites, elles est supprimées, ils aient une simple et pure, alors là on va voir si, là, j'ai
+[05:05 -> 05:11] pas mis le mot interactive, donc ça peut créer quelque chose un peu plus complexe pour Claude, donc voilà,
+[05:11 -> 05:15] là c'était une idée de mes empratiques, j'ai choisi quelque chose un peu plus simple qui va me
+[05:15 -> 05:22] consommer ici moins de token volontairement, et là je lance la création et on attend du coup à savoir
+[05:22 -> 05:27] que pour ma part je suis bien entendu sur le modèle pro, j'ai choisi au plus 5, donc si vous suiviez,
+[05:27 -> 05:33] suivez exactement ma formation et que vous utilisez les mêmes prontes, si vous utilisez ici un autre modèle,
+[05:33 -> 05:39] il y a de fortes chances que vous n'aiez pas forcément du coup un résultat, alors que vous ayez une même
+[05:39 -> 05:43] résultat très peu probable, ça c'est très peu problème, et on va dire dans l'idée dans la structure,
+[05:43 -> 05:49] vous allez voir des différences de structure selon le modèle que vous allez utiliser, alors notre
+[05:49 -> 05:54] tout douleur list est prête, quelques détails de l'exécution, là vous retrouvez votre artefact,
+[05:54 -> 06:01] vous voyez ici donc le code HTML, un code HTML qui peut être intégré, on va le voir,
+[06:01 -> 06:07] ensuite par exemple dans un Sidouab que vous pouvez vous gérer, via du code directement,
+[06:07 -> 06:16] hop, alors ça m'a un peu de temps à revenir, donc il a fait le ménage ajouter, ça fonctionne,
+[06:16 -> 06:22] en cours terminé, on clique dessus, ça passe en terminé, parfait, donc la fonction ça marche très bien,
+[06:22 -> 06:32] et là j'avais dit que je souhaitais avoir, alors je reprends rapidement mon diaporama,
+[06:32 -> 06:38] j'y mettez mis ici un autre prompt, ajouter une date des chéances, ok, donc là c'est la notion
+[06:38 -> 06:42] justement dont je vous parlais, en fait c'est d'ajouter au fur et à mesure des fonctionnalités,
+[06:42 -> 07:03] des dates avec des couleurs, c'est respecté, ou non, normalement ce devrait être assez rapide,
+[07:03 -> 07:09] on est sur une demande assez simple de modification, sauf que là je suis en hausse, donc en fait de toute
+[07:09 -> 07:16] manière il prend déjà un peu plus de temps que dans les autres modèles, donc un artefact gardez bien
+[07:16 -> 07:22] en tête que vous allez créer ici, vous pouvez le partager, mais c'est pas quelque chose qui va être
+[07:22 -> 07:27] mis en ligne, pour le mettre en ligne, vous prenez son code et vous l'intégrer dans un site web,
+[07:27 -> 07:31] on va je vais vous montrer quelque chose après d'intéressant aussi justement grâce à ça, mais en fait c'est
+[07:31 -> 07:37] pas comme une application que nous allons créer de haze dans suite ou un site web, ici vous ne pouvez pas
+[07:37 -> 07:44] mettre en ligne en créant, alors vous pouvez, mais pas directement en fait depuis cet artefact,
+[07:44 -> 07:48] ce sera possible en fait en créant un site web puis comme je vous le dis en intégrant le code HTML,
+[07:49 -> 07:53] et voilà donc là on a le résultat, on a maintenant la possibilité d'ajouter une date des chéances,
+[07:53 -> 08:00] donc si je mets ici, je remets ici le ménage et chéance, avec un super calendrier en plus,
+[08:01 -> 08:04] vous ne voyez pas vous allez prendre le calendrier c'est étonnant,
+[08:07 -> 08:11] bon, passons si vous le mettez, vous allez voir en fait en cliquant dessus, vous avez un petit calendrier,
+[08:11 -> 08:19] donc là je sais que ce n'est une date, par exemple marche ici, les années marchent bien,
+[08:20 -> 08:25] voilà, et là on a les chéances, on a la date, on peut supprimer, donc là ça fonctionne,
+[08:25 -> 08:32] et bien mon artefact est bien créé, donc je vais aussi parler donc tout ce qui est code HTML
+[08:32 -> 08:38] pour un site web, on va voir en fait que c'est très facile d'utiliser et d'intégrer des petits
+[08:38 -> 08:43] boot codes à votre site web, là on parle pas de création d'un site web entier, on parle d'intégration
+[08:43 -> 08:44] de boot code,
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors le code et les artefacts, là on va vraiment une première partie initiation au code qu'est ce qu'on peut en faire avec et pareil pour les artefacts, donc là déjà on va passer un cap, Claude ne se contente plus de répond, il va nous créer de vrais choses livrables dans un panneau dédié. Aucune compétence technique n'est dédié, n'est riquise, pardon ici. Donc, qu'est-ce que j'ai mis ? Ouais, ok. Un artefacte, est-ce que c'est ici déjà définition ? Ça va être un livrable que Claude crée dans un panneau séparé à droite de la conversation. En fait, au lieu de raconter le résultat dans le chat, Claude va le construire à part entière, ça va être un espace où l'objet va vivre, se tester et se mettre à jour pour donc dans chacun des échanges. Donc, on le voit vivre ici, le document où la prise affichant vraie, on le modifie en dialogant, par exemple, change la couleur et on va voir directement l'artéfact se mettre à jour, on le réutilise, on peut le copier, le télécharger, le publier, le partager avec un simple lien. Tu vous pouvez faire avec des artefacts, la liste est bien entendu non exhaustive, j'ai mis ici de documents, des rapports, procédures, du courrier, tout ce qui est tableau de datat, page et bloc web. Donc des blocs HTML, par exemple, prêts à être intégrés sur ainsi, tout ce qui est mini-application, tout ce qui est visual simple, avec des diagrammes, des endocs gagnagrames ici, et bien entendu tout ce qui est code utile. Donc, construire par iteration, la méthode, c'est vraiment de hiterrer, on va décrire dans un premier dans un premier dans ici pour la première version, être plutôt simple, et une toudoliest où je peux ajouter, cacher des tâches, ne cherchez pas ici la perfection tout de suite, alors je prends ici mon petit exemple, on va aller, je vais ouvrir mon petit Claude, donc je vais grandir un peu, ça peut être intéressant, je vais mettre Claude ici sur... pour toute la partie des crans, on a moins besoin du Powerpoint, même si tout de suite je vais quand même l'utiliser. Donc Claude ici, vous voyez, j'ai cliqué sur artefacts, on clique ici sur « Nouvelle Artéfacts », vous choisissez ici, je choisissez une catégorie d'artéfacts ou commencez à vous construire votre idée à partir 2.0. Alors ici, on va aller le plus logique, une toudoliest où je peux ajouter et coucher des listes, c'est plutôt simple, je vais retourner dans ma liste, ça peut être un outil de productivité, projet créatif aussi, hop, on va choisir ça, je lui mette ma phrase, et on va lui envoyer ensuite, alors on va lui mettre autre chose et on lui envoie, on va mettre pas en perso quotidien, alors on choisit, il repose des questions, donc le style visual, quelque chose de sub-bord, et on le laisse, en attendant, je vais continuer, moi de mon côté, à regarder ça, donc regarder, tester, voilà, donc là on va c'est ce que j'ai fait, essayer, repérer ce qui m'enquant suite, demander une amélioration à la fois, on va le faire ensuite, on va lui demander d'ajouter une date d'échéance, on va peut-être pas faire toutes les autres, hop, et répéter jusqu'au bon résultat. L'idée c'est vraiment une première version simple, imprompte, là vous pourrez commencer, en fait, étonnée, on est sur une notion d'artéfact, vous allez avoir en fait un livrable qui sera fait en plusieurs prontes, donc là c'est pas nécessaire d'avoir le premier pronte parfait, bien optimisé, ça c'est le cas lorsque vous souhaitez vraiment avoir la réponse d'un coup, là on est sur la construction de choses avec des notions et des tâches qui peuvent être séparées, par exemple ici, ajouter une date d'échéance, on peut très bien le séparer de la notion de couleur sans problème, donc je sais pour ça que je l'ai mis ici, le piège, donc les piège à éviter, vouloir tout décrire dans un seul pronte, et là on s'y perd, alors on va retourner sur Claude, on va voir ce qu'on a eu, alors, vous laille nous amie le plan, les fonctionnalités, la palette, livrable, un fichier HTML, et l'identumente, ok, je lui met tout simplement ouigo, est-ce que je lui mets à jouter une date, non, on va le faire après, on va commencer à modifier, donc là, mais ouigo, on va voir d'actoma après, je vais pouvoir dérouler aussi ici, vous pouvez aussi faire de votre côté un artefact, je l'ai mis aussi un exemple d'application, là, j'ai souhaité prendre mon exemple avec la tout douleur, en fait ça demande moins de tokenition à la création, mais en fait tout simplement vous pouvez au faire ici une tout douleur de l'interactive avec des tâches, les cauchées quand elles sont faites, elles est supprimées, ils aient une simple et pure, alors là on va voir si, là, j'ai pas mis le mot interactive, donc ça peut créer quelque chose un peu plus complexe pour Claude, donc voilà, là c'était une idée de mes empratiques, j'ai choisi quelque chose un peu plus simple qui va me consommer ici moins de token volontairement, et là je lance la création et on attend du coup à savoir que pour ma part je suis bien entendu sur le modèle pro, j'ai choisi au plus 5, donc si vous suiviez, suivez exactement ma formation et que vous utilisez les mêmes prontes, si vous utilisez ici un autre modèle, il y a de fortes chances que vous n'aiez pas forcément du coup un résultat, alors que vous ayez une même résultat très peu probable, ça c'est très peu problème, et on va dire dans l'idée dans la structure, vous allez voir des différences de structure selon le modèle que vous allez utiliser, alors notre tout douleur list est prête, quelques détails de l'exécution, là vous retrouvez votre artefact, vous voyez ici donc le code HTML, un code HTML qui peut être intégré, on va le voir, ensuite par exemple dans un Sidouab que vous pouvez vous gérer, via du code directement, hop, alors ça m'a un peu de temps à revenir, donc il a fait le ménage ajouter, ça fonctionne, en cours terminé, on clique dessus, ça passe en terminé, parfait, donc la fonction ça marche très bien, et là j'avais dit que je souhaitais avoir, alors je reprends rapidement mon diaporama, j'y mettez mis ici un autre prompt, ajouter une date des chéances, ok, donc là c'est la notion justement dont je vous parlais, en fait c'est d'ajouter au fur et à mesure des fonctionnalités, des dates avec des couleurs, c'est respecté, ou non, normalement ce devrait être assez rapide, on est sur une demande assez simple de modification, sauf que là je suis en hausse, donc en fait de toute manière il prend déjà un peu plus de temps que dans les autres modèles, donc un artefact gardez bien en tête que vous allez créer ici, vous pouvez le partager, mais c'est pas quelque chose qui va être mis en ligne, pour le mettre en ligne, vous prenez son code et vous l'intégrer dans un site web, on va je vais vous montrer quelque chose après d'intéressant aussi justement grâce à ça, mais en fait c'est pas comme une application que nous allons créer de haze dans suite ou un site web, ici vous ne pouvez pas mettre en ligne en créant, alors vous pouvez, mais pas directement en fait depuis cet artefact, ce sera possible en fait en créant un site web puis comme je vous le dis en intégrant le code HTML, et voilà donc là on a le résultat, on a maintenant la possibilité d'ajouter une date des chéances, donc si je mets ici, je remets ici le ménage et chéance, avec un super calendrier en plus, vous ne voyez pas vous allez prendre le calendrier c'est étonnant, bon, passons si vous le mettez, vous allez voir en fait en cliquant dessus, vous avez un petit calendrier, donc là je sais que ce n'est une date, par exemple marche ici, les années marchent bien, voilà, et là on a les chéances, on a la date, on peut supprimer, donc là ça fonctionne, et bien mon artefact est bien créé, donc je vais aussi parler donc tout ce qui est code HTML pour un site web, on va voir en fait que c'est très facile d'utiliser et d'intégrer des petits boot codes à votre site web, là on parle pas de création d'un site web entier, on parle d'intégration de boot code,

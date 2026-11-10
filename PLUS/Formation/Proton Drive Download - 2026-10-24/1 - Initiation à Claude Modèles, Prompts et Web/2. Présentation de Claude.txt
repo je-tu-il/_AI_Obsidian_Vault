@@ -1,0 +1,124 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 2. Présentation de Claude.mp4
+# Généré le : 2026-10-26 16:04:00 via Faster-Whisper (base)
+# Durée audio : 07:17 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:05] Alors, c'est parti petite présentation de Claude théorique avant d'aller directement dans
+[00:05 -> 00:06] l'outil.
+[00:06 -> 00:10] Bon, du coup, vous allez voir que certaines choses sont très simples.
+[00:10 -> 00:14] On part des choses basiques pour passer sur des choses un peu plus complexes, qui est
+[00:14 -> 00:15] normal.
+[00:15 -> 00:18] Ici, j'essaye d'avoir un cours qui est adapté pour la plupart des personnes.
+[00:18 -> 00:23] Donc, qui est Claude ? Qu'est-ce qui est Claude ? Finalement, à quoi il sert ? Et pourquoi
+[00:23 -> 00:26] il se distingue des hostes assistants d'intégences artificielles ?
+[00:27 -> 00:32] Donc, petite diapo ici, forcément pour présenter Claude, on n'est pas dans l'outil pour cette
+[00:32 -> 00:34] session, cette session s'est normal.
+[00:34 -> 00:40] Là, c'est vraiment des notions théoriques pour avoir en tête, et bien, notamment des
+[00:40 -> 00:44] définitions, vous voyez ici, notamment sur le terme ici, de l'LLM.
+[00:44 -> 00:49] Donc, pas de panique ici, pour ceux qui sont allergiques au diapositif, j'ai bien entendu
+[00:49 -> 00:50] bien sa entête.
+[00:50 -> 00:52] Je sais que certaines personnes n'aiment pas trop ça et préfèrent la pratique.
+[00:53 -> 00:58] Vous pouvez soit passer, n'hésitez pas à passer tout ce qui est ici, voilà, définition,
+[00:58 -> 01:01] si vous n'en avez pas besoin, vous pouvez passer directement à des choses plus pratiques,
+[01:01 -> 01:03] il n'y a pas de soucis pour suivre le cours.
+[01:03 -> 01:09] Et pour les personnes qui, qui souhaitent aussi avoir tout ça, tout ce qui est définition
+[01:09 -> 01:12] et partiteurique, je vous conseille de tout suivre.
+[01:12 -> 01:17] Donc, on le définit comme un assistant, il y a conversationnel.
+[01:18 -> 01:23] On va voir qu'on a aussi une partie agentique, avec notamment Claude.
+[01:23 -> 01:29] Donc, c'est développé par la société anthropique qui va bientôt s'introduire en bourse.
+[01:29 -> 01:33] Alors, je sais pas si à la date précise pour les personnes qui font un petit peu de bourse
+[01:33 -> 01:38] cette finance, l'intrusion en bourse aux États-Unis, peut-être fin de 1926-1927, j'ai pas
+[01:38 -> 01:39] la date.
+[01:39 -> 01:44] Donc, une entreprise américaine, centré sur la sécurité de l'intégion artificielle, on lui
+[01:44 -> 01:47] écrit en langage naturel, il répond, on échange, tout simplement.
+[01:49 -> 01:53] Il faut savoir, c'est ce qu'il faut voir en tête, c'est qu'on travaille ici sur
+[01:53 -> 01:54] un modèle de langage.
+[01:54 -> 01:57] Donc, le sigle, c'est le LLM.
+[01:57 -> 02:03] Donc, c'est derrière tout ça, en fait, c'est le modèle, l'intégion artificielle qui est
+[02:03 -> 02:05] utilisé ici par Claude.
+[02:06 -> 02:11] Pour justement, eh bien, nous prédir ici comme je l'ai mis et nous composé des réponses
+[02:11 -> 02:14] cohérentes, selon ce que nous allons lui demander.
+[02:15 -> 02:19] La rédaction, tout ce qui est code, analyse, traduire, raisonner, etc.
+[02:19 -> 02:24] Accessibles partout, alors là, on va le voir un petit peu après aussi, sur le Sidweb, via
+[02:24 -> 02:29] directement votre navigateur, sur mobile, via réplication, sur ordinateur via réplication
+[02:29 -> 02:33] pour ordinateur, que ce soit Windows ou, alors là, je peut être bien de bêtises parce que
+[02:33 -> 02:36] Mac, moi, je suis un adept de Windows.
+[02:36 -> 02:39] Je ne sais pas si, je sais qu'à un moment, il n'y avait pas l'application pour Mac.
+[02:39 -> 02:41] On va le voir juste après, j'ai un doute.
+[02:42 -> 02:47] Et aussi, il y a une appuy pour les développeurs, un compte gratuit, suffis, et je ne
+[02:47 -> 02:54] mets, par contre, néanmoins, indispensable pour la partie.
+[02:54 -> 02:58] Donc je le remet ce que je n'ai pas précisé pour pas que les gens soient surpris.
+[02:59 -> 03:03] Claude, vous allez voir que tous les premières sections, il y a de sessions, il n'y a pas de soucis.
+[03:03 -> 03:08] Néanmoins, qu'est-ce que j'ai écrit pour que j'ai une faute néanmoins ?
+[03:08 -> 03:09] Il n'y a pas de USB ?
+[03:09 -> 03:10] OK.
+[03:11 -> 03:13] Bon, je vais essayer après.
+[03:13 -> 03:18] Donc néanmoins, indispensable ici pour la partie Claude, effectivement, en fait, la
+[03:18 -> 03:22] fonctionnité Claude code et d'autres fonctionnités comme ClaudeCowork et Claude Design,
+[03:22 -> 03:26] eh bien il faudra au moins la version pro à 20 $ par mois.
+[03:27 -> 03:29] On va l'un petit peu ici.
+[03:30 -> 03:31] Donc à quoi ça sert ?
+[03:31 -> 03:35] Bon, là, je vais pas passer trop de temps parce qu'on est, c'est pas forcément intéressant.
+[03:35 -> 03:39] C'est du diaporamatheurique, mais vous avez ici des idées.
+[03:40 -> 03:46] Rédaction, moi, j'utilise beaucoup notamment pour tout ce qui est email, email formel long avec
+[03:46 -> 03:51] notamment correction orthographique, c'est super, contre-rendu pareil, tout ce qui est bien
+[03:51 -> 03:55] synthétisé notamment pour tout ce qui est ici effectué des résumés sur des documents,
+[03:56 -> 04:00] codé pareil, j'utilise énormément pour le code avec ClaudeCowork qui est d'un meilleur
+[04:00 -> 04:05] outil ici en termes de, eh bien d'assistant intelligents, certificiel pour du code.
+[04:05 -> 04:09] On va le voir après sur la partie dédiée, analysé, bien entendu, si on va le voir,
+[04:10 -> 04:15] pour tout ce qui est envoie de data, pour l'analyse de data via des fichiers CSV par exemple,
+[04:16 -> 04:19] traduire pareil, j'utilise moins, mais je sais qu'il y a des personnes qui aiment bien traduire
+[04:19 -> 04:23] avec Claude et de la réflexion pour tout ce qui est brainstorming notamment.
+[04:24 -> 04:25] Alors pourquoi choisir Claude ?
+[04:26 -> 04:29] Donc, bon, là, je vais pas essayer de vous vendre Claude, mais si déjà vous êtes dans ma formation,
+[04:29 -> 04:32] c'est que vous avez fait votre choix normalement.
+[04:33 -> 04:38] Ce qui distingue Claude, finalement, c'est qu'on va avoir un ton naturel énuancé.
+[04:38 -> 04:41] Donc, il est réputé pour la qualité et la finesse de sa rédaction.
+[04:41 -> 04:44] OK ? On a des artefacts.
+[04:44 -> 04:50] Donc, là, il va nous générer directement du document du code et des mini applications dans un panois part.
+[04:52 -> 04:55] On a une grande mémoire de contextes, pareil, la définition de contextes, on va le voir après.
+[04:56 -> 05:02] Notamment sur la version Opus ici, on peut aller jusqu'à un million de token par ici conversation.
+[05:02 -> 05:07] Donc, c'est pour l'instant, en tout cas, attention, je répète, c'est adapte, en tout cas, c'est un million.
+[05:08 -> 05:11] Ça peut évoluer, ça va évoluer à la hausse, c'est sûr, mais en tout cas, aujourd'hui, c'est déjà super.
+[05:12 -> 05:19] Et la sécurité anthropique qu'on soit Op, Claude pourrait prudents un net, un à tout pour un usage professionnel.
+[05:19 -> 05:25] Il y a eu des petits soucis, notamment à la sortie de faible des spéculations, comme quoi, en fait,
+[05:25 -> 05:29] anthropique ne souhaitait pas dans un premier temps sortir le modèle de données fiables,
+[05:29 -> 05:37] faible, pardon, parce qu'il pouvait compromettre la sécurité d'énormément de cités de systèmes informatiques.
+[05:38 -> 05:43] Donc, vous voyez quand même que Claude est prudent là-dessus sur la puissance de son modèle.
+[05:45 -> 05:47] Voit-à-dire tout premier change avec Claude.
+[05:47 -> 05:49] Alors là, bon, on peut le faire.
+[05:49 -> 05:51] Voilà, vous êtes inscrit.
+[05:51 -> 05:53] On va aller directement dans l'outil.
+[05:54 -> 05:56] Vous allez ici arriver sur l'interface.
+[05:56 -> 05:57] Comment puis-je vous aider?
+[05:57 -> 06:01] Vous avez tout simplement ici une fenêtre pour récrer à des choses.
+[06:02 -> 06:07] Alors là, pas de panique pour les personnes qui sont, qui ont un profil intermédiaire ou expérimenté.
+[06:08 -> 06:09] On passe par toutes les étapes.
+[06:09 -> 06:15] Est-ce que, explique-moi ici en 5 fois, par exemple, simple, ce qu'est ?
+[06:16 -> 06:21] Il y a générative avec un exemple concrets.
+[06:22 -> 06:24] On envoie et c'est tout simple.
+[06:24 -> 06:25] On a Claude qui nous répond.
+[06:25 -> 06:27] Alors là, j'ai mis au plus 5.
+[06:27 -> 06:29] Ne soyez pas surpris pareil.
+[06:29 -> 06:30] Moi, j'ai la version pro.
+[06:30 -> 06:36] D'ailleurs, pour la formation, je peux dire au plus 5, ça sert rien pour ces petites requêtes pour le moment.
+[06:36 -> 06:37] Instruction.
+[06:37 -> 06:41] Je passe sur sonnet 5 qui est très bien qui consomme moins de token.
+[06:42 -> 06:44] Donc, et là, on a une réponse.
+[06:44 -> 06:46] Tout simple, plus de basique.
+[06:46 -> 06:49] Vous voyez un petit peu comment ça fonctionne déjà pour votre premier prompt.
+[06:50 -> 06:52] Vous avez des petites indications ici.
+[06:52 -> 06:53] Donc, bonne réponse.
+[06:53 -> 06:54] Moves et vous pouvez lui soumettre.
+[06:55 -> 06:56] Pas en vrai, essayer pour avoir une autre réponse.
+[06:56 -> 07:00] Moves et pareil, il va réseiller ou lire à vote la réponse.
+[07:00 -> 07:02] Ou ici, copier tout simplement le bloc de réponse.
+[07:03 -> 07:07] Voilà, donc notre petit premier prompt ici,
+[07:07 -> 07:09] pour vérifier que tout fonctionne aussi.
+[07:09 -> 07:11] Donc, ça permet de vérifier que tout fonctionne aussi de votre côté
+[07:13 -> 07:16] et que, eh bien, vous avez aussi créé votre compte.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors, c'est parti petite présentation de Claude théorique avant d'aller directement dans l'outil. Bon, du coup, vous allez voir que certaines choses sont très simples. On part des choses basiques pour passer sur des choses un peu plus complexes, qui est normal. Ici, j'essaye d'avoir un cours qui est adapté pour la plupart des personnes. Donc, qui est Claude ? Qu'est-ce qui est Claude ? Finalement, à quoi il sert ? Et pourquoi il se distingue des hostes assistants d'intégences artificielles ? Donc, petite diapo ici, forcément pour présenter Claude, on n'est pas dans l'outil pour cette session, cette session s'est normal. Là, c'est vraiment des notions théoriques pour avoir en tête, et bien, notamment des définitions, vous voyez ici, notamment sur le terme ici, de l'LLM. Donc, pas de panique ici, pour ceux qui sont allergiques au diapositif, j'ai bien entendu bien sa entête. Je sais que certaines personnes n'aiment pas trop ça et préfèrent la pratique. Vous pouvez soit passer, n'hésitez pas à passer tout ce qui est ici, voilà, définition, si vous n'en avez pas besoin, vous pouvez passer directement à des choses plus pratiques, il n'y a pas de soucis pour suivre le cours. Et pour les personnes qui, qui souhaitent aussi avoir tout ça, tout ce qui est définition et partiteurique, je vous conseille de tout suivre. Donc, on le définit comme un assistant, il y a conversationnel. On va voir qu'on a aussi une partie agentique, avec notamment Claude. Donc, c'est développé par la société anthropique qui va bientôt s'introduire en bourse. Alors, je sais pas si à la date précise pour les personnes qui font un petit peu de bourse cette finance, l'intrusion en bourse aux États-Unis, peut-être fin de 1926-1927, j'ai pas la date. Donc, une entreprise américaine, centré sur la sécurité de l'intégion artificielle, on lui écrit en langage naturel, il répond, on échange, tout simplement. Il faut savoir, c'est ce qu'il faut voir en tête, c'est qu'on travaille ici sur un modèle de langage. Donc, le sigle, c'est le LLM. Donc, c'est derrière tout ça, en fait, c'est le modèle, l'intégion artificielle qui est utilisé ici par Claude. Pour justement, eh bien, nous prédir ici comme je l'ai mis et nous composé des réponses cohérentes, selon ce que nous allons lui demander. La rédaction, tout ce qui est code, analyse, traduire, raisonner, etc. Accessibles partout, alors là, on va le voir un petit peu après aussi, sur le Sidweb, via directement votre navigateur, sur mobile, via réplication, sur ordinateur via réplication pour ordinateur, que ce soit Windows ou, alors là, je peut être bien de bêtises parce que Mac, moi, je suis un adept de Windows. Je ne sais pas si, je sais qu'à un moment, il n'y avait pas l'application pour Mac. On va le voir juste après, j'ai un doute. Et aussi, il y a une appuy pour les développeurs, un compte gratuit, suffis, et je ne mets, par contre, néanmoins, indispensable pour la partie. Donc je le remet ce que je n'ai pas précisé pour pas que les gens soient surpris. Claude, vous allez voir que tous les premières sections, il y a de sessions, il n'y a pas de soucis. Néanmoins, qu'est-ce que j'ai écrit pour que j'ai une faute néanmoins ? Il n'y a pas de USB ? OK. Bon, je vais essayer après. Donc néanmoins, indispensable ici pour la partie Claude, effectivement, en fait, la fonctionnité Claude code et d'autres fonctionnités comme ClaudeCowork et Claude Design, eh bien il faudra au moins la version pro à 20 $ par mois. On va l'un petit peu ici. Donc à quoi ça sert ? Bon, là, je vais pas passer trop de temps parce qu'on est, c'est pas forcément intéressant. C'est du diaporamatheurique, mais vous avez ici des idées. Rédaction, moi, j'utilise beaucoup notamment pour tout ce qui est email, email formel long avec notamment correction orthographique, c'est super, contre-rendu pareil, tout ce qui est bien synthétisé notamment pour tout ce qui est ici effectué des résumés sur des documents, codé pareil, j'utilise énormément pour le code avec ClaudeCowork qui est d'un meilleur outil ici en termes de, eh bien d'assistant intelligents, certificiel pour du code. On va le voir après sur la partie dédiée, analysé, bien entendu, si on va le voir, pour tout ce qui est envoie de data, pour l'analyse de data via des fichiers CSV par exemple, traduire pareil, j'utilise moins, mais je sais qu'il y a des personnes qui aiment bien traduire avec Claude et de la réflexion pour tout ce qui est brainstorming notamment. Alors pourquoi choisir Claude ? Donc, bon, là, je vais pas essayer de vous vendre Claude, mais si déjà vous êtes dans ma formation, c'est que vous avez fait votre choix normalement. Ce qui distingue Claude, finalement, c'est qu'on va avoir un ton naturel énuancé. Donc, il est réputé pour la qualité et la finesse de sa rédaction. OK ? On a des artefacts. Donc, là, il va nous générer directement du document du code et des mini applications dans un panois part. On a une grande mémoire de contextes, pareil, la définition de contextes, on va le voir après. Notamment sur la version Opus ici, on peut aller jusqu'à un million de token par ici conversation. Donc, c'est pour l'instant, en tout cas, attention, je répète, c'est adapte, en tout cas, c'est un million. Ça peut évoluer, ça va évoluer à la hausse, c'est sûr, mais en tout cas, aujourd'hui, c'est déjà super. Et la sécurité anthropique qu'on soit Op, Claude pourrait prudents un net, un à tout pour un usage professionnel. Il y a eu des petits soucis, notamment à la sortie de faible des spéculations, comme quoi, en fait, anthropique ne souhaitait pas dans un premier temps sortir le modèle de données fiables, faible, pardon, parce qu'il pouvait compromettre la sécurité d'énormément de cités de systèmes informatiques. Donc, vous voyez quand même que Claude est prudent là-dessus sur la puissance de son modèle. Voit-à-dire tout premier change avec Claude. Alors là, bon, on peut le faire. Voilà, vous êtes inscrit. On va aller directement dans l'outil. Vous allez ici arriver sur l'interface. Comment puis-je vous aider? Vous avez tout simplement ici une fenêtre pour récrer à des choses. Alors là, pas de panique pour les personnes qui sont, qui ont un profil intermédiaire ou expérimenté. On passe par toutes les étapes. Est-ce que, explique-moi ici en 5 fois, par exemple, simple, ce qu'est ? Il y a générative avec un exemple concrets. On envoie et c'est tout simple. On a Claude qui nous répond. Alors là, j'ai mis au plus 5. Ne soyez pas surpris pareil. Moi, j'ai la version pro. D'ailleurs, pour la formation, je peux dire au plus 5, ça sert rien pour ces petites requêtes pour le moment. Instruction. Je passe sur sonnet 5 qui est très bien qui consomme moins de token. Donc, et là, on a une réponse. Tout simple, plus de basique. Vous voyez un petit peu comment ça fonctionne déjà pour votre premier prompt. Vous avez des petites indications ici. Donc, bonne réponse. Moves et vous pouvez lui soumettre. Pas en vrai, essayer pour avoir une autre réponse. Moves et pareil, il va réseiller ou lire à vote la réponse. Ou ici, copier tout simplement le bloc de réponse. Voilà, donc notre petit premier prompt ici, pour vérifier que tout fonctionne aussi. Donc, ça permet de vérifier que tout fonctionne aussi de votre côté et que, eh bien, vous avez aussi créé votre compte.

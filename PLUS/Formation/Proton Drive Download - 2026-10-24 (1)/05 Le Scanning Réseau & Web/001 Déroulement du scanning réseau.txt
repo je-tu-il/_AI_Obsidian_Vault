@@ -1,0 +1,59 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 001 Déroulement du scanning réseau.mp4
+# Généré le : 2026-10-26 16:50:43 via Faster-Whisper (base)
+# Durée audio : 04:06 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Nous aillivons à présent à la deuxième étape du haking etique qui est le scanning réseau.
+[00:04 -> 00:09] Il suit l'étape de la reconnaissance et se base donc sur les informations récupérées précédemment.
+[00:09 -> 00:14] Dans cette phase, on cherche plus d'informations par rapport à ce qu'on a trouvé précédemment
+[00:14 -> 00:16] et surtout des informations plus précises.
+[00:16 -> 00:21] Plus particulièrement, on cherche à des ports ouvertes sur les servers trouvés lors de l'étape de la reconnaissance.
+[00:21 -> 00:25] On va notamment chercher ce qu'on va scanner et comment on va le faire.
+[00:25 -> 00:28] On va chercher qu'elle servisse trop sur les servers en question.
+[00:28 -> 00:32] Par analogie, on peut imaginer un server comme un hôtel avec plusieurs portes.
+[00:32 -> 00:40] Chaque porte permet d'accéder à une chambre donnée, mais aussi à un émanciel local de stockage ou un bureau du responsable, etc.
+[00:40 -> 00:45] Ces ports sont l'équivalent des ports sur un server qui permettent de se connecter à un service donné.
+[00:45 -> 00:53] En l'occurrence, on peut avoir le port numéro 80 pour les connections web, le port 25 pour les emails, etc.
+[00:53 -> 00:58] On va également étudier le système d'exploitation utilisé pour faire fonctionner tous ces services
+[00:58 -> 01:05] et on va s'occuper des défenses qui sont en place, notamment pour savoir si elles sont bonnes et peuvent repérer des tentatives de scanning à réseau.
+[01:05 -> 01:10] On parle aussi des numérations, en tant que phase qui complète le scanning réseau.
+[01:10 -> 01:13] Disons que ce n'est pas forcément une phase appropriée en parler.
+[01:13 -> 01:16] On va la placer ici dans le cadre du scanning réseau.
+[01:16 -> 01:22] Et via l'énimération, on est très en fait des noms du tutoriel d'un système au service.
+[01:22 -> 01:28] On récupère des listes dans la récimile des noms de machine, des paramètres donnés, entre autres.
+[01:28 -> 01:33] Attention, cependant à ne pas tout ce qu'années par défaut sans réflexion et ciblage opréalable,
+[01:33 -> 01:41] il y a par exemple des plages d'adresse IP comme celle commençant par 128 et 128, qui sont réservés à l'armée américaine
+[01:41 -> 01:43] et il touché serait un peu risqué.
+[01:43 -> 01:48] En fait, jusqu'à présent, on a été dans une phase de reconnaissance généralement passives
+[01:48 -> 01:53] où on faisait que de récupérer des informations qu'on avait sous la main via Internet,
+[01:53 -> 01:57] mais à partir de maintenant, la recherche d'information devient plus active, plus volontaire
+[01:57 -> 02:04] et de se faire des défenses en place, risques de signaler les attentifs de scanning ou d'intrusions.
+[02:04 -> 02:08] Et c'est d'ailleurs une bonne chose pour tester notre première ligne de défense.
+[02:08 -> 02:13] Je devrais dire notre deuxième ligne de défense car on est déjà dans la phase 2 du hacking éthique.
+[02:13 -> 02:19] Alors on a différents types de scan. Je vais en parler de façon générale, même si on ne s'en sert pas toujours,
+[02:19 -> 02:24] on a le ping sweep qui permet d'identifier les machines qui répondent sur le réseau,
+[02:24 -> 02:30] le but même du ping étant justement de tester la connectivité des équipements informatiques.
+[02:30 -> 02:36] On a également le scan de port dont on a déjà parlé, on va s'intéresser ici au service qui écoute sur des ports redonnais,
+[02:36 -> 02:43] on ensuite le network mapping, la cartographie réseau qui permet de se représenter l'architecture réseau de l'entreprise
+[02:43 -> 02:48] en listant les machines et reboutes et on a l'OS, le providing system finger printing,
+[02:48 -> 02:53] où on cherche les systèmes d'exploitation utilisées comme dit précédemment là encore.
+[02:53 -> 02:57] Une note juridique avant de continuer, je les brille avant mentionner,
+[02:57 -> 03:03] le scanning réseau est souvent pris pour une action malveillante car elle est volontaire et vise à récupérer des informations
+[03:03 -> 03:06] précises sur une entreprise sur un serveur donné.
+[03:06 -> 03:10] On risque donc de faire réagir divers systèmes de détection d'intrusions,
+[03:10 -> 03:16] ce qui ne pose pas de problème si on a bien sûr les autorisations nécessaires et dans le cas contraire,
+[03:16 -> 03:19] bien ça risque de poser bien problème.
+[03:19 -> 03:25] Bien toujours de façon théorique, commence ce protège-tons en du scanning réseau pour cela on peut commencer par mettre en place un parfait,
+[03:25 -> 03:30] nous permettant justement d'autogiser ou de bloquer des ports, on en parlera plus tard.
+[03:30 -> 03:37] La règle de base qui peut être indépendante du parfait est de désactiver les ports ou les services non nutusés.
+[03:37 -> 03:43] Pour reprendre notre analogie de l'hôtel c'est comme si le local vélo était ouvert en permanence car il ne serait plus d'utiliser.
+[03:43 -> 03:47] L'air d'orientation c'est une porte d'entrée potentielle pour un camboyoleur.
+[03:47 -> 03:52] Et enfin on peut utiliser des idées, des intrusions d'attection de systèmes pour nous protéger.
+[03:52 -> 03:55] Ce sont des systèmes de détection d'attrusions tout simplement.
+[03:55 -> 04:01] Il y a un existre de plusieurs types, des systèmes de détection d'attrusions réseaux ou de détection d'attrusions systèmes ou même hybrids.
+[04:01 -> 04:07] On en traîne notamment le fameux idéat à réseau snort que nous verrons également plus tard.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Nous aillivons à présent à la deuxième étape du haking etique qui est le scanning réseau. Il suit l'étape de la reconnaissance et se base donc sur les informations récupérées précédemment. Dans cette phase, on cherche plus d'informations par rapport à ce qu'on a trouvé précédemment et surtout des informations plus précises. Plus particulièrement, on cherche à des ports ouvertes sur les servers trouvés lors de l'étape de la reconnaissance. On va notamment chercher ce qu'on va scanner et comment on va le faire. On va chercher qu'elle servisse trop sur les servers en question. Par analogie, on peut imaginer un server comme un hôtel avec plusieurs portes. Chaque porte permet d'accéder à une chambre donnée, mais aussi à un émanciel local de stockage ou un bureau du responsable, etc. Ces ports sont l'équivalent des ports sur un server qui permettent de se connecter à un service donné. En l'occurrence, on peut avoir le port numéro 80 pour les connections web, le port 25 pour les emails, etc. On va également étudier le système d'exploitation utilisé pour faire fonctionner tous ces services et on va s'occuper des défenses qui sont en place, notamment pour savoir si elles sont bonnes et peuvent repérer des tentatives de scanning à réseau. On parle aussi des numérations, en tant que phase qui complète le scanning réseau. Disons que ce n'est pas forcément une phase appropriée en parler. On va la placer ici dans le cadre du scanning réseau. Et via l'énimération, on est très en fait des noms du tutoriel d'un système au service. On récupère des listes dans la récimile des noms de machine, des paramètres donnés, entre autres. Attention, cependant à ne pas tout ce qu'années par défaut sans réflexion et ciblage opréalable, il y a par exemple des plages d'adresse IP comme celle commençant par 128 et 128, qui sont réservés à l'armée américaine et il touché serait un peu risqué. En fait, jusqu'à présent, on a été dans une phase de reconnaissance généralement passives où on faisait que de récupérer des informations qu'on avait sous la main via Internet, mais à partir de maintenant, la recherche d'information devient plus active, plus volontaire et de se faire des défenses en place, risques de signaler les attentifs de scanning ou d'intrusions. Et c'est d'ailleurs une bonne chose pour tester notre première ligne de défense. Je devrais dire notre deuxième ligne de défense car on est déjà dans la phase 2 du hacking éthique. Alors on a différents types de scan. Je vais en parler de façon générale, même si on ne s'en sert pas toujours, on a le ping sweep qui permet d'identifier les machines qui répondent sur le réseau, le but même du ping étant justement de tester la connectivité des équipements informatiques. On a également le scan de port dont on a déjà parlé, on va s'intéresser ici au service qui écoute sur des ports redonnais, on ensuite le network mapping, la cartographie réseau qui permet de se représenter l'architecture réseau de l'entreprise en listant les machines et reboutes et on a l'OS, le providing system finger printing, où on cherche les systèmes d'exploitation utilisées comme dit précédemment là encore. Une note juridique avant de continuer, je les brille avant mentionner, le scanning réseau est souvent pris pour une action malveillante car elle est volontaire et vise à récupérer des informations précises sur une entreprise sur un serveur donné. On risque donc de faire réagir divers systèmes de détection d'intrusions, ce qui ne pose pas de problème si on a bien sûr les autorisations nécessaires et dans le cas contraire, bien ça risque de poser bien problème. Bien toujours de façon théorique, commence ce protège-tons en du scanning réseau pour cela on peut commencer par mettre en place un parfait, nous permettant justement d'autogiser ou de bloquer des ports, on en parlera plus tard. La règle de base qui peut être indépendante du parfait est de désactiver les ports ou les services non nutusés. Pour reprendre notre analogie de l'hôtel c'est comme si le local vélo était ouvert en permanence car il ne serait plus d'utiliser. L'air d'orientation c'est une porte d'entrée potentielle pour un camboyoleur. Et enfin on peut utiliser des idées, des intrusions d'attection de systèmes pour nous protéger. Ce sont des systèmes de détection d'attrusions tout simplement. Il y a un existre de plusieurs types, des systèmes de détection d'attrusions réseaux ou de détection d'attrusions systèmes ou même hybrids. On en traîne notamment le fameux idéat à réseau snort que nous verrons également plus tard.

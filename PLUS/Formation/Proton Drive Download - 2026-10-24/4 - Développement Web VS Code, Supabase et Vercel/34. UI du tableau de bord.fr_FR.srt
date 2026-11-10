@@ -1,0 +1,150 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.960
+Alors nous voilà maintenant, après avoir configuré notre projet, on a installé chat.cn,
+
+2
+00:00:06.960 --> 00:00:11.239
+on va maintenant créer notre première page du tableau de bord et on va comprendre à quoi
+
+3
+00:00:11.239 --> 00:00:19.600
+sert ici Drizzle. Nous allons demander à Cloud Code de construire notre page principale ici,
+
+4
+00:00:19.600 --> 00:00:26.879
+mais juste avant il faut que nous installions Drizzle ORM. Je vais vous expliquer à quoi ça
+
+5
+00:00:26.879 --> 00:00:32.040
+sert en fait. C'est au même titre que Supabase, donc Supabase c'est notre base de données,
+
+6
+00:00:32.040 --> 00:00:38.200
+mais pour que Cloud puisse parler à cette base on va pas écrire du langage SQL complexe. De
+
+7
+00:00:38.200 --> 00:00:46.080
+notre côté on va utiliser Drizzle, en fait c'est un ORM Object Relational Maper. Imaginez que
+
+8
+00:00:46.080 --> 00:00:51.680
+Supabase est une immense bibliothèque et que Drizzle est entre guillemets le bibliothécaire
+
+9
+00:00:51.680 --> 00:00:58.520
+qui connaît l'emplacement de chaque livre. En TypeScript on va lui dire simplement de
+
+10
+00:00:58.520 --> 00:01:04.519
+sélectionner et de trouver un livre précis. Donc ça va être très simple, Cloud va pouvoir lire
+
+11
+00:01:04.519 --> 00:01:10.400
+nos fichiers Drizzle pour comprendre exactement comment nos données sont rangées. Et sans
+
+12
+00:01:10.400 --> 00:01:16.720
+Drizzle, Cloud coderait en aveugle alors que là il va bien comprendre notre base de données.
+
+13
+00:01:17.680 --> 00:01:23.760
+Donc avant de continuer, avant de lancer Cloud dans cette modification, on va sauvegarder notre
+
+14
+00:01:23.760 --> 00:01:30.919
+travail de configuration. Donc on va faire une petite sauvegarde ici dans notre travail. Tout
+
+15
+00:01:30.919 --> 00:01:39.919
+à gauche regardez on a une petite barre verticale avec des icônes noires. D'ailleurs on retrouve
+
+16
+00:01:39.919 --> 00:01:45.360
+ici Cloud Code aussi tout en bas avec les différentes discussions qu'on a eues. On va
+
+17
+00:01:45.360 --> 00:01:52.040
+retrouver nos fichiers du projet, ici une petite barre de recherche, des extensions ici,
+
+18
+00:01:52.040 --> 00:02:00.040
+un endroit pour lancer des tests. Et nous ce qui va nous intéresser ici c'est Source Control. On
+
+19
+00:02:00.040 --> 00:02:12.800
+va cliquer dessus et on va taper mise en place, terminé. On va cliquer sur Commite et en fait
+
+20
+00:02:12.800 --> 00:02:19.559
+ici il va vous demander d'ouvrir, donc c'est une petite fenêtre vous demandant d'ouvrir Git en fait
+
+21
+00:02:19.559 --> 00:02:26.800
+pour pouvoir intégrer votre email et votre non utilisateur GitHub justement pour pouvoir
+
+22
+00:02:26.800 --> 00:02:37.559
+sauvegarder la première version de votre application. Là vous voyez vous avez un
+
+23
+00:02:37.559 --> 00:02:44.759
+message ici, donc please tell me who you are, run. Donc ici en fait vous envoyez la config,
+
+24
+00:02:44.759 --> 00:02:51.160
+donc l'instruction ici avec votre adresse email de votre GitHub. Ici vous envoyez ensuite votre
+
+25
+00:02:51.160 --> 00:02:57.000
+nom d'utilisateur, donc entre guillemets ici le nom d'utilisateur GitHub utilisé. Et ensuite vous
+
+26
+00:02:57.000 --> 00:03:01.839
+allez pouvoir justement cliquer sur le petit bouton Commite justement pour envoyer vos données
+
+27
+00:03:02.320 --> 00:03:08.720
+vers Git. Donc ça permet ici de sauvegarder des versions de votre projet, à savoir ici
+
+28
+00:03:08.720 --> 00:03:14.160
+donc on a terminé tout ce qui est mis en place. Et on va pouvoir justement publier la branche
+
+29
+00:03:14.160 --> 00:03:24.160
+directement dans Git. Vous prenez ici les différents codes, vous allez dans le terminal
+
+30
+00:03:24.160 --> 00:03:33.800
+et en fait vous allez remplir ici simplement votre email ici et votre nom d'utilisateur
+
+31
+00:03:33.800 --> 00:03:42.759
+GitHub ensuite. Donc nous on va s'attarder maintenant sur la création de la page. Alors
+
+32
+00:03:42.759 --> 00:03:53.000
+de la page principale, donc je vais ouvrir ici un nouveau terminal comme ceci. Alors on peut
+
+33
+00:03:53.000 --> 00:04:00.160
+aussi commencer directement par un petit, alors si j'utilise je vais mettre Cloud, on va mettre
+
+34
+00:04:00.160 --> 00:04:09.919
+Clear ici. Donc là no content. Donc là on est bon. Là on va repartir de zéro. Donc on va lui
+
+35
+00:04:09.919 --> 00:04:19.519
+demander ici de créer notre page dashboard. Donc créer une page dashboard avec un sélecteur de
+
+36
+00:04:19.519 --> 00:04:33.760
+date, calendrier. Par défaut, elle affiche donc la date du jour et cette page doit charger toutes
+
+37
+00:04:33.760 --> 00:04:46.279
+mes tâches enregistrées pour la date. Là on va appuyer sur entrée.
+

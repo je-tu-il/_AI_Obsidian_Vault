@@ -1,0 +1,83 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 006 Les logiciels Rogues (faux antivirus, fausses applicationsetc).mp4
+# Généré le : 2026-10-26 17:07:29 via Faster-Whisper (base)
+# Durée audio : 06:59 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:06] Par l'on des logiciels ROG. Les logiciels ROG sont des programmes qui font croire aux
+[00:06 -> 00:11] intens nôtes qu'un logiciel malveillant est présent sur leur PC. Alors on est ici
+[00:11 -> 00:16] on parle de logiciels et de PC mais un ROG du manière générale peut être une publicité,
+[00:16 -> 00:22] ça peut être une application sur un mobile, etc. On se parlera uniquement ici des logiciels
+[00:22 -> 00:27] mais il faut savoir qu'il y a plein d'autres types de ROG. Le but pourtant et le même
+[00:27 -> 00:32] c'est obtenir de l'argent ou éventuellement un service. Principalement on vous demandera
+[00:32 -> 00:37] de payer telle hôtel sombre d'argent pour réparer des problèmes imaginaires pour
+[00:37 -> 00:43] supprimer des virus imaginaires. Pour se faire bien entendu le programme va jouer sur les
+[00:43 -> 00:48] émotions. Il va par exemple nous faire peur en nous indiquant qu'il y a des milliers
+[00:48 -> 00:54] de virus que nous donnions déjà été dérobés etc. Tout ça est bien sûr que moins
+[00:54 -> 00:57] on s'en mange juste pour nous faire croire qu'il y a un gros problème et qu'il faut
+[00:57 -> 01:02] absolument payer l'heure soi-disant en solution miracle pour résoudre nos problèmes.
+[01:02 -> 01:10] Alors les pirates utilisent pour cela diverses stratégmes donc le malverte isine qu'on
+[01:10 -> 01:16] l'a vu, il y a aussi le span, éventuellement le blackout et si-o. Donc ça consiste à faire
+[01:16 -> 01:22] de l'optimisation pour les moteurs de recherche afin d'apparaître en tête de liste des résultats
+[01:22 -> 01:27] de recherche potentiellement devant les applications légitimes pour se faire passer soit
+[01:27 -> 01:32] pour eux, soit pour une meilleure alternative dans le but de la encore de faire installer
+[01:32 -> 01:38] leur programme à un maximum de monde et de obtenir de l'argent en se faisant. Alors un
+[01:38 -> 01:45] premier exemple de logiciels ROG et bien le voici avec Fink Point qui résemble on va
+[01:45 -> 01:52] dire un logiciel anti-virus classique avec beaucoup beaucoup de problèmes qui trouve
+[01:52 -> 01:57] bizarrement sur notre ordinateur tandis que notre anti-virus classique ne trouve pas ces problèmes
+[01:57 -> 02:04] et il nous demande donc de faire un scan etc. Ici tout semble corrects jusqu'au moment où on
+[02:04 -> 02:11] fait le scan on trouve tous nos problèmes et on doit bizarrement payer pour les résoudre alors
+[02:11 -> 02:17] que ces problèmes n'existent encore une fois pas du tout. Un autre message d'erreurs qui pourrait
+[02:17 -> 02:23] apparaître donc avec Windows donc sur l'isant Windows qui aurait détecté plusieurs virus sur
+[02:23 -> 02:28] notre ordinateur et qui ne faut absolument les supprimer entre les charges en super anti-virus
+[02:28 -> 02:34] en question qui va miraculeusement nous guérir de tous les problèmes mais pour une modix
+[02:34 -> 02:40] somme de 59 euros par mois. Alors un deuxième exemple j'avais réalisé il y a déjà quelques temps,
+[02:40 -> 02:48] je tenais à vous le montrer ici aussi. Le voici où il s'agirait par exemple d'un site web avec
+[02:48 -> 02:54] une publicité par exemple qui nous manerait à ce type de site où on dit que un scan de programme
+[02:54 -> 02:59] a été terminé ou que des menaces de manière générale ont été trouvées suite à une analyse ou
+[02:59 -> 03:05] suite à un test divers avec éventuellement des messages d'alerte qui s'affichent et qui nous
+[03:05 -> 03:10] bloque l'accès à l'oppage. Si maintenant c'était une application mobile mais il y a un pour
+[03:10 -> 03:16] être très bien complètement bloqué avec un téléphone qui vibre etc. J'ai même vu des pages web avec
+[03:16 -> 03:22] une femme qui expliquait attention votre ordinateur a été pirrataire, veillé télécharger le super
+[03:22 -> 03:26] programme anti-virus, aussitôt que possible, il fait très attention vos données personnelles sont
+[03:26 -> 03:32] etc etc. Et donc la surfe tout le temps lorsqu'on clique pour résoudre les problèmes comme je dis c'est
+[03:32 -> 03:37] ici qu'on se fait avoir, c'est ici qu'on paye et qu'on t'écharge quelque chose qui résoude des
+[03:37 -> 03:49] problèmes imaginaires. Alors comment repérer c'est logiciel à l'erreug et bien habituellement quand on l'a
+[03:49 -> 03:53] vu il y a des messages d'infection qui sont plus nombreux. On a beaucoup de problèmes, beaucoup de virus
+[03:54 -> 04:00] qui sont soit disant à Paris ce notre ordinateur assez rapidement. C'est un premier signe, on a ensuite
+[04:00 -> 04:05] des messages qui sont donc très marketing avec des éléments visuels comme on a vu des téléphones qui
+[04:05 -> 04:12] vibrent, des boutons rouges qui clignot etc. C'est vraiment très direct, c'est très d'orienter et
+[04:12 -> 04:19] très bien pensé pour nous faire télécharger au plus vite l'application ROG. On a pourtant des interfaces
+[04:19 -> 04:24] ou des messages qui paraissent peu professionnels. Peut-être qu'avec l'exemple précédent avec
+[04:24 -> 04:29] FingPoint où vous êtes rendu compte que c'était peut-être un petit peu illégitime puisque l'application
+[04:29 -> 04:34] était un petit peu, on va dire fait vite fait bien fait, c'était pas forcément quelque chose qui
+[04:34 -> 04:39] paraissait être professionnel. Parfois on trouve également des fautes d'orthographe ou des erreurs
+[04:39 -> 04:45] évidentes que des entreprises ne ferait pas et qui nous mettent directement sur la piste du logiciel
+[04:46 -> 04:51] Rouges. Un autre point facile à repérer c'est lorsqu'on a rien fait spécial pour recevoir
+[04:51 -> 04:56] ce type de message. Si par exemple on visite un site web et qu'on se trouve tout d'un coup avec un
+[04:56 -> 05:02] message qui nous indique que nous donnais où on était de dérobé ou qu'on s'est retrouvé avec 2000
+[05:02 -> 05:08] virus, bien que possible c'est tout de même très rare et pour le coup c'est un message qui peut
+[05:08 -> 05:15] paraître assez facilement suspect. Alors comment on fait pour se protéger de ces logisels Rouges ?
+[05:16 -> 05:21] Si jamais vous avez payé, vous pouvez faire opposition à un paiement, à un prélèvement. Il faut
+[05:21 -> 05:27] savoir aussi que les banques elles-mêmes et peut-être même la justice limitent eux-mêmes les
+[05:27 -> 05:34] utilisations de compte bancaire et de compte, on va dire paypal pour ces personnes lorsqu'on
+[05:34 -> 05:40] a été repérée mais l'idéal c'est comme dit de faire opposition vous-même si jamais vous avez été
+[05:40 -> 05:46] prélevée pour ce type de logisels Rouges. Il faut également connaître les logisels légitimes,
+[05:46 -> 05:51] non seulement le look du site peut paraître peu professionnel, le site peut-être uniquement en anglais ou
+[05:51 -> 05:57] mal traduit avec pas de mention légale, pas de numéro si rétou, en tout cas pas de informations
+[05:57 -> 06:04] qui prouve que l'entreprise existe vraiment. Donc ça encore c'est un bon signe pour voir que
+[06:05 -> 06:10] telle telle logiselle n'est pas légitime, encore quelquefois se méfiez, on peut très bien faire,
+[06:10 -> 06:14] on peut très bien créer ces mention légales et faire en sorte que tout se passe bien avec une très belle
+[06:14 -> 06:20] traduction donc c'est un point à observer mais ça n'a garantie pas non plus qu'on est sur un site
+[06:20 -> 06:26] absolument légitime et bien sûr, réfléchir avant d'agir si on voit qu'un site ou qu'un programme
+[06:26 -> 06:32] nous indique telle telle quantité de virus, de programme malveillant et qui nous propose de télécharger
+[06:32 -> 06:37] quelque chose ou en tout cas de payer quelque chose pour supprimer les programmes puisque on va pas
+[06:37 -> 06:42] forcément payer, on peut aussi nous demander d'installer un antivirus gratuit, un antivirus gratuit en
+[06:42 -> 06:49] question, serait un programme malveillant. Donc dès lors ce qu'on nous dit qu'on a déménasse et qu'on
+[06:49 -> 06:53] nous demande de faire une action par rapport à ça, de télécharger quelque chose, de payer, il faut faire
+[06:53 -> 06:57] très attention à ce que c'est, éventuellement se renseigner avant, demander dans son storage si jamais
+[06:57 -> 06:59] on a des doutes.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Par l'on des logiciels ROG. Les logiciels ROG sont des programmes qui font croire aux intens nôtes qu'un logiciel malveillant est présent sur leur PC. Alors on est ici on parle de logiciels et de PC mais un ROG du manière générale peut être une publicité, ça peut être une application sur un mobile, etc. On se parlera uniquement ici des logiciels mais il faut savoir qu'il y a plein d'autres types de ROG. Le but pourtant et le même c'est obtenir de l'argent ou éventuellement un service. Principalement on vous demandera de payer telle hôtel sombre d'argent pour réparer des problèmes imaginaires pour supprimer des virus imaginaires. Pour se faire bien entendu le programme va jouer sur les émotions. Il va par exemple nous faire peur en nous indiquant qu'il y a des milliers de virus que nous donnions déjà été dérobés etc. Tout ça est bien sûr que moins on s'en mange juste pour nous faire croire qu'il y a un gros problème et qu'il faut absolument payer l'heure soi-disant en solution miracle pour résoudre nos problèmes. Alors les pirates utilisent pour cela diverses stratégmes donc le malverte isine qu'on l'a vu, il y a aussi le span, éventuellement le blackout et si-o. Donc ça consiste à faire de l'optimisation pour les moteurs de recherche afin d'apparaître en tête de liste des résultats de recherche potentiellement devant les applications légitimes pour se faire passer soit pour eux, soit pour une meilleure alternative dans le but de la encore de faire installer leur programme à un maximum de monde et de obtenir de l'argent en se faisant. Alors un premier exemple de logiciels ROG et bien le voici avec Fink Point qui résemble on va dire un logiciel anti-virus classique avec beaucoup beaucoup de problèmes qui trouve bizarrement sur notre ordinateur tandis que notre anti-virus classique ne trouve pas ces problèmes et il nous demande donc de faire un scan etc. Ici tout semble corrects jusqu'au moment où on fait le scan on trouve tous nos problèmes et on doit bizarrement payer pour les résoudre alors que ces problèmes n'existent encore une fois pas du tout. Un autre message d'erreurs qui pourrait apparaître donc avec Windows donc sur l'isant Windows qui aurait détecté plusieurs virus sur notre ordinateur et qui ne faut absolument les supprimer entre les charges en super anti-virus en question qui va miraculeusement nous guérir de tous les problèmes mais pour une modix somme de 59 euros par mois. Alors un deuxième exemple j'avais réalisé il y a déjà quelques temps, je tenais à vous le montrer ici aussi. Le voici où il s'agirait par exemple d'un site web avec une publicité par exemple qui nous manerait à ce type de site où on dit que un scan de programme a été terminé ou que des menaces de manière générale ont été trouvées suite à une analyse ou suite à un test divers avec éventuellement des messages d'alerte qui s'affichent et qui nous bloque l'accès à l'oppage. Si maintenant c'était une application mobile mais il y a un pour être très bien complètement bloqué avec un téléphone qui vibre etc. J'ai même vu des pages web avec une femme qui expliquait attention votre ordinateur a été pirrataire, veillé télécharger le super programme anti-virus, aussitôt que possible, il fait très attention vos données personnelles sont etc etc. Et donc la surfe tout le temps lorsqu'on clique pour résoudre les problèmes comme je dis c'est ici qu'on se fait avoir, c'est ici qu'on paye et qu'on t'écharge quelque chose qui résoude des problèmes imaginaires. Alors comment repérer c'est logiciel à l'erreug et bien habituellement quand on l'a vu il y a des messages d'infection qui sont plus nombreux. On a beaucoup de problèmes, beaucoup de virus qui sont soit disant à Paris ce notre ordinateur assez rapidement. C'est un premier signe, on a ensuite des messages qui sont donc très marketing avec des éléments visuels comme on a vu des téléphones qui vibrent, des boutons rouges qui clignot etc. C'est vraiment très direct, c'est très d'orienter et très bien pensé pour nous faire télécharger au plus vite l'application ROG. On a pourtant des interfaces ou des messages qui paraissent peu professionnels. Peut-être qu'avec l'exemple précédent avec FingPoint où vous êtes rendu compte que c'était peut-être un petit peu illégitime puisque l'application était un petit peu, on va dire fait vite fait bien fait, c'était pas forcément quelque chose qui paraissait être professionnel. Parfois on trouve également des fautes d'orthographe ou des erreurs évidentes que des entreprises ne ferait pas et qui nous mettent directement sur la piste du logiciel Rouges. Un autre point facile à repérer c'est lorsqu'on a rien fait spécial pour recevoir ce type de message. Si par exemple on visite un site web et qu'on se trouve tout d'un coup avec un message qui nous indique que nous donnais où on était de dérobé ou qu'on s'est retrouvé avec 2000 virus, bien que possible c'est tout de même très rare et pour le coup c'est un message qui peut paraître assez facilement suspect. Alors comment on fait pour se protéger de ces logisels Rouges ? Si jamais vous avez payé, vous pouvez faire opposition à un paiement, à un prélèvement. Il faut savoir aussi que les banques elles-mêmes et peut-être même la justice limitent eux-mêmes les utilisations de compte bancaire et de compte, on va dire paypal pour ces personnes lorsqu'on a été repérée mais l'idéal c'est comme dit de faire opposition vous-même si jamais vous avez été prélevée pour ce type de logisels Rouges. Il faut également connaître les logisels légitimes, non seulement le look du site peut paraître peu professionnel, le site peut-être uniquement en anglais ou mal traduit avec pas de mention légale, pas de numéro si rétou, en tout cas pas de informations qui prouve que l'entreprise existe vraiment. Donc ça encore c'est un bon signe pour voir que telle telle logiselle n'est pas légitime, encore quelquefois se méfiez, on peut très bien faire, on peut très bien créer ces mention légales et faire en sorte que tout se passe bien avec une très belle traduction donc c'est un point à observer mais ça n'a garantie pas non plus qu'on est sur un site absolument légitime et bien sûr, réfléchir avant d'agir si on voit qu'un site ou qu'un programme nous indique telle telle quantité de virus, de programme malveillant et qui nous propose de télécharger quelque chose ou en tout cas de payer quelque chose pour supprimer les programmes puisque on va pas forcément payer, on peut aussi nous demander d'installer un antivirus gratuit, un antivirus gratuit en question, serait un programme malveillant. Donc dès lors ce qu'on nous dit qu'on a déménasse et qu'on nous demande de faire une action par rapport à ça, de télécharger quelque chose, de payer, il faut faire très attention à ce que c'est, éventuellement se renseigner avant, demander dans son storage si jamais on a des doutes.

@@ -1,0 +1,740 @@
+1
+00:00:00,000 --> 00:00:04,000
+Je vous retrouve dans cette vidéo pour vous présenter cette fois ci un outil de reconnaissance en ligne
+
+2
+00:00:04,000 --> 00:00:08,000
+de commande qui s'appelle Recon Angie Recon Angie en anglais.
+
+3
+00:00:09,000 --> 00:00:12,000
+C'est un outil permettant d'automatiser certaines tâches de reconnaissance.
+
+4
+00:00:12,000 --> 00:00:17,000
+En d'autres termes, au lieu d'aller sur Google et sur divers sites pour rechercher diverses informations
+
+5
+00:00:17,000 --> 00:00:23,000
+manuellement, on va utiliser l'automatisme du programme pour accélérer nos recherches sans réinventer
+
+6
+00:00:23,000 --> 00:00:24,000
+la roue.
+
+7
+00:00:24,000 --> 00:00:28,000
+Cette vidéo est une mise à jour de la précédente qui est devenue obsolète suite à la mise à jour de
+
+8
+00:00:28,000 --> 00:00:29,000
+cet outil.
+
+9
+00:00:29,000 --> 00:00:35,000
+Il est donc à noter que Recon Angie, comme n'importe quel outil du cours, est susceptible de changer
+
+10
+00:00:35,000 --> 00:00:36,000
+à l'avenir.
+
+11
+00:00:36,000 --> 00:00:39,000
+Si c'est le cas, n'hésitez pas à le signaler pour que je mette la vidéo à jour.
+
+12
+00:00:41,000 --> 00:00:48,000
+Donc pour le lancer c'est très simple on tape la commande rincon tiret ng puis entrée.
+
+13
+00:00:48,000 --> 00:00:51,000
+Et nous voici sur le menu principal de l'application.
+
+14
+00:00:51,000 --> 00:00:54,000
+Vous avez pour commencer la commande help!
+
+15
+00:00:54,000 --> 00:00:56,000
+Pour accéder aux informations d'aide.
+
+16
+00:00:56,000 --> 00:01:01,000
+Vous pouvez dès lors voir les commandes à notre disposition et taper à nouveau.
+
+17
+00:01:01,000 --> 00:01:01,000
+Help!
+
+18
+00:01:01,000 --> 00:01:03,000
+Suivi du nom d'une commande si besoin.
+
+19
+00:01:04,000 --> 00:01:08,000
+Par exemple Help Market place en l'occurrence ici.
+
+20
+00:01:08,000 --> 00:01:13,000
+A seul aide qu'on vous propose, c'est l'utilisation de la commande Marketplace avec les paramètres
+
+21
+00:01:13,000 --> 00:01:16,000
+infos, install refresh, et cetera.
+
+22
+00:01:17,000 --> 00:01:21,000
+On va en fait utiliser divers modules dans Recon Hanger et ils ne sont pas installés par défaut.
+
+23
+00:01:22,000 --> 00:01:24,000
+Ce n'est pas grave, on va tous les installer comme ça.
+
+24
+00:01:24,000 --> 00:01:29,000
+Ça sera fait et on utilise donc la commande marketplace install.
+
+25
+00:01:30,000 --> 00:01:34,000
+Et vous voyez que si je tape juste cette commande, on nous dit de préciser ce que l'on veut installer.
+
+26
+00:01:34,000 --> 00:01:39,000
+Par exemple, on peut installer un module spécifique uniquement en donnant son nom ou on peut tous les
+
+27
+00:01:39,000 --> 00:01:40,000
+installer avec ALL.
+
+28
+00:01:41,000 --> 00:01:44,000
+Très bien, on rajoute donc all à la fin et reconnait.
+
+29
+00:01:44,000 --> 00:01:47,000
+J'ai installe dorénavant tous ces modules.
+
+30
+00:01:49,000 --> 00:01:50,000
+Ce n'est pas grave.
+
+31
+00:01:50,000 --> 00:01:54,000
+Si vous avez des messages en rouge, c'est parce que certains modules demandent des clés d API pour
+
+32
+00:01:54,000 --> 00:01:58,000
+les services que l'outil peut utiliser, par exemple Flickr ou Google.
+
+33
+00:01:58,000 --> 00:02:01,000
+Vous voyez que c'est chaque fois des clés d API qu'on peut lui donner.
+
+34
+00:02:01,000 --> 00:02:05,000
+Vont pouvoir les utiliser plus tard pour les donner au programme.
+
+35
+00:02:05,000 --> 00:02:06,000
+Plus tard si besoin.
+
+36
+00:02:07,000 --> 00:02:09,000
+Je fais controles l pour y voir plus clair.
+
+37
+00:02:10,000 --> 00:02:16,000
+Maintenant que nos modules sont installés, on va pouvoir les lister avec la commande module search.
+
+38
+00:02:16,000 --> 00:02:18,000
+N'oubliez pas le s a module.
+
+39
+00:02:18,000 --> 00:02:21,000
+Voici donc les divers modules de Recon Angie.
+
+40
+00:02:21,000 --> 00:02:23,000
+On va commencer par là haut.
+
+41
+00:02:24,000 --> 00:02:31,000
+On a les modules de Découverte Discovery pour découvrir des fichiers données, on a des modules d'exploitation,
+
+42
+00:02:31,000 --> 00:02:34,000
+des modules de reconnaissance et des modules divers.
+
+43
+00:02:34,000 --> 00:02:39,000
+Commençons donc par les modules de découverte et plus particulièrement, on va utiliser le module Cash
+
+44
+00:02:39,000 --> 00:02:40,000
+Snoop.
+
+45
+00:02:40,000 --> 00:02:46,000
+Celui ci se sert des serveurs DNS pour récupérer des sites visités il y a peu de temps par des utilisateurs
+
+46
+00:02:46,000 --> 00:02:48,000
+des dix serveurs DNS.
+
+47
+00:02:48,000 --> 00:02:52,000
+Alors pour comprendre cela, il faut commencer par les bases de DNS.
+
+48
+00:02:52,000 --> 00:02:56,000
+DNS permet en fait de convertir un nom de domaine en adresses IP.
+
+49
+00:02:57,000 --> 00:03:01,000
+C'est pratique pour nous éviter de nous souvenir de toutes les adresses IP de tous les sites.
+
+50
+00:03:01,000 --> 00:03:06,000
+Nous on préfère gogole fr que 173.124 points je ne sais quoi.
+
+51
+00:03:06,000 --> 00:03:08,000
+Et pareil pour Facebook et pour tous les autres sites.
+
+52
+00:03:09,000 --> 00:03:15,000
+C'est là que DNS intervient justement pour faire comprendre aux différents systèmes informatiques qui
+
+53
+00:03:15,000 --> 00:03:18,000
+eux veulent des adresses IP ce que l'internaute cherche à faire.
+
+54
+00:03:18,000 --> 00:03:21,000
+Et des serveurs DNS sont précisément ce rôle.
+
+55
+00:03:21,000 --> 00:03:27,000
+Le truc, c'est que ces serveurs DNS utilisent des cache pour ne pas avoir à rechercher l'information
+
+56
+00:03:27,000 --> 00:03:32,000
+100 fois par seconde à chaque fois qu'un utilisateur demande un nom de domaine, surtout si cette information
+
+57
+00:03:32,000 --> 00:03:33,000
+change peu.
+
+58
+00:03:33,000 --> 00:03:37,000
+Ils gardent donc une liste des sites visités par les internautes qui utilisent ce serveur DNS.
+
+59
+00:03:38,000 --> 00:03:44,000
+Et de ce fait, si vous tapez Google fr, le serveur DNS que vous utilisez, que votre système utilise
+
+60
+00:03:44,000 --> 00:03:48,000
+ira plus vite et fera le raccourci en cherchant directement l'adresse IP dans son cache.
+
+61
+00:03:49,000 --> 00:03:52,000
+A quoi cela nous sert dans le cadre de Recon Angie?
+
+62
+00:03:52,000 --> 00:03:58,000
+Eh bien, cela nous sert par exemple à récupérer les sites qui ont été visités récemment, soit manuellement,
+
+63
+00:03:58,000 --> 00:04:00,000
+soit automatiquement et par automatiquement.
+
+64
+00:04:00,000 --> 00:04:05,000
+On pense par exemple à divers logiciels qui font des mises à jour automatiques en se connectant à un
+
+65
+00:04:05,000 --> 00:04:06,000
+serveur distant.
+
+66
+00:04:06,000 --> 00:04:08,000
+Et cela notamment chez les antivirus.
+
+67
+00:04:09,000 --> 00:04:14,000
+Ce module permet donc par exemple de savoir quels antivirus sont utilisés par les utilisateurs de ces
+
+68
+00:04:14,000 --> 00:04:15,000
+serveurs DNS.
+
+69
+00:04:16,000 --> 00:04:21,000
+Et maintenant, ce n'est pas si facile que ça non plus, car les serveurs DNS sont souvent publics.
+
+70
+00:04:21,000 --> 00:04:26,000
+Par exemple, si vous utilisez celui de votre fournisseur d'accès, il est partagé avec d'autres internautes.
+
+71
+00:04:26,000 --> 00:04:29,000
+Même chose avec celui d'un serveur d'un service VPN.
+
+72
+00:04:30,000 --> 00:04:35,000
+Il y a cependant des serveurs DNS privés également, appartenant par exemple à une entreprise donnée.
+
+73
+00:04:35,000 --> 00:04:40,000
+Et ce deuxième cas est intéressant pour nous car on peut vraiment connaître quels sites et potentiellement
+
+74
+00:04:40,000 --> 00:04:44,000
+quels logiciels sont utilisés au sein de l'entreprise en question.
+
+75
+00:04:45,000 --> 00:04:49,000
+On arrête la théorie et on va tout de suite voir comment tout cela fonctionne.
+
+76
+00:04:49,000 --> 00:04:56,000
+Pour utiliser un module, on tape la commande Module load suivi du nom du module, du chemin du module
+
+77
+00:04:56,000 --> 00:04:57,000
+précisément.
+
+78
+00:04:57,000 --> 00:05:02,000
+Ici je tape donc Discovery et je peux appuyer sur tabulation pour auto compléter.
+
+79
+00:05:02,000 --> 00:05:05,000
+Puis je me rends dans iPhoto, disclosure cash.
+
+80
+00:05:05,000 --> 00:05:08,000
+Snoop et on est ainsi entrés dans le module.
+
+81
+00:05:09,000 --> 00:05:12,000
+On entre désormais la commande options avec un S.
+
+82
+00:05:12,000 --> 00:05:18,000
+La liste pour voir les options de ce module et vous y voyez le nom de l'option ligne par ligne avec
+
+83
+00:05:18,000 --> 00:05:23,000
+sa valeur actuelle si elle est requise ou non pour lancer le module et sa description.
+
+84
+00:05:24,000 --> 00:05:29,000
+On doit donc fournir les deux options, la première étant naturellement les noms de domaine à observer
+
+85
+00:05:29,000 --> 00:05:32,000
+sous forme de fichier avec un domaine par ligne.
+
+86
+00:05:32,000 --> 00:05:37,000
+Et la deuxième, c'est l'adresse IP du serveur de noms autoritaire, en l'occurrence du serveur DNS
+
+87
+00:05:37,000 --> 00:05:38,000
+ciblé.
+
+88
+00:05:38,000 --> 00:05:44,000
+On va à présent de définir ces options alors que la commande options set suivi du nom de celle ci.
+
+89
+00:05:44,000 --> 00:05:55,000
+Donc Name server et mettons par exemple celle d'un logiciel VPN qui est 162.100 59.20 4.80.
+
+90
+00:05:56,000 --> 00:05:59,000
+Je ne touche pas au fichier qui est déjà préremplie par défaut.
+
+91
+00:05:59,000 --> 00:06:02,000
+Libre à vous de changer ou d'y ajouter les noms de domaine.
+
+92
+00:06:02,000 --> 00:06:07,000
+Si vous le voulez, il contient en fait plusieurs noms de domaines d'antivirus connus par défaut.
+
+93
+00:06:08,000 --> 00:06:10,000
+On lance enfin le module avec Run.
+
+94
+00:06:16,000 --> 00:06:23,000
+Et là, vous pouvez voir avec Snoop et avec la petite étoile verte les antivirus qui ont été contactés
+
+95
+00:06:23,000 --> 00:06:24,000
+via ce serveur DNS.
+
+96
+00:06:25,000 --> 00:06:28,000
+En l'occurence, vous voyez qu'on a du Sophos, on a un petit peu tout.
+
+97
+00:06:28,000 --> 00:06:33,000
+En fait on a du Avast, Kaspersky, et cetera et cela concerne donc uniquement sept adresses IP de ce
+
+98
+00:06:33,000 --> 00:06:34,000
+serveur DNS.
+
+99
+00:06:35,000 --> 00:06:39,000
+Avec les domaines qui ont été récupérés depuis le fichier qui était ici a v?
+
+100
+00:06:39,000 --> 00:06:39,000
+Domaine.
+
+101
+00:06:39,000 --> 00:06:39,000
+Liste.
+
+102
+00:06:40,000 --> 00:06:43,000
+On pourrait donc changer ce fichier et mettre n'importe quoi à la place.
+
+103
+00:06:43,000 --> 00:06:48,000
+En tout cas, vous voyez que ça a bel et bien fonctionné et on a trouvé qu'il y a un petit peu un mix
+
+104
+00:06:48,000 --> 00:06:50,000
+d'antivirus utilisé pour ce serveur DNS.
+
+105
+00:06:50,000 --> 00:06:54,000
+On n'y a donc pas beaucoup d'informations importantes et très intéressantes pour le coup.
+
+106
+00:06:54,000 --> 00:06:57,000
+Mais vous voyez à présent comment le module fonctionne.
+
+107
+00:06:57,000 --> 00:07:04,000
+Je fais un nouveau contrôle L pour revenir à un terminal un peu plus nettoyé et je fais la commande
+
+108
+00:07:04,000 --> 00:07:07,000
+back pour revenir pour ressortir du module cash.
+
+109
+00:07:07,000 --> 00:07:10,000
+Snoopy vous voyez que je suis revenu dans défault.
+
+110
+00:07:10,000 --> 00:07:17,000
+OK, on va lister les modules avec module Search et puis on va utiliser pourquoi pas le deuxième de
+
+111
+00:07:17,000 --> 00:07:19,000
+la partie Discovery.
+
+112
+00:07:19,000 --> 00:07:21,000
+Alors je vais aller un peu plus vite maintenant avec.
+
+113
+00:07:22,000 --> 00:07:26,000
+On va donc utiliser module load discovery interesting feeds.
+
+114
+00:07:27,000 --> 00:07:29,000
+On refait Options list.
+
+115
+00:07:30,000 --> 00:07:34,000
+Ce module nous permet de récupérer des fichiers intéressants via Google.
+
+116
+00:07:34,000 --> 00:07:36,000
+C'est ce que je disais au début de la vidéo.
+
+117
+00:07:36,000 --> 00:07:40,000
+L'outil accélère nos tâches de recherche, notamment dans ce type de module.
+
+118
+00:07:40,000 --> 00:07:42,000
+Je vais vous montrer quand même rapidement comment cela fonctionne.
+
+119
+00:07:43,000 --> 00:07:48,000
+On va essayer de découvrir des fichiers intéressants sur le blog du hacker étant donné que le site est
+
+120
+00:07:48,000 --> 00:07:49,000
+en https.
+
+121
+00:07:50,000 --> 00:07:55,000
+On va commencer par définir le port 443 avec https.
+
+122
+00:08:00,000 --> 00:08:00,000
+Et la source.
+
+123
+00:08:00,000 --> 00:08:02,000
+C'est www podclub.ch.
+
+124
+00:08:02,000 --> 00:08:04,000
+Le blog du Hacker fr.
+
+125
+00:08:07,000 --> 00:08:09,000
+Puis on fait un nouveau run.
+
+126
+00:08:10,000 --> 00:08:17,000
+Et vous y voyez ici une liste déjà aussi préremplie de pages Web ou de fichiers Web qui sont intéressants
+
+127
+00:08:17,000 --> 00:08:19,000
+dans le cadre de la reconnaissance.
+
+128
+00:08:19,000 --> 00:08:24,000
+Avec toujours la petite étoile verte qui nous dit que le site la page en question, le fichier en question
+
+129
+00:08:24,000 --> 00:08:25,000
+a été trouvé.
+
+130
+00:08:25,000 --> 00:08:26,000
+Et 400.
+
+131
+00:08:26,000 --> 00:08:30,000
+Car si ce n'est pas le cas, en fait, vous voyez qu'on cherche des consoles d'administrateur, des
+
+132
+00:08:31,000 --> 00:08:36,000
+sitemap pour afficher toutes les pages web d'un site ou encore le fichier robots txt dont on parlait
+
+133
+00:08:36,000 --> 00:08:39,000
+déjà dans l'une des vidéos précédentes.
+
+134
+00:08:40,000 --> 00:08:42,000
+Ces fichiers sont intéressants ensuite à observer.
+
+135
+00:08:42,000 --> 00:08:47,000
+Par exemple, avec le fichier robots txt, on peut trouver des pages qui sont exclues des moteurs de
+
+136
+00:08:47,000 --> 00:08:47,000
+recherche.
+
+137
+00:08:47,000 --> 00:08:50,000
+On peut se demander pourquoi elles sont exclues, peut être qu'elles sont privées.
+
+138
+00:08:50,000 --> 00:08:54,000
+Ici on peut lire tout, toute l'arborescence du site, etc.
+
+139
+00:08:54,000 --> 00:08:56,000
+Ce sont des comportements standards du web.
+
+140
+00:08:56,000 --> 00:09:00,000
+Il n'y a pas forcément de fichier privé très caché, mais potentiellement, vous voyez qu'on peut obtenir
+
+141
+00:09:00,000 --> 00:09:03,000
+là encore des informations intéressantes.
+
+142
+00:09:03,000 --> 00:09:09,000
+Bien faisant, pour finir un exemple d'un module de reconnaissance avec clé d API pour vous montrer
+
+143
+00:09:09,000 --> 00:09:12,000
+un petit peu plus en détail comment utiliser Recon NJ.
+
+144
+00:09:13,000 --> 00:09:15,000
+On va par exemple choisir.
+
+145
+00:09:18,000 --> 00:09:23,000
+Le module dans HOSTS host appelé VirusTotal.
+
+146
+00:09:25,000 --> 00:09:30,000
+On fait donc module load recon, slash, et cetera.
+
+147
+00:09:30,000 --> 00:09:35,000
+Au toast virustotal et on utilise Tab pour entrer dans VirusTotal.
+
+148
+00:09:35,000 --> 00:09:38,000
+Alors là, on peut également faire.
+
+149
+00:09:38,000 --> 00:09:38,000
+Info.
+
+150
+00:09:38,000 --> 00:09:39,000
+Je ne l'ai pas dit avant.
+
+151
+00:09:39,000 --> 00:09:43,000
+Cela permet de voir les options ainsi qu'une description du module.
+
+152
+00:09:43,000 --> 00:09:48,000
+En l'occurrence, celui ci nous permet d'interroger l'énorme base de données VirusTotal à l'aide d'une
+
+153
+00:09:48,000 --> 00:09:52,000
+clé d API pour trouver des noms de domaine liés à une adresse IP.
+
+154
+00:09:52,000 --> 00:09:56,000
+Mais avant de faire quoi que ce soit, il nous faut justement cette clé d'API.
+
+155
+00:09:56,000 --> 00:10:00,000
+Heureusement, elle est gratuite et cela en vaudra de même pour tous les modules qui demandent justement
+
+156
+00:10:00,000 --> 00:10:02,000
+d'avoir une clé d API.
+
+157
+00:10:03,000 --> 00:10:08,000
+En somme, Recon Anger permet d'utiliser un service tiers, mais pour utiliser ce service tiers, ce
+
+158
+00:10:08,000 --> 00:10:09,000
+n'est pas faisable.
+
+159
+00:10:09,000 --> 00:10:13,000
+En un clic, il faut d'abord générer une clé d'API sur ce service tiers.
+
+160
+00:10:13,000 --> 00:10:18,000
+On s'inscrit donc sur VirusTotal en créant un compte appelé Community.
+
+161
+00:10:18,000 --> 00:10:23,000
+Puis on se rend dans notre compte dans API Quiz et voici notre clé générée automatiquement.
+
+162
+00:10:24,000 --> 00:10:26,000
+La procédure est évidemment différente sur chaque site.
+
+163
+00:10:26,000 --> 00:10:28,000
+Je ne vais pas le faire pour chacun d'entre eux.
+
+164
+00:10:29,000 --> 00:10:34,000
+On va ensuite fournir cette clé dans Recon Angie avec Quiz AD et avec Tab.
+
+165
+00:10:34,000 --> 00:10:36,000
+Vous avez la liste des champs utilisables.
+
+166
+00:10:36,000 --> 00:10:41,000
+N'oublie pas de faire un espace après AD pour voir les différentes possibilités.
+
+167
+00:10:41,000 --> 00:10:46,000
+Nous, on veut VirusTotal et on donne ensuite la clé que j'ai déjà copié.
+
+168
+00:10:50,000 --> 00:10:54,000
+Vous avez également quiz liste pour voir vos clés de pays entrées.
+
+169
+00:10:54,000 --> 00:10:57,000
+Vous voyez qu'ici j'ai aussi mis une clé d'un pays fliqué.
+
+170
+00:10:57,000 --> 00:11:03,000
+Le module veut à présent un paramètre source un peu différent des autres car il peut être utilisé à
+
+171
+00:11:03,000 --> 00:11:04,000
+travers différents modules.
+
+172
+00:11:04,000 --> 00:11:09,000
+On nous dit en fait plus bas qu'il s'agit d'une adresse IP à fournir et qui va chercher les adresses
+
+173
+00:11:09,000 --> 00:11:15,000
+IP par défaut dans notre table host que l'on aura éventuellement rempli avec ce module ou avec un autre.
+
+174
+00:11:16,000 --> 00:11:17,000
+Nous on va justement faire option.
+
+175
+00:11:17,000 --> 00:11:26,000
+Cette source et fournir une seule adresse IP, par exemple celle de Google trouvé lors d'un Wyse qui
+
+176
+00:11:26,000 --> 00:11:31,000
+est 172.217 point 3.163.
+
+177
+00:11:31,000 --> 00:11:37,000
+Elle peut changer bien sûr chez vous et il n'est pas garanti que vous aurez la même chose à votre écran.
+
+178
+00:11:38,000 --> 00:11:43,000
+Puis on tape ren et là, la clé d'un pays est utilisée pour nous retourner des résultats.
+
+179
+00:11:44,000 --> 00:11:47,000
+Ici, vous voyez donc beaucoup de domaines appartenant bien entendu à Google.
+
+180
+00:11:47,000 --> 00:11:52,000
+Mais curieusement, d'autres domaines sont aussi présents dans la liste et sont peut être malveillants
+
+181
+00:11:53,000 --> 00:11:54,000
+dans le cadre d'une entreprise.
+
+182
+00:11:54,000 --> 00:12:00,000
+On pourrait aussi obtenir plus d'informations sur ladite adresse IP sur les domaines qui y sont liés.
+
+183
+00:12:00,000 --> 00:12:04,000
+Voilà donc un petit peu pour l'utilisation basique de l'icône NG.
+
+184
+00:12:04,000 --> 00:12:10,000
+N'hésitez pas à parcourir les modules, à taper info, et cetera pour en savoir plus lors de votre phase
+
+185
+00:12:10,000 --> 00:12:11,000
+de reconnaissance.
+

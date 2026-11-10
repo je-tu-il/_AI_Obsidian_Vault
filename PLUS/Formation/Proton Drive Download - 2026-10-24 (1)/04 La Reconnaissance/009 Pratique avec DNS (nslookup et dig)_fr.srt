@@ -1,0 +1,576 @@
+1
+00:00:00,000 --> 00:00:05,000
+On passe à la pratique dans cette vidéo ou l'on va voir deux outils nous permettant d'effectuer des
+
+2
+00:00:05,000 --> 00:00:07,000
+requêtes DNS automatisées.
+
+3
+00:00:07,000 --> 00:00:10,000
+Ces deux outils sont NS, Look Up et Dig.
+
+4
+00:00:10,000 --> 00:00:12,000
+Comme vous pouvez le voir ici, je suis sur une version de Kali.
+
+5
+00:00:12,000 --> 00:00:13,000
+Différente.
+
+6
+00:00:13,000 --> 00:00:15,000
+Sans doute d'autres vidéos de secours.
+
+7
+00:00:15,000 --> 00:00:18,000
+Tout simplement parce que depuis la version je ne sais plus à tout le monde.
+
+8
+00:00:18,000 --> 00:00:20,000
+2024 par exemple.
+
+9
+00:00:20,000 --> 00:00:25,000
+Et bien les commandes NS, Look Up et Dig ne sont plus livrées par défaut dans Kali.
+
+10
+00:00:25,000 --> 00:00:29,000
+C'est dommage, mais malheureusement c'est comme ça et on va donc voir comment installer d'abord le
+
+11
+00:00:29,000 --> 00:00:32,000
+package qui va nous permettre d'utiliser ces commandes.
+
+12
+00:00:32,000 --> 00:00:37,000
+En d'autres termes, dans la vidéo précédente, je vous disais par exemple de taper la commande NS look
+
+13
+00:00:37,000 --> 00:00:40,000
+up et vous voyez qu'à présent il ne fonctionne plus.
+
+14
+00:00:40,000 --> 00:00:42,000
+Il nous dit la commande n'est pas trouvée.
+
+15
+00:00:42,000 --> 00:00:49,000
+Alors pour ce faire, on va commencer par faire sudo apt install et on va installer le package.
+
+16
+00:00:49,000 --> 00:00:52,000
+Le paquet dns utils avec un s.
+
+17
+00:00:52,000 --> 00:00:55,000
+Le mot de passe c'est Kali et on le laisse installer.
+
+18
+00:00:55,000 --> 00:00:58,000
+Ceci donc on met grand o pour valider.
+
+19
+00:00:59,000 --> 00:01:01,000
+Voilà, c'est fait, je fais un contrôle hell.
+
+20
+00:01:01,000 --> 00:01:05,000
+Alors la bonne pratique qu'on peut faire quand on installe des nouvelles commandes, c'est par exemple
+
+21
+00:01:05,000 --> 00:01:10,000
+man ns look up pour avoir des informations sur cette commande.
+
+22
+00:01:10,000 --> 00:01:14,000
+Et là alors je vais passer rapidement, mais vous pouvez voir par exemple qu'elles utilisent de deux
+
+23
+00:01:14,000 --> 00:01:15,000
+façons différentes.
+
+24
+00:01:15,000 --> 00:01:19,000
+De façon classique, j'ai envie de dire en ligne de commande vous voyez avec les arguments que l'on
+
+25
+00:01:19,000 --> 00:01:24,000
+donne avec tirer et on peut aussi l'utiliser en mode interactif, c'est à dire qu'on entre en fait dans
+
+26
+00:01:24,000 --> 00:01:25,000
+le programme nslookup.
+
+27
+00:01:25,000 --> 00:01:28,000
+Et puis ensuite on a différentes commandes que l'on peut taper.
+
+28
+00:01:28,000 --> 00:01:34,000
+J'appuie sur Q pour quitter le manuel et on va donc commencer par exemple en tapant ns look up.
+
+29
+00:01:35,000 --> 00:01:37,000
+Et puis on peut par exemple donner Google Point fr.
+
+30
+00:01:38,000 --> 00:01:40,000
+Si on fait juste ça, eh bien regardez ce qu'il nous fait.
+
+31
+00:01:40,000 --> 00:01:47,000
+Il nous fait justement une requête DNS en disant qu'il utilise le serveur DNS suivant et qu'il ici on
+
+32
+00:01:48,000 --> 00:01:49,000
+a demandé google fr.
+
+33
+00:01:49,000 --> 00:01:52,000
+Il nous renvoie donc l'adresse IP de google fr.
+
+34
+00:01:52,000 --> 00:01:56,000
+Ici c'est adresse IP v4, c'est le fameux champ grand A.
+
+35
+00:01:56,000 --> 00:02:00,000
+Et si on a l'adresse IP v6, le champ Grand Tag Grand tag, on t'a grand.
+
+36
+00:02:01,000 --> 00:02:04,000
+A noter que ces adresses IP peuvent très bien changer.
+
+37
+00:02:04,000 --> 00:02:09,000
+Et justement, c'est le but de Google, notamment pour faire de la répartition de charge.
+
+38
+00:02:09,000 --> 00:02:13,000
+Donc c'est tout à fait possible que vous vous ayez une autre adresse IP ici, mais ça n'a rien à voir
+
+39
+00:02:13,000 --> 00:02:17,000
+avec DNS, en tout cas par rapport à cette commande, par rapport à ce qu'on dit ici.
+
+40
+00:02:17,000 --> 00:02:23,000
+Vous remarquerez également ici une phrase qui nous dit que cette réponse n'est pas autoritaire pour
+
+41
+00:02:23,000 --> 00:02:23,000
+ce nom.
+
+42
+00:02:23,000 --> 00:02:25,000
+Google fr qu'est ce que ça veut dire?
+
+43
+00:02:25,000 --> 00:02:31,000
+Tout simplement, ça veut dire que ce n'est pas le serveur de noms officiels déclarée ici par google
+
+44
+00:02:31,000 --> 00:02:34,000
+fr qui a été utilisé pour nous renvoyer la réponse.
+
+45
+00:02:34,000 --> 00:02:37,000
+Les deux réponses, pour le coup, c'est en fait un intermédiaire.
+
+46
+00:02:37,000 --> 00:02:41,000
+Et oui, justement parce qu'ici vous l'avez vu, c'est mon réseau.
+
+47
+00:02:41,000 --> 00:02:44,000
+Résolvez DNS local qui nous a fourni la réponse.
+
+48
+00:02:44,000 --> 00:02:48,000
+Donc si vous voulez la commande ici, NS Look Up a fait une requête DNS.
+
+49
+00:02:48,000 --> 00:02:48,000
+Mais cette requête.
+
+50
+00:02:49,000 --> 00:02:50,000
+La réponse a été obtenue très vite.
+
+51
+00:02:51,000 --> 00:02:51,000
+Au niveau local.
+
+52
+00:02:51,000 --> 00:02:55,000
+On n'a même pas eu besoin d'aller chercher sur internet l'adresse IP et ça c'est normal.
+
+53
+00:02:55,000 --> 00:03:02,000
+C'est justement le fonctionnement de DNS avec beaucoup de cache pour accélérer tout simplement les requêtes
+
+54
+00:03:02,000 --> 00:03:05,000
+DNS et les réponses ici pour les adresses IP.
+
+55
+00:03:05,000 --> 00:03:07,000
+Alors on va en reparler dans un instant.
+
+56
+00:03:07,000 --> 00:03:09,000
+Mais vous vous montrez toujours cette commande ns look up.
+
+57
+00:03:10,000 --> 00:03:17,000
+Eh bien on peut très bien faire aussi comme ceci à nslookup et on peut faire tirer type egal mx pour
+
+58
+00:03:17,000 --> 00:03:22,000
+apple mx ce sont les serveurs mails, donc les noms d'hôte des serveurs mail utilisés par.
+
+59
+00:03:22,000 --> 00:03:24,000
+On peut garder google fr par exemple.
+
+60
+00:03:25,000 --> 00:03:31,000
+Et là, vous voyez que cette fois ci, on a toujours utilisé notre réseau over local et ici on a les
+
+61
+00:03:31,000 --> 00:03:32,000
+serveurs mail.
+
+62
+00:03:32,000 --> 00:03:38,000
+En l'occurrence, il y en a12345 et il nous dit ce sont ceux ci qui sont à l'adresse google.com, et
+
+63
+00:03:38,000 --> 00:03:43,000
+cetera Si maintenant on veut obtenir la réponse autoritaire, la vraie réponse.
+
+64
+00:03:43,000 --> 00:03:48,000
+Mais on va déjà commencer par savoir quels sont les serveurs de noms qu'utilise Google pour cela.
+
+65
+00:03:48,000 --> 00:03:56,000
+On retape la commande NS look up et on va faire tirer type S O a start of authorities et google fr.
+
+66
+00:03:57,000 --> 00:03:59,000
+Et là, reconnaissez ce qu'il nous dit, il nous le dit.
+
+67
+00:03:59,000 --> 00:04:06,000
+Le serveur de noms utilisés par Google, c'est le name server NS un point google fr.
+
+68
+00:04:06,000 --> 00:04:13,000
+Donc celui ci, c'est celui que Google a désigné comme étant le serveur qui doit donner les résultats.
+
+69
+00:04:13,000 --> 00:04:19,000
+La source en fait des résultats que ensuite d'autres serveurs DNS et notamment notre réseau ouvert peut
+
+70
+00:04:19,000 --> 00:04:20,000
+mettre en cache.
+
+71
+00:04:20,000 --> 00:04:29,000
+Donc à partir de là on peut retaper NS et Look up et on va par exemple dire NS look up et là on va pouvoir
+
+72
+00:04:29,000 --> 00:04:38,000
+dire google fr mais on veut utiliser le serveur NS, google point com, ns un point google com.
+
+73
+00:04:38,000 --> 00:04:42,000
+Donc le deuxième argument ici c'est pour dire a1S look vs je veux la réponse.
+
+74
+00:04:43,000 --> 00:04:47,000
+Alors on pourrait mettre aussi un type mx si on veut mais si on veut la réponse classique.
+
+75
+00:04:47,000 --> 00:04:53,000
+Il nous renvoie donc les adresses IP et on lui dit utilise pour cela le serveur DNS suivant qui est
+
+76
+00:04:53,000 --> 00:04:55,000
+pour rappel le serveur autoritaire de Google.
+
+77
+00:04:55,000 --> 00:04:59,000
+Et regardez si maintenant je fais entrer, il ne dit plus que la réponse n'est pas auto retail.
+
+78
+00:05:00,000 --> 00:05:01,000
+Voilà ce qu'il avait marqué.
+
+79
+00:05:01,000 --> 00:05:03,000
+Donc là, c'est la vraie réponse.
+
+80
+00:05:03,000 --> 00:05:09,000
+Si vous voulez la réponse officielle qui est renvoyée, il y en a 216 et cetera de 31 et également récents
+
+81
+00:05:09,000 --> 00:05:11,000
+IPv6 qui pour rappel peuvent changer.
+
+82
+00:05:11,000 --> 00:05:12,000
+Donc comme ça on peut faire.
+
+83
+00:05:12,000 --> 00:05:16,000
+Si je reprends ma commande, on peut, comme je vous l'ai dit par exemple me mettre ici type
+
+84
+00:05:19,000 --> 00:05:22,000
+type égal mx et l'appareil.
+
+85
+00:05:22,000 --> 00:05:24,000
+On obtient la réponse officielle entre guillemets.
+
+86
+00:05:24,000 --> 00:05:27,000
+Vous voyez d'ailleurs que le serveur utilisé a été changé.
+
+87
+00:05:28,000 --> 00:05:28,000
+Bien.
+
+88
+00:05:28,000 --> 00:05:30,000
+Passons à la deuxième commente.
+
+89
+00:05:30,000 --> 00:05:32,000
+On allait parler de DIG qui lui aussi.
+
+90
+00:05:32,000 --> 00:05:35,000
+Avec Man Dig, vous pouvez accéder au manuel en question.
+
+91
+00:05:35,000 --> 00:05:39,000
+Vous voyez qu'on a tout sous forme de commande ici et on va voir comment utiliser.
+
+92
+00:05:39,000 --> 00:05:41,000
+Donc c'est tout aussi simple.
+
+93
+00:05:41,000 --> 00:05:44,000
+On veut par exemple faire dig google point fr.
+
+94
+00:05:44,000 --> 00:05:45,000
+Il y aura ca dit.
+
+95
+00:05:45,000 --> 00:05:50,000
+On a un résultat un peu plus fourni ici, mais la réponse c'est dans Answers section.
+
+96
+00:05:50,000 --> 00:05:53,000
+Vous avez en fait ici un peu la requête réponse.
+
+97
+00:05:53,000 --> 00:05:56,000
+DNS qui est bien précisé avec les flags des drapeaux, et cetera.
+
+98
+00:05:56,000 --> 00:05:58,000
+Si jamais vous voulez vraiment entrer dans la technique.
+
+99
+00:05:58,000 --> 00:06:00,000
+Mais ici ça ne va pas nous intéresser.
+
+100
+00:06:00,000 --> 00:06:04,000
+Tout ce qu'on voit c'est qu'on a query la requête, pas d'erreur.
+
+101
+00:06:04,000 --> 00:06:10,000
+Il nous dit ensuite que la question que l'on envoie c'est google fr par défaut.
+
+102
+00:06:10,000 --> 00:06:13,000
+On veut le champs a donc l'adresse IP v4.
+
+103
+00:06:13,000 --> 00:06:16,000
+Et puis ensuite on a la partie réponse à une c.
+
+104
+00:06:16,000 --> 00:06:17,000
+Il nous dit google fr.
+
+105
+00:06:17,000 --> 00:06:20,000
+Sa réponse c'est qu'on a trouvé ici le champ A.
+
+106
+00:06:20,000 --> 00:06:22,000
+C'est l'adresse IP suivante.
+
+107
+00:06:22,000 --> 00:06:23,000
+Vous voyez d'ailleurs qu'elle a changé par rapport à avant.
+
+108
+00:06:24,000 --> 00:06:25,000
+Voilà d'autres réponses ici.
+
+109
+00:06:25,000 --> 00:06:29,000
+Je n'y sont pas forcément utiles, mais on voit à nouveau notre serveur qui a été utilisé.
+
+110
+00:06:29,000 --> 00:06:30,000
+Le réseau ouvert local.
+
+111
+00:06:30,000 --> 00:06:35,000
+Je peux également faire dig google point fr et donner par exemple mx.
+
+112
+00:06:35,000 --> 00:06:38,000
+C'est le même exemple que qu'on avait fait avant avec années.
+
+113
+00:06:38,000 --> 00:06:38,000
+Look up.
+
+114
+00:06:38,000 --> 00:06:41,000
+Vous voyez qu'on retrouve les mêmes résultats cette fois ci on a bien le champ mx.
+
+115
+00:06:42,000 --> 00:06:43,000
+Voila donc comment utiliser dig.
+
+116
+00:06:43,000 --> 00:06:44,000
+Vous voyez, c'est c'est assez facile.
+
+117
+00:06:45,000 --> 00:06:50,000
+Vous pouvez également, si je reprends la commande faire le fameux SOS, le champ SOA ou vous avez ici
+
+118
+00:06:50,000 --> 00:06:56,000
+un nouveau, le naissant Google com qui apparaît avec potentiellement également d'autres serveurs autoritaires
+
+119
+00:06:56,000 --> 00:06:57,000
+qui s'affichent.
+
+120
+00:06:57,000 --> 00:07:00,000
+Enfin, je voulais également vous montrer un site web, tout simplement.
+
+121
+00:07:00,000 --> 00:07:05,000
+C'est Toolbox Google Apps com qui permet aussi de faire un Digg en ligne.
+
+122
+00:07:06,000 --> 00:07:09,000
+Là j'appuie sur Digg, donc je suis sur le lien app slash Digg.
+
+123
+00:07:09,000 --> 00:07:13,000
+Et vous voyez qu'on retrouve un petit peu la même chose qu'on a vu avant que les mêmes types DNS.
+
+124
+00:07:13,000 --> 00:07:17,000
+Si je tape google fr que je fais entrer par défaut une sélectionne le champ A.
+
+125
+00:07:17,000 --> 00:07:18,000
+Et regardez, on a exactement la réponse.
+
+126
+00:07:18,000 --> 00:07:22,000
+Dit qu'on a vu avant dans notre terminal avec notre a IP v4.
+
+127
+00:07:22,000 --> 00:07:24,000
+Et encore une adresse IP différente.
+
+128
+00:07:24,000 --> 00:07:27,000
+Pour le coup, c'est peut être pas l'exemple le plus parlant de prendre google fr.
+
+129
+00:07:27,000 --> 00:07:33,000
+Mais normalement un autre service hors Google et hors site très populaire aura normalement une adresse
+
+130
+00:07:33,000 --> 00:07:34,000
+IP ici qui ne changera pas.
+
+131
+00:07:35,000 --> 00:07:39,000
+Pour rappel, c'est vraiment parce que Google ici utilise plein de serveurs pour améliorer sa vitesse
+
+132
+00:07:39,000 --> 00:07:43,000
+et c'est donc pour ça qu'on a des champs un petit peu différent en fonction de celui qui est utilisé
+
+133
+00:07:43,000 --> 00:07:49,000
+lors de la requête, on peut cliquer sur le champ IP v6 et obtenir directement l'adresse IP v6.
+
+134
+00:07:49,000 --> 00:07:51,000
+On a également on a vu mx par exemple.
+
+135
+00:07:51,000 --> 00:07:53,000
+Vous voyez que c'est encore une fois le même résultat.
+
+136
+00:07:53,000 --> 00:07:56,000
+On a vu le champ SOA, là aussi c'est le même.
+
+137
+00:07:56,000 --> 00:07:57,000
+On a éventuellement des champs Text.
+
+138
+00:07:57,000 --> 00:07:59,000
+Ça c'est des champs qui sont arbitraires.
+
+139
+00:07:59,000 --> 00:08:05,000
+On peut par exemple y placer ici des commandes spécifiques au mail ou à l'antispam avec le SPF Sender
+
+140
+00:08:05,000 --> 00:08:07,000
+Policy Framework.
+
+141
+00:08:07,000 --> 00:08:11,000
+Mais tout ça, c'est pour vous montrer tout simplement que vous pouvez utiliser Dig en ligne.
+
+142
+00:08:11,000 --> 00:08:14,000
+Et je crois d'ailleurs qu'il y a beaucoup d'outils dig on line et nslookup online.
+
+143
+00:08:14,000 --> 00:08:19,000
+Donc si jamais vous avez besoin de le faire assez rapidement sans avoir à taper les commandes, eh bien
+
+144
+00:08:19,000 --> 00:08:21,000
+vous pouvez garder ce type de liens sous la main.
+

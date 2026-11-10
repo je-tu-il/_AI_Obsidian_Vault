@@ -1,0 +1,121 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 002 Qu_est-ce qu_un HACKER.mp4
+# Généré le : 2026-10-26 16:25:38 via Faster-Whisper (base)
+# Durée audio : 07:00 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Un accueur retire plus de 20 000 euros en pire attends un distributeur de billets.
+[00:04 -> 00:08] Un accueur pire attelé compte de mettre Games, Like et la Crime.
+[00:08 -> 00:13] Un accueur a volé les informations de connexion de 50 millions de comptes Facebook.
+[00:13 -> 00:18] Je vous passe la longue liste de publication dans les médias au sujet des accueurs,
+[00:18 -> 00:22] mais j'aimerais qu'on fasse vraiment le point sur les définitions avant de continuer.
+[00:22 -> 00:23] Promis, ça ne sera pas long.
+[00:23 -> 00:27] Le mois accueur est employé dans des définitions différentes, vous le savez peut-être déjà,
+[00:27 -> 00:29] mais en fait, d'où vient ce mot.
+[00:29 -> 00:34] Et bien, il vient du verbe anglais Touhec, qui signifie « découper quelque chose avec un outil ».
+[00:34 -> 00:37] Par exemple, « découper de la végétation ou de la viande ».
+[00:37 -> 00:41] Si on fait l'analyologie avec l'informatique, on peut découper des informations,
+[00:41 -> 00:45] c'est-à-dire des programmes, des systèmes ou même des méthodologies, en bloc logique.
+[00:45 -> 00:49] Une fois que l'on a découpé nos informations et qu'on les a étudiés,
+[00:49 -> 00:53] on peut les réassembler et former quelque chose de nouveau de meilleur.
+[00:53 -> 00:57] Pour cela, on peut retirer ce qui est inutile, modifier l'ordre de réassemblage
+[00:57 -> 00:59] ou encore changer les morceaux eux-mêmes.
+[00:59 -> 01:03] On peut donc, au final, détourner quelque chose de son but premier.
+[01:03 -> 01:08] Si l'on passe la sécurité informatique, on peut, en fait, détourner la protection d'un système
+[01:08 -> 01:12] et le fait de détourner la protection d'un système nous permet d'entrer dans celui-ci
+[01:12 -> 01:14] et ainsi de le pirater.
+[01:14 -> 01:16] On arrive à la question du choix.
+[01:16 -> 01:21] Soit on est malveillant et on profite pour voler des informations ou supprimer des données.
+[01:21 -> 01:25] Soit on est bienveillant et on contribue à améliorer la sécurité du système
+[01:25 -> 01:27] en connaissance c'est faiblesse.
+[01:28 -> 01:30] Le terme à cœur est un terme devenu marketing.
+[01:30 -> 01:35] Il suscite une certaine curiosité parfois une peur tant il est associé aux termes
+[01:35 -> 01:36] pirates informatiques.
+[01:36 -> 01:41] Bien qu'uyant depuis des années tentés de faire comprendre les différentes définitions
+[01:41 -> 01:45] et surtout les vraies définitions, les communautés de hacking et tick ont justement été
+[01:45 -> 01:49] contraintes d'ajouter le mot éthique pour préciser le but bienveillant de leur démarche.
+[01:49 -> 01:54] Le hacker éthique connaît les mêmes méthodes et les mêmes outils que les pirates informatiques
+[01:54 -> 01:58] mais essentiellement pour comprendre les stratégies malveillantes et sans défendre.
+[01:58 -> 02:02] Cela passe notamment par des tests d'intrusions en se mettant dans la peau de l'attaque
+[02:02 -> 02:07] pour vérifier la sécurité de son propre système ou de celui d'une entité coopérante.
+[02:07 -> 02:12] Nous avons parlé de l'origine du terme avec le verbe Touhac qui signifie d'écouter quelque chose
+[02:12 -> 02:17] et ainsi le hacker n'est pas forcément lié à la sécurité informatique
+[02:17 -> 02:19] même si c'est l'emploi le plus populaire.
+[02:19 -> 02:23] Un hacker peut également être un programmer qui aura construit un hacker,
+[02:23 -> 02:27] c'est à dire un boot code qui permet de créer ou de coagiger quelque chose alors que la base
+[02:27 -> 02:32] n'était pas prévue. Enfin, un hacker est aussi quelqu'un qui aura utilisé une tasse
+[02:32 -> 02:38] pour maximiser l'espace utilisé dans un micro-ondes et ainsi chauffer deux bols de céréales
+[02:38 -> 02:41] en même temps et en économisant tant et énergie.
+[02:41 -> 02:44] Un hacker si l'on fait de la fraction de tout but qui cherche à atteindre
+[02:44 -> 02:48] est un bricoleur un bidouilleur. Et forcément pour être un bidouilleur,
+[02:48 -> 02:51] il faut connaître le fonctionnement des outils qu'on utilise
+[02:51 -> 02:55] donc du système réseau ou programme que l'on a sous la main.
+[02:55 -> 02:58] Le hacker informatique est donc passionné par ce domaine et va bidouiller
+[02:58 -> 03:02] pour construire quelque chose de différent du tile de meilleur.
+[03:02 -> 03:06] Nous avons donc vu ce qu'est un hacker dans ces multiples définitions
+[03:06 -> 03:09] et nous allons plus particulièrement nous intéresser aux grands types de hacker
+[03:09 -> 03:11] en sécurité informatique.
+[03:11 -> 03:15] Il y a beaucoup de types différents qui sont d'ailleurs assez subjectifs
+[03:15 -> 03:19] on ne va donc pas allonger la vidéo avec une liste complète
+[03:19 -> 03:23] mais on a trois types principaux, le tout ressemblant à un bon vieux film de cowboy
+[03:23 -> 03:27] où l'on a le bon, le méchant et les personnages secondaires.
+[03:27 -> 03:30] Le héros de notre histoire c'est le hacker au chapeau blanc,
+[03:30 -> 03:34] aussi appelé le hacker étique qui est bienveillant, vous l'aurez deviné.
+[03:34 -> 03:38] Il a gis dans la légalité parfaite et cherche à se protéger
+[03:38 -> 03:40] ou à protéger d'autres personnes.
+[03:40 -> 03:43] C'est celui ici qu'on cherche à devenir à travers ce cours.
+[03:43 -> 03:45] À la verse du hacker au chapeau blanc,
+[03:45 -> 03:50] on a le hacker au chapeau noir, que l'on devrait appeler le pirate informatique
+[03:50 -> 03:53] ou encore le hacker, c'est surtout utilisé en anglais.
+[03:53 -> 03:56] Ce dernier a gis dans des buts personnels,
+[03:56 -> 04:00] principalement pour voler des données ou de l'argent et pour nuire à Autrui.
+[04:00 -> 04:04] On a un troisième type assez populaire qui est le hacker au chapeau Grie
+[04:04 -> 04:07] dont les intentions comme vous vous en doutez sont un peu plus mitigées.
+[04:07 -> 04:11] Il va par exemple pirater un site web si les stimes qu'il fait du tort à Autrui.
+[04:11 -> 04:14] Il cherche donc à rétablir une sorte de justice
+[04:14 -> 04:17] ou sa propre justice, mais du point de vue de la loi,
+[04:17 -> 04:22] ces actions ne sont pas plus légales même si l'on peut juger certaines actions moralement correctes.
+[04:22 -> 04:25] L'autre façon d'agir pour un chapeau Grie est de rechercher des failles
+[04:25 -> 04:28] dans des sites ou systèmes sans autorisation.
+[04:28 -> 04:31] Puis d'alerter les responsables pour leur signaler le problème.
+[04:31 -> 04:35] Là encore l'intention est lovable, mais ce n'est pas légal
+[04:35 -> 04:38] car il n'a pas obtenu d'autogisation au préalable.
+[04:38 -> 04:40] Et c'est justement à ce niveau que ça pose problème,
+[04:40 -> 04:45] le hacker éthique lui va demander une autorisation avant toute démarche.
+[04:45 -> 04:52] On a un sous-type de hacker au chapeau Grie que l'on appelle les activistes avec un H.
+[04:52 -> 04:57] Il est agi souvent dans un but politique pour défendre une cause ou manifester contre quelque chose.
+[04:57 -> 05:03] Ils vont donc mettre or ligne des sites web ou lancer diverses cyberattacks pour se faire entendre.
+[05:03 -> 05:07] Enfin, il est assez incommodant d'en parler.
+[05:07 -> 05:11] Il existe un autre type de pirate informatique.
+[05:11 -> 05:15] Il s'agit littéralement des gamins qui utilisent les scripts,
+[05:15 -> 05:20] les scripts qui disent en anglais, qui sont des individus souvent jeunes et peu-expérimentés,
+[05:20 -> 05:25] qui vont télécharger des programmes tout faits et vont les utiliser sans prendre leur responsabilité
+[05:25 -> 05:30] ni même en sachant les risques en couru lorsqu'ils piratronnent des personnes ou des systèmes.
+[05:30 -> 05:32] Les programmes ne leur sont même pas destinés,
+[05:32 -> 05:37] mais ces personnes sont motivées par un gain personnel et bien que rejeter par les communautés de hacking éthique,
+[05:37 -> 05:40] elles sont souvent celles à l'origine des petits pires attachés entre particuliers.
+[05:40 -> 05:42] Petit entre guillemets.
+[05:42 -> 05:45] Elles sont également les cibles, elles-mêmes d'autres pirates,
+[05:45 -> 05:47] étant donné leur manque de connaissance sur le sujet.
+[05:47 -> 05:51] Elles lisent un tutoriel, télécharge un programme et applique sans connaissance de cause
+[05:51 -> 05:54] et, bien sûr, s'emprendent de responsabilité.
+[05:54 -> 05:59] On a un autre type qui était populaire au début du hacking dans les années 1970,
+[05:59 -> 06:03] qui sont les freckers de la contraction entre fun et freak,
+[06:03 -> 06:05] téléphones et marginales en français.
+[06:05 -> 06:09] Ce sont des personnes qui piratent les lignes téléphoniques de façon à téléphoner sans payer,
+[06:09 -> 06:13] ou les façons à accéder à des fonctionnalités en temps normal bloquées.
+[06:13 -> 06:17] Vous remarquez que j'en poids mon même le mot hacker pour définir tout ces termes,
+[06:17 -> 06:22] je ne devrais pas le faire, mais ceci sont tellement utilisé que je me suis permis de le faire aussi.
+[06:22 -> 06:25] Je ne vous passe également comme je le disais au début de la vidéo,
+[06:25 -> 06:31] les autres types d'accueur, comme le spy hacker qui serait un employé d'une entreprise payée par une autre entreprise
+[06:31 -> 06:36] pour espionner des données, pour apporter des informations confidentiales,
+[06:36 -> 06:39] et on parle également de soucis hide hacker,
+[06:39 -> 06:43] qui se suicide littéralement, c'est celui qui s'en moque totalement des conséquences.
+[06:43 -> 06:46] Il va faire un gros pire àage qui t'apprends de l'apprisons,
+[06:46 -> 06:50] mais il aura fait la 1 des journaux où il aura atteint son objectif.
+[06:50 -> 06:55] Je pense que vous avez présent bien cerné les définitions du moins les définitions principales,
+[06:55 -> 07:00] hacker au chapeau blanc, hacker au chapeau noir, et je ne vous en remettrai donc plus avec.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Un accueur retire plus de 20 000 euros en pire attends un distributeur de billets. Un accueur pire attelé compte de mettre Games, Like et la Crime. Un accueur a volé les informations de connexion de 50 millions de comptes Facebook. Je vous passe la longue liste de publication dans les médias au sujet des accueurs, mais j'aimerais qu'on fasse vraiment le point sur les définitions avant de continuer. Promis, ça ne sera pas long. Le mois accueur est employé dans des définitions différentes, vous le savez peut-être déjà, mais en fait, d'où vient ce mot. Et bien, il vient du verbe anglais Touhec, qui signifie « découper quelque chose avec un outil ». Par exemple, « découper de la végétation ou de la viande ». Si on fait l'analyologie avec l'informatique, on peut découper des informations, c'est-à-dire des programmes, des systèmes ou même des méthodologies, en bloc logique. Une fois que l'on a découpé nos informations et qu'on les a étudiés, on peut les réassembler et former quelque chose de nouveau de meilleur. Pour cela, on peut retirer ce qui est inutile, modifier l'ordre de réassemblage ou encore changer les morceaux eux-mêmes. On peut donc, au final, détourner quelque chose de son but premier. Si l'on passe la sécurité informatique, on peut, en fait, détourner la protection d'un système et le fait de détourner la protection d'un système nous permet d'entrer dans celui-ci et ainsi de le pirater. On arrive à la question du choix. Soit on est malveillant et on profite pour voler des informations ou supprimer des données. Soit on est bienveillant et on contribue à améliorer la sécurité du système en connaissance c'est faiblesse. Le terme à cœur est un terme devenu marketing. Il suscite une certaine curiosité parfois une peur tant il est associé aux termes pirates informatiques. Bien qu'uyant depuis des années tentés de faire comprendre les différentes définitions et surtout les vraies définitions, les communautés de hacking et tick ont justement été contraintes d'ajouter le mot éthique pour préciser le but bienveillant de leur démarche. Le hacker éthique connaît les mêmes méthodes et les mêmes outils que les pirates informatiques mais essentiellement pour comprendre les stratégies malveillantes et sans défendre. Cela passe notamment par des tests d'intrusions en se mettant dans la peau de l'attaque pour vérifier la sécurité de son propre système ou de celui d'une entité coopérante. Nous avons parlé de l'origine du terme avec le verbe Touhac qui signifie d'écouter quelque chose et ainsi le hacker n'est pas forcément lié à la sécurité informatique même si c'est l'emploi le plus populaire. Un hacker peut également être un programmer qui aura construit un hacker, c'est à dire un boot code qui permet de créer ou de coagiger quelque chose alors que la base n'était pas prévue. Enfin, un hacker est aussi quelqu'un qui aura utilisé une tasse pour maximiser l'espace utilisé dans un micro-ondes et ainsi chauffer deux bols de céréales en même temps et en économisant tant et énergie. Un hacker si l'on fait de la fraction de tout but qui cherche à atteindre est un bricoleur un bidouilleur. Et forcément pour être un bidouilleur, il faut connaître le fonctionnement des outils qu'on utilise donc du système réseau ou programme que l'on a sous la main. Le hacker informatique est donc passionné par ce domaine et va bidouiller pour construire quelque chose de différent du tile de meilleur. Nous avons donc vu ce qu'est un hacker dans ces multiples définitions et nous allons plus particulièrement nous intéresser aux grands types de hacker en sécurité informatique. Il y a beaucoup de types différents qui sont d'ailleurs assez subjectifs on ne va donc pas allonger la vidéo avec une liste complète mais on a trois types principaux, le tout ressemblant à un bon vieux film de cowboy où l'on a le bon, le méchant et les personnages secondaires. Le héros de notre histoire c'est le hacker au chapeau blanc, aussi appelé le hacker étique qui est bienveillant, vous l'aurez deviné. Il a gis dans la légalité parfaite et cherche à se protéger ou à protéger d'autres personnes. C'est celui ici qu'on cherche à devenir à travers ce cours. À la verse du hacker au chapeau blanc, on a le hacker au chapeau noir, que l'on devrait appeler le pirate informatique ou encore le hacker, c'est surtout utilisé en anglais. Ce dernier a gis dans des buts personnels, principalement pour voler des données ou de l'argent et pour nuire à Autrui. On a un troisième type assez populaire qui est le hacker au chapeau Grie dont les intentions comme vous vous en doutez sont un peu plus mitigées. Il va par exemple pirater un site web si les stimes qu'il fait du tort à Autrui. Il cherche donc à rétablir une sorte de justice ou sa propre justice, mais du point de vue de la loi, ces actions ne sont pas plus légales même si l'on peut juger certaines actions moralement correctes. L'autre façon d'agir pour un chapeau Grie est de rechercher des failles dans des sites ou systèmes sans autorisation. Puis d'alerter les responsables pour leur signaler le problème. Là encore l'intention est lovable, mais ce n'est pas légal car il n'a pas obtenu d'autogisation au préalable. Et c'est justement à ce niveau que ça pose problème, le hacker éthique lui va demander une autorisation avant toute démarche. On a un sous-type de hacker au chapeau Grie que l'on appelle les activistes avec un H. Il est agi souvent dans un but politique pour défendre une cause ou manifester contre quelque chose. Ils vont donc mettre or ligne des sites web ou lancer diverses cyberattacks pour se faire entendre. Enfin, il est assez incommodant d'en parler. Il existe un autre type de pirate informatique. Il s'agit littéralement des gamins qui utilisent les scripts, les scripts qui disent en anglais, qui sont des individus souvent jeunes et peu-expérimentés, qui vont télécharger des programmes tout faits et vont les utiliser sans prendre leur responsabilité ni même en sachant les risques en couru lorsqu'ils piratronnent des personnes ou des systèmes. Les programmes ne leur sont même pas destinés, mais ces personnes sont motivées par un gain personnel et bien que rejeter par les communautés de hacking éthique, elles sont souvent celles à l'origine des petits pires attachés entre particuliers. Petit entre guillemets. Elles sont également les cibles, elles-mêmes d'autres pirates, étant donné leur manque de connaissance sur le sujet. Elles lisent un tutoriel, télécharge un programme et applique sans connaissance de cause et, bien sûr, s'emprendent de responsabilité. On a un autre type qui était populaire au début du hacking dans les années 1970, qui sont les freckers de la contraction entre fun et freak, téléphones et marginales en français. Ce sont des personnes qui piratent les lignes téléphoniques de façon à téléphoner sans payer, ou les façons à accéder à des fonctionnalités en temps normal bloquées. Vous remarquez que j'en poids mon même le mot hacker pour définir tout ces termes, je ne devrais pas le faire, mais ceci sont tellement utilisé que je me suis permis de le faire aussi. Je ne vous passe également comme je le disais au début de la vidéo, les autres types d'accueur, comme le spy hacker qui serait un employé d'une entreprise payée par une autre entreprise pour espionner des données, pour apporter des informations confidentiales, et on parle également de soucis hide hacker, qui se suicide littéralement, c'est celui qui s'en moque totalement des conséquences. Il va faire un gros pire àage qui t'apprends de l'apprisons, mais il aura fait la 1 des journaux où il aura atteint son objectif. Je pense que vous avez présent bien cerné les définitions du moins les définitions principales, hacker au chapeau blanc, hacker au chapeau noir, et je ne vous en remettrai donc plus avec.

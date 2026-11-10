@@ -1,0 +1,700 @@
+1
+00:00:00,000 --> 00:00:05,000
+Nous arrivons à la troisième grande vulnérabilité web et celle dont nous allons parler dans cette vidéo,
+
+2
+00:00:05,000 --> 00:00:12,000
+c'est la faille CS RF Cross-Site Request Folder en français falsification de requête.
+
+3
+00:00:13,000 --> 00:00:18,000
+C'est une faille qui est assez populaire et qui permet à un pirate de réaliser des actions spécifiques
+
+4
+00:00:18,000 --> 00:00:21,000
+sur un site avec des privilèges qu'il n'a pas en temps normal.
+
+5
+00:00:21,000 --> 00:00:26,000
+En d'autres termes, on va voir avec un exemple qu'un pirate pourrait très bien faire supprimer des
+
+6
+00:00:26,000 --> 00:00:32,000
+articles sur un site, sur un blog sans même avoir les droits pour cela, sans même être connecté en
+
+7
+00:00:32,000 --> 00:00:37,000
+tant qu'administrateur puisqu'il va faire en sorte que l'administrateur supprime lui même ses propres
+
+8
+00:00:37,000 --> 00:00:38,000
+articles.
+
+9
+00:00:39,000 --> 00:00:44,000
+Je suis de retour dans le site vulnérable et nous allons tout de suite voir comment fonctionne cette
+
+10
+00:00:44,000 --> 00:00:45,000
+faille en pratique.
+
+11
+00:00:45,000 --> 00:00:51,000
+Je me suis connecté sur le panel administrateur dont vous avez l'accès via le menu à gauche.
+
+12
+00:00:52,000 --> 00:00:57,000
+Et une fois connecté, vous voyez ici la liste des articles avec les six articles.
+
+13
+00:00:57,000 --> 00:00:59,000
+Donc c'est ce qu'il y a sur la page principale.
+
+14
+00:01:00,000 --> 00:01:00,000
+On les voit lit.
+
+15
+00:01:02,000 --> 00:01:04,000
+Et un bouton de suppression pour chacun d'eux.
+
+16
+00:01:05,000 --> 00:01:07,000
+Alors faisons un simple test.
+
+17
+00:01:07,000 --> 00:01:12,000
+Admettons qu'on soit bel et bien l'administrateur et on souhaite supprimer l'article deux qui commence
+
+18
+00:01:12,000 --> 00:01:13,000
+par nous.
+
+19
+00:01:13,000 --> 00:01:15,000
+Là, clique sur Supprimer.
+
+20
+00:01:16,000 --> 00:01:18,000
+Voilà ce qu'il s'est bien supprimé.
+
+21
+00:01:18,000 --> 00:01:20,000
+En bas, sur la page d'accueil on rafraichit.
+
+22
+00:01:20,000 --> 00:01:23,000
+Et voilà, l'article a bel et bien été supprimé, il a disparu.
+
+23
+00:01:24,000 --> 00:01:29,000
+Tout est bon à cela près que si vous avez bien été attentif, vous avez vu qu'on a cliqué sur supprimer
+
+24
+00:01:29,000 --> 00:01:31,000
+et il ne s'est rien passé.
+
+25
+00:01:31,000 --> 00:01:32,000
+L'article a été supprimé.
+
+26
+00:01:33,000 --> 00:01:34,000
+Donc ça c'est la première chose à faire.
+
+27
+00:01:34,000 --> 00:01:40,000
+C'est déjà d'avertir l'administrateur que ceux dont tu viens de cliquer permet de supprimer un article
+
+28
+00:01:40,000 --> 00:01:43,000
+et lui demander s'il est bien d'accord de supprimer cet article.
+
+29
+00:01:44,000 --> 00:01:48,000
+Si par exemple on clique sans faire exprès sur un bouton, eh bien il serait très dommage de supprimer
+
+30
+00:01:48,000 --> 00:01:50,000
+un article sans même avoir voulu le faire.
+
+31
+00:01:51,000 --> 00:01:52,000
+Alors on se rend dans le code.
+
+32
+00:01:54,000 --> 00:01:58,000
+Alors je suis ici dans le fichier index php du dossier des mots Admin.
+
+33
+00:01:58,000 --> 00:02:02,000
+Donc pas le fichier dans des mots mais le fichier dans le dossier Admin.
+
+34
+00:02:03,000 --> 00:02:04,000
+Et ici je descends un petit peu.
+
+35
+00:02:09,000 --> 00:02:15,000
+Voilà ici, on a donc les liens en question avec les articles en question et les boutons supprimés.
+
+36
+00:02:16,000 --> 00:02:18,000
+Corrigeons donc ce code, je vais juste le corriger pour un bouton.
+
+37
+00:02:18,000 --> 00:02:21,000
+Mais bien entendu, l'idéal serait de le faire pour tous les autres boutons.
+
+38
+00:02:21,000 --> 00:02:28,000
+On va rajouter de l'attribut html, on clique qui permet de définir un script qui s'exécute lorsqu'on
+
+39
+00:02:28,000 --> 00:02:28,000
+clique sur le bouton.
+
+40
+00:02:29,000 --> 00:02:34,000
+Et ce script peut nous permettre de bloquer l'action si justement on décide finalement de ne pas supprimer
+
+41
+00:02:34,000 --> 00:02:35,000
+l'article.
+
+42
+00:02:37,000 --> 00:02:45,000
+Donc on tape aun clic avec égal et ici on va placer un contenu javascript qui va être return.
+
+43
+00:02:47,000 --> 00:02:48,000
+Confirme.
+
+44
+00:02:51,000 --> 00:02:58,000
+Et si en place, êtes vous sûr de vouloir supprimer?
+
+45
+00:02:58,000 --> 00:02:59,000
+J'y vais devoir.
+
+46
+00:02:59,000 --> 00:03:01,000
+Je vais devoir échapper la.
+
+47
+00:03:01,000 --> 00:03:05,000
+Le Guillaume est simple donc avec un bac slash.
+
+48
+00:03:06,000 --> 00:03:09,000
+L'article en question.
+
+49
+00:03:11,000 --> 00:03:16,000
+J'utilise donc le bac slash avec le guillemet simple puisque c'est le guillemet que j'utilise pour entrer
+
+50
+00:03:16,000 --> 00:03:20,000
+ma chaîne de caractères et pour ne pas avoir d'erreur javascript, je vais devoir le faire.
+
+51
+00:03:22,000 --> 00:03:27,000
+On utilise également Return puisque confirme ici va lui donner une valeur.
+
+52
+00:03:27,000 --> 00:03:28,000
+Vrai ou faux?
+
+53
+00:03:28,000 --> 00:03:30,000
+Vrai si on accepte et faux si on n'accepte pas.
+
+54
+00:03:31,000 --> 00:03:32,000
+Dans ce cas là, on clique.
+
+55
+00:03:32,000 --> 00:03:38,000
+Si on reçoit une valeur, on clique qui est falls et bien on annule le click si on reçoit une valeur
+
+56
+00:03:38,000 --> 00:03:39,000
+qui est vraie.
+
+57
+00:03:39,000 --> 00:03:40,000
+Bien entendu, on l'accepte.
+
+58
+00:03:41,000 --> 00:03:42,000
+On va donc sauvegarder cela.
+
+59
+00:03:43,000 --> 00:03:44,000
+On va retourner ici.
+
+60
+00:03:45,000 --> 00:03:47,000
+Je vais actualiser la page et on va tester.
+
+61
+00:03:47,000 --> 00:03:49,000
+Donc c'était pour le premier article que j'ai mis le code.
+
+62
+00:03:50,000 --> 00:03:50,000
+Et vous voyez qu'on a.
+
+63
+00:03:51,000 --> 00:03:55,000
+Êtes vous sûr de vouloir supprimer l'article en question avec annuler ou OK?
+
+64
+00:03:55,000 --> 00:03:57,000
+Si on fait annuler, il ne se passe rien.
+
+65
+00:03:57,000 --> 00:04:01,000
+On peut vérifier que l'article n'a pas été supprimé, donc c'est celui là le premier.
+
+66
+00:04:01,000 --> 00:04:02,000
+Vous voyez qu'il est toujours en ligne.
+
+67
+00:04:03,000 --> 00:04:09,000
+Donc ça, c'est la première mesure à mettre en place qui est plus ou moins liée directement à la faille
+
+68
+00:04:09,000 --> 00:04:10,000
+RF.
+
+69
+00:04:10,000 --> 00:04:15,000
+Mais à présent, nous voyons autre chose qui est bien plus problématique et entrant donc dans le cœur
+
+70
+00:04:15,000 --> 00:04:17,000
+de la faille CSF.
+
+71
+00:04:17,000 --> 00:04:24,000
+Admettons ici que j'ai un lien sur Internet, sur n'importe quel site ou une personne me propose un
+
+72
+00:04:24,000 --> 00:04:27,000
+lien tentant par exemple pour voir le tout nouveau Range Rover.
+
+73
+00:04:27,000 --> 00:04:29,000
+Alors je ne roule pas en Range Rover.
+
+74
+00:04:29,000 --> 00:04:34,000
+Imaginons que ce soit une voiture intéressante pour notre administrateur et qu'il hésite donc pas à
+
+75
+00:04:34,000 --> 00:04:35,000
+cliquer sur ce lien.
+
+76
+00:04:36,000 --> 00:04:41,000
+Si je passe sa souris, vous remarquez en bas de l'écran que le lien en question, et bien c'est l'adresse
+
+77
+00:04:41,000 --> 00:04:41,000
+IP locale.
+
+78
+00:04:41,000 --> 00:04:44,000
+Ici, ça pourrait être maître du site en question.
+
+79
+00:04:44,000 --> 00:04:48,000
+Avec des mots admins, des lettres PHP et l'identifiant de l'article.
+
+80
+00:04:49,000 --> 00:04:51,000
+L'administrateur qui est connecté à sa session.
+
+81
+00:04:51,000 --> 00:04:54,000
+Comme je suis actuellement, il va cliquer sur le lien.
+
+82
+00:04:55,000 --> 00:04:59,000
+Rien ne se passe à priori, il se retrouve sur son tableau de bord et il ne comprend certainement pas
+
+83
+00:04:59,000 --> 00:04:59,000
+pourquoi.
+
+84
+00:05:00,000 --> 00:05:03,000
+Mais si on se retrouve sur le site, on actualise.
+
+85
+00:05:03,000 --> 00:05:06,000
+Et bien l'article en question a disparu.
+
+86
+00:05:06,000 --> 00:05:09,000
+L'administrateur vient de supprimer son article sans même s'en rendre compte.
+
+87
+00:05:10,000 --> 00:05:12,000
+Voici donc la faille CSF.
+
+88
+00:05:14,000 --> 00:05:18,000
+Alors on va voir dans le code ce qu'il se passe concrètement et comment s'en défendre.
+
+89
+00:05:18,000 --> 00:05:24,000
+Donc le problème vient de la fonction des lettres, du code PHP, des lettres PHP.
+
+90
+00:05:24,000 --> 00:05:31,000
+Ou ici, vous voyez qu'on lui dit simplement que si l'identifiant de l'article est défini dans la requête,
+
+91
+00:05:31,000 --> 00:05:36,000
+et bien on se connecte à la base de données et on supprime tout bonnement avec une injection SQL de
+
+92
+00:05:36,000 --> 00:05:37,000
+possible.
+
+93
+00:05:37,000 --> 00:05:38,000
+L'article en question.
+
+94
+00:05:38,000 --> 00:05:45,000
+Avec l'identifiant en question, on va devoir corriger ce code pour faire en sorte que l'administrateur
+
+95
+00:05:45,000 --> 00:05:50,000
+soit le seul à pouvoir supprimer les articles dans sa session et qu'une personne tierce ne puisse pas
+
+96
+00:05:50,000 --> 00:05:54,000
+deviner un code pour faire des actions spécifiques sur son site.
+
+97
+00:05:56,000 --> 00:06:02,000
+Alors je vous ai mis ici un exemple de contre mesures efficaces ou l'on va utiliser en fait des sessions
+
+98
+00:06:02,000 --> 00:06:05,000
+une session avec un jeton de session.
+
+99
+00:06:05,000 --> 00:06:10,000
+Le jeton, c'est simplement un code aléatoire qui va nous permettre de définir si l'administrateur est
+
+100
+00:06:10,000 --> 00:06:15,000
+bien celui qui clique sur un lien ou si c'est une personne qui essaie de forger un lien.
+
+101
+00:06:15,000 --> 00:06:18,000
+Alors ici vous voyez qu'on génère un jeton avec la fonction PHP.
+
+102
+00:06:18,000 --> 00:06:22,000
+Bin tout hex et open SSL random pseudo bits.
+
+103
+00:06:22,000 --> 00:06:29,000
+En gros on génère un jeton, donc un code aléatoire avec cette fonction et on l'associe au jeton de
+
+104
+00:06:29,000 --> 00:06:29,000
+session.
+
+105
+00:06:29,000 --> 00:06:36,000
+Je vais copier ce code et je vais le placer dans notre index php.
+
+106
+00:06:37,000 --> 00:06:43,000
+Lorsque la personne se connecte, lorsque l'administrateur se connecte, on est donc dans le code suivant.
+
+107
+00:06:44,000 --> 00:06:46,000
+Vous voyez qu'on définit déjà une session d'administrateur?
+
+108
+00:06:49,000 --> 00:06:50,000
+On va également placer le code suivant.
+
+109
+00:06:57,000 --> 00:07:01,000
+J'ai commenté Vous voyez qu'on supprime une éventuelle session précédente?
+
+110
+00:07:01,000 --> 00:07:08,000
+L'idée, c'est qu'à chaque fois qu'on se connecte, on régénère un jeton de session, donc on supprime
+
+111
+00:07:09,000 --> 00:07:14,000
+le jeton s'il y en avait déjà un et on crée le jeton avec la fonction dont je parlais.
+
+112
+00:07:15,000 --> 00:07:17,000
+On va sauvegarder ce fichier à présent.
+
+113
+00:07:17,000 --> 00:07:19,000
+Les liens, on va devoir les changer également.
+
+114
+00:07:23,000 --> 00:07:25,000
+Je retourne donc ou j'en étais.
+
+115
+00:07:25,000 --> 00:07:26,000
+Et ici pareil.
+
+116
+00:07:26,000 --> 00:07:29,000
+Je vais effectuer la modification sur le premier lien.
+
+117
+00:07:29,000 --> 00:07:35,000
+On va lui dire qu'on supprime l'article avec l'identifiant en numéro un mais qu'il y a aussi le jeton.
+
+118
+00:07:41,000 --> 00:07:43,000
+On place le code PHP ici.
+
+119
+00:07:48,000 --> 00:07:50,000
+Alors je vais l'afficher correctement.
+
+120
+00:07:50,000 --> 00:07:51,000
+Que la fonction eco.
+
+121
+00:07:56,000 --> 00:08:02,000
+Voilà à présent l'URL en question contiendra l'identifiant de l'article et le jeton de session.
+
+122
+00:08:02,000 --> 00:08:07,000
+Automatiquement concaténer à cet identifiant qui sera donc compris correctement par PHP.
+
+123
+00:08:08,000 --> 00:08:11,000
+On sauvegarde, on peut s'assurer que ça fonctionne.
+
+124
+00:08:11,000 --> 00:08:14,000
+On va retourner sur notre tableau de bord, on va actualiser.
+
+125
+00:08:16,000 --> 00:08:18,000
+Alors bien entendu je suis.
+
+126
+00:08:18,000 --> 00:08:22,000
+Il faut que je me reconnecte également puisque pour l'instant je n'ai pas la session définie.
+
+127
+00:08:22,000 --> 00:08:26,000
+Donc je me déconnecte et je me reconnecte.
+
+128
+00:08:29,000 --> 00:08:33,000
+Voilà, c'est facile, le jeton est défini et vous voyez en bas de l'écran qu'on a bel et bien idée.
+
+129
+00:08:33,000 --> 00:08:35,000
+Un et notre jeton de session.
+
+130
+00:08:41,000 --> 00:08:42,000
+De retour dans le code.
+
+131
+00:08:42,000 --> 00:08:46,000
+On doit à présent gérer cela dans le fichier des lettres PHP.
+
+132
+00:08:47,000 --> 00:08:49,000
+Pour commencer, il faut gérer les sessions.
+
+133
+00:08:49,000 --> 00:08:52,000
+Donc avec champ de start, vous avez le code suivant.
+
+134
+00:08:52,000 --> 00:08:57,000
+Qui dit que si une session n'est pas définie bien, on se prépare à gérer les sessions dans PHP.
+
+135
+00:08:57,000 --> 00:09:02,000
+Et ici, avant de supprimer l'article, on va dire.
+
+136
+00:09:06,000 --> 00:09:08,000
+Alors on peut directement le vérifier ici.
+
+137
+00:09:10,000 --> 00:09:12,000
+On vérifie si un identifiant et dans l'url et.
+
+138
+00:09:16,000 --> 00:09:22,000
+Si un jeton est également présent, ce sera une toujours une mesure supplémentaire.
+
+139
+00:09:29,000 --> 00:09:33,000
+Et ensuite on va lui dire que si le jeton.
+
+140
+00:09:36,000 --> 00:09:39,000
+Qu'on donne dans l'URL est égal au jeton de session.
+
+141
+00:09:46,000 --> 00:09:49,000
+Alors eh bien, on autorise la suppression.
+
+142
+00:09:53,000 --> 00:10:03,000
+De la façon suivante je répète juste get jeton, c'est l'URL qu'on a vu auparavant avec le jeton généré
+
+143
+00:10:03,000 --> 00:10:06,000
+automatiquement et le jeton de session, il est ici.
+
+144
+00:10:06,000 --> 00:10:08,000
+Donc c'est censé être les mêmes.
+
+145
+00:10:08,000 --> 00:10:10,000
+Si c'est les mêmes, bien entendu on supprime l'article.
+
+146
+00:10:10,000 --> 00:10:16,000
+Si maintenant l'utilisateur le pirate crée un lien, il pourra toujours mettre ici un jeton de son choix.
+
+147
+00:10:16,000 --> 00:10:21,000
+Ça ne sera pas égal aux jetons de session, sauf si bien sûr, il a réussi à tomber en plein dessus.
+
+148
+00:10:21,000 --> 00:10:22,000
+Mais il y a très peu de chances.
+
+149
+00:10:24,000 --> 00:10:25,000
+Donc je sauvegarde tout ça.
+
+150
+00:10:27,000 --> 00:10:32,000
+Je vais commencer par me rendre de nouveau sur ce lien, donc vous voyez que je n'ai pas de jeton ici,
+
+151
+00:10:32,000 --> 00:10:34,000
+donc il ne se passe rien.
+
+152
+00:10:35,000 --> 00:10:36,000
+J'ai toujours tous mes articles.
+
+153
+00:10:37,000 --> 00:10:43,000
+De toute manière, c'était l'identifiant numéro un et à présent sur ma page administrateur, je n'ai
+
+154
+00:10:43,000 --> 00:10:44,000
+pas renvoyé.
+
+155
+00:10:47,000 --> 00:10:49,000
+Vous voyez que le jeton est défini ici.
+
+156
+00:10:49,000 --> 00:10:53,000
+Par contre, j'ai déjà supprimé le premier article, j'aurais dû le faire sur l'article numéro trois.
+
+157
+00:10:53,000 --> 00:10:57,000
+Le Tempus ici, je vais le faire rapidement.
+
+158
+00:11:04,000 --> 00:11:06,000
+C'est l'identifiant trois.
+
+159
+00:11:07,000 --> 00:11:13,000
+Donc cette fois ci, on a corrigé cette faille puisque non seulement ici on a la confirmation, si on
+
+160
+00:11:13,000 --> 00:11:20,000
+dit non, on supprime pas et si on dit oui et compare les jetons de session et cette fois ci le jeton
+
+161
+00:11:20,000 --> 00:11:23,000
+de session et le jeton donné dans l'URL.
+
+162
+00:11:23,000 --> 00:11:25,000
+Et cette fois ci, l'article est bel et bien supprimé.
+
+163
+00:11:26,000 --> 00:11:31,000
+Juste pour vous assurer que ça fonctionne bien, on va ici recréer un jeton aléatoire.
+
+164
+00:11:34,000 --> 00:11:35,000
+Mettons l'article six, le dernier.
+
+165
+00:11:39,000 --> 00:11:41,000
+Et donnons lui un jeton.
+
+166
+00:11:43,000 --> 00:11:43,000
+Voilà.
+
+167
+00:11:45,000 --> 00:11:48,000
+Et on va essayer de nouveau notre attaque.
+
+168
+00:11:49,000 --> 00:11:52,000
+Vous voyez qu'il ne s'est rien passé, ça a même peut être planté.
+
+169
+00:11:53,000 --> 00:11:56,000
+Et notre article six ici et bien est toujours en ligne.
+
+170
+00:11:57,000 --> 00:11:59,000
+Voilà donc pour cette faille, c'est assez bref.
+
+171
+00:12:00,000 --> 00:12:06,000
+Qui peut faire beaucoup de dommage sur un blog si jamais une personne arrive à faire cliquer l'administrateur
+
+172
+00:12:06,000 --> 00:12:11,000
+sur un peu n'importe quel lien, par exemple avec des raccourcis surf, d'URL, et cetera.
+
+173
+00:12:11,000 --> 00:12:17,000
+L'idée c'est de protéger correctement son code en amont et s'assurer qu'on est bien la personne qui
+
+174
+00:12:17,000 --> 00:12:23,000
+a le droit de supprimer un article avant d'autoriser et surtout de faire la suppression sans vérification
+
+175
+00:12:23,000 --> 00:12:24,000
+complémentaire.
+

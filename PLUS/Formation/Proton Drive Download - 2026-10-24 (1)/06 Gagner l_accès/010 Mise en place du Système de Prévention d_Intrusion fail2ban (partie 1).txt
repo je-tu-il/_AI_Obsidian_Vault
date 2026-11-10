@@ -1,0 +1,186 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 010 Mise en place du Système de Prévention d_Intrusion fail2ban (partie 1).mp4
+# Généré le : 2026-10-26 17:03:03 via Faster-Whisper (base)
+# Durée audio : 13:11 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:03] Dans cette vidéo, nous allons parler de fail to ban.
+[00:03 -> 00:07] Alors, pour ceux qui ne connaissent pas ce système, il faut savoir que c'est un système
+[00:07 -> 00:12] de prévention d'intrusions qui, comme son nom indique, va nous permettre d'éviter
+[00:12 -> 00:16] des intrusions sur un système informatique, par exemple d'éviter que tes personnes
+[00:16 -> 00:21] attaquent notre site web ou d'une manière générale notre serveur sur Internet.
+[00:21 -> 00:27] Il y a aussi les systèmes de détection d'intrusions comme snortes qui eux vont simplement
+[00:27 -> 00:33] détecter, chercher à détecter à maximum d'intrusions et ainsi alerter l'administrateur.
+[00:33 -> 00:37] Ce n'est pas le cas, pas tout à fait en tout cas de fail to ban, puisque lui, il
+[00:37 -> 00:42] ne va pas juste s'en chercher à détecter des intrusions, mais il va également bloquer
+[00:42 -> 00:46] les personnes qui auraient essayé ces fameuses intrusions.
+[00:46 -> 00:53] Je suis ici sur le site officiel failtuban.org, vous voyez que dans les news, il n'y a pas
+[00:53 -> 00:58] vraiment beaucoup de mises à jour, ne vous inquiétez pas, en fait failtuban a été migré
+[00:58 -> 01:03] sur github qui lui contient bien la dernière version et les dernières mises à jour.
+[01:03 -> 01:08] Vous voyez qu'ici c'était mis à jour, il y a très peu de jours avant cette vidéo.
+[01:08 -> 01:12] Et nous allons voir comment l'installer à travers cette vidéo.
+[01:12 -> 01:17] Alors il faut savoir que failtuban est très populaire, c'est peut-être même le système
+[01:17 -> 01:21] de prévention d'intrusions le plus populaire puisqu'il fonctionne très bien, il est facile
+[01:21 -> 01:26] à mettre en place et j'allais dire, ne prends pas beaucoup de ressources au serveur, c'est
+[01:26 -> 01:30] un petit peu faux puisqu'il peut prendre quand même pas mal de ressources, ça dépend
+[01:30 -> 01:36] aussi comment est-ce qu'il est configuré, mais je vous rassure, on va faire ça de façon
+[01:36 -> 01:40] rapide, correct et en prenant le moins de ressources possible.
+[01:40 -> 01:45] De toute manière, je vous encourage vivement à l'installer si jamais vous administrer un
+[01:45 -> 01:51] serveur dédié et si jamais vous avez envie, je l'espère de vous protéger contre des
+[01:51 -> 01:53] éventuelles intrusions de l'extérieur.
+[01:53 -> 01:58] Alors pour cela, j'ai ici ma machine Cali, alors on va pas installer failtuban sur
+[01:58 -> 02:03] ma machine Cali, on pourrait le faire, mais on va plutôt se mettre dans un scénario
+[02:03 -> 02:11] réel où on va installer failtuban sur une machine, ici j'ai une machine Ubuntu Server 16.04
+[02:11 -> 02:16] qui va être la machine qui va être ciblée par des attaques, les attaques viendront de Cali
+[02:16 -> 02:19] et on va donc installer failtuban sur cette machine Ubuntu.
+[02:21 -> 02:27] Clidi Ubuntu Server 10 interface en ligne de commande uniquement, on n'a pas de bureau,
+[02:27 -> 02:31] on n'a pas d'interface avec laquelle on peut communiquer avec des boutons et des clics
+[02:31 -> 02:34] de soggy, on ne peut pas non plus agrandir les crans, en tout cas ici j'ai pas réussi
+[02:34 -> 02:38] sur VirtualBox, je me suis scuse donc si le texte est un peu petit et j'espère que vous
+[02:38 -> 02:42] aurez à l'ouare correctement en vidéo, si ce n'est pas le cas, bien dites le moi et puis
+[02:42 -> 02:44] je refrais la vidéo.
+[02:44 -> 02:50] Alors vraiment de commencer, il faut toujours penser à mettre à jour la machine Linux,
+[02:50 -> 02:59] donc sudo abget update, alors j'ai un le faire pour éviter d'avoir à passer trop
+[02:59 -> 03:05] de temps là-dessus, donc pour moi ça sera rapide, voyons fait abget update et puis pareil
+[03:05 -> 03:14] avec upgrade, apprade et on vous dira de mettre à jour ta hôtel information, cliquez
+[03:14 -> 03:17] sur oui ou haut et faites l'immisageur.
+[03:17 -> 03:22] Ça peut prendre un certain temps mais au moins vous aurez un système sur lequel partir et en
+[03:22 -> 03:28] tout cas vous pouvez partir sur des bonnes bases, sans en évitant des ventuels messages
+[03:28 -> 03:32] d'erreurs par la suite qui vous disent que tel ou tel programme, tel ou tel paquet n'a
+[03:32 -> 03:36] pas pu être trouvé, je vous recommande donc de faire les mises à jour.
+[03:36 -> 03:46] Moi on va s'yper local pour Ubuntu Server, c'est la 10, 0, 2, 15 et sur Cali j'ai là
+[03:46 -> 03:49] 112, 168, 1, 56.
+[03:49 -> 04:00] Alors on installe fail to ban avec pseudo abget install fail to ban.
+[04:00 -> 04:04] Oui, on laisse fail to ban s'installer.
+[04:04 -> 04:10] Alors en tout cas qu'il installe je vous expliquais un peu le fonctionnement de fail to
+[04:10 -> 04:17] ban, vous avez ensuite en fait des filters, donc filter en anglais et des prison jails en
+[04:17 -> 04:18] anglais.
+[04:18 -> 04:25] Les filles sont des expressions qui vont en fait être recherchées dans les fichiers
+[04:25 -> 04:32] de log pour trouver des ventuels traces d'intrusions ratées et bien sur les prison sont des
+[04:32 -> 04:38] façons de banir des adressipés qui auraient voulu entrer dans notre système à travers
+[04:38 -> 04:39] ces intrusions ratées.
+[04:39 -> 04:43] Alors quand je parle d'intrusions ratées il faut savoir que vous avez plusieurs fichiers
+[04:43 -> 04:49] log sur un système, notamment ici sur un site sur un serveur pardon Ubuntu Server.
+[04:49 -> 04:56] Mais donc j'ai berge un site web, je vous récite moitiquement les log 2 à page le serveur
+[04:56 -> 05:05] web que j'ai installé dans le fichier habituel slash var slash log slash appage 2 slash error.log.
+[05:05 -> 05:07] Vous voyez ici qu'il y en a beaucoup.
+[05:07 -> 05:12] Alors là j'ai redémarré la machine, enfin j'ai mis à jour donc il y a des messages
+[05:12 -> 05:13] qui sont pas forcément intéressants.
+[05:13 -> 05:20] Mais vous avez par exemple en haut de l'écran avec PHP Notice, un Define Variable et on
+[05:20 -> 05:29] nous dit que la personne n'a qui a navigué vers la page PHP Artic.php à générer un directement
+[05:29 -> 05:32] cet erreur puisqu'une variable n'existe pas.
+[05:32 -> 05:36] Ce n'est pas forcément une attaque mais vous vous doutez bien qu'ici on pourrait très bien
+[05:36 -> 05:40] y avoir des messages par exemple d'une personne qui essaye d'accéder à au tableau de
+[05:40 -> 05:44] bord de l'administration mais qui ne sait pas où il se trouve, il va donc taper
+[05:44 -> 05:51] au pif admin, www.administration dans l'URL d'un site et cela va générer des messages
+[05:51 -> 05:53] d'erreurs dans ce fichier d'appache.
+[05:53 -> 05:59] Nous indiquons non pas qu'une personne a essayé d'accéder à une interface d'administration
+[05:59 -> 06:03] mais ça va nous dire attention le fichier slash administration n'existe pas.
+[06:03 -> 06:06] Alors en tant d' temps normal on peut vous résire c'est bon il n'y a pas eu de problème là,
+[06:06 -> 06:10] c'est peut-être une erreur mais vous doutez bien que si une personne cherche une interface
+[06:10 -> 06:14] d'administration sur votre site et qu'elle ne trouve pas elle est donc ça trouve
+[06:14 -> 06:20] d'un autre fichier log ici c'est potentiellement qu'il y a une tentative d'intrusions dans
+[06:20 -> 06:24] son sous la personne à chercher à accéder au tableau de bord de l'administrateur et c'est
+[06:24 -> 06:30] pas forcément vu comme une erreur non volue non volontaire.
+[06:30 -> 06:36] Faites ou pas de bonnes vont en fait lire ce fichier log par exemple et essayer de détecter
+[06:36 -> 06:41] ces lignes suspect dès lors qu'il détecte les lignes suspect vous voyez que à page
+[06:41 -> 06:47] dans la ligne citée il a par exemple mis client 10.0.2.2 il donne donc l'adresse
+[06:47 -> 06:50] yp de la personne qui a généré ce message d'héroleur.
+[06:50 -> 06:55] Faites ou pas de sens aviera pour banir si l'on souhaite les personnes qui ont donc
+[06:55 -> 06:56] généré ces messages d'héroleur.
+[06:56 -> 07:05] Alors ici je parle du fichier log de à page vous avez également le fichier var log
+[07:05 -> 07:13] autre point log qui lui nous offige les dernières tentatives de connexions ou même les
+[07:13 -> 07:16] connexions réussis au système en lui-même ou bouteau.
+[07:16 -> 07:18] On ne parle pas du site web cette fois ci mais du serveur en lui-même.
+[07:18 -> 07:23] En occurence vous voyez tout en bas les deux dernières lignes on a session ouverte pour
+[07:23 -> 07:27] l'utilisateur route par Michel, session fermée etc.
+[07:27 -> 07:29] On a aussi si maintenant j'arrive pas à me connecter.
+[07:29 -> 07:35] Alors je sais pas si on arrive à le voir ici, j'arrêt pas à monter dans les log mais on
+[07:35 -> 07:41] rétypiquement un message qui nous dit mot de passe invalid pour l'utilisateur etc.
+[07:41 -> 07:47] Là encore Faites ou Ban nous permettent de lire ce type de fichier et de chercher ses
+[07:47 -> 07:50] lignes suspectes de tentatives ratées et de banir les utilisateurs.
+[07:50 -> 07:54] Je pense que vous avez compris je vais arrêter là avec ses explications et on va passer
+[07:54 -> 07:57] la configuration de Faites ou Ban.
+[07:57 -> 08:04] Vous avez en fait un fichier dans slâche.etc Faites ou Ban.
+[08:04 -> 08:10] Donc je l'ouvre avec Nanos, je vais me permettre de déditer le fichier de façon simple
+[08:10 -> 08:11] et rapide.
+[08:11 -> 08:14] Vous avez ici divers par un mettre.
+[08:14 -> 08:17] Le fichier est expliqué et commenté relativement correctement.
+[08:17 -> 08:19] Donc je n'ai pas passé dans tout le détail.
+[08:19 -> 08:23] Vous avez par exemple ici le log level, le niveau de log.
+[08:23 -> 08:27] Vous pouvez choisir dans les log de Faites ou Ban.
+[08:27 -> 08:32] C'est à dire les log ou Faites ou Ban nous dire j'ai banit de ta personne et c'est
+[08:32 -> 08:33] passé de ta chose.
+[08:33 -> 08:36] Donc vous n'avez pas besoin de toucher à ça forcément mais si jamais vous avez trop
+[08:36 -> 08:38] de log vous pouvez éditer cette variable.
+[08:38 -> 08:45] On va en fait descendre un petit peu plus et vous voyez que le fichier s'arrête là.
+[08:45 -> 08:49] Ce n'est pas que les paramètres s'arrêtent ici mais c'est qu'en fait ces paramètres
+[08:49 -> 08:55] sont des paramètres généraux pour Faites ou Ban et nous on va s'intéresser au deux grandes
+[08:55 -> 09:01] parties de ce système dont je parlais qui sont les filtres et les prises.
+[09:01 -> 09:04] Contre X pour quitter.
+[09:04 -> 09:09] Je fais rapidement ls le TC Faites ou Ban.
+[09:09 -> 09:10] Et vous voyez qu'on a plusieurs dossiers.
+[09:10 -> 09:16] On a dossier action point d Faites ou Ban point d, Filter point d et Jail point d.
+[09:16 -> 09:21] On va s'intéresser principalement à ces deux dossiers, Filter point d et Jail point d.
+[09:21 -> 09:24] Vous avez également le fichier Jail point conf.
+[09:24 -> 09:28] On va également ouvrir avec un anno.
+[09:28 -> 09:35] Faites ou ps, Faites ou Ban.
+[09:35 -> 09:38] C'était Faites ou Jail.
+[09:38 -> 09:40] Ça confondre les noms ça ne va pas le faire.
+[09:40 -> 09:42] Jail point conf.
+[09:42 -> 09:49] C'est le fichier par défaut des prisons tout simplement où on va permettre de définir
+[09:49 -> 09:54] qu'elles tels prisons de les activer ou de les désactiver en fonction des services qu'on
+[09:54 -> 09:56] utilise sur notre système.
+[09:56 -> 10:01] Vous avez ici default avec Ban Time.
+[10:01 -> 10:06] Donc c'est en fait la durée pendant laquelle une personne sera banie.
+[10:06 -> 10:10] Vous pouvez choisir de banier une personne juste par quelques secondes, quelques minutes
+[10:10 -> 10:12] ou comme ici une heure.
+[10:12 -> 10:17] Par défaut on recommande de mettre au moins une heure puisque il n'y a pas question d'autoriser
+[10:17 -> 10:20] trop rapidement les personnes qui auraient voulu entrer d'entre-systèmes.
+[10:20 -> 10:25] Dans autre sens, si jamais c'est une erreur, une personne n'a vraiment tapé une commande
+[10:25 -> 10:27] par erreur qui a généré un banissement.
+[10:27 -> 10:30] Et bien au bout d'une heure elle pourra tout de même réessayer.
+[10:30 -> 10:35] C'est à avoir en fonction des différentes prisons que vous voulez mettre en place.
+[10:38 -> 10:39] Ce fichier là on n'y touche pas habituellement.
+[10:39 -> 10:44] On va en fait créer un fichier jail.local où on va éditer.
+[10:44 -> 10:48] On va éditer par dessus ce fichier en fait les différentes prisons que l'on veut avec les
+[10:48 -> 10:49] différents paramètres.
+[10:49 -> 10:53] On a occupant ce que je vais parler avant du Ban Time.
+[10:53 -> 10:58] Ici il est mis sans commentaire, c'est à dire sans dies et il est par défaut à 600.
+[10:58 -> 11:00] On va pouvoir mettre 3600 après.
+[11:00 -> 11:07] On a aussi le fine time où ici on vous dit que une machine est banie si elle générait
+[11:07 -> 11:08] si elle génère.
+[11:08 -> 11:13] X tentative durant la dernière fine time.
+[11:13 -> 11:15] En seconde bien sûr.
+[11:15 -> 11:21] Vous pouvez en fait définir une variable max retroid qui autoguisent tant étant d'essai
+[11:21 -> 11:22] infructieux.
+[11:22 -> 11:27] En l'occurrence pour reprendre mon exemple d'avant avec le log d'appache, si une personne
+[11:27 -> 11:31] t'administration une fois on pourrait dire que c'est bon par contre 6 de fois de suite
+[11:31 -> 11:35] cette erreur se produit durant ce fine time.
+[11:35 -> 11:40] Et bien là on le banie pendant la durée définie dans Ban Time.
+[11:40 -> 11:44] Le voisin notre max retroid par défaut est à 5.
+[11:44 -> 11:49] Encore il faut assez c'est comment par défaut on va pouvoir les éditer et les modifier
+[11:49 -> 11:52] pour chaque prison que l'on va faire dans un instant.
+[11:52 -> 11:56] Je vais plus bas dans le fichier.
+[11:56 -> 12:04] Je descend ici dans la partie jales et vous avez les diverses prisons qui sont en fait
+[12:04 -> 12:07] définit ici par exemple SSHD.
+[12:07 -> 12:10] Le port c'est SSH donc le port par défaut 22.
+[12:10 -> 12:15] Logpaf c'est le chemin qui contient les logs SSH.
+[12:15 -> 12:19] Je crois qu'ici c'est le fichier hot.log qu'on a vu juste avant.
+[12:19 -> 12:25] Ici par exemple on a SSHDDOS, on a de Robert, on a S, Linux etc etc.
+[12:25 -> 12:28] On a toutes les prisons à page.
+[12:28 -> 12:29] Encore une fois authentification.
+[12:29 -> 12:31] Nos scripts très importants celui ci.
+[12:31 -> 12:34] C'est exactement celui dont je parlais jusqu'à avant.
+[12:35 -> 12:40] Par exemple si une personne va taper administration.php et que cette page n'existe pas sur
+[12:40 -> 12:45] votre site vous aurez une erreur à page qui dirait le script administration.php n'existe
+[12:45 -> 12:46] pas.
+[12:46 -> 12:52] Bien tout dit ce sera iri en anglais mais cette prise on l'a pour à détecter ce type d'erreur.
+[12:52 -> 12:58] On a mis ici par défaut max retroid à 6 c'est à dire que si une personne cherche 6 fois
+[12:58 -> 13:02] de suite à un script donné qu'il n'existe pas elle sera bani.
+[13:02 -> 13:05] On a encore d'autres overflow etc etc.
+[13:05 -> 13:11] J'ai pas toutes les faire, je vais faire contre x pour quitter et on va créer notre fichier jail.log.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, nous allons parler de fail to ban. Alors, pour ceux qui ne connaissent pas ce système, il faut savoir que c'est un système de prévention d'intrusions qui, comme son nom indique, va nous permettre d'éviter des intrusions sur un système informatique, par exemple d'éviter que tes personnes attaquent notre site web ou d'une manière générale notre serveur sur Internet. Il y a aussi les systèmes de détection d'intrusions comme snortes qui eux vont simplement détecter, chercher à détecter à maximum d'intrusions et ainsi alerter l'administrateur. Ce n'est pas le cas, pas tout à fait en tout cas de fail to ban, puisque lui, il ne va pas juste s'en chercher à détecter des intrusions, mais il va également bloquer les personnes qui auraient essayé ces fameuses intrusions. Je suis ici sur le site officiel failtuban.org, vous voyez que dans les news, il n'y a pas vraiment beaucoup de mises à jour, ne vous inquiétez pas, en fait failtuban a été migré sur github qui lui contient bien la dernière version et les dernières mises à jour. Vous voyez qu'ici c'était mis à jour, il y a très peu de jours avant cette vidéo. Et nous allons voir comment l'installer à travers cette vidéo. Alors il faut savoir que failtuban est très populaire, c'est peut-être même le système de prévention d'intrusions le plus populaire puisqu'il fonctionne très bien, il est facile à mettre en place et j'allais dire, ne prends pas beaucoup de ressources au serveur, c'est un petit peu faux puisqu'il peut prendre quand même pas mal de ressources, ça dépend aussi comment est-ce qu'il est configuré, mais je vous rassure, on va faire ça de façon rapide, correct et en prenant le moins de ressources possible. De toute manière, je vous encourage vivement à l'installer si jamais vous administrer un serveur dédié et si jamais vous avez envie, je l'espère de vous protéger contre des éventuelles intrusions de l'extérieur. Alors pour cela, j'ai ici ma machine Cali, alors on va pas installer failtuban sur ma machine Cali, on pourrait le faire, mais on va plutôt se mettre dans un scénario réel où on va installer failtuban sur une machine, ici j'ai une machine Ubuntu Server 16.04 qui va être la machine qui va être ciblée par des attaques, les attaques viendront de Cali et on va donc installer failtuban sur cette machine Ubuntu. Clidi Ubuntu Server 10 interface en ligne de commande uniquement, on n'a pas de bureau, on n'a pas d'interface avec laquelle on peut communiquer avec des boutons et des clics de soggy, on ne peut pas non plus agrandir les crans, en tout cas ici j'ai pas réussi sur VirtualBox, je me suis scuse donc si le texte est un peu petit et j'espère que vous aurez à l'ouare correctement en vidéo, si ce n'est pas le cas, bien dites le moi et puis je refrais la vidéo. Alors vraiment de commencer, il faut toujours penser à mettre à jour la machine Linux, donc sudo abget update, alors j'ai un le faire pour éviter d'avoir à passer trop de temps là-dessus, donc pour moi ça sera rapide, voyons fait abget update et puis pareil avec upgrade, apprade et on vous dira de mettre à jour ta hôtel information, cliquez sur oui ou haut et faites l'immisageur. Ça peut prendre un certain temps mais au moins vous aurez un système sur lequel partir et en tout cas vous pouvez partir sur des bonnes bases, sans en évitant des ventuels messages d'erreurs par la suite qui vous disent que tel ou tel programme, tel ou tel paquet n'a pas pu être trouvé, je vous recommande donc de faire les mises à jour. Moi on va s'yper local pour Ubuntu Server, c'est la 10, 0, 2, 15 et sur Cali j'ai là 112, 168, 1, 56. Alors on installe fail to ban avec pseudo abget install fail to ban. Oui, on laisse fail to ban s'installer. Alors en tout cas qu'il installe je vous expliquais un peu le fonctionnement de fail to ban, vous avez ensuite en fait des filters, donc filter en anglais et des prison jails en anglais. Les filles sont des expressions qui vont en fait être recherchées dans les fichiers de log pour trouver des ventuels traces d'intrusions ratées et bien sur les prison sont des façons de banir des adressipés qui auraient voulu entrer dans notre système à travers ces intrusions ratées. Alors quand je parle d'intrusions ratées il faut savoir que vous avez plusieurs fichiers log sur un système, notamment ici sur un site sur un serveur pardon Ubuntu Server. Mais donc j'ai berge un site web, je vous récite moitiquement les log 2 à page le serveur web que j'ai installé dans le fichier habituel slash var slash log slash appage 2 slash error.log. Vous voyez ici qu'il y en a beaucoup. Alors là j'ai redémarré la machine, enfin j'ai mis à jour donc il y a des messages qui sont pas forcément intéressants. Mais vous avez par exemple en haut de l'écran avec PHP Notice, un Define Variable et on nous dit que la personne n'a qui a navigué vers la page PHP Artic.php à générer un directement cet erreur puisqu'une variable n'existe pas. Ce n'est pas forcément une attaque mais vous vous doutez bien qu'ici on pourrait très bien y avoir des messages par exemple d'une personne qui essaye d'accéder à au tableau de bord de l'administration mais qui ne sait pas où il se trouve, il va donc taper au pif admin, www.administration dans l'URL d'un site et cela va générer des messages d'erreurs dans ce fichier d'appache. Nous indiquons non pas qu'une personne a essayé d'accéder à une interface d'administration mais ça va nous dire attention le fichier slash administration n'existe pas. Alors en tant d' temps normal on peut vous résire c'est bon il n'y a pas eu de problème là, c'est peut-être une erreur mais vous doutez bien que si une personne cherche une interface d'administration sur votre site et qu'elle ne trouve pas elle est donc ça trouve d'un autre fichier log ici c'est potentiellement qu'il y a une tentative d'intrusions dans son sous la personne à chercher à accéder au tableau de bord de l'administrateur et c'est pas forcément vu comme une erreur non volue non volontaire. Faites ou pas de bonnes vont en fait lire ce fichier log par exemple et essayer de détecter ces lignes suspect dès lors qu'il détecte les lignes suspect vous voyez que à page dans la ligne citée il a par exemple mis client 10.0.2.2 il donne donc l'adresse yp de la personne qui a généré ce message d'héroleur. Faites ou pas de sens aviera pour banir si l'on souhaite les personnes qui ont donc généré ces messages d'héroleur. Alors ici je parle du fichier log de à page vous avez également le fichier var log autre point log qui lui nous offige les dernières tentatives de connexions ou même les connexions réussis au système en lui-même ou bouteau. On ne parle pas du site web cette fois ci mais du serveur en lui-même. En occurence vous voyez tout en bas les deux dernières lignes on a session ouverte pour l'utilisateur route par Michel, session fermée etc. On a aussi si maintenant j'arrive pas à me connecter. Alors je sais pas si on arrive à le voir ici, j'arrêt pas à monter dans les log mais on rétypiquement un message qui nous dit mot de passe invalid pour l'utilisateur etc. Là encore Faites ou Ban nous permettent de lire ce type de fichier et de chercher ses lignes suspectes de tentatives ratées et de banir les utilisateurs. Je pense que vous avez compris je vais arrêter là avec ses explications et on va passer la configuration de Faites ou Ban. Vous avez en fait un fichier dans slâche.etc Faites ou Ban. Donc je l'ouvre avec Nanos, je vais me permettre de déditer le fichier de façon simple et rapide. Vous avez ici divers par un mettre. Le fichier est expliqué et commenté relativement correctement. Donc je n'ai pas passé dans tout le détail. Vous avez par exemple ici le log level, le niveau de log. Vous pouvez choisir dans les log de Faites ou Ban. C'est à dire les log ou Faites ou Ban nous dire j'ai banit de ta personne et c'est passé de ta chose. Donc vous n'avez pas besoin de toucher à ça forcément mais si jamais vous avez trop de log vous pouvez éditer cette variable. On va en fait descendre un petit peu plus et vous voyez que le fichier s'arrête là. Ce n'est pas que les paramètres s'arrêtent ici mais c'est qu'en fait ces paramètres sont des paramètres généraux pour Faites ou Ban et nous on va s'intéresser au deux grandes parties de ce système dont je parlais qui sont les filtres et les prises. Contre X pour quitter. Je fais rapidement ls le TC Faites ou Ban. Et vous voyez qu'on a plusieurs dossiers. On a dossier action point d Faites ou Ban point d, Filter point d et Jail point d. On va s'intéresser principalement à ces deux dossiers, Filter point d et Jail point d. Vous avez également le fichier Jail point conf. On va également ouvrir avec un anno. Faites ou ps, Faites ou Ban. C'était Faites ou Jail. Ça confondre les noms ça ne va pas le faire. Jail point conf. C'est le fichier par défaut des prisons tout simplement où on va permettre de définir qu'elles tels prisons de les activer ou de les désactiver en fonction des services qu'on utilise sur notre système. Vous avez ici default avec Ban Time. Donc c'est en fait la durée pendant laquelle une personne sera banie. Vous pouvez choisir de banier une personne juste par quelques secondes, quelques minutes ou comme ici une heure. Par défaut on recommande de mettre au moins une heure puisque il n'y a pas question d'autoriser trop rapidement les personnes qui auraient voulu entrer d'entre-systèmes. Dans autre sens, si jamais c'est une erreur, une personne n'a vraiment tapé une commande par erreur qui a généré un banissement. Et bien au bout d'une heure elle pourra tout de même réessayer. C'est à avoir en fonction des différentes prisons que vous voulez mettre en place. Ce fichier là on n'y touche pas habituellement. On va en fait créer un fichier jail.local où on va éditer. On va éditer par dessus ce fichier en fait les différentes prisons que l'on veut avec les différents paramètres. On a occupant ce que je vais parler avant du Ban Time. Ici il est mis sans commentaire, c'est à dire sans dies et il est par défaut à 600. On va pouvoir mettre 3600 après. On a aussi le fine time où ici on vous dit que une machine est banie si elle générait si elle génère. X tentative durant la dernière fine time. En seconde bien sûr. Vous pouvez en fait définir une variable max retroid qui autoguisent tant étant d'essai infructieux. En l'occurrence pour reprendre mon exemple d'avant avec le log d'appache, si une personne t'administration une fois on pourrait dire que c'est bon par contre 6 de fois de suite cette erreur se produit durant ce fine time. Et bien là on le banie pendant la durée définie dans Ban Time. Le voisin notre max retroid par défaut est à 5. Encore il faut assez c'est comment par défaut on va pouvoir les éditer et les modifier pour chaque prison que l'on va faire dans un instant. Je vais plus bas dans le fichier. Je descend ici dans la partie jales et vous avez les diverses prisons qui sont en fait définit ici par exemple SSHD. Le port c'est SSH donc le port par défaut 22. Logpaf c'est le chemin qui contient les logs SSH. Je crois qu'ici c'est le fichier hot.log qu'on a vu juste avant. Ici par exemple on a SSHDDOS, on a de Robert, on a S, Linux etc etc. On a toutes les prisons à page. Encore une fois authentification. Nos scripts très importants celui ci. C'est exactement celui dont je parlais jusqu'à avant. Par exemple si une personne va taper administration.php et que cette page n'existe pas sur votre site vous aurez une erreur à page qui dirait le script administration.php n'existe pas. Bien tout dit ce sera iri en anglais mais cette prise on l'a pour à détecter ce type d'erreur. On a mis ici par défaut max retroid à 6 c'est à dire que si une personne cherche 6 fois de suite à un script donné qu'il n'existe pas elle sera bani. On a encore d'autres overflow etc etc. J'ai pas toutes les faire, je vais faire contre x pour quitter et on va créer notre fichier jail.log.

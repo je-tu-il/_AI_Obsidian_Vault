@@ -1,0 +1,286 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.480
+Alors on passe maintenant à une deuxième notion très importante, ce qu'on appelle ici les permissions.
+
+2
+00:00:05.480 --> 00:00:09.199
+Ça va être la question de lui donner les clés ou pas.
+
+3
+00:00:09.199 --> 00:00:15.319
+C'est un petit peu théorique, tout de suite quand on va passer à la pratique ce sera plus compréhensible dans Cloud.
+
+4
+00:00:15.319 --> 00:00:22.198
+Donc ce qu'il faut comprendre avec Cloud Code aujourd'hui c'est que ce n'est pas juste un chat comme
+
+5
+00:00:22.198 --> 00:00:24.331
+vous pouvez avoir avec ChatGPT,
+
+6
+00:00:24.399 --> 00:00:27.840
+avec Gmini, avec des choses comme ça.
+
+7
+00:00:28.840 --> 00:00:31.719
+Il va vraiment pouvoir agir sur votre ordinateur.
+
+8
+00:00:31.719 --> 00:00:35.400
+Il va pouvoir créer des dossiers, modifier du code, lancer des scripts.
+
+9
+00:00:35.400 --> 00:00:40.799
+Et donc là ça va poser une très grosse question sur tout ce qui est sécurité.
+
+10
+00:00:40.799 --> 00:00:46.080
+On va avoir à disposition plusieurs modes de réflexion.
+
+11
+00:00:46.080 --> 00:00:49.959
+Donc le mode par défaut ici c'est celui qui est prudent,
+
+12
+00:00:49.959 --> 00:00:54.799
+c'est à dire que l'intelligence artificielle va nous demander l'autorisation avant de toucher à quoi que ce soit.
+
+13
+00:00:55.799 --> 00:01:00.520
+Mais quand vous bossez par exemple sur des petites tâches, ça devient vite contraignant.
+
+14
+00:01:00.520 --> 00:01:06.680
+En fait à chaque fois il va vous demander toutes les 15 secondes peut-être est-ce que vous autorisez ça,
+
+15
+00:01:06.680 --> 00:01:07.680
+est-ce que vous autorisez ça.
+
+16
+00:01:07.680 --> 00:01:10.360
+Et à chaque fois il faudra revenir sur l'application et valider.
+
+17
+00:01:10.360 --> 00:01:14.319
+Donc ça ça peut être assez contraignant.
+
+18
+00:01:14.319 --> 00:01:19.160
+Mais bon si vous souhaitez garder la main sur le contrôle et la sécurité c'est peut-être la meilleure option.
+
+19
+00:01:19.160 --> 00:01:21.160
+Ensuite on a le mode auto.
+
+20
+00:01:21.160 --> 00:01:23.040
+Le mode auto il va faire sa vie.
+
+21
+00:01:23.559 --> 00:01:29.120
+Le but c'est de savoir gérer entre ces modes selon ce que vous souhaitez faire,
+
+22
+00:01:29.120 --> 00:01:36.599
+selon ce que vous souhaitez créer et selon si vous êtes surtout en train de faire un truc plutôt risqué
+
+23
+00:01:36.599 --> 00:01:38.839
+ou si c'est juste une correction rapide.
+
+24
+00:01:38.839 --> 00:01:43.279
+On a le raccourci shift tab pour changer ici de mode.
+
+25
+00:01:43.279 --> 00:01:52.319
+Donc on va se retrouver tout de suite dans Cloud et on va voir ensemble comment ça fonctionne.
+
+26
+00:01:52.800 --> 00:01:58.239
+Regardez ici tout en bas du terminal tout simplement dans la barre d'état on va voir
+
+27
+00:01:58.239 --> 00:02:00.879
+ensemble qu'il y a écrit un mode par défaut.
+
+28
+00:02:00.879 --> 00:02:04.919
+Accepter les modifications, demander les autorisations.
+
+29
+00:02:04.919 --> 00:02:10.279
+Donc vous cliquez ici juste en dessous de la barre de chat et vous avez ici le mode
+
+30
+00:02:10.279 --> 00:02:11.679
+demander les autorisations.
+
+31
+00:02:11.679 --> 00:02:12.919
+Donc ça c'est le mode par défaut.
+
+32
+00:02:12.919 --> 00:02:15.119
+Moi j'ai changé ici sur accepter les modifications.
+
+33
+00:02:15.119 --> 00:02:18.000
+Et ensuite on a le mode planification qui est le mode plan.
+
+34
+00:02:18.000 --> 00:02:18.960
+On va le voir ensuite après.
+
+35
+00:02:19.759 --> 00:02:22.559
+Donc le accepter les modifications c'est le mode automatique.
+
+36
+00:02:22.559 --> 00:02:28.839
+Donc ce qu'il faut avoir en tête, vous allez lancer un prompt ou n'importe quoi.
+
+37
+00:02:28.839 --> 00:02:35.679
+Mon prompt ajoute un nouveau fichier.
+
+38
+00:02:35.679 --> 00:02:37.559
+Bon là je ne vais pas envoyer le prompt c'est pas l'exemple.
+
+39
+00:02:37.559 --> 00:02:39.559
+Donc là vous écrivez un prompt, vous faites entrer.
+
+40
+00:02:39.559 --> 00:02:43.080
+Là vous avez choisi l'option 1 demander les autorisations.
+
+41
+00:02:43.080 --> 00:02:47.839
+Il va vous demander des autorisations de modification quand il va suspecter
+
+42
+00:02:47.839 --> 00:02:53.559
+quelque chose qui peut avoir un impact sur de la sécurité notamment.
+
+43
+00:02:53.559 --> 00:02:55.880
+Ou sur des modifications un peu plus importantes.
+
+44
+00:02:55.880 --> 00:02:59.080
+Là vous allez autoriser, vous allez voir ce qu'il va vous demander d'autoriser.
+
+45
+00:02:59.080 --> 00:03:00.600
+Et vous validez ou non.
+
+46
+00:03:00.600 --> 00:03:03.679
+Ici accepter les modifications, le mode en automatique.
+
+47
+00:03:03.679 --> 00:03:08.000
+Il va continuer sa vie jusqu'à créer, et bien jusqu'à arriver au résultat.
+
+48
+00:03:08.000 --> 00:03:15.559
+Et là ça peut poser des problèmes de sécurité si vous vraiment vous lancez des choses plus complexes.
+
+49
+00:03:15.919 --> 00:03:22.360
+Alors le raccourci shift tab.
+
+50
+00:03:22.360 --> 00:03:24.759
+Alors est-ce que je l'ai toujours ?
+
+51
+00:03:24.759 --> 00:03:31.199
+Shift tab le raccourci, je n'ai plus le raccourci en tête.
+
+52
+00:03:31.199 --> 00:03:32.679
+C'est peut-être ici, ctrl m.
+
+53
+00:03:32.679 --> 00:03:35.919
+Alors ctrl m, non.
+
+54
+00:03:35.919 --> 00:03:37.880
+Donc peu importe.
+
+55
+00:03:37.880 --> 00:03:46.600
+Ah shift ctrl m ça doit être ça. Shift ici. Non.
+
+56
+00:03:46.600 --> 00:03:49.880
+J'ai plus le raccourci en tête, je croyais que ça a peut-être changé ici.
+
+57
+00:03:49.880 --> 00:03:53.960
+Voilà donc vous pouvez le faire ici, vous pouvez modifier au clic tout simplement.
+
+58
+00:03:53.960 --> 00:03:57.960
+Et à savoir que, attention, donc dernière petite chose à savoir,
+
+59
+00:03:57.960 --> 00:04:01.399
+même si vous êtes en mode automatique, accepter les modifications.
+
+60
+00:04:01.399 --> 00:04:02.600
+Donc ça c'est le mode automatique.
+
+61
+00:04:02.600 --> 00:04:06.919
+Si vous lui demandez de lancer une commande jugée à risque par Claude,
+
+62
+00:04:06.919 --> 00:04:09.559
+donc il a tout un tas de commandes définies comme à risque.
+
+63
+00:04:09.559 --> 00:04:13.160
+Comme par exemple installer un gros paquet sur mon système avec une commande
+
+64
+00:04:13.320 --> 00:04:18.679
+npm install qui va installer quelque chose d'externe.
+
+65
+00:04:18.679 --> 00:04:22.200
+Là il va quand même s'arrêter et vous demander votre avis.
+
+66
+00:04:22.200 --> 00:04:26.679
+Donc ne soyez pas étonné, voilà si vous laissez en mode accepter les modifications,
+
+67
+00:04:26.679 --> 00:04:30.679
+vous lancez un npm install de quelque chose, une librairie ou quelque chose comme ça,
+
+68
+00:04:30.679 --> 00:04:33.720
+et vous vous dites bon je reviens dans cinq minutes ce sera fait.
+
+69
+00:04:33.720 --> 00:04:37.239
+Non en fait il n'aura peut-être rien fait parce qu'il attendait votre autorisation.
+
+70
+00:04:37.239 --> 00:04:42.679
+Donc voilà ça c'est une double sécurité et il faut avoir ça en tête
+
+71
+00:04:42.679 --> 00:04:46.760
+que même en mode automatique parfois il va vous demander votre autorisation.
+

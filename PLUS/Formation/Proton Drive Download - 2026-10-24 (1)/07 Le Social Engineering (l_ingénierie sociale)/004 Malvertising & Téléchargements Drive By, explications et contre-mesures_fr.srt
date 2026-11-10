@@ -1,0 +1,604 @@
+1
+00:00:00,000 --> 00:00:04,000
+Le mal vert teasing et les téléchargements drive bye.
+
+2
+00:00:05,000 --> 00:00:13,000
+Commençons par le teasing qui est une contraction entre les mots anglais shoot et advertising, donc
+
+3
+00:00:13,000 --> 00:00:14,000
+publicité malicieuse.
+
+4
+00:00:16,000 --> 00:00:23,000
+Le premier teasing consiste à injecter un malware à travers les publicités, notamment issues d'une
+
+5
+00:00:23,000 --> 00:00:27,000
+régie publicitaire ou à travers un site web légitime.
+
+6
+00:00:28,000 --> 00:00:30,000
+Je vais vous donner un exemple dans très peu de temps.
+
+7
+00:00:30,000 --> 00:00:36,000
+Mais ce qu'il faut déjà comprendre pour commencer, c'est donc que l'on peut utiliser un site web légitime,
+
+8
+00:00:36,000 --> 00:00:40,000
+par exemple un site web d'actualité que l'on connaît tous et qui affiche des publicités.
+
+9
+00:00:40,000 --> 00:00:46,000
+Et justement, on va essayer de contourner les publicités, la régie publicitaire utilisée par ce site
+
+10
+00:00:46,000 --> 00:00:53,000
+pour injecter quelque chose à la place ou en tout cas en compagnie de l'image de la bannière publicitaire.
+
+11
+00:00:53,000 --> 00:01:00,000
+Et ce qui se passe, c'est que ce qu'on injecte en plus va être ensuite automatiquement envoyé sur le
+
+12
+00:01:00,000 --> 00:01:03,000
+navigateur de l'internaute qui visite le site.
+
+13
+00:01:03,000 --> 00:01:09,000
+Et le navigateur va potentiellement exécuter ce script et par exemple dérober les fichiers cookies ou
+
+14
+00:01:09,000 --> 00:01:14,000
+en tout cas faire diverses actions à l'insu de l'internaute, ce qui fait qu'il ne fait que de visiter
+
+15
+00:01:14,000 --> 00:01:15,000
+un site web.
+
+16
+00:01:16,000 --> 00:01:19,000
+On parlera encore de cela un peu plus tard dans le cours, dans les failles web, notamment avec la
+
+17
+00:01:19,000 --> 00:01:23,000
+faille XSS qui est un petit peu similaire.
+
+18
+00:01:23,000 --> 00:01:25,000
+Mais ici on va commencer par donner des exemples.
+
+19
+00:01:25,000 --> 00:01:30,000
+Déjà, je vous renvoie vers ma vidéo YouTube que j'ai fait à ce sujet, piraté par une simple visite
+
+20
+00:01:30,000 --> 00:01:35,000
+pour vous expliquer encore plus en détail tout ce qui est par rapport au malware teasing au java drive
+
+21
+00:01:35,000 --> 00:01:38,000
+by également qu'on va parler dont on va parler un peu plus tard.
+
+22
+00:01:38,000 --> 00:01:44,000
+Et je vais ici vous donner un exemple très réaliste, tout simplement parce qu'il est réel.
+
+23
+00:01:44,000 --> 00:01:49,000
+C'est quelque chose qui s'est passé envers Google, envers la régie publicitaire de Google AdWords.
+
+24
+00:01:50,000 --> 00:01:58,000
+Et là, vous voyez que les pirates ont utilisé le mot clé YouTube tout simplement, et ont placé un
+
+25
+00:01:58,000 --> 00:02:01,000
+lien comme étant YouTube WW un point YouTube.
+
+26
+00:02:01,000 --> 00:02:06,000
+Comme on croirait vraiment qu'ici on va atteindre YouTube et dès lors qu'on clique, on ne tombe pas
+
+27
+00:02:06,000 --> 00:02:14,000
+sur YouTube mais sur un autre site pirate qui affiche cette espèce d'écran bleu sur l'internaute, sur
+
+28
+00:02:14,000 --> 00:02:17,000
+l'écran du de l'internaute du nom de son navigateur.
+
+29
+00:02:17,000 --> 00:02:18,000
+Ça remplissez entièrement l'écran.
+
+30
+00:02:18,000 --> 00:02:22,000
+C'est du faisait croire qu'il y avait une erreur pour lui demander ensuite tout simplement de régler
+
+31
+00:02:22,000 --> 00:02:29,000
+et de contacter les techniciens Microsoft pour résoudre le problème et ainsi détourner de l'argent.
+
+32
+00:02:29,000 --> 00:02:29,000
+Ça c'est fait ça.
+
+33
+00:02:29,000 --> 00:02:32,000
+Ce n'est qu'un exemple de malware teasing parmi bien d'autres.
+
+34
+00:02:33,000 --> 00:02:39,000
+Et justement, pour parler d'un exemple vraiment là typique et peut être encore un peu plus problématique,
+
+35
+00:02:39,000 --> 00:02:45,000
+vous voyez sur la côté gauche une pub classique, une espèce de carré comme ça, avec sans doute des
+
+36
+00:02:45,000 --> 00:02:50,000
+soldes pour des robes et en fait cette image si vous regardez l'URL.
+
+37
+00:02:50,000 --> 00:02:57,000
+En fait c'est un fichier php qui construit à la volée l'image et qui contient un script ici qui est
+
+38
+00:02:57,000 --> 00:03:05,000
+entouré envers un script, donc JavaScript qui va par exemple dérober les cookies de chaque internaute
+
+39
+00:03:05,000 --> 00:03:06,000
+qui visitent le site en question.
+
+40
+00:03:07,000 --> 00:03:08,000
+On penserait pas comme ça.
+
+41
+00:03:08,000 --> 00:03:12,000
+On pense qu'une image c'est forcément un point jpg, png et cetera.
+
+42
+00:03:12,000 --> 00:03:17,000
+Et bien non, on peut aussi construire des liens PHP et normalement ceci aurait du être interdit par
+
+43
+00:03:17,000 --> 00:03:22,000
+la régie publicitaire qui aurait dû demander et forcer l'extension d'images.
+
+44
+00:03:22,000 --> 00:03:25,000
+C'est toujours la même chose en sécurité informatique, il y a une faille à un moment donné.
+
+45
+00:03:25,000 --> 00:03:30,000
+Et si la faille est dans la régie publicitaire comme c'est le cas ici, et bien l'affichage de cette
+
+46
+00:03:30,000 --> 00:03:36,000
+image fait plus que d'afficher l'image et il injecte également un script dans le navigateur de chaque
+
+47
+00:03:36,000 --> 00:03:37,000
+personne qui le visite.
+
+48
+00:03:39,000 --> 00:03:42,000
+Le voleur tagging peut donc faire beaucoup de cibles.
+
+49
+00:03:42,000 --> 00:03:48,000
+Parce que si maintenant on reprend notre exemple de site web d'actualité populaire qui affiche des publicités,
+
+50
+00:03:48,000 --> 00:03:53,000
+il y a potentiellement des millions de visiteurs par mois et donc des millions de cibles si jamais la
+
+51
+00:03:53,000 --> 00:03:57,000
+publicité venait à être malmenée par ce type d'attaques.
+
+52
+00:03:59,000 --> 00:04:00,000
+Alors un petit peu vu.
+
+53
+00:04:00,000 --> 00:04:06,000
+L'infection est possible, soit avec un clic, par exemple, on a cliqué sur un lien, on est redirigé
+
+54
+00:04:06,000 --> 00:04:08,000
+vers un site malveillant qui essaie de nous arnaquer.
+
+55
+00:04:08,000 --> 00:04:09,000
+C'est ce qu'on a vu avec YouTube.
+
+56
+00:04:09,000 --> 00:04:11,000
+Ou alors il peut y avoir un script incorporé.
+
+57
+00:04:11,000 --> 00:04:13,000
+C'est ce qu'on a vu ensuite ou on a.
+
+58
+00:04:13,000 --> 00:04:17,000
+Comme je commence, je voulais montrer une image qui s'affiche, qui nous fait croire que c'est juste
+
+59
+00:04:17,000 --> 00:04:18,000
+une publicité classique.
+
+60
+00:04:18,000 --> 00:04:21,000
+Mais en fait, un script s'est également exécuté.
+
+61
+00:04:21,000 --> 00:04:23,000
+Il faut bien comprendre que ce n'est pas la faute de l'internaute.
+
+62
+00:04:23,000 --> 00:04:27,000
+Ce n'est pas non plus la faute du site qui héberge la publicité.
+
+63
+00:04:27,000 --> 00:04:34,000
+Mais c'est la faute, entre guillemets de la régie publicitaire qui a mal sécurisé son système de création
+
+64
+00:04:34,000 --> 00:04:42,000
+de publicités et qui permet donc à des pirates de se faire passer pour des faux annonceurs et ainsi
+
+65
+00:04:42,000 --> 00:04:44,000
+de propager des publicités malveillantes.
+
+66
+00:04:44,000 --> 00:04:49,000
+Le Molière teasing est également populaire sur mobile, tout simplement parce qu'il y a moins de bloqueurs
+
+67
+00:04:49,000 --> 00:04:54,000
+de publicités et donc c'est beaucoup plus facile de se faire avoir sur son téléphone que sur son ordinateur
+
+68
+00:04:54,000 --> 00:04:57,000
+ou on a à peu près tous aujourd'hui un bloqueur de publicité.
+
+69
+00:04:57,000 --> 00:05:03,000
+Là encore, je vous ai récupéré un petit exemple que vous avez sans doute déjà dû voir si vous naviguez
+
+70
+00:05:03,000 --> 00:05:07,000
+depuis longtemps sur Internet, vous avez une espèce de boîte de dialogue qui s'affiche, qui fait parfois
+
+71
+00:05:07,000 --> 00:05:12,000
+vibrer votre téléphone, qui vous fait croire que vous avez gagné un super téléphone, et cetera Et
+
+72
+00:05:12,000 --> 00:05:15,000
+bien c'est le même type de teasing.
+
+73
+00:05:15,000 --> 00:05:21,000
+Et ça peut tout à fait venir en visitant un site web connu comme je vous ai dit BFM TV Figaro Le Monde,
+
+74
+00:05:21,000 --> 00:05:21,000
+je ne sais pas.
+
+75
+00:05:21,000 --> 00:05:27,000
+Peu importe, vous visitez un site normal et bien celui ci peut se retrouver malmené.
+
+76
+00:05:27,000 --> 00:05:30,000
+Et surtout vous, en tant qu'utilisateur, vous pouvez vous retrouver avec ce type de message.
+
+77
+00:05:30,000 --> 00:05:36,000
+Je vous joins également à ce sujet une autre vidéo que j'ai faite sur YouTube comment Luc est devenu
+
+78
+00:05:36,000 --> 00:05:38,000
+riche en armes, attaquant les internautes.
+
+79
+00:05:38,000 --> 00:05:45,000
+Et vous le voyez ici, je suis sur apple com, slash fr avec à l'époque l'iPhone onze.
+
+80
+00:05:45,000 --> 00:05:51,000
+Et puis regardez, on a une publicité qui s'affiche sur le site d'Apple lui même alors que Apple n'a
+
+81
+00:05:51,000 --> 00:05:54,000
+pas mis de publicité à la base.
+
+82
+00:05:54,000 --> 00:05:57,000
+Et là, vous allez vous dire mais comment est ce que c'est possible si Apple n'a même pas demandé à
+
+83
+00:05:57,000 --> 00:05:58,000
+afficher des publicités?
+
+84
+00:05:59,000 --> 00:06:04,000
+Il faudrait quand même par le par le malware teasing qu'il se passe quelque chose à ce niveau là.
+
+85
+00:06:04,000 --> 00:06:09,000
+Eh bien en fait, ici, c'est carrément par des extensions de navigateur du type barre d'outils météo,
+
+86
+00:06:09,000 --> 00:06:15,000
+et cetera que l'on pourrait télécharger et qui peuvent injecter elles aussi des publicités dans des
+
+87
+00:06:15,000 --> 00:06:16,000
+sites légitimes.
+
+88
+00:06:16,000 --> 00:06:22,000
+Et nous faire croire qu'elles viennent de ceci, c'est un très gros problème qui tend à être bien sûr
+
+89
+00:06:22,000 --> 00:06:23,000
+résolu avec le temps.
+
+90
+00:06:23,000 --> 00:06:26,000
+Mais je vous invite à voir la vidéo pour en savoir plus à ce sujet.
+
+91
+00:06:27,000 --> 00:06:29,000
+J'en arrive au téléchargement.
+
+92
+00:06:29,000 --> 00:06:35,000
+Drive by on pourrait traduire Drive be en anglais, en français comme comme téléchargement mené par.
+
+93
+00:06:36,000 --> 00:06:41,000
+Ce sont en fait des téléchargements de programmes malveillants qui sont faits plus ou moins automatiquement
+
+94
+00:06:41,000 --> 00:06:42,000
+depuis un site web.
+
+95
+00:06:43,000 --> 00:06:48,000
+Le téléchargement est bien souvent ou en tout cas été bien souvent auto guidé par l'utilisateur, mais
+
+96
+00:06:48,000 --> 00:06:49,000
+sans connaître les conséquences.
+
+97
+00:06:49,000 --> 00:06:52,000
+Vous allez voir dans un instant un exemple qui va vous éclairer les choses.
+
+98
+00:06:52,000 --> 00:06:55,000
+En attendant, on va voir comment ça fonctionne du point de vue du pirate.
+
+99
+00:06:55,000 --> 00:07:00,000
+La première étape, c'est qu'il crée bien sûr son programme malveillant ou il en utilise un quelconque,
+
+100
+00:07:00,000 --> 00:07:01,000
+peu importe.
+
+101
+00:07:01,000 --> 00:07:07,000
+Deuxième étape il va héberger le dit programme sur son propre site ou éventuellement va trouver une
+
+102
+00:07:07,000 --> 00:07:09,000
+vulnérabilité par le malware.
+
+103
+00:07:09,000 --> 00:07:14,000
+Teasing peu importe pour essayer de faire partager son programme malveillant via un autre lien qui pourrait
+
+104
+00:07:14,000 --> 00:07:15,000
+paraître légitime.
+
+105
+00:07:15,000 --> 00:07:21,000
+Troisième étape il exploite tout simplement une vulnérabilité, un niveau dans le navigateur ou dans
+
+106
+00:07:21,000 --> 00:07:23,000
+un plug in de l'internaute.
+
+107
+00:07:23,000 --> 00:07:27,000
+Donc, cette fois ci, on vise plus particulièrement un site web qui affiche des publicités, mais on
+
+108
+00:07:27,000 --> 00:07:32,000
+vise un navigateur en lui même ou un plugin utilisé dans un navigateur.
+
+109
+00:07:32,000 --> 00:07:34,000
+Voici les exemples en question.
+
+110
+00:07:34,000 --> 00:07:40,000
+Vous avez sans doute sans doute déjà entendu parler de Java, du fameux AdWords, de navigateur, de
+
+111
+00:07:40,000 --> 00:07:46,000
+plug in qui permet notamment de jouer à des jeux vidéos dans le navigateur qui permet d'afficher des
+
+112
+00:07:46,000 --> 00:07:47,000
+cartes.
+
+113
+00:07:47,000 --> 00:07:49,000
+Peu importe, et vous le voyez sur la gauche de l'écran.
+
+114
+00:07:49,000 --> 00:07:54,000
+Un message qui s'affichait il y a encore quelques années et qui disait justement tout simplement Lorsque
+
+115
+00:07:54,000 --> 00:07:57,000
+vous lancez le site, voulez vous exécuter l'application?
+
+116
+00:07:57,000 --> 00:08:03,000
+Et puis on vous disait tout de même une icône un peu en forme de point d'exclamation que ça peut poser
+
+117
+00:08:03,000 --> 00:08:04,000
+un risque de sécurité.
+
+118
+00:08:04,000 --> 00:08:09,000
+Mais en tant que tel, cela ne dit pas grand chose à l'utilisateur qui disait j'accepte le risque.
+
+119
+00:08:10,000 --> 00:08:13,000
+Je souhaite exécuter l'application, je ne sais pas, je veux voir un jeu, je veux voir mon site,
+
+120
+00:08:13,000 --> 00:08:15,000
+je ne sais pas de quoi il s'agit.
+
+121
+00:08:15,000 --> 00:08:17,000
+Et lorsque clic, c'est ici sur Exécuter.
+
+122
+00:08:17,000 --> 00:08:23,000
+Eh bien, le programme exécutable X2, par exemple, pouvait s'exécuter automatiquement et directement
+
+123
+00:08:23,000 --> 00:08:27,000
+sur l'ordinateur, tout simplement de l'internaute.
+
+124
+00:08:27,000 --> 00:08:32,000
+A droite, vous avez un exemple un peu plus récent ou cette fois ci et en fonction des paramètres de
+
+125
+00:08:32,000 --> 00:08:39,000
+sécurité du navigateur, eh bien le planificateur peut dire qu'il bloque par défaut, application bloquée
+
+126
+00:08:39,000 --> 00:08:45,000
+par la sécurité Java en disant justement que l'application la donne en question n'a pas été signé et
+
+127
+00:08:45,000 --> 00:08:48,000
+qu'il est donc suspect et par défaut il a été bloqué.
+
+128
+00:08:49,000 --> 00:08:55,000
+Beaucoup de ces messages ont sans doute sauvé des dizaines de milliers, voire plus d'internautes,
+
+129
+00:08:55,000 --> 00:08:58,000
+tout simplement en bloquant et en leur évitant d'exécuter des programmes.
+
+130
+00:08:58,000 --> 00:09:02,000
+Ce qui fait qu'aujourd'hui, les téléchargements de Drivy sont un peu moins populaires.
+
+131
+00:09:03,000 --> 00:09:04,000
+Mais le risque zéro n'existe pas.
+
+132
+00:09:04,000 --> 00:09:07,000
+Surtout que Java n'est pas la seule application concernée.
+
+133
+00:09:07,000 --> 00:09:11,000
+Il y avait aussi Flash à l'époque et il y en aura potentiellement d'autres dans le futur.
+
+134
+00:09:11,000 --> 00:09:15,000
+Comme quoi tout est toujours possible en sécurité informatique.
+
+135
+00:09:16,000 --> 00:09:17,000
+Alors comment s'en prémunir?
+
+136
+00:09:17,000 --> 00:09:23,000
+Et bien naturellement, mettre à jour son système, mettre à jour son navigateur, c'est très important.
+
+137
+00:09:23,000 --> 00:09:28,000
+Mettre à jour ou surtout ne pas installer n'importe quelle extension de navigateur.
+
+138
+00:09:28,000 --> 00:09:31,000
+Vérifier qu'elles soient bien signées aujourd'hui normalement.
+
+139
+00:09:31,000 --> 00:09:36,000
+Notamment avec Mozilla et avec Google pour leur navigateur respectif.
+
+140
+00:09:36,000 --> 00:09:41,000
+Il y a des vérifications qui sont faites, mais mieux vaut éviter d'installer toutes les barres d'outils
+
+141
+00:09:41,000 --> 00:09:47,000
+pour voir la météo, pour télécharger des vidéos sur YouTube et je ne sais quoi cela risquerait d'être
+
+142
+00:09:47,000 --> 00:09:47,000
+infecté.
+
+143
+00:09:47,000 --> 00:09:53,000
+Et je vous réfère à la vidéo YouTube dont je vous parlais avant avec l'arnaque sur le site Apple par
+
+144
+00:09:53,000 --> 00:09:53,000
+exemple.
+
+145
+00:09:54,000 --> 00:09:57,000
+Mettre à jour son antivirus, naturellement, ça se fait normalement tout seul.
+
+146
+00:09:57,000 --> 00:10:01,000
+Surtout que l'antivirus est capable de détecter ces types de malwares.
+
+147
+00:10:01,000 --> 00:10:05,000
+Tasting et le drive by activé le strict minimum.
+
+148
+00:10:05,000 --> 00:10:06,000
+Ça c'est ce que je viens de vous dire.
+
+149
+00:10:06,000 --> 00:10:12,000
+Et bien sûr toujours c'est la règle de base restez nous même en tant qu'utilisateur vigilant, notamment
+
+150
+00:10:12,000 --> 00:10:18,000
+par cette vidéo qui vous permet de connaître un peu plus les détails de ce, de ces programmes, de
+
+151
+00:10:18,000 --> 00:10:20,000
+ces méthodologies de pirates.
+

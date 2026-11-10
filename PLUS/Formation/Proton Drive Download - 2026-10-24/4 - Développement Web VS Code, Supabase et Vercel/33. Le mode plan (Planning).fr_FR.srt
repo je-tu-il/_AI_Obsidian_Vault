@@ -1,0 +1,170 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.340
+Alors on va utiliser le mode plan pour concevoir justement l'architecture des données et bien de
+
+2
+00:00:08.340 --> 00:00:16.100
+notre application. Ça va concerner ici la conception du schéma de notre base de données. Donc le
+
+3
+00:00:16.100 --> 00:00:20.739
+schéma c'est simplement en fait l'organisation de nos informations. C'est ici que l'on va décider
+
+4
+00:00:20.739 --> 00:00:25.739
+que par exemple notre application contiendra une table pour les tâches, une table pour les notes
+
+5
+00:00:25.739 --> 00:00:31.719
+et comment elles vont être reliées entre elles. Donc ce qu'on va faire c'est qu'on va utiliser
+
+6
+00:00:31.719 --> 00:00:38.759
+le mode plan. Alors je vais déjà ouvrir une fenêtre pour mon terminal ici. Je vais appeler
+
+7
+00:00:38.759 --> 00:00:47.520
+Claude. Pareil on va repartir de quelque chose ici de vierge. Et à partir de là en fait dans
+
+8
+00:00:47.520 --> 00:00:53.400
+le terminal on va activer le mode plan. Donc par défaut nous sonne en mode édition. Il modifie
+
+9
+00:00:53.459 --> 00:00:58.419
+vos fichiers dès qu'on lui demande quelque chose. Alors que le mode plan va transformer Claude en
+
+10
+00:00:58.419 --> 00:01:02.860
+consultant. Il va d'abord discuter avec vous, vous proposer des solutions, vous proposer des
+
+11
+00:01:02.860 --> 00:01:06.819
+structures. Mais il ne va pas toucher à vos fichiers tant que vous ne lui n'en donnez pas
+
+12
+00:01:06.819 --> 00:01:13.540
+l'ordre. Donc pour basculer dans ce mode c'est très simple. Majuscule plus tabulation. Et vous
+
+13
+00:01:13.540 --> 00:01:18.660
+voyez ici alors c'est shift tabulation je crois plutôt là que j'ai fait sur mon clavier shift
+
+14
+00:01:18.660 --> 00:01:25.199
+tabulation. Donc shift tabulation ici vous passez dans le mode et là vous arrivez sur le mode plan
+
+15
+00:01:25.199 --> 00:01:32.919
+mode on. Et à partir de là vous allez avoir justement des structures qui vont vous être
+
+16
+00:01:32.919 --> 00:01:41.040
+proposées par Claude. Donc l'idée pour notre application c'est de vouloir enregistrer nos
+
+17
+00:01:41.040 --> 00:01:47.360
+tâches et que chacune des tâches doivent être détaillées avec une date d'échéance par exemple.
+
+18
+00:01:47.860 --> 00:01:53.099
+Là on va lui décrire ce que l'on souhaite avoir concrètement dans notre application. Donc je veux
+
+19
+00:01:53.099 --> 00:02:06.220
+créer un système pour gérer des listes de tâches. Planifie un schéma de base de données où chaque
+
+20
+00:02:06.360 --> 00:02:22.679
+utilisateur peut avoir plusieurs tâches. Chaque tâche doit avoir un titre, une description et
+
+21
+00:02:22.779 --> 00:02:38.660
+une date par exemple de création. Assure-toi que le schéma soit normalisé. Et on va lui demander
+
+22
+00:02:38.660 --> 00:02:51.179
+d'utiliser ici l'outil et utilise Drizzle pour une base de données post-grès sur SupaBase.
+
+23
+00:02:51.440 --> 00:02:59.759
+On va lui mettre point et là justement il va nous proposer un plan. Petit détail ici,
+
+24
+00:02:59.759 --> 00:03:05.039
+soit normalisé. Je lui ai dit ici assure-toi que le schéma soit normalisé. En fait la normalisation
+
+25
+00:03:05.039 --> 00:03:08.820
+c'est quelque chose qui va nous permettre de ranger les données proprement pour éviter
+
+26
+00:03:08.820 --> 00:03:14.520
+justement tout ce qui est doublons. C'est pour ça que je lui ai ici proposé, je vais préciser ça.
+
+27
+00:03:14.520 --> 00:03:21.000
+Donc là il va nous proposer un schéma. Donc là comme on utilise nos SupaBase en fait Claude est
+
+28
+00:03:21.000 --> 00:03:25.940
+assez intelligent pour savoir que les utilisateurs sont déjà gérés. Il ne va pas nous recréer des
+
+29
+00:03:25.940 --> 00:03:31.259
+tables d'utilisateurs mais il va bien prévoir une colonne User ID dans notre table des tâches pour
+
+30
+00:03:31.259 --> 00:03:36.820
+que chacun ne voit que ses propres données. Et je pense qu'il va nous proposer aussi une table
+
+31
+00:03:36.820 --> 00:03:45.059
+Tasks pour toutes les tâches avec toutes les colonnes demandées. Donc le mode plan qu'on
+
+32
+00:03:45.119 --> 00:03:51.240
+va avoir en fait ça va nous permettre justement de valider ou non les modifications qu'il va
+
+33
+00:03:51.240 --> 00:03:56.080
+effectuer par la suite et justement voir s'il nous manque des choses. Parce que s'il nous manque
+
+34
+00:03:56.080 --> 00:04:01.919
+des choses on va pouvoir lui demander avant de faire les modifications de par exemple ajouter
+
+35
+00:04:01.919 --> 00:04:03.639
+ou d'enlever quelque chose.
+
+36
+00:04:15.320 --> 00:04:19.480
+Donc en fait pour résumer moi j'aime utiliser le mode plan lorsque vous faites des grosses modifications
+
+37
+00:04:19.480 --> 00:04:23.119
+ou des gros ajouts. Par exemple si vous modifiez des couleurs ou des choses comme ça, ça sert à rien
+
+38
+00:04:23.119 --> 00:04:27.959
+d'utiliser le mode plan. Mais là au moins en fait on va s'assurer que Claude a parfaitement
+
+39
+00:04:27.959 --> 00:04:35.640
+compris notre vision. Donc on a un schéma propre qui sera adapté et validé sur SupaBase.
+
+40
+00:04:35.640 --> 00:04:43.279
+Et justement dans la prochaine vidéo on va voir avec Claude pour qu'il transforme en fait ce plan
+
+41
+00:04:43.279 --> 00:04:53.820
+en véritable code. Et on va aussi utiliser le protocole MCP pour que Claude aille vérifier
+
+42
+00:04:53.820 --> 00:04:56.980
+lui-même sur SupaBase que nos tables sont bien créées.
+

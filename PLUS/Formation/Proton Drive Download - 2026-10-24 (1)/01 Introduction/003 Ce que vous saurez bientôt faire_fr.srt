@@ -1,0 +1,148 @@
+1
+00:00:00,000 --> 00:00:05,000
+Dans cette vidéo, je vais vous présenter les différentes qualités et compétences que vous allez acquérir
+
+2
+00:00:05,000 --> 00:00:07,000
+tout au long de ce cours.
+
+3
+00:00:07,000 --> 00:00:09,000
+Il faut savoir que vous serez polyvalents.
+
+4
+00:00:09,000 --> 00:00:15,000
+Vous obtiendrez un aperçu complet du paysage informatique actuel et des cyberattaques qui exploitent
+
+5
+00:00:15,000 --> 00:00:22,000
+des faiblesses dans tous les domaines, que ce soit les sites web, les réseaux, les systèmes ou vous
+
+6
+00:00:22,000 --> 00:00:22,000
+même.
+
+7
+00:00:22,000 --> 00:00:28,000
+En tant qu'utilisateur de ces technologies, vous saurez comment mettre en place concrètement les outils
+
+8
+00:00:28,000 --> 00:00:32,000
+et concepts de sécurité afin de sécuriser toutes ces technologies.
+
+9
+00:00:33,000 --> 00:00:38,000
+Et pour ce faire, vous apprendrez les outils et les méthodologies qu'utilisent les pirates informatiques
+
+10
+00:00:38,000 --> 00:00:44,000
+afin de vous en défendre et de ne plus tomber dans le piège et surtout de ne plus tomber dans le piège
+
+11
+00:00:44,000 --> 00:00:46,000
+de la négligence et de la crédulité.
+
+12
+00:00:46,000 --> 00:00:53,000
+Vous mettrez en place votre propre laboratoire de test avec un système Kali Linux et deux systèmes volontairement
+
+13
+00:00:53,000 --> 00:00:57,000
+vulnérables, l'un sous Linux et l'autre sous Windows.
+
+14
+00:00:57,000 --> 00:01:02,000
+Vous saurez comment se déroulent les cinq phases d'intrusion telles qu'elles sont définies dans le hacking
+
+15
+00:01:02,000 --> 00:01:06,000
+éthique afin de sécuriser et tester vos systèmes et vos données.
+
+16
+00:01:06,000 --> 00:01:11,000
+Pour cela, vous passerez à des applications pratiques en prenant chaque domaine principal un par un.
+
+17
+00:01:12,000 --> 00:01:17,000
+De l'ingénierie sociale aux programmes malveillants en passant par les failles Web et réseau.
+
+18
+00:01:17,000 --> 00:01:22,000
+Vous améliorez par la même occasion vos connaissances en informatique de manière générale, tout au
+
+19
+00:01:22,000 --> 00:01:23,000
+long des divers modules.
+
+20
+00:01:23,000 --> 00:01:29,000
+Vous découvrirez notamment comment les pirates jouent sur vos émotions et vos habitudes pour vous soutirer
+
+21
+00:01:29,000 --> 00:01:31,000
+facilement argent et données personnelles.
+
+22
+00:01:31,000 --> 00:01:37,000
+De façon plus précise, vous saurez repérer et vous prémunir contre les failles Web les plus populaires
+
+23
+00:01:37,000 --> 00:01:45,000
+comme XSS, l'injection SQL ou encore la faille CS RF et le tout via les exemples concrets de failles
+
+24
+00:01:45,000 --> 00:01:47,000
+et de corrections à apporter.
+
+25
+00:01:47,000 --> 00:01:52,000
+Vous saurez aussi comprendre et corriger diverses vulnérabilités réseau comme les dénis de service,
+
+26
+00:01:52,000 --> 00:01:57,000
+l'attaque de l'homme du milieu, le renifleur de réseau et bien d'autres.
+
+27
+00:01:57,000 --> 00:02:01,000
+Vous saurez également comment fonctionnent les programmes malveillants parmi les plus redoutables,
+
+28
+00:02:01,000 --> 00:02:07,000
+comme les logiciels espions, les chevaux de Troie, les backdoor et tous les autres virus, comme on
+
+29
+00:02:07,000 --> 00:02:08,000
+les appelle.
+
+30
+00:02:09,000 --> 00:02:13,000
+Mais surtout, vous saurez comment les repérer et les contrer de la meilleure des façons.
+
+31
+00:02:13,000 --> 00:02:19,000
+Avec une méthode d'analyse et d'étude manuel, vous finirez par apprendre des notions indispensables
+
+32
+00:02:19,000 --> 00:02:26,000
+en cryptographie TLS, PGP, la stéganographie, et cetera Ensemble, vous allez découvrir un monde
+
+33
+00:02:26,000 --> 00:02:31,000
+nouveau, la face cachée mais tellement importante de l'informatique.
+
+34
+00:02:31,000 --> 00:02:37,000
+Vous pourrez ainsi mettre en place de véritables méthodes de sécurité pour vous, vos amis, votre famille
+
+35
+00:02:37,000 --> 00:02:40,000
+ou même dans le cadre d'un futur travail dans le domaine.
+
+36
+00:02:40,000 --> 00:02:46,000
+Je vous invite à visionner la prochaine vidéo qui vous parlera quant à elle des opportunités professionnelles
+
+37
+00:02:46,000 --> 00:02:48,000
+au niveau de la cyber sécurité.
+

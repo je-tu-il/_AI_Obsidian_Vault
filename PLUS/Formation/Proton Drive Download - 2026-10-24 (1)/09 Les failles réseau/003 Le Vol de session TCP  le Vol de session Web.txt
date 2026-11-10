@@ -1,0 +1,165 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 003 Le Vol de session TCP  le Vol de session Web.mp4
+# Généré le : 2026-10-26 17:16:45 via Faster-Whisper (base)
+# Durée audio : 10:49 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:08] Dans cette vidéo, nous allons parler du vol de session réseau, mais avant cela nous allons voir qu'est-ce que, concrètement, ce fameux vol de session.
+[00:08 -> 00:15] Eh bien c'est le fait de prendre le contrôle des communications entre un utilisateur et un service.
+[00:15 -> 00:21] Donc soit un utilisateur et un service soit de deux utilisateurs, bref de machines qui communiquent,
+[00:21 -> 00:29] eh bien on prend le contrôle de ces communications, on vole la session entre ces deux utilisateurs, ces deux machines.
+[00:29 -> 00:35] Cela nous permet donc d'accéder à un service ou en tout cas au contenu de la communication sans s'authentifier.
+[00:35 -> 00:38] On n'a pas besoin d'entrer de mots de passe, de non du utilisateur, etc.
+[00:38 -> 00:42] On volte simplement une session qui est déjà définie.
+[00:42 -> 00:47] C'est comme si maintenant sur un site web, vous vous connectiez à un site, en récupérant un cookie,
+[00:47 -> 00:51] sans même avoir besoin de vous connecter, puisque le cookies a déjà été généré,
+[00:51 -> 00:55] une fois que l'utilisateur a entré ses informations d'identification.
+[00:55 -> 01:00] On utilise pour cela donc des vulnérabilités dans des protocoles internet,
+[01:00 -> 01:03] on verra par exemple la vulnérabilité dans le protocole ARP
+[01:03 -> 01:09] qui permet de faire la relation entre une adresse IP local et une adresse MAC.
+[01:09 -> 01:13] Alors on donnera dans cette vidéo l'exemple avec les sessions TCP.
+[01:14 -> 01:17] Voyons justement ce qu'est une session TCP.
+[01:17 -> 01:21] Je vais me rendre d'un calis et je vais ouvrir Roya Chark.
+[01:21 -> 01:24] Donc ici je vais commencer une nouvelle capture.
+[01:24 -> 01:33] Puis je vais me rendre dans Firefox et je vais ouvrir un site ici par exemple
+[01:33 -> 01:38] Exemple.com et j'arrête la capture dans Roya Chark.
+[01:38 -> 01:42] On va se rendre tout au-dessus donc voyons qu'ici toutes les requêtes DNS.
+[01:42 -> 01:46] Et puis on a la première requête TCP qui est ici.
+[01:46 -> 01:50] Alors je vais faire un clic droit, filtre de conversation et TCP.
+[01:50 -> 01:56] Voyons à présent qu'on a la fameuse pointie de main en 3 temps, le signe,
+[01:56 -> 02:00] le signe hack et hack. Donc on cliquant sur le tout premier le signe.
+[02:00 -> 02:05] Vous avez ici dans la partie transmission de contrôle protocole, un numéro de séquence
+[02:05 -> 02:12] qui est calculé les façons relative par Roya Chark, ici c'est 0, par aie pour la cuisée de réception, 0.
+[02:12 -> 02:19] Et en bas vous avez le numéro complet qui est donc 57, 46, c'est 4, 79.
+[02:19 -> 02:25] Si je clique ensuite sur le signe hack, donc on retient ici ces 4, 79.
+[02:25 -> 02:31] Nous avons l'accusée de réception qui a été incrementée de 1 et ici dans le code, c'est devenu 7a.
+[02:31 -> 02:36] Puisque on exerle ici mal après 9, on a a, puis b, c'est aidé, etc. jusqu'à f.
+[02:36 -> 02:40] Donc voyez que le numéro a été incrementé, il est devenu 1 ici.
+[02:40 -> 02:45] Dans le hack, on a le numéro de séquence qui est devenu quant à lui 1.
+[02:45 -> 02:49] Le code c'est maintenant ces 4, 7a de ce numéro de séquence,
+[02:49 -> 02:53] qui était le numéro d'accusée de réception du signe hack.
+[02:53 -> 02:57] Et le numéro d'accusée de réception est un présent devenu celui-ci.
+[02:57 -> 03:00] Après l'appogne de main en 3 temps, et dans une session TCP,
+[03:00 -> 03:04] et les numéros vont continuer de s'incriomter jusqu'à ce qu'on finisse cette session.
+[03:04 -> 03:10] J'arrive donc à acheter Tp, ou je suis toujours dans mon 7c,
+[03:10 -> 03:12] qui était celui-ci.
+[03:12 -> 03:18] On me dit également que la longueur du segment TCP est de 340,
+[03:18 -> 03:22] donc le numéro prochain sera le 341, on va encore à rien incrementer.
+[03:22 -> 03:25] On arrive donc au renvoi des données suivantes,
+[03:25 -> 03:28] et vous voyez que c'est le numéro 341 cette fois-ci.
+[03:28 -> 03:34] Et on continue ainsi de suite, donc vous voyez qu'ici on a une taille de 944 octets
+[03:34 -> 03:35] qui est envoyée.
+[03:35 -> 03:39] Le prochain c'est 945, on accuse le 341, etc.
+[03:39 -> 03:42] 944, 945, vous voyez ça continue.
+[03:42 -> 03:45] Toutes les données sont donc transférées à l'intérieur de cette même session
+[03:45 -> 03:49] qui est utilisée par incrementation de ces numéros d'accusée de réception
+[03:49 -> 03:51] et de numéro de séquence.
+[03:53 -> 03:55] Alors pour faire cette démonstration du vol de session,
+[03:55 -> 03:58] je vais reprendre la même configuration que j'avais utilisée
+[03:58 -> 04:01] pour l'attaque de l'homme du milieu, donc avec EtherCAP,
+[04:01 -> 04:05] moins G, où on a scanné la liste des machines connectées au réseau local.
+[04:05 -> 04:10] On a ajouté la cible 1, Metasploit table et la cible 2, la machine Windows.
+[04:10 -> 04:15] Elles ont ensuite communiqué via Pouty, donc en telnet,
+[04:15 -> 04:20] et on a réussi à récupérer le nom du utilisateur et le motepasse.
+[04:20 -> 04:23] Après, j'ai téléchargé Shyjack,
+[04:23 -> 04:26] c'est tout simplement un outil de vol de session TCP,
+[04:26 -> 04:29] qui se trouve donc à l'adresse suivante sur Paquette Storm Security,
+[04:29 -> 04:36] donc je l'ai téléchargé directement et je l'ai placé sur le bureau.
+[04:36 -> 04:40] Après un jour interminale, et je vais réaliser la commande suivante,
+[04:40 -> 04:44] je vais juste changer le port par celui qui est utilisée dans Pouty.
+[04:44 -> 04:49] Pour cela, je vais d'abord ouvrir Wire Shark.
+[04:49 -> 04:53] Je vais filtrer par ton net, mais d'abord, je vais commencer par refaire le scan,
+[04:53 -> 04:58] et me placer dans Windows et puis réaliser un petit peu de trafic.
+[04:58 -> 05:02] On arrête et vous voyez ici que les deux machines communiques bien,
+[05:02 -> 05:07] la 12 Metasploit table avec la 43 Windows et vous avez le port ici,
+[05:07 -> 05:13] dans TCP, le port de destination, c'est 59, 299.
+[05:13 -> 05:15] Là, comment on le sait la suivante ?
+[05:15 -> 05:20] L'interface, le TH0, tout d'abord, le nom du fichier, c'est Shyjack Linux,
+[05:20 -> 05:23] qui est donc dans le dossier que vous aurez téléchargé.
+[05:23 -> 05:28] Vous avez l'adresse et ici de Windows, le port en question, tel net,
+[05:28 -> 05:33] l'adresse et Metasploit table et le port 23 qui est le port de source par défaut.
+[05:33 -> 05:41] Là, je laisse le sniffing se faire et je vais remettre un petit peu de trafic dans Windows,
+[05:41 -> 05:47] dans notre LS et vous voyez ici que la session a été volée.
+[05:47 -> 05:51] Maintenant, n'importe quel commande qu'on peut taper ici dans Shyjack,
+[05:51 -> 05:56] qui sera directement interprété et réellement exécutée sur le système.
+[05:56 -> 06:00] Par exemple, on peut faire MKD, il y a un dossier,
+[06:00 -> 06:06] pirate, je l'ai l'impression d'entrer, il n'y a rien qui se passe,
+[06:06 -> 06:10] on n'a pas de retour, mais si maintenant je me remplace dans Metasploit table,
+[06:10 -> 06:13] je t'appel S et vous voyez que le dossier, pirate, à bel et bien été créé,
+[06:13 -> 06:17] j'ai bien les bien pris le contrôle de la session et j'ai réussi à créer un dossier
+[06:17 -> 06:21] et j'aurais bien entendu pu réaliser n'importe quel autre commande Linux.
+[06:22 -> 06:25] Voici donc pour notre démonstration du vol de session TCP.
+[06:25 -> 06:29] On est en présent l'exemple avec un vol de session Web.
+[06:29 -> 06:33] Je suis donc dans la machine Windows 7 et vous voyez que j'ai mis en place
+[06:33 -> 06:36] Vulner Web sur cette machine et non pas sur Cali.
+[06:36 -> 06:40] On va exceptionnellement ici faire l'inverse, on va attaquer la machine Cali
+[06:40 -> 06:44] depuis la machine Windows et cela tout simplement parce que ce que je vous montrer
+[06:44 -> 06:48] ne fonctionnait pas sur Cali puisque la version dynamique à terre Firefox
+[06:49 -> 06:53] ou même Chrome sous Cali n'est pas la bonne pour installer l'extension qu'on veut.
+[06:53 -> 06:58] Donc on va simplement inverser les rôles pour démontrer ce vol de session Web.
+[06:58 -> 07:05] Bien sûr j'ai installé WAMP pour avoir un server Web fonctionnel avec une base donnée sous Windows
+[07:05 -> 07:09] et j'ai également installé Wire Shark que je vais déjà lancer.
+[07:09 -> 07:18] Voilà donc j'ai arrêté pour l'instant.
+[07:18 -> 07:22] L'extension en question c'est Tempeur Mankey donc sur le site officiel,
+[07:22 -> 07:26] je me suis rendu sur Chrome donc j'ai aussi téléchargé Chrome pour Windows 7
+[07:26 -> 07:29] et j'ai installé Tempeur Mankey Stable.
+[07:29 -> 07:35] Ensuite je me suis rendu sur Original Cookie Injector donc c'est un script pour Tempeur Mankey
+[07:35 -> 07:39] qui va nous permettre d'injecter des cookies dans un site donné.
+[07:39 -> 07:43] Vous allez voir pourquoi c'est grâce à ce site injection de Cookie de session
+[07:43 -> 07:46] justement comme à pouvoir voler la session.
+[07:46 -> 07:50] Ici donc dans Code Source, vous pouvez faire un copy écolé de ce code.
+[07:51 -> 07:57] Ensuite dans le code Tempeur Mankey, vous faites ajouter un nouveau script et ici vous enlève tout ça
+[07:57 -> 07:59] et vous coller le code.
+[07:59 -> 08:02] Il y a juste une petite terreur de syntaxe à un moment, il manque un point et régule.
+[08:02 -> 08:06] Mais ce n'est pas bien grave, on peut suffisamment juste de le rajouter
+[08:06 -> 08:09] et après on va se rendre dans Cali
+[08:09 -> 08:12] ou ici je t'appasse de voir si il y a un dress IP, Tom et machine Windows
+[08:12 -> 08:15] et je vais me connecter sur la page d'administraté.
+[08:16 -> 08:23] Juste avant, je vais lancer Boyer Shark.
+[08:23 -> 08:29] Dans Cali, on se connecte.
+[08:29 -> 08:33] Avec le mode Pass Super Securisé Aserti
+[08:33 -> 08:36] et on retourne dans Windows, on arrête la capture.
+[08:36 -> 08:39] On va filtrer sur HTTP.
+[08:39 -> 08:43] C'est en couverti toujours pour un cookie.
+[08:43 -> 08:48] Et voilà, et vous voyez ici, je vais mettre en pleine écran.
+[08:48 -> 08:51] Prenez la porte lequel et puis on va sur HTTP.
+[08:51 -> 08:54] Et ici, on a un cookie de session.
+[08:54 -> 08:57] On va faire un clic droit, copy la valeur.
+[08:57 -> 09:00] On se rend ensuite nous-même sur ce site.
+[09:00 -> 09:06] On fait alt C pour ouvrir la petite boîte de dialogue
+[09:06 -> 09:10] qui n'est pas maite de copy un cookie et on le colle tout simplement.
+[09:10 -> 09:11] On fait OK.
+[09:11 -> 09:14] Il nous dit que les cookies ont été écrit.
+[09:14 -> 09:18] On actue à Ize.
+[09:18 -> 09:20] On spéciale la page admin et vous voyez
+[09:20 -> 09:24] qu'on est directement connecté sans avoir eu entrée de mode Pass.
+[09:24 -> 09:28] On a volé la session utilisée sur Cali, on se connecte.
+[09:28 -> 09:31] Puisqu'un cookie de session PHP a été inséré.
+[09:31 -> 09:34] On l'a récupéré et on l'a utilisé injecté
+[09:34 -> 09:37] l'un propre navigateur pour ne connecter à cette même session
+[09:37 -> 09:40] sans avoir à s'identifier.
+[09:40 -> 09:44] Pour le vol de session Web, il est bien entendu beaucoup d'autres vols de session.
+[09:44 -> 09:47] Ici on va se contenter du vol de TCP,
+[09:47 -> 09:51] qu'on a vu précédemment et du vol de session Web.
+[09:51 -> 09:56] Et enfin, comment se prémonire de ces vols de session ?
+[09:56 -> 10:00] L'idée c'est déjà de faire expirer les cookies plus rapidement.
+[10:00 -> 10:03] En tout cas il faut veiller à la durée de ces cookies
+[10:03 -> 10:06] et faire en sorte, bien entendu, qu'ils soient juste utilisés
+[10:06 -> 10:08] dans la durée des sessions où un petit peu plus longtemps,
+[10:08 -> 10:11] mais faire attention à ce qui ne ne soit pas utilisable très longtemps
+[10:11 -> 10:14] puisque si un pirate peut en profiter et bien autant qu'il n'inprefite
+[10:14 -> 10:16] le moins longtemps possible.
+[10:16 -> 10:18] Ensuite, utilisé HTTPS
+[10:18 -> 10:20] ou le protocol SSL de l'immagère générale,
+[10:20 -> 10:25] il faut chiffrer les communications pour éviter qu'on puisse les lire en clair.
+[10:25 -> 10:28] Il faut également empêcher les multiples sessions simultanées,
+[10:28 -> 10:32] et éventuellement alerter une personne que sa session a été reprise ailleurs
+[10:32 -> 10:35] et donc elle ne peut plus se connecter au qu'il y a eu un problème
+[10:35 -> 10:39] et ne pas rendre la numéro de session facile à deviner
+[10:39 -> 10:42] si il est en simplement incrementé et bien pirate
+[10:42 -> 10:44] pour à utiliser un numéro de session près définie
+[10:44 -> 10:48] il va savoir qu'une session aura lieu avec ta hôtel numéro.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, nous allons parler du vol de session réseau, mais avant cela nous allons voir qu'est-ce que, concrètement, ce fameux vol de session. Eh bien c'est le fait de prendre le contrôle des communications entre un utilisateur et un service. Donc soit un utilisateur et un service soit de deux utilisateurs, bref de machines qui communiquent, eh bien on prend le contrôle de ces communications, on vole la session entre ces deux utilisateurs, ces deux machines. Cela nous permet donc d'accéder à un service ou en tout cas au contenu de la communication sans s'authentifier. On n'a pas besoin d'entrer de mots de passe, de non du utilisateur, etc. On volte simplement une session qui est déjà définie. C'est comme si maintenant sur un site web, vous vous connectiez à un site, en récupérant un cookie, sans même avoir besoin de vous connecter, puisque le cookies a déjà été généré, une fois que l'utilisateur a entré ses informations d'identification. On utilise pour cela donc des vulnérabilités dans des protocoles internet, on verra par exemple la vulnérabilité dans le protocole ARP qui permet de faire la relation entre une adresse IP local et une adresse MAC. Alors on donnera dans cette vidéo l'exemple avec les sessions TCP. Voyons justement ce qu'est une session TCP. Je vais me rendre d'un calis et je vais ouvrir Roya Chark. Donc ici je vais commencer une nouvelle capture. Puis je vais me rendre dans Firefox et je vais ouvrir un site ici par exemple Exemple.com et j'arrête la capture dans Roya Chark. On va se rendre tout au-dessus donc voyons qu'ici toutes les requêtes DNS. Et puis on a la première requête TCP qui est ici. Alors je vais faire un clic droit, filtre de conversation et TCP. Voyons à présent qu'on a la fameuse pointie de main en 3 temps, le signe, le signe hack et hack. Donc on cliquant sur le tout premier le signe. Vous avez ici dans la partie transmission de contrôle protocole, un numéro de séquence qui est calculé les façons relative par Roya Chark, ici c'est 0, par aie pour la cuisée de réception, 0. Et en bas vous avez le numéro complet qui est donc 57, 46, c'est 4, 79. Si je clique ensuite sur le signe hack, donc on retient ici ces 4, 79. Nous avons l'accusée de réception qui a été incrementée de 1 et ici dans le code, c'est devenu 7a. Puisque on exerle ici mal après 9, on a a, puis b, c'est aidé, etc. jusqu'à f. Donc voyez que le numéro a été incrementé, il est devenu 1 ici. Dans le hack, on a le numéro de séquence qui est devenu quant à lui 1. Le code c'est maintenant ces 4, 7a de ce numéro de séquence, qui était le numéro d'accusée de réception du signe hack. Et le numéro d'accusée de réception est un présent devenu celui-ci. Après l'appogne de main en 3 temps, et dans une session TCP, et les numéros vont continuer de s'incriomter jusqu'à ce qu'on finisse cette session. J'arrive donc à acheter Tp, ou je suis toujours dans mon 7c, qui était celui-ci. On me dit également que la longueur du segment TCP est de 340, donc le numéro prochain sera le 341, on va encore à rien incrementer. On arrive donc au renvoi des données suivantes, et vous voyez que c'est le numéro 341 cette fois-ci. Et on continue ainsi de suite, donc vous voyez qu'ici on a une taille de 944 octets qui est envoyée. Le prochain c'est 945, on accuse le 341, etc. 944, 945, vous voyez ça continue. Toutes les données sont donc transférées à l'intérieur de cette même session qui est utilisée par incrementation de ces numéros d'accusée de réception et de numéro de séquence. Alors pour faire cette démonstration du vol de session, je vais reprendre la même configuration que j'avais utilisée pour l'attaque de l'homme du milieu, donc avec EtherCAP, moins G, où on a scanné la liste des machines connectées au réseau local. On a ajouté la cible 1, Metasploit table et la cible 2, la machine Windows. Elles ont ensuite communiqué via Pouty, donc en telnet, et on a réussi à récupérer le nom du utilisateur et le motepasse. Après, j'ai téléchargé Shyjack, c'est tout simplement un outil de vol de session TCP, qui se trouve donc à l'adresse suivante sur Paquette Storm Security, donc je l'ai téléchargé directement et je l'ai placé sur le bureau. Après un jour interminale, et je vais réaliser la commande suivante, je vais juste changer le port par celui qui est utilisée dans Pouty. Pour cela, je vais d'abord ouvrir Wire Shark. Je vais filtrer par ton net, mais d'abord, je vais commencer par refaire le scan, et me placer dans Windows et puis réaliser un petit peu de trafic. On arrête et vous voyez ici que les deux machines communiques bien, la 12 Metasploit table avec la 43 Windows et vous avez le port ici, dans TCP, le port de destination, c'est 59, 299. Là, comment on le sait la suivante ? L'interface, le TH0, tout d'abord, le nom du fichier, c'est Shyjack Linux, qui est donc dans le dossier que vous aurez téléchargé. Vous avez l'adresse et ici de Windows, le port en question, tel net, l'adresse et Metasploit table et le port 23 qui est le port de source par défaut. Là, je laisse le sniffing se faire et je vais remettre un petit peu de trafic dans Windows, dans notre LS et vous voyez ici que la session a été volée. Maintenant, n'importe quel commande qu'on peut taper ici dans Shyjack, qui sera directement interprété et réellement exécutée sur le système. Par exemple, on peut faire MKD, il y a un dossier, pirate, je l'ai l'impression d'entrer, il n'y a rien qui se passe, on n'a pas de retour, mais si maintenant je me remplace dans Metasploit table, je t'appel S et vous voyez que le dossier, pirate, à bel et bien été créé, j'ai bien les bien pris le contrôle de la session et j'ai réussi à créer un dossier et j'aurais bien entendu pu réaliser n'importe quel autre commande Linux. Voici donc pour notre démonstration du vol de session TCP. On est en présent l'exemple avec un vol de session Web. Je suis donc dans la machine Windows 7 et vous voyez que j'ai mis en place Vulner Web sur cette machine et non pas sur Cali. On va exceptionnellement ici faire l'inverse, on va attaquer la machine Cali depuis la machine Windows et cela tout simplement parce que ce que je vous montrer ne fonctionnait pas sur Cali puisque la version dynamique à terre Firefox ou même Chrome sous Cali n'est pas la bonne pour installer l'extension qu'on veut. Donc on va simplement inverser les rôles pour démontrer ce vol de session Web. Bien sûr j'ai installé WAMP pour avoir un server Web fonctionnel avec une base donnée sous Windows et j'ai également installé Wire Shark que je vais déjà lancer. Voilà donc j'ai arrêté pour l'instant. L'extension en question c'est Tempeur Mankey donc sur le site officiel, je me suis rendu sur Chrome donc j'ai aussi téléchargé Chrome pour Windows 7 et j'ai installé Tempeur Mankey Stable. Ensuite je me suis rendu sur Original Cookie Injector donc c'est un script pour Tempeur Mankey qui va nous permettre d'injecter des cookies dans un site donné. Vous allez voir pourquoi c'est grâce à ce site injection de Cookie de session justement comme à pouvoir voler la session. Ici donc dans Code Source, vous pouvez faire un copy écolé de ce code. Ensuite dans le code Tempeur Mankey, vous faites ajouter un nouveau script et ici vous enlève tout ça et vous coller le code. Il y a juste une petite terreur de syntaxe à un moment, il manque un point et régule. Mais ce n'est pas bien grave, on peut suffisamment juste de le rajouter et après on va se rendre dans Cali ou ici je t'appasse de voir si il y a un dress IP, Tom et machine Windows et je vais me connecter sur la page d'administraté. Juste avant, je vais lancer Boyer Shark. Dans Cali, on se connecte. Avec le mode Pass Super Securisé Aserti et on retourne dans Windows, on arrête la capture. On va filtrer sur HTTP. C'est en couverti toujours pour un cookie. Et voilà, et vous voyez ici, je vais mettre en pleine écran. Prenez la porte lequel et puis on va sur HTTP. Et ici, on a un cookie de session. On va faire un clic droit, copy la valeur. On se rend ensuite nous-même sur ce site. On fait alt C pour ouvrir la petite boîte de dialogue qui n'est pas maite de copy un cookie et on le colle tout simplement. On fait OK. Il nous dit que les cookies ont été écrit. On actue à Ize. On spéciale la page admin et vous voyez qu'on est directement connecté sans avoir eu entrée de mode Pass. On a volé la session utilisée sur Cali, on se connecte. Puisqu'un cookie de session PHP a été inséré. On l'a récupéré et on l'a utilisé injecté l'un propre navigateur pour ne connecter à cette même session sans avoir à s'identifier. Pour le vol de session Web, il est bien entendu beaucoup d'autres vols de session. Ici on va se contenter du vol de TCP, qu'on a vu précédemment et du vol de session Web. Et enfin, comment se prémonire de ces vols de session ? L'idée c'est déjà de faire expirer les cookies plus rapidement. En tout cas il faut veiller à la durée de ces cookies et faire en sorte, bien entendu, qu'ils soient juste utilisés dans la durée des sessions où un petit peu plus longtemps, mais faire attention à ce qui ne ne soit pas utilisable très longtemps puisque si un pirate peut en profiter et bien autant qu'il n'inprefite le moins longtemps possible. Ensuite, utilisé HTTPS ou le protocol SSL de l'immagère générale, il faut chiffrer les communications pour éviter qu'on puisse les lire en clair. Il faut également empêcher les multiples sessions simultanées, et éventuellement alerter une personne que sa session a été reprise ailleurs et donc elle ne peut plus se connecter au qu'il y a eu un problème et ne pas rendre la numéro de session facile à deviner si il est en simplement incrementé et bien pirate pour à utiliser un numéro de session près définie il va savoir qu'une session aura lieu avec ta hôtel numéro.

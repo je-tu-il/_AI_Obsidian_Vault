@@ -1,0 +1,42 @@
+
+001 Informations-sur-les-dossiers-partag-s-Virtualbox-
+https://docs.kali.org/general-use/kali-linux-virtual-box-guest
+
+001 Si-chec-de-connexion-voir-https-www.udemy.com-hacking-ethique-le-cours-complet-learn-v4-questions-2522238
+https://www.udemy.com/hacking-ethique-le-cours-complet/learn/v4/questions/2522238
+
+001 https-www.udemy.com-hacking-ethique-le-cours-complet-learn-v4-questions-2431066
+https://www.udemy.com/hacking-ethique-le-cours-complet/learn/v4/questions/2431066
+
+001 Si-vous-narrivez-pas-acc-der-127.0.0.1
+https://www.udemy.com/hacking-ethique-le-cours-complet/learn/v4/questions/2347090
+
+001 Si-probl-me-de-connexion-BDD
+https://www.udemy.com/hacking-ethique-le-cours-complet/learn/#questions/7973836
+
+002 https-www.owasp.org-images-7-72-OWASP-Top-10-2017-en.pdf.pdf
+https://www.owasp.org/images/7/72/OWASP_Top_10-2017_(en).pdf.pdf
+
+002 https-owasp.org-Top10-
+https://owasp.org/Top10/
+
+003 Si-probl-me-daffichage-au-niveau-de-liframe-voir-la-r-ponse-ici
+https://www.udemy.com/hacking-ethique-le-cours-complet/learn/lecture/8078154#questions/6429568
+
+004 Le-site-vuln-rable-installer
+https://cyberini.com/ressources-cours-hacking-ethique/sitevulnerable.zip
+
+004 xampp-installer
+https://cyberini.com/ressources-cours-hacking-ethique/xampp-win32-1.8.0.exe
+
+005 id-mot-de-passe-beef-beef
+http://beefproject.com/
+
+006 https-cheatsheetseries.owasp.org-cheatsheets-SQL-Injection-Prevention-Cheat-Sheet.html
+https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+
+010 https-github.com-digininja-DVWA
+https://github.com/digininja/DVWA
+
+011 https-portswigger.net-burp-
+https://portswigger.net/burp/

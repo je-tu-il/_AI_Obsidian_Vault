@@ -1,0 +1,792 @@
+1
+00:00:01,000 --> 00:00:03,000
+Dans cette vidéo, nous allons parler de failles too bad.
+
+2
+00:00:04,000 --> 00:00:09,000
+Pour ceux qui ne connaissent pas ce système, il faut savoir que c'est un système de prévention d'intrusion
+
+3
+00:00:09,000 --> 00:00:15,000
+qui, comme son nom l'indique, va nous permettre d'éviter des intrusions sur un système informatique,
+
+4
+00:00:15,000 --> 00:00:20,000
+par exemple d'éviter que des personnes attaquent notre site web ou d'une manière générale, notre serveur
+
+5
+00:00:20,000 --> 00:00:21,000
+sur Internet.
+
+6
+00:00:22,000 --> 00:00:28,000
+Il y a aussi les systèmes de détection d'intrusion comme Snort, qui, eux, vont simplement détecter,
+
+7
+00:00:28,000 --> 00:00:33,000
+chercher à détecter un maximum d'intrusion et ainsi alerter l'administrateur.
+
+8
+00:00:33,000 --> 00:00:34,000
+Ce n'est pas le cas.
+
+9
+00:00:34,000 --> 00:00:40,000
+Pas tout à fait en tout cas de Felt ou bon, puisque lui, il ne va pas juste chercher à détecter des
+
+10
+00:00:40,000 --> 00:00:40,000
+intrusions.
+
+11
+00:00:40,000 --> 00:00:46,000
+Mais il va également bloquer les personnes qui auraient essayé ces fameuses intrusions.
+
+12
+00:00:48,000 --> 00:00:51,000
+Je suis ici sur le site officiel Fail to bone org.
+
+13
+00:00:51,000 --> 00:00:54,000
+Vous voyez que dans les news, il n'y a pas vraiment beaucoup de mises à jour.
+
+14
+00:00:54,000 --> 00:01:01,000
+Ne vous inquiétez pas en fait, Fail Tout Bone a été migré sur GitHub qui lui contient bel et bien la
+
+15
+00:01:01,000 --> 00:01:03,000
+dernière version et les dernières mises à jour.
+
+16
+00:01:03,000 --> 00:01:10,000
+Vous voyez qu'ici ça a été mis à jour il y a très peu de jours avant cette vidéo et nous allons voir
+
+17
+00:01:10,000 --> 00:01:12,000
+comment l'installer à travers cette vidéo.
+
+18
+00:01:12,000 --> 00:01:15,000
+Alors il faut savoir que Fail to Bone est très populaire.
+
+19
+00:01:15,000 --> 00:01:20,000
+C'est peut être même le système de prévention d'intrusion le plus populaire puisqu'il fonctionne très
+
+20
+00:01:20,000 --> 00:01:21,000
+bien.
+
+21
+00:01:21,000 --> 00:01:25,000
+Il est facile à mettre en place et j'allais dire, ne prend pas beaucoup de ressources sur le serveur.
+
+22
+00:01:25,000 --> 00:01:29,000
+C'est un petit peu faux puisqu'il peut prendre quand même pas mal de ressources.
+
+23
+00:01:29,000 --> 00:01:32,000
+Ça dépend aussi comment est ce qu'il est configuré.
+
+24
+00:01:33,000 --> 00:01:39,000
+Mais je vous rassure, on va faire ça de façon rapide, correcte et en prenant le moins de ressources
+
+25
+00:01:39,000 --> 00:01:40,000
+possibles.
+
+26
+00:01:41,000 --> 00:01:46,000
+De toute manière, je vous encourage vivement à l'installer si jamais vous administrer un serveur dédié
+
+27
+00:01:46,000 --> 00:01:53,000
+et si jamais vous avez envie, je l'espère, de vous protéger contre d'éventuelles intrusions de l'extérieur.
+
+28
+00:01:54,000 --> 00:01:56,000
+Alors pour cela, j'ai ici ma machine Kali.
+
+29
+00:01:56,000 --> 00:01:59,000
+Alors on ne va pas installer fail to bend sur ma machine Kali.
+
+30
+00:02:00,000 --> 00:02:04,000
+On pourrait le faire, mais on va plutôt se mettre dans un scénario réel ou l'on va installer failed
+
+31
+00:02:04,000 --> 00:02:06,000
+to bone sur une machine.
+
+32
+00:02:06,000 --> 00:02:14,000
+Ici j'ai une machine Ubuntu Server 16.04 qui va être en fait la machine qui va être ciblée par des attaques.
+
+33
+00:02:14,000 --> 00:02:19,000
+Les attaques viendront de Kali et on va donc installer Fatou Bonne sur cette machine Ubuntu.
+
+34
+00:02:21,000 --> 00:02:25,000
+Qui dit Ubuntu Server, dit interface en ligne de commande uniquement.
+
+35
+00:02:25,000 --> 00:02:30,000
+On n'a pas de bureau, on n'a pas d'interface avec laquelle on peut communiquer avec des boutons et
+
+36
+00:02:30,000 --> 00:02:31,000
+des clics de souris.
+
+37
+00:02:32,000 --> 00:02:33,000
+On ne peut pas non plus agrandir l'écran.
+
+38
+00:02:33,000 --> 00:02:35,000
+En tout cas ici, je n'ai pas réussi sur VirtualBox.
+
+39
+00:02:35,000 --> 00:02:39,000
+Je m'excuse donc si le texte est un peu petit, j'espère que vous arriverez à le voir correctement en
+
+40
+00:02:39,000 --> 00:02:40,000
+vidéo.
+
+41
+00:02:40,000 --> 00:02:41,000
+Si ce n'est pas le cas.
+
+42
+00:02:41,000 --> 00:02:42,000
+Dites le moi.
+
+43
+00:02:42,000 --> 00:02:44,000
+Et puis au pire, je referais la vidéo.
+
+44
+00:02:45,000 --> 00:02:50,000
+Alors avant de commencer, il faut toujours penser à mettre à jour la machine linux.
+
+45
+00:02:50,000 --> 00:02:51,000
+Donc sudo
+
+46
+00:02:54,000 --> 00:02:56,000
+apt get update.
+
+47
+00:02:56,000 --> 00:02:59,000
+Alors je viens de le faire pour éviter d'avoir à passer trop de temps là dessus.
+
+48
+00:03:01,000 --> 00:03:02,000
+Donc pour moi ça sera rapide.
+
+49
+00:03:02,000 --> 00:03:11,000
+Voyez vous, faites apt get update et puis pareil avec upgrade up read.
+
+50
+00:03:11,000 --> 00:03:14,000
+Et on vous dira de mettre à jour telle ou telle information.
+
+51
+00:03:14,000 --> 00:03:17,000
+Cliquer sur oui ou au et faites les mises à jour.
+
+52
+00:03:17,000 --> 00:03:23,000
+Ça peut prendre un certain temps, mais au moins vous aurez un système sur lequel partir et en tout
+
+53
+00:03:23,000 --> 00:03:28,000
+cas sur vous pourrez partir sur des bonnes bases en évitant d'éventuels messages d'erreur par la suite
+
+54
+00:03:28,000 --> 00:03:33,000
+qui vous disent que tel ou tel programme, tel ou tel paquet n'a pas pu être trouvé.
+
+55
+00:03:34,000 --> 00:03:36,000
+Je vous recommande donc de faire les mises à jour.
+
+56
+00:03:37,000 --> 00:03:42,000
+Mon adresse IP locale pour Ubuntu Server c'est la dix zéro deux quinze.
+
+57
+00:03:43,000 --> 00:03:49,000
+Et sur Kali j'ai là 192 168 un 56.
+
+58
+00:03:51,000 --> 00:04:00,000
+Bien alors on installe fail to bone avec sudo apt get install fail to bone.
+
+59
+00:04:01,000 --> 00:04:04,000
+On dit oui, on laisse fail to bone s'installer.
+
+60
+00:04:07,000 --> 00:04:10,000
+Alors maintenant qu'il installe, je vais vous expliquer un peu le fonctionnement de Felt ou Bones.
+
+61
+00:04:11,000 --> 00:04:17,000
+Vous avez ensuite fait des filtres, donc filter en anglais et des prisons jail en anglais.
+
+62
+00:04:18,000 --> 00:04:26,000
+Les filtres sont des expressions qui vont en fait être rechercher dans les fichiers de logs pour trouver
+
+63
+00:04:26,000 --> 00:04:28,000
+d'éventuelles traces d'intrusion ratées.
+
+64
+00:04:29,000 --> 00:04:37,000
+Et bien sûr, les prisons sont des façons de bannir des adresses IP qui auraient voulu entrer dans votre
+
+65
+00:04:37,000 --> 00:04:39,000
+système à travers ces intrusions ratées.
+
+66
+00:04:40,000 --> 00:04:44,000
+Alors quand je parle d'intrusion ratée, il faut savoir que vous avez plusieurs fichiers logs sur un
+
+67
+00:04:44,000 --> 00:04:49,000
+système, notamment ici sur un site, sur un serveur Ubuntu Server.
+
+68
+00:04:50,000 --> 00:04:52,000
+Admettons que j'ai hébergé un site web.
+
+69
+00:04:52,000 --> 00:04:55,000
+Eh bien j'aurais systématiquement les logs de Apache.
+
+70
+00:04:55,000 --> 00:04:57,000
+Le serveur web que j'ai installé.
+
+71
+00:04:59,000 --> 00:05:04,000
+Dans le fichier habituel va slash var slash log slash apache2 slash et horror log.
+
+72
+00:05:05,000 --> 00:05:06,000
+Vous voyez ici qu'il y en a beaucoup.
+
+73
+00:05:07,000 --> 00:05:10,000
+Alors là j'ai redémarré la machine.
+
+74
+00:05:10,000 --> 00:05:11,000
+Enfin, je l'ai mis à jour.
+
+75
+00:05:11,000 --> 00:05:13,000
+Donc il y a des messages qui ne sont pas forcément intéressants.
+
+76
+00:05:14,000 --> 00:05:19,000
+Mais vous avez par exemple en haut de l'écran avec PHP une notice undefined.
+
+77
+00:05:19,000 --> 00:05:19,000
+Variable.
+
+78
+00:05:20,000 --> 00:05:25,000
+Et on nous dit que la personne n'a qui a naviguer vers la page php.
+
+79
+00:05:25,000 --> 00:05:32,000
+Article PHP a généré indirectement cette erreur puisqu'une variable n'existait pas.
+
+80
+00:05:32,000 --> 00:05:36,000
+Ce n'est pas forcément une attaque, mais vous vous doutez bien qu'ici on pourrait très bien y avoir
+
+81
+00:05:36,000 --> 00:05:41,000
+des messages, par exemple d'une personne qui essaie d'accéder à au tableau de bord de l'administrateur,
+
+82
+00:05:42,000 --> 00:05:43,000
+mais qui ne sait pas ou il se trouve.
+
+83
+00:05:43,000 --> 00:05:49,000
+Il va donc taper au pif Admin WP Admin Administration dans l'URL d'un site.
+
+84
+00:05:49,000 --> 00:05:52,000
+Et cela va générer des messages d'erreur dans ce fichier d'Apache.
+
+85
+00:05:53,000 --> 00:05:59,000
+Nous indiquant non pas qu'une personne a essayé d'accéder à une interface d'administration, mais ça
+
+86
+00:05:59,000 --> 00:06:03,000
+va nous dire attention, le fichier slash administration n'existe pas.
+
+87
+00:06:04,000 --> 00:06:06,000
+Alors en temps normal, on pourrait dire c'est bon, il n'y a pas eu de problème.
+
+88
+00:06:06,000 --> 00:06:11,000
+C'est peut être une erreur, mais vous vous doutez bien que si une personne cherche une interface d'administration
+
+89
+00:06:11,000 --> 00:06:16,000
+sur votre site et qu'elle ne trouve pas et donc ça se trouve dans notre fichier log ici.
+
+90
+00:06:16,000 --> 00:06:21,000
+C'est potentiellement qu'il y a eu une tentative d'intrusion dans le sens ou la personne n'a cherché
+
+91
+00:06:21,000 --> 00:06:24,000
+à accéder au tableau de bord de l'administrateur.
+
+92
+00:06:24,000 --> 00:06:30,000
+Et ce n'est pas forcément vu comme une erreur non voulue non volontaire.
+
+93
+00:06:31,000 --> 00:06:38,000
+Faites une bonne, va lire ce fichier log par exemple et essayer de détecter ces lignes suspectes dès
+
+94
+00:06:38,000 --> 00:06:39,000
+lors qu'il détecte les lignes suspectes.
+
+95
+00:06:40,000 --> 00:06:41,000
+Vous voyez que Apache.
+
+96
+00:06:41,000 --> 00:06:46,000
+Dans la ligne Citer, il a par exemple mis client 10.0 point 2.2.
+
+97
+00:06:46,000 --> 00:06:50,000
+Il donne donc l'adresse IP de la personne qui a généré ce message d'erreur.
+
+98
+00:06:50,000 --> 00:06:56,000
+Faites tout bande s'en servira pour bannir si l'on souhaite les personnes qui ont donc généré ces messages
+
+99
+00:06:56,000 --> 00:06:56,000
+d'erreur.
+
+100
+00:06:58,000 --> 00:07:00,000
+Alors ici je parle du fichier log de Apache.
+
+101
+00:07:00,000 --> 00:07:09,000
+Vous avez également le fichier var log log qui lui nous affiche les dernières.
+
+102
+00:07:10,000 --> 00:07:15,000
+Tentatives de connexion ou même les connexions réussies au système en lui même.
+
+103
+00:07:15,000 --> 00:07:16,000
+Ubuntu.
+
+104
+00:07:16,000 --> 00:07:18,000
+On ne comprend pas du site web cette fois ci, mais du serveur en lui même.
+
+105
+00:07:19,000 --> 00:07:21,000
+En l'occurence, vous voyez tout en bas les deux dernières lignes.
+
+106
+00:07:21,000 --> 00:07:25,000
+Session ouverte pour l'utilisateur root par Michel.
+
+107
+00:07:25,000 --> 00:07:27,000
+Session fermée, et cetera.
+
+108
+00:07:27,000 --> 00:07:29,000
+On a aussi si maintenant je n'arrive pas à me connecter.
+
+109
+00:07:30,000 --> 00:07:32,000
+Alors je ne sais pas si on arrive à le voir ici.
+
+110
+00:07:32,000 --> 00:07:34,000
+Je n'arrive pas à remonter dans les logs.
+
+111
+00:07:34,000 --> 00:07:37,000
+Mais on aurait typiquement un message qui nous dit.
+
+112
+00:07:38,000 --> 00:07:41,000
+Mot de passe invalide pour l'utilisateur, et cetera.
+
+113
+00:07:42,000 --> 00:07:47,000
+Là encore, faille tout bonnement nous permettre de lire ce type de fichier et de chercher ces lignes
+
+114
+00:07:47,000 --> 00:07:50,000
+suspectes de tentatives ratées et de bannir les utilisateurs.
+
+115
+00:07:51,000 --> 00:07:56,000
+Je pense que vous avez compris, je vais arrêter là avec ces explications et on va passer à la configuration
+
+116
+00:07:56,000 --> 00:07:56,000
+de faille.
+
+117
+00:07:56,000 --> 00:07:57,000
+Tout bon.
+
+118
+00:07:58,000 --> 00:08:00,000
+Vous avez en fait un fichier dans Slash?
+
+119
+00:08:00,000 --> 00:08:06,000
+Le TC fail to ban fail to bone conf.
+
+120
+00:08:06,000 --> 00:08:07,000
+Donc je l'ouvre avec nano.
+
+121
+00:08:07,000 --> 00:08:11,000
+Ça me permet d'éditer le fichier de façon simple et rapide.
+
+122
+00:08:12,000 --> 00:08:14,000
+Et vous avez ici divers paramètres.
+
+123
+00:08:14,000 --> 00:08:17,000
+Alors le fichier est expliqué et commenté relativement correctement.
+
+124
+00:08:17,000 --> 00:08:19,000
+Donc je ne l'ai pas passé dans tous les détails.
+
+125
+00:08:19,000 --> 00:08:23,000
+Vous avez par exemple ici le log level, donc le niveau de log.
+
+126
+00:08:23,000 --> 00:08:27,000
+Vous pouvez choisir dans les logs de Fatou.
+
+127
+00:08:27,000 --> 00:08:30,000
+Tout cette fois ci, c'est à dire les logs ou failles de base.
+
+128
+00:08:30,000 --> 00:08:34,000
+Dans vous dire j'ai banni telle ou telle personne, il s'est passé tout tas de choses, donc vous n'avez
+
+129
+00:08:34,000 --> 00:08:35,000
+pas besoin de toucher à ça forcément.
+
+130
+00:08:35,000 --> 00:08:38,000
+Mais si jamais vous avez trop de logs, vous pouvez éditer cette variable.
+
+131
+00:08:40,000 --> 00:08:44,000
+On va en fait descendre un petit peu plus et vous voyez que le fichier s'arrête là.
+
+132
+00:08:45,000 --> 00:08:50,000
+Ce n'est pas que les paramètres s'arrêtent ici, mais c'est qu'en fait ces paramètres sont des paramètres
+
+133
+00:08:50,000 --> 00:08:51,000
+généraux pour failed to ban.
+
+134
+00:08:52,000 --> 00:08:58,000
+Et nous, on va s'intéresser aux deux grandes parties de ce système dont j'ai parlé, qui sont les filtres
+
+135
+00:08:58,000 --> 00:09:02,000
+et les prisons contre X.
+
+136
+00:09:02,000 --> 00:09:10,000
+Pour quitter, je fais rapidement ls le TC Faitout Bone et vous voyez qu'on a plusieurs dossiers.
+
+137
+00:09:10,000 --> 00:09:16,000
+On a le dossier action point d Fatou Bonne d filter et jet pointer.
+
+138
+00:09:16,000 --> 00:09:20,000
+On va s'intéresser à ces deux deux dossiers Filter Pointer et Jail pointer.
+
+139
+00:09:21,000 --> 00:09:31,000
+Vous avez également le fichier jail conf qu'on va également ouvrir avec un nano fail ou faille.
+
+140
+00:09:35,000 --> 00:09:36,000
+Cité par FAZ.
+
+141
+00:09:36,000 --> 00:09:39,000
+DJ commence à confondre les noms, ça ne peut pas le faire.
+
+142
+00:09:40,000 --> 00:09:40,000
+Voilà.
+
+143
+00:09:40,000 --> 00:09:41,000
+DJ point confus.
+
+144
+00:09:42,000 --> 00:09:46,000
+C'est le fichier par défaut des prisons tout simplement.
+
+145
+00:09:46,000 --> 00:09:53,000
+Ou l'on va permettre de définir quelle telle ou telle prison de les activer ou désactiver en fonction
+
+146
+00:09:53,000 --> 00:09:56,000
+des services qu'on utilise sur notre système.
+
+147
+00:09:56,000 --> 00:10:05,000
+Vous avez ici dix volts avec banc time, donc c'est en fait la durée pendant laquelle une personne sera
+
+148
+00:10:05,000 --> 00:10:06,000
+bannie.
+
+149
+00:10:06,000 --> 00:10:11,000
+Vous pouvez choisir de bannir une personne juste pendant quelques secondes, quelques minutes ou comme
+
+150
+00:10:11,000 --> 00:10:12,000
+ici 1 h.
+
+151
+00:10:12,000 --> 00:10:16,000
+Par défaut, on recommande de mettre au moins une heure, puisqu'il n'y est pas question d'autoriser
+
+152
+00:10:16,000 --> 00:10:20,000
+trop rapidement les personnes qui auraient voulu entrer dans notre système.
+
+153
+00:10:20,000 --> 00:10:25,000
+Dans l'autre sens, si jamais c'est une erreur, une personne a vraiment tapé une commande par erreur
+
+154
+00:10:25,000 --> 00:10:27,000
+qui a généré un bannissement.
+
+155
+00:10:27,000 --> 00:10:30,000
+Et bien au bout d'une heure, elle pourra tout de même réessayer.
+
+156
+00:10:31,000 --> 00:10:35,000
+C'est à voir en fonction des différentes prisons que vous voulez mettre en place.
+
+157
+00:10:38,000 --> 00:10:39,000
+Ce fichier là, on n'y touche pas.
+
+158
+00:10:39,000 --> 00:10:44,000
+Habituellement, on va créer un fichier jail local ou l'on va éditer.
+
+159
+00:10:44,000 --> 00:10:45,000
+Va éditer par dessus ce fichier.
+
+160
+00:10:45,000 --> 00:10:49,000
+En fait les différentes prisons que l'on veut avec les différents paramètres.
+
+161
+00:10:50,000 --> 00:10:56,000
+En l'occurrence, vous voyez ici que lorsque j'ai parlé avant du banc Tim ici il est mis sans commentaire,
+
+162
+00:10:56,000 --> 00:10:58,000
+c'est à dire sans dièse et il est par défaut à 600.
+
+163
+00:10:59,000 --> 00:11:00,000
+On va pouvoir mettre 3600 en prêt.
+
+164
+00:11:01,000 --> 00:11:07,000
+On a aussi le phasing time ou ici on vous dit qu'un ou une machine est bannie si elle générait, si
+
+165
+00:11:07,000 --> 00:11:14,000
+elle génère x tentatives durant la dernière fin time en seconde.
+
+166
+00:11:14,000 --> 00:11:21,000
+Bien sûr, vous pouvez en fait définir une variable Max RI Trail qui autorise tant et tant d'essais
+
+167
+00:11:21,000 --> 00:11:22,000
+infructueux.
+
+168
+00:11:22,000 --> 00:11:26,000
+En l'occurence, pour reprendre mon exemple d'avant avec le log d'apache.
+
+169
+00:11:26,000 --> 00:11:30,000
+Si une personne tape administration une fois, vous pouvez dire que c'est bon.
+
+170
+00:11:30,000 --> 00:11:37,000
+Par contre, si deux fois de suite cette erreur se produit durant ce find time, et bien là on le banni
+
+171
+00:11:37,000 --> 00:11:40,000
+et on le banni pendant la durée définie dans banc time.
+
+172
+00:11:41,000 --> 00:11:42,000
+Le voilà, le voici notre max.
+
+173
+00:11:42,000 --> 00:11:43,000
+Switch.
+
+174
+00:11:43,000 --> 00:11:44,000
+Par défaut, il a cinq.
+
+175
+00:11:44,000 --> 00:11:47,000
+Alors encore, il faut inverser les commandes par défaut.
+
+176
+00:11:47,000 --> 00:11:50,000
+On va pouvoir les éditer et les modifier pour chaque prison.
+
+177
+00:11:50,000 --> 00:11:52,000
+Que l'on va faire dans un instant.
+
+178
+00:11:53,000 --> 00:11:56,000
+Je vais plus bas dans le fichier.
+
+179
+00:11:59,000 --> 00:12:05,000
+Je descends ici dans la partie jalouse et vous avez les diverses diverses prisons qui sont en fait définies
+
+180
+00:12:05,000 --> 00:12:05,000
+ici.
+
+181
+00:12:05,000 --> 00:12:11,000
+Par exemple sshd le port c'est ssh donc le port par défaut 22 log.
+
+182
+00:12:11,000 --> 00:12:12,000
+PAF!
+
+183
+00:12:12,000 --> 00:12:15,000
+C'est le chemin qui contient les logs ssh.
+
+184
+00:12:15,000 --> 00:12:19,000
+Je crois qu'ici c'est le fichier hot logs qu'on a vu juste avant.
+
+185
+00:12:20,000 --> 00:12:25,000
+Et si par ssh des d'OS on a the robert, on a as linux et cetera et cetera.
+
+186
+00:12:25,000 --> 00:12:28,000
+On a tous toutes les prisons apache encore une fois.
+
+187
+00:12:28,000 --> 00:12:30,000
+Authentification NoScript.
+
+188
+00:12:30,000 --> 00:12:31,000
+Très important celui ci.
+
+189
+00:12:33,000 --> 00:12:34,000
+C'est exactement celui dont je vous parlais qu'avant.
+
+190
+00:12:35,000 --> 00:12:40,000
+Par exemple, si une personne va taper administration php et que cette page n'existe pas sur votre site,
+
+191
+00:12:41,000 --> 00:12:46,000
+vous aurez une erreur apache qui dira le script administration php n'existe pas.
+
+192
+00:12:46,000 --> 00:12:51,000
+Bien entendu, ça sera écrit en anglais, mais cette prison là pourra détecter ce type d'erreur.
+
+193
+00:12:52,000 --> 00:12:54,000
+On a mis ici par défaut Max RIE 3 à 6.
+
+194
+00:12:54,000 --> 00:13:01,000
+C'est à dire que si une personne cherche six fois de suite à un script donné qui n'existe pas, elle
+
+195
+00:13:01,000 --> 00:13:01,000
+sera bannie.
+
+196
+00:13:02,000 --> 00:13:05,000
+Voilà, on a encore d'autres overflow, etc et cetera.
+
+197
+00:13:05,000 --> 00:13:06,000
+Je n'ai pas toutes les faire.
+
+198
+00:13:06,000 --> 00:13:11,000
+Je vais faire contrôles X pour quitter et on va créer notre fichier jail local.
+

@@ -1,0 +1,143 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 007 Résoudre les erreurs courantes avec Virtualbox  Kali Linux.mp4
+# Généré le : 2026-10-26 16:35:12 via Faster-Whisper (base)
+# Durée audio : 09:10 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:03] Chers amis, bienvenue dans la vidéo spéciale des bogages.
+[00:03 -> 00:08] Si vous n'avez eu aucun problème pour installer Cali et VirtualBox, cette vidéo ne vous sera
+[00:08 -> 00:12] heureusement pas utile et croyez-moi certains vous considérons comme chancé.
+[00:12 -> 00:17] Mais justement, si vous rencontrez des soucis, je vais tenter de presque tous les regrouper
+[00:17 -> 00:19] dans cette vidéo pour vous aider à les résoudre.
+[00:19 -> 00:24] Tout d'abord, je vous prie de croire que les étapes données fonctionnent même une année après
+[00:24 -> 00:29] la première publication du cours, sur une installation classique, c'est-à-dire avec une boxe
+[00:29 -> 00:34] internet à la maison, en réseau internet câblée avec un système des composants à jour,
+[00:34 -> 00:37] et bien sûr en suivant les étapes données.
+[00:37 -> 00:43] Il arrive cependant que des mises à jour récentent impactent la façon d'installer les outils,
+[00:43 -> 00:48] mais malheureusement je ne suis ni le développeur de Cali ni de VirtualBox et je ne peux donc
+[00:48 -> 00:50] pas corriger les problèmes à leur place.
+[00:50 -> 00:55] Cela dit, voici des pistes pour les problèmes les plus courants qui fort heureusement se résolve
+[00:55 -> 00:59] facilement la plupart du temps et que j'ai pu compiler à la suite des diverses erreurs
+[00:59 -> 01:01] que vous avez rencontré depuis les derniers mois.
+[01:01 -> 01:06] Tout d'abord par l'on du problème VTX Disabled Inde BIOS.
+[01:06 -> 01:11] En d'autres termes, l'impossibilité de lancer des machines virtuelles car la virtualisation
+[01:11 -> 01:12] est désactivée dans le BIOS.
+[01:12 -> 01:17] C'est un problème qui peut se revenir si votre processeur n'a pas activé ou ne prend pas
+[01:17 -> 01:19] en charge la virtualisation par défaut.
+[01:19 -> 01:23] Le problème, c'est que VirtualBox a justement besoin de cela pour fonctionner.
+[01:23 -> 01:29] Pas de panique, vous devez redémarrer votre ordinateur pour entrer dans le BIOS et activer
+[01:29 -> 01:30] cette fameuse virtualisation.
+[01:30 -> 01:35] Pour entrer dans le BIOS, vous pouvez simplement redémarrer votre ordinateur, quoique vous
+[01:35 -> 01:39] aurez potentiellement à désactivé ce qu'on appelle le démarrage rapide si jamais Windows
+[01:39 -> 01:40] vous empêche d'entrer dans le BIOS.
+[01:40 -> 01:44] Je vous recommande de chercher sur internet des informations en ce sujet si besoin.
+[01:44 -> 01:50] Ensuite, dès que l'ordinateur démarre, il faut appuyer sur une touche selon votre marque
+[01:50 -> 01:51] de PC.
+[01:51 -> 01:58] Voici la liste pour les marques principales, à certes par exemple CF2 ou Super, ASUS, F2
+[01:58 -> 02:05] ou F10, Dell, CF1, F2, F3 ou même F12, HP pareil, F1, F2 etc.
+[02:05 -> 02:09] Bref, vous allez probablement rater plusieurs fois, c'est normal, vous allez redémarrer encore
+[02:09 -> 02:14] et encore pour essayer, je fais pareil, pas de ceci, vous allez finir par entrer dans
+[02:14 -> 02:15] ce fameux BIOS.
+[02:15 -> 02:21] Une fois dans ce BIOS, eh bien, pas de chance, ça dépend encore de la marque et c'est
+[02:21 -> 02:22] sans doute en anglais.
+[02:22 -> 02:28] Mais rassurez-vous, ça s'appelle habituellement Virtualisation Technology ou encore Intel, VT,
+[02:28 -> 02:33] voire même AMD VT, quelque chose comme ça, avec Virtualisation ou avec VT.
+[02:33 -> 02:38] Et cela peut se trouver dans Advanced Features ou paramètres avancés.
+[02:38 -> 02:43] Alors, essayer de le trouver avec les flèches directs du clavier, il a touché entré, tout
+[02:43 -> 02:46] en suivant les instructions que vous aurez certainement en bas de l'écran.
+[02:46 -> 02:54] Vous devez donc passer cette fonctionnalité de virtualisation à Inable ou à activer, ça dépend
+[02:54 -> 02:57] de quoi une fois de la langue, pour donc l'activer.
+[02:57 -> 03:02] Et puis, vous redémarrer votre ordinateur normalement et normalement, ça devrait refonciner.
+[03:02 -> 03:06] À ce propos, plusieurs symptômes différentes peuvent se produire, vous n'aurez pas forcément
+[03:06 -> 03:08] une erreur qui s'affiche.
+[03:08 -> 03:11] Si jamais vous avez une erreur quelconque, essayez ou en tout cas, vérifiez que vous avez
+[03:11 -> 03:13] bien cette virtualisation qui soit activée.
+[03:13 -> 03:17] Deuxième problème populaire, vert, disc foule.
+[03:17 -> 03:22] Celui-ci est moins problématique, il signifie que votre disc est simplement remplie ou presque,
+[03:22 -> 03:25] et que VirtualBox n'a pas assez de place tout simplement.
+[03:25 -> 03:30] Et oui, les machines virtuelles prennent de la place plusieurs gigas et il vous faut donc
+[03:30 -> 03:33] en avoir et ainsi faire de la place pour pouvoir continuer.
+[03:33 -> 03:41] Ensuite, si vous avez un souci au démarrage du type VR NoteFund, avec la mention du pack
+[03:41 -> 03:47] d'extension ou extension de pack de VirtualBox, là encore pas de souci, parfois ça vient
+[03:47 -> 03:51] après une mise à jour, il suffit d'installer ce pack d'extension via le site officiel
+[03:51 -> 03:52] tout simplement.
+[03:53 -> 03:57] Par exemple, maintenant d'une erreur moins amusante, l'écran noir au démarrage de Cali
+[03:57 -> 03:59] ou d'une autre machine virtuelle.
+[03:59 -> 04:03] Sa terreur est plus générique et on ne sait malheureusement pas de doux, elle provient, vous
+[04:03 -> 04:08] pouvez commencer par vous vendre sur le site de RiverSCloud.com pour mettre à jour tous
+[04:08 -> 04:09] vos pilotes.
+[04:09 -> 04:13] C'est probablement un problème d'affichage qui peut être résolu par une mise à jour de
+[04:13 -> 04:15] tous vos composants et de votre système.
+[04:15 -> 04:20] Végifiez également que la machine dispose d'assez de mémoire RAM et de mémoire disc, en
+[04:20 -> 04:24] essayant d'en ajouter dans les configurations VirtualBox de la machine virtuelle.
+[04:24 -> 04:29] Des internautes ayant activer la virtualisation de Relebiose ont également résolu ce souci,
+[04:29 -> 04:31] voire donc le début de cette vidéo où j'en parle.
+[04:31 -> 04:36] Vous pouvez aussi jouer avec d'autres paramètres de configuration dans VirtualBox, par exemple
+[04:36 -> 04:39] activés ou désactivés P A E ou d'autres paramètres comme dit.
+[04:39 -> 04:45] Ensuite, si vous avez l'erreur I RQL, note less or equal, encore des messages d'erreurs
+[04:45 -> 04:50] qui veulent rien dire, vous aurez probablement cette erreur sous Windows 7, par exemple, c'est
+[04:50 -> 04:55] le fameux écran bleu de la mort, le blue screen qui représente un crash système fatal
+[04:55 -> 04:57] sur Windows sur la machine virtuelle.
+[04:57 -> 05:01] Celui-ci est dû à plusieurs causes différentes, encore une fois, mais bien souvent il est
+[05:01 -> 05:02] dû à un problème de pilote.
+[05:02 -> 05:07] Je vous recommande donc là aussi de mettre à jour tous vos pilotes via driverscloud.com et
+[05:07 -> 05:11] je parvienne des pilotes sur votre système haut et non pas sur la machine virtuelle,
+[05:11 -> 05:14] quoi que vous pourrez toujours essayer mais ça me donnerait que ça change quelque chose.
+[05:14 -> 05:20] Vous pouvez également mettre à jour VirtualBox en reuter les charges en reuter les
+[05:20 -> 05:24] charges en dernière version où essayer de réinstaller complètement à la machine virtuelle
+[05:24 -> 05:26] parfois ça résout bien des soucis.
+[05:26 -> 05:30] Essayez enfin de changer quelque paramètres comme la quantité de RAM ou l'espace disc
+[05:30 -> 05:32] comme ce dont on t'auparlé juste avant.
+[05:32 -> 05:39] Maintenant, si vous avez l'erreur vers Internet, FLT, IF, NoteFund, c'est encore toujours un
+[05:39 -> 05:42] soucis de pilote mais au niveau réseau cette fois ci.
+[05:42 -> 05:47] Dans ce cas, rendez-vous dans le G7R de Péiférique, puis dans Cartresaux, trouvez la
+[05:47 -> 05:51] cartres réseau que vous avez dans VirtualBox, notamment avec le mode de connexion par
+[05:51 -> 05:55] pont, Pouhidjid en anglais, une fois que vous l'avez trouvé, essayez un clic droit, puis
+[05:55 -> 06:00] mettre à jour ou un clic droit désactivé, puis activé, si rien n'y fait, cliquez sur
+[06:00 -> 06:05] désinstaller, puis cliquez sur rechercher des modifications sur le matériel avec le
+[06:05 -> 06:06] clic droit toujours.
+[06:06 -> 06:11] Redémarré ensuite votre ordinateur, puis refait exactement les mêmes manipulations, vous
+[06:11 -> 06:16] devriez avoir un petit panneau jaune à côté de Péiférique, désinstaller le à nouveau et
+[06:16 -> 06:21] recliquer sur rechercher les modifications sur les matériels, le pilote devrait finir
+[06:21 -> 06:24] par s'installer correctement et ainsi fonctionner avec VirtualBox.
+[06:24 -> 06:30] Viens-t-à-present les erreurs au niveau du réseau, tout d'abord le cours a été testé
+[06:30 -> 06:34] comme je le disais sous Windows 10 en réseau câblé avec une boxe Internet, toutes les
+[06:34 -> 06:38] installations différentes sont susceptibles de générer des erreurs, mais bien souvent,
+[06:38 -> 06:40] ça finit par fonctionner, je vous rassure.
+[06:40 -> 06:44] Tout d'abord, si vous n'inguez pas à connecter Callie à Internet, insurez-vous de bien
+[06:44 -> 06:50] être en mode de connexion par pont, le fameux bridge network, dans les paramètres VirtualBox.
+[06:50 -> 06:54] Assurez-vous également de désactiver le parfeux, si vous utilisez une machine virtuelle
+[06:54 -> 06:57] Windows, celui-ci bloque souvent les connexions par défaut.
+[06:57 -> 07:02] Si votre box ou antivirus bloque également les connexions, pareil il faut ajouter des
+[07:02 -> 07:05] règles ou les désactiver le temps de faire les manipulations nécessaires.
+[07:05 -> 07:11] Pour d'autres problèmes réseaux et de mises à jour sous Callie, observez le fichier source
+[07:11 -> 07:18] point list via la commande cat slash ect slash apt slash source point list et vérifier
+[07:18 -> 07:20] que vous avez la ligne indiquée sur le site officiel.
+[07:20 -> 07:25] Notez également que bien souvent un redémarrage des machines virtuelles et de ordinateur
+[07:25 -> 07:27] haute, un réseau bien des soucis.
+[07:27 -> 07:31] Au sujet des connexions par Wi-Fi cette fois-ci, il faut savoir que c'est moins stable
+[07:31 -> 07:35] qu'une connexion câblée, surtout par rapport aux outils de test d'intrusions sans fil
+[07:35 -> 07:39] qui ont du mal à fonctionner correctement avec des machines virtuelles en Wi-Fi.
+[07:39 -> 07:43] Pour ces manipulations il faut préférer son système haute classique tout simplement
+[07:43 -> 07:48] ou éventuellement acheter une clé USB Wi-Fi compatible bref ça devient assez compliqué.
+[07:48 -> 07:53] Enfin, de façon générale, il peut importe les rheures que vous rencontrez.
+[07:53 -> 07:57] Je vous encourage vivement si vous ne trouvez pas la réponse à votre question, à chercher
+[07:57 -> 08:01] tout d'abord dans un section question et commentaire du site ou plus particulièrement sur
+[08:01 -> 08:05] les forums callylinux ou virtualbox ainsi que sur internet.
+[08:06 -> 08:10] Parfois la réponse est rapidement trouvée et même toute simple, moi ça m'a guise souvent,
+[08:10 -> 08:14] je n'ai pas de réponse à un problème, je le cherche sur un train et je trouve assez facilement.
+[08:14 -> 08:18] Forcément ça demande de rechercher, mais comment dire, on en apprend tous les jours et en
+[08:18 -> 08:22] acquinétique de toute manière on va souvent rechercher des erreurs et d'autres choses sur
+[08:22 -> 08:23] internet.
+[08:23 -> 08:29] Il vous faut aussi et surtout trouver le fichier vb.log qui contiendra des détails sur les
+[08:29 -> 08:30] erreurs dans virtualbox.
+[08:30 -> 08:35] Je vous donne le endroit où il se trouve normalement sur votre système d'exploitation.
+[08:36 -> 08:41] Et sinon si jamais rien ne fonctionne, je ferai mon possible pour vous aider en espérant
+[08:41 -> 08:45] de tout cœur que les soucis rencontrés ne dégraderont pas votre opinion sur le cours.
+[08:45 -> 08:49] Comme je le disais, je ne suis pas responsable et ne peux agir à la place de développeur.
+[08:49 -> 08:54] Bien que je fasse tout mon nécessaire pour vous éviter à maximum d'erreurs.
+[08:54 -> 08:55] Merci à vous.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Chers amis, bienvenue dans la vidéo spéciale des bogages. Si vous n'avez eu aucun problème pour installer Cali et VirtualBox, cette vidéo ne vous sera heureusement pas utile et croyez-moi certains vous considérons comme chancé. Mais justement, si vous rencontrez des soucis, je vais tenter de presque tous les regrouper dans cette vidéo pour vous aider à les résoudre. Tout d'abord, je vous prie de croire que les étapes données fonctionnent même une année après la première publication du cours, sur une installation classique, c'est-à-dire avec une boxe internet à la maison, en réseau internet câblée avec un système des composants à jour, et bien sûr en suivant les étapes données. Il arrive cependant que des mises à jour récentent impactent la façon d'installer les outils, mais malheureusement je ne suis ni le développeur de Cali ni de VirtualBox et je ne peux donc pas corriger les problèmes à leur place. Cela dit, voici des pistes pour les problèmes les plus courants qui fort heureusement se résolve facilement la plupart du temps et que j'ai pu compiler à la suite des diverses erreurs que vous avez rencontré depuis les derniers mois. Tout d'abord par l'on du problème VTX Disabled Inde BIOS. En d'autres termes, l'impossibilité de lancer des machines virtuelles car la virtualisation est désactivée dans le BIOS. C'est un problème qui peut se revenir si votre processeur n'a pas activé ou ne prend pas en charge la virtualisation par défaut. Le problème, c'est que VirtualBox a justement besoin de cela pour fonctionner. Pas de panique, vous devez redémarrer votre ordinateur pour entrer dans le BIOS et activer cette fameuse virtualisation. Pour entrer dans le BIOS, vous pouvez simplement redémarrer votre ordinateur, quoique vous aurez potentiellement à désactivé ce qu'on appelle le démarrage rapide si jamais Windows vous empêche d'entrer dans le BIOS. Je vous recommande de chercher sur internet des informations en ce sujet si besoin. Ensuite, dès que l'ordinateur démarre, il faut appuyer sur une touche selon votre marque de PC. Voici la liste pour les marques principales, à certes par exemple CF2 ou Super, ASUS, F2 ou F10, Dell, CF1, F2, F3 ou même F12, HP pareil, F1, F2 etc. Bref, vous allez probablement rater plusieurs fois, c'est normal, vous allez redémarrer encore et encore pour essayer, je fais pareil, pas de ceci, vous allez finir par entrer dans ce fameux BIOS. Une fois dans ce BIOS, eh bien, pas de chance, ça dépend encore de la marque et c'est sans doute en anglais. Mais rassurez-vous, ça s'appelle habituellement Virtualisation Technology ou encore Intel, VT, voire même AMD VT, quelque chose comme ça, avec Virtualisation ou avec VT. Et cela peut se trouver dans Advanced Features ou paramètres avancés. Alors, essayer de le trouver avec les flèches directs du clavier, il a touché entré, tout en suivant les instructions que vous aurez certainement en bas de l'écran. Vous devez donc passer cette fonctionnalité de virtualisation à Inable ou à activer, ça dépend de quoi une fois de la langue, pour donc l'activer. Et puis, vous redémarrer votre ordinateur normalement et normalement, ça devrait refonciner. À ce propos, plusieurs symptômes différentes peuvent se produire, vous n'aurez pas forcément une erreur qui s'affiche. Si jamais vous avez une erreur quelconque, essayez ou en tout cas, vérifiez que vous avez bien cette virtualisation qui soit activée. Deuxième problème populaire, vert, disc foule. Celui-ci est moins problématique, il signifie que votre disc est simplement remplie ou presque, et que VirtualBox n'a pas assez de place tout simplement. Et oui, les machines virtuelles prennent de la place plusieurs gigas et il vous faut donc en avoir et ainsi faire de la place pour pouvoir continuer. Ensuite, si vous avez un souci au démarrage du type VR NoteFund, avec la mention du pack d'extension ou extension de pack de VirtualBox, là encore pas de souci, parfois ça vient après une mise à jour, il suffit d'installer ce pack d'extension via le site officiel tout simplement. Par exemple, maintenant d'une erreur moins amusante, l'écran noir au démarrage de Cali ou d'une autre machine virtuelle. Sa terreur est plus générique et on ne sait malheureusement pas de doux, elle provient, vous pouvez commencer par vous vendre sur le site de RiverSCloud.com pour mettre à jour tous vos pilotes. C'est probablement un problème d'affichage qui peut être résolu par une mise à jour de tous vos composants et de votre système. Végifiez également que la machine dispose d'assez de mémoire RAM et de mémoire disc, en essayant d'en ajouter dans les configurations VirtualBox de la machine virtuelle. Des internautes ayant activer la virtualisation de Relebiose ont également résolu ce souci, voire donc le début de cette vidéo où j'en parle. Vous pouvez aussi jouer avec d'autres paramètres de configuration dans VirtualBox, par exemple activés ou désactivés P A E ou d'autres paramètres comme dit. Ensuite, si vous avez l'erreur I RQL, note less or equal, encore des messages d'erreurs qui veulent rien dire, vous aurez probablement cette erreur sous Windows 7, par exemple, c'est le fameux écran bleu de la mort, le blue screen qui représente un crash système fatal sur Windows sur la machine virtuelle. Celui-ci est dû à plusieurs causes différentes, encore une fois, mais bien souvent il est dû à un problème de pilote. Je vous recommande donc là aussi de mettre à jour tous vos pilotes via driverscloud.com et je parvienne des pilotes sur votre système haut et non pas sur la machine virtuelle, quoi que vous pourrez toujours essayer mais ça me donnerait que ça change quelque chose. Vous pouvez également mettre à jour VirtualBox en reuter les charges en reuter les charges en dernière version où essayer de réinstaller complètement à la machine virtuelle parfois ça résout bien des soucis. Essayez enfin de changer quelque paramètres comme la quantité de RAM ou l'espace disc comme ce dont on t'auparlé juste avant. Maintenant, si vous avez l'erreur vers Internet, FLT, IF, NoteFund, c'est encore toujours un soucis de pilote mais au niveau réseau cette fois ci. Dans ce cas, rendez-vous dans le G7R de Péiférique, puis dans Cartresaux, trouvez la cartres réseau que vous avez dans VirtualBox, notamment avec le mode de connexion par pont, Pouhidjid en anglais, une fois que vous l'avez trouvé, essayez un clic droit, puis mettre à jour ou un clic droit désactivé, puis activé, si rien n'y fait, cliquez sur désinstaller, puis cliquez sur rechercher des modifications sur le matériel avec le clic droit toujours. Redémarré ensuite votre ordinateur, puis refait exactement les mêmes manipulations, vous devriez avoir un petit panneau jaune à côté de Péiférique, désinstaller le à nouveau et recliquer sur rechercher les modifications sur les matériels, le pilote devrait finir par s'installer correctement et ainsi fonctionner avec VirtualBox. Viens-t-à-present les erreurs au niveau du réseau, tout d'abord le cours a été testé comme je le disais sous Windows 10 en réseau câblé avec une boxe Internet, toutes les installations différentes sont susceptibles de générer des erreurs, mais bien souvent, ça finit par fonctionner, je vous rassure. Tout d'abord, si vous n'inguez pas à connecter Callie à Internet, insurez-vous de bien être en mode de connexion par pont, le fameux bridge network, dans les paramètres VirtualBox. Assurez-vous également de désactiver le parfeux, si vous utilisez une machine virtuelle Windows, celui-ci bloque souvent les connexions par défaut. Si votre box ou antivirus bloque également les connexions, pareil il faut ajouter des règles ou les désactiver le temps de faire les manipulations nécessaires. Pour d'autres problèmes réseaux et de mises à jour sous Callie, observez le fichier source point list via la commande cat slash ect slash apt slash source point list et vérifier que vous avez la ligne indiquée sur le site officiel. Notez également que bien souvent un redémarrage des machines virtuelles et de ordinateur haute, un réseau bien des soucis. Au sujet des connexions par Wi-Fi cette fois-ci, il faut savoir que c'est moins stable qu'une connexion câblée, surtout par rapport aux outils de test d'intrusions sans fil qui ont du mal à fonctionner correctement avec des machines virtuelles en Wi-Fi. Pour ces manipulations il faut préférer son système haute classique tout simplement ou éventuellement acheter une clé USB Wi-Fi compatible bref ça devient assez compliqué. Enfin, de façon générale, il peut importe les rheures que vous rencontrez. Je vous encourage vivement si vous ne trouvez pas la réponse à votre question, à chercher tout d'abord dans un section question et commentaire du site ou plus particulièrement sur les forums callylinux ou virtualbox ainsi que sur internet. Parfois la réponse est rapidement trouvée et même toute simple, moi ça m'a guise souvent, je n'ai pas de réponse à un problème, je le cherche sur un train et je trouve assez facilement. Forcément ça demande de rechercher, mais comment dire, on en apprend tous les jours et en acquinétique de toute manière on va souvent rechercher des erreurs et d'autres choses sur internet. Il vous faut aussi et surtout trouver le fichier vb.log qui contiendra des détails sur les erreurs dans virtualbox. Je vous donne le endroit où il se trouve normalement sur votre système d'exploitation. Et sinon si jamais rien ne fonctionne, je ferai mon possible pour vous aider en espérant de tout cœur que les soucis rencontrés ne dégraderont pas votre opinion sur le cours. Comme je le disais, je ne suis pas responsable et ne peux agir à la place de développeur. Bien que je fasse tout mon nécessaire pour vous éviter à maximum d'erreurs. Merci à vous.

@@ -1,0 +1,212 @@
+1
+00:00:00,000 --> 00:00:04,000
+Nous voici à la première étape de notre test d'intrusion qui est la reconnaissance.
+
+2
+00:00:04,000 --> 00:00:08,000
+Je vous ferai un peu de théorie au début de chaque section, mais vous aurez des exemples pratiques
+
+3
+00:00:08,000 --> 00:00:10,000
+ensuite et des quiz pour tester vos connaissances.
+
+4
+00:00:11,000 --> 00:00:15,000
+Cette première étape du hacking éthique est souvent la plus longue car elle consiste à rechercher un
+
+5
+00:00:15,000 --> 00:00:19,000
+maximum d'informations sur la cible qui, quoi ou quand et comment.
+
+6
+00:00:20,000 --> 00:00:24,000
+On cherche en fait à établir une sorte de carte d'identité de la cible, avec potentiellement tout les
+
+7
+00:00:24,000 --> 00:00:26,000
+autres documents la concernant.
+
+8
+00:00:26,000 --> 00:00:30,000
+Je dis que c'est l'étape la plus longue du test d'intrusion, car elle peut prendre quelques mois.
+
+9
+00:00:30,000 --> 00:00:34,000
+En tout cas, un pirate prendra potentiellement tout son temps pour trouver des faiblesses dans nos
+
+10
+00:00:34,000 --> 00:00:35,000
+systèmes.
+
+11
+00:00:35,000 --> 00:00:40,000
+Et il faut justement faire comme si l'on ne connaissait rien sur nos systèmes ou celui du client pour
+
+12
+00:00:40,000 --> 00:00:44,000
+bien comprendre ce qui est récupérable pour autrui.
+
+13
+00:00:44,000 --> 00:00:49,000
+On utilise également le terme food printing en anglais lors de la reconnaissance pour faire référence
+
+14
+00:00:49,000 --> 00:00:50,000
+aux technologies mises en place.
+
+15
+00:00:50,000 --> 00:00:56,000
+Par exemple quel serveur web est mis en place derrière tel site, avec quelle version, et cetera On
+
+16
+00:00:56,000 --> 00:01:00,000
+parle de cascade d'informations dans le sens ou chaque information trouvée permet potentiellement d'en
+
+17
+00:01:00,000 --> 00:01:05,000
+trouver une ou plusieurs autres et ainsi de suite pour aller très loin dans la quantité d'informations
+
+18
+00:01:05,000 --> 00:01:06,000
+récupérées.
+
+19
+00:01:06,000 --> 00:01:11,000
+Au final, on a deux types de reconnaissance la reconnaissance active à travers laquelle on va activement
+
+20
+00:01:11,000 --> 00:01:16,000
+chercher des informations, quitte à se rendre sur place pour observer des documents précis.
+
+21
+00:01:16,000 --> 00:01:22,000
+Et on a la reconnaissance passive ou l'on utilise Internet pour trouver par exemple des documents sensibles
+
+22
+00:01:22,000 --> 00:01:27,000
+publiquement pour parler des différentes ressources à notre disposition et en admettant un niveau qu'on
+
+23
+00:01:27,000 --> 00:01:31,000
+se met pleinement dans la peau d'un pirate cherchant des informations sur nos systèmes ou celui d'un
+
+24
+00:01:31,000 --> 00:01:32,000
+client.
+
+25
+00:01:32,000 --> 00:01:37,000
+On a Internet, forcément, par exemple les enregistrements Wyse d'un domaine nous permettant de savoir
+
+26
+00:01:37,000 --> 00:01:39,000
+qui est l'auteur ou le responsable du site.
+
+27
+00:01:39,000 --> 00:01:43,000
+On a les mentions légales également, voir les communiqués de presse et bien d'autres.
+
+28
+00:01:43,000 --> 00:01:48,000
+On peut chercher sur Internet toujours des informations techniques cette fois ci, comme les adresses
+
+29
+00:01:48,000 --> 00:01:54,000
+IP de serveurs que pourrait utiliser une entreprise, par exemple les serveurs mail, les serveurs Web,
+
+30
+00:01:54,000 --> 00:01:54,000
+et cetera.
+
+31
+00:01:55,000 --> 00:01:59,000
+On peut également chercher les technologies utilisées par des sites Web, comme les systèmes de gestion
+
+32
+00:01:59,000 --> 00:02:05,000
+de contenu et leurs versions, et cetera mais aussi, de façon plus générale, les diverses technologies
+
+33
+00:02:05,000 --> 00:02:09,000
+utiles au fonctionnement des systèmes et surtout utiles pour les pirates.
+
+34
+00:02:09,000 --> 00:02:14,000
+On peut trouver des informations hors ligne, comme dans les catalogues ou dans d'autres documents internes
+
+35
+00:02:15,000 --> 00:02:16,000
+au format papier.
+
+36
+00:02:16,000 --> 00:02:17,000
+C'est un point d'ailleurs à ne pas négliger.
+
+37
+00:02:18,000 --> 00:02:19,000
+De façon hors ligne toujours.
+
+38
+00:02:19,000 --> 00:02:25,000
+Mais plus direct, on a le doomsday diving, c'est à dire faire les poubelles en somme, ou des documents
+
+39
+00:02:25,000 --> 00:02:30,000
+privés pourraient s'y trouver et forcément être eux aussi utiles, voire très utiles à des pirates.
+
+40
+00:02:31,000 --> 00:02:36,000
+On a le shoulder surfing, qui consiste lui aussi à se rendre physiquement auprès d'une cible, de façon
+
+41
+00:02:36,000 --> 00:02:42,000
+à observer par dessus son épaule ce qu'elle tape au clavier ou à son écran, sur son, sur son smartphone
+
+42
+00:02:42,000 --> 00:02:42,000
+par exemple.
+
+43
+00:02:43,000 --> 00:02:49,000
+Et enfin, Life's Dropping est un autre terme utilisé évoquant le fait d'écouter volontairement et activement
+
+44
+00:02:49,000 --> 00:02:53,000
+des conversations, potentiellement des conversations privées bien entendu.
+
+45
+00:02:53,000 --> 00:02:58,000
+Vous pouvez donc imaginer qu'à travers toutes ces possibilités, un individu malveillant pourrait récupérer
+
+46
+00:02:58,000 --> 00:03:04,000
+beaucoup d'informations confidentielles sur une entité, sur vous, sur vos systèmes, sur vos clients
+
+47
+00:03:04,000 --> 00:03:06,000
+et qu'il ne faut donc rien négliger.
+
+48
+00:03:06,000 --> 00:03:10,000
+À ce propos, beaucoup de piratages paraissent totalement impossible pour beaucoup de personnes.
+
+49
+00:03:10,000 --> 00:03:13,000
+Il ne faut pas que ça serve, il faut que ça s'est produit parce qu'elles ne comprennent littéralement
+
+50
+00:03:13,000 --> 00:03:18,000
+pas comment est ce que c'est possible, comment ça a pu être possible, à tel point qu'on prend le hacking
+
+51
+00:03:18,000 --> 00:03:19,000
+pour de la magie.
+
+52
+00:03:20,000 --> 00:03:24,000
+Mais en prenant du recul, comme on l'a fait, les pistes et les possibilités qu'ont les pirates deviennent
+
+53
+00:03:24,000 --> 00:03:25,000
+plus claires.
+

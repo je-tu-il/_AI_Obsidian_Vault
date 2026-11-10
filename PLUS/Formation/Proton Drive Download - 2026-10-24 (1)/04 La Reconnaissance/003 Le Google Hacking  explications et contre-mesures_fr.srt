@@ -1,0 +1,676 @@
+1
+00:00:00,000 --> 00:00:04,000
+Alors non, nous n'allons pas voir dans cette vidéo comment apprendre à utiliser Google.
+
+2
+00:00:04,000 --> 00:00:05,000
+Quoique.
+
+3
+00:00:05,000 --> 00:00:11,000
+Nous allons voir comment utiliser Google de façon beaucoup plus précise dans le cadre du hacking éthique
+
+4
+00:00:11,000 --> 00:00:16,000
+pour trouver des informations spécifiques sur une cible donnée.
+
+5
+00:00:16,000 --> 00:00:23,000
+En effet, Google en tant que tel ne nous montre pas ici qu'il propose des fonctionnalités avancées
+
+6
+00:00:23,000 --> 00:00:28,000
+et nous allons voir comment cela fonctionne dans cette vidéo, en commençant par introduire le fait
+
+7
+00:00:28,000 --> 00:00:35,000
+que Google propose en fait des termes de recherche spécifiques permettant par exemple de retirer des
+
+8
+00:00:35,000 --> 00:00:41,000
+mots clés de la recherche, de rechercher des expressions dans des URL uniquement, dans des corps de
+
+9
+00:00:41,000 --> 00:00:43,000
+pages, etc, etc.
+
+10
+00:00:43,000 --> 00:00:49,000
+Un exemple classique, c'est si j'entre les doubles guillemets comme ceci et qu'à l'intérieur je mets
+
+11
+00:00:49,000 --> 00:00:53,000
+une expression, par exemple le blog du hacker.
+
+12
+00:00:53,000 --> 00:01:00,000
+Là, Google me fournit un résultat qui est finalement assez similaire à celui qu'on aurait si on avait
+
+13
+00:01:00,000 --> 00:01:02,000
+tapé le blog du hacker en tant que tel.
+
+14
+00:01:02,000 --> 00:01:09,000
+Mais si maintenant je cherche un mot très spécifique et que je veux uniquement ce mot là exactement
+
+15
+00:01:09,000 --> 00:01:14,000
+comment je l'écris, et bien je pourrais faire ce type de recherche.
+
+16
+00:01:14,000 --> 00:01:16,000
+On va voir un exemple plus complet tout de suite.
+
+17
+00:01:16,000 --> 00:01:22,000
+Je peux également faire tirer et attacher au tiret un mot, une expression que je souhaite retirer.
+
+18
+00:01:22,000 --> 00:01:24,000
+Je ne veux donc pas d'information là dessus.
+
+19
+00:01:24,000 --> 00:01:29,000
+Donc si je reprends le blog du hacker, par exemple ici, alors est ce que j'avais un résultat?
+
+20
+00:01:29,000 --> 00:01:32,000
+Par exemple ici, j'avais des résultats de Facebook, Instagram, etc.
+
+21
+00:01:32,000 --> 00:01:41,000
+Je veux dire tirer Facebook, tirer Instagram, tirer X et également faisons tirer YouTube.
+
+22
+00:01:41,000 --> 00:01:48,000
+Si je refais la recherche, et bien regardez, j'ai littéralement filtré mes résultats ou directement
+
+23
+00:01:48,000 --> 00:01:50,000
+on ne voit plus ici les réseaux sociaux.
+
+24
+00:01:50,000 --> 00:01:54,000
+J'ai réussi à préciser ma recherche.
+
+25
+00:01:55,000 --> 00:01:58,000
+On va voir des exemples de tous ces différents mots clés dans un instant.
+
+26
+00:01:58,000 --> 00:02:03,000
+Ce que je voulais vous montrer à présent par rapport à la sécurité, c'est que l'on peut faire des recherches
+
+27
+00:02:03,000 --> 00:02:04,000
+comme ceci.
+
+28
+00:02:04,000 --> 00:02:06,000
+Site deux point.
+
+29
+00:02:06,000 --> 00:02:11,000
+Donc là on précise carrément dans Google, on lui dit je veux le site, seulement le blog du hacker
+
+30
+00:02:11,000 --> 00:02:19,000
+fr, on met un espace et on dit intitle sous entendu en français dans le titre deux points index of.
+
+31
+00:02:19,000 --> 00:02:25,000
+Je veux donc seulement le site le blog du hacker et là où il y a dans le titre Index of et regardez
+
+32
+00:02:25,000 --> 00:02:29,000
+le premier résultat qui s'affiche et qui ne se serait pas affiché en faisant une recherche simple le
+
+33
+00:02:29,000 --> 00:02:32,000
+blog du hacker, même si j'avais fait tirer Facebook, etc.
+
+34
+00:02:32,000 --> 00:02:40,000
+Là j'ai une page soit disant interdite qui s'affiche et lorsque je clique dessus, et bien je tombe
+
+35
+00:02:40,000 --> 00:02:47,000
+sur un affichage des dossiers, des sous dossiers et des fichiers qui se trouvent dans mon dossier interdit.
+
+36
+00:02:47,000 --> 00:02:54,000
+Car oui, du côté du webmaster, donc de là où on héberge le site web, et bien ceci est un dossier
+
+37
+00:02:54,000 --> 00:03:02,000
+et c'est un dossier qui n'est par défaut pas forcément toujours sécurisé au sens où l'affichage est
+
+38
+00:03:02,000 --> 00:03:04,000
+autorisé de tout ce qu'il y a dans ce dossier.
+
+39
+00:03:04,000 --> 00:03:10,000
+Et donc on pourrait très bien imaginer que l'accès n'est pas supposé être autorisé parce qu'il est inconnu
+
+40
+00:03:10,000 --> 00:03:16,000
+au public, au sens où si je n'avais pas mis un seul lien vers interdit, et bien il n'y aurait pas
+
+41
+00:03:16,000 --> 00:03:19,000
+en théorie de façon de trouver ce dossier.
+
+42
+00:03:19,000 --> 00:03:24,000
+Seulement c'est là qu'entre en jeu la recherche Google, parce que celle ci, en me permettant de chercher
+
+43
+00:03:24,000 --> 00:03:31,000
+des index of qui s'affichent automatiquement comme ceci dans le titre, lorsque justement des dossiers
+
+44
+00:03:31,000 --> 00:03:39,000
+sont répertoriés sur un site, et bien là j'arrive à trouver les documents sans aucune référence encore
+
+45
+00:03:39,000 --> 00:03:44,000
+une fois par rapport à un site web ou sans, sans jamais ne les avoir publiés où que ce soit.
+
+46
+00:03:44,000 --> 00:03:50,000
+Et à ce sujet, il y a un bloggeur Bluetouff qui a été condamné il y a quelques années en faisant ce
+
+47
+00:03:50,000 --> 00:03:56,000
+type de recherche Google en fin de compte, et en trouvant des données de santé sensibles qu'il a téléchargé,
+
+48
+00:03:56,000 --> 00:04:00,000
+il a indiqué qu'il avait fait ceci et il a été donc condamné par rapport à ça.
+
+49
+00:04:00,000 --> 00:04:07,000
+Ceci pour dire remarque importante que vous avez le droit de faire des recherches comme ceci sur Google,
+
+50
+00:04:07,000 --> 00:04:08,000
+c'est pas le souci.
+
+51
+00:04:08,000 --> 00:04:15,000
+Mais évidemment sans avoir eu l'autorisation explicite d'accéder ensuite au dossier et de les sauvegarder,
+
+52
+00:04:15,000 --> 00:04:15,000
+etc.
+
+53
+00:04:15,000 --> 00:04:18,000
+Et bien là il peut y avoir des problèmes légaux.
+
+54
+00:04:18,000 --> 00:04:23,000
+Donc vraiment faites attention avec ce que vous faites si ce n'est pas encore une fois autorisé.
+
+55
+00:04:23,000 --> 00:04:26,000
+Donc là c'est vraiment pour l'exemple ici que cette page là.
+
+56
+00:04:26,000 --> 00:04:32,000
+Et bien normalement le webmaster devrait faire attention, ne devrait pas afficher ce type de contenu.
+
+57
+00:04:32,000 --> 00:04:38,000
+Ceci étant dit, j'en arrive à présent à la fameuse partie de Google qui est Advanced Search.
+
+58
+00:04:38,000 --> 00:04:43,000
+Regardez, je suis bien sur Google fr et j'ai un nouveau formulaire beaucoup plus précis que celui qu'on
+
+59
+00:04:43,000 --> 00:04:49,000
+connait tous, qui me permet ici de chercher des expressions spécifiques, de filtrer les choses et
+
+60
+00:04:49,000 --> 00:04:50,000
+bien d'autres.
+
+61
+00:04:50,000 --> 00:04:54,000
+On nous montre par exemple ici, c'est ce que je vous ai montré, l'expression exacte.
+
+62
+00:04:54,000 --> 00:04:56,000
+Il nous dit entre guillemets terrier.
+
+63
+00:04:56,000 --> 00:04:59,000
+Donc ici on pouvait taper terrier, ça aurait fait la recherche là également.
+
+64
+00:05:00,000 --> 00:05:02,000
+Je vais vous montrer un autre exemple tout de suite.
+
+65
+00:05:02,000 --> 00:05:03,000
+Ici, on avait le tiret.
+
+66
+00:05:03,000 --> 00:05:08,000
+Vous voyez que si on veut retirer une phrase par exemple, et bien on la met entre guillemets parce
+
+67
+00:05:08,000 --> 00:05:11,000
+que sinon, par défaut, c'est un seul mot qui est retiré.
+
+68
+00:05:11,000 --> 00:05:13,000
+Un seul mot tiret le mot.
+
+69
+00:05:13,000 --> 00:05:17,000
+Deux mots ou plus tiret, guillemets et l'expression entre guillemets.
+
+70
+00:05:17,000 --> 00:05:21,000
+On peut aussi chercher des nombres compris entre x et y.
+
+71
+00:05:21,000 --> 00:05:25,000
+Ici, on vous dit par exemple quelque chose qui a entre dix et 35 kilos et je peux aller encore plus
+
+72
+00:05:25,000 --> 00:05:27,000
+loin ici, je peux chercher par langue.
+
+73
+00:05:27,000 --> 00:05:32,000
+Je peux donc lui dire que je veux uniquement des résultats en anglais, en biélorusse, peu importe,
+
+74
+00:05:32,000 --> 00:05:33,000
+je peux à nouveau cibler.
+
+75
+00:05:33,000 --> 00:05:35,000
+Là, je peux chercher un site précis.
+
+76
+00:05:35,000 --> 00:05:39,000
+C'est là où j'avais fait l'exemple où j'avais mis le blog du hacker fr.
+
+77
+00:05:39,000 --> 00:05:43,000
+Si je fais une recherche avancée pour faire un exemple, et bien il me met site deux points.
+
+78
+00:05:43,000 --> 00:05:49,000
+Donc ça en fait ce cette page là permet littéralement de voir les différents, les différents termes
+
+79
+00:05:49,000 --> 00:05:54,000
+de recherche qu'il est possible d'entrer en les entrant dans le formulaire ici.
+
+80
+00:05:54,000 --> 00:05:58,000
+Donc ce n'est pas obligatoire d'utiliser ceci une fois qu'on connaît les différents termes.
+
+81
+00:05:58,000 --> 00:06:02,000
+Et là vous avez de nouveau, on peut chercher le terme là où il apparaît dans le titre de la page,
+
+82
+00:06:02,000 --> 00:06:07,000
+dans le texte, dans l'URL, pourquoi pas, là je peux dire par exemple je veux le site, le blog du
+
+83
+00:06:07,000 --> 00:06:12,000
+hacker fr, Je le dis dans l'URL de la page, je veux chercher un terme précis.
+
+84
+00:06:12,000 --> 00:06:15,000
+Par exemple, testons VPN.
+
+85
+00:06:15,000 --> 00:06:16,000
+Aucun des mots suivants.
+
+86
+00:06:16,000 --> 00:06:18,000
+Je peux dire que je veux, je veux retirer.
+
+87
+00:06:18,000 --> 00:06:21,000
+Bon, je vais pas faire l'exemple jusqu'au bout, on va déjà voir ce que ça donne comme ceci.
+
+88
+00:06:21,000 --> 00:06:23,000
+Ça y est, Google pense que je suis déjà un robot.
+
+89
+00:06:23,000 --> 00:06:28,000
+Je vais activer le captcha et là, regardez, il a mis all in URL alors bon, j'ai ici laissé un espace,
+
+90
+00:06:28,000 --> 00:06:29,000
+c'est pas bien grave.
+
+91
+00:06:29,000 --> 00:06:30,000
+Il me dit.
+
+92
+00:06:32,000 --> 00:06:35,000
+Il me dit que dans l'URL là par exemple il y a VPN.
+
+93
+00:06:35,000 --> 00:06:40,000
+En effet c'est l'URL mythe sur les VPN ici top cinq, VPN etc.
+
+94
+00:06:40,000 --> 00:06:45,000
+Et donc tous ces résultats sont seulement le site le blog du hacker puisque c'est celui que j'ai demandé
+
+95
+00:06:45,000 --> 00:06:48,000
+et sont seulement aussi ceux dont l'URL contient VPN.
+
+96
+00:06:48,000 --> 00:06:50,000
+Et là libre à moi de rajouter tirer.
+
+97
+00:06:50,000 --> 00:06:52,000
+Qu'est ce que je pourrais enlever d'ici par exemple?
+
+98
+00:06:52,000 --> 00:06:56,000
+Mythe Je dis enlève moi le mot clé mis et vous voyez que le lien disparaît.
+
+99
+00:06:56,000 --> 00:06:59,000
+Je peux littéralement comme ça filtrer mes résultats.
+
+100
+00:07:00,000 --> 00:07:05,000
+Alors juste si je retourne sur la partie ici, je vous donne le lien, comme ça vous pouvez faire vos
+
+101
+00:07:05,000 --> 00:07:08,000
+propres tests et vraiment beaucoup de choses qu'on peut chercher comme ceci.
+
+102
+00:07:08,000 --> 00:07:15,000
+Et pour aller encore un petit peu plus loin, je vais introduire du côté hacking éthique le Google Hacking
+
+103
+00:07:15,000 --> 00:07:16,000
+Database.
+
+104
+00:07:16,000 --> 00:07:17,000
+Qu'est ce que c'est que ce site là?
+
+105
+00:07:17,000 --> 00:07:23,000
+Et bien c'est tout simplement un endroit qui répertorie tous ces différents dorks Google comme on les
+
+106
+00:07:23,000 --> 00:07:30,000
+appelle ici dehors, car on voit que ce sont des termes, si vous voulez, de recherche, mais précisément
+
+107
+00:07:30,000 --> 00:07:37,000
+l'ensemble, là on l'appelle également point de vue hacking, un dork, c'est à dire un terme de recherche
+
+108
+00:07:37,000 --> 00:07:40,000
+spécifique qui nous permet de trouver des informations très spécifiques.
+
+109
+00:07:40,000 --> 00:07:43,000
+Vous voyez que les personnes ont tiré parti du intitle.
+
+110
+00:07:43,000 --> 00:07:49,000
+Par exemple ici, il a mis entre guillemets pour rechercher précisément dans le titre un Swagger tirer
+
+111
+00:07:49,000 --> 00:07:52,000
+PHP et il nous dit ensuite ce que c'est.
+
+112
+00:07:52,000 --> 00:07:57,000
+Alors on peut cliquer dessus d'ailleurs pour avoir l'information sur l'auteur, la date de publication,
+
+113
+00:07:57,000 --> 00:07:59,000
+la description finalement de ce dork.
+
+114
+00:07:59,000 --> 00:08:01,000
+Alors bon, ici on n'est peut être pas trop aidé.
+
+115
+00:08:02,000 --> 00:08:06,000
+Je vais essayer de le chercher sur Google pour voir ce que ça donne.
+
+116
+00:08:06,000 --> 00:08:09,000
+Intitle ici il trouve des choses effectivement avec GitHub.
+
+117
+00:08:09,000 --> 00:08:11,000
+Là apparemment ça c'est un site qui serait ciblé.
+
+118
+00:08:11,000 --> 00:08:19,000
+Vous voyez que l'affichage, là, n'est pas supposé être normal au sens où c'est probablement le webmaster
+
+119
+00:08:19,000 --> 00:08:24,000
+qui a oublié quelque chose et des informations qui fuitent ici.
+
+120
+00:08:24,000 --> 00:08:29,000
+Donc si je fais un clic pour voir ce dont il s'agit, et bien regardez, je retrouve mon index et ici
+
+121
+00:08:29,000 --> 00:08:32,000
+apparemment j'ai des documents sensibles.
+
+122
+00:08:32,000 --> 00:08:36,000
+Encore une fois, je ne vais pas cliquer dessus, je vais pas aller plus loin puisque je n'ai pas l'autorisation
+
+123
+00:08:36,000 --> 00:08:40,000
+ici et je vous encourage à en faire de même si vous essayez ces différentes choses.
+
+124
+00:08:40,000 --> 00:08:42,000
+Je reviens rapidement ici.
+
+125
+00:08:42,000 --> 00:08:42,000
+Là, vous voyez?
+
+126
+00:08:42,000 --> 00:08:45,000
+Regardez un exemple typique PHP fatal error.
+
+127
+00:08:45,000 --> 00:08:51,000
+Qu'est ce qui m'empêche de mettre entre guillemets votre mot de passe et deux points où il y a une erreur?
+
+128
+00:08:51,000 --> 00:08:51,000
+Deux points?
+
+129
+00:08:51,000 --> 00:08:56,000
+Je vais normalement en toute logique trouver tous les sites qui affichent une erreur ou tous les sites
+
+130
+00:08:56,000 --> 00:09:00,000
+qui affichent un mot de passe et il rajoute extension.
+
+131
+00:09:00,000 --> 00:09:06,000
+Donc l'extension du fichier log, par exemple un fichier log ou un fichier txt.
+
+132
+00:09:06,000 --> 00:09:08,000
+Alors on va aussi aller dans celle ci.
+
+133
+00:09:08,000 --> 00:09:10,000
+Pareil, je vais faire, je vais faire une recherche.
+
+134
+00:09:10,000 --> 00:09:14,000
+Oui, comme cela hop, recherche Google et qu'est ce qu'on a?
+
+135
+00:09:14,000 --> 00:09:19,000
+On a ici un php error où on voit presque littéralement dans Google le code en question, la ligne en
+
+136
+00:09:19,000 --> 00:09:21,000
+question qui a eu une erreur.
+
+137
+00:09:21,000 --> 00:09:23,000
+Là on en retrouve un autre, une erreur avec ceci.
+
+138
+00:09:23,000 --> 00:09:29,000
+Là aussi, là aussi vous voyez que il y a énormément de sites en fait, qui ont des erreurs en ce moment
+
+139
+00:09:29,000 --> 00:09:33,000
+même et que n'importe qui dans le monde peut trouver et peut exploiter.
+
+140
+00:09:33,000 --> 00:09:37,000
+C'est là le problème de notre fameuse recherche avancée sur Google.
+
+141
+00:09:37,000 --> 00:09:42,000
+Et c'est là le problème, comme on l'a dit ici, du répertoire qui est affiché publiquement sans le
+
+142
+00:09:42,000 --> 00:09:43,000
+savoir.
+
+143
+00:09:43,000 --> 00:09:47,000
+Donc ça, c'est un point extrêmement grave, finalement, qui fait partie de l'état de la reconnaissance
+
+144
+00:09:47,000 --> 00:09:50,000
+et qu'il nous faut nous, absolument corriger.
+
+145
+00:09:50,000 --> 00:09:55,000
+On peut d'une part essayer sur notre propre site, s'il y a des choses qui fuitent comme ceci, ou en
+
+146
+00:09:55,000 --> 00:09:59,000
+tout cas essayer de se rendre sur le serveur en question.
+
+147
+00:09:59,000 --> 00:10:02,000
+Que l'on maîtrise et de corriger tout ceci.
+
+148
+00:10:02,000 --> 00:10:05,000
+On va voir ça dans l'une des vidéos suivantes.
+
+149
+00:10:05,000 --> 00:10:09,000
+En tout cas, j'espère que ça vous a permis ici de bien voir concrètement en pratique, comment tout
+
+150
+00:10:09,000 --> 00:10:10,000
+cela fonctionne.
+
+151
+00:10:10,000 --> 00:10:16,000
+Un dernier point sur l'image inversée puisqu'on parle de Google, Google permet effectivement d'entrer
+
+152
+00:10:16,000 --> 00:10:24,000
+également sur image avec un S google fr des images et de trouver des sites, des pages web, peu importe
+
+153
+00:10:24,000 --> 00:10:30,000
+qui sont liés à cette image surtout, ou les sites en question qui ont partagé cette image.
+
+154
+00:10:30,000 --> 00:10:36,000
+Essayons par exemple d'importer un certain logo qui vous dit peut être quelque chose et regardez ce
+
+155
+00:10:36,000 --> 00:10:38,000
+que donne l'image inversée de Google directement.
+
+156
+00:10:38,000 --> 00:10:44,000
+Il m'a trouvé un lien vers un YouTube, le blog du hacker a priori et d'autres choses où Google.
+
+157
+00:10:44,000 --> 00:10:49,000
+Vous voyez qu'il a détecté sans doute avec l'intelligence artificielle un certain cowboy avec un chapeau.
+
+158
+00:10:49,000 --> 00:10:54,000
+On retrouve ici beaucoup de résultats similaires et en tout premier, on retrouve le logo du site.
+
+159
+00:10:54,000 --> 00:10:58,000
+Alors bon, c'est peut être pas l'exemple le plus pertinent du monde ici, mais pour vous montrer que,
+
+160
+00:10:58,000 --> 00:11:05,000
+à partir d'une image, Google sait aussi aujourd'hui repérer directement des liens des sites qui sont
+
+161
+00:11:05,000 --> 00:11:06,000
+liés à cette image.
+
+162
+00:11:06,000 --> 00:11:11,000
+Et vous voyez que je peux littéralement rechercher une partie de l'image si je le souhaite, par exemple
+
+163
+00:11:11,000 --> 00:11:13,000
+ici, plutôt sur le visage ici pour voir ce que ça donne.
+
+164
+00:11:13,000 --> 00:11:16,000
+Et vous voyez qu'il a récupéré cette fois ci des visages.
+
+165
+00:11:16,000 --> 00:11:22,000
+Et j'ai toujours le blog en question qui s'affiche en tout cas avec des liens liés dans les premiers
+
+166
+00:11:22,000 --> 00:11:23,000
+résultats.
+
+167
+00:11:23,000 --> 00:11:28,000
+Voilà donc pour toute cette introduction par rapport au Google Hacking qui est finalement une des meilleures
+
+168
+00:11:28,000 --> 00:11:31,000
+armes des pirates lors de la phase de la reconnaissance.
+
+169
+00:11:31,000 --> 00:11:39,000
+Et donc encore une fois, un principe qui nous doit nous faire tilt et contre lequel on doit se protéger.
+

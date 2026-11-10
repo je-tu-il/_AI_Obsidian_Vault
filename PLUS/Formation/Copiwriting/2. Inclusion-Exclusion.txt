@@ -1,0 +1,346 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 2. Inclusion-Exclusion.mp4
+# Date de génération : 2026-10-26 01:18:51
+# Durée audio : 16:32 | Langue détectée : fr (1.00)
+# Fichier source : D:\Formation\Copiwriting\2. Inclusion-Exclusion.mp4
+======================================================================
+
+[00:00 -> 00:03] Dans cette vidéo, on va parler du principe d'inclusion,
+[00:03 -> 00:08] et on aura une petite note à la fin sur ce que j'appelle le principe de polarisation,
+[00:08 -> 00:13] qui est une version extrême du principe d'inclusion, exclusion.
+[00:13 -> 00:16] Commençons par voir, qu'est-ce que c'est, comme toujours,
+[00:16 -> 00:18] l'inclusion, exclusion.
+[00:18 -> 00:22] C'est une technique de persuasion basée sur l'identité.
+[00:22 -> 00:28] Vous siendrez que l'identité est la version la plus puissante en termes de persuasion.
+[00:29 -> 00:32] Cette technique consiste à attribuer une caractéristique
+[00:32 -> 00:35] ou une valeur particulière à votre prospect, ça c'est l'inclusion,
+[00:35 -> 00:41] en l'opposant à un groupe de personnes qui ne partage pas cette caractéristique ou cette valeur.
+[00:41 -> 00:43] Ça c'est, bien sûr, l'exclusion.
+[00:43 -> 00:48] Je trouve que ce principe est très bien illustré par cette petite bédée
+[00:48 -> 00:51] qui représente quelque chose fondamental dans l'être humain.
+[00:51 -> 00:56] Donc première case, le gars avec la cascade trouve un truc par terre, c'est un drapeau.
+[00:56 -> 00:59] Il voit un autre mec avec un autre drapeau et il dit,
+[00:59 -> 01:02] « wow, c'est méclat et débile ».
+[01:02 -> 01:09] Donc l'idée ici, c'est que on est tous fondamentalement évolués
+[01:09 -> 01:13] d'un système de tributes, un système de groupe
+[01:13 -> 01:18] et on cherche tous à prendre un côté ou de l'autre dans une rivalité.
+[01:18 -> 01:19] Dans une rivalité.
+[01:19 -> 01:23] Donc typiquement, l'idée de base, c'est le sport.
+[01:23 -> 01:26] Pourquoi les gens vont soutenir une équipe de knottes,
+[01:26 -> 01:31] pourquoi les gens vont chercher une affiliation avec telle ou telle club de sport,
+[01:31 -> 01:35] c'est l'idée que c'est cette élément fondamentale de l'être humain
+[01:35 -> 01:38] ou on va jouer à un groupe et surtout on va se poser à un autre groupe.
+[01:38 -> 01:41] Donc pourquoi ça marche ? C'est un sympathie baliliaque,
+[01:41 -> 01:44] quelque chose fondamental dans l'esprit humain qui veut s'aligner
+[01:44 -> 01:46] avec un groupe qui partage nos valeurs ou nos caractéristiques
+[01:46 -> 01:51] et se trouve des différences vis-à-vis d'un autre groupe.
+[01:51 -> 01:53] L'autre raison évidemment, je les mensune tellement,
+[01:53 -> 01:56] c'est que c'est un élément de passion qui va au fond du fond
+[01:56 -> 02:02] de l'identité en disant, j'appartiens à tel groupe, à tel équipe, à tel nation,
+[02:02 -> 02:06] et qui va vous mettre en opposition avec quelqu'un d'autre.
+[02:06 -> 02:07] Et donc, vous êtes sur l'identité.
+[02:07 -> 02:10] Ce qui est plus fort, on l'a vu que les émotions,
+[02:10 -> 02:13] les émotions en même sont plus forts que la raison d'un con terme d'argumentaire,
+[02:13 -> 02:16] c'est vraiment le haut de la pyramide.
+[02:16 -> 02:21] Ça vous permet également de définir un élmis qui est utile en termes de storytelling.
+[02:21 -> 02:25] Donc si vous pouvez mixer ce qu'on fait en général
+[02:25 -> 02:29] le principe d'inclusion, d'un élément de storytelling,
+[02:29 -> 02:32] si vous pouvez définir un véritable élmis qu'on va essayer de surmonter,
+[02:32 -> 02:37] ça va pouvoir être une façon assez efficace
+[02:37 -> 02:41] à la fois définir une histoire que vous racontez
+[02:41 -> 02:45] et à la fois d'attribuer des caractéristiques particulières à votre prospect
+[02:45 -> 02:49] et de dire si vous faites partie de ce groupe, de ces caractéristiques,
+[02:49 -> 02:51] alors vous allez agir de telle façon et vous allez acheter mon produit.
+[02:51 -> 02:54] On va à des exemples de ça tout à l'heure.
+[02:54 -> 03:00] Première exemple, c'est exemple vient de la page de prévente de la formation que vous êtes en train de voir.
+[03:00 -> 03:03] Donc ici on est tout en haut de la page, c'est le titre qui se trouve tout en haut de la page.
+[03:03 -> 03:06] Donc il y a différents choix qui ont fait sur cette page.
+[03:06 -> 03:09] Un des choix qui est fait, c'est que cette page est absolument basique,
+[03:09 -> 03:12] c'est à dire qu'il n'y a pas de visuels particuliers.
+[03:12 -> 03:15] C'est juste du texte simple.
+[03:15 -> 03:19] Et vous allez voir que dès le départ, on va jouer sur ce principe d'inclusion-exclusion.
+[03:19 -> 03:22] Donc le titre, c'est la recette entre parenthèse longue et difficile
+[03:22 -> 03:25] pour créer un business internet prospère.
+[03:25 -> 03:27] Donc ici on a un espèce de pattern interrupt.
+[03:27 -> 03:29] Puisque d'habitude dans le titre, vous vous dites,
+[03:29 -> 03:33] voilà comment facilement et rapidement gagner de l'argent sur internet.
+[03:33 -> 03:38] Donc ici, je prends un peu le contrepied de ça et dire que cette méthode va être longue et difficile.
+[03:38 -> 03:42] Donc il y a un pattern interrupt qui va chercher à accrocher votre attention
+[03:42 -> 03:45] en vous donnant quelque chose qui est différent de ce que vous attendez à voir.
+[03:45 -> 03:49] Et par ailleurs, dès le départ, je commence à mettre la graine dans votre esprit
+[03:49 -> 03:53] que ce produit ne va pas être pour tout le monde
+[03:53 -> 03:56] et que je veux pas que certaines personnes lachètes.
+[03:56 -> 03:58] Et au départ, je vais commencer à assez sauf de la dessus
+[03:58 -> 04:01] parce que j'ai d'autres éléments de contextualisation à mettre en place,
+[04:01 -> 04:04] mais plus tard, sur la slide suivante, on verra comment ça s'appreffondit.
+[04:04 -> 04:07] Donc là, on commence par ce que j' raconte.
+[04:07 -> 04:10] Au départ, je vous explique que c'est une page de vendre pour une formation web marketing
+[04:10 -> 04:14] à ce stade, toute personne s'est indépris au répris des gens, ben, son coup.
+[04:14 -> 04:15] Mais vous êtes encore là.
+[04:15 -> 04:19] Donc déjà, je vous mets dans certains groupes et je vous dis que vous êtes un petit groupe de gens
+[04:19 -> 04:26] qui est en train de lire cette page et qui serait à même de lire une page sur une formation web marketing
+[04:26 -> 04:28] qui va être longue et difficile.
+[04:28 -> 04:31] Peut-être que vous espérez que je vous réveille la nouvelle technique
+[04:31 -> 04:33] pour gagner de l'argent rapidement sur ta nette.
+[04:33 -> 04:35] Si c'est le cas, je vais vous décevoir.
+[04:35 -> 04:36] Donc là, je remet le couche.
+[04:36 -> 04:40] Là, je vais un peu plus profond en disant que cette page ne va pas vous apprendre
+[04:40 -> 04:42] la nouvelle technique facile pour gagner de l'argent sur la nette.
+[04:42 -> 04:44] On va voir autre chose.
+[04:44 -> 04:46] Et là, ce que, essentiellement, ce que je suis en train de faire,
+[04:46 -> 04:49] c'est que je ouvre la porte vers toute une partie qui va s'avier à recontextualiser
+[04:49 -> 04:54] en disant que ce concentré sur des tactiques de court terme se concentré sur des recettes toute faite,
+[04:54 -> 04:56] ça ne marche pas.
+[04:56 -> 05:02] Et les gens qui vont se concentrer sur ce type de raccourci de facilité vont souvent courir
+[05:02 -> 05:05] d'une formation à l'autre sans vraiment rien apprendre.
+[05:05 -> 05:07] Et que si vous voulez vraiment apprendre beaucoup de choses avec une formation,
+[05:07 -> 05:11] il faut vous concentrer sur des compétences fondamentales.
+[05:11 -> 05:17] Donc ici, on a inclut cette recontextualisation, on va la poursuivre ensuite
+[05:17 -> 05:19] et après on arrive à cette section-là.
+[05:19 -> 05:22] Retour sur Terre.
+[05:22 -> 05:24] Normalement, c'est à ce stade.
+[05:24 -> 05:28] Donc ici, si vous voyez mon plan sur la page de ventre, on vient de terminer la section intérée
+[05:28 -> 05:33] qui était principalement la recontextualisation et on arrive sur la section désire.
+[05:33 -> 05:36] Donc normalement, c'est à ce stade dans la lettre de ventre que je devrais vous vendre du rêve
+[05:36 -> 05:38] avec des phrases du type.
+[05:38 -> 05:42] Imaginez ce que vous allez ressentir quand vous révérez avec 750 euros de nouveaux paiements
+[05:42 -> 05:44] pépales pendant la nuit.
+[05:44 -> 05:48] Il y a un connu différent technique que j'utilise presque avec Irony.
+[05:48 -> 05:52] Mais la raison pour laquelle on voit souvent ce type de phrase,
+[05:52 -> 05:55] parce que vous avez la visualisation, vous avez la spécificité de chiffres,
+[05:55 -> 05:57] vous avez un élément très précis.
+[05:57 -> 05:58] Voilà.
+[05:58 -> 06:02] Donc là, je dis, normalement, c'est ce que vous devriez voir sur la plupart des lettres de ventre
+[06:02 -> 06:03] que vous avez vu jusqu'ici.
+[06:03 -> 06:08] Ici, je joue bien sûr sur l'idée que les gens qui vont voir cette page de ventre,
+[06:08 -> 06:10] ils ne sont pas nés de la dernière plus.
+[06:10 -> 06:13] Ils sont généralement assez pointus parce que la l'audience de marketing manière
+[06:13 -> 06:17] est de pointer un terme de marketing et donc ils ont déjà vu beaucoup de pages de ventre de copyrighting,
+[06:17 -> 06:21] pardon, de marketing, disons de web marketing, il s'avait quoi s'attendre.
+[06:21 -> 06:23] Donc je joue en fait sur ces attentes.
+[06:23 -> 06:26] Comme j'ai joué ici sur les attentes déjà, ici encore je joue sur les attentes.
+[06:26 -> 06:29] Donc effectivement, vous voyez que je connais un petit peu mon marché, je sais,
+[06:29 -> 06:31] douleur les gens viennent.
+[06:31 -> 06:36] Et si on va jouer sur les contrastes, c'est ici que vraiment l'inclusion, exclusion, se fait.
+[06:36 -> 06:39] L'idée c'est que, voilà, je suis allé en réaliste.
+[06:39 -> 06:42] Et j'inérais 750 euros pendant que vous dormez, élargément faisable,
+[06:42 -> 06:44] mais ce n'est certainement pas facile.
+[06:44 -> 06:46] De venir un excellent copyrighter est un avantage énorme,
+[06:46 -> 06:48] qui vous permet de générer des profits.
+[06:48 -> 06:52] Et comme tout avantage durable, ça demande beaucoup de travail à acquérir.
+[06:52 -> 06:55] Sinon tout le monde le ferait et ça ne serait plus un avantage.
+[06:55 -> 07:01] Donc ici le sous-texte est que si vous croyez que vous pouvez facilement générer de l'argent sur un être sans rien faire,
+[07:01 -> 07:03] et ça c'est moi que vous êtes impidion.
+[07:03 -> 07:06] Parce que pourquoi, bien évidemment, si c'est si facile à faire tout le monde le ferait,
+[07:06 -> 07:11] et donc l'opportunité se ferburent et il n'y a pas de machines à cache qui marchent de façon infinie.
+[07:11 -> 07:13] Il y a parfois des bonnes opportunités qui existent,
+[07:13 -> 07:17] mais une fois que les opportunités sont largement connues,
+[07:17 -> 07:19] et bien les gens se jettent dessus.
+[07:19 -> 07:21] Et donc la seule façon de monter cette avantage durable,
+[07:21 -> 07:24] c'est de monter des compétences et monter ces compétences de man du travail.
+[07:24 -> 07:27] Et donc si vous êtes, c'est là que se trouve l'inclusion-exclusion.
+[07:27 -> 07:33] Si vous êtes le type de personne qui est capable de faire ce travail et d'agir cette compétence,
+[07:33 -> 07:37] alors là, vous pourrez monter un avantage compétitif qui soit durable.
+[07:37 -> 07:40] Et après, je fais une petite nuance là-dessus avec ce deuxième élément.
+[07:41 -> 07:44] Ça serait contre-productif pour moi d'exagérer sur cette page.
+[07:44 -> 07:45] J'ai vous expliqué pourquoi bientôt.
+[07:45 -> 07:47] Ici, vous en remarquez une open loop.
+[07:47 -> 07:50] Je vous expliquerai pourquoi bientôt.
+[07:50 -> 07:54] Et si mon à la place, je vous dis à exactement ce que je propose.
+[07:54 -> 07:57] Donc vous avez une open loop avec, je vous expliquerai pourquoi bientôt,
+[07:57 -> 08:01] mais pas tout de suite, parce que avant, je vais vous donner le menu du programme.
+[08:01 -> 08:04] Et la raison pour laquelle, voilà, si je vous dis,
+[08:04 -> 08:06] puisque je ne l'ai pas mis la sleigh dessus,
+[08:06 -> 08:08] mais la raison pour laquelle je vous expliquerai ça,
+[08:08 -> 08:10] c'est parce que c'est une prévente.
+[08:10 -> 08:12] Et si on ne marche à mesurer,
+[08:12 -> 08:15] est-ce que je peux vendre une formation en web marketing sans vendre du rêve,
+[08:15 -> 08:17] sans faire des fausses promesses ?
+[08:17 -> 08:20] Donc cette page-là est 100% des promesses sobres.
+[08:20 -> 08:24] C'est un peu le discours de Churchill où je vous promets du travail,
+[08:24 -> 08:27] de la réflexion et plus de travail.
+[08:27 -> 08:31] Donc il n'y a pas de promesses de résultats faciles.
+[08:31 -> 08:36] Et donc, essentiellement, cette page-là est basée entièrement sur ce concept d'inclusion,
+[08:36 -> 08:40] si vous êtes le type de personne qui est prêt à vraiment bosser,
+[08:40 -> 08:42] vraiment travailler là-dessus, à vraiment aller profond.
+[08:42 -> 08:45] Je vais vous proposer cette formation qui est assez complexe,
+[08:45 -> 08:47] qui est très profonde, qui va prendre du temps,
+[08:47 -> 08:49] à réaliser, à faire un pliquer,
+[08:49 -> 08:51] qui va vous demander vraiment de réfléchir et de travailler.
+[08:51 -> 08:53] Ce n'est pas une forme de toute faite,
+[08:53 -> 08:55] mais si vous êtes ce type de personne,
+[08:55 -> 08:57] vous allez pouvoir avoir tel à tel avantage.
+[08:57 -> 09:00] Cette formation, on va entièrement servir à avoir ce principe d'exclusion,
+[09:00 -> 09:03] où on dit que la plupart des gens qui sont le mieux du web marketing
+[09:03 -> 09:06] sont choux et ne font pas d'argent, et on connaît tous des gens
+[09:06 -> 09:08] qui font un blog et qui vendent des e-books depuis trois ans
+[09:08 -> 09:09] et qui ne font pas une tune.
+[09:09 -> 09:12] Pourquoi ? Parce qu'ils ne sont pas prêts à vraiment faire ce travail
+[09:12 -> 09:14] et ils suivent les recettes magiques,
+[09:14 -> 09:15] on leur vend du rêve.
+[09:15 -> 09:19] Voilà, donc ça c'était la façon dont la prévente a été vendue.
+[09:19 -> 09:21] Il est possible que si vous achetez après la prévente,
+[09:21 -> 09:25] le marketing aura un petit peu changé sur ce programme,
+[09:25 -> 09:27] mais la prévente fonctionnait comme ça.
+[09:27 -> 09:29] Donc ça peut être un truc pour voir comment est-ce que
+[09:29 -> 09:33] on peut vendre un programme presque entièrement sur ces principes d'inclusion que ce gion.
+[09:33 -> 09:35] On est en très peu de promesses en fait,
+[09:35 -> 09:38] en ayant de la recontextualisation,
+[09:38 -> 09:41] un tout petit peu de storytelling qui avait surtout lieu dans le webinaire
+[09:41 -> 09:44] qui avait lieu avant cette page de prévente,
+[09:44 -> 09:47] et puis ce principe-là d'inclusion-exclusion.
+[09:50 -> 09:53] Principe suivant qui est en fait un extrême de l'inclusion-exclusion,
+[09:53 -> 09:55] c'est le principe de polarisation.
+[09:55 -> 09:57] Quand vous allez polariser les gens,
+[09:57 -> 09:59] c'est que vous allez prendre une position non-conventional,
+[09:59 -> 10:02] qui est un peu extrême et qui va repousser certaines personnes
+[10:02 -> 10:04] afin d'en attirer d'autres.
+[10:04 -> 10:07] Donc là, vous choisissez volontairement de repousser une partie du public
+[10:07 -> 10:10] afin d'être extrêmement attirant pour le reste.
+[10:10 -> 10:12] Donc un exemple de ça que j'aime beaucoup,
+[10:12 -> 10:16] c'est le début de 9 re-emploi qui était sur Cragglist.
+[10:16 -> 10:19] Et cette re-emploi, bon cher,
+[10:19 -> 10:22] j'ai re-écouté des développeurs dans la côté de San Francisco.
+[10:22 -> 10:26] Donc à San Diego, dans la beride,
+[10:26 -> 10:32] c'est la zone si vous voulez la plus concurrentielle pour les développeurs ou web.
+[10:32 -> 10:34] Parce que tout le startup sont là-bas,
+[10:34 -> 10:36] tout le monde a levé beaucoup d'argent.
+[10:36 -> 10:38] Et les salaires sont élevés,
+[10:38 -> 10:40] il y a Google, etc. et Facebook,
+[10:40 -> 10:42] qui vont attirer beaucoup de monde.
+[10:42 -> 10:45] Donc ça c'est difficile d'attirer des développeurs
+[10:45 -> 10:48] et donc on a besoin d'une page éventue de quelque chose de différent.
+[10:48 -> 10:50] Et ce qui est intéressant chez eux,
+[10:50 -> 10:53] c'est qu'ils ont utilisé avant tout un langage extrême.
+[10:53 -> 10:55] Donc c'est une offre d'emploi pour un développeur.
+[10:55 -> 10:58] Et c'est vraiment, tu vois, c'est pas un truc d'entrée de gap,
+[10:58 -> 11:04] on est à plus de 115 000 dollars à l'année pour cette job là.
+[11:04 -> 11:06] Et pourtant, vous allez avoir le mofoking,
+[11:06 -> 11:07] donc putain,
+[11:07 -> 11:10] qui se trouve partout dans l'annonce.
+[11:10 -> 11:14] Et ça lui donne un à côté très unique et à côté qui,
+[11:14 -> 11:16] évidemment, accroche attention directement.
+[11:16 -> 11:17] Donc c'est un pattern interrupt.
+[11:17 -> 11:19] Mais c'est aussi un élément de polarisation.
+[11:19 -> 11:20] Le plus grand des gens vont se dire,
+[11:20 -> 11:21] c'est un peu extrême pour moi.
+[11:21 -> 11:23] Mais certaines personnes qui vont dire,
+[11:23 -> 11:25] ah c'est cool, une startup qui se prend pas trop sérieux.
+[11:25 -> 11:27] Donc le titre ici, vous l'avez,
+[11:27 -> 11:31] c'est de vous acheter recherche de putains de développeurs excellents
+[11:31 -> 11:33] et avec le prix qui se trouve entre parenthèses.
+[11:33 -> 11:36] Si vous êtes un putain d'excellent développeur
+[11:36 -> 11:39] qui veut gagner pas mal d'argent en travaillant
+[11:39 -> 11:41] à un endroit génial, alors continuez à lire.
+[11:41 -> 11:44] Donc là, vous avez un élément d'accusion, exclusion,
+[11:44 -> 11:47] qui est de dire, vous avez besoin d'être très bon pour cette job,
+[11:47 -> 11:51] mais aussi, vous avez besoin d'être confortable avec ce langage-là.
+[11:51 -> 11:54] Et toute la pub continue un petit peu comme ça,
+[11:54 -> 11:56] où, socialement, on vous dit,
+[11:56 -> 11:58] si vous connaissez pas le JavaScript,
+[11:58 -> 12:00] vous pouvez aller vous recoucher, etc.
+[12:00 -> 12:03] Ou c'est assez extrême, le langage est assez direct.
+[12:03 -> 12:08] Donc la plupart des gens qui vont voir cette pub vont être repoussée,
+[12:08 -> 12:12] mais peut-être que 10 ou 15 ou 20% des gens qui vont voir cette pub,
+[12:12 -> 12:15] vont se dire à ces marrant et vont envoyer leur application.
+[12:15 -> 12:17] Alors, si c'est avec quelque chose qui était écrit dans un langage classique,
+[12:17 -> 12:19] ils ont probablement passé leur chemin,
+[12:19 -> 12:22] parce qu'il y a tellement d'offres d'emplois,
+[12:22 -> 12:25] si vous êtes un développeur FullStack,
+[12:25 -> 12:29] en Californie, et que c'est très difficile d'attirer votre attention.
+[12:29 -> 12:31] Un autre exemple,
+[12:31 -> 12:33] qui était une offre d'en pas que j'avais fait, moi,
+[12:33 -> 12:37] qui était inspirée de celle-ci et de quelques autres,
+[12:37 -> 12:39] avec un angle différent,
+[12:39 -> 12:43] qui était mon offre d'en pas pour un assistant marketing
+[12:43 -> 12:48] que j'avais fait il y a quelques mois matin, et là-bas, si.
+[12:48 -> 12:51] Donc ici, l'idée, c'est que
+[12:53 -> 12:57] la assistant marketing va avoir un job assez extrême,
+[12:57 -> 13:00] bosser avec moi et il devait venir avec moi au Vietnam.
+[13:00 -> 13:03] Donc j'avais recruté les gars au Vietnam pour venir au Chimine.
+[13:03 -> 13:06] Donc, ce n'est pas une offre d'en pas très facile à prendre.
+[13:06 -> 13:08] Je cherchais un type de personnalité particulière.
+[13:08 -> 13:11] Et donc, en cherchant ce type de personnalité,
+[13:11 -> 13:13] j'ai construit ce qui revient,
+[13:13 -> 13:15] cecilement, une page de vente,
+[13:15 -> 13:17] qui est très polarisante,
+[13:17 -> 13:19] cette page de vente sert à repousser 90% des gens.
+[13:19 -> 13:21] Mais là, on dit que les 10% qui restent,
+[13:21 -> 13:24] ils vont se dire ce truc là, c'est absolument unique et je peux pas le louper.
+[13:24 -> 13:26] Donc le titre est assez classique, c'est des bénéfices
+[13:26 -> 13:28] avec un entrepreneur maîtriser des techniques marketing de pointes,
+[13:28 -> 13:30] découvrir le monde.
+[13:30 -> 13:33] Et après, on donne des bénéfices,
+[13:33 -> 13:35] mais on a ce temps sur la performance.
+[13:35 -> 13:37] Et là, vous avez le...
+[13:37 -> 13:39] Donc, j'ai recruté un assistant marketing pour meurer
+[13:39 -> 13:41] dans l'expansion de mes sites internet,
+[13:41 -> 13:44] et voici les éléments de pourrasation qui se trouvent au départ.
+[13:44 -> 13:46] Ce n'est pas une position pour les âmes sensibles,
+[13:46 -> 13:48] et vous voulez que c'est souligné, et ça vient bien d'avoir.
+[13:49 -> 13:50] Si vous avez la fibre entre le pot d'aniel,
+[13:50 -> 13:54] c'est une portité unique de vous former à l'internet marketing et de voyager.
+[13:54 -> 13:55] Et plus tard, dans la page de vente,
+[13:55 -> 13:57] une fois qu'on a donné toutes les bénéfices,
+[13:57 -> 13:59] on va arriver à cette partie-là,
+[13:59 -> 14:01] qui va servir ouvertement à repousser les gens.
+[14:01 -> 14:03] Et si elle mange cette partie-là,
+[14:03 -> 14:05] ça t'offre de plat, vous allez travailler dur,
+[14:05 -> 14:07] vous allez devoir bouger à l'autre bout du monde,
+[14:07 -> 14:10] vous allez pas être très bien payés.
+[14:10 -> 14:12] Et si tout ça, ça vous repousse pas
+[14:12 -> 14:14] et si ça vous fait toujours qu'il fait,
+[14:14 -> 14:16] alors là, on est fait pour être ensemble.
+[14:16 -> 14:17] Donc là, je vous dis, c'est pas une taine,
+[14:17 -> 14:19] et pas faite pour vous si vous avez peur de changer votre vie,
+[14:19 -> 14:20] de tenter de nouvelles choses,
+[14:20 -> 14:22] ou de ce que les gens pensent de vos choix.
+[14:23 -> 14:26] Ça reste encore peu polarise,
+[14:26 -> 14:30] puisque la plupart des gens qui vont en lire cette page vont se dire,
+[14:30 -> 14:32] « Ouais, moi, je suis capable de tenter de nouvelles choses, etc. »
+[14:32 -> 14:36] Mais, c'est vous fait quand même réfléchir sur qu'est-ce que vous attendez d'un boulot.
+[14:36 -> 14:39] Est-ce que vous êtes confortable quand vos parents vont vous dire
+[14:39 -> 14:42] que le boulot vous avez pris ses coins à être mentarés?
+[14:42 -> 14:45] Après, je t'appare plus fort dans la puce suivante.
+[14:46 -> 14:49] L'argent, la sécurité ou le prestige sont particulièrement importants pour vous.
+[14:49 -> 14:52] Rien de mal à ça, mais ça ne fait pas partie des avantages de cette opportunité.
+[14:52 -> 14:54] Ici, je vous dis clairement que dans cette joie,
+[14:54 -> 14:56] vous allez pas gagner tant d'argent que ça,
+[14:56 -> 14:59] vous allez pas avoir de sécurité, et c'est pas très prestigeux.
+[14:59 -> 15:03] Dans le sens où vous allez rentrer chez vous,
+[15:03 -> 15:05] à Adnoël, quand vous allez parler à vos amis,
+[15:05 -> 15:06] tout le monde va vous dire,
+[15:06 -> 15:10] « ou là, c'est à l'air chelou ton truc, c'est un peu foire de ton plan. »
+[15:10 -> 15:12] Donc il faut s'attendre à ça.
+[15:12 -> 15:14] Et là, tu en comptes de faire réfléchir à
+[15:14 -> 15:16] ce qui est vraiment pour autant pour vous dans un jump.
+[15:16 -> 15:19] Troisième boulette, vous avez envie de vous la couler douce.
+[15:19 -> 15:22] Je travaille dur pour réussir et j'attends que vous fassiez de même.
+[15:22 -> 15:24] Donc si je vous dis que vous allez travailler dur,
+[15:24 -> 15:26] même si vous allez aller à l'étranger,
+[15:26 -> 15:32] c'est pas une opportunité pour les gens qui ont envie de partir facile au Vietnames et de se poser.
+[15:32 -> 15:34] Vous allez bosser dur.
+[15:34 -> 15:37] Si vous êtes quelqu'un qui adore travailler dur pour réussir,
+[15:37 -> 15:39] alors là, vous allez vous entendre avec moi.
+[15:39 -> 15:42] Donc cette page de gretel, voilà,
+[15:42 -> 15:44] est faite pour repousser pas mal de gens.
+[15:44 -> 15:46] Et pour exiter les gens qui sont dans les...
+[15:46 -> 15:49] vraiment 5-10% des gens qui vont se dire « wow, c'est incroyable !
+[15:49 -> 15:52] C'est une opportunité de fou que je trouve réunir par ailleurs ».
+[15:52 -> 15:55] Comme évidemment, encore une fois, c'est écrit comme une page de vente.
+[15:55 -> 15:57] Cette appfort, il y a beaucoup de visualisation dans cette page.
+[15:57 -> 16:00] Moi, je continue à bien aimer cette off d'emploi.
+[16:00 -> 16:02] Vous avez des images très précises.
+[16:02 -> 16:04] Vous allez être sur A toa, Bangkok,
+[16:04 -> 16:08] y avoir la vue, la ville et la fumée la chichet avec des entrepreneurs, etc.
+[16:08 -> 16:11] C'est tous des situations dans lesquelles je me suis retrouvée au cours de mes péripéties.
+[16:12 -> 16:14] Quand j'ai commencé à voyager « Pabal en Asie »
+[16:14 -> 16:18] et donc la page de vente,
+[16:18 -> 16:21] l'offre d'emploi a conseillé comme une page de vente
+[16:21 -> 16:23] et utilise ce principe de polarisation en disant
+[16:23 -> 16:26] qu'on va assez rapidement repousser la plupart des gens
+[16:26 -> 16:30] de façon à pouvoir uniquement voir le reste des gens qui vont être candidats.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, on va parler du principe d'inclusion, et on aura une petite note à la fin sur ce que j'appelle le principe de polarisation, qui est une version extrême du principe d'inclusion, exclusion. Commençons par voir, qu'est-ce que c'est, comme toujours, l'inclusion, exclusion. C'est une technique de persuasion basée sur l'identité. Vous siendrez que l'identité est la version la plus puissante en termes de persuasion. Cette technique consiste à attribuer une caractéristique ou une valeur particulière à votre prospect, ça c'est l'inclusion, en l'opposant à un groupe de personnes qui ne partage pas cette caractéristique ou cette valeur. Ça c'est, bien sûr, l'exclusion. Je trouve que ce principe est très bien illustré par cette petite bédée qui représente quelque chose fondamental dans l'être humain. Donc première case, le gars avec la cascade trouve un truc par terre, c'est un drapeau. Il voit un autre mec avec un autre drapeau et il dit, « wow, c'est méclat et débile ». Donc l'idée ici, c'est que on est tous fondamentalement évolués d'un système de tributes, un système de groupe et on cherche tous à prendre un côté ou de l'autre dans une rivalité. Dans une rivalité. Donc typiquement, l'idée de base, c'est le sport. Pourquoi les gens vont soutenir une équipe de knottes, pourquoi les gens vont chercher une affiliation avec telle ou telle club de sport, c'est l'idée que c'est cette élément fondamentale de l'être humain ou on va jouer à un groupe et surtout on va se poser à un autre groupe. Donc pourquoi ça marche ? C'est un sympathie baliliaque, quelque chose fondamental dans l'esprit humain qui veut s'aligner avec un groupe qui partage nos valeurs ou nos caractéristiques et se trouve des différences vis-à-vis d'un autre groupe. L'autre raison évidemment, je les mensune tellement, c'est que c'est un élément de passion qui va au fond du fond de l'identité en disant, j'appartiens à tel groupe, à tel équipe, à tel nation, et qui va vous mettre en opposition avec quelqu'un d'autre. Et donc, vous êtes sur l'identité. Ce qui est plus fort, on l'a vu que les émotions, les émotions en même sont plus forts que la raison d'un con terme d'argumentaire, c'est vraiment le haut de la pyramide. Ça vous permet également de définir un élmis qui est utile en termes de storytelling. Donc si vous pouvez mixer ce qu'on fait en général le principe d'inclusion, d'un élément de storytelling, si vous pouvez définir un véritable élmis qu'on va essayer de surmonter, ça va pouvoir être une façon assez efficace à la fois définir une histoire que vous racontez et à la fois d'attribuer des caractéristiques particulières à votre prospect et de dire si vous faites partie de ce groupe, de ces caractéristiques, alors vous allez agir de telle façon et vous allez acheter mon produit. On va à des exemples de ça tout à l'heure. Première exemple, c'est exemple vient de la page de prévente de la formation que vous êtes en train de voir. Donc ici on est tout en haut de la page, c'est le titre qui se trouve tout en haut de la page. Donc il y a différents choix qui ont fait sur cette page. Un des choix qui est fait, c'est que cette page est absolument basique, c'est à dire qu'il n'y a pas de visuels particuliers. C'est juste du texte simple. Et vous allez voir que dès le départ, on va jouer sur ce principe d'inclusion-exclusion. Donc le titre, c'est la recette entre parenthèse longue et difficile pour créer un business internet prospère. Donc ici on a un espèce de pattern interrupt. Puisque d'habitude dans le titre, vous vous dites, voilà comment facilement et rapidement gagner de l'argent sur internet. Donc ici, je prends un peu le contrepied de ça et dire que cette méthode va être longue et difficile. Donc il y a un pattern interrupt qui va chercher à accrocher votre attention en vous donnant quelque chose qui est différent de ce que vous attendez à voir. Et par ailleurs, dès le départ, je commence à mettre la graine dans votre esprit que ce produit ne va pas être pour tout le monde et que je veux pas que certaines personnes lachètes. Et au départ, je vais commencer à assez sauf de la dessus parce que j'ai d'autres éléments de contextualisation à mettre en place, mais plus tard, sur la slide suivante, on verra comment ça s'appreffondit. Donc là, on commence par ce que j' raconte. Au départ, je vous explique que c'est une page de vendre pour une formation web marketing à ce stade, toute personne s'est indépris au répris des gens, ben, son coup. Mais vous êtes encore là. Donc déjà, je vous mets dans certains groupes et je vous dis que vous êtes un petit groupe de gens qui est en train de lire cette page et qui serait à même de lire une page sur une formation web marketing qui va être longue et difficile. Peut-être que vous espérez que je vous réveille la nouvelle technique pour gagner de l'argent rapidement sur ta nette. Si c'est le cas, je vais vous décevoir. Donc là, je remet le couche. Là, je vais un peu plus profond en disant que cette page ne va pas vous apprendre la nouvelle technique facile pour gagner de l'argent sur la nette. On va voir autre chose. Et là, ce que, essentiellement, ce que je suis en train de faire, c'est que je ouvre la porte vers toute une partie qui va s'avier à recontextualiser en disant que ce concentré sur des tactiques de court terme se concentré sur des recettes toute faite, ça ne marche pas. Et les gens qui vont se concentrer sur ce type de raccourci de facilité vont souvent courir d'une formation à l'autre sans vraiment rien apprendre. Et que si vous voulez vraiment apprendre beaucoup de choses avec une formation, il faut vous concentrer sur des compétences fondamentales. Donc ici, on a inclut cette recontextualisation, on va la poursuivre ensuite et après on arrive à cette section-là. Retour sur Terre. Normalement, c'est à ce stade. Donc ici, si vous voyez mon plan sur la page de ventre, on vient de terminer la section intérée qui était principalement la recontextualisation et on arrive sur la section désire. Donc normalement, c'est à ce stade dans la lettre de ventre que je devrais vous vendre du rêve avec des phrases du type. Imaginez ce que vous allez ressentir quand vous révérez avec 750 euros de nouveaux paiements pépales pendant la nuit. Il y a un connu différent technique que j'utilise presque avec Irony. Mais la raison pour laquelle on voit souvent ce type de phrase, parce que vous avez la visualisation, vous avez la spécificité de chiffres, vous avez un élément très précis. Voilà. Donc là, je dis, normalement, c'est ce que vous devriez voir sur la plupart des lettres de ventre que vous avez vu jusqu'ici. Ici, je joue bien sûr sur l'idée que les gens qui vont voir cette page de ventre, ils ne sont pas nés de la dernière plus. Ils sont généralement assez pointus parce que la l'audience de marketing manière est de pointer un terme de marketing et donc ils ont déjà vu beaucoup de pages de ventre de copyrighting, pardon, de marketing, disons de web marketing, il s'avait quoi s'attendre. Donc je joue en fait sur ces attentes. Comme j'ai joué ici sur les attentes déjà, ici encore je joue sur les attentes. Donc effectivement, vous voyez que je connais un petit peu mon marché, je sais, douleur les gens viennent. Et si on va jouer sur les contrastes, c'est ici que vraiment l'inclusion, exclusion, se fait. L'idée c'est que, voilà, je suis allé en réaliste. Et j'inérais 750 euros pendant que vous dormez, élargément faisable, mais ce n'est certainement pas facile. De venir un excellent copyrighter est un avantage énorme, qui vous permet de générer des profits. Et comme tout avantage durable, ça demande beaucoup de travail à acquérir. Sinon tout le monde le ferait et ça ne serait plus un avantage. Donc ici le sous-texte est que si vous croyez que vous pouvez facilement générer de l'argent sur un être sans rien faire, et ça c'est moi que vous êtes impidion. Parce que pourquoi, bien évidemment, si c'est si facile à faire tout le monde le ferait, et donc l'opportunité se ferburent et il n'y a pas de machines à cache qui marchent de façon infinie. Il y a parfois des bonnes opportunités qui existent, mais une fois que les opportunités sont largement connues, et bien les gens se jettent dessus. Et donc la seule façon de monter cette avantage durable, c'est de monter des compétences et monter ces compétences de man du travail. Et donc si vous êtes, c'est là que se trouve l'inclusion-exclusion. Si vous êtes le type de personne qui est capable de faire ce travail et d'agir cette compétence, alors là, vous pourrez monter un avantage compétitif qui soit durable. Et après, je fais une petite nuance là-dessus avec ce deuxième élément. Ça serait contre-productif pour moi d'exagérer sur cette page. J'ai vous expliqué pourquoi bientôt. Ici, vous en remarquez une open loop. Je vous expliquerai pourquoi bientôt. Et si mon à la place, je vous dis à exactement ce que je propose. Donc vous avez une open loop avec, je vous expliquerai pourquoi bientôt, mais pas tout de suite, parce que avant, je vais vous donner le menu du programme. Et la raison pour laquelle, voilà, si je vous dis, puisque je ne l'ai pas mis la sleigh dessus, mais la raison pour laquelle je vous expliquerai ça, c'est parce que c'est une prévente. Et si on ne marche à mesurer, est-ce que je peux vendre une formation en web marketing sans vendre du rêve, sans faire des fausses promesses ? Donc cette page-là est 100% des promesses sobres. C'est un peu le discours de Churchill où je vous promets du travail, de la réflexion et plus de travail. Donc il n'y a pas de promesses de résultats faciles. Et donc, essentiellement, cette page-là est basée entièrement sur ce concept d'inclusion, si vous êtes le type de personne qui est prêt à vraiment bosser, vraiment travailler là-dessus, à vraiment aller profond. Je vais vous proposer cette formation qui est assez complexe, qui est très profonde, qui va prendre du temps, à réaliser, à faire un pliquer, qui va vous demander vraiment de réfléchir et de travailler. Ce n'est pas une forme de toute faite, mais si vous êtes ce type de personne, vous allez pouvoir avoir tel à tel avantage. Cette formation, on va entièrement servir à avoir ce principe d'exclusion, où on dit que la plupart des gens qui sont le mieux du web marketing sont choux et ne font pas d'argent, et on connaît tous des gens qui font un blog et qui vendent des e-books depuis trois ans et qui ne font pas une tune. Pourquoi ? Parce qu'ils ne sont pas prêts à vraiment faire ce travail et ils suivent les recettes magiques, on leur vend du rêve. Voilà, donc ça c'était la façon dont la prévente a été vendue. Il est possible que si vous achetez après la prévente, le marketing aura un petit peu changé sur ce programme, mais la prévente fonctionnait comme ça. Donc ça peut être un truc pour voir comment est-ce que on peut vendre un programme presque entièrement sur ces principes d'inclusion que ce gion. On est en très peu de promesses en fait, en ayant de la recontextualisation, un tout petit peu de storytelling qui avait surtout lieu dans le webinaire qui avait lieu avant cette page de prévente, et puis ce principe-là d'inclusion-exclusion. Principe suivant qui est en fait un extrême de l'inclusion-exclusion, c'est le principe de polarisation. Quand vous allez polariser les gens, c'est que vous allez prendre une position non-conventional, qui est un peu extrême et qui va repousser certaines personnes afin d'en attirer d'autres. Donc là, vous choisissez volontairement de repousser une partie du public afin d'être extrêmement attirant pour le reste. Donc un exemple de ça que j'aime beaucoup, c'est le début de 9 re-emploi qui était sur Cragglist. Et cette re-emploi, bon cher, j'ai re-écouté des développeurs dans la côté de San Francisco. Donc à San Diego, dans la beride, c'est la zone si vous voulez la plus concurrentielle pour les développeurs ou web. Parce que tout le startup sont là-bas, tout le monde a levé beaucoup d'argent. Et les salaires sont élevés, il y a Google, etc. et Facebook, qui vont attirer beaucoup de monde. Donc ça c'est difficile d'attirer des développeurs et donc on a besoin d'une page éventue de quelque chose de différent. Et ce qui est intéressant chez eux, c'est qu'ils ont utilisé avant tout un langage extrême. Donc c'est une offre d'emploi pour un développeur. Et c'est vraiment, tu vois, c'est pas un truc d'entrée de gap, on est à plus de 115 000 dollars à l'année pour cette job là. Et pourtant, vous allez avoir le mofoking, donc putain, qui se trouve partout dans l'annonce. Et ça lui donne un à côté très unique et à côté qui, évidemment, accroche attention directement. Donc c'est un pattern interrupt. Mais c'est aussi un élément de polarisation. Le plus grand des gens vont se dire, c'est un peu extrême pour moi. Mais certaines personnes qui vont dire, ah c'est cool, une startup qui se prend pas trop sérieux. Donc le titre ici, vous l'avez, c'est de vous acheter recherche de putains de développeurs excellents et avec le prix qui se trouve entre parenthèses. Si vous êtes un putain d'excellent développeur qui veut gagner pas mal d'argent en travaillant à un endroit génial, alors continuez à lire. Donc là, vous avez un élément d'accusion, exclusion, qui est de dire, vous avez besoin d'être très bon pour cette job, mais aussi, vous avez besoin d'être confortable avec ce langage-là. Et toute la pub continue un petit peu comme ça, où, socialement, on vous dit, si vous connaissez pas le JavaScript, vous pouvez aller vous recoucher, etc. Ou c'est assez extrême, le langage est assez direct. Donc la plupart des gens qui vont voir cette pub vont être repoussée, mais peut-être que 10 ou 15 ou 20% des gens qui vont voir cette pub, vont se dire à ces marrant et vont envoyer leur application. Alors, si c'est avec quelque chose qui était écrit dans un langage classique, ils ont probablement passé leur chemin, parce qu'il y a tellement d'offres d'emplois, si vous êtes un développeur FullStack, en Californie, et que c'est très difficile d'attirer votre attention. Un autre exemple, qui était une offre d'en pas que j'avais fait, moi, qui était inspirée de celle-ci et de quelques autres, avec un angle différent, qui était mon offre d'en pas pour un assistant marketing que j'avais fait il y a quelques mois matin, et là-bas, si. Donc ici, l'idée, c'est que la assistant marketing va avoir un job assez extrême, bosser avec moi et il devait venir avec moi au Vietnam. Donc j'avais recruté les gars au Vietnam pour venir au Chimine. Donc, ce n'est pas une offre d'en pas très facile à prendre. Je cherchais un type de personnalité particulière. Et donc, en cherchant ce type de personnalité, j'ai construit ce qui revient, cecilement, une page de vente, qui est très polarisante, cette page de vente sert à repousser 90% des gens. Mais là, on dit que les 10% qui restent, ils vont se dire ce truc là, c'est absolument unique et je peux pas le louper. Donc le titre est assez classique, c'est des bénéfices avec un entrepreneur maîtriser des techniques marketing de pointes, découvrir le monde. Et après, on donne des bénéfices, mais on a ce temps sur la performance. Et là, vous avez le... Donc, j'ai recruté un assistant marketing pour meurer dans l'expansion de mes sites internet, et voici les éléments de pourrasation qui se trouvent au départ. Ce n'est pas une position pour les âmes sensibles, et vous voulez que c'est souligné, et ça vient bien d'avoir. Si vous avez la fibre entre le pot d'aniel, c'est une portité unique de vous former à l'internet marketing et de voyager. Et plus tard, dans la page de vente, une fois qu'on a donné toutes les bénéfices, on va arriver à cette partie-là, qui va servir ouvertement à repousser les gens. Et si elle mange cette partie-là, ça t'offre de plat, vous allez travailler dur, vous allez devoir bouger à l'autre bout du monde, vous allez pas être très bien payés. Et si tout ça, ça vous repousse pas et si ça vous fait toujours qu'il fait, alors là, on est fait pour être ensemble. Donc là, je vous dis, c'est pas une taine, et pas faite pour vous si vous avez peur de changer votre vie, de tenter de nouvelles choses, ou de ce que les gens pensent de vos choix. Ça reste encore peu polarise, puisque la plupart des gens qui vont en lire cette page vont se dire, « Ouais, moi, je suis capable de tenter de nouvelles choses, etc. » Mais, c'est vous fait quand même réfléchir sur qu'est-ce que vous attendez d'un boulot. Est-ce que vous êtes confortable quand vos parents vont vous dire que le boulot vous avez pris ses coins à être mentarés? Après, je t'appare plus fort dans la puce suivante. L'argent, la sécurité ou le prestige sont particulièrement importants pour vous. Rien de mal à ça, mais ça ne fait pas partie des avantages de cette opportunité. Ici, je vous dis clairement que dans cette joie, vous allez pas gagner tant d'argent que ça, vous allez pas avoir de sécurité, et c'est pas très prestigeux. Dans le sens où vous allez rentrer chez vous, à Adnoël, quand vous allez parler à vos amis, tout le monde va vous dire, « ou là, c'est à l'air chelou ton truc, c'est un peu foire de ton plan. » Donc il faut s'attendre à ça. Et là, tu en comptes de faire réfléchir à ce qui est vraiment pour autant pour vous dans un jump. Troisième boulette, vous avez envie de vous la couler douce. Je travaille dur pour réussir et j'attends que vous fassiez de même. Donc si je vous dis que vous allez travailler dur, même si vous allez aller à l'étranger, c'est pas une opportunité pour les gens qui ont envie de partir facile au Vietnames et de se poser. Vous allez bosser dur. Si vous êtes quelqu'un qui adore travailler dur pour réussir, alors là, vous allez vous entendre avec moi. Donc cette page de gretel, voilà, est faite pour repousser pas mal de gens. Et pour exiter les gens qui sont dans les... vraiment 5-10% des gens qui vont se dire « wow, c'est incroyable ! C'est une opportunité de fou que je trouve réunir par ailleurs ». Comme évidemment, encore une fois, c'est écrit comme une page de vente. Cette appfort, il y a beaucoup de visualisation dans cette page. Moi, je continue à bien aimer cette off d'emploi. Vous avez des images très précises. Vous allez être sur A toa, Bangkok, y avoir la vue, la ville et la fumée la chichet avec des entrepreneurs, etc. C'est tous des situations dans lesquelles je me suis retrouvée au cours de mes péripéties. Quand j'ai commencé à voyager « Pabal en Asie » et donc la page de vente, l'offre d'emploi a conseillé comme une page de vente et utilise ce principe de polarisation en disant qu'on va assez rapidement repousser la plupart des gens de façon à pouvoir uniquement voir le reste des gens qui vont être candidats.

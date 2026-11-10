@@ -1,0 +1,149 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 002 L_attaque de l_homme du milieu, exemple avec l_ARP Spoofing.mp4
+# Généré le : 2026-10-26 17:16:00 via Faster-Whisper (base)
+# Durée audio : 08:51 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:06] Il est l'heure de parler de l'attaque de l'homme du milieu, on dirait presque un nom de fil d'horreur.
+[00:06 -> 00:13] Cette attaque consiste à intercepter les communications réseaux entre deux ordinateurs d'un réseau local.
+[00:13 -> 00:19] L'attaque va servir d'intermédiaire pour détourner et pour observer tout le trafic en toute transparence.
+[00:19 -> 00:23] On peut l'imaginer comme une machine invisible au milieu de deux autres,
+[00:23 -> 00:27] qui va voir et même potentiellement modifier les communications initiales,
+[00:27 -> 00:31] alors que les deux correspondants pensent communiquer l'un avec l'autre uniquement.
+[00:31 -> 00:35] Voici un schéma recapituatif où vous voyez victime 1 et victime 2,
+[00:35 -> 00:40] qui sont en fait des ordinateurs et dont le canal de communication initiale est coupé.
+[00:40 -> 00:44] A la place victime 1 va envoyer à son inst雀 les données à l'attaqueant
+[00:44 -> 00:47] qui lui va les redigiriger de façon transparente à la victime 2.
+[00:47 -> 00:53] Inversement, victime 2 va envoyer les données à victime 1 en passant par l'ordinateur pirate.
+[00:53 -> 00:57] Toutes la confidentialité de la conversation s'en retrouve ainsi impactée.
+[00:57 -> 01:01] En pratique, il y a plusieurs méthodes de permettant de devenir l'homme du milieu
+[01:01 -> 01:04] dont l'ARP spoffing au poisoning,
+[01:04 -> 01:10] qui consiste à profiter du protocole ARP pour envoyer des requêtes et des réponses falsifiées.
+[01:10 -> 01:15] Voici un niveau de schéma avec cette fois les adresses IP et Mac de chaque machine.
+[01:15 -> 01:18] Normalement, ARP fonctionne de la fois en suivante,
+[01:18 -> 01:21] une machine du réseau local veut communiquer avec une autre.
+[01:21 -> 01:25] Elle va donc d'abord avoir besoin de l'adresse Mac du destinatère
+[01:25 -> 01:27] en sachant uniquement son adresse IP.
+[01:27 -> 01:31] ARP permet donc d'envoyer une requête à toutes les machines du réseau local
+[01:31 -> 01:39] en disant qu'allez l'adresse Mac de la machine d'IP 112.168.1.43 ne répondra à mon IP.
+[01:39 -> 01:43] La machine ayant le adresse Mac en question, par exemple ici victime 2,
+[01:43 -> 01:46] va lui dire, c'est moi je suis l'adresse Mac recherché,
+[01:46 -> 01:49] voici mon adresse Mac etc.
+[01:49 -> 01:53] Le problème c'est que n'importe quel autre machine peut répondre à sa place
+[01:53 -> 01:57] dont le pirate qui peut dire à victime 1 qu'il est la machine cherché
+[01:57 -> 02:00] et dire à victime 2 qu'il était également celle cherché.
+[02:00 -> 02:05] Encore plus fort, l'attaque va pouvoir forcer cela en s'affranchissant de la question préalable,
+[02:05 -> 02:07] il va directement imposer la chose,
+[02:07 -> 02:10] il va dire l'adresse Mac de victime 1, c'est la mienne,
+[02:10 -> 02:13] l'adresse Mac de victime 2, c'est la mienne également,
+[02:13 -> 02:17] il va inonder le réseau comme ça régulièrement pour qu'aucune machine puisse contredire cela
+[02:17 -> 02:19] et reste ainsi.
+[02:19 -> 02:22] Les deux victimes vont donc croire que l'attaque est leur destinataire
+[02:22 -> 02:25] et vont donc communiquer avec lui qui va ensuite se charger
+[02:25 -> 02:29] de rediguer le trafic de l'une vers l'autre pour que tout se passe
+[02:29 -> 02:32] de façon transparente tandis que lui écoutera ce qui se passe.
+[02:32 -> 02:37] Passons en présent à la pratique en mettant en place cette attaque de l'homme du milieu
+[02:37 -> 02:40] et on nous servent justement des outils que l'on a sous la main
+[02:40 -> 02:44] et ça tombe bien parce que sous Kalilinux on va pouvoir utiliser le outil Étercap
+[02:44 -> 02:47] qui est mise à notre disposition pour faire ceci.
+[02:47 -> 02:51] Mais avant on va d'abord s'assurer que on est bien métas possible de lancer
+[02:51 -> 02:56] ici vous voyez G l'adresse P012 et j'ai également la machine virtuelle Windows
+[02:56 -> 02:59] qui est lancée, j'ai retenu à réciper.
+[02:59 -> 03:02] Je me suis rendu également sur le site Poutine ici, le site officiel,
+[03:02 -> 03:05] où j'ai téléchargé dans la ligne 32 bits,
+[03:05 -> 03:08] et c'est la machine virtuelle qui ressemble à ça.
+[03:08 -> 03:11] Ça va nous permettre de simuler une connexion entre les deux machines
+[03:11 -> 03:14] et Kalil va observer ce qui se passe en tant comme du milieu.
+[03:14 -> 03:18] Justement puisque Kalil est un homme du milieu en quelque sorte,
+[03:18 -> 03:24] eh bien il devra laisser passer la communication de l'un à l'autre entre Windows et Metas.
+[03:24 -> 03:28] Mais par défaut, s'il reçoit des paquées qui ne sont pas pour lui,
+[03:28 -> 03:30] il va potentiellement les rejeter.
+[03:30 -> 03:33] Dans ce cas on va être contre-productive parce qu'on va pas faire ce qu'on veut.
+[03:33 -> 03:36] Là c'est justement ce qu'on dit, on dit, placé 1,
+[03:36 -> 03:39] la valeur 1 pour activer l'IP forward dans ce fichier.
+[03:39 -> 03:41] En comptant faire ça, on dit à Kalil cette fois-ci,
+[03:41 -> 03:44] laisse passer les paquées parce que justement tu vas surveiller le trafic.
+[03:44 -> 03:46] Ça c'est le premier chose à faire.
+[03:46 -> 03:49] Deuxième chose, alors du coup on peut peut-être lancer EtherCAP tout de suite.
+[03:49 -> 03:52] On va encore faire juste avant Sud-O nano,
+[03:52 -> 03:56] Slash, ETC, Slash, EtherCAP, Ether.conf,
+[03:56 -> 03:59] qui est le fichier de configuration d' EtherCAP.
+[04:00 -> 04:02] Vous voyez ici dans les lignes,
+[04:02 -> 04:08] C, U, D et C, groupe, il dit, c'est en fait le utilisateur EtherCAP et le groupe EtherCAP qui sera utilisé.
+[04:08 -> 04:11] Et par défaut il met nos baudits clientifiant suivant.
+[04:11 -> 04:15] Le problème c'est qu'on aura sûrement des soucis de permission ici et là,
+[04:15 -> 04:18] si on veut changer des choses, si on veut enregistrer des choses.
+[04:18 -> 04:21] Donc moi je l'ai emplacé par 0, l'utilateur route, comme ça,
+[04:21 -> 04:22] on n'aura pas de soucis.
+[04:22 -> 04:26] Contre l'O, entrer pour sauver des contrôles X pour quitter.
+[04:29 -> 04:35] Très bien cette fois-ci on peut lancer Sud-O EtherCAP et on va faire tirer G graphical
+[04:35 -> 04:37] pour lancer l'interface graphique.
+[04:37 -> 04:40] Elle ressemblera à ceci, normalement ici,
+[04:40 -> 04:44] vous n'avez rien à toucher, vous voyez qu'il y a une belle petite arrénier électronique.
+[04:44 -> 04:47] Et du coup on va cliquer sur le bouton accepte.
+[04:47 -> 04:50] Voilà, il commence le sniffing, ça c'est bon.
+[04:50 -> 04:53] On a ici le bouton host list,
+[04:53 -> 04:56] qui affichera les non, les machines du réseau local.
+[04:56 -> 05:00] Mais vous voyez qu'on ne voit pas notre machine Metasploitable ni Windows d'ailleurs.
+[05:00 -> 05:04] Donc on va cliquer sur 3 petits points host, scan for host.
+[05:04 -> 05:08] Là il va scaner toutes les machines du réseau local et les afficher sous forme de listes.
+[05:08 -> 05:12] Et là vous voyez que j'ai ma 0, 12 Metasploitable.
+[05:12 -> 05:18] Je vais l'ajouter en tant que cible 1 et ici c'est ma machine Windows 21, cible 2.
+[05:18 -> 05:21] Voilà, vous voyez que ça a été rajouté ici très bien.
+[05:21 -> 05:23] On va ensuite pouvoir cliquer sur le globe ici,
+[05:23 -> 05:27] Manning de Middles, METM, L'homme du milieu avec plusieurs techniques différentes.
+[05:27 -> 05:31] On choisit la RP Poisoning, Sniff Limot, Connection, c'est bon.
+[05:31 -> 05:34] On fait OK, donc là pareil, il a commencé tout ceci.
+[05:34 -> 05:39] Donc à partir de là, normalement les machines devraient être détournées.
+[05:39 -> 05:43] Le trafic devrait être détourné et passée par notre machine Cali.
+[05:43 -> 05:48] Ensuite on va cliquer sur 3 petits points et on va justement faire ici logging.
+[05:48 -> 05:53] Logging all package info, on va enregistrer toutes les informations.
+[05:53 -> 05:59] On va cliquer sur Desktop le bureau et on va donner un nom par exemple log METM.
+[05:59 -> 06:04] On va cliquer sur Save et vous voyez que nous avons bien enregistré ici deux fichiers.
+[06:04 -> 06:07] C'est là que ça a risqué de planter par rapport avant que je disais...
+[06:07 -> 06:12] Je vais parler de fichiers de configuration si c'est le cas, tout simplement qu'il fallait faire ça avant.
+[06:12 -> 06:16] Donc là ça devrait fonctionner, ça va enregistre très bien.
+[06:16 -> 06:22] Et bien cette fois-ci on va dans Windows et puis on va se connecter à la machine Metasploitable en donnant son IP ici.
+[06:22 -> 06:26] Et en sélectionnant telnet. C'est un petit peu l'avantage de utiliser Pouty.
+[06:26 -> 06:31] C'est qu'on va exprès et utiliser une connexion telnet peut sécuriser pour pouvoir voir le trafic,
+[06:31 -> 06:36] contrairement à une connexion très sécurisée ou on aura certain quelque chose mais quelque chose de chiffrer.
+[06:36 -> 06:40] On appuie sur Open, vous voyez qu'on a le menu Metasploitable.
+[06:40 -> 06:44] On se connecte donc MSF admin, MSF admin.
+[06:44 -> 06:47] Je fais entrer au-là je suis sous Metasploitable.
+[06:47 -> 06:51] Donc là je peux techniquement taper des commandes dans leur LS ou peu importe.
+[06:51 -> 06:55] Vous voyez que ici j'ai un dossier vulnérable, c'est vulnérable.
+[06:55 -> 06:59] Bon je suis dedans LS. Je peux faire ce que je veux en tout cas ici.
+[06:59 -> 07:05] Et donc là les deux machines communiques sans avoir conscience que Cali a survaillé tout ce qui s'est passé ici.
+[07:05 -> 07:08] Et malheureusement il ne se passe rien ici.
+[07:08 -> 07:11] La version précédente des terres capes affichées directement le résultat ici.
+[07:11 -> 07:16] Mais là vu qu'on utilise les logs, on aura tout qui sera enregistré là dedans.
+[07:16 -> 07:22] Du coup à présent, alors je crois qu'on peut ici cliquer sur stop logging, info et message.
+[07:22 -> 07:25] Mais dans le doute je vais d'abord faire un nouvel angle ici.
+[07:25 -> 07:30] Et on va lire les fichiers logs en question avec Sud-O, Éter log.
+[07:30 -> 07:34] Et on va juste sélectionner du coup c'est dans desktop log.
+[07:34 -> 07:39] Donc le ECE je crois que c'est des informations assez génériques qui vont pas nous être forcément utiles.
+[07:39 -> 07:42] Donc voilà ici, il nous dit qu'on ira récupérer ça.
+[07:42 -> 07:45] Il n'a récupérer ça, bref. On va lire nous le ECEP.
+[07:45 -> 07:53] Et là si je remonte un petit peu, et bien vous voyez ici déjà vulnérables.
+[07:53 -> 07:57] Je sais là ce que j'avais tapé une commande LS qui est là.
+[07:57 -> 07:59] Alors vous voyez, je sais pas pourquoi elle a été tapé en double.
+[07:59 -> 08:01] Vous voyez le LL et S.C.
+[08:01 -> 08:05] Quand j'avais fait LS pour avoir le dossier vulnérables, si je remonte encore un peu normalement,
+[08:05 -> 08:08] j'ai ce que j'avais fait un peu plus tôt.
+[08:08 -> 08:14] Ici j'ai encore quelque chose que j'ai tapé.
+[08:14 -> 08:18] Ici vous voyez MSF admin, je suis connecté à l'interface MetaSploiterIbel.
+[08:18 -> 08:21] Alors malheureusement, je crois que j'arrive à s'y arriver encore en montée.
+[08:21 -> 08:24] Et là, je crois qu'on voit le mot de passe NE.
+[08:24 -> 08:25] Donc c'est IN.
+[08:25 -> 08:29] Si je remonte mine, mine, admin, MSF admin.
+[08:29 -> 08:31] Vous voyez que malheureusement, c'est l'être par l'être.
+[08:31 -> 08:35] Quand on appelle les bien MSF admin qui a été enregistré ici.
+[08:35 -> 08:39] Et sûrement deux fois parce que j'ai tapé logil mot de passe MSF admin.
+[08:39 -> 08:41] Et puis ensuite j'ai été connecté.
+[08:41 -> 08:44] Donc vous voyez que tout ce qui se passe à présence sur l'interface ici.
+[08:44 -> 08:47] Et bien moi, je l'ai récupéré directement ici dans Kali.
+[08:47 -> 08:50] Et j'ai donc réussi mon attaque de l'homme du milieu.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Il est l'heure de parler de l'attaque de l'homme du milieu, on dirait presque un nom de fil d'horreur. Cette attaque consiste à intercepter les communications réseaux entre deux ordinateurs d'un réseau local. L'attaque va servir d'intermédiaire pour détourner et pour observer tout le trafic en toute transparence. On peut l'imaginer comme une machine invisible au milieu de deux autres, qui va voir et même potentiellement modifier les communications initiales, alors que les deux correspondants pensent communiquer l'un avec l'autre uniquement. Voici un schéma recapituatif où vous voyez victime 1 et victime 2, qui sont en fait des ordinateurs et dont le canal de communication initiale est coupé. A la place victime 1 va envoyer à son inst雀 les données à l'attaqueant qui lui va les redigiriger de façon transparente à la victime 2. Inversement, victime 2 va envoyer les données à victime 1 en passant par l'ordinateur pirate. Toutes la confidentialité de la conversation s'en retrouve ainsi impactée. En pratique, il y a plusieurs méthodes de permettant de devenir l'homme du milieu dont l'ARP spoffing au poisoning, qui consiste à profiter du protocole ARP pour envoyer des requêtes et des réponses falsifiées. Voici un niveau de schéma avec cette fois les adresses IP et Mac de chaque machine. Normalement, ARP fonctionne de la fois en suivante, une machine du réseau local veut communiquer avec une autre. Elle va donc d'abord avoir besoin de l'adresse Mac du destinatère en sachant uniquement son adresse IP. ARP permet donc d'envoyer une requête à toutes les machines du réseau local en disant qu'allez l'adresse Mac de la machine d'IP 112.168.1.43 ne répondra à mon IP. La machine ayant le adresse Mac en question, par exemple ici victime 2, va lui dire, c'est moi je suis l'adresse Mac recherché, voici mon adresse Mac etc. Le problème c'est que n'importe quel autre machine peut répondre à sa place dont le pirate qui peut dire à victime 1 qu'il est la machine cherché et dire à victime 2 qu'il était également celle cherché. Encore plus fort, l'attaque va pouvoir forcer cela en s'affranchissant de la question préalable, il va directement imposer la chose, il va dire l'adresse Mac de victime 1, c'est la mienne, l'adresse Mac de victime 2, c'est la mienne également, il va inonder le réseau comme ça régulièrement pour qu'aucune machine puisse contredire cela et reste ainsi. Les deux victimes vont donc croire que l'attaque est leur destinataire et vont donc communiquer avec lui qui va ensuite se charger de rediguer le trafic de l'une vers l'autre pour que tout se passe de façon transparente tandis que lui écoutera ce qui se passe. Passons en présent à la pratique en mettant en place cette attaque de l'homme du milieu et on nous servent justement des outils que l'on a sous la main et ça tombe bien parce que sous Kalilinux on va pouvoir utiliser le outil Étercap qui est mise à notre disposition pour faire ceci. Mais avant on va d'abord s'assurer que on est bien métas possible de lancer ici vous voyez G l'adresse P012 et j'ai également la machine virtuelle Windows qui est lancée, j'ai retenu à réciper. Je me suis rendu également sur le site Poutine ici, le site officiel, où j'ai téléchargé dans la ligne 32 bits, et c'est la machine virtuelle qui ressemble à ça. Ça va nous permettre de simuler une connexion entre les deux machines et Kalil va observer ce qui se passe en tant comme du milieu. Justement puisque Kalil est un homme du milieu en quelque sorte, eh bien il devra laisser passer la communication de l'un à l'autre entre Windows et Metas. Mais par défaut, s'il reçoit des paquées qui ne sont pas pour lui, il va potentiellement les rejeter. Dans ce cas on va être contre-productive parce qu'on va pas faire ce qu'on veut. Là c'est justement ce qu'on dit, on dit, placé 1, la valeur 1 pour activer l'IP forward dans ce fichier. En comptant faire ça, on dit à Kalil cette fois-ci, laisse passer les paquées parce que justement tu vas surveiller le trafic. Ça c'est le premier chose à faire. Deuxième chose, alors du coup on peut peut-être lancer EtherCAP tout de suite. On va encore faire juste avant Sud-O nano, Slash, ETC, Slash, EtherCAP, Ether.conf, qui est le fichier de configuration d' EtherCAP. Vous voyez ici dans les lignes, C, U, D et C, groupe, il dit, c'est en fait le utilisateur EtherCAP et le groupe EtherCAP qui sera utilisé. Et par défaut il met nos baudits clientifiant suivant. Le problème c'est qu'on aura sûrement des soucis de permission ici et là, si on veut changer des choses, si on veut enregistrer des choses. Donc moi je l'ai emplacé par 0, l'utilateur route, comme ça, on n'aura pas de soucis. Contre l'O, entrer pour sauver des contrôles X pour quitter. Très bien cette fois-ci on peut lancer Sud-O EtherCAP et on va faire tirer G graphical pour lancer l'interface graphique. Elle ressemblera à ceci, normalement ici, vous n'avez rien à toucher, vous voyez qu'il y a une belle petite arrénier électronique. Et du coup on va cliquer sur le bouton accepte. Voilà, il commence le sniffing, ça c'est bon. On a ici le bouton host list, qui affichera les non, les machines du réseau local. Mais vous voyez qu'on ne voit pas notre machine Metasploitable ni Windows d'ailleurs. Donc on va cliquer sur 3 petits points host, scan for host. Là il va scaner toutes les machines du réseau local et les afficher sous forme de listes. Et là vous voyez que j'ai ma 0, 12 Metasploitable. Je vais l'ajouter en tant que cible 1 et ici c'est ma machine Windows 21, cible 2. Voilà, vous voyez que ça a été rajouté ici très bien. On va ensuite pouvoir cliquer sur le globe ici, Manning de Middles, METM, L'homme du milieu avec plusieurs techniques différentes. On choisit la RP Poisoning, Sniff Limot, Connection, c'est bon. On fait OK, donc là pareil, il a commencé tout ceci. Donc à partir de là, normalement les machines devraient être détournées. Le trafic devrait être détourné et passée par notre machine Cali. Ensuite on va cliquer sur 3 petits points et on va justement faire ici logging. Logging all package info, on va enregistrer toutes les informations. On va cliquer sur Desktop le bureau et on va donner un nom par exemple log METM. On va cliquer sur Save et vous voyez que nous avons bien enregistré ici deux fichiers. C'est là que ça a risqué de planter par rapport avant que je disais... Je vais parler de fichiers de configuration si c'est le cas, tout simplement qu'il fallait faire ça avant. Donc là ça devrait fonctionner, ça va enregistre très bien. Et bien cette fois-ci on va dans Windows et puis on va se connecter à la machine Metasploitable en donnant son IP ici. Et en sélectionnant telnet. C'est un petit peu l'avantage de utiliser Pouty. C'est qu'on va exprès et utiliser une connexion telnet peut sécuriser pour pouvoir voir le trafic, contrairement à une connexion très sécurisée ou on aura certain quelque chose mais quelque chose de chiffrer. On appuie sur Open, vous voyez qu'on a le menu Metasploitable. On se connecte donc MSF admin, MSF admin. Je fais entrer au-là je suis sous Metasploitable. Donc là je peux techniquement taper des commandes dans leur LS ou peu importe. Vous voyez que ici j'ai un dossier vulnérable, c'est vulnérable. Bon je suis dedans LS. Je peux faire ce que je veux en tout cas ici. Et donc là les deux machines communiques sans avoir conscience que Cali a survaillé tout ce qui s'est passé ici. Et malheureusement il ne se passe rien ici. La version précédente des terres capes affichées directement le résultat ici. Mais là vu qu'on utilise les logs, on aura tout qui sera enregistré là dedans. Du coup à présent, alors je crois qu'on peut ici cliquer sur stop logging, info et message. Mais dans le doute je vais d'abord faire un nouvel angle ici. Et on va lire les fichiers logs en question avec Sud-O, Éter log. Et on va juste sélectionner du coup c'est dans desktop log. Donc le ECE je crois que c'est des informations assez génériques qui vont pas nous être forcément utiles. Donc voilà ici, il nous dit qu'on ira récupérer ça. Il n'a récupérer ça, bref. On va lire nous le ECEP. Et là si je remonte un petit peu, et bien vous voyez ici déjà vulnérables. Je sais là ce que j'avais tapé une commande LS qui est là. Alors vous voyez, je sais pas pourquoi elle a été tapé en double. Vous voyez le LL et S.C. Quand j'avais fait LS pour avoir le dossier vulnérables, si je remonte encore un peu normalement, j'ai ce que j'avais fait un peu plus tôt. Ici j'ai encore quelque chose que j'ai tapé. Ici vous voyez MSF admin, je suis connecté à l'interface MetaSploiterIbel. Alors malheureusement, je crois que j'arrive à s'y arriver encore en montée. Et là, je crois qu'on voit le mot de passe NE. Donc c'est IN. Si je remonte mine, mine, admin, MSF admin. Vous voyez que malheureusement, c'est l'être par l'être. Quand on appelle les bien MSF admin qui a été enregistré ici. Et sûrement deux fois parce que j'ai tapé logil mot de passe MSF admin. Et puis ensuite j'ai été connecté. Donc vous voyez que tout ce qui se passe à présence sur l'interface ici. Et bien moi, je l'ai récupéré directement ici dans Kali. Et j'ai donc réussi mon attaque de l'homme du milieu.

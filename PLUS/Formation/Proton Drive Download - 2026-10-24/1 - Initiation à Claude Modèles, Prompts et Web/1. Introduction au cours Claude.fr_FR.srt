@@ -1,0 +1,362 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.239
+Alors bienvenue dans cette première section dédiée à ma formation sur Claude, l'assistant
+
+2
+00:00:06.239 --> 00:00:11.560
+d'intelligence artificielle dans Tropic. Dans cette première section donc qui s'intitule
+
+3
+00:00:11.560 --> 00:00:17.799
+Initiation à Claude, nous allons voir tout ce que contient finalement mon cours. Donc j'ai
+
+4
+00:00:17.799 --> 00:00:25.680
+préparé ici à côté donc de la partie pratique un diaporama sur la partie théorie qui va nous
+
+5
+00:00:25.680 --> 00:00:31.680
+suivre tout du long de cette première section pour avoir une vue globale théorique des définitions
+
+6
+00:00:31.680 --> 00:00:36.360
+de ce que contient finalement tout l'outil Claude. Ici vous voyez donc j'ai préparé des petits
+
+7
+00:00:36.360 --> 00:00:42.400
+schémas, des images, des tableaux, etc. Et pour chacune des notions nous allons ensuite mettre en
+
+8
+00:00:42.400 --> 00:00:47.880
+pratique à chaque fois directement dans Claude. Donc ce qu'il faut savoir déjà dans un premier
+
+9
+00:00:47.880 --> 00:00:53.759
+temps c'est que avec ce cours vous allez comprendre globalement ce qu'est Claude,
+
+10
+00:00:53.919 --> 00:00:59.479
+comment s'en servir, comment il se compare aux autres outils d'intelligence artificielle,
+
+11
+00:00:59.479 --> 00:01:06.800
+comment l'utiliser au quotidien dans des cas bien spécifiques ou non, et comment et bien avoir des
+
+12
+00:01:06.800 --> 00:01:14.360
+résultats concrets que ce soit du texte, du code, de l'analyse, de l'analyse de données, des choses
+
+13
+00:01:14.360 --> 00:01:19.480
+sur des pages web, donc de l'extraction de données sur des pages web, etc. Chacune des sessions va
+
+14
+00:01:19.480 --> 00:01:27.000
+suivre ici le principe. Donc je vais expliquer ici la notion avec mon diaporama ici, puis on va
+
+15
+00:01:27.000 --> 00:01:31.760
+tout de suite la mettre en pratique directement après. Donc point important que je préfère
+
+16
+00:01:31.760 --> 00:01:38.720
+préciser d'emblée, tous les chiffres, modèles notamment, et tarifs cités ont été vérifiés
+
+17
+00:01:38.720 --> 00:01:45.319
+aujourd'hui donc à date de août septembre 2026. Ce qu'il faut savoir, donc je vais ici, alors où
+
+18
+00:01:45.319 --> 00:01:50.720
+est-ce que j'ai mis déjà ma partie sur les modèles de Claude, on va le voir juste après, voilà les
+
+19
+00:01:50.720 --> 00:01:55.160
+modèles de Claude. Ici ce qu'il faut avoir en tête, donc j'ai préparé, j'ai extrait des données
+
+20
+00:01:55.160 --> 00:02:01.120
+directement ici en fait à jour des modèles qui existent, donc à savoir ici on est même sur
+
+21
+00:02:01.120 --> 00:02:09.960
+Claude Opus 5, il faut savoir que d'une semaine à l'autre ici ça peut évoluer en termes de modèles
+
+22
+00:02:10.039 --> 00:02:16.440
+de données. Néanmoins, on va le voir juste après, les principaux modèles Haïku, Sonnet, Opus et
+
+23
+00:02:16.440 --> 00:02:22.720
+Fable sont les modèles qui vont rester je pense à moyen long terme. Et ce qu'il faut bien avoir en
+
+24
+00:02:22.720 --> 00:02:27.720
+tête aussi c'est que c'est pas parce qu'il y a une mise à jour sur le modèle, donc sur la version
+
+25
+00:02:27.720 --> 00:02:34.360
+du modèle, par exemple ici après ma formation on a Claude donc Anthropique qui sort par exemple
+
+26
+00:02:34.720 --> 00:02:41.080
+Opus 6, ça ne va rien changer au reste de la formation. Je préfère le préciser parce qu'il y a
+
+27
+00:02:41.080 --> 00:02:45.839
+des personnes sur mes formations liées justement aux outils d'intelligence artificielle qui font
+
+28
+00:02:45.839 --> 00:02:50.639
+la remarque comme quoi oui la version est dépassée, donc je répète c'est pas parce que la version est
+
+29
+00:02:50.639 --> 00:02:55.559
+dépassée que la formation n'est pas valable. Toutes les fonctionnalités sont bien vues et vous allez
+
+30
+00:02:55.559 --> 00:03:00.639
+voir qu'elles ne vont pas changer comme ça. On est sur des outils nouveaux, donc ça faut l'avoir en
+
+31
+00:03:00.679 --> 00:03:06.520
+tête aussi et en fait ce qu'il faut avoir en tête, typiquement je prends un exemple Excel ici, j'ai
+
+32
+00:03:06.520 --> 00:03:14.679
+une formation ici sur Excel, on a imaginons une version Excel je dis n'importe quoi 14.56, on a
+
+33
+00:03:14.679 --> 00:03:19.000
+ensuite une autre version 14.57 mais en fait ça va être en arrière-plan et pour la plupart des
+
+34
+00:03:19.000 --> 00:03:24.679
+personnes ça va être totalement non visible. Vous voyez ce que je veux dire ici, c'est souvent des
+
+35
+00:03:24.679 --> 00:03:30.520
+mises à jour qui sont minimes en elles-mêmes pour le logiciel. Là c'est un petit peu pareil,
+
+36
+00:03:30.520 --> 00:03:37.199
+opus 5 aujourd'hui, on aura opus 5.1 qui va arriver très prochainement, voilà globalement ça va pas
+
+37
+00:03:37.199 --> 00:03:42.600
+changer la donne, en fait ce qui va changer c'est principalement ici au niveau de la puissance de
+
+38
+00:03:42.600 --> 00:03:47.880
+calcul, alors il y a mon petit tableau ici, voilà ça peut changer sur le contexte, on va le voir
+
+39
+00:03:47.880 --> 00:03:52.320
+ensuite sur la notion de contexte, sur la puissance de calcul, mais je le redis encore une fois,
+
+40
+00:03:52.839 --> 00:03:59.600
+ça ne changera en rien tout ce que vous allez apprendre ici. Donc petite initiation, petit
+
+41
+00:03:59.600 --> 00:04:03.960
+aparté, l'intelligence artificielle vous allez le voir évolue très vite quel que soit l'outil
+
+42
+00:04:03.960 --> 00:04:09.720
+aujourd'hui, donc c'est normal d'avoir des modèles de calcul d'intelligence artificielle qui évoluent
+
+43
+00:04:09.720 --> 00:04:14.880
+et aussi les prix, pareil j'ai fait tout un récap des prix, pareil d'une année à l'autre forcément
+
+44
+00:04:14.880 --> 00:04:19.399
+les offres de prix vont changer, donc ça ce sont pas des choses qu'il faut prendre comme argent
+
+45
+00:04:19.399 --> 00:04:23.920
+comptant, ce sont des choses qu'il faut avoir en tête, comme on va dire comme notion globale de
+
+46
+00:04:23.920 --> 00:04:29.239
+ce qui est proposé comme offre. Et gardez bien en tête que la méthode, les fonctionnalités ne
+
+47
+00:04:29.239 --> 00:04:33.880
+bougent pas et ou alors vont bouger à la marge, et dans tous les cas chacune des nouvelles
+
+48
+00:04:33.880 --> 00:04:39.920
+fonctionnalités majeures ou mineures seront intégrées directement dans l'information. Alors
+
+49
+00:04:39.920 --> 00:04:46.640
+première chose, donc là c'était sur la partie présentation un petit peu du cours ici, petit
+
+50
+00:04:46.640 --> 00:04:53.160
+aparté aussi d'introduction, je vous laisse directement aussi ouvrir donc un navigateur
+
+51
+00:04:53.160 --> 00:04:58.160
+avec votre compte, je vais passer ici en fait volontairement la partie création du compte pour
+
+52
+00:04:58.160 --> 00:05:03.200
+une seule bonne raison, c'est qu'il suffit de rentrer une adresse email, un mot de
+
+53
+00:05:03.200 --> 00:05:07.040
+passe ou alors de vous connecter avec un compte gmail et vous allez atterrir directement dans
+
+54
+00:05:07.040 --> 00:05:11.000
+l'interface. Donc ça je le passe, je le dis pour s'inscrire c'est très simple, il n'y a rien à
+
+55
+00:05:11.000 --> 00:05:16.119
+installer sauf pour la partie ensuite avec cloud code où on va passer par l'application. Pour la
+
+56
+00:05:16.119 --> 00:05:22.720
+plupart ici pour les choses concernant la section 1, tout va se faire ici depuis cloud en fait via
+
+57
+00:05:22.720 --> 00:05:27.799
+url. Je pourrais très bien télécharger l'application, je le fais en fait dans un second temps pour la
+
+58
+00:05:27.799 --> 00:05:31.959
+partie notamment cloud code qui est essentielle. En fait cloud code vous ne pouvez pas utiliser
+
+59
+00:05:31.959 --> 00:05:36.399
+cloud code si vous n'avez pas l'application desktop donc ordinateur de cloud tout simplement.
+
+60
+00:05:36.399 --> 00:05:40.600
+Toutes les autres fonctionnalités vous allez le voir sont aussi disponibles directement depuis
+
+61
+00:05:40.600 --> 00:05:47.000
+votre navigateur. Donc voici un petit peu ce que nous allons voir, le programme complet. Donc là
+
+62
+00:05:47.000 --> 00:05:53.200
+on est ici sur la section 1, donc la session 1 de la section 1. D'ailleurs je vais enlever ça.
+
+63
+00:05:53.200 --> 00:06:01.799
+Donc initiation à cloud, on va voir tout ce qui est modèle, prompt, web avec un peu plus aussi
+
+64
+00:06:01.799 --> 00:06:07.320
+mais globalement ça va se découper comme ça. Je vais passer rapidement ce que nous allons voir
+
+65
+00:06:07.320 --> 00:06:11.200
+ensuite. Donc on va voir architecture et automatisation avec des termes techniques ici.
+
+66
+00:06:11.200 --> 00:06:18.959
+Cloud design, cloud co-work, développement web ici avec cloud code, visual studio code, superbase
+
+67
+00:06:18.959 --> 00:06:24.320
+et versel. Donc là c'est pour mettre en ligne une vraie application ou un vrai site web. Et tout ce
+
+68
+00:06:24.320 --> 00:06:29.000
+qui est productivité data avec des modèles contexte protocoles, donc notamment pour excel
+
+69
+00:06:29.000 --> 00:06:33.480
+et power bi pour ceux qui utilisent ça. Et ça pourra en fait vous servir aussi en termes de
+
+70
+00:06:33.480 --> 00:06:39.839
+compréhension sur comment relier cloud avec un outil externe via justement cette notion de
+
+71
+00:06:39.839 --> 00:06:44.839
+mcp que nous allons voir un petit peu après dans la formation. Donc ça ce sont les 10 sessions que
+
+72
+00:06:44.839 --> 00:06:48.519
+nous allons suivre dans cette première section. Donc gardez bien en tête la feuille de route,
+
+73
+00:06:48.519 --> 00:06:56.640
+petite présentation de cloud, comparaison avec les modèles de cloud, ici comparaison avec
+
+74
+00:06:56.640 --> 00:07:03.119
+d'autres modèles d'intelligence artificielle. Je n'ai pas tout pris volontairement sinon
+
+75
+00:07:03.279 --> 00:07:07.440
+on n'en finit pas, on en a une petite dizaine on va dire qui se font un petit peu la guéguerre
+
+76
+00:07:07.440 --> 00:07:12.559
+aujourd'hui. J'ai sélectionné quatre outils que moi personnellement j'ai déjà utilisés. Donc il
+
+77
+00:07:12.559 --> 00:07:17.559
+va voilà il va en manquer mais bon c'est volontaire. Interface de cloud, premier prompt, code et
+
+78
+00:07:17.559 --> 00:07:22.760
+interfact, artefact, code html pour un site web, donc un petit exemple ici avec de la génération
+
+79
+00:07:22.920 --> 00:07:33.119
+de code. Compte et data, analyse graphique, alors analyser des graphiques, je vais juste
+
+80
+00:07:33.119 --> 00:07:39.679
+mettre ici via excel, non des graphiques excel avec une base de données csv. En fait je le précise
+
+81
+00:07:39.679 --> 00:07:43.760
+donc on aura dans les ressources de la formation une base, vous avez dans les ressources de la
+
+82
+00:07:43.760 --> 00:07:49.559
+formation une base de données excel en csv. Donc pas besoin ici d'avoir l'outil excel.
+
+83
+00:07:49.559 --> 00:07:56.079
+Et d'ailleurs hop je vais juste ici le modifier rapidement finalement c'est analyser des données
+
+84
+00:07:56.079 --> 00:08:02.119
+tout court avec une base de données excel csv et créer son propre artefact ici. Voilà un petit
+
+85
+00:08:02.119 --> 00:08:07.279
+peu pour le programme. Donc l'idée comme je vous l'ai dit on explique puis donc j'explique puis
+
+86
+00:08:07.279 --> 00:08:12.920
+on met les mains dedans donc on va directement dans l'outil. La notion à quoi ça sert, quand
+
+87
+00:08:12.920 --> 00:08:16.519
+s'en servir, les points de vie, les vigilances, le pourquoi avant le comment, tout ce qui est
+
+88
+00:08:16.519 --> 00:08:22.519
+démonstration ensuite. Donc on va observer comment ça se passe dans cloud typiquement et du coup la
+
+89
+00:08:22.519 --> 00:08:28.320
+pratique vous pouvez le faire en même temps ou après. Donc là gardez cloud.ai ouvert dans un
+
+90
+00:08:28.320 --> 00:08:32.919
+onglet tout au long de la formation ce sera plus simple pour vous pour suivre.
+

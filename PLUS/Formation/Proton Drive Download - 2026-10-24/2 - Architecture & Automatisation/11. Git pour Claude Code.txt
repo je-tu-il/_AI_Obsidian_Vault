@@ -1,0 +1,114 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 11. Git pour Claude Code.mp4
+# Généré le : 2026-10-26 16:08:39 via Faster-Whisper (base)
+# Durée audio : 06:19 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:07] Alors, petit à partir de cette vidéo, nous allons commencer l'manipulation d'AnclodCode.
+[00:07 -> 00:13] Afin d'utiliser CloudCode, vous allez avoir besoin ici aussi de Git.
+[00:13 -> 00:20] Donc, depuis une mise à jour récente, en fait, vous allez avoir un message d'AnclodCode,
+[00:20 -> 00:24] vous indiquant que Git est requis pour les sessions locales.
+[00:24 -> 00:30] Pour les personnes qui n'ont pas ce message, je pense que vous avez déjà Git d'installer
+[00:30 -> 00:32] de votre côté, donc pas de soucis.
+[00:32 -> 00:37] Donc, déjà, petite explication de ce que Git, donc je vous invite déjà à taper Git sur
+[00:37 -> 00:40] Internet, vous allez arriver sur la page d'accueil.
+[00:40 -> 00:45] Et sinon, vous avez directement lieu à réussir pour pouvoir télécharger la bonne version
+[00:45 -> 00:48] selon votre OS.
+[00:48 -> 00:52] Donc, Git tirait SCM.com slash install.
+[00:52 -> 00:54] Alors là, j'étais sur la partie Windows, je vais pouvoir enlever.
+[00:54 -> 00:56] Et là, en fait, vous allez choisir votre OS.
+[00:56 -> 01:01] Windows, Mac, Linux ou etc. d'autres manières ici.
+[01:01 -> 01:05] Pour les utilisateurs Windows, je vous conseille ce lien tout simple ici.
+[01:05 -> 01:08] Donc, je vais passer rapidement l'installation.
+[01:08 -> 01:09] C'est tout simple.
+[01:09 -> 01:10] Vous avez un fichier executable.
+[01:10 -> 01:15] Vous lancez, vous installez l'application et ensuite vous coupez Cloud.
+[01:15 -> 01:17] L'interface de Cloud est vous leur relancer.
+[01:17 -> 01:19] Et ensuite, normalement, ça va être détecté.
+[01:19 -> 01:24] Je vais juste parler du cas où et bien Cloud ne détecte pas Git.
+[01:24 -> 01:31] Mis à part ça, petit à part, justement, sur ce que Git, parce que je sais que la plupart
+[01:31 -> 01:33] des personnes ne connaissent pas ces toutes-y.
+[01:33 -> 01:39] En quelques phrases, c'est un outil, un logiciel de gestion, de version, des projets que
+[01:39 -> 01:40] vous allez faire.
+[01:40 -> 01:44] Donc, ça va tourner en local sur votre machine, sur votre ordinateur.
+[01:44 -> 01:49] Et en fait, ça va enregistrer l'historique des modifications d'effichier que va effectuer
+[01:49 -> 01:50] Cloud.
+[01:50 -> 01:58] Par exemple, un fichier X va être modifié, on va lui ajouter d'illine de Cloud et bien
+[01:58 -> 02:02] on va avoir une version précédente sans ces d'illine de Cloud que nous allons pouvoir
+[02:02 -> 02:04] charger à tout moment pour revenir en arrière.
+[02:04 -> 02:06] On a un petit peu l'idée ici de Git.
+[02:06 -> 02:11] Il nous permet de revenir en arrière, de pouvoir comparer des versions et de travailler en
+[02:11 -> 02:13] parallèle en fait sur plusieurs versions d'un projet.
+[02:13 -> 02:15] Ce qu'on appelle des branches.
+[02:15 -> 02:17] Je vais pas rentrer dans le détail de Git.
+[02:17 -> 02:21] Il n'y a pas forcément besoin de maîtriser tout l'interface de Git pour utiliser Cloud.
+[02:21 -> 02:23] Mais voilà, ça chème petit peu ça.
+[02:23 -> 02:27] Et attention, c'est à différencier avec GitHub.
+[02:27 -> 02:31] GitHub, c'est un service en ligne qui héberge des dépôts Git dans le Cloud.
+[02:31 -> 02:36] Vous n'êtes pas obligé cette fois-ci par contre d'utiliser GitHub, donc de créer un compte
+[02:36 -> 02:40] dans le Cloud GitHub pour utiliser Cloud.
+[02:40 -> 02:41] Voilà.
+[02:41 -> 02:44] Ce qui est obligatoire par contre depuis une dernière mise à jour, une mise à jour
+[02:44 -> 02:47] récente de Cloud, c'est d'installer Git.
+[02:47 -> 02:54] GitHub pour la partie ici, comme je vous ai dit, c'est une version en ligne qui va héberger
+[02:54 -> 02:56] et bien vos projets sur le Cloud.
+[02:56 -> 03:00] Et en fait, on va voir des fonctionnités notamment de collaboration.
+[03:00 -> 03:03] Par exemple, partager son code avec des personnes de son équipe.
+[03:03 -> 03:04] Voilà un petit peu en quelques phrases.
+[03:04 -> 03:09] L'explication de Git et GitHub.
+[03:09 -> 03:14] Une fois que vous avez installé ici Git, donc vous choisissez comme je vous ai dit la version.
+[03:14 -> 03:18] Ici, par exemple, sur Windows ou de BlueKick, double-cliquée sur le fichier executable,
+[03:18 -> 03:19] vous lancé.
+[03:19 -> 03:26] Et normalement, après avoir redémarré votre ordinateur coupé, clod et ou relancé, ça devrait
+[03:26 -> 03:28] être détecté par clod.
+[03:28 -> 03:32] Dans le cas, je sais que certaines personnes sont bloquées.
+[03:32 -> 03:38] Alors, j'ai mis Cloud, Cloud, blocage, Git.
+[03:38 -> 03:43] On va trouver différents sujets qui parlent de ça.
+[03:43 -> 03:46] Normalement, hop, on l'a ici.
+[03:46 -> 03:54] Là, ici, à l'absence de dépôt, est-ce qu'il va mettre l'article, l'article cité ?
+[03:54 -> 04:00] Alors, peut-être que ça a été débeugé depuis, je sais que certaines personnes avaient
+[04:00 -> 04:02] un problème une fois Git installé.
+[04:02 -> 04:06] En fait, c'était que Cloud Code ne le détectait pas.
+[04:06 -> 04:08] Pourtant, c'était bien installé.
+[04:08 -> 04:13] Donc, il y avait, je vais vous montrer la façon dans le cas où c'est toujours pas détecté.
+[04:13 -> 04:16] L'idée c'est de créer une variable d'environnement.
+[04:16 -> 04:19] Donc, dans votre barre de recherche, vous allez chercher.
+[04:19 -> 04:22] Donc, vous tapez variable.
+[04:22 -> 04:30] Alors, dans le environnement, vous lancez ensuite les propriétés systèmes des variables
+[04:30 -> 04:31] d'environnement.
+[04:31 -> 04:34] Donc, je vais vous partager ici, ma fenêtre.
+[04:34 -> 04:36] Une fois ici, on clique sur Variables d'environnement.
+[04:36 -> 04:44] Vous avez ici une nouvelle page.
+[04:44 -> 04:49] Donc, là, on ne n'allait pas sur les variables systèmes, mais on va aller sur les variables
+[04:49 -> 04:52] utilisateurs pour votre session utilisateur.
+[04:52 -> 04:56] On clique sur nouvelle ici et vous allez rentrer la même chose que moi.
+[04:56 -> 04:59] Donc, voilà, l'interface.
+[04:59 -> 05:01] Donc, je rappelle, ça, ce sont...
+[05:01 -> 05:05] Donc, c'est la manière qui n'est pas effectue pour les personnes qui rencontrent un problème
+[05:05 -> 05:08] dans la synchronisation entre Git et Cloud et Cloud Code.
+[05:08 -> 05:13] Si Cloud Code vous indique que Git ne n'est pas trouvé tout simplement.
+[05:13 -> 05:14] Ça, c'est la solution.
+[05:14 -> 05:16] Pour le nom de la variable, hop !
+[05:16 -> 05:17] Donc, c'est Cloud.
+[05:17 -> 05:22] Tiens, du 8 Code, tiens, du 8 Git, tiens, du 8 Bâche, tiens, pas.
+[05:22 -> 05:26] Pour la valeur, ici, il faut le chemin vers le fichier,
+[05:26 -> 05:28] moins Bâche.exé.
+[05:28 -> 05:31] Donc, le fichier, Bâche.exé.
+[05:31 -> 05:35] Donc, là, vous ouvrez le dossier ou Git a été installé,
+[05:35 -> 05:40] puis ensuite le dossier bin et vous copiez le chemin.
+[05:40 -> 05:45] Donc, pour ma part, il était dans mon disque C dossier Program Files.
+[05:45 -> 05:48] Puis, tout simplement, vous allez chercher le dossier Git,
+[05:48 -> 05:52] puis ensuite le soude dossier bin, ici.
+[05:52 -> 05:54] Vous cliquez ensuite sur OK.
+[05:54 -> 05:56] Alors, moi, je ne le fais pas, parce que moi, je ne vais pas de souci avec Cloud.
+[05:56 -> 06:00] Ça, c'est vraiment pour les personnes qui ont un souci de fusion,
+[06:00 -> 06:04] entre guillemets, de détectages, entre Cloud, Code et Git.
+[06:04 -> 06:07] Donc, là, vous cliquez sur OK pour valider,
+[06:07 -> 06:10] donc, eh bien, la nouvelle variable.
+[06:10 -> 06:13] Et ensuite, vous redémarriez votre ordinateur.
+[06:13 -> 06:15] Vous ouvrez ouverrez ensuite l'application Cloud
+[06:15 -> 06:18] et normalement, dans Cloud Code, vous tapez une demande et tout fonctionne.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors, petit à partir de cette vidéo, nous allons commencer l'manipulation d'AnclodCode. Afin d'utiliser CloudCode, vous allez avoir besoin ici aussi de Git. Donc, depuis une mise à jour récente, en fait, vous allez avoir un message d'AnclodCode, vous indiquant que Git est requis pour les sessions locales. Pour les personnes qui n'ont pas ce message, je pense que vous avez déjà Git d'installer de votre côté, donc pas de soucis. Donc, déjà, petite explication de ce que Git, donc je vous invite déjà à taper Git sur Internet, vous allez arriver sur la page d'accueil. Et sinon, vous avez directement lieu à réussir pour pouvoir télécharger la bonne version selon votre OS. Donc, Git tirait SCM.com slash install. Alors là, j'étais sur la partie Windows, je vais pouvoir enlever. Et là, en fait, vous allez choisir votre OS. Windows, Mac, Linux ou etc. d'autres manières ici. Pour les utilisateurs Windows, je vous conseille ce lien tout simple ici. Donc, je vais passer rapidement l'installation. C'est tout simple. Vous avez un fichier executable. Vous lancez, vous installez l'application et ensuite vous coupez Cloud. L'interface de Cloud est vous leur relancer. Et ensuite, normalement, ça va être détecté. Je vais juste parler du cas où et bien Cloud ne détecte pas Git. Mis à part ça, petit à part, justement, sur ce que Git, parce que je sais que la plupart des personnes ne connaissent pas ces toutes-y. En quelques phrases, c'est un outil, un logiciel de gestion, de version, des projets que vous allez faire. Donc, ça va tourner en local sur votre machine, sur votre ordinateur. Et en fait, ça va enregistrer l'historique des modifications d'effichier que va effectuer Cloud. Par exemple, un fichier X va être modifié, on va lui ajouter d'illine de Cloud et bien on va avoir une version précédente sans ces d'illine de Cloud que nous allons pouvoir charger à tout moment pour revenir en arrière. On a un petit peu l'idée ici de Git. Il nous permet de revenir en arrière, de pouvoir comparer des versions et de travailler en parallèle en fait sur plusieurs versions d'un projet. Ce qu'on appelle des branches. Je vais pas rentrer dans le détail de Git. Il n'y a pas forcément besoin de maîtriser tout l'interface de Git pour utiliser Cloud. Mais voilà, ça chème petit peu ça. Et attention, c'est à différencier avec GitHub. GitHub, c'est un service en ligne qui héberge des dépôts Git dans le Cloud. Vous n'êtes pas obligé cette fois-ci par contre d'utiliser GitHub, donc de créer un compte dans le Cloud GitHub pour utiliser Cloud. Voilà. Ce qui est obligatoire par contre depuis une dernière mise à jour, une mise à jour récente de Cloud, c'est d'installer Git. GitHub pour la partie ici, comme je vous ai dit, c'est une version en ligne qui va héberger et bien vos projets sur le Cloud. Et en fait, on va voir des fonctionnités notamment de collaboration. Par exemple, partager son code avec des personnes de son équipe. Voilà un petit peu en quelques phrases. L'explication de Git et GitHub. Une fois que vous avez installé ici Git, donc vous choisissez comme je vous ai dit la version. Ici, par exemple, sur Windows ou de BlueKick, double-cliquée sur le fichier executable, vous lancé. Et normalement, après avoir redémarré votre ordinateur coupé, clod et ou relancé, ça devrait être détecté par clod. Dans le cas, je sais que certaines personnes sont bloquées. Alors, j'ai mis Cloud, Cloud, blocage, Git. On va trouver différents sujets qui parlent de ça. Normalement, hop, on l'a ici. Là, ici, à l'absence de dépôt, est-ce qu'il va mettre l'article, l'article cité ? Alors, peut-être que ça a été débeugé depuis, je sais que certaines personnes avaient un problème une fois Git installé. En fait, c'était que Cloud Code ne le détectait pas. Pourtant, c'était bien installé. Donc, il y avait, je vais vous montrer la façon dans le cas où c'est toujours pas détecté. L'idée c'est de créer une variable d'environnement. Donc, dans votre barre de recherche, vous allez chercher. Donc, vous tapez variable. Alors, dans le environnement, vous lancez ensuite les propriétés systèmes des variables d'environnement. Donc, je vais vous partager ici, ma fenêtre. Une fois ici, on clique sur Variables d'environnement. Vous avez ici une nouvelle page. Donc, là, on ne n'allait pas sur les variables systèmes, mais on va aller sur les variables utilisateurs pour votre session utilisateur. On clique sur nouvelle ici et vous allez rentrer la même chose que moi. Donc, voilà, l'interface. Donc, je rappelle, ça, ce sont... Donc, c'est la manière qui n'est pas effectue pour les personnes qui rencontrent un problème dans la synchronisation entre Git et Cloud et Cloud Code. Si Cloud Code vous indique que Git ne n'est pas trouvé tout simplement. Ça, c'est la solution. Pour le nom de la variable, hop ! Donc, c'est Cloud. Tiens, du 8 Code, tiens, du 8 Git, tiens, du 8 Bâche, tiens, pas. Pour la valeur, ici, il faut le chemin vers le fichier, moins Bâche.exé. Donc, le fichier, Bâche.exé. Donc, là, vous ouvrez le dossier ou Git a été installé, puis ensuite le dossier bin et vous copiez le chemin. Donc, pour ma part, il était dans mon disque C dossier Program Files. Puis, tout simplement, vous allez chercher le dossier Git, puis ensuite le soude dossier bin, ici. Vous cliquez ensuite sur OK. Alors, moi, je ne le fais pas, parce que moi, je ne vais pas de souci avec Cloud. Ça, c'est vraiment pour les personnes qui ont un souci de fusion, entre guillemets, de détectages, entre Cloud, Code et Git. Donc, là, vous cliquez sur OK pour valider, donc, eh bien, la nouvelle variable. Et ensuite, vous redémarriez votre ordinateur. Vous ouvrez ouverrez ensuite l'application Cloud et normalement, dans Cloud Code, vous tapez une demande et tout fonctionne.

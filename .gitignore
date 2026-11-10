@@ -1,0 +1,38 @@
+# Auto-added safety ignores
+node_modules/
+venv/
+.venv/
+env/
+__pycache__/
+.pytest_cache/
+.next/
+.turbo/
+target/
+.zig-cache/
+.zig-local-cache/
+zig-out/
+CEdev-Windows.zip_extrait/
+syncthing-main/
+com.apple.recovery.boot/
+models_gguf/
+.platformio/
+*.exe
+*.dll
+*.so
+*.dylib
+*.dmg
+*.iso
+*.pkg
+*.msi
+*.wim
+*.ipsw
+*.gguf
+*.bak
+*.log
+*.pyc
+.env
+.DS_Store
+Thumbs.db
+PLUS/Formation/Alti Trading - Dividendes Pro (2026).zip
+PLUS/Formation/Livre-Pdf/Enfin je comprends ! - Trucs, approches et techniques pour apprendre et faire apprendre.pdf
+PLUS/Formation/Proton Drive Download - 2026-10-24 (1)/06 Gagner l_accès/007 9.0-AdbeRdr90-en-US.zip

@@ -1,0 +1,624 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 3. Comment Créer et Analyser un sondage.mp4
+# Date de génération : 2026-10-26 03:04:02
+# Durée audio : 23:08 | Langue détectée : fr (1.00)
+# Fichier source : D:\Formation\Copiwriting\3. Comment Créer et Analyser un sondage.mp4
+======================================================================
+
+[00:00 -> 00:03] Dans cette vidéo, on va parler de comment créer et analyser un sondage.
+[00:03 -> 00:06] Donc pour commencer, il faut comprendre pourquoi est-ce qu'on fait un sondage, parce que un sondage
+[00:06 -> 00:11] c'est pas juste une chose que vous allez faire pour l'avoir fait, c'est une chose que vous allez faire
+[00:11 -> 00:12] pour un tirer de l'information très spécifique.
+[00:12 -> 00:14] Et en fait, vous allez réaliser que tous les sondages ne se valent pas.
+[00:14 -> 00:19] Certains sondages vont être extrêmement utiles et beaucoup de sondages peuvent être totalement inutiles
+[00:19 -> 00:21] et ne vous n'aient aucune information qui est exploitable.
+[00:21 -> 00:25] Donc pour ça, il faut comprendre que les deux objectifs qui vont être au centre de votre sondage
+[00:25 -> 00:28] c'est numéro un de comprendre en profondeur le besoin,
+[00:28 -> 00:31] c'est-à-dire la douleur, le blocage, les émotions, le désir,
+[00:31 -> 00:36] deuxièmeant, vous cherchez à comprendre le vocabulaire qui est utilisé par vos clients.
+[00:36 -> 00:38] Donc un sondage ne va jamais être un questionnaire à choix multiples,
+[00:38 -> 00:41] vous avez différentes cases que les gens peuvent cocher
+[00:41 -> 00:43] et ça ne va jamais être un moyen de valider vos idées préconçues.
+[00:43 -> 00:47] Donc si vous avez déjà une idée préconçue de ce que votre produit va être,
+[00:47 -> 00:50] il faut quand même faire un sondage qui va être neutre,
+[00:50 -> 00:52] qui va être très ouvert sur les problématiques des gens.
+[00:52 -> 00:55] N'allez jamais faire un sondage en disant, voilà mon idée,
+[00:55 -> 00:57] qu'est-ce que vous en pensez, qu'elle est votre avis là-dessus,
+[00:57 -> 00:59] est-ce que vous pensez que c'est une bonne idée de mauvaise idée?
+[00:59 -> 01:02] Parce que les réponses vont être totalement biaisées
+[01:02 -> 01:05] parce que vous avez donné comme input à la personne.
+[01:05 -> 01:10] Donc par exemple, puisque vous cherchez à observer le vocabulaire que les gens utilisent,
+[01:10 -> 01:15] si vous commencez par décrire leur problème et par cadrer les éléments de manière trop spécifique,
+[01:15 -> 01:17] les gens vont répondre dans le cadre que vous avez fixé,
+[01:17 -> 01:20] mais ça se trouve le cadre que vous avez fixé, la question que vous avez posée,
+[01:20 -> 01:22] la mainant dont vous avez formulé le problème,
+[01:22 -> 01:25] n'est pas la manière dont eux leur est formulée, mais vous ne le saurez jamais,
+[01:25 -> 01:26] puisque vous avez posé la question.
+[01:26 -> 01:28] Genéral, si vous posez une question,
+[01:28 -> 01:31] les gens entendent ces réponses à votre question
+[01:31 -> 01:33] et n'ont pas vous dire que vous posez la mauvaise question.
+[01:33 -> 01:36] Donc c'est pour ça qu'on va faire des questions qui vont être extrêmement générales
+[01:36 -> 01:37] et qui vont être ouverts,
+[01:37 -> 01:40] donc on va avoir un champ où les gens vont pouvoir écrire
+[01:40 -> 01:42] avec leur clavier et taper leurs réponses
+[01:42 -> 01:45] et on va leur pas mettre à deux exprimer dans leurs propres mots.
+[01:45 -> 01:48] Il y a deux questions clés qui vont être ressentes dans son âge.
+[01:48 -> 01:52] Premièrement, quel est le problème principal que vous rencontrez dans tel domaine
+[01:52 -> 01:55] et deuxièmement à quoi ressembleraient votre vie
+[01:55 -> 01:57] si vous pouvez résoudre ce problème?
+[01:57 -> 01:59] Donc la première question est pour objectif de comprendre
+[01:59 -> 02:03] comment est-ce que le prospect conceptualise son problème, son blocage.
+[02:03 -> 02:06] N°2, ça a pour objectif de comprendre
+[02:06 -> 02:09] comment est-ce que le prospect visualise la résolution de son problème
+[02:09 -> 02:12] et comment est-ce qu'il fantasme que sa vie serait différente
+[02:12 -> 02:14] si vous pouvez résoudre cette élément.
+[02:14 -> 02:18] Et ça, ça va être les deux éléments qui vont être au centre
+[02:18 -> 02:21] de votre argumentaire de ventre quand vous allez construire une page.
+[02:21 -> 02:24] De manière optionnelle, vous pouvez avoir une question
+[02:24 -> 02:28] qui est bien utile d'avoir de proposer la personne de vous laisser son email
+[02:28 -> 02:29] pour pouvoir être racontacté.
+[02:29 -> 02:31] L'idée ici, c'est que si vous êtes une personne
+[02:31 -> 02:33] qui vous donne une réponse particulièrement intéressante
+[02:33 -> 02:36] avec certains éléments qui vous semble pouvoir être au centre
+[02:36 -> 02:38] de votre position de valeur au centre, de votre page,
+[02:38 -> 02:41] c'est pas tout-il de poser plus de questions par email
+[02:41 -> 02:43] pour raconter la personne pour y en même imaginer,
+[02:43 -> 02:45] demander le numéro de téléphone et de rappeler les gens.
+[02:45 -> 02:47] Si vous voulez faire ce processus
+[02:47 -> 02:49] que je vous explique dans une future vidéo,
+[02:49 -> 02:51] d'autres questions qui sont potentielles dans son âge,
+[02:51 -> 02:53] si c'est vrai que le choix du nombre de questions dans son âge
+[02:53 -> 02:57] va largement être informé par le nombre de répondants
+[02:57 -> 02:58] que vous estimés pouvoir avoir.
+[02:58 -> 03:00] Plus vous estimé avoir de répondants,
+[03:00 -> 03:01] plus vous pouvez ajouter de questions
+[03:01 -> 03:05] et plus vous pouvez diminuer le taux de réponse à votre son âge.
+[03:05 -> 03:07] Plus vous êtes question, moins les gens répondent,
+[03:07 -> 03:10] mais inversement, certaines questions peuvent être utiles.
+[03:10 -> 03:12] Donc si vous avez de plus de questions,
+[03:12 -> 03:14] il faut comprendre que chaque question supplémentaire
+[03:14 -> 03:16] va faire diminuer votre taux de réponse.
+[03:16 -> 03:19] La question c'est donc est-ce que en rajoutant cette question-là,
+[03:19 -> 03:21] je vais avoir des informations qui vont être utiles
+[03:21 -> 03:23] par rapport à mon document de positionnement ou non?
+[03:23 -> 03:24] Et beaucoup de questions que vous pouvez poser
+[03:24 -> 03:26] et qui semblent bien sur le papier,
+[03:26 -> 03:28] si vous prenez quelques minutes pour vraiment réfléchir,
+[03:28 -> 03:30] qu'est-ce que vous allez apprendre de nouveau avec ces questions?
+[03:30 -> 03:32] Vous vous rendez compte que c'est soit redondant
+[03:32 -> 03:33] avec quelque chose d'autre,
+[03:33 -> 03:34] avec une question plus ouverte, plus large,
+[03:34 -> 03:36] comme les deux qu'on avait donné tout à l'heure,
+[03:36 -> 03:40] ou alors ça ne va pas vous apprendre quoi que ce soit,
+[03:40 -> 03:42] qui va être utile pour la rédaction de votre tunnel de leur.
+[03:42 -> 03:44] Donc dans ce cas, vous perdez des réponses
+[03:44 -> 03:47] pour ne pas avoir une question supplémentaire qui va être utile.
+[03:47 -> 03:50] Dans certains cas, je vais me permettre d'ajouter plus de questions
+[03:50 -> 03:54] si je sais que j'ai une base à mon sonage qui est tellement grande
+[03:54 -> 03:57] que à la limite, j'ai envie d'avoir moins de répondants
+[03:57 -> 03:59] mais d'avoir plus de questions de manière à ce que les gens
+[03:59 -> 04:01] qui répondent sont les gens qui sont vraiment très investis
+[04:01 -> 04:04] qui sont prêts à répondre à trois, cinq, six questions.
+[04:04 -> 04:06] Il y aura vraiment plus de six questions dans un sonage,
+[04:06 -> 04:08] mais vous pouvez faire un sonage avec deux questions
+[04:08 -> 04:10] ou même peut-être une seule question
+[04:10 -> 04:12] qui est dans ce cas-là sur la question numéro un,
+[04:12 -> 04:15] quelle est votre problème principale dans ce domaine.
+[04:15 -> 04:17] J'ajoute parfois une question à choix multiples
+[04:17 -> 04:19] en début de sonage, donc c'est la seule exception
+[04:19 -> 04:21] à ma règle uniquement des questions ouvertes
+[04:21 -> 04:25] qui a l'objectif de jouer sur le principe de cohérence.
+[04:25 -> 04:27] En fait, l'idée du principe de cohérence
+[04:27 -> 04:30] c'est que quand les gens ont commencé à faire un processus,
+[04:30 -> 04:32] ils ont tendance à aller à la fin de ce process.
+[04:32 -> 04:34] La plupart des gens qui arrivent sur un sondage,
+[04:34 -> 04:36] ferment le sondage, ça ne rien répondra,
+[04:36 -> 04:38] mais la plupart des gens qui commencent à répondre
+[04:38 -> 04:40] au sondage vont avoir tendance à arriver jusqu'au bout.
+[04:41 -> 04:42] Si vous avez une question dans la fois multiple,
+[04:42 -> 04:45] extrêmement simple, haut des marages,
+[04:45 -> 04:47] vous allez potentiellement pouvoir attirer les gens
+[04:47 -> 04:48] dans votre sondage avec une première question
+[04:48 -> 04:50] qui va prendre deux clics avec ensuite
+[04:50 -> 04:52] poser des questions ouvertes
+[04:52 -> 04:53] pour le coût être beaucoup plus utile,
+[04:53 -> 04:55] beaucoup plus importante
+[04:55 -> 04:58] pour vous, mais qui vont prendre un petit temps à rèdiger.
+[04:58 -> 05:01] Donc le fait d'avoir une seule question
+[05:01 -> 05:02] à choix multiple au départ,
+[05:02 -> 05:04] me forze vraiment réfléchir à ce que veut savoir,
+[05:04 -> 05:08] ça aussi l'avantage de permettre à segmenter les résultats.
+[05:08 -> 05:10] C'est-à-dire que si vous avez des clients
+[05:10 -> 05:12] qui sont peu de séments dans différentes catégories,
+[05:12 -> 05:14] avoir l'interaction entre une catécoupe,
+[05:14 -> 05:17] même aussi de filtrer vos réponses par catégorie,
+[05:17 -> 05:18] par exemple dans mon cas,
+[05:18 -> 05:20] je peux segmenter les gens qui vivent déjà
+[05:20 -> 05:21] de leur business en ligne,
+[05:21 -> 05:23] qui sont peut-être des gens qui ont plus d'argent,
+[05:23 -> 05:25] plus de budget pour un programme plus avancé.
+[05:25 -> 05:26] Je peux les segmenter
+[05:26 -> 05:28] pour voir si ils ont des problèmes particuliers
+[05:28 -> 05:29] qui ressortent,
+[05:29 -> 05:30] mais qui ne sont pas les mêmes que la masse des gens
+[05:30 -> 05:32] qui sont débutants.
+[05:32 -> 05:33] Un autre exemple de ça,
+[05:33 -> 05:36] c'est segmenter les gens qui ont déjà fait des démarches concrètes
+[05:36 -> 05:37] pour résoudre leurs problèmes.
+[05:37 -> 05:38] Par exemple, on a acheté de formation.
+[05:38 -> 05:40] Si vous avez un grand nombre de répondants
+[05:40 -> 05:42] et que vous voulez segmenter sur les catégories,
+[05:42 -> 05:44] peut-être que ça peut être important
+[05:44 -> 05:45] de mettre plus de poids sur les réponses
+[05:45 -> 05:46] des gens qui ont fait des gens
+[05:46 -> 05:48] une démarche concrète pour résoudre leurs problèmes.
+[05:48 -> 05:50] C'est pas quelque chose qui est aussi pertinent
+[05:50 -> 05:51] dans mon marché du web marketing,
+[05:51 -> 05:53] mais ça peut être intéressant dans d'autres marchés
+[05:53 -> 05:54] où il y a beaucoup de touristes.
+[05:54 -> 05:55] Je pense par exemple,
+[05:55 -> 05:57] un marché qui a un aspect de hobby,
+[05:57 -> 05:59] comme le golf, la photographie,
+[05:59 -> 06:01] où vous pouvez avoir beaucoup de gens
+[06:01 -> 06:02] qui sont intéressés dans le domaine,
+[06:02 -> 06:04] mais qui ne font pas de démarches concrètes pour s'améliorer,
+[06:04 -> 06:06] et des gens qui vont faire du coaching,
+[06:06 -> 06:07] qui vont acheter des formations,
+[06:07 -> 06:09] qui vont aller aux séminaires,
+[06:09 -> 06:11] et qui sont potentiellement les meilleurs clients.
+[06:11 -> 06:12] Dans ce cas-là,
+[06:12 -> 06:14] vous pourriez avoir une première question
+[06:14 -> 06:16] qui avait déjà fait une démarche
+[06:16 -> 06:18] pour résoudre vos problèmes.
+[06:18 -> 06:21] Oui, j'ai fait des suivis du contenu gratuit,
+[06:21 -> 06:23] oui, je suis du contenu payant,
+[06:23 -> 06:24] oui, j'étais à une conférence,
+[06:24 -> 06:25] j'ai pris un coach, etc.
+[06:25 -> 06:28] Et il y a un questionnaire qui s'est mal facile à répondre
+[06:28 -> 06:30] depuis que c'est très factuel,
+[06:30 -> 06:31] peut vous donner d'information concrète.
+[06:31 -> 06:32] Donc pas sur le marché,
+[06:32 -> 06:34] c'est-à-dire 23% des gens ont pris un coach.
+[06:34 -> 06:35] Ce n'est pas le grand intérêt,
+[06:35 -> 06:38] mais revanche, les gens qui investissent,
+[06:38 -> 06:40] ont tendance à avoir tel problème,
+[06:40 -> 06:41] ça par contre ça peut être intéressant.
+[06:41 -> 06:43] Si bien sûr, vous avez une base de répondant
+[06:43 -> 06:45] qui a l'origine suffisamment importante
+[06:45 -> 06:46] pour pouvoir s'augmenter,
+[06:46 -> 06:48] malgré ça, il faut comprendre que cette question
+[06:48 -> 06:49] fermait, restent,
+[06:49 -> 06:50] dans la grande majorité des cas,
+[06:50 -> 06:52] la question la moins utile de mon sondage.
+[06:52 -> 06:54] Donc je la mets par principe de courant,
+[06:54 -> 06:55] c'est jamais une seule,
+[06:55 -> 06:57] mais l'ensemble des éléments
+[06:57 -> 06:58] qui vont vraiment être utiles
+[06:58 -> 07:00] dans mon processus de rédaction de pages
+[07:00 -> 07:03] va venir de ces questions ouverte.
+[07:03 -> 07:05] Un autre chose, c'est que un sondage,
+[07:05 -> 07:06] ça peut être,
+[07:06 -> 07:07] vous en voyez un lien vers un sondage,
+[07:07 -> 07:08] avec des réponses,
+[07:08 -> 07:10] les gens répondent les répons de question,
+[07:10 -> 07:11] et ils vont cliquer sur le bouton
+[07:11 -> 07:12] sous-mettre le sondage,
+[07:12 -> 07:14] il faut recevrer les réponses
+[07:14 -> 07:15] que vous pouvez avoir dans un tableur.
+[07:15 -> 07:16] C'est possible de quelque chose
+[07:16 -> 07:17] de beaucoup plus informale,
+[07:17 -> 07:18] qui peut faire un sondage,
+[07:18 -> 07:20] uniquement en envoyant un email,
+[07:20 -> 07:21] et c'est quelque chose
+[07:21 -> 07:23] auxquels les gens peuvent répondre
+[07:23 -> 07:24] encore plus facilement,
+[07:24 -> 07:25] ça veut vous demander pas de mettre en passent
+[07:25 -> 07:27] un système de sondage, etc.
+[07:27 -> 07:29] Donc ici, je vais vous donner un exemple de ça.
+[07:29 -> 07:30] Ici, on a un email
+[07:30 -> 07:31] que j'ai envoyé pour faire un sondage
+[07:31 -> 07:32] sur ma formation,
+[07:32 -> 07:33] copywriter pro.
+[07:33 -> 07:37] Donc ici, on a le sondage en lui-même.
+[07:37 -> 07:39] Si une de ces phrases décrit votre situation,
+[07:39 -> 07:40] répondent à cet email et dites nous,
+[07:40 -> 07:41] numéro un,
+[07:41 -> 07:43] qu'est-ce que vous deviez devenir copywriter professionnel,
+[07:43 -> 07:44] et numéro deux,
+[07:44 -> 07:45] qu'est-ce qui vous bloque,
+[07:45 -> 07:47] ou vous a bloqué pour accomplir cet objectif.
+[07:47 -> 07:49] Donc ici, on a les deux questions,
+[07:49 -> 07:50] qui sont pour le coup inversé.
+[07:50 -> 07:52] Donc la question sur le blocage,
+[07:52 -> 07:53] comment c'est-ce,
+[07:53 -> 07:55] qu'il y a votre principale problème dans ce domaine,
+[07:55 -> 07:57] ici, on est sur un objectif précis,
+[07:57 -> 07:58] copywriter personnel,
+[07:58 -> 07:59] qu'est-ce qui vous bloque,
+[07:59 -> 08:00] ou vous a bloqué pour la complir?
+[08:00 -> 08:01] Et ici,
+[08:01 -> 08:03] je trouve ça intéressant de voir une formulation
+[08:03 -> 08:05] différente de la deuxième question,
+[08:05 -> 08:06] c'est-à-dire,
+[08:06 -> 08:07] en quoi est-ce que votre vie va changer
+[08:07 -> 08:09] si vous deveniez copywriter professionnel?
+[08:09 -> 08:10] Ici, je vous dis,
+[08:10 -> 08:11] qu'est-ce qui vous avait donné envie
+[08:11 -> 08:12] de devenir copywriter professionnel?
+[08:12 -> 08:13] C'est-à-dire, à quel moment,
+[08:13 -> 08:14] est-ce que vous êtes dit tiens,
+[08:14 -> 08:15] ça, c'est intéressant.
+[08:15 -> 08:16] Est-ce que vous avez entendu
+[08:16 -> 08:17] une interview avec un copywriter,
+[08:17 -> 08:19] est-ce que vous avez lu mon contenu
+[08:19 -> 08:20] sur le copywriting et vous êtes dit tiens,
+[08:20 -> 08:22] ça m'intéressera de faire ça de manière professionnelle?
+[08:22 -> 08:23] Quelle a été le déclencheur?
+[08:23 -> 08:24] Et qu'est-ce qui fait que vous visualisez
+[08:24 -> 08:26] que ça peut être une carrière qui est intéressante pour vous?
+[08:26 -> 08:28] Donc c'est une autre formulation,
+[08:28 -> 08:29] un autre angle différent sur la même question,
+[08:29 -> 08:31] mais qui est aussi plus spécifique.
+[08:31 -> 08:34] Donc ici, on a donc un email qui est envoyé
+[08:34 -> 08:36] uniquement aux gens qui sont
+[08:36 -> 08:38] client de certaines formations de marketing mayors,
+[08:38 -> 08:40] c'est un email très segmenté dans sa sille.
+[08:40 -> 08:43] Et c'est pour ça que je peux me permettre
+[08:43 -> 08:46] de mettre ces questions directement dans un email,
+[08:46 -> 08:48] pour savoir que si j'en voyais un tel email
+[08:48 -> 08:49] à l'ensemble de l'anisme marketing-manier,
+[08:49 -> 08:50] il aurait des centaines de réponses,
+[08:50 -> 08:51] ça serait très difficile à traiter.
+[08:51 -> 08:52] En revanche,
+[08:52 -> 08:56] l'avantage de faire ça sous forme d'un email,
+[08:56 -> 08:58] c'est que les gens pourront bien plus facilement
+[08:58 -> 08:59] vous répondez.
+[08:59 -> 09:00] Suite pour les gens ici,
+[09:00 -> 09:01] il aurait pour une numéro 1 et numéro 2.
+[09:01 -> 09:02] Personne d'animelle,
+[09:02 -> 09:03] vous pouvez avoir beaucoup moins de questions.
+[09:03 -> 09:06] Je pense que deux questions, c'est le grand maximum.
+[09:06 -> 09:08] Une variante de cette méthode qui est fortement recommandée,
+[09:08 -> 09:10] c'est d'ajouter enfin de votre email de bienvenue
+[09:10 -> 09:12] quand les gens rentrent sur votre séquence email,
+[09:12 -> 09:14] un email qui dit voilà,
+[09:14 -> 09:15] qu'il est votre principale problème,
+[09:15 -> 09:16] dans la thématique.
+[09:16 -> 09:18] Donc c'est la question numéro 1,
+[09:18 -> 09:19] la question du blocage.
+[09:19 -> 09:21] Ici, je mettrai probablement une seule question.
+[09:21 -> 09:23] Pour y avoir les deux questions dans l'animelle de bienvenue,
+[09:23 -> 09:24] et ça, comme ça,
+[09:24 -> 09:26] tous les personnes qui rentrent dans votre séquence,
+[09:26 -> 09:27] voient avoir l'occasion de vous expliquer
+[09:27 -> 09:28] pourquoi ce qui est sur entré
+[09:28 -> 09:30] et ça va être extrêmement informatif.
+[09:30 -> 09:31] Vous pouvez vous conseiller d'ajouter ça,
+[09:31 -> 09:33] si vous avez une séquence email automatisée.
+[09:33 -> 09:35] Donc à qui envoyez votre sondage,
+[09:35 -> 09:37] vous pouvez l'envoyer à votre liste générale,
+[09:37 -> 09:38] si possible, avec un message
+[09:38 -> 09:40] qui s'ignomante les gens
+[09:40 -> 09:42] que vous en a un besoin d'elle-même et d'origine,
+[09:42 -> 09:43] et là, je vais le montrer un exemple.
+[09:43 -> 09:45] C'est donc le sondage pour ma formation
+[09:45 -> 09:46] qui s'adresse aux frilances
+[09:46 -> 09:50] et on commence avec un petit texte qui explique
+[09:50 -> 09:52] que restent sa carte de frileance
+[09:52 -> 09:54] demandent de l'onglet entre plusieurs compétences,
+[09:54 -> 09:56] mais on a trouvé des clients potentiels
+[09:56 -> 09:58] qui ont du budget respect au intérieur.
+[09:58 -> 10:00] N°2, proposer une offert adaptée à leur besoin,
+[10:00 -> 10:02] N°3, les convaincre de faire confiance,
+[10:02 -> 10:04] N°4, bien faire votre travail,
+[10:04 -> 10:06] N°5, vous faire recommander à leurs collègues.
+[10:06 -> 10:07] Beaucoup de gens se lents sur frileance,
+[10:07 -> 10:09] car ils disent des excellents, à l'étape numéro 4,
+[10:09 -> 10:10] ils font bien leur travail.
+[10:10 -> 10:11] Vous êtes bon dans votre domaine,
+[10:11 -> 10:13] et vous voulez exercer plus librement.
+[10:13 -> 10:15] Mais si vous ne maîtrisez pas le reste,
+[10:15 -> 10:17] vous devez travailler pour moins cher que ce que vous méritez.
+[10:17 -> 10:19] Et vous galérer en parlance pour trouver ce que vous demandez
+[10:19 -> 10:20] à l'avance pour trouver ce que vous demandez.
+[10:20 -> 10:22] Ça tombe bien la spécialité de marketing-magnas
+[10:22 -> 10:24] et de vous montrer comment mieux vendre.
+[10:24 -> 10:27] Mon prochain projet c'est de créer un système marketing complet
+[10:27 -> 10:29] pour aider les frilances à vendre leurs services.
+[10:29 -> 10:30] Comme toujours, il y aura du contenu gratuit
+[10:30 -> 10:32] et aussi une formation de payante pour ceux qui veulent
+[10:32 -> 10:34] être accompagnés individuellement.
+[10:34 -> 10:35] Est-ce que ça vous intéresse ?
+[10:35 -> 10:36] Si oui, je suis que le d'avoir votre avis,
+[10:36 -> 10:38] cliquez ici pour répondre à mon son âge rapide,
+[10:38 -> 10:39] réservez au frileance.
+[10:39 -> 10:41] Je dirais à chaque réponse en détail
+[10:41 -> 10:42] et je vais répondre dans le futur vidéo,
+[10:42 -> 10:43] email ou podcast.
+[10:43 -> 10:44] À bientôt, c'est à nous.
+[10:44 -> 10:47] Donc ici, vous avez un texte qui est déjà
+[10:47 -> 10:50] assez clair sur ce que je veux apporter aux gens.
+[10:50 -> 10:53] Vous remarquez que le document de positionnement va être
+[10:53 -> 10:55] beaucoup plus précis que ça.
+[10:55 -> 10:57] Et donc ça, c'est quelque chose que je fais avant même d'avoir un sondage
+[10:57 -> 10:59] et je suis qu'il n'y a pas quand même d'expliquer que un frileance
+[10:59 -> 11:01] a différents problèmes,
+[11:01 -> 11:04] veut se vendre plus cher, veut trouver plus de clients.
+[11:04 -> 11:05] Ça, je suis bien sûr, je suis capable de le dire.
+[11:05 -> 11:07] Avant même d'avoir fait le document de positionnement.
+[11:07 -> 11:09] Ici, ce que je vais faire, c'est comprendre exactement le vocabulaire
+[11:09 -> 11:10] que les gens utilisent,
+[11:10 -> 11:12] comprendre que ce ne serait pas un problème,
+[11:12 -> 11:15] comment ce qui priorise, c'est problématique.
+[11:15 -> 11:17] Donc une fois que les gens ont lu cette idée,
+[11:17 -> 11:19] ils comprennent que l'objet du projet,
+[11:19 -> 11:21] c'est de créer un système marketing
+[11:21 -> 11:22] à destination des frilances.
+[11:22 -> 11:25] Donc les gens qui sont intéressés par ça vont cliquer sur le lien.
+[11:25 -> 11:27] Vous pouvez envoyer un sondage de t'amant frais,
+[11:27 -> 11:29] on dit en voilà, cliquer sur le sondage pour m'aider.
+[11:29 -> 11:32] Mais c'est mieux d'ouvrir la porte sur une valeur que vous allez
+[11:32 -> 11:34] pouvoir apporter aux gens et expliquer que vous apporter
+[11:34 -> 11:36] une certaine valeur, ça peut être défis de manière assez large,
+[11:36 -> 11:37] comme ça l'a ici.
+[11:37 -> 11:40] Dans tous les cas, vous explique aux gens que le sondage
+[11:40 -> 11:44] vous permet de mieux les aider et aussi vous permettez aux gens
+[11:44 -> 11:47] qui sont intéressés par le sujet de s'accrocher.
+[11:47 -> 11:50] Ils sont seulement origés comme un email qui propose un contenu
+[11:50 -> 11:53] avec une accroche, avec une mécanisation,
+[11:53 -> 11:57] une petite mécanisation et avec un appel à l'action.
+[11:57 -> 11:59] Donc ça permet de diriger les gens qui sont frilances
+[11:59 -> 12:01] et qui sont intéressés pour trahir moi sur le sondage.
+[12:01 -> 12:03] Il peut arriver d'envoyer un sondage exclusivement
+[12:03 -> 12:05] à mes clients existants, c'est à moi le cas de l'immélico
+[12:05 -> 12:07] n'a vu tout à l'heure pour la formation copywriting-magnat.
+[12:07 -> 12:09] C'était aussi le cas dans son âge que j'avais fait sur la formation
+[12:09 -> 12:11] et la méthode des 90 jours.
+[12:11 -> 12:13] Dans ce cas, c'était principalement
+[12:13 -> 12:17] une raison de faciliter le traitement des informations.
+[12:17 -> 12:20] J'avais que les meilleures éponses sur l'expérience des gens
+[12:20 -> 12:22] qui ont déjà acheté une formation chez vous.
+[12:22 -> 12:25] Et si vous avez déjà une grande base de clients
+[12:25 -> 12:27] et que vous n'avez pas envie de passer des jours et des jours
+[12:27 -> 12:30] à trier un sondage sur l'ensemble de votre base
+[12:30 -> 12:32] de personnes qui sont inscrites à votre liste email,
+[12:32 -> 12:34] dans ce cas où vous pouvez s'églouter en vrai uniquement
+[12:34 -> 12:36] avec vos clients existants.
+[12:36 -> 12:39] C'est mon cas parce que je vais avoir des centaines de réponses
+[12:39 -> 12:41] par sondage dans tous les cas.
+[12:41 -> 12:43] Donc sur une base de clients,
+[12:43 -> 12:47] si j'ai une petite centaine ou une 60 centaines de réponses,
+[12:47 -> 12:49] c'est déjà largement suivant pour mes besoins.
+[12:49 -> 12:51] Donc je ne sais pas plus de réponses que ça.
+[12:51 -> 12:54] Et donc je le facilite de traitement en allant directement
+[12:54 -> 12:57] si les gens me donnaient les réponses les plus qualitatives
+[12:57 -> 12:59] et les plus pertinentes,
+[12:59 -> 13:01] puisqu'ils ont déjà démontré qu'ils étaient intéressés
+[13:01 -> 13:02] par acheter mes formations.
+[13:02 -> 13:04] La question, c'est que si vous n'avez pas de liste email,
+[13:04 -> 13:07] vous pouvez faire un sondage sans avoir de liste.
+[13:07 -> 13:09] La réponse n'est probablement pas.
+[13:09 -> 13:12] Vous pouvez bien sûr faire le sondage techniquement
+[13:12 -> 13:14] et faire les questions, radiger les questions.
+[13:14 -> 13:16] Le problème, c'est que ce serait extrêmement compliqué
+[13:16 -> 13:18] d'avoir des réponses qui seront pertinentes à ce sondage.
+[13:18 -> 13:21] Et généralement, un sondage ne vaut que si l'audience est bien qualifiée
+[13:21 -> 13:22] et bien ciblée.
+[13:22 -> 13:25] Et à faire un sondage et le poster sur LinkedIn,
+[13:25 -> 13:27] le processur des groupes Facebook,
+[13:27 -> 13:30] en mode random, vous allez avoir des réponses de très mauvaise qualité,
+[13:30 -> 13:32] de gens vont ne s'aider pas si elles sont qualifiées,
+[13:32 -> 13:34] vous ne s'aurez pas rien sur ces gens.
+[13:34 -> 13:36] Églobilement, ces réponses ne seront pas vraiment utiles.
+[13:36 -> 13:38] Donc si vous n'avez absolument aucune audience,
+[13:38 -> 13:40] vous pouvez s'avis parcher directement sur internet
+[13:40 -> 13:42] avec le prostitut qu'on a vu plutôt dans les vidéos,
+[13:42 -> 13:44] plutôt que d'essayer de faire un sondage et de l'envoyer.
+[13:44 -> 13:45] Je ne sais pas.
+[13:45 -> 13:47] Maintenant comment on peut analyser les réutats de votre sondage.
+[13:47 -> 13:48] C'est assez simple.
+[13:48 -> 13:51] Très concrètement, vous allez utiliser la fonction survey,
+[13:51 -> 13:53] donc le fonction sondage de Google Docs,
+[13:53 -> 13:56] ou alors vous pouvez utiliser un petit sondage
+[13:56 -> 13:58] que vous voulez, plein de études sondages qui existent,
+[13:58 -> 14:00] et exportez le donné dans un Google Doc
+[14:00 -> 14:01] depuis votre outil.
+[14:01 -> 14:03] Donc vous a généralement avoir un tableur.
+[14:03 -> 14:05] Donc l'idée c'est que vous allez pouvoir trier les sondages
+[14:05 -> 14:07] par longueur de réponse.
+[14:07 -> 14:10] C'est partiellement utile si vous avez de très nombreuses réponses
+[14:10 -> 14:13] et vous n'êtes pas sûr de pouvoir trier toute la réponse
+[14:13 -> 14:15] ou vous voulez vraiment pouvoir passer dans votre première journée
+[14:15 -> 14:17] ou dans votre première heure, votre temps sur la réponse
+[14:17 -> 14:19] qui sont les plus engagés.
+[14:19 -> 14:21] Ici, la formulae utilisée c'est LUN,
+[14:21 -> 14:24] entre parenthèse de la case et donc si on fait une addition
+[14:24 -> 14:27] qui pourrait être calculée à longueur totale de la réponse.
+[14:27 -> 14:30] Donc LUN est une formulae qui est le cul de nombre de signe
+[14:30 -> 14:32] dans une certaine réponse.
+[14:32 -> 14:34] Il hypothèse qui est fatiguée, c'est que plus les gens
+[14:34 -> 14:36] vont taper et plus les gens vont répondre.
+[14:36 -> 14:42] Une réponse qui est longue à votre question plus la réponse est engagée.
+[14:42 -> 14:44] Et bien sur les gens qui vont répondre en une phrase,
+[14:44 -> 14:46] c'est pas forcément extrêmement intéressé par le sujet.
+[14:46 -> 14:47] Ils vont répondre vite fait.
+[14:47 -> 14:50] Les gens qui vont vous faire une longue réponse avec beaucoup de détails
+[14:50 -> 14:51] et avec beaucoup d'émotions,
+[14:51 -> 14:52] c'est un réponse qui sont plus utiles.
+[14:52 -> 14:54] Donc généralement, la longueur d'une réponse
+[14:54 -> 14:59] est par un mauvais proxy pour évaluer l'engagement de la personne
+[14:59 -> 15:02] et la pertinence de la réponse et le niveau de détails que vous allez avoir.
+[15:02 -> 15:04] Donc vous pouvez décider de commencer par la réponse
+[15:04 -> 15:09] et de terminer par la réponse des gens qui vous ont tapé trois mots dans la case
+[15:09 -> 15:10] qu'elles et votre problème.
+[15:10 -> 15:11] Je suis malheureux.
+[15:11 -> 15:15] Et à l'envers des gens qui vont vous expliquer l'ensemble de leur histoire de vie
+[15:15 -> 15:18] qui quelque chose qui est beaucoup plus juteur, matière de document de positionnement.
+[15:18 -> 15:20] Vous allez ensuite lier à la réponse.
+[15:20 -> 15:22] Énermange conseil de lier à la réponse individu par individu.
+[15:22 -> 15:24] Non, pas réponse par réponse comme ça.
+[15:24 -> 15:26] Vous avez l'ensemble de la vision sur la personne
+[15:26 -> 15:29] et vous allez copier coller tous les éléments qui vous semblent intéressants dans le document
+[15:29 -> 15:31] que vous pouvez appeler, note sur le sondage.
+[15:31 -> 15:34] Donc si vous pouvez copier coller les éléments à la suite en vraie,
+[15:34 -> 15:36] pour avoir tous leurs documents,
+[15:36 -> 15:41] vous pourrez plus tard le travail de réorganiser les choses dans le document de positionnement notamment.
+[15:41 -> 15:43] Ce que vous allez voir ici, c'est que il y a des thèmes qui reviennent
+[15:43 -> 15:48] dans les questions très souvent et une fois que vous avez copi collé tous ces éléments
+[15:48 -> 15:51] sur votre document note sur le sondage.
+[15:51 -> 15:55] S'entre d'organisation, vous allez pouvoir relire et remarquer attirer à beaucoup de personnes
+[15:55 -> 15:56] qui mentionnent tel problème.
+[15:56 -> 16:00] C'est vraiment la chose qui revient le plus souvent et que je vais mettre en préminant
+[16:00 -> 16:02] dans mon document de positionnement.
+[16:02 -> 16:04] Le document de positionnement c'est donc la dernière étape.
+[16:04 -> 16:08] Vous allez synthétiser tous les résultats, c'est quelque chose qu'on verra un peu plus tout à l'heure.
+[16:08 -> 16:12] Quequeque exemple de sondage que j'ai fait mon business dernièrement pour illustrer ces idées
+[16:12 -> 16:16] et la manière dont il y a comme une flexibilité dans la rédaction du sondage en lui-même.
+[16:16 -> 16:19] Ici on est bien sûr dans le outil de sondage de Google Doc.
+[16:19 -> 16:23] Le premier sondage, c'est le sondage sur la productivité.
+[16:23 -> 16:26] Avec, vous voyez, trois pages de question.
+[16:26 -> 16:31] Donc la manière dont ça se présente ici, c'est que les gens vont avoir une première question
+[16:31 -> 16:35] et ils vont cliquer sur suivant pour aller à la question suivante.
+[16:35 -> 16:40] Si il y a trois pages de question, la première page est bien sûr, c'est question fermée
+[16:40 -> 16:44] qui va servir à enclencher le sondage avec un principe de cohérence,
+[16:44 -> 16:46] qui est sur facultatif, vous pourriez vous en passer.
+[16:46 -> 16:51] On a ensuite ici trois questions obligatoires.
+[16:51 -> 16:54] À quel moment, est-ce que vous sentez le plus productif et le moins productif?
+[16:54 -> 16:56] N'hésitez pas à décrire précédemment votre situation.
+[16:56 -> 16:59] Je veux comprendre votre situation personnelle.
+[16:59 -> 17:03] Il y a des questions qui sont un peu particulières, qui apport objectif de comprendre vraiment
+[17:03 -> 17:04] qu'est-ce que c'est que la productivité?
+[17:04 -> 17:08] Parce que le concept de productivité, c'est un concept qui est assez vague.
+[17:08 -> 17:11] C'est un concept qui est assez abstrait en fait.
+[17:11 -> 17:13] Qu'est-ce que c'est qu'elle productif?
+[17:13 -> 17:15] Qu'est-ce que vous pensez qu'elle n'y est, ce que vous avez dans votre tête,
+[17:15 -> 17:18] quand vous dites que je suis productif ou je ne suis pas productif?
+[17:18 -> 17:23] Et pour être encore plus concret ici, pour éleciter des exemples précis de la vie des gens,
+[17:23 -> 17:27] je me sens productif quand je me lève tôt le matin, je me sens pas productif.
+[17:27 -> 17:33] Quand il est 18h et je sens que j'ai encore du travail, mais je suis fatigué,
+[17:33 -> 17:37] j'ai cherché à se comprendre les situations précises de la vie des gens
+[17:37 -> 17:39] dans laquelle ils vont se sentir productif et pas productif.
+[17:39 -> 17:41] C'est un permettre de comprendre comment est-ce que dans ma page,
+[17:41 -> 17:45] je vais pouvoir enclencher cette visualisation de qu'est-ce que c'est qu'elle productif?
+[17:45 -> 17:47] Concretement, n'hésitez pas à décrire précédemment votre situation.
+[17:47 -> 17:49] Je veux comprendre votre situation personnelle.
+[17:49 -> 17:52] Deuxième question, quelle problème au blocage vous empêche de devenir
+[17:52 -> 17:55] plus productif? C'est la question standard sur le blocage,
+[17:55 -> 17:57] n'ayez pas peur de rentrer dans les détails.
+[17:57 -> 18:01] Encore une fois, j'encourage les gens à me donner des détails et me raconter leur vie.
+[18:01 -> 18:03] Ensuite, à quoi ressemblerai votre vie,
+[18:03 -> 18:05] si vous pouvez prendre une pilule magique,
+[18:05 -> 18:07] qui vous rendrait instantanément ultra productif?
+[18:07 -> 18:10] Encore une fois, la question classique de à quoi ressemblerai votre vie,
+[18:10 -> 18:12] si vous pouvez résoudre ce problème?
+[18:12 -> 18:14] La formulation de la pilule magique ou de si vous pouvez
+[18:14 -> 18:19] en un claque mandoir résoudre ce problème, c'est intéressant parce que ça incite
+[18:19 -> 18:20] une visualisation particulière.
+[18:20 -> 18:23] C'est-à-dire si vous aviez une pilule magique, c'est un scénario.
+[18:23 -> 18:26] Et qu'est-ce que vous avez dans votre tête comme image, comme visualisation,
+[18:26 -> 18:31] pour imaginer que vous êtes devenu ultra productif et qu'est-ce que vous va changer dans votre vie?
+[18:31 -> 18:33] Ici, on a ensuite deux questions facultatives.
+[18:33 -> 18:35] A vous des questions que vous me posez sur la produtivité,
+[18:35 -> 18:37] la organisation ou la mentalité entreprondariale.
+[18:37 -> 18:41] Donc ça, c'est une question un peu plus ouverte,
+[18:41 -> 18:44] mais j'étais heureux de voir si il y avait des éléments que j'avais pas pensés
+[18:44 -> 18:47] que je pouvais traiter des angles qui n'avaient pas envisagés
+[18:47 -> 18:50] sur la manière dont les gens envisagés la produtivité,
+[18:50 -> 18:52] encore une fois très, très ouverte et facultative.
+[18:52 -> 18:54] Et ensuite, je recoudaque de certaines personnes parmi,
+[18:54 -> 18:56] ils pourraient comprendre comment vous aider.
+[18:56 -> 18:58] Si cela vous intéresse, laissez-moi votre email.
+[18:58 -> 19:02] Ici, on a un deuxième sondage qui a fait pré-lui d'informations pour les freelances.
+[19:02 -> 19:06] On a donc ici quatre pages et on a beaucoup plus de questions.
+[19:06 -> 19:09] Donc ici, je suis 250 frépons, malgré le nombre de questions.
+[19:09 -> 19:11] En fait, c'est un sondage qui a pour le coup été envoyé sur l'ensemble de ma liste.
+[19:11 -> 19:13] Le sondage freelance avait uniquement été envoyé.
+[19:13 -> 19:16] Par exemple, le sondage productivité avait uniquement été envoyé aux gens
+[19:16 -> 19:19] qui étaient clients. Ici, le sondage avait envoyé sur l'ensemble de la liste,
+[19:19 -> 19:23] mais à un autre, c'est un peu plus de questions pour les gens
+[19:23 -> 19:26] qui étaient prêts à répondre à un sondage un peu plus.
+[19:26 -> 19:28] On ne sait pas forcément conseiller si vous avez une petite liste.
+[19:28 -> 19:34] Vous pouvez être plus conci dans vos questions et avoir 80% du résultat.
+[19:34 -> 19:36] Première question, encore une fois le système de la question fermée.
+[19:36 -> 19:39] Quelle option décrit le mieux de votre situation actuelle?
+[19:39 -> 19:41] Je vis mon activité freelance.
+[19:41 -> 19:43] Je n'ai rien de partie de ma audience freelance, mais pas encore tout.
+[19:43 -> 19:45] Je me suis lancé, mais je n'en ai pas encore beaucoup d'argent.
+[19:45 -> 19:49] Je ne suis pas encore lancé. Ici, l'idée, c'est de pouvoir segmenter les freelances
+[19:49 -> 19:53] qui se sont lancés, des freelances qui ne sont pas lancés et de faire entrer les gens
+[19:53 -> 19:55] plus simplement dans le sondage.
+[19:55 -> 19:58] Ici, on a des questions plus précises sur là où vous en êtes.
+[19:58 -> 20:01] Et vous verrez que ça c'est un élément central du document de positionnement
+[20:01 -> 20:02] que vous allez remplir à la fin.
+[20:02 -> 20:04] Donc depuis combien de temps, faites-vous du freelancing?
+[20:04 -> 20:07] Quelle est votre domain de spécialité facultative?
+[20:07 -> 20:11] Quelle niveau de revenu? T'as-vous de cette activité à peu près?
+[20:11 -> 20:16] J'ai aimé cette question facultative, notamment parce que j'avais peur que pas mal de gens
+[20:16 -> 20:17] ne nous ne se pas répondre.
+[20:17 -> 20:22] Oui, quand même, ces questions qui sont sans-être obligatoires sont en fait pas obligatoires.
+[20:22 -> 20:28] On peut se mettre du coup le sondage sans les avoir remplis, ce qui est volontaire parce que au final,
+[20:28 -> 20:31] si quelqu'un veut laisser une question blanche, ça ne me dérange pas.
+[20:31 -> 20:36] Et bien sûr, avec le système de score à la fin, ça me permet de voir les gens qui ont tapé le plus de textes.
+[20:36 -> 20:40] Des questions et facultatives, ce qui est peur que certaines personnes ne soient pas confortables
+[20:40 -> 20:42] pour partager leur revenu, c'est assez naturel.
+[20:42 -> 20:49] Ensuite, par les mois et de vos objets-tifs, donc si on va décrire plus précisément les objets-tifs
+[20:49 -> 20:51] qui sont une autre partie de document de positionnement,
+[20:51 -> 20:54] qu'est-ce que vous voudriez échanger ou améliorer dans votre situation actuelle?
+[20:54 -> 20:56] Donc là, on parle du problème ou du blocage.
+[20:56 -> 20:58] Pourquoi est-ce que ce objectif vous tienne à cœur?
+[20:58 -> 21:00] Comment est-ce que ça va changer votre vie?
+[21:00 -> 21:01] Qu'est-ce que ça vous apporter?
+[21:01 -> 21:03] Qu'est-ce que ça changera au quotidien?
+[21:03 -> 21:05] Quelle problème devait vous résoudre pour avancer vers ces objets-tifs?
+[21:05 -> 21:07] Quelle compétences de héros à cœur?
+[21:07 -> 21:12] Ici, oui, c'est une question où, si j'avais vraiment dû condenser mon sondage,
+[21:12 -> 21:14] j'aurais pu m'en passer.
+[21:14 -> 21:16] Je ne vois plus condenser ces deux questions.
+[21:16 -> 21:21] Je vous ai intéressé d'ajouter le concept de compétences.
+[21:21 -> 21:25] Ici, c'est pleiniez-vous, dites-moi ce que vous n'aimez pas dans votre vie.
+[21:25 -> 21:29] Ici, si vous deviez résoudre ces problèmes que vous avez,
+[21:29 -> 21:32] de quel compétences sur y vous besoin.
+[21:32 -> 21:34] C'est éventuellement superflu.
+[21:34 -> 21:36] Ici, encore une fois, j'avais une grosse base,
+[21:36 -> 21:39] dont je pouvais me permettre d'être un peu plus long dans mes questions.
+[21:39 -> 21:42] Vous avez déjà essayé des méthodes pour résoudre ces problèmes
+[21:42 -> 21:43] ou à cœur ces compétences.
+[21:43 -> 21:45] Si vous il est calme, les ont été les résultats.
+[21:45 -> 21:48] C'est encore une fois un élément qui va directement appliquable
+[21:48 -> 21:49] dans le document de positionnement.
+[21:49 -> 21:51] Si je rassemblais un panel de six frilances de haut niveau,
+[21:51 -> 21:53] quelle question est-ce que vous vous voyez que je leur pose?
+[21:53 -> 21:55] Une fois, je cherchais si mes blinds potes,
+[21:55 -> 21:57] les questions qu'elles ne leur avaient pas pensé,
+[21:57 -> 21:59] mais auxquelles les gens voudraient qu'on réponde,
+[21:59 -> 22:01] c'est des choses qui veulent notamment dans une page de ventes.
+[22:01 -> 22:04] Sur les lists et puces, sur l'ensemble des questions que les gens peuvent avoir,
+[22:04 -> 22:06] la question est différemment la dernière fois
+[22:06 -> 22:09] ou la question d'un fois, c'était quelle question avait vous pour moi sur la productivité.
+[22:09 -> 22:12] Ici, si on avait un panel de six frilances de haut niveau,
+[22:12 -> 22:13] quelle serait vos questions.
+[22:13 -> 22:15] Et là, je lui ai répondu, ce qui était vraiment instructive.
+[22:15 -> 22:18] Encore une fois, c'était une question où j'aurais pu m'en passer
+[22:18 -> 22:22] si j'avais eu une base d'audience qui était plus large.
+[22:22 -> 22:24] Et là, on avait la question que là, on aurait très clairement pu se passer
+[22:24 -> 22:27] et vous quelque chose d'autre à me dire totalement ouvert,
+[22:27 -> 22:29] c'est le plus ouvert qu'on puisse avoir.
+[22:29 -> 22:33] Et on a ramené des choses intéressantes qui se donnent ici.
+[22:33 -> 22:36] Mais parfois, on peut avoir quelqu'un qui a une poutre intéressante.
+[22:36 -> 22:38] Donc c'est pour ça que je l'ai mis ici,
+[22:38 -> 22:41] parce que je voulais aussi avoir pas mal de questions pour filtrer
+[22:41 -> 22:43] des gens qui étaient assez motivés.
+[22:43 -> 22:46] Ensuite, je rencontre un autre personne pour comprendre comment me vous aider
+[22:46 -> 22:48] si vous n'intéressez pas à ce que vous pouvez laisser sécher en vide,
+[22:48 -> 22:51] qu'il est autant d'essain mail, à évoluer un site web, LinkedIn, Malte ou autre,
+[22:51 -> 22:53] sur lequel on peut apprendre plus sur vos activités de fril.
+[22:53 -> 22:55] En tout cas, vous pouvez aller voir un petit peu le site des gens
+[22:55 -> 22:58] pour comprendre ce qu'ils font et mieux comprendre leur situation.
+[22:58 -> 23:01] C'est particulièrement intéressant si vous travaillez avec des gens qui ont un site web
+[23:01 -> 23:03] et vous pouvez faire des recherches sur chaque individu
+[23:03 -> 23:05] pour à la fois contextualiser leurs réponses
+[23:05 -> 23:08] et pour mieux comprendre la situation de l'individu moyen qui vous contacte.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, on va parler de comment créer et analyser un sondage. Donc pour commencer, il faut comprendre pourquoi est-ce qu'on fait un sondage, parce que un sondage c'est pas juste une chose que vous allez faire pour l'avoir fait, c'est une chose que vous allez faire pour un tirer de l'information très spécifique. Et en fait, vous allez réaliser que tous les sondages ne se valent pas. Certains sondages vont être extrêmement utiles et beaucoup de sondages peuvent être totalement inutiles et ne vous n'aient aucune information qui est exploitable. Donc pour ça, il faut comprendre que les deux objectifs qui vont être au centre de votre sondage c'est numéro un de comprendre en profondeur le besoin, c'est-à-dire la douleur, le blocage, les émotions, le désir, deuxièmeant, vous cherchez à comprendre le vocabulaire qui est utilisé par vos clients. Donc un sondage ne va jamais être un questionnaire à choix multiples, vous avez différentes cases que les gens peuvent cocher et ça ne va jamais être un moyen de valider vos idées préconçues. Donc si vous avez déjà une idée préconçue de ce que votre produit va être, il faut quand même faire un sondage qui va être neutre, qui va être très ouvert sur les problématiques des gens. N'allez jamais faire un sondage en disant, voilà mon idée, qu'est-ce que vous en pensez, qu'elle est votre avis là-dessus, est-ce que vous pensez que c'est une bonne idée de mauvaise idée? Parce que les réponses vont être totalement biaisées parce que vous avez donné comme input à la personne. Donc par exemple, puisque vous cherchez à observer le vocabulaire que les gens utilisent, si vous commencez par décrire leur problème et par cadrer les éléments de manière trop spécifique, les gens vont répondre dans le cadre que vous avez fixé, mais ça se trouve le cadre que vous avez fixé, la question que vous avez posée, la mainant dont vous avez formulé le problème, n'est pas la manière dont eux leur est formulée, mais vous ne le saurez jamais, puisque vous avez posé la question. Genéral, si vous posez une question, les gens entendent ces réponses à votre question et n'ont pas vous dire que vous posez la mauvaise question. Donc c'est pour ça qu'on va faire des questions qui vont être extrêmement générales et qui vont être ouverts, donc on va avoir un champ où les gens vont pouvoir écrire avec leur clavier et taper leurs réponses et on va leur pas mettre à deux exprimer dans leurs propres mots. Il y a deux questions clés qui vont être ressentes dans son âge. Premièrement, quel est le problème principal que vous rencontrez dans tel domaine et deuxièmement à quoi ressembleraient votre vie si vous pouvez résoudre ce problème? Donc la première question est pour objectif de comprendre comment est-ce que le prospect conceptualise son problème, son blocage. N°2, ça a pour objectif de comprendre comment est-ce que le prospect visualise la résolution de son problème et comment est-ce qu'il fantasme que sa vie serait différente si vous pouvez résoudre cette élément. Et ça, ça va être les deux éléments qui vont être au centre de votre argumentaire de ventre quand vous allez construire une page. De manière optionnelle, vous pouvez avoir une question qui est bien utile d'avoir de proposer la personne de vous laisser son email pour pouvoir être racontacté. L'idée ici, c'est que si vous êtes une personne qui vous donne une réponse particulièrement intéressante avec certains éléments qui vous semble pouvoir être au centre de votre position de valeur au centre, de votre page, c'est pas tout-il de poser plus de questions par email pour raconter la personne pour y en même imaginer, demander le numéro de téléphone et de rappeler les gens. Si vous voulez faire ce processus que je vous explique dans une future vidéo, d'autres questions qui sont potentielles dans son âge, si c'est vrai que le choix du nombre de questions dans son âge va largement être informé par le nombre de répondants que vous estimés pouvoir avoir. Plus vous estimé avoir de répondants, plus vous pouvez ajouter de questions et plus vous pouvez diminuer le taux de réponse à votre son âge. Plus vous êtes question, moins les gens répondent, mais inversement, certaines questions peuvent être utiles. Donc si vous avez de plus de questions, il faut comprendre que chaque question supplémentaire va faire diminuer votre taux de réponse. La question c'est donc est-ce que en rajoutant cette question-là, je vais avoir des informations qui vont être utiles par rapport à mon document de positionnement ou non? Et beaucoup de questions que vous pouvez poser et qui semblent bien sur le papier, si vous prenez quelques minutes pour vraiment réfléchir, qu'est-ce que vous allez apprendre de nouveau avec ces questions? Vous vous rendez compte que c'est soit redondant avec quelque chose d'autre, avec une question plus ouverte, plus large, comme les deux qu'on avait donné tout à l'heure, ou alors ça ne va pas vous apprendre quoi que ce soit, qui va être utile pour la rédaction de votre tunnel de leur. Donc dans ce cas, vous perdez des réponses pour ne pas avoir une question supplémentaire qui va être utile. Dans certains cas, je vais me permettre d'ajouter plus de questions si je sais que j'ai une base à mon sonage qui est tellement grande que à la limite, j'ai envie d'avoir moins de répondants mais d'avoir plus de questions de manière à ce que les gens qui répondent sont les gens qui sont vraiment très investis qui sont prêts à répondre à trois, cinq, six questions. Il y aura vraiment plus de six questions dans un sonage, mais vous pouvez faire un sonage avec deux questions ou même peut-être une seule question qui est dans ce cas-là sur la question numéro un, quelle est votre problème principale dans ce domaine. J'ajoute parfois une question à choix multiples en début de sonage, donc c'est la seule exception à ma règle uniquement des questions ouvertes qui a l'objectif de jouer sur le principe de cohérence. En fait, l'idée du principe de cohérence c'est que quand les gens ont commencé à faire un processus, ils ont tendance à aller à la fin de ce process. La plupart des gens qui arrivent sur un sondage, ferment le sondage, ça ne rien répondra, mais la plupart des gens qui commencent à répondre au sondage vont avoir tendance à arriver jusqu'au bout. Si vous avez une question dans la fois multiple, extrêmement simple, haut des marages, vous allez potentiellement pouvoir attirer les gens dans votre sondage avec une première question qui va prendre deux clics avec ensuite poser des questions ouvertes pour le coût être beaucoup plus utile, beaucoup plus importante pour vous, mais qui vont prendre un petit temps à rèdiger. Donc le fait d'avoir une seule question à choix multiple au départ, me forze vraiment réfléchir à ce que veut savoir, ça aussi l'avantage de permettre à segmenter les résultats. C'est-à-dire que si vous avez des clients qui sont peu de séments dans différentes catégories, avoir l'interaction entre une catécoupe, même aussi de filtrer vos réponses par catégorie, par exemple dans mon cas, je peux segmenter les gens qui vivent déjà de leur business en ligne, qui sont peut-être des gens qui ont plus d'argent, plus de budget pour un programme plus avancé. Je peux les segmenter pour voir si ils ont des problèmes particuliers qui ressortent, mais qui ne sont pas les mêmes que la masse des gens qui sont débutants. Un autre exemple de ça, c'est segmenter les gens qui ont déjà fait des démarches concrètes pour résoudre leurs problèmes. Par exemple, on a acheté de formation. Si vous avez un grand nombre de répondants et que vous voulez segmenter sur les catégories, peut-être que ça peut être important de mettre plus de poids sur les réponses des gens qui ont fait des gens une démarche concrète pour résoudre leurs problèmes. C'est pas quelque chose qui est aussi pertinent dans mon marché du web marketing, mais ça peut être intéressant dans d'autres marchés où il y a beaucoup de touristes. Je pense par exemple, un marché qui a un aspect de hobby, comme le golf, la photographie, où vous pouvez avoir beaucoup de gens qui sont intéressés dans le domaine, mais qui ne font pas de démarches concrètes pour s'améliorer, et des gens qui vont faire du coaching, qui vont acheter des formations, qui vont aller aux séminaires, et qui sont potentiellement les meilleurs clients. Dans ce cas-là, vous pourriez avoir une première question qui avait déjà fait une démarche pour résoudre vos problèmes. Oui, j'ai fait des suivis du contenu gratuit, oui, je suis du contenu payant, oui, j'étais à une conférence, j'ai pris un coach, etc. Et il y a un questionnaire qui s'est mal facile à répondre depuis que c'est très factuel, peut vous donner d'information concrète. Donc pas sur le marché, c'est-à-dire 23% des gens ont pris un coach. Ce n'est pas le grand intérêt, mais revanche, les gens qui investissent, ont tendance à avoir tel problème, ça par contre ça peut être intéressant. Si bien sûr, vous avez une base de répondant qui a l'origine suffisamment importante pour pouvoir s'augmenter, malgré ça, il faut comprendre que cette question fermait, restent, dans la grande majorité des cas, la question la moins utile de mon sondage. Donc je la mets par principe de courant, c'est jamais une seule, mais l'ensemble des éléments qui vont vraiment être utiles dans mon processus de rédaction de pages va venir de ces questions ouverte. Un autre chose, c'est que un sondage, ça peut être, vous en voyez un lien vers un sondage, avec des réponses, les gens répondent les répons de question, et ils vont cliquer sur le bouton sous-mettre le sondage, il faut recevrer les réponses que vous pouvez avoir dans un tableur. C'est possible de quelque chose de beaucoup plus informale, qui peut faire un sondage, uniquement en envoyant un email, et c'est quelque chose auxquels les gens peuvent répondre encore plus facilement, ça veut vous demander pas de mettre en passent un système de sondage, etc. Donc ici, je vais vous donner un exemple de ça. Ici, on a un email que j'ai envoyé pour faire un sondage sur ma formation, copywriter pro. Donc ici, on a le sondage en lui-même. Si une de ces phrases décrit votre situation, répondent à cet email et dites nous, numéro un, qu'est-ce que vous deviez devenir copywriter professionnel, et numéro deux, qu'est-ce qui vous bloque, ou vous a bloqué pour accomplir cet objectif. Donc ici, on a les deux questions, qui sont pour le coup inversé. Donc la question sur le blocage, comment c'est-ce, qu'il y a votre principale problème dans ce domaine, ici, on est sur un objectif précis, copywriter personnel, qu'est-ce qui vous bloque, ou vous a bloqué pour la complir? Et ici, je trouve ça intéressant de voir une formulation différente de la deuxième question, c'est-à-dire, en quoi est-ce que votre vie va changer si vous deveniez copywriter professionnel? Ici, je vous dis, qu'est-ce qui vous avait donné envie de devenir copywriter professionnel? C'est-à-dire, à quel moment, est-ce que vous êtes dit tiens, ça, c'est intéressant. Est-ce que vous avez entendu une interview avec un copywriter, est-ce que vous avez lu mon contenu sur le copywriting et vous êtes dit tiens, ça m'intéressera de faire ça de manière professionnelle? Quelle a été le déclencheur? Et qu'est-ce qui fait que vous visualisez que ça peut être une carrière qui est intéressante pour vous? Donc c'est une autre formulation, un autre angle différent sur la même question, mais qui est aussi plus spécifique. Donc ici, on a donc un email qui est envoyé uniquement aux gens qui sont client de certaines formations de marketing mayors, c'est un email très segmenté dans sa sille. Et c'est pour ça que je peux me permettre de mettre ces questions directement dans un email, pour savoir que si j'en voyais un tel email à l'ensemble de l'anisme marketing-manier, il aurait des centaines de réponses, ça serait très difficile à traiter. En revanche, l'avantage de faire ça sous forme d'un email, c'est que les gens pourront bien plus facilement vous répondez. Suite pour les gens ici, il aurait pour une numéro 1 et numéro 2. Personne d'animelle, vous pouvez avoir beaucoup moins de questions. Je pense que deux questions, c'est le grand maximum. Une variante de cette méthode qui est fortement recommandée, c'est d'ajouter enfin de votre email de bienvenue quand les gens rentrent sur votre séquence email, un email qui dit voilà, qu'il est votre principale problème, dans la thématique. Donc c'est la question numéro 1, la question du blocage. Ici, je mettrai probablement une seule question. Pour y avoir les deux questions dans l'animelle de bienvenue, et ça, comme ça, tous les personnes qui rentrent dans votre séquence, voient avoir l'occasion de vous expliquer pourquoi ce qui est sur entré et ça va être extrêmement informatif. Vous pouvez vous conseiller d'ajouter ça, si vous avez une séquence email automatisée. Donc à qui envoyez votre sondage, vous pouvez l'envoyer à votre liste générale, si possible, avec un message qui s'ignomante les gens que vous en a un besoin d'elle-même et d'origine, et là, je vais le montrer un exemple. C'est donc le sondage pour ma formation qui s'adresse aux frilances et on commence avec un petit texte qui explique que restent sa carte de frileance demandent de l'onglet entre plusieurs compétences, mais on a trouvé des clients potentiels qui ont du budget respect au intérieur. N°2, proposer une offert adaptée à leur besoin, N°3, les convaincre de faire confiance, N°4, bien faire votre travail, N°5, vous faire recommander à leurs collègues. Beaucoup de gens se lents sur frileance, car ils disent des excellents, à l'étape numéro 4, ils font bien leur travail. Vous êtes bon dans votre domaine, et vous voulez exercer plus librement. Mais si vous ne maîtrisez pas le reste, vous devez travailler pour moins cher que ce que vous méritez. Et vous galérer en parlance pour trouver ce que vous demandez à l'avance pour trouver ce que vous demandez. Ça tombe bien la spécialité de marketing-magnas et de vous montrer comment mieux vendre. Mon prochain projet c'est de créer un système marketing complet pour aider les frilances à vendre leurs services. Comme toujours, il y aura du contenu gratuit et aussi une formation de payante pour ceux qui veulent être accompagnés individuellement. Est-ce que ça vous intéresse ? Si oui, je suis que le d'avoir votre avis, cliquez ici pour répondre à mon son âge rapide, réservez au frileance. Je dirais à chaque réponse en détail et je vais répondre dans le futur vidéo, email ou podcast. À bientôt, c'est à nous. Donc ici, vous avez un texte qui est déjà assez clair sur ce que je veux apporter aux gens. Vous remarquez que le document de positionnement va être beaucoup plus précis que ça. Et donc ça, c'est quelque chose que je fais avant même d'avoir un sondage et je suis qu'il n'y a pas quand même d'expliquer que un frileance a différents problèmes, veut se vendre plus cher, veut trouver plus de clients. Ça, je suis bien sûr, je suis capable de le dire. Avant même d'avoir fait le document de positionnement. Ici, ce que je vais faire, c'est comprendre exactement le vocabulaire que les gens utilisent, comprendre que ce ne serait pas un problème, comment ce qui priorise, c'est problématique. Donc une fois que les gens ont lu cette idée, ils comprennent que l'objet du projet, c'est de créer un système marketing à destination des frilances. Donc les gens qui sont intéressés par ça vont cliquer sur le lien. Vous pouvez envoyer un sondage de t'amant frais, on dit en voilà, cliquer sur le sondage pour m'aider. Mais c'est mieux d'ouvrir la porte sur une valeur que vous allez pouvoir apporter aux gens et expliquer que vous apporter une certaine valeur, ça peut être défis de manière assez large, comme ça l'a ici. Dans tous les cas, vous explique aux gens que le sondage vous permet de mieux les aider et aussi vous permettez aux gens qui sont intéressés par le sujet de s'accrocher. Ils sont seulement origés comme un email qui propose un contenu avec une accroche, avec une mécanisation, une petite mécanisation et avec un appel à l'action. Donc ça permet de diriger les gens qui sont frilances et qui sont intéressés pour trahir moi sur le sondage. Il peut arriver d'envoyer un sondage exclusivement à mes clients existants, c'est à moi le cas de l'immélico n'a vu tout à l'heure pour la formation copywriting-magnat. C'était aussi le cas dans son âge que j'avais fait sur la formation et la méthode des 90 jours. Dans ce cas, c'était principalement une raison de faciliter le traitement des informations. J'avais que les meilleures éponses sur l'expérience des gens qui ont déjà acheté une formation chez vous. Et si vous avez déjà une grande base de clients et que vous n'avez pas envie de passer des jours et des jours à trier un sondage sur l'ensemble de votre base de personnes qui sont inscrites à votre liste email, dans ce cas où vous pouvez s'églouter en vrai uniquement avec vos clients existants. C'est mon cas parce que je vais avoir des centaines de réponses par sondage dans tous les cas. Donc sur une base de clients, si j'ai une petite centaine ou une 60 centaines de réponses, c'est déjà largement suivant pour mes besoins. Donc je ne sais pas plus de réponses que ça. Et donc je le facilite de traitement en allant directement si les gens me donnaient les réponses les plus qualitatives et les plus pertinentes, puisqu'ils ont déjà démontré qu'ils étaient intéressés par acheter mes formations. La question, c'est que si vous n'avez pas de liste email, vous pouvez faire un sondage sans avoir de liste. La réponse n'est probablement pas. Vous pouvez bien sûr faire le sondage techniquement et faire les questions, radiger les questions. Le problème, c'est que ce serait extrêmement compliqué d'avoir des réponses qui seront pertinentes à ce sondage. Et généralement, un sondage ne vaut que si l'audience est bien qualifiée et bien ciblée. Et à faire un sondage et le poster sur LinkedIn, le processur des groupes Facebook, en mode random, vous allez avoir des réponses de très mauvaise qualité, de gens vont ne s'aider pas si elles sont qualifiées, vous ne s'aurez pas rien sur ces gens. Églobilement, ces réponses ne seront pas vraiment utiles. Donc si vous n'avez absolument aucune audience, vous pouvez s'avis parcher directement sur internet avec le prostitut qu'on a vu plutôt dans les vidéos, plutôt que d'essayer de faire un sondage et de l'envoyer. Je ne sais pas. Maintenant comment on peut analyser les réutats de votre sondage. C'est assez simple. Très concrètement, vous allez utiliser la fonction survey, donc le fonction sondage de Google Docs, ou alors vous pouvez utiliser un petit sondage que vous voulez, plein de études sondages qui existent, et exportez le donné dans un Google Doc depuis votre outil. Donc vous a généralement avoir un tableur. Donc l'idée c'est que vous allez pouvoir trier les sondages par longueur de réponse. C'est partiellement utile si vous avez de très nombreuses réponses et vous n'êtes pas sûr de pouvoir trier toute la réponse ou vous voulez vraiment pouvoir passer dans votre première journée ou dans votre première heure, votre temps sur la réponse qui sont les plus engagés. Ici, la formulae utilisée c'est LUN, entre parenthèse de la case et donc si on fait une addition qui pourrait être calculée à longueur totale de la réponse. Donc LUN est une formulae qui est le cul de nombre de signe dans une certaine réponse. Il hypothèse qui est fatiguée, c'est que plus les gens vont taper et plus les gens vont répondre. Une réponse qui est longue à votre question plus la réponse est engagée. Et bien sur les gens qui vont répondre en une phrase, c'est pas forcément extrêmement intéressé par le sujet. Ils vont répondre vite fait. Les gens qui vont vous faire une longue réponse avec beaucoup de détails et avec beaucoup d'émotions, c'est un réponse qui sont plus utiles. Donc généralement, la longueur d'une réponse est par un mauvais proxy pour évaluer l'engagement de la personne et la pertinence de la réponse et le niveau de détails que vous allez avoir. Donc vous pouvez décider de commencer par la réponse et de terminer par la réponse des gens qui vous ont tapé trois mots dans la case qu'elles et votre problème. Je suis malheureux. Et à l'envers des gens qui vont vous expliquer l'ensemble de leur histoire de vie qui quelque chose qui est beaucoup plus juteur, matière de document de positionnement. Vous allez ensuite lier à la réponse. Énermange conseil de lier à la réponse individu par individu. Non, pas réponse par réponse comme ça. Vous avez l'ensemble de la vision sur la personne et vous allez copier coller tous les éléments qui vous semblent intéressants dans le document que vous pouvez appeler, note sur le sondage. Donc si vous pouvez copier coller les éléments à la suite en vraie, pour avoir tous leurs documents, vous pourrez plus tard le travail de réorganiser les choses dans le document de positionnement notamment. Ce que vous allez voir ici, c'est que il y a des thèmes qui reviennent dans les questions très souvent et une fois que vous avez copi collé tous ces éléments sur votre document note sur le sondage. S'entre d'organisation, vous allez pouvoir relire et remarquer attirer à beaucoup de personnes qui mentionnent tel problème. C'est vraiment la chose qui revient le plus souvent et que je vais mettre en préminant dans mon document de positionnement. Le document de positionnement c'est donc la dernière étape. Vous allez synthétiser tous les résultats, c'est quelque chose qu'on verra un peu plus tout à l'heure. Quequeque exemple de sondage que j'ai fait mon business dernièrement pour illustrer ces idées et la manière dont il y a comme une flexibilité dans la rédaction du sondage en lui-même. Ici on est bien sûr dans le outil de sondage de Google Doc. Le premier sondage, c'est le sondage sur la productivité. Avec, vous voyez, trois pages de question. Donc la manière dont ça se présente ici, c'est que les gens vont avoir une première question et ils vont cliquer sur suivant pour aller à la question suivante. Si il y a trois pages de question, la première page est bien sûr, c'est question fermée qui va servir à enclencher le sondage avec un principe de cohérence, qui est sur facultatif, vous pourriez vous en passer. On a ensuite ici trois questions obligatoires. À quel moment, est-ce que vous sentez le plus productif et le moins productif? N'hésitez pas à décrire précédemment votre situation. Je veux comprendre votre situation personnelle. Il y a des questions qui sont un peu particulières, qui apport objectif de comprendre vraiment qu'est-ce que c'est que la productivité? Parce que le concept de productivité, c'est un concept qui est assez vague. C'est un concept qui est assez abstrait en fait. Qu'est-ce que c'est qu'elle productif? Qu'est-ce que vous pensez qu'elle n'y est, ce que vous avez dans votre tête, quand vous dites que je suis productif ou je ne suis pas productif? Et pour être encore plus concret ici, pour éleciter des exemples précis de la vie des gens, je me sens productif quand je me lève tôt le matin, je me sens pas productif. Quand il est 18h et je sens que j'ai encore du travail, mais je suis fatigué, j'ai cherché à se comprendre les situations précises de la vie des gens dans laquelle ils vont se sentir productif et pas productif. C'est un permettre de comprendre comment est-ce que dans ma page, je vais pouvoir enclencher cette visualisation de qu'est-ce que c'est qu'elle productif? Concretement, n'hésitez pas à décrire précédemment votre situation. Je veux comprendre votre situation personnelle. Deuxième question, quelle problème au blocage vous empêche de devenir plus productif? C'est la question standard sur le blocage, n'ayez pas peur de rentrer dans les détails. Encore une fois, j'encourage les gens à me donner des détails et me raconter leur vie. Ensuite, à quoi ressemblerai votre vie, si vous pouvez prendre une pilule magique, qui vous rendrait instantanément ultra productif? Encore une fois, la question classique de à quoi ressemblerai votre vie, si vous pouvez résoudre ce problème? La formulation de la pilule magique ou de si vous pouvez en un claque mandoir résoudre ce problème, c'est intéressant parce que ça incite une visualisation particulière. C'est-à-dire si vous aviez une pilule magique, c'est un scénario. Et qu'est-ce que vous avez dans votre tête comme image, comme visualisation, pour imaginer que vous êtes devenu ultra productif et qu'est-ce que vous va changer dans votre vie? Ici, on a ensuite deux questions facultatives. A vous des questions que vous me posez sur la produtivité, la organisation ou la mentalité entreprondariale. Donc ça, c'est une question un peu plus ouverte, mais j'étais heureux de voir si il y avait des éléments que j'avais pas pensés que je pouvais traiter des angles qui n'avaient pas envisagés sur la manière dont les gens envisagés la produtivité, encore une fois très, très ouverte et facultative. Et ensuite, je recoudaque de certaines personnes parmi, ils pourraient comprendre comment vous aider. Si cela vous intéresse, laissez-moi votre email. Ici, on a un deuxième sondage qui a fait pré-lui d'informations pour les freelances. On a donc ici quatre pages et on a beaucoup plus de questions. Donc ici, je suis 250 frépons, malgré le nombre de questions. En fait, c'est un sondage qui a pour le coup été envoyé sur l'ensemble de ma liste. Le sondage freelance avait uniquement été envoyé. Par exemple, le sondage productivité avait uniquement été envoyé aux gens qui étaient clients. Ici, le sondage avait envoyé sur l'ensemble de la liste, mais à un autre, c'est un peu plus de questions pour les gens qui étaient prêts à répondre à un sondage un peu plus. On ne sait pas forcément conseiller si vous avez une petite liste. Vous pouvez être plus conci dans vos questions et avoir 80% du résultat. Première question, encore une fois le système de la question fermée. Quelle option décrit le mieux de votre situation actuelle? Je vis mon activité freelance. Je n'ai rien de partie de ma audience freelance, mais pas encore tout. Je me suis lancé, mais je n'en ai pas encore beaucoup d'argent. Je ne suis pas encore lancé. Ici, l'idée, c'est de pouvoir segmenter les freelances qui se sont lancés, des freelances qui ne sont pas lancés et de faire entrer les gens plus simplement dans le sondage. Ici, on a des questions plus précises sur là où vous en êtes. Et vous verrez que ça c'est un élément central du document de positionnement que vous allez remplir à la fin. Donc depuis combien de temps, faites-vous du freelancing? Quelle est votre domain de spécialité facultative? Quelle niveau de revenu? T'as-vous de cette activité à peu près? J'ai aimé cette question facultative, notamment parce que j'avais peur que pas mal de gens ne nous ne se pas répondre. Oui, quand même, ces questions qui sont sans-être obligatoires sont en fait pas obligatoires. On peut se mettre du coup le sondage sans les avoir remplis, ce qui est volontaire parce que au final, si quelqu'un veut laisser une question blanche, ça ne me dérange pas. Et bien sûr, avec le système de score à la fin, ça me permet de voir les gens qui ont tapé le plus de textes. Des questions et facultatives, ce qui est peur que certaines personnes ne soient pas confortables pour partager leur revenu, c'est assez naturel. Ensuite, par les mois et de vos objets-tifs, donc si on va décrire plus précisément les objets-tifs qui sont une autre partie de document de positionnement, qu'est-ce que vous voudriez échanger ou améliorer dans votre situation actuelle? Donc là, on parle du problème ou du blocage. Pourquoi est-ce que ce objectif vous tienne à cœur? Comment est-ce que ça va changer votre vie? Qu'est-ce que ça vous apporter? Qu'est-ce que ça changera au quotidien? Quelle problème devait vous résoudre pour avancer vers ces objets-tifs? Quelle compétences de héros à cœur? Ici, oui, c'est une question où, si j'avais vraiment dû condenser mon sondage, j'aurais pu m'en passer. Je ne vois plus condenser ces deux questions. Je vous ai intéressé d'ajouter le concept de compétences. Ici, c'est pleiniez-vous, dites-moi ce que vous n'aimez pas dans votre vie. Ici, si vous deviez résoudre ces problèmes que vous avez, de quel compétences sur y vous besoin. C'est éventuellement superflu. Ici, encore une fois, j'avais une grosse base, dont je pouvais me permettre d'être un peu plus long dans mes questions. Vous avez déjà essayé des méthodes pour résoudre ces problèmes ou à cœur ces compétences. Si vous il est calme, les ont été les résultats. C'est encore une fois un élément qui va directement appliquable dans le document de positionnement. Si je rassemblais un panel de six frilances de haut niveau, quelle question est-ce que vous vous voyez que je leur pose? Une fois, je cherchais si mes blinds potes, les questions qu'elles ne leur avaient pas pensé, mais auxquelles les gens voudraient qu'on réponde, c'est des choses qui veulent notamment dans une page de ventes. Sur les lists et puces, sur l'ensemble des questions que les gens peuvent avoir, la question est différemment la dernière fois ou la question d'un fois, c'était quelle question avait vous pour moi sur la productivité. Ici, si on avait un panel de six frilances de haut niveau, quelle serait vos questions. Et là, je lui ai répondu, ce qui était vraiment instructive. Encore une fois, c'était une question où j'aurais pu m'en passer si j'avais eu une base d'audience qui était plus large. Et là, on avait la question que là, on aurait très clairement pu se passer et vous quelque chose d'autre à me dire totalement ouvert, c'est le plus ouvert qu'on puisse avoir. Et on a ramené des choses intéressantes qui se donnent ici. Mais parfois, on peut avoir quelqu'un qui a une poutre intéressante. Donc c'est pour ça que je l'ai mis ici, parce que je voulais aussi avoir pas mal de questions pour filtrer des gens qui étaient assez motivés. Ensuite, je rencontre un autre personne pour comprendre comment me vous aider si vous n'intéressez pas à ce que vous pouvez laisser sécher en vide, qu'il est autant d'essain mail, à évoluer un site web, LinkedIn, Malte ou autre, sur lequel on peut apprendre plus sur vos activités de fril. En tout cas, vous pouvez aller voir un petit peu le site des gens pour comprendre ce qu'ils font et mieux comprendre leur situation. C'est particulièrement intéressant si vous travaillez avec des gens qui ont un site web et vous pouvez faire des recherches sur chaque individu pour à la fois contextualiser leurs réponses et pour mieux comprendre la situation de l'individu moyen qui vous contacte.

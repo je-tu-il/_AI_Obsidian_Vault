@@ -1,0 +1,46 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.960
+on va pouvoir installer aussi Cloud, donc version Cloud sur Desktop, donc sur ordinateur,
+
+2
+00:00:05.960 --> 00:00:11.720
+pour avoir accès justement à Cloud Code. Donc pour ce faire, vous allez vous rendre ici dans
+
+3
+00:00:11.720 --> 00:00:21.719
+votre barre de recherche, et on va taper ici Cloud Code Desktop. Alors on va prendre Télécharger
+
+4
+00:00:21.719 --> 00:00:26.639
+Cloud, normalement on va tomber sur le bon lien, voilà, et ici vous allez pouvoir télécharger
+
+5
+00:00:26.639 --> 00:00:32.479
+pour Windows Cloud justement, et on va avoir accès à Cloud Cowork et Cloud Code ici, qui sont
+
+6
+00:00:32.479 --> 00:00:40.400
+des modes avancés pour Cloud. Donc je vous laisse ici télécharger, donc ici Cloud Desktop, Visual
+
+7
+00:00:40.400 --> 00:00:46.080
+Studio Code et Node.js, et on va pouvoir ensuite travailler et se retrouver directement dans
+
+8
+00:00:46.080 --> 00:00:51.880
+l'application ordinateur de Cloud. Donc ce qu'il faut comprendre, c'est que tout au long de cette
+
+9
+00:00:51.880 --> 00:00:57.279
+formation sur Cloud Code, on va ouvrir le terminal directement à l'intérieur de Visual Studio Code,
+
+10
+00:00:57.279 --> 00:01:03.240
+et pour cela donc il va nous suffire de cliquer en fait sur l'onglet Terminal en haut de notre
+
+11
+00:01:03.240 --> 00:01:09.919
+écran, Nouveau Terminal, et c'est ici qu'on va utiliser ensuite pour créer notre application.
+

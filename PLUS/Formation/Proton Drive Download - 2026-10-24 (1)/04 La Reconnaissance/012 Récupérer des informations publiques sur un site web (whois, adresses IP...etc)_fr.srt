@@ -1,0 +1,760 @@
+1
+00:00:00,000 --> 00:00:05,000
+Parlons à présent des informations que l'on peut récupérer sur un site web dans le cadre de la reconnaissance,
+
+2
+00:00:05,000 --> 00:00:07,000
+et cela de façon publique.
+
+3
+00:00:07,000 --> 00:00:10,000
+En premier lieu, on va parler des fameux enregistrements.
+
+4
+00:00:10,000 --> 00:00:14,000
+Oui, oui signifie en anglais qui est.
+
+5
+00:00:14,000 --> 00:00:19,000
+Le service permet de récupérer des informations sur le ou les propriétaires d'un nom de domaine.
+
+6
+00:00:20,000 --> 00:00:25,000
+Ces enregistrements, oui, contiennent notamment la date de mise en place du nom de domaine, les divers
+
+7
+00:00:25,000 --> 00:00:27,000
+contacts techniques, voire même des adresses email.
+
+8
+00:00:28,000 --> 00:00:33,000
+Le service est donc public et il suffit de faire ce que l'on appelle une requête wizz envers le nom
+
+9
+00:00:33,000 --> 00:00:37,000
+de domaine en question pour obtenir des informations à son sujet.
+
+10
+00:00:37,000 --> 00:00:41,000
+Et forcément, vu que ces informations sont publiques mais qu'elles peuvent comporter des coordonnées
+
+11
+00:00:41,000 --> 00:00:47,000
+privées, elles peuvent être utilisées par des spammeurs ou autres individus malveillants pour s'adonner
+
+12
+00:00:47,000 --> 00:00:48,000
+à des activités malveillantes.
+
+13
+00:00:49,000 --> 00:00:55,000
+Du coup, les enregistrements ou ils deviennent de plus en plus protégés et anonymisés, ce qui complique
+
+14
+00:00:55,000 --> 00:00:57,000
+notre tâche de la reconnaissance.
+
+15
+00:00:57,000 --> 00:01:02,000
+Il faut cependant comprendre que l'anonymat relative concerne les recherches publiques, mais pas les
+
+16
+00:01:02,000 --> 00:01:02,000
+recherches.
+
+17
+00:01:02,000 --> 00:01:07,000
+Suite à des réquisitions judiciaires auprès des services d'enregistrement des noms de domaine ou auprès
+
+18
+00:01:07,000 --> 00:01:12,000
+des hébergeurs qui peuvent à tout moment divulguer les informations en leur possession, une réquisition
+
+19
+00:01:12,000 --> 00:01:17,000
+judiciaire est un mécanisme prévu par le code de procédure pénale permettant aux officiers de police
+
+20
+00:01:17,000 --> 00:01:23,000
+d'obtenir des éléments précis sur un client d'une société par exemple, mais aussi sur un membre d'un
+
+21
+00:01:23,000 --> 00:01:29,000
+site ou peu importe, et la société ciblée est dans l'obligation de fournir ces informations, sans
+
+22
+00:01:29,000 --> 00:01:30,000
+quoi elle peut être punie.
+
+23
+00:01:30,000 --> 00:01:35,000
+OK, alors voyons un exemple de requête Wiz envers le nom de domaine google fr.
+
+24
+00:01:35,000 --> 00:01:41,000
+Je l'ai fait ici et j'utilise pour cela l'un des nombreux services houes en ligne qui s'appelle ici
+
+25
+00:01:41,000 --> 00:01:42,000
+Domain Tools com.
+
+26
+00:01:42,000 --> 00:01:46,000
+Comme le lien est comme toujours en ressources additionnelles.
+
+27
+00:01:46,000 --> 00:01:52,000
+On nous dit donc que l'entreprise ayant enregistré le nom de domaine est Google Ireland Holding et on
+
+28
+00:01:52,000 --> 00:01:55,000
+a donc déjà un premier élément sur l'entreprise en question.
+
+29
+00:01:55,000 --> 00:01:57,000
+Elle est basée en Irlande.
+
+30
+00:01:57,000 --> 00:02:02,000
+On nous donne le registrar qui est la société utilisée pour enregistrer le nom de domaine.
+
+31
+00:02:04,000 --> 00:02:05,000
+On a le statut.
+
+32
+00:02:05,000 --> 00:02:12,000
+On a également la date de création du nom de domaine en 2000 donc et on nous dit qu'il expire en 2020.
+
+33
+00:02:12,000 --> 00:02:14,000
+En fait, les noms de domaine expirent régulièrement.
+
+34
+00:02:14,000 --> 00:02:19,000
+Pour éviter qu'une seule personne achète tous les domaines d'Internet, il faut donc payer régulièrement
+
+35
+00:02:19,000 --> 00:02:22,000
+son nom de domaine pour en garder la propriété.
+
+36
+00:02:22,000 --> 00:02:26,000
+En l'occurrence, en 2020, il sera renouvelé pour un, deux, cinq, voire dix ans.
+
+37
+00:02:27,000 --> 00:02:31,000
+On a ensuite les serveurs de noms qui font partie du système DNS dont on parlera plus tard.
+
+38
+00:02:32,000 --> 00:02:33,000
+On a les contacts techniques.
+
+39
+00:02:33,000 --> 00:02:38,000
+En l'occurrence, ici, c'est une personne de l'entreprise, Marc Monitor, qui reçoit les éventuelles
+
+40
+00:02:38,000 --> 00:02:40,000
+demandes ou aux requêtes judiciaires.
+
+41
+00:02:40,000 --> 00:02:44,000
+Vous voyez d'ailleurs que l'adresse email n'est pas cliquable pour justement éviter le spam.
+
+42
+00:02:45,000 --> 00:02:49,000
+On a également une adresse IP ici avec la géolocalisation du serveur en question.
+
+43
+00:02:50,000 --> 00:02:54,000
+Si je descend encore un peu, on peut voir les données brutes avec davantage d'informations sur les
+
+44
+00:02:54,000 --> 00:02:57,000
+contacts techniques et administratifs.
+
+45
+00:02:57,000 --> 00:03:03,000
+Et regardez ici on y voit l'adresse de domiciliation de Google Irlande avec un numéro de téléphone et
+
+46
+00:03:03,000 --> 00:03:06,000
+même une adresse de contacts de quelqu'un chez Google.
+
+47
+00:03:06,000 --> 00:03:12,000
+J'ai fait la même chose ici avec le nom de domaine ci bérigny com ou vous y voyez cette fois des adresses
+
+48
+00:03:12,000 --> 00:03:15,000
+c o w o dans les contacts.
+
+49
+00:03:15,000 --> 00:03:20,000
+Ce sont en fait des adresses anonymisées par OVH grâce à son service d'anonymisation.
+
+50
+00:03:20,000 --> 00:03:26,000
+Oui, l'idée étant encore une fois d'éviter la récupération des données sensibles à travers les noms
+
+51
+00:03:26,000 --> 00:03:26,000
+de domaine.
+
+52
+00:03:26,000 --> 00:03:33,000
+Vous pouvez donc y voir une recherche réussie et une protection dans la foulée par rapport à cette recherche
+
+53
+00:03:33,000 --> 00:03:33,000
+d'informations.
+
+54
+00:03:34,000 --> 00:03:38,000
+Le service utilisé ici s'appelle OVH, Wizz of Piscator ou puisque Exchange.
+
+55
+00:03:39,000 --> 00:03:43,000
+Mais différents hébergeurs proposent différents services de noms différents.
+
+56
+00:03:43,000 --> 00:03:49,000
+Bien on continue avec deux utilitaires réseaux qui sont ping et Traceroute ping.
+
+57
+00:03:49,000 --> 00:03:51,000
+Vous l'avez déjà vu précédemment dans le cours?
+
+58
+00:03:51,000 --> 00:03:56,000
+C'est un utilitaire pour tester la connectivité réseau entre deux équipements.
+
+59
+00:03:56,000 --> 00:04:02,000
+Il nous permettra donc de savoir si telle ou telle machine est en ligne à un moment donné, tandis que
+
+60
+00:04:02,000 --> 00:04:07,000
+traceroute lui permet de voir par ou passent les paquets réseau pour atteindre une machine.
+
+61
+00:04:07,000 --> 00:04:13,000
+On va donc voir le chemin qu'il emprunte et pour cela, Traceroute utilise en fait les délais d'expiration,
+
+62
+00:04:13,000 --> 00:04:21,000
+les TTL dans les paquets pour faire expirer les connexions à chaque routeur emprunté et chaque connexion
+
+63
+00:04:21,000 --> 00:04:24,000
+expirée à un routeur donné nous renvoie la localisation de celui ci.
+
+64
+00:04:25,000 --> 00:04:30,000
+On fait donc expirer le paquet au premier routeur, on obtient sa localisation ou du moins son adresse
+
+65
+00:04:30,000 --> 00:04:30,000
+IP.
+
+66
+00:04:31,000 --> 00:04:36,000
+On fait ensuite expirer le paquet au deuxième routeur, on prend sa localisation également et ainsi
+
+67
+00:04:36,000 --> 00:04:40,000
+de suite jusqu'à la destination, c'est à dire jusqu'à l'adresse IP finale.
+
+68
+00:04:40,000 --> 00:04:46,000
+Les différentes localisations reçues nous donnent donc un chemin indicatif physique vers la localisation
+
+69
+00:04:46,000 --> 00:04:52,000
+du serveur final que l on a ciblé, et cela grâce aux routeurs intermédiaires qui ont donc partagé leur
+
+70
+00:04:52,000 --> 00:04:53,000
+localisation.
+
+71
+00:04:53,000 --> 00:04:55,000
+On va voir un exemple de ces deux utilitaires.
+
+72
+00:04:55,000 --> 00:04:58,000
+Je me retrouve donc dans Kali pour tester un ping.
+
+73
+00:04:58,000 --> 00:04:59,000
+Je tape la commande.
+
+74
+00:04:59,000 --> 00:05:02,000
+Ping et j'ai copié l'adresse IP de Gogol.
+
+75
+00:05:02,000 --> 00:05:04,000
+Récupéré dans les enregistrements Windows.
+
+76
+00:05:04,000 --> 00:05:05,000
+Précédent.
+
+77
+00:05:05,000 --> 00:05:11,000
+Je la lance donc je vais juste un petit peu attendre et je peux appuyer sur control c pour arrêter la
+
+78
+00:05:11,000 --> 00:05:12,000
+commande ping.
+
+79
+00:05:12,000 --> 00:05:14,000
+Alors que nous dit cette commande?
+
+80
+00:05:14,000 --> 00:05:18,000
+Il vient de nous dit qu'on a envoyé six paquets.
+
+81
+00:05:18,000 --> 00:05:25,000
+Les six ont été reçus, il y a eu 0 % de perte et on a ensuite des détails sur les milli secondes.
+
+82
+00:05:25,000 --> 00:05:31,000
+Comme vous pouvez le voir, cette commande nous dit ici que la machine répond bien sur le réseau et
+
+83
+00:05:31,000 --> 00:05:35,000
+plus particulièrement qu'elle prend environ 150 milli secondes pour nous répondre.
+
+84
+00:05:35,000 --> 00:05:43,000
+Cet indice est utile pour justement savoir que la machine est plutôt éloignée physiquement de la mienne,
+
+85
+00:05:43,000 --> 00:05:46,000
+ce qui pourrait correspondre à effectivement une adresse aux États-Unis.
+
+86
+00:05:47,000 --> 00:05:54,000
+Car si il s'agissait d'un serveur en France ou même en Europe, on aurait probablement ici eu 50 millisecondes,
+
+87
+00:05:54,000 --> 00:05:55,000
+mais non pas 150.
+
+88
+00:05:55,000 --> 00:05:59,000
+Quoi qu'il en soit, on a donc deux informations avec cette commande ping, la machine répond et la
+
+89
+00:05:59,000 --> 00:06:01,000
+machine est plutôt éloignée.
+
+90
+00:06:02,000 --> 00:06:04,000
+Faisons la même chose mais avec un traceroute.
+
+91
+00:06:04,000 --> 00:06:09,000
+Pour cela, je vais d'abord peut être nettoyer le terminal control L.
+
+92
+00:06:09,000 --> 00:06:11,000
+Puis on tape traceroute.
+
+93
+00:06:18,000 --> 00:06:21,000
+Et voyez qu'ici il a les étapes qui s'affichent un, deux, trois, quatre, cinq, six, sept, huit,
+
+94
+00:06:21,000 --> 00:06:26,000
+neuf, jusqu'à quatorze ou on voit les sauts entre les routeurs.
+
+95
+00:06:26,000 --> 00:06:30,000
+Alors là, l'outil ne date pas beaucoup parce qu'il ne fait pas vraiment de résolution d'adresse IP
+
+96
+00:06:30,000 --> 00:06:31,000
+en nom de domaine à part la dernière.
+
+97
+00:06:31,000 --> 00:06:35,000
+Vous voyez ici le tout dernier saut à cette adresse IP là.
+
+98
+00:06:36,000 --> 00:06:41,000
+Et bien on a un indice ici qui est qu'à Seattle, donc l'adresse IP serait bien en ce moment même à
+
+99
+00:06:41,000 --> 00:06:47,000
+Seattle plutôt que à New York ou je ne sais ou on a réussi à préciser la géolocalisation grâce à cet
+
+100
+00:06:47,000 --> 00:06:47,000
+outil.
+
+101
+00:06:47,000 --> 00:06:53,000
+Et ça, ce sont les divers routeurs qui qui sont sur le réseau et qui sont probablement eux en Amérique.
+
+102
+00:06:53,000 --> 00:06:57,000
+Et les premiers ici correspondent à des adresses IP de routeurs en France.
+
+103
+00:06:57,000 --> 00:07:02,000
+À partir de ma machine locale 192.100 768 ici.
+
+104
+00:07:02,000 --> 00:07:05,000
+Alors bien sûr, on pourrait ensuite taper ces adresses IP sur IP.
+
+105
+00:07:05,000 --> 00:07:09,000
+Location du net comme je l'ai fait auparavant, pour essayer de trouver précisément la localisation
+
+106
+00:07:09,000 --> 00:07:14,000
+de chacun de ces serveurs, de ces routeurs pour ainsi établir sur la carte le chemin.
+
+107
+00:07:14,000 --> 00:07:16,000
+Par exemple ici si je prends cette adresse IP.
+
+108
+00:07:19,000 --> 00:07:24,000
+Vous voyez qu'on est déjà soit en Virginie, ici, soit à New York.
+
+109
+00:07:24,000 --> 00:07:25,000
+On est déjà aux États-Unis.
+
+110
+00:07:26,000 --> 00:07:30,000
+Cela me permet de faire à présent directement le point avec la géolocalisation.
+
+111
+00:07:30,000 --> 00:07:35,000
+Car systématiquement, lorsqu'on parle de tracer un site ou une personne en ligne, on mentionne la
+
+112
+00:07:35,000 --> 00:07:37,000
+géolocalisation d'une adresse IP.
+
+113
+00:07:38,000 --> 00:07:42,000
+Il faut savoir pour commencer qu'il est facile d'obtenir la géolocalisation de n'importe quelle adresse
+
+114
+00:07:42,000 --> 00:07:48,000
+IP, mais que sa géolocalisation est estimée, c'est à dire qu'il n'est pas possible d'avoir l'adresse
+
+115
+00:07:48,000 --> 00:07:51,000
+précise ou se situe telle ou telle adresse IP.
+
+116
+00:07:51,000 --> 00:07:54,000
+J'ai pour cela le site IP Location net.
+
+117
+00:07:55,000 --> 00:07:58,000
+C'est l'un des sites permettant de géolocaliser une adresse IP donnée.
+
+118
+00:07:58,000 --> 00:08:03,000
+Je lui ai fourni l'adresse IP de Google récupérée via l'enregistrement Wiz précédent et vous pouvez
+
+119
+00:08:03,000 --> 00:08:08,000
+voir que ce site utilise diverses bases de données avec des informations pourtant très différentes.
+
+120
+00:08:09,000 --> 00:08:11,000
+Ici, on nous dit que l'adresse IP est californienne.
+
+121
+00:08:12,000 --> 00:08:17,000
+Ici, on nous dit qu'elle est à Seattle et là à New York, de l'autre côté des Etats-Unis.
+
+122
+00:08:17,000 --> 00:08:21,000
+En fait, si le service de géolocalisation fonctionne, notamment en faisant des traceroute comme on
+
+123
+00:08:21,000 --> 00:08:23,000
+vient de le voir, et ils font cela régulièrement.
+
+124
+00:08:23,000 --> 00:08:28,000
+Du coup, il est possible que des changements d'infrastructure réseau ou de propriétaires de serveurs
+
+125
+00:08:28,000 --> 00:08:32,000
+possédant ces adresses IP ont engendré ces changements de localisation.
+
+126
+00:08:32,000 --> 00:08:36,000
+La seule donnée est relativement fiable ici et donc le pays.
+
+127
+00:08:36,000 --> 00:08:39,000
+On sait que l'IP est américaine et c'est à peu près tout.
+
+128
+00:08:39,000 --> 00:08:45,000
+Si vous essayez de géolocaliser votre propre adresse IP, vous obtiendrez au mieux votre ville d'habitation.
+
+129
+00:08:45,000 --> 00:08:50,000
+Si par exemple, un routeur est présent dans la ville ou une autre donnée technique a pu mettre en évidence
+
+130
+00:08:50,000 --> 00:08:52,000
+cette localisation.
+
+131
+00:08:52,000 --> 00:08:56,000
+Enfin, est toujours dans le cadre de la recherche d'informations publiques sur un site, on va parler
+
+132
+00:08:56,000 --> 00:09:00,000
+d'un point important qui est l'archivage des données publiques.
+
+133
+00:09:00,000 --> 00:09:07,000
+Il existe une organisation à but non lucratif qui s'appelle Archive org, dont le but est déjà depuis
+
+134
+00:09:07,000 --> 00:09:09,000
+des dizaines d'années d'archiver tout le web.
+
+135
+00:09:09,000 --> 00:09:14,000
+Croyez le ou non, que ce soit légal ou non, c'est pourtant bien le cas.
+
+136
+00:09:14,000 --> 00:09:16,000
+Et pour le coup, ça fonctionne plutôt bien.
+
+137
+00:09:16,000 --> 00:09:23,000
+Car à l'heure de cette vidéo, il y a juste 401 milliards de pages web récupérées et rien que ça.
+
+138
+00:09:23,000 --> 00:09:26,000
+On estime qu'il y a environ 1 à 2 milliards de sites actifs.
+
+139
+00:09:27,000 --> 00:09:32,000
+Et même si le nombre de pages par site varie énormément, on peut aisément imaginer que tout le Web
+
+140
+00:09:32,000 --> 00:09:35,000
+a bel et bien déjà été sauvegardé par Archive org.
+
+141
+00:09:35,000 --> 00:09:42,000
+Faisons le test et tapons Google fr pour ainsi remonter au premier enregistrement de celui ci et littéralement
+
+142
+00:09:42,000 --> 00:09:43,000
+remonter dans le temps.
+
+143
+00:09:46,000 --> 00:09:51,000
+Et comme vous pouvez le constater, le nom de domaine a été créé en 2000 et dès 2001 février 2001.
+
+144
+00:09:51,000 --> 00:09:54,000
+Il a déjà été enregistré jusqu'en 2020.
+
+145
+00:09:54,000 --> 00:09:56,000
+À l'heure ou je fais cette vidéo.
+
+146
+00:09:56,000 --> 00:10:02,000
+Si l'on retourne donc en 2001, vous voyez le 2 février 2001, eh bien on a une capture d'écran de Google
+
+147
+00:10:02,000 --> 00:10:05,000
+à cette époque et regardez à quoi il ressemblait.
+
+148
+00:10:07,000 --> 00:10:08,000
+Et bien à vrai dire, il n'a pas beaucoup changé, hein.
+
+149
+00:10:09,000 --> 00:10:12,000
+Google est bel et bien resté comme il est depuis presque le début.
+
+150
+00:10:12,000 --> 00:10:14,000
+On a bien sûr le logo qui a changé.
+
+151
+00:10:14,000 --> 00:10:17,000
+On avait ici AdWords qui venait visiblement de voir le jour.
+
+152
+00:10:17,000 --> 00:10:23,000
+On avait bien Copyright et 2001 et on peut ainsi voir les changements de Google à travers le temps.
+
+153
+00:10:23,000 --> 00:10:24,000
+Alors pourquoi je vous montre ça?
+
+154
+00:10:24,000 --> 00:10:30,000
+Eh bien, c'est certes pratique et utile peut être de voir le l'historique d'un site web donné ici.
+
+155
+00:10:30,000 --> 00:10:33,000
+C'était durant les Jeux Olympiques de 2008.
+
+156
+00:10:33,000 --> 00:10:39,000
+Mais le problème, c'est que les données qui sont potentiellement privées sur des pages en ligne, sur
+
+157
+00:10:39,000 --> 00:10:43,000
+des sites donnés, risquent d'être capturées par Web Archive.
+
+158
+00:10:43,000 --> 00:10:48,000
+Et ça, ça peut poser problème puisque c'est facile de perdre un petit peu l'attention sur un moment
+
+159
+00:10:48,000 --> 00:10:54,000
+donné et de mettre des images, des mots de passe ou des données privées en ligne qui risque d'être
+
+160
+00:10:54,000 --> 00:10:55,000
+capturé.
+
+161
+00:10:55,000 --> 00:10:59,000
+Et ça, durant notre phase de reconnaissance, on va pouvoir s'en servir pour éventuellement essayer
+
+162
+00:10:59,000 --> 00:11:05,000
+de retrouver des informations sensibles sur notre propre site ou sur le site d'un client pour essayer
+
+163
+00:11:05,000 --> 00:11:11,000
+ensuite de les réutiliser pour continuer notre phase du hacking éthique.
+
+164
+00:11:11,000 --> 00:11:14,000
+Alors on peut en temps normal empêcher Web Archive de le faire.
+
+165
+00:11:14,000 --> 00:11:21,000
+J'ai ici un exemple de fichier robots txt que vous pouvez mettre à la racine du site concerné.
+
+166
+00:11:21,000 --> 00:11:28,000
+Et ce fichier dit que l'agent utilisateur y a archivé qui est celui qui récupère les pages Web pour
+
+167
+00:11:28,000 --> 00:11:28,000
+Web Archive.
+
+168
+00:11:29,000 --> 00:11:35,000
+On le dit qu'on ne l'autorise pas pour slash, c'est à dire pour tout le site donc de récupérer le contenu
+
+169
+00:11:35,000 --> 00:11:35,000
+de ces sites.
+
+170
+00:11:35,000 --> 00:11:38,000
+J'en parle dans d'autres cours, j'en parle ici et là.
+
+171
+00:11:38,000 --> 00:11:43,000
+Lorsqu'on parle d'anonymat par exemple et de protection web, il faut savoir que ce robot n'est pas
+
+172
+00:11:44,000 --> 00:11:46,000
+absolument obligé de suivre vos directives.
+
+173
+00:11:46,000 --> 00:11:50,000
+C'est juste une directive qui lui dit merci de ne pas enregistrer ce qui se passe sur ce site.
+
+174
+00:11:50,000 --> 00:11:55,000
+Mais il y a de fortes chances qu'il le fasse tout de même et qu'il ne l'affichent simplement pas en
+
+175
+00:11:55,000 --> 00:11:56,000
+ligne ensuite sur le site.
+
+176
+00:11:56,000 --> 00:12:02,000
+La meilleure sécurité étant bien entendu de protéger nos pages par mots de passe pour éviter que le
+
+177
+00:12:02,000 --> 00:12:04,000
+robot puisse voir le contenu.
+
+178
+00:12:04,000 --> 00:12:08,000
+Parce qu'il faut bien comprendre, on est ici dans les données publiques, c'est à dire que Web Archive
+
+179
+00:12:08,000 --> 00:12:13,000
+enregistre seulement ce qu'il peut voir par une simple navigation sans aucune connexion à un compte.
+
+180
+00:12:13,000 --> 00:12:18,000
+En l'occurrence, votre compte Facebook n'est pas récupéré par Web Archive, car il faut d'abord entrer
+
+181
+00:12:18,000 --> 00:12:19,000
+votre mot de passe.
+
+182
+00:12:20,000 --> 00:12:24,000
+Cela dit, on pourrait très bien imaginer que dans votre page, je ne sais pas de mentions légales ou
+
+183
+00:12:24,000 --> 00:12:30,000
+sur un article public, des personnes ou vous même partagent des informations sensibles, visibles publiquement,
+
+184
+00:12:30,000 --> 00:12:34,000
+sans mot de passe et cette fois ci, elles pourraient être récupérées sur Web Archive.
+
+185
+00:12:34,000 --> 00:12:36,000
+Il faut donc bien comprendre la différence.
+
+186
+00:12:36,000 --> 00:12:42,000
+Et ce n'est pas parce que les pages protégées ne sont pas récupérées qu'il n'y a pas de pages publiques.
+
+187
+00:12:42,000 --> 00:12:49,000
+Quoi qu'il en soit, voilà une proposition de protection contre le Web Archive pour faire en sorte que
+
+188
+00:12:49,000 --> 00:12:53,000
+toutes les pages qui ont pu être récupérées sur votre nom de domaine ne soient plus affichées en ligne.
+
+189
+00:12:53,000 --> 00:12:58,000
+Mais encore une fois, c'est à prendre avec des pincettes car le robot ne peut ne pas les écouter.
+
+190
+00:12:58,000 --> 00:13:02,000
+Et ça, malheureusement, c'est souvent un problème que l'on donne à Web Archive.
+

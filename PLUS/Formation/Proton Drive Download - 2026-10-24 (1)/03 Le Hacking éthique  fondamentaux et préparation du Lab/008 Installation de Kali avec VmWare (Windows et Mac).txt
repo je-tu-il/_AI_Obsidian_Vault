@@ -1,0 +1,85 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 008 Installation de Kali avec VmWare (Windows et Mac).mp4
+# Généré le : 2026-10-26 16:35:47 via Faster-Whisper (base)
+# Durée audio : 07:16 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:06] Bien on va maintenant voir rapidement comment installer VMWare à la place et en guise
+[00:06 -> 00:12] d'alternative à VirtualBox. Si pour vous tout est installé tout fonctionne,
+[00:12 -> 00:16] vous n'avez pas besoin de voir cette vidéo, elle est vraiment fournie en plus pour les
+[00:16 -> 00:22] personnes qui pourraient tout de même rencontrer des soucis avec VirtualBox ou avec leur système de façon
+[00:22 -> 00:29] plus générale. VMWare est en fait une alternative à VirtualBox dont VMWare Workstation player qui est
+[00:29 -> 00:36] gratuit et qui est compatible sous Windows et également sous Mac. Donc le lien va vous aller, je vous
+[00:36 -> 00:42] donne également, vous allez sur VMWare et vous éventuellement, si vous avez la partie produit ici,
+[00:42 -> 00:48] vous pouvez chercher du simplement Workstation et puis là vous aurez la version propagante et la version
+[00:48 -> 00:54] player qui est gratuit. Donc à ce presente comme ceci, vous cliquez sur le bouton pour le télécharger.
+[00:54 -> 00:59] Une fois téléchargé, vous aurez des étapes d'installation très classique, on va faire ici
+[00:59 -> 01:06] Next. Alors chez moi j'ai déjà installé donc je vais faire exceptionnellement ici Reaper installation
+[01:06 -> 01:12] comme ça ça fera un petit peu similaire, je fais Next, donc là vous vous forrez installé, il se
+[01:12 -> 01:16] peut, il m'avait demandé le premier fois lors de l'installation d'installer les bibliothèques
+[01:16 -> 01:23] VC plus plus, donc sous Windows, c'est notamment tout le code qui permet à VMWare de fonctionner et
+[01:23 -> 01:27] donc qui vous demande de l'installer en amont. Une fois que c'est installé, vous pouvez revenir sur
+[01:27 -> 01:32] cette outil d'installation. Donc c'est pas obligatoire mais comme je l'ai vu, je préfère vous l'indiquer
+[01:32 -> 01:38] que c'est possible qu'on vous demande d'installer, disons autre chose encore avant de installer VMWare.
+[01:38 -> 01:47] Parfait, il est à présent installé, juste avant de continuer, je vous montre également VMWare fusion
+[01:47 -> 01:53] qui est disponible quand un lit pour Mac. Alors c'est pas le même nom, ça s'appelle ici fusion, il
+[01:53 -> 01:58] est aussi gratuit sous forme d'essay et je crois même que la licence est accessible ensuite sans limite
+[01:58 -> 02:05] de temps, je sais plus ou ce que j'ai vu ça. En fait fusion sert pour les Macs sur Intel et ou
+[02:05 -> 02:10] appel si l'ICO est, c'est à dire que si vous avez un processeur M1, M2, M3 ou je ne sais quoi, ça
+[02:10 -> 02:16] fonctionne, pareil si vous avez un Mac OS X plus tendard, plus ancien, entre guillemets. Donc là vous
+[02:16 -> 02:21] vous allez installer ceci, encore une fois j'ai pas de Mac sous la main pour vous montrer son installation
+[02:21 -> 02:26] mais vous trouverez par exemple sur YouTube ou même dans les manuels d'installation qui doit être
+[02:26 -> 02:33] ici dans le ressources et par exemple ici téléchargement de produits ou essayer de produits. Bref, je
+[02:33 -> 02:37] vous la serai chercher si besoin, je vous donnerai directement le lien. Vous installez donc sur Mac Fusion
+[02:37 -> 02:43] sous Windows VMWare Workstation et ensuite vous pourrez aller sur le site de Cali, le site
+[02:43 -> 02:50] officiel Cali.org et dans celui-ci vous allez pouvoir télécharger soit alors on peut faire d'environnement
+[02:50 -> 02:55] sur le machine ici, sélectionnez directement VMWare et puis vous cliquez ici sur le lien de téléchargement,
+[02:55 -> 03:02] vous extrayez l'archive et vous essayez de l'installer, sachant que il faut vérifier d'abord que vous êtes sous
+[03:02 -> 03:08] 32 bits ou 64 bits, si vous ne savez pas dans l'idéal, il vous prend 32 bits et vous cliquez ici sur la
+[03:08 -> 03:13] petite flèche de téléchargement et puis vous pourrez apporter Cali en tant que machine virtuelle comme
+[03:13 -> 03:19] ceci. Sinon vous allez ici dans Installer Image au lieu de Virtuelle Machine et là vous aurez par
+[03:19 -> 03:25] exemple Apple Silicon donc si justement vous avez le processeur M1, M2 faites plutôt ceci et là
+[03:25 -> 03:30] vous avez pareil le lien de téléchargement de Cali sous forme ISO et donc c'est pas un
+[03:30 -> 03:34] affiché qui va être importé tout à lequel, mais il faut leur créer une nouvelle machine et importer en
+[03:34 -> 03:39] fait littéralement comme si on insère le CD de Cali dans la machine virtuelle et on installe de cette façon.
+[03:39 -> 03:45] Pareil sinon si vous avez Mac qui n'est pas Silicon, vous pouvez prendre 60 bits ou 32 bits ici et pareil
+[03:45 -> 03:49] vous prenez bien l'image Cali Linux, pas les autres, un peu besoin. Alors essayez ceci de votre
+[03:49 -> 03:53] côté si jamais vous voulez me faire un retour, n'hésitez pas à le faire comme ça moi-même je pourrais mettre
+[03:53 -> 03:59] à jour la vidéo et promis dès que j'ai un Mac sous la main, je ferai la démonstration également de mon côté
+[03:59 -> 04:06] en vidéo. Même chose pour Metasploit table, ça je vous montrerai, monterez ou je vous ai déjà montré en
+[04:06 -> 04:11] fonction du moment où vous lisez ce contenu et bien vous aurez aussi affiché ici Metasploit table 2,
+[04:11 -> 04:16] lorsque vous le téléchargez, vous aurez une archive comme ceci et vous aurez affiché VMX, VMWare,
+[04:16 -> 04:24] Virtual Machine que vous pourrez importer ouvrir dans VMWare. Donc les outils s'installeront par la suite de
+[04:24 -> 04:29] la même manière que sur VirtualBox, je ne vais pas revenir sur VMWare en camp-y-fois parce que moi je ne
+[04:29 -> 04:35] vais pas l'utiliser, me contentant de VirtualBox sur mon système et pour toute la suite de nos aventures.
+[04:35 -> 04:43] Rapidement donc sur l'ordinateur, j'ai appréhension VMWare Workstation qui se présente comme ceci et là je
+[04:43 -> 04:48] vais pouvoir faire par exemple, create un new Virtual Machine. Si maintenant je veux le fichier ISO,
+[04:48 -> 04:53] vous voyez, je le fournirai là avec par exemple le fichier ISO de Cali ou de peu importe le système que
+[04:53 -> 04:59] vous voulez et virtualiser. Sinon je fais Open Virtual Machine et ici, vous voyez que j'ai déjà défiché
+[04:59 -> 05:05] OVA de Windows, de Cali, de Metasploitable. Bref peu importe à s'édéficier qu'on peut télécharger
+[05:05 -> 05:11] comme je voulais montrer dans d'autres vidéos ou même sur internet, vous pouvez avoir défiché OVA OVF
+[05:11 -> 05:17] que vous pourrez là encore importer directement dans VMWare. Un exemple très rapide, je mets Cali ici
+[05:17 -> 05:24] ouvrir, il me demande d'accepter les conditions, je dis OK, je vais donner un nom par exemple je l'appelle
+[05:24 -> 05:29] Cali, je choisis un répertoire. Par exemple chez moi c'est dans VMWare, je clique sur importe et là
+[05:29 -> 05:34] tout simplement on va le laisser. Alors ça il peut afficher un message d'héror en disant c'est
+[05:34 -> 05:39] pas vraiment le format que moi j'attends, on le dit OK, Ritroid, RSI, c'est pas grave soit un petit peu
+[05:39 -> 05:46] moins précis et pointilleux sur le sujet et puis comme ça il arrive à l'importer sans aucun problème.
+[05:46 -> 05:54] Voilà, Cali est importé, à présent on peut faire un clic droit dessus, settings ou paramètres si
+[05:54 -> 06:00] vous avez interface en français et là on peut définir la quantité de mémoire RAM. Par exemple sous
+[06:00 -> 06:04] Cali, moi j'ai un peu de place, je peux monter ici à 4 gigas de mémoire RAM, on a ensuite les
+[06:04 -> 06:09] processeurs, je peux par exemple monter à 4 processeurs parce que moi vous voyez que j'ai un peu de place,
+[06:09 -> 06:15] ça ça sera en fonction de votre système, le mode de la date tateur réseau est plus particulièrement le mode
+[06:15 -> 06:20] c'est par pont, automatique, donc ça c'est parfait, on aura une adresse IP comme ça qu'on pourra joindre
+[06:20 -> 06:26] à travers nos différentes machines virtuelles, tout le reste là on peut laisser, on fait OK et on
+[06:26 -> 06:40] ajoute à appuyer sur la petite flèche vert ici pour lancer la machine. Nous disons Cali,
+[06:40 -> 06:46] en tout cas cas Q, L, I, C, L, I parce qu'on a le clavier anglais pour l'instant et là je vais vous montrer
+[06:46 -> 06:51] comment tout est installé ou vous referer de toute façon à la vidéo qui parle de Cali à présent parce que là
+[06:51 -> 06:57] vous pourrez le suivre comme avec virtual box ou comme n'importe quel autre système au sens où cette fois-ci
+[06:57 -> 07:02] vous êtes bon au niveau de l'installation. Sauver un mois il faut rappuyer par défauts sur Windows,
+[07:02 -> 07:07] tu verrais touche contre les altes pour sortir de niveau la souvi, vous voyez que lorsque j'ai
+[07:07 -> 07:12] cliqué je suis ici dans la scène de Cali, vous voyez que selon votre système ça peut se faire
+[07:12 -> 07:15] également automatiquement, chez moi en tout cas c'est le cas ici.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Bien on va maintenant voir rapidement comment installer VMWare à la place et en guise d'alternative à VirtualBox. Si pour vous tout est installé tout fonctionne, vous n'avez pas besoin de voir cette vidéo, elle est vraiment fournie en plus pour les personnes qui pourraient tout de même rencontrer des soucis avec VirtualBox ou avec leur système de façon plus générale. VMWare est en fait une alternative à VirtualBox dont VMWare Workstation player qui est gratuit et qui est compatible sous Windows et également sous Mac. Donc le lien va vous aller, je vous donne également, vous allez sur VMWare et vous éventuellement, si vous avez la partie produit ici, vous pouvez chercher du simplement Workstation et puis là vous aurez la version propagante et la version player qui est gratuit. Donc à ce presente comme ceci, vous cliquez sur le bouton pour le télécharger. Une fois téléchargé, vous aurez des étapes d'installation très classique, on va faire ici Next. Alors chez moi j'ai déjà installé donc je vais faire exceptionnellement ici Reaper installation comme ça ça fera un petit peu similaire, je fais Next, donc là vous vous forrez installé, il se peut, il m'avait demandé le premier fois lors de l'installation d'installer les bibliothèques VC plus plus, donc sous Windows, c'est notamment tout le code qui permet à VMWare de fonctionner et donc qui vous demande de l'installer en amont. Une fois que c'est installé, vous pouvez revenir sur cette outil d'installation. Donc c'est pas obligatoire mais comme je l'ai vu, je préfère vous l'indiquer que c'est possible qu'on vous demande d'installer, disons autre chose encore avant de installer VMWare. Parfait, il est à présent installé, juste avant de continuer, je vous montre également VMWare fusion qui est disponible quand un lit pour Mac. Alors c'est pas le même nom, ça s'appelle ici fusion, il est aussi gratuit sous forme d'essay et je crois même que la licence est accessible ensuite sans limite de temps, je sais plus ou ce que j'ai vu ça. En fait fusion sert pour les Macs sur Intel et ou appel si l'ICO est, c'est à dire que si vous avez un processeur M1, M2, M3 ou je ne sais quoi, ça fonctionne, pareil si vous avez un Mac OS X plus tendard, plus ancien, entre guillemets. Donc là vous vous allez installer ceci, encore une fois j'ai pas de Mac sous la main pour vous montrer son installation mais vous trouverez par exemple sur YouTube ou même dans les manuels d'installation qui doit être ici dans le ressources et par exemple ici téléchargement de produits ou essayer de produits. Bref, je vous la serai chercher si besoin, je vous donnerai directement le lien. Vous installez donc sur Mac Fusion sous Windows VMWare Workstation et ensuite vous pourrez aller sur le site de Cali, le site officiel Cali.org et dans celui-ci vous allez pouvoir télécharger soit alors on peut faire d'environnement sur le machine ici, sélectionnez directement VMWare et puis vous cliquez ici sur le lien de téléchargement, vous extrayez l'archive et vous essayez de l'installer, sachant que il faut vérifier d'abord que vous êtes sous 32 bits ou 64 bits, si vous ne savez pas dans l'idéal, il vous prend 32 bits et vous cliquez ici sur la petite flèche de téléchargement et puis vous pourrez apporter Cali en tant que machine virtuelle comme ceci. Sinon vous allez ici dans Installer Image au lieu de Virtuelle Machine et là vous aurez par exemple Apple Silicon donc si justement vous avez le processeur M1, M2 faites plutôt ceci et là vous avez pareil le lien de téléchargement de Cali sous forme ISO et donc c'est pas un affiché qui va être importé tout à lequel, mais il faut leur créer une nouvelle machine et importer en fait littéralement comme si on insère le CD de Cali dans la machine virtuelle et on installe de cette façon. Pareil sinon si vous avez Mac qui n'est pas Silicon, vous pouvez prendre 60 bits ou 32 bits ici et pareil vous prenez bien l'image Cali Linux, pas les autres, un peu besoin. Alors essayez ceci de votre côté si jamais vous voulez me faire un retour, n'hésitez pas à le faire comme ça moi-même je pourrais mettre à jour la vidéo et promis dès que j'ai un Mac sous la main, je ferai la démonstration également de mon côté en vidéo. Même chose pour Metasploit table, ça je vous montrerai, monterez ou je vous ai déjà montré en fonction du moment où vous lisez ce contenu et bien vous aurez aussi affiché ici Metasploit table 2, lorsque vous le téléchargez, vous aurez une archive comme ceci et vous aurez affiché VMX, VMWare, Virtual Machine que vous pourrez importer ouvrir dans VMWare. Donc les outils s'installeront par la suite de la même manière que sur VirtualBox, je ne vais pas revenir sur VMWare en camp-y-fois parce que moi je ne vais pas l'utiliser, me contentant de VirtualBox sur mon système et pour toute la suite de nos aventures. Rapidement donc sur l'ordinateur, j'ai appréhension VMWare Workstation qui se présente comme ceci et là je vais pouvoir faire par exemple, create un new Virtual Machine. Si maintenant je veux le fichier ISO, vous voyez, je le fournirai là avec par exemple le fichier ISO de Cali ou de peu importe le système que vous voulez et virtualiser. Sinon je fais Open Virtual Machine et ici, vous voyez que j'ai déjà défiché OVA de Windows, de Cali, de Metasploitable. Bref peu importe à s'édéficier qu'on peut télécharger comme je voulais montrer dans d'autres vidéos ou même sur internet, vous pouvez avoir défiché OVA OVF que vous pourrez là encore importer directement dans VMWare. Un exemple très rapide, je mets Cali ici ouvrir, il me demande d'accepter les conditions, je dis OK, je vais donner un nom par exemple je l'appelle Cali, je choisis un répertoire. Par exemple chez moi c'est dans VMWare, je clique sur importe et là tout simplement on va le laisser. Alors ça il peut afficher un message d'héror en disant c'est pas vraiment le format que moi j'attends, on le dit OK, Ritroid, RSI, c'est pas grave soit un petit peu moins précis et pointilleux sur le sujet et puis comme ça il arrive à l'importer sans aucun problème. Voilà, Cali est importé, à présent on peut faire un clic droit dessus, settings ou paramètres si vous avez interface en français et là on peut définir la quantité de mémoire RAM. Par exemple sous Cali, moi j'ai un peu de place, je peux monter ici à 4 gigas de mémoire RAM, on a ensuite les processeurs, je peux par exemple monter à 4 processeurs parce que moi vous voyez que j'ai un peu de place, ça ça sera en fonction de votre système, le mode de la date tateur réseau est plus particulièrement le mode c'est par pont, automatique, donc ça c'est parfait, on aura une adresse IP comme ça qu'on pourra joindre à travers nos différentes machines virtuelles, tout le reste là on peut laisser, on fait OK et on ajoute à appuyer sur la petite flèche vert ici pour lancer la machine. Nous disons Cali, en tout cas cas Q, L, I, C, L, I parce qu'on a le clavier anglais pour l'instant et là je vais vous montrer comment tout est installé ou vous referer de toute façon à la vidéo qui parle de Cali à présent parce que là vous pourrez le suivre comme avec virtual box ou comme n'importe quel autre système au sens où cette fois-ci vous êtes bon au niveau de l'installation. Sauver un mois il faut rappuyer par défauts sur Windows, tu verrais touche contre les altes pour sortir de niveau la souvi, vous voyez que lorsque j'ai cliqué je suis ici dans la scène de Cali, vous voyez que selon votre système ça peut se faire également automatiquement, chez moi en tout cas c'est le cas ici.

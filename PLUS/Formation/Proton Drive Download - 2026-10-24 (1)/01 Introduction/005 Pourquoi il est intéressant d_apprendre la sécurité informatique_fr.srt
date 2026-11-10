@@ -1,0 +1,716 @@
+1
+00:00:00,000 --> 00:00:05,000
+Parlons à présent des opportunités professionnelles qui se présenteront à vous à l'issue de ce cours.
+
+2
+00:00:05,000 --> 00:00:11,000
+Mais avant de commencer, note importante, ce cours n'a pas la prétention de remplacer à lui seul une
+
+3
+00:00:11,000 --> 00:00:14,000
+formation diplômante dans le domaine.
+
+4
+00:00:14,000 --> 00:00:20,000
+Il faut savoir qu'il y a bel et bien beaucoup d'opportunités professionnelles une pénurie en cybersécurité
+
+5
+00:00:20,000 --> 00:00:23,000
+qui impose les entreprises à recruter tous types de profils.
+
+6
+00:00:23,000 --> 00:00:29,000
+Mais ce n'est pas pour autant que chacun trouve du premier coup le poste ou le salaire souhaité.
+
+7
+00:00:29,000 --> 00:00:32,000
+Et après tout, c'est absolument normal.
+
+8
+00:00:32,000 --> 00:00:37,000
+On débute tous à un moment ou à un autre et on apprend finalement beaucoup pendant toute la vie.
+
+9
+00:00:37,000 --> 00:00:43,000
+C'est tout un processus d'acquisition de connaissances et de pratiques sur le moyen terme que vous allez
+
+10
+00:00:43,000 --> 00:00:49,000
+commencer et qui vous permettra d'atteindre vos buts ensuite, et l'opportunité de passer des certifications
+
+11
+00:00:49,000 --> 00:00:56,000
+en cybersécurité vous est possible dorénavant sur Si Bellignies, nous avons créé des partenariats pour
+
+12
+00:00:56,000 --> 00:01:01,000
+vous proposer des certifications reconnues par l'État et même à l'international.
+
+13
+00:01:01,000 --> 00:01:03,000
+Je vous joins un lien pour en savoir plus.
+
+14
+00:01:03,000 --> 00:01:07,000
+Sachez que ce cours est totalement complémentaire à la formation certifiée.
+
+15
+00:01:07,000 --> 00:01:12,000
+Il aborde les aspects techniques et pratiques du hacking éthique, tandis que la formation vise les
+
+16
+00:01:12,000 --> 00:01:18,000
+compétences professionnelles demandées comme la gestion des risques, les normes, les référentiels
+
+17
+00:01:18,000 --> 00:01:22,000
+ou encore les méthodologies de tests d'intrusion et de politique de sécurité.
+
+18
+00:01:22,000 --> 00:01:28,000
+Ce cours se veut donc être un propulseur de vos compétences dans le domaine, un pont entre votre situation
+
+19
+00:01:28,000 --> 00:01:31,000
+actuelle et vos buts personnels ou professionnels.
+
+20
+00:01:31,000 --> 00:01:32,000
+Bien assez parlé.
+
+21
+00:01:32,000 --> 00:01:40,000
+Je suis ici sur le site de recherche d'emploi Indeed com ou j'ai tapé cybersécurité dans le champ de
+
+22
+00:01:40,000 --> 00:01:40,000
+recherche.
+
+23
+00:01:40,000 --> 00:01:46,000
+Je vais rapidement vous montrer quelques offres d'emploi et au delà de vous montrer simplement ces offres,
+
+24
+00:01:46,000 --> 00:01:53,000
+je vous propose de le faire vous même pour justement comprendre ce qui est recherché par les entreprises.
+
+25
+00:01:53,000 --> 00:01:58,000
+Et c'est ces compétences là qu'il faudra avoir pour pouvoir ensuite postuler et pour en fait combler
+
+26
+00:01:58,000 --> 00:02:01,000
+cette fameuse pénurie en cybersécurité.
+
+27
+00:02:01,000 --> 00:02:08,000
+Alors ici, je vais prendre le tout premier qui est ici chasseur, chasseuse de bogues et donc en cybersécurité.
+
+28
+00:02:08,000 --> 00:02:14,000
+Alors ce que vous devez faire ici, c'est lire les compétences ou les profils qui sont recherchés.
+
+29
+00:02:14,000 --> 00:02:15,000
+Regardez bien ici en A.
+
+30
+00:02:15,000 --> 00:02:22,000
+Vous avez une expérience professionnelle ou un investissement personnel dans la cybersécurité?
+
+31
+00:02:22,000 --> 00:02:28,000
+Il faut savoir que beaucoup d'offres d'emploi diront Bac plus cinq écoles d'ingénieurs spécialisées
+
+32
+00:02:28,000 --> 00:02:29,000
+en cybersécurité.
+
+33
+00:02:29,000 --> 00:02:32,000
+Cinq ans d'expérience, certes, c'est normal, c'est la voie.
+
+34
+00:02:32,000 --> 00:02:36,000
+Si vous voulez assez Royal et si vous avez l'occasion de le faire, c'est parfait.
+
+35
+00:02:36,000 --> 00:02:41,000
+Cela dit, beaucoup d'entreprises, même si elles ne le disent pas des fois dans l'offre d'emploi,
+
+36
+00:02:41,000 --> 00:02:47,000
+elles sont aussi d'accord de prendre des personnes, de les embaucher si elles ont de quoi montrer leurs
+
+37
+00:02:47,000 --> 00:02:53,000
+compétences par notamment ici un investissement personnel, par une certification, par.
+
+38
+00:02:53,000 --> 00:02:59,000
+Je crois que qu'est ce qu'ils disent encore par exemple ici, par exemple, peut être qu'ils en disent
+
+39
+00:02:59,000 --> 00:03:01,000
+encore quelques quelques bonus appréciés.
+
+40
+00:03:01,000 --> 00:03:03,000
+C'est souvent aussi le cas dans les offres d'emploi.
+
+41
+00:03:03,000 --> 00:03:05,000
+Il y a souvent des bonus qui sont appréciés.
+
+42
+00:03:05,000 --> 00:03:08,000
+Et ici donc, il y a des connaissances sur Linux.
+
+43
+00:03:08,000 --> 00:03:11,000
+Fonctionnement, exploitation, le domaine du phasing.
+
+44
+00:03:11,000 --> 00:03:14,000
+Faire une veille régulière dans la cybersécurité.
+
+45
+00:03:14,000 --> 00:03:18,000
+Et regardez justement ici vous avez une inscription officielle de cv.
+
+46
+00:03:18,000 --> 00:03:22,000
+On va en parler dans ce cours, le fameux command and vulnerability and exposure.
+
+47
+00:03:22,000 --> 00:03:28,000
+Comme quoi il y a beaucoup de compétences qui peuvent rendre votre profil attractif quand bien même
+
+48
+00:03:28,000 --> 00:03:29,000
+on vous indiquerait.
+
+49
+00:03:29,000 --> 00:03:35,000
+Attention, c'est réservé aux élèves d'écoles d'ingénieurs, etc et cetera Donc lisez bien ce type d'annonces.
+
+50
+00:03:35,000 --> 00:03:39,000
+Vous avez beaucoup d'annonces aussi qui sont pour eux stagiaires ici cybersécurité.
+
+51
+00:03:39,000 --> 00:03:42,000
+Alors on va voir passer rapidement l'émission etc.
+
+52
+00:03:42,000 --> 00:03:45,000
+Tu seras l'ambassadeur de sécurité au sein de l'entreprise etc.
+
+53
+00:03:46,000 --> 00:03:49,000
+C'est une parfaite première mise en bouche.
+
+54
+00:03:49,000 --> 00:03:53,000
+J'ai envie de dire dans le domaine lorsque vous commencez par un stage par exemple et il y en a plusieurs
+
+55
+00:03:53,000 --> 00:03:57,000
+ici, c'est un nouveau stage ingénieur en cybersécurité.
+
+56
+00:03:57,000 --> 00:04:03,000
+Ici, on a bac plus deux minimum, vous cherchez un stage, et cetera Bref, lisez bien ces offres d'emploi
+
+57
+00:04:03,000 --> 00:04:06,000
+de votre côté pour bien comprendre ce qui est recherché de vous.
+
+58
+00:04:06,000 --> 00:04:11,000
+Et souvent lors des parcours universitaires, j'en suis la preuve.
+
+59
+00:04:12,000 --> 00:04:17,000
+Eh bien, on ne voit pas forcément ses compétences, ces qualités qui sont ensuite recherchées.
+
+60
+00:04:17,000 --> 00:04:21,000
+Surtout que la cybersécurité est un domaine en plein boom et en pénurie.
+
+61
+00:04:21,000 --> 00:04:24,000
+C'est là que je voulais vous montrer ce site de silicone.
+
+62
+00:04:24,000 --> 00:04:30,000
+La pénurie de compétences persiste en cybersécurité année après année et s'aggrave même.
+
+63
+00:04:30,000 --> 00:04:33,000
+Et on nous donne une première piste de réponse.
+
+64
+00:04:33,000 --> 00:04:36,000
+Former et rémunérer mieux.
+
+65
+00:04:36,000 --> 00:04:38,000
+On a ici comment mieux faire.
+
+66
+00:04:38,000 --> 00:04:43,000
+Les RSS, si responsables de la sécurité des systèmes d'information, recommande d'accroître l'engagement
+
+67
+00:04:43,000 --> 00:04:49,000
+dans la formation et la mise à niveau des compétences, ainsi que d'augmenter les rémunérations et de
+
+68
+00:04:49,000 --> 00:04:54,000
+proposer des incitations, par exemple financer l'obtention de certifications.
+
+69
+00:04:54,000 --> 00:04:56,000
+Vous voyez là qu'on est en plein dans ce que je veux dire.
+
+70
+00:04:56,000 --> 00:04:59,000
+La pénurie ne vient pas parce qu'il n'y a personne qui s'intéresse à la cyber.
+
+71
+00:04:59,000 --> 00:05:02,000
+Sécurité, aussi bien au niveau des candidats que des entreprises.
+
+72
+00:05:02,000 --> 00:05:06,000
+Mais la pénurie vient parce que les entreprises ne trouvent pas les profils.
+
+73
+00:05:06,000 --> 00:05:10,000
+Ils ne trouvent pas les compétences nécessaires aux postes dont elles ont besoin.
+
+74
+00:05:10,000 --> 00:05:16,000
+Et donc, la meilleure façon de trouver un travail, c'est d'acquérir ses compétences techniques.
+
+75
+00:05:16,000 --> 00:05:19,000
+C'est pour cela que je propose, comme je vous l'ai dit juste avant de lire les offres d'emploi, de
+
+76
+00:05:19,000 --> 00:05:23,000
+voir les compétences qui sont recherchées, vous verrez que dans ce cours, vous en aurez beaucoup.
+
+77
+00:05:24,000 --> 00:05:29,000
+Car justement, c'est un peu le but que de partir des offres d'emploi pour voir ce qu'il faut apprendre
+
+78
+00:05:29,000 --> 00:05:29,000
+dans le domaine.
+
+79
+00:05:30,000 --> 00:05:33,000
+Mais là, vous en avez une autre preuve à ce propos.
+
+80
+00:05:33,000 --> 00:05:38,000
+Si vous ne l'avez pas encore reçu, je vous joins le guide de démarrage de carrière en cybersécurité
+
+81
+00:05:38,000 --> 00:05:42,000
+ou je résume ici plusieurs sites différents, notamment en France.
+
+82
+00:05:42,000 --> 00:05:46,000
+Seuls 1000 postes sur 6000 dans la cybersécurité ont trouvé preneurs en 2017.
+
+83
+00:05:46,000 --> 00:05:48,000
+Encore une fois, c'est le problème de pénurie.
+
+84
+00:05:48,000 --> 00:05:50,000
+Et je vous parle également de rémunération.
+
+85
+00:05:50,000 --> 00:05:55,000
+Alors là, attention, l'idée n'est pas de vous dire suivez mon cours, vous aurez 60 000 € bruts par
+
+86
+00:05:55,000 --> 00:05:57,000
+an ou même 100 000.
+
+87
+00:05:57,000 --> 00:06:02,000
+C'est juste pour vous donner un ordre d'idée de vous dire que les métiers du numérique en général et
+
+88
+00:06:02,000 --> 00:06:05,000
+donc de la cybersécurité sont effectivement bien payés.
+
+89
+00:06:05,000 --> 00:06:10,000
+Mais si vous faites cela, si vous souhaitez travailler dans le domaine juste pour être bien payé bien,
+
+90
+00:06:10,000 --> 00:06:15,000
+peut être que ce n'est pas fait pour vous car il faut un minimum de passion, d'intérêt pour le domaine
+
+91
+00:06:15,000 --> 00:06:16,000
+évidemment.
+
+92
+00:06:16,000 --> 00:06:21,000
+J'ai ensuite les profils de la cybersécurité, autre chose qui pourrait vous intéresser, notamment
+
+93
+00:06:21,000 --> 00:06:26,000
+ici, 45 % des professionnels de la cybersécurité ont moins de cinq ans d'ancienneté.
+
+94
+00:06:26,000 --> 00:06:32,000
+Ça veut dire que ce sont plutôt des jeunes, entre guillemets qui sont qui évoluent dans la cybersécurité.
+
+95
+00:06:32,000 --> 00:06:36,000
+On nous dit notamment 20 % ont deux ans d'expérience au moins dans la cybersécurité.
+
+96
+00:06:36,000 --> 00:06:39,000
+Comme quoi le domaine recrute et il est très dynamique.
+
+97
+00:06:39,000 --> 00:06:41,000
+Je ne sais pas tous les faits, on va juste voir encore celui ci.
+
+98
+00:06:41,000 --> 00:06:46,000
+46,6 % n'ont pas de diplôme spécialisé en cybersécurité.
+
+99
+00:06:46,000 --> 00:06:54,000
+Ça veut dire que la moitié environ des personnes n'ont pas fait un master de sécurité des systèmes très
+
+100
+00:06:54,000 --> 00:06:55,000
+précisément.
+
+101
+00:06:55,000 --> 00:07:01,000
+Mais ils peuvent avoir fait par exemple, un autre diplôme d'informatique de développeur, un diplôme
+
+102
+00:07:01,000 --> 00:07:02,000
+hors informatique.
+
+103
+00:07:02,000 --> 00:07:08,000
+Et on vous dit même que 25 % des profils et bien ils ont seulement une certification en cybersécurité,
+
+104
+00:07:08,000 --> 00:07:10,000
+donc même pas de diplôme spécifique.
+
+105
+00:07:10,000 --> 00:07:13,000
+Dans le domaine du tout, vous voyez que tout se rejoint, les compétences avant tout.
+
+106
+00:07:13,000 --> 00:07:18,000
+Si vous avez le profil qu'il faut, bien sûr, si vous pouvez le prouver avec un diplôme, une certification,
+
+107
+00:07:18,000 --> 00:07:19,000
+c'est encore mieux.
+
+108
+00:07:19,000 --> 00:07:24,000
+Mais il faut au moins avoir ses compétences et vous pouvez faire carrière assez facilement, entre guillemets.
+
+109
+00:07:24,000 --> 00:07:28,000
+Mais encore une fois, je précise souvent je ne suis pas là pour vous vendre du rêve et vous dire que
+
+110
+00:07:28,000 --> 00:07:32,000
+vous ferez carrière dans une semaine, mais que c'est tout à fait possible.
+
+111
+00:07:32,000 --> 00:07:36,000
+Je vous laisse donc lire ceci vous avez également les métiers de la cybersécurité qui vous intéressera
+
+112
+00:07:36,000 --> 00:07:38,000
+avec les cas de grands domaines.
+
+113
+00:07:38,000 --> 00:07:43,000
+On a notamment l'auditeur sécurité, donc Le Pen testé, qui est dans la catégorie de conception et
+
+114
+00:07:43,000 --> 00:07:46,000
+de maintien d'un système d'information sécurisé.
+
+115
+00:07:46,000 --> 00:07:52,000
+On a aussi le consultant cybersécurité qui est assez recherché et qui est donc dans le conseil service
+
+116
+00:07:52,000 --> 00:07:53,000
+recherche.
+
+117
+00:07:53,000 --> 00:07:57,000
+J'ai également fait une vidéo sur YouTube par rapport à cela que vous pouvez voir, et j'ai également
+
+118
+00:07:57,000 --> 00:08:01,000
+analysé là encore sur YouTube des offres d'emplois en cybersécurité.
+
+119
+00:08:01,000 --> 00:08:06,000
+Comme je vous ai montré avant sur Indeed ou j'ai fait cela pour pouvoir vous donner les compétences
+
+120
+00:08:06,000 --> 00:08:09,000
+techniques et non techniques qui sont les plus recherchées.
+
+121
+00:08:09,000 --> 00:08:15,000
+Vous voyez notamment, petit spoiler, que les réseaux en informatique sont très demandés dans 61 %
+
+122
+00:08:15,000 --> 00:08:16,000
+des offres.
+
+123
+00:08:16,000 --> 00:08:21,000
+Donc quand même plus plus d'une sur deux demande des compétences dans ce domaine et vous verrez qu'on
+
+124
+00:08:21,000 --> 00:08:23,000
+en parlera également dans ce cours.
+
+125
+00:08:23,000 --> 00:08:27,000
+Voilà donc pour ce petit guide, n'hésitez pas à le lire, dites moi ce que vous en pensez.
+
+126
+00:08:27,000 --> 00:08:29,000
+Si besoin, je passe à la suite.
+
+127
+00:08:29,000 --> 00:08:37,000
+La plateforme Yes We Hack, qui est une plateforme dite de Bug Bounty, c'est à dire rechercher des
+
+128
+00:08:37,000 --> 00:08:44,000
+vulnérabilités, des bugs dans des systèmes ou sites d'entreprise qui ont donné explicitement leur accord
+
+129
+00:08:44,000 --> 00:08:49,000
+de le faire et qui échangent même cette découverte contre une somme d'argent.
+
+130
+00:08:49,000 --> 00:08:50,000
+Pourquoi faire ceci?
+
+131
+00:08:50,000 --> 00:08:52,000
+Eh bien, c'est très simple comme ça.
+
+132
+00:08:52,000 --> 00:08:58,000
+L'entreprise bénéficie des compétences des hackers éthiques, elle sécurise son système et les hackers
+
+133
+00:08:58,000 --> 00:09:00,000
+éthiques sont rémunérés à juste titre pour cela.
+
+134
+00:09:01,000 --> 00:09:02,000
+Vous avez le bouton Comment ça marche?
+
+135
+00:09:02,000 --> 00:09:05,000
+Qui doit vous expliquer tout cela en détail et peut être même mieux que moi.
+
+136
+00:09:05,000 --> 00:09:06,000
+Ce que moi je voulais vous montrer.
+
+137
+00:09:07,000 --> 00:09:08,000
+Justement, je crois que c'est par ici.
+
+138
+00:09:08,000 --> 00:09:08,000
+Programme.
+
+139
+00:09:09,000 --> 00:09:10,000
+Voir les programmes.
+
+140
+00:09:10,000 --> 00:09:16,000
+Donc ça, ce sont justement les entreprises qui se sont inscrites publiquement pour demander aux hackers
+
+141
+00:09:16,000 --> 00:09:19,000
+éthiques de bien vouloir trouver des vulnérabilités et pour les payer.
+
+142
+00:09:19,000 --> 00:09:21,000
+Vous voyez d'ailleurs qu'il y a le fameux tous anti.
+
+143
+00:09:21,000 --> 00:09:23,000
+Quid le projet?
+
+144
+00:09:23,000 --> 00:09:24,000
+L'application française?
+
+145
+00:09:24,000 --> 00:09:30,000
+Et si vous trouvez des vulnérabilités dans celles ci, vous voyez qu'il y a eu 43 signalements.
+
+146
+00:09:30,000 --> 00:09:34,000
+Et bien vous pouvez recevoir entre zéro et 2 000 €, tout simplement.
+
+147
+00:09:34,000 --> 00:09:36,000
+Si vous cliquez dessus, vous avez tous les détails.
+
+148
+00:09:36,000 --> 00:09:38,000
+Il y a également cyber malveillance gouv.
+
+149
+00:09:38,000 --> 00:09:40,000
+Fr qui le fait?
+
+150
+00:09:40,000 --> 00:09:41,000
+PrestaShop.
+
+151
+00:09:41,000 --> 00:09:45,000
+Vous voyez qu'il y a beaucoup de sites qui vous disent sans doute quelque chose parce qu'ils sont plutôt
+
+152
+00:09:45,000 --> 00:09:52,000
+connus d'habitude et aux voyages notamment, avec même des récompenses jusqu'à 10 000 €.
+
+153
+00:09:52,000 --> 00:09:56,000
+Alors là, encore une fois, mon but n'est pas de vous dire vous saurez faire des bug Bounty.
+
+154
+00:09:56,000 --> 00:09:59,000
+Pas de problème, vous pouvez vous inscrire directement bien.
+
+155
+00:10:00,000 --> 00:10:01,000
+Cela prend du temps.
+
+156
+00:10:01,000 --> 00:10:06,000
+Cela demande des connaissances pointues, mais c'est une possibilité parmi d'autres qui vous permet
+
+157
+00:10:06,000 --> 00:10:11,000
+donc d'évoluer dans le domaine de la cybersécurité, de gagner de l'argent, de gagner votre vie en
+
+158
+00:10:11,000 --> 00:10:13,000
+faisant quelque chose qui vous plaît?
+
+159
+00:10:13,000 --> 00:10:14,000
+C'est tout simplement possible.
+
+160
+00:10:14,000 --> 00:10:21,000
+Et à ce propos, il y a déjà les premiers millionnaires des Bug Bounty qui ont de ce fait signalé beaucoup
+
+161
+00:10:21,000 --> 00:10:23,000
+de beaucoup de vulnérabilités.
+
+162
+00:10:23,000 --> 00:10:29,000
+Un dernier site concurrent ou alternatif a Jesuit Hack qui est Hacker One comme.
+
+163
+00:10:29,000 --> 00:10:31,000
+Et là encore vous avez.
+
+164
+00:10:31,000 --> 00:10:34,000
+Je crois que c'est dans Hacker Directory et là c'est pareil.
+
+165
+00:10:34,000 --> 00:10:37,000
+Vous avez tous les sites qui se sont inscrits pour.
+
+166
+00:10:38,000 --> 00:10:43,000
+Demandez tout simplement aux hackers éthiques de trouver des vulnérabilités et d'être payés pour cela.
+
+167
+00:10:43,000 --> 00:10:50,000
+Vous voyez que les plus grosses sociétés au monde y sont Sony, Uber, Twitter, PayPal, Shopify,
+
+168
+00:10:50,000 --> 00:10:57,000
+et cetera avec des récompenses qui peuvent parfois dépasser les dizaines de milliers de dollars ou d'euros.
+
+169
+00:10:57,000 --> 00:11:04,000
+Et vous avez, je crois, également ici le leaderboard qui récapitule les meilleurs hackers éthiques
+
+170
+00:11:05,000 --> 00:11:07,000
+avec une réputation, etc et cetera.
+
+171
+00:11:07,000 --> 00:11:07,000
+Un impact?
+
+172
+00:11:08,000 --> 00:11:11,000
+Je pense que tout ceci et tous ceux qui sont ici dans les.
+
+173
+00:11:12,000 --> 00:11:18,000
+Top trois ou cinq sont par exemple millionnaires parce qu'ils ont signalé beaucoup, beaucoup de vulnérabilités.
+
+174
+00:11:18,000 --> 00:11:23,000
+Ils sont littéralement connus pour cela et c'est ce que je vous souhaite si jamais ça vous intéresse.
+
+175
+00:11:23,000 --> 00:11:29,000
+Mais bien entendu, encore une fois, ce n'est pas parce que vous suivez 1 h, 10 h ou même 20 h de
+
+176
+00:11:29,000 --> 00:11:31,000
+cours que vous serez mécaniquement experts.
+
+177
+00:11:31,000 --> 00:11:33,000
+Personne ne devient expert.
+
+178
+00:11:34,000 --> 00:11:35,000
+Par miracle.
+
+179
+00:11:35,000 --> 00:11:39,000
+Mais sur le moyen terme, sur le long terme, c'est tout à fait possible.
+

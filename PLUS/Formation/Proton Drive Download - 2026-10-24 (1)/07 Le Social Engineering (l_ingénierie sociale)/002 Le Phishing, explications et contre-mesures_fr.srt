@@ -1,0 +1,644 @@
+1
+00:00:00,000 --> 00:00:06,000
+Parlons du phishing ou hameçonnage en français, qui est peut être l'une des techniques d'ingénierie
+
+2
+00:00:06,000 --> 00:00:08,000
+sociale parmi les plus populaires.
+
+3
+00:00:08,000 --> 00:00:14,000
+Le phishing consiste à récupérer des données personnelles auprès d'une ou plusieurs victimes, que ce
+
+4
+00:00:14,000 --> 00:00:17,000
+soit un mot de passe, une photo, une adresse ou peu importe.
+
+5
+00:00:17,000 --> 00:00:20,000
+L'attaquant se fera passer pour une entité diverses.
+
+6
+00:00:20,000 --> 00:00:26,000
+Pour cela, il peut réaliser des copies visuelles d'un site ou des copies comportementales d'une personne.
+
+7
+00:00:26,000 --> 00:00:31,000
+L'idée est de faire croire à la victime car elle s'adresse au site ou à la personne ou à l'entité en
+
+8
+00:00:31,000 --> 00:00:32,000
+question.
+
+9
+00:00:33,000 --> 00:00:36,000
+Les attaquants profitent pleinement de diverses circonstances.
+
+10
+00:00:36,000 --> 00:00:41,000
+Par exemple, durant la période des soldes ou les clients sont prêts à dépenser, ou pendant les fêtes,
+
+11
+00:00:41,000 --> 00:00:47,000
+ou ils sont plus heureux ou même de façon plus précise lors de périodicité donnée.
+
+12
+00:00:47,000 --> 00:00:52,000
+Par exemple, je vous joint un article vers mon site qui parle en détail d'un phishing pour Free ou
+
+13
+00:00:52,000 --> 00:00:58,000
+les attaquants ont précisément lancé leur attaque un mois après la vente privée populaire ou free casser
+
+14
+00:00:58,000 --> 00:00:58,000
+les prix.
+
+15
+00:00:59,000 --> 00:01:04,000
+Un mois après, c'était en fait la date ou les clients devaient payer leur première ou seconde facture.
+
+16
+00:01:04,000 --> 00:01:08,000
+Le moment parfait pour faire croire qu'il y a eu un souci de paiement.
+
+17
+00:01:08,000 --> 00:01:13,000
+Beaucoup de personnes s'attendant indirectement à ce message se sont fait avoir.
+
+18
+00:01:13,000 --> 00:01:16,000
+On va parler de cet exemple plus en détail dans un instant.
+
+19
+00:01:16,000 --> 00:01:20,000
+Mais avant, passons à une première démonstration avec Facebook.
+
+20
+00:01:20,000 --> 00:01:22,000
+Selon vous, ce site est il Facebook?
+
+21
+00:01:23,000 --> 00:01:26,000
+Hormis le fait que l'interface peut changer avec le temps, c'est effectivement Facebook.
+
+22
+00:01:26,000 --> 00:01:31,000
+En apparence la même interface l'icône de Facebook HTTPS.
+
+23
+00:01:31,000 --> 00:01:34,000
+Même le cadenas dans la barre d'URL, tout paraît OK.
+
+24
+00:01:34,000 --> 00:01:38,000
+Mais il y a forcément un mais l'URL n'est pas vraiment la même.
+
+25
+00:01:38,000 --> 00:01:44,000
+En y regardant de près, on voit Facebook, F.A. cc book et non Facebook.
+
+26
+00:01:44,000 --> 00:01:45,000
+Ruser, n'est ce pas?
+
+27
+00:01:46,000 --> 00:01:47,000
+Car cela change tout.
+
+28
+00:01:47,000 --> 00:01:53,000
+On n'est plus du tout sur Facebook, mais sur un site pirate qui va dérober nos informations de façon
+
+29
+00:01:53,000 --> 00:01:54,000
+certaine.
+
+30
+00:01:54,000 --> 00:02:01,000
+L'idée n'est donc pas de se contenter de https ou du cadenas, mais de bien observer l'URL et surtout
+
+31
+00:02:01,000 --> 00:02:01,000
+cela.
+
+32
+00:02:02,000 --> 00:02:07,000
+C'est pour cela qu'on dit qu'à prendre le hacking éthique et donc les attaques concrètes et bien plus
+
+33
+00:02:07,000 --> 00:02:13,000
+bénéfiques que de se baser sur des bonnes pratiques comme j'ai pu en lire du type si c'est https et
+
+34
+00:02:13,000 --> 00:02:15,000
+qu'il y a le cadenas et bien c'est OK.
+
+35
+00:02:16,000 --> 00:02:22,000
+Deuxième exemple entièrement véridique et dont je parlais brièvement précédemment, c'est un mail reçu
+
+36
+00:02:22,000 --> 00:02:25,000
+un mois après la vente privée et FreeMobile d'il y a quelques années.
+
+37
+00:02:26,000 --> 00:02:31,000
+Vous y apercevez le logo, le lien en bas mobile point free fr qui est d'ailleurs le vrai lien.
+
+38
+00:02:31,000 --> 00:02:37,000
+Et puis le mail sans faute ou presque, qui indique que le prélèvement est échoué et qu'il faut bizarrement
+
+39
+00:02:37,000 --> 00:02:41,000
+régulariser la situation sous peine de suspension du service.
+
+40
+00:02:41,000 --> 00:02:43,000
+Ce serait bête à peine l'avoir acheté.
+
+41
+00:02:43,000 --> 00:02:48,000
+Mais vous l'aurez sans doute déjà vu, le mail volontairement visible ici ne semble pas très standard.
+
+42
+00:02:49,000 --> 00:02:52,000
+Un faux web n'est a priori pas free fr.
+
+43
+00:02:52,000 --> 00:02:57,000
+Alors là, je me permets de vous faire un petit teaser pour mon site si Benny ou je parle dans mon cours
+
+44
+00:02:57,000 --> 00:03:00,000
+dédié aux arnaques sur internet et donc à l'ingénierie sociale.
+
+45
+00:03:00,000 --> 00:03:06,000
+Des méthodes de phishing encore plus évoluées ou l'adresse email réelle de l'entité peut être usurpée
+
+46
+00:03:06,000 --> 00:03:06,000
+elle aussi.
+
+47
+00:03:07,000 --> 00:03:11,000
+Cela ne change pas notre exemple ici qui de toute manière devrait être vérifié au delà de l'adresse
+
+48
+00:03:11,000 --> 00:03:12,000
+email.
+
+49
+00:03:12,000 --> 00:03:16,000
+Et la vérification se fait en fait via l'URL qu'il nous est proposé de cliquer.
+
+50
+00:03:16,000 --> 00:03:20,000
+Le lien que vous voyez ici, ce n'est pas forcément le lien que vous aurez dans l'URL.
+
+51
+00:03:20,000 --> 00:03:24,000
+C'est malheureusement comme ça que ça fonctionne avec le code HTML, et cetera.
+
+52
+00:03:24,000 --> 00:03:29,000
+Bref, en cliquant dessus, on tombe bien entendu sur une page qui ressemble à Free, en tout cas sur
+
+53
+00:03:29,000 --> 00:03:30,000
+l'interface de l'époque.
+
+54
+00:03:31,000 --> 00:03:37,000
+Mais l'URL trop grande pour passer à l'écran se présentait comme ceci assistance tirée mobile free com.
+
+55
+00:03:38,000 --> 00:03:44,000
+Et oui, c'est très semblable à assistance point free fr ou à mobile point free fr.
+
+56
+00:03:44,000 --> 00:03:47,000
+J'ai même dit vérifier sur internet pour trouver les bonnes adresses.
+
+57
+00:03:47,000 --> 00:03:53,000
+Mais pourtant, tout comme avec l'URL Facebook f.a. cc qui n'est pas Facebook du tout et bien insistance
+
+58
+00:03:53,000 --> 00:03:58,000
+tirée mobile free comme n'a rien à voir avec free fr.
+
+59
+00:03:58,000 --> 00:04:01,000
+Nous n'avions pas besoin de cliquer sur le lien pour autant.
+
+60
+00:04:01,000 --> 00:04:05,000
+Il suffit habituellement de passer le curseur de la souris dessus pour l'apercevoir.
+
+61
+00:04:05,000 --> 00:04:10,000
+Sur mobile, vous pouvez rester appuyer sur le lien jusqu'à ouverture d'un menu vous montrant ledit
+
+62
+00:04:10,000 --> 00:04:10,000
+lien.
+
+63
+00:04:11,000 --> 00:04:17,000
+Troisième démonstration le Tab Now Bing, technique dévoilé par Hazard Raskin, un chercheur en sécurité
+
+64
+00:04:18,000 --> 00:04:24,000
+J'ai ici préparé un site local qui pourrait être n'importe quel site avec n'importe quel contenu, par
+
+65
+00:04:24,000 --> 00:04:25,000
+exemple un article de presse classique.
+
+66
+00:04:25,000 --> 00:04:30,000
+Ce site est cela dit malveillant mais ne paraît pas l'être, admettant qu'on visite maintenant d'autres
+
+67
+00:04:30,000 --> 00:04:32,000
+sites dans d'autres onglets.
+
+68
+00:04:32,000 --> 00:04:36,000
+On pourrait imaginer beaucoup d'autres onglets d'ailleurs, ce qui rendrait l'attaque encore plus efficace.
+
+69
+00:04:36,000 --> 00:04:39,000
+Car regardez si je reviens sur le premier onglet.
+
+70
+00:04:39,000 --> 00:04:40,000
+Bon, apriori j'étais sur Gmail.
+
+71
+00:04:41,000 --> 00:04:42,000
+Je reviens donc dessus.
+
+72
+00:04:42,000 --> 00:04:43,000
+Puis tout ressemble à Gmail.
+
+73
+00:04:43,000 --> 00:04:46,000
+Donc bon, j'avais du le laisser ouvert, j'ai plus comme eux connectés.
+
+74
+00:04:47,000 --> 00:04:47,000
+Sauf que.
+
+75
+00:04:48,000 --> 00:04:50,000
+Et oui, l'URL est différente de Gmail.
+
+76
+00:04:50,000 --> 00:04:54,000
+Le site vu avant change son contenu après avoir changé d'onglet.
+
+77
+00:04:54,000 --> 00:04:58,000
+Et si vous êtes comme moi avec 400 onglets ouverts, la technique peut être très efficace.
+
+78
+00:04:59,000 --> 00:05:02,000
+On va maintenant parler du spear fishing.
+
+79
+00:05:02,000 --> 00:05:06,000
+C'est une attaque très directe et ciblée envers un individu.
+
+80
+00:05:06,000 --> 00:05:11,000
+Cela s'oppose à ce qu'on a vu précédemment, par exemple avec le fishing free qui se propage à grande
+
+81
+00:05:11,000 --> 00:05:17,000
+échelle via des adresses email achetées devinez ou dérobées et concernant parfois d'ailleurs des personnes
+
+82
+00:05:17,000 --> 00:05:20,000
+qui n'ont rien à voir avec Free, qui ne sont même pas chez Free.
+
+83
+00:05:20,000 --> 00:05:25,000
+Le St-Pierre Fishing, au contraire, consiste à récolter d'abord beaucoup d'informations sur une cible
+
+84
+00:05:25,000 --> 00:05:28,000
+précise pour lui envoyer un email très pertinent pour elle.
+
+85
+00:05:29,000 --> 00:05:32,000
+Forcément, cela demande de bonnes connaissances sur ladite cible.
+
+86
+00:05:32,000 --> 00:05:36,000
+Le pirate va donc prendre plus de temps en amont pour définir son piège.
+
+87
+00:05:36,000 --> 00:05:40,000
+Mais cette attaque aura également un taux de réussite supérieur aux autres.
+
+88
+00:05:40,000 --> 00:05:41,000
+Voilà donc pour ce spear fishing.
+
+89
+00:05:41,000 --> 00:05:44,000
+C'est juste en fait une technique plus précise, plus ciblée de fishing.
+
+90
+00:05:45,000 --> 00:05:50,000
+Un autre type de fishing, c'est le fishing in sessions utilisant JavaScript.
+
+91
+00:05:50,000 --> 00:05:56,000
+Cela passe notamment par les extensions, les plugins de navigateur que chacun peut installer pour ajouter
+
+92
+00:05:56,000 --> 00:06:01,000
+par exemple des fonctionnalités de téléchargement de vidéos, d'affichage de la météo, de barre d'outils
+
+93
+00:06:01,000 --> 00:06:02,000
+ou peu importe.
+
+94
+00:06:02,000 --> 00:06:09,000
+Cette extension fera certes la fonctionnalité proposée, mais pourra profiter de son emplacement privilégié
+
+95
+00:06:09,000 --> 00:06:15,000
+dans le navigateur et donc du fait qu'elle puisse voir les pages visitées pour les modifier à la volée,
+
+96
+00:06:15,000 --> 00:06:18,000
+si ce n'est pas tout simplement récupérer des informations.
+
+97
+00:06:18,000 --> 00:06:23,000
+L'extension va donc pouvoir détecter la visite d'un site donné, par exemple free fr.
+
+98
+00:06:23,000 --> 00:06:28,000
+Elle va ensuite injecter un code JavaScript dans la page du navire s'affichant dans le navigateur et
+
+99
+00:06:29,000 --> 00:06:34,000
+indiquer par exemple une erreur de connexion ou directement rediriger l'internaute vers le site malveillant,
+
+100
+00:06:34,000 --> 00:06:36,000
+lui proposant bien sûr de se connecter.
+
+101
+00:06:37,000 --> 00:06:42,000
+C'est une technique très difficile à repérer pour la victime, car on pourrait confirmer avoir été sur
+
+102
+00:06:42,000 --> 00:06:43,000
+Free fr cette fois.
+
+103
+00:06:43,000 --> 00:06:48,000
+Mais une redirection ou une modification à la volée de la page dans notre navigateur peut nous malmener.
+
+104
+00:06:48,000 --> 00:06:49,000
+Je précise.
+
+105
+00:06:49,000 --> 00:06:52,000
+Dans notre navigateur car l'extension ne va pas modifier le site Free.
+
+106
+00:06:52,000 --> 00:06:56,000
+Elle va en fait si vous voulez modifier l'affichage dans votre navigateur.
+
+107
+00:06:57,000 --> 00:07:00,000
+Un peu comme si vous faisiez un Photoshop de Free dans votre navigateur.
+
+108
+00:07:00,000 --> 00:07:04,000
+Seulement, cela passe par le code source de la page qui vous est renvoyée et qui est ainsi modifié
+
+109
+00:07:04,000 --> 00:07:06,000
+par cette extension.
+
+110
+00:07:06,000 --> 00:07:10,000
+Heureusement, ce type de fishing est plus rare et plus compliqué à mettre en place.
+
+111
+00:07:10,000 --> 00:07:16,000
+Les extensions d'un navigateur sont d'ailleurs maintenant vérifiées avant validation et des messages
+
+112
+00:07:16,000 --> 00:07:20,000
+alertent les internautes sur le contenu que peut voir telle ou telle extension installée.
+
+113
+00:07:20,000 --> 00:07:26,000
+Mais ces changements ne sont que très récents par rapport à l'histoire d'Internet, et donc potentiellement
+
+114
+00:07:26,000 --> 00:07:29,000
+avec un navigateur un peu plus ancien, vous risquez de tomber dans ces pièges.
+
+115
+00:07:30,000 --> 00:07:34,000
+D'ailleurs, dix fois, on ne se rend même pas compte de ce que ce que nous affiche l'extension.
+
+116
+00:07:34,000 --> 00:07:36,000
+On se dit bon, moi je télécharger, donc je m'en moque.
+
+117
+00:07:36,000 --> 00:07:39,000
+Je fais installer, installer, installer, suivant et puis j'installe mon extension.
+
+118
+00:07:39,000 --> 00:07:44,000
+Mais là, c'est comme on est en plein dedans, c'est l'utilisateur qui doit faire attention.
+
+119
+00:07:44,000 --> 00:07:47,000
+Donc ici, faire attention aux extensions du navigateur.
+
+120
+00:07:48,000 --> 00:07:50,000
+On arrive au pharming.
+
+121
+00:07:50,000 --> 00:07:55,000
+Celui ci consiste à rediriger le trafic depuis un site connu vers un site pirate.
+
+122
+00:07:56,000 --> 00:08:02,000
+Il peut être fait soit en exploitant des vulnérabilités DNS Domain Name System consistant à trouver
+
+123
+00:08:02,000 --> 00:08:04,000
+l'adresse IP correspondant ou nom de domaine.
+
+124
+00:08:04,000 --> 00:08:05,000
+Chercher.
+
+125
+00:08:05,000 --> 00:08:11,000
+Par exemple, Facebook com renvoie vers l'adresse IP du ou des serveurs de Facebook.
+
+126
+00:08:11,000 --> 00:08:18,000
+Mais si l'on corrompt ce système de DNS, on peut rediriger le domaine facebook com vers une machine
+
+127
+00:08:18,000 --> 00:08:19,000
+pirate.
+
+128
+00:08:19,000 --> 00:08:20,000
+L'adresse IP d'une machine pirate.
+
+129
+00:08:21,000 --> 00:08:26,000
+Et là, c'est extrêmement grave car on verrait bien facebook com dans la barre d'URL.
+
+130
+00:08:26,000 --> 00:08:28,000
+Mais le site ne serait pas Facebook.
+
+131
+00:08:28,000 --> 00:08:33,000
+Bien qu'on entende parfois parler de vulnérabilités DNS critiques, c'est tout de même très peu probable.
+
+132
+00:08:34,000 --> 00:08:41,000
+Sauf peut être dans un réseau local ou sous d'autres architectures spécifiques dans lesquelles le pirate
+
+133
+00:08:41,000 --> 00:08:47,000
+pourrait contrôler son propre serveur DNS ou empoisonner les cache DNS pour changer ses correspondances.
+
+134
+00:08:47,000 --> 00:08:48,000
+Nom de domaine.
+
+135
+00:08:48,000 --> 00:08:50,000
+Adresses IP au delà de DNS.
+
+136
+00:08:50,000 --> 00:08:55,000
+Et justement, cela fonctionne aussi avec un programme malveillant qui peut modifier les paramètres
+
+137
+00:08:55,000 --> 00:08:56,000
+réseau de l'ordinateur.
+
+138
+00:08:56,000 --> 00:09:03,000
+Il va justement pouvoir changer l'adresse IP du serveur DNS utilisé pour placer celle d'un serveur pirate
+
+139
+00:09:03,000 --> 00:09:08,000
+dans les options de Windows par exemple, vous pouvez changer les options de DNS et donc décider que
+
+140
+00:09:08,000 --> 00:09:12,000
+le serveur DNS qui fera les correspondances, c'est celui ci ou c'est celui là.
+
+141
+00:09:12,000 --> 00:09:18,000
+Ce dernier va donc potentiellement pouvoir rediriger les vrais noms de domaine vers des machines pirates.
+
+142
+00:09:19,000 --> 00:09:22,000
+Enfin, on va passer aux contre mesures pour ce fishing.
+
+143
+00:09:23,000 --> 00:09:28,000
+On a vu tout d'abord le fait de vérifier les informations de l'expéditeur et tout particulièrement les
+
+144
+00:09:28,000 --> 00:09:30,000
+liens vers lesquels il nous mène.
+
+145
+00:09:30,000 --> 00:09:36,000
+On a pour habitude de dire, de vérifier s'il y a des fautes d'orthographe dans les emails, souvent
+
+146
+00:09:36,000 --> 00:09:37,000
+révélateurs d'arnaques.
+
+147
+00:09:37,000 --> 00:09:39,000
+Mais c'est de moins en moins le cas.
+
+148
+00:09:39,000 --> 00:09:43,000
+Il faut également connaître les vraies pratiques des entreprises.
+
+149
+00:09:43,000 --> 00:09:48,000
+Certaines déclarent ne jamais demandé telle ou telle information, ne jamais envoyer tel ou tel type
+
+150
+00:09:48,000 --> 00:09:48,000
+de mail.
+
+151
+00:09:48,000 --> 00:09:50,000
+Donc ça, c'est bon de le savoir.
+
+152
+00:09:50,000 --> 00:09:52,000
+Je sais que Ameli com explique un peu cela.
+
+153
+00:09:52,000 --> 00:09:56,000
+Ils disent qu'il n'y aura pas de référence de dossier, ils ne font pas telle ou telle chose.
+
+154
+00:09:56,000 --> 00:09:58,000
+Donc c'est important de le savoir.
+
+155
+00:09:58,000 --> 00:10:04,000
+Il faut de façon plus importante encore sensibiliser le personnel et c'est ce que je fais via cette
+
+156
+00:10:04,000 --> 00:10:04,000
+vidéo.
+
+157
+00:10:04,000 --> 00:10:09,000
+Connaître les démarches pour s'en prémunir est le meilleur moyen d'éviter des soucis.
+
+158
+00:10:10,000 --> 00:10:15,000
+Si vous avez appris quelque chose jusqu'ici, c'est potentiellement que vous auriez pu être victime
+
+159
+00:10:15,000 --> 00:10:20,000
+d'une attaque, malgré toutes les bonnes pratiques qu'on a pu vous dire ou malgré votre très bonne antivirus.
+
+160
+00:10:21,000 --> 00:10:23,000
+Et attendez, ce n'est pas fini.
+
+161
+00:10:23,000 --> 00:10:25,000
+Rendez vous dans les prochaines vidéos pour en savoir plus.
+

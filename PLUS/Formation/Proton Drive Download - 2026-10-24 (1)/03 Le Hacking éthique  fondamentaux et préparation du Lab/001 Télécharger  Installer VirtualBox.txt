@@ -1,0 +1,178 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 001 Télécharger  Installer VirtualBox.mp4
+# Généré le : 2026-10-26 16:30:21 via Faster-Whisper (base)
+# Durée audio : 08:52 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Nous allons voir dans cette vidéo comment télécharger et installer VirtualBox.
+[00:04 -> 00:12] Sans faire trop de blabla, VirtualBox c'est un logiciel de virtualisation autrement appelé un mi-père-visaire.
+[00:12 -> 00:16] D'ailleurs, c'est moi, on peut barbar, ce cache à concept très simple.
+[00:16 -> 00:22] On va virtualiser un système d'exploitation dans notre système d'exploitation.
+[00:22 -> 00:26] Encore une fois, autrement dit, on va voir notre système haute.
+[00:26 -> 00:32] Par exemple, ici, chez moi, c'est Windows, c'est mon système classique normal que j'ai, lorsque je démarre mon ordinateur,
+[00:32 -> 00:38] et dans ce système là, on va lancer un autre système d'exploitation, voire même d'autres systèmes d'exploitation,
+[00:38 -> 00:44] comme Linux, Mac, un autre Windows, peu importe, et on va donc pouvoir les faire communiquer entre eux.
+[00:44 -> 00:50] Ils vont tous se reposer sur les mêmes architectures matériels, c'est-à-dire que notre mémoire ramme, notre processeur, etc.,
+[00:50 -> 00:56] seront tout simplement séparés, donc partagez et alloués aux différentes machines virtuelles.
+[00:56 -> 01:04] On paraît de machines virtuelles, puisqu'elles seront simulées dans ces différentes fenêtres que VirtualBox ne permettra d'ouvrir,
+[01:04 -> 01:07] et on pourra fonctionner ainsi.
+[01:07 -> 01:11] Alors, VirtualBox, c'est des tracteurs, c'est malheureusement un peu plus lourd pour le système,
+[01:11 -> 01:19] parce que évidemment, si on n'a pas beaucoup de mémoire ramme, etc., c'est un petit peu difficile d'avoir plusieurs machines qui fonctionnent à même temps.
+[01:19 -> 01:24] Je vais vous donner quelques alternatives dans les vidéos qui suivent, si jamais ça ne fonctionne pas chez vous,
+[01:24 -> 01:29] il faut savoir que cette partie du cours est très souvent la plus disond difficile,
+[01:29 -> 01:36] parce que pour installer tout ça peut beguer, etc., c'est pour ça que je prends un petit peu temps pour mettre cet avertissement avant de commencer,
+[01:36 -> 01:44] et je vais bien sûr vous donner tout le support possible pour que vous puissiez télécharger tout ça de la meilleure et l'installer de la meilleure défaçon.
+[01:44 -> 01:53] Vous voyez ici que la version actuelle à l'heure de cette vidéo, c'est la 7,014, en sachant que la première version de cette même vidéo,
+[01:53 -> 01:59] c'était sur VirtualBox 5.0, comme quoi il y a bien des mises à jour de ce cours, régulièrement au fil des années,
+[01:59 -> 02:04] et celle-ci c'est donc la mises à jour que vous voyez actuellement, qui n'a pas beaucoup changé,
+[02:04 -> 02:10] pendant le fond par rapport à la première, mais je préfère ici rajouter un petit peu les avertissements que je viens de dire.
+[02:10 -> 02:15] Bien, enfin du bla bla, vous savez en fait ici des liens de téléchargement, un petit peu malindiqués,
+[02:15 -> 02:21] mais ce sont liens de téléchargement, d'ailleurs la page en question ici peut changer également la clé temps,
+[02:21 -> 02:27] je suis allé en fait sur le site officiel et j'ai cliqué sur le longlet ici, dans l'ode pour trouver ce lien.
+[02:27 -> 02:31] Donc moi je suis sur Windows, je vais simplement appuyer sur Windows Host,
+[02:31 -> 02:37] et je vais le laisser télécharger le fichier bla bla bla, via VirtualBox, tirer Win.exe.
+[02:37 -> 02:43] Si vous êtes sous-mac avec haute intel, vous cliquez ici pour télécharger le fichier DMG,
+[02:43 -> 02:47] si vous êtes sous Linux ou cliquez ici sur la RIS et tout, etc.
+[02:47 -> 02:50] Il faut savoir que selon votre système VirtualBox,
+[02:50 -> 02:56] peut ne pas être prise en compte, par exemple si vous avez un macOS, processeur M1 ou M2,
+[02:56 -> 02:59] voire d'autres à l'heure de votre visionnage,
+[02:59 -> 03:03] il se peut que ça ne fonctionne pas ou que ça fonctionne autrement.
+[03:03 -> 03:06] Encore une fois j'ai ou parlé des alternatives dans les vidéos suivantes,
+[03:06 -> 03:08] sous-mac vous pouvez essayer de l'installer également,
+[03:08 -> 03:13] ou alors d'utiliser parallèle ou VMWare, une alternative à VirtualBox.
+[03:13 -> 03:17] Je ne vais pas ici bien sûr faire des vidéos pour chaque outil, parce que c'est assez spécifique,
+[03:17 -> 03:23] et l'idée c'est pas non plus de faire la moitié du cours sur l'installation de ces machines virtuelles.
+[03:23 -> 03:26] Donc moi je reste en d'art sur VirtualBox dans cette vidéo.
+[03:26 -> 03:31] Bien donc pour se faire, lorsque vous avez téléchargé votre fichier VirtualBox,
+[03:31 -> 03:32] vous cliquez dessus,
+[03:32 -> 03:36] et là encore moi je vais montrer l'exemple sous Windows,
+[03:36 -> 03:39] il faut savoir que sur un autre système ça sera un peu différent,
+[03:39 -> 03:41] mais dans le fond, c'est la même chose qui va se passer.
+[03:41 -> 03:45] Ici sous Windows il nous dit bienvenue, on se dit suivant.
+[03:45 -> 03:49] Là la localisation de l'enregistrement du répartiore VirtualBox,
+[03:49 -> 03:52] je le laisse par défaut, je fais suivant.
+[03:52 -> 03:54] Il nous dit àvertissement sur le réseau, on le dit ok, c'est pas grave,
+[03:54 -> 03:56] tu peux nous déconnecter temporairement.
+[03:56 -> 03:59] Là il nous dit, il vous manque des dépendances,
+[03:59 -> 04:00] Windows 32, Python, etc.
+[04:00 -> 04:03] C'est parce que je tombe la sub parce que je peux vous montrer
+[04:03 -> 04:08] qu'il se peut que des choses apparaissent avec des erreurs, etc.
+[04:08 -> 04:11] C'est normal, ce n'est pas juste parce que vous, vous êtes tombé dessus,
+[04:11 -> 04:14] que vous vous êtes mauvais, quoi que ce soit, ça arrive tout le temps,
+[04:14 -> 04:17] il y a tout le temps des petits détails et des choses à corriger.
+[04:17 -> 04:20] Donc ne stresser pas si c'est le cas, on va trouver une solution,
+[04:20 -> 04:23] soit sur internet directement, soit on peut en discuter.
+[04:23 -> 04:25] Je vais donc ici lui dire, oui, écoute,
+[04:25 -> 04:27] installez-moi parce qu'il faut, je fais installer,
+[04:27 -> 04:30] pour un instant, rien de bien spécial,
+[04:30 -> 04:33] on le laisse faire toute son installation ici.
+[04:33 -> 04:38] Alors petite note, technique, le temps qu'il installe,
+[04:38 -> 04:42] VirtualBox, on a ici la End user Doc,
+[04:42 -> 04:45] c'est les techniques al docs, les fameuses documentations
+[04:45 -> 04:48] qu'on le lit, que très rarement, un petit peu comme les conditions
+[04:48 -> 04:49] d'utilisation d'ailleurs.
+[04:49 -> 04:53] Il nous dit ici que pour lancer VirtualBox,
+[04:53 -> 04:55] peu importe que ça soit mac ou autre,
+[04:55 -> 04:58] il faudrait soit du X86,
+[04:58 -> 05:02] matériel X86 qui veut dire 32 bits,
+[05:02 -> 05:04] il nous dit n'importe quel un telle 1,
+[05:04 -> 05:07] processeur, un telle 1D, de réfère à la faire.
+[05:07 -> 05:11] Il nous dit pour la mémoire, il faudrait au moins 512 mg de RAM,
+[05:11 -> 05:13] mais probablement plus, donc effectivement,
+[05:13 -> 05:16] je vous confie, il y a un for à plus, il faudrait plutôt compter.
+[05:16 -> 05:19] On va dire que à Gigas, ça peut aller,
+[05:19 -> 05:21] l'idéal c'est 6-8,
+[05:21 -> 05:25] Gigas qui devrait ici largement faire l'infère,
+[05:25 -> 05:28] mais prévoyez quand même d'avoir un ordinateur suffisamment puissant
+[05:28 -> 05:30] pour suivre ce cours,
+[05:30 -> 05:32] et pareil avec l'espace du discodure,
+[05:32 -> 05:38] les systèmes qu'on m'a installé prennent plusieurs dizaines de Gigas potentiellement,
+[05:38 -> 05:39] donc vérifier que vous n'avez pas,
+[05:39 -> 05:42] que vous avez suffisamment de place sur votre discodure,
+[05:42 -> 05:44] dès maintenant avant de continuer,
+[05:44 -> 05:45] et avant que ça bug,
+[05:45 -> 05:48] vérifier bien ces préroqués là,
+[05:48 -> 05:51] et là, le point suivant est du digitant par rapport au système haut,
+[05:51 -> 05:52] il nous dit,
+[05:52 -> 05:53] on,
+[05:53 -> 05:55] le sub-ça fonctionne sous Windows,
+[05:55 -> 06:00] sur plusieurs distributions Linux, sur Mac OS X, SolarGIS et Open SolarGIS.
+[06:00 -> 06:04] Et il nous dit, mon l'anamanuel, pour avoir plus d'informations,
+[06:04 -> 06:06] donc prenez bien en compte ceci,
+[06:06 -> 06:09] si votre machine n'est pas listé, si votre système n'est pas listé,
+[06:09 -> 06:13] il faudra peut-être dès maintenant visager une alternative,
+[06:13 -> 06:16] et peut-être voir les vidéos suivantes dans la foulée,
+[06:16 -> 06:18] sauf si vous voulez quand même essayer d'abord,
+[06:18 -> 06:19] pour voir si ça fonctionne.
+[06:19 -> 06:22] Ici, j'étais dans la documentation technique,
+[06:22 -> 06:26] là encore, ça me montre beaucoup de résolutions de problèmes divers,
+[06:26 -> 06:27] parce que parfois,
+[06:27 -> 06:29] moi non plus,
+[06:29 -> 06:31] je ne sais pas forcément pourquoi est-ce que quelque chose bloque.
+[06:31 -> 06:33] Donc si jamais, vous voyez qu'ici,
+[06:33 -> 06:36] on a les additions, invités, les gestes à dix chances,
+[06:36 -> 06:37] quand on va parler,
+[06:37 -> 06:39] il y a les problèmes avec le presse papier partagé,
+[06:39 -> 06:42] avec le problème avec le glissé déposer.
+[06:42 -> 06:46] On a ici quelques informations qui sont affichées pour nous donner des détails.
+[06:46 -> 06:48] Bien sûr, votre but ici, c'est pas forcément de creuser
+[06:48 -> 06:49] dans un documentation maintenant,
+[06:49 -> 06:51] c'est plutôt moi mon rôle de vous aider,
+[06:51 -> 06:53] donc juste pour vous dire que,
+[06:53 -> 06:56] si jamais, c'est aussi disponible ici,
+[06:56 -> 06:59] même si je fais tout mon nécessaire pour vous aider, pour vous éguiller.
+[06:59 -> 07:02] Bien, donc l'installation est terminée parfait.
+[07:02 -> 07:04] On l'est dit, vas-y, démarre-nous tout ça,
+[07:04 -> 07:06] et on clique sur terminé.
+[07:06 -> 07:07] Petite note supplémentaire,
+[07:07 -> 07:10] si lors de l'installation vous dit que vous devez installer
+[07:10 -> 07:13] le pack d'extension de virtual box,
+[07:13 -> 07:14] avant de continuer,
+[07:14 -> 07:16] notamment si vous faites une mise à jour,
+[07:16 -> 07:17] ça va arriver de temps à autre.
+[07:17 -> 07:20] Aucun problème, vous voyez un petit peu plus bas dans la page.
+[07:20 -> 07:24] On a ici le VM VirtualBox Extension Pack
+[07:24 -> 07:25] avec toute le platform ici.
+[07:25 -> 07:27] Donc vous cliquez là dessus,
+[07:27 -> 07:30] vous aurez un fichier Ext Pack à télécharger,
+[07:30 -> 07:31] et lorsque vous cliquez dessus,
+[07:31 -> 07:33] il pourra également sourire directement dans VirtualBox.
+[07:33 -> 07:36] Vous voyez ici la fameuse petite boîte de dialogue
+[07:36 -> 07:39] qui peut s'afficher chez vous avec la nouvelle version,
+[07:39 -> 07:40] version actuelle,
+[07:40 -> 07:43] et donc n'hésitez pas à le mettre à jour.
+[07:43 -> 07:45] Lire ça, bien sûr,
+[07:45 -> 07:48] et à cliquer sur Jacques-Celps pour installer ce pack d'extension
+[07:48 -> 07:49] qui sera notamment nécessaire
+[07:49 -> 07:53] à plusieurs fonctionnalités supplémentaires pour VirtualBox.
+[07:53 -> 07:55] OK, VirtualBox c'est lancé.
+[07:55 -> 07:58] Encore une fois, l'interface peut tout à fait changer
+[07:58 -> 07:59] chez vous selon votre système,
+[07:59 -> 08:01] selon même les préférences que vous avez.
+[08:01 -> 08:03] Moi, je crois que j'ai un mode sombre ici
+[08:03 -> 08:04] qui s'est activé,
+[08:04 -> 08:06] d'où le fait que l'interface se présente ainsi.
+[08:06 -> 08:09] Et vous voyez également que j'ai déjà toute une liste de machines
+[08:09 -> 08:12] sur ma partie gauche de l'écran,
+[08:12 -> 08:15] chez vous, normalement, vous n'avez rien par défaut.
+[08:15 -> 08:17] C'est pas un souci, je vais vous tous en voir comment installer
+[08:17 -> 08:19] toutes ces machines.
+[08:19 -> 08:22] Il faut savoir que VirtualBox est assez simple,
+[08:22 -> 08:24] finalement, quand même d'utilisation.
+[08:24 -> 08:25] On a principalement ici le fichier
+[08:25 -> 08:28] ou on peut avoir importé des machines virtuelles.
+[08:28 -> 08:30] On a les options de machines
+[08:30 -> 08:32] dont on peut aussi accéder en cliquant dessus
+[08:32 -> 08:34] puis en faisant configuration.
+[08:34 -> 08:37] On va voir tout ça dans un instant.
+[08:37 -> 08:39] Mais à partir de maintenant,
+[08:39 -> 08:43] regardez bien si VirtualBox installe,
+[08:43 -> 08:45] si c'est comme moi que vous avez réussi à installer,
+[08:45 -> 08:46] c'est parfait, on peut continuer.
+[08:46 -> 08:48] Si ça ne fonctionne pas,
+[08:48 -> 08:51] essayez directement de passer à une alternative
+[08:51 -> 08:52] que je vais vous proposer.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Nous allons voir dans cette vidéo comment télécharger et installer VirtualBox. Sans faire trop de blabla, VirtualBox c'est un logiciel de virtualisation autrement appelé un mi-père-visaire. D'ailleurs, c'est moi, on peut barbar, ce cache à concept très simple. On va virtualiser un système d'exploitation dans notre système d'exploitation. Encore une fois, autrement dit, on va voir notre système haute. Par exemple, ici, chez moi, c'est Windows, c'est mon système classique normal que j'ai, lorsque je démarre mon ordinateur, et dans ce système là, on va lancer un autre système d'exploitation, voire même d'autres systèmes d'exploitation, comme Linux, Mac, un autre Windows, peu importe, et on va donc pouvoir les faire communiquer entre eux. Ils vont tous se reposer sur les mêmes architectures matériels, c'est-à-dire que notre mémoire ramme, notre processeur, etc., seront tout simplement séparés, donc partagez et alloués aux différentes machines virtuelles. On paraît de machines virtuelles, puisqu'elles seront simulées dans ces différentes fenêtres que VirtualBox ne permettra d'ouvrir, et on pourra fonctionner ainsi. Alors, VirtualBox, c'est des tracteurs, c'est malheureusement un peu plus lourd pour le système, parce que évidemment, si on n'a pas beaucoup de mémoire ramme, etc., c'est un petit peu difficile d'avoir plusieurs machines qui fonctionnent à même temps. Je vais vous donner quelques alternatives dans les vidéos qui suivent, si jamais ça ne fonctionne pas chez vous, il faut savoir que cette partie du cours est très souvent la plus disond difficile, parce que pour installer tout ça peut beguer, etc., c'est pour ça que je prends un petit peu temps pour mettre cet avertissement avant de commencer, et je vais bien sûr vous donner tout le support possible pour que vous puissiez télécharger tout ça de la meilleure et l'installer de la meilleure défaçon. Vous voyez ici que la version actuelle à l'heure de cette vidéo, c'est la 7,014, en sachant que la première version de cette même vidéo, c'était sur VirtualBox 5.0, comme quoi il y a bien des mises à jour de ce cours, régulièrement au fil des années, et celle-ci c'est donc la mises à jour que vous voyez actuellement, qui n'a pas beaucoup changé, pendant le fond par rapport à la première, mais je préfère ici rajouter un petit peu les avertissements que je viens de dire. Bien, enfin du bla bla, vous savez en fait ici des liens de téléchargement, un petit peu malindiqués, mais ce sont liens de téléchargement, d'ailleurs la page en question ici peut changer également la clé temps, je suis allé en fait sur le site officiel et j'ai cliqué sur le longlet ici, dans l'ode pour trouver ce lien. Donc moi je suis sur Windows, je vais simplement appuyer sur Windows Host, et je vais le laisser télécharger le fichier bla bla bla, via VirtualBox, tirer Win.exe. Si vous êtes sous-mac avec haute intel, vous cliquez ici pour télécharger le fichier DMG, si vous êtes sous Linux ou cliquez ici sur la RIS et tout, etc. Il faut savoir que selon votre système VirtualBox, peut ne pas être prise en compte, par exemple si vous avez un macOS, processeur M1 ou M2, voire d'autres à l'heure de votre visionnage, il se peut que ça ne fonctionne pas ou que ça fonctionne autrement. Encore une fois j'ai ou parlé des alternatives dans les vidéos suivantes, sous-mac vous pouvez essayer de l'installer également, ou alors d'utiliser parallèle ou VMWare, une alternative à VirtualBox. Je ne vais pas ici bien sûr faire des vidéos pour chaque outil, parce que c'est assez spécifique, et l'idée c'est pas non plus de faire la moitié du cours sur l'installation de ces machines virtuelles. Donc moi je reste en d'art sur VirtualBox dans cette vidéo. Bien donc pour se faire, lorsque vous avez téléchargé votre fichier VirtualBox, vous cliquez dessus, et là encore moi je vais montrer l'exemple sous Windows, il faut savoir que sur un autre système ça sera un peu différent, mais dans le fond, c'est la même chose qui va se passer. Ici sous Windows il nous dit bienvenue, on se dit suivant. Là la localisation de l'enregistrement du répartiore VirtualBox, je le laisse par défaut, je fais suivant. Il nous dit àvertissement sur le réseau, on le dit ok, c'est pas grave, tu peux nous déconnecter temporairement. Là il nous dit, il vous manque des dépendances, Windows 32, Python, etc. C'est parce que je tombe la sub parce que je peux vous montrer qu'il se peut que des choses apparaissent avec des erreurs, etc. C'est normal, ce n'est pas juste parce que vous, vous êtes tombé dessus, que vous vous êtes mauvais, quoi que ce soit, ça arrive tout le temps, il y a tout le temps des petits détails et des choses à corriger. Donc ne stresser pas si c'est le cas, on va trouver une solution, soit sur internet directement, soit on peut en discuter. Je vais donc ici lui dire, oui, écoute, installez-moi parce qu'il faut, je fais installer, pour un instant, rien de bien spécial, on le laisse faire toute son installation ici. Alors petite note, technique, le temps qu'il installe, VirtualBox, on a ici la End user Doc, c'est les techniques al docs, les fameuses documentations qu'on le lit, que très rarement, un petit peu comme les conditions d'utilisation d'ailleurs. Il nous dit ici que pour lancer VirtualBox, peu importe que ça soit mac ou autre, il faudrait soit du X86, matériel X86 qui veut dire 32 bits, il nous dit n'importe quel un telle 1, processeur, un telle 1D, de réfère à la faire. Il nous dit pour la mémoire, il faudrait au moins 512 mg de RAM, mais probablement plus, donc effectivement, je vous confie, il y a un for à plus, il faudrait plutôt compter. On va dire que à Gigas, ça peut aller, l'idéal c'est 6-8, Gigas qui devrait ici largement faire l'infère, mais prévoyez quand même d'avoir un ordinateur suffisamment puissant pour suivre ce cours, et pareil avec l'espace du discodure, les systèmes qu'on m'a installé prennent plusieurs dizaines de Gigas potentiellement, donc vérifier que vous n'avez pas, que vous avez suffisamment de place sur votre discodure, dès maintenant avant de continuer, et avant que ça bug, vérifier bien ces préroqués là, et là, le point suivant est du digitant par rapport au système haut, il nous dit, on, le sub-ça fonctionne sous Windows, sur plusieurs distributions Linux, sur Mac OS X, SolarGIS et Open SolarGIS. Et il nous dit, mon l'anamanuel, pour avoir plus d'informations, donc prenez bien en compte ceci, si votre machine n'est pas listé, si votre système n'est pas listé, il faudra peut-être dès maintenant visager une alternative, et peut-être voir les vidéos suivantes dans la foulée, sauf si vous voulez quand même essayer d'abord, pour voir si ça fonctionne. Ici, j'étais dans la documentation technique, là encore, ça me montre beaucoup de résolutions de problèmes divers, parce que parfois, moi non plus, je ne sais pas forcément pourquoi est-ce que quelque chose bloque. Donc si jamais, vous voyez qu'ici, on a les additions, invités, les gestes à dix chances, quand on va parler, il y a les problèmes avec le presse papier partagé, avec le problème avec le glissé déposer. On a ici quelques informations qui sont affichées pour nous donner des détails. Bien sûr, votre but ici, c'est pas forcément de creuser dans un documentation maintenant, c'est plutôt moi mon rôle de vous aider, donc juste pour vous dire que, si jamais, c'est aussi disponible ici, même si je fais tout mon nécessaire pour vous aider, pour vous éguiller. Bien, donc l'installation est terminée parfait. On l'est dit, vas-y, démarre-nous tout ça, et on clique sur terminé. Petite note supplémentaire, si lors de l'installation vous dit que vous devez installer le pack d'extension de virtual box, avant de continuer, notamment si vous faites une mise à jour, ça va arriver de temps à autre. Aucun problème, vous voyez un petit peu plus bas dans la page. On a ici le VM VirtualBox Extension Pack avec toute le platform ici. Donc vous cliquez là dessus, vous aurez un fichier Ext Pack à télécharger, et lorsque vous cliquez dessus, il pourra également sourire directement dans VirtualBox. Vous voyez ici la fameuse petite boîte de dialogue qui peut s'afficher chez vous avec la nouvelle version, version actuelle, et donc n'hésitez pas à le mettre à jour. Lire ça, bien sûr, et à cliquer sur Jacques-Celps pour installer ce pack d'extension qui sera notamment nécessaire à plusieurs fonctionnalités supplémentaires pour VirtualBox. OK, VirtualBox c'est lancé. Encore une fois, l'interface peut tout à fait changer chez vous selon votre système, selon même les préférences que vous avez. Moi, je crois que j'ai un mode sombre ici qui s'est activé, d'où le fait que l'interface se présente ainsi. Et vous voyez également que j'ai déjà toute une liste de machines sur ma partie gauche de l'écran, chez vous, normalement, vous n'avez rien par défaut. C'est pas un souci, je vais vous tous en voir comment installer toutes ces machines. Il faut savoir que VirtualBox est assez simple, finalement, quand même d'utilisation. On a principalement ici le fichier ou on peut avoir importé des machines virtuelles. On a les options de machines dont on peut aussi accéder en cliquant dessus puis en faisant configuration. On va voir tout ça dans un instant. Mais à partir de maintenant, regardez bien si VirtualBox installe, si c'est comme moi que vous avez réussi à installer, c'est parfait, on peut continuer. Si ça ne fonctionne pas, essayez directement de passer à une alternative que je vais vous proposer.

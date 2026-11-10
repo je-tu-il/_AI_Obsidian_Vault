@@ -1,0 +1,724 @@
+1
+00:00:00,000 --> 00:00:05,000
+Voyons à présent comment installer une machine virtuelle sous Windows.
+
+2
+00:00:05,000 --> 00:00:11,000
+Petite note avant de commencer, nous n'avons théoriquement pas besoin de Windows dans le cadre de ce
+
+3
+00:00:11,000 --> 00:00:15,000
+cours, tout simplement parce qu'on a déjà largement de quoi faire avec Metasploit.
+
+4
+00:00:16,000 --> 00:00:19,000
+Pour donc attaquer cette machine et les différents services.
+
+5
+00:00:19,000 --> 00:00:25,000
+Cela dit, en guise de bonus entre guillemets, je vous propose également une d'installer cette machine
+
+6
+00:00:25,000 --> 00:00:29,000
+virtuelle Windows pour pouvoir attaquer tout simplement un système Windows et puis voir un petit peu
+
+7
+00:00:29,000 --> 00:00:31,000
+comment ça fonctionne de ce côté là.
+
+8
+00:00:32,000 --> 00:00:36,000
+Là encore, tout dépend de votre méthode d'installation.
+
+9
+00:00:36,000 --> 00:00:42,000
+Donc pour rappel, moi je vais garder VirtualBox ici, et si vous avez VMware, Hyper-V, Parallels
+
+10
+00:00:42,000 --> 00:00:48,000
+ou autre chose, Docker notamment, et bien vous pourrez utiliser cette alternative en sachant que pour
+
+11
+00:00:48,000 --> 00:00:55,000
+Docker, je crois de mémoire que les machines virtuelles Docker ne peuvent être lancées que sous Windows
+
+12
+00:00:55,000 --> 00:00:56,000
+et non pas sous Linux.
+
+13
+00:00:56,000 --> 00:00:57,000
+Donc c'est à confirmer.
+
+14
+00:00:57,000 --> 00:01:02,000
+C'est pour ça que je parlais de tout ça et je ferme à présent cette parenthèse par rapport à la machine
+
+15
+00:01:02,000 --> 00:01:04,000
+virtuelle Windows en question.
+
+16
+00:01:04,000 --> 00:01:09,000
+Microsoft lui même propose proposer des versions d'évaluation de Windows.
+
+17
+00:01:09,000 --> 00:01:16,000
+Je suis ici sur le site officiel qui propose la version de Windows onze à l'heure actuelle et par contre,
+
+18
+00:01:16,000 --> 00:01:21,000
+je vais vous proposer de ne pas la prendre à ce propos si on descend un petit peu plus bas.
+
+19
+00:01:21,000 --> 00:01:27,000
+J'ai vu ici qu'il y a également la possibilité d'évaluer Windows dix entreprise avec le fichier ISO
+
+20
+00:01:27,000 --> 00:01:31,000
+ici qu'on peut télécharger qui pourrait également faire l'affaire.
+
+21
+00:01:31,000 --> 00:01:36,000
+Je parle ici au conditionnel parce que moi je vous propose un autre lien, tout simplement.
+
+22
+00:01:36,000 --> 00:01:42,000
+C'était l'ancienne version, peut être même que c'est celle ci ou une similaire, je ne sais pas.
+
+23
+00:01:42,000 --> 00:01:47,000
+En tout cas, je vous propose de télécharger cette version sur le site cybergun com Slash resource,
+
+24
+00:01:47,000 --> 00:01:50,000
+cracking éthique, ms, w10, zip.
+
+25
+00:01:50,000 --> 00:01:59,000
+Cette version là et fonctionne en fait avec le cours et permet d'éviter un maximum de soucis lorsque
+
+26
+00:01:59,000 --> 00:02:04,000
+par exemple Windows se met à jour, corrige tout simplement des vulnérabilités, des choses comme ceci
+
+27
+00:02:04,000 --> 00:02:07,000
+et rend les explications du cours non fonctionnelles.
+
+28
+00:02:07,000 --> 00:02:12,000
+C'est vraiment pour ça que c'est important de prendre le lien que je vous donne et seulement celui ci.
+
+29
+00:02:12,000 --> 00:02:16,000
+C'est par la suite que vous pourrez utiliser d'autres machines si vous le souhaitez, mais en tout cas,
+
+30
+00:02:16,000 --> 00:02:17,000
+prenez bien celui ci.
+
+31
+00:02:17,000 --> 00:02:19,000
+Donc là je l'ai déjà téléchargé normalement.
+
+32
+00:02:19,000 --> 00:02:25,000
+Vous aurez ensuite un fichier comme ça OVA et mettez le à nouveau.
+
+33
+00:02:25,000 --> 00:02:31,000
+Même remarque que précédemment dans un dossier stable où il ne va pas être supprimé et où vous avez
+
+34
+00:02:31,000 --> 00:02:33,000
+assez de place sur votre ordinateur.
+
+35
+00:02:33,000 --> 00:02:38,000
+Simplement, vous voyez qu'il prend quand même cinq gigas et une fois décompressé, il prend encore
+
+36
+00:02:38,000 --> 00:02:40,000
+toujours cinq gigas, un petit peu plus d'ailleurs.
+
+37
+00:02:40,000 --> 00:02:46,000
+Et donc, lorsque vous avez votre fichier ici bien décompressé sur votre ordinateur, vous pouvez faire
+
+38
+00:02:46,000 --> 00:02:50,000
+un double clic dessus pour l'ouvrir automatiquement avec VirtualBox.
+
+39
+00:02:50,000 --> 00:02:56,000
+Vous voyez que il nous met un petit message Paramètres de l'appareil virtuel et ici on va pouvoir faire
+
+40
+00:02:56,000 --> 00:02:58,000
+finish directement.
+
+41
+00:02:58,000 --> 00:03:05,000
+Ce qui va se passer, c'est que il va nous dire Importing Appliance et il va importer toute cette machine
+
+42
+00:03:05,000 --> 00:03:07,000
+Windows sur notre virtual box.
+
+43
+00:03:07,000 --> 00:03:09,000
+Je mets donc la vidéo en pause et je continue.
+
+44
+00:03:10,000 --> 00:03:15,000
+Ok, notre machine Windows est importée et vous voyez qu'elle est apparue tout en bas de la liste et
+
+45
+00:03:15,000 --> 00:03:22,000
+on va pouvoir à présent faire un clic simple dessus, puis à nouveau cliquer sur la partie et l'onglet
+
+46
+00:03:22,000 --> 00:03:24,000
+le bouton Configuration.
+
+47
+00:03:24,000 --> 00:03:27,000
+Dans celui ci, on va pouvoir faire quelques petites configurations.
+
+48
+00:03:27,000 --> 00:03:32,000
+Par exemple, dans Avancé, on peut de nouveau mettre le presse papier partagé bidirectionnel ainsi
+
+49
+00:03:32,000 --> 00:03:36,000
+que le glisser déposer bidirectionnelle dans système.
+
+50
+00:03:36,000 --> 00:03:44,000
+Mettez à nouveau en fonction de votre quantité de mémoire RAM disponible au moins quatre gigas de mémoire
+
+51
+00:03:44,000 --> 00:03:44,000
+RAM.
+
+52
+00:03:45,000 --> 00:03:50,000
+C'est pour ça aussi que j'indiquais qu'il vaut mieux avoir dans les huit Go de mémoire RAM parce que
+
+53
+00:03:50,000 --> 00:03:52,000
+Windows en prend certainement dans les quatre.
+
+54
+00:03:52,000 --> 00:03:55,000
+Kali en prend deux, Metasploit peut être un peu moins.
+
+55
+00:03:55,000 --> 00:03:58,000
+On arrive dans les six huit gigas à prévoir tout de même.
+
+56
+00:03:59,000 --> 00:04:05,000
+Dans processeur pareil, on peut ici mettre plus six si vous souhaitez, si vous le pouvez, notamment
+
+57
+00:04:05,000 --> 00:04:05,000
+accélération.
+
+58
+00:04:05,000 --> 00:04:07,000
+On va laisser affichage.
+
+59
+00:04:07,000 --> 00:04:11,000
+Je vais mettre moi aussi ici 128 gigas, donc à fond.
+
+60
+00:04:11,000 --> 00:04:13,000
+On voit également en bas paramètres invalides détectés.
+
+61
+00:04:13,000 --> 00:04:17,000
+Prenez le en compte, vous passez la souris dessus et puis vous voyez ce qu'il vous dit chez moi.
+
+62
+00:04:17,000 --> 00:04:23,000
+Il me dit que le le paramètre ici recommandé c'est le Vbox Vega, donc je le change.
+
+63
+00:04:23,000 --> 00:04:28,000
+Et puis vous voyez qu'il me dit il n'y a plus de soucis, je peux peut être activer l'accélération 3D
+
+64
+00:04:28,000 --> 00:04:31,000
+également puisque comme ça ma carte graphique va me permettre d'accélérer les choses.
+
+65
+00:04:31,000 --> 00:04:38,000
+Au niveau de l'affichage stockage, rien de spécial ici, on va continuer avec son ça.
+
+66
+00:04:38,000 --> 00:04:42,000
+On peut laisser réseau, on met à niveau le mode d'accès par pont.
+
+67
+00:04:42,000 --> 00:04:46,000
+Même remarque que précédemment si vous avez une carte wifi ou des choses comme ceci, peut être qu'il
+
+68
+00:04:46,000 --> 00:04:47,000
+faut peaufiner.
+
+69
+00:04:47,000 --> 00:04:53,000
+Mettez la même chose que vous aviez avec Kali ou avec Metasploit table, port, série USB, dossier
+
+70
+00:04:53,000 --> 00:04:54,000
+partagé, etc.
+
+71
+00:04:54,000 --> 00:04:57,000
+On laisse, normalement, on est tout bon, on fait donc OK.
+
+72
+00:04:57,000 --> 00:04:59,000
+Et là on va pouvoir démarrer.
+
+73
+00:05:00,000 --> 00:05:02,000
+Notre machine Windows.
+
+74
+00:05:03,000 --> 00:05:11,000
+Windows démarre donc et nous propose ce joli arrière plan de bureau, surtout pour nous dire que c'est
+
+75
+00:05:11,000 --> 00:05:18,000
+telle ou telle version et qu'on est bien en mode évaluation, que la licence est expirée ou que normalement
+
+76
+00:05:18,000 --> 00:05:22,000
+elle devrait me durer 90 jours de mémoire.
+
+77
+00:05:22,000 --> 00:05:24,000
+Donc chez vous ça devrait indiquer 90 jours.
+
+78
+00:05:24,000 --> 00:05:28,000
+D'ailleurs ça devrait aussi faire chez moi, mais je ne sais pas pourquoi c'est expiré aujourd'hui.
+
+79
+00:05:28,000 --> 00:05:31,000
+Quoi qu'il en soit, vous pouvez à présent faire.
+
+80
+00:05:31,000 --> 00:05:34,000
+Voilà, vous voyez que ça a été mise à jour valide pour 90 jours.
+
+81
+00:05:35,000 --> 00:05:39,000
+Donc ce qu'on voit tout de suite faire, c'est qu'on va se rendre dans la barre de menus ici, et on
+
+82
+00:05:39,000 --> 00:05:47,000
+va taper G, P et dites Point MSC.
+
+83
+00:05:47,000 --> 00:05:52,000
+Alors du coup, il a le clavier anglais de niveau, donc le point C, les deux points sur le clavier
+
+84
+00:05:52,000 --> 00:05:57,000
+français, le M c'est virgule et puis S c c'est pareil.
+
+85
+00:06:01,000 --> 00:06:06,000
+On fait entrée et on arrive dans le local Group Policy Editor.
+
+86
+00:06:06,000 --> 00:06:13,000
+On va dans le menu Ici Computer Configuration, plus particulièrement dans Administrative Template.
+
+87
+00:06:13,000 --> 00:06:16,000
+On le laisse charger ce qu'il y a dedans.
+
+88
+00:06:16,000 --> 00:06:21,000
+On va ensuite dans Windows Components et là on va trouver.
+
+89
+00:06:21,000 --> 00:06:28,000
+Alors on peut aller tout en bas sur les sur Windows Update, on va faire un double clic dessus et là
+
+90
+00:06:28,000 --> 00:06:32,000
+vous voyez qu'il y a configure Automatic Update.
+
+91
+00:06:32,000 --> 00:06:38,000
+On va en fait vouloir désactiver les mises à jour automatique de Windows.
+
+92
+00:06:38,000 --> 00:06:44,000
+Oui, vous avez bien entendu, c'est pas du tout une bonne recommandation de sécurité, mais tout simplement
+
+93
+00:06:44,000 --> 00:06:50,000
+c'est ce que je disais auparavant Si Windows fait des mises à jour, et bien ce qui se passe dans ce
+
+94
+00:06:50,000 --> 00:06:52,000
+cours risque de ne plus être stable.
+
+95
+00:06:52,000 --> 00:06:57,000
+Donc pour assurer au maximum que ça fonctionne dans le temps, je préfère qu'on reste sur la version
+
+96
+00:06:57,000 --> 00:07:02,000
+telle qu'elle est, telle qu'elle a été, disons fournie et donc en évitant toutes les mises à jour.
+
+97
+00:07:04,000 --> 00:07:08,000
+Je fais un double clic dessus, voilà, et je vais dire ici disabled.
+
+98
+00:07:08,000 --> 00:07:17,000
+Donc je dis désactive moi cette conf, cette ces mises à jour automatique, puis je fais ok, très bien
+
+99
+00:07:18,000 --> 00:07:26,000
+avec la petite flèche bleue ici je ressors et je vais faire la même chose avec Windows Defender.
+
+100
+00:07:26,000 --> 00:07:29,000
+Donc ici notamment, je crois que je vais les faire tous dans le doute.
+
+101
+00:07:29,000 --> 00:07:37,000
+Windows Defender et on a ici Real Time Protection, Turn of Real Time Protection.
+
+102
+00:07:40,000 --> 00:07:42,000
+On fait pareil.
+
+103
+00:07:43,000 --> 00:07:54,000
+Ok, on va retourner également Là on avait turn off ici, on va mettre comme ceci.
+
+104
+00:07:54,000 --> 00:07:57,000
+On voit ce que je vais essayer de faire, c'est de désactiver tout simplement Windows Defender pour
+
+105
+00:07:57,000 --> 00:08:02,000
+qu'il ne ne s'implique pas dans nos tests d'intrusion.
+
+106
+00:08:02,000 --> 00:08:04,000
+Là encore, c'est évidemment pas du tout une bonne pratique.
+
+107
+00:08:04,000 --> 00:08:09,000
+En temps normal, on ne va jamais essayer de faire ça, mais ici c'est pour éviter que ça fonctionne,
+
+108
+00:08:09,000 --> 00:08:14,000
+tout simplement pas à cause de ces de ce pare feu.
+
+109
+00:08:14,000 --> 00:08:18,000
+Je vais aussi aller ici dans Halo Antimalware Services to Remain running.
+
+110
+00:08:18,000 --> 00:08:24,000
+Hop, comme ça celui là aussi on l'enlève et on peut encore vérifier.
+
+111
+00:08:24,000 --> 00:08:26,000
+En fait, en tapant tout simplement ici.
+
+112
+00:08:26,000 --> 00:08:29,000
+Alors on va taper finder.
+
+113
+00:08:29,000 --> 00:08:33,000
+Vous avez remarqué que Windows est en anglais par défaut.
+
+114
+00:08:33,000 --> 00:08:37,000
+On va donc dans Windows Defender Firewall et non pas pare feu.
+
+115
+00:08:37,000 --> 00:08:43,000
+Et je crois que là dedans, on pourra aussi le désactiver manuellement pour être vraiment bien sûr qu'il
+
+116
+00:08:43,000 --> 00:08:46,000
+ne nous embête pas, tout simplement.
+
+117
+00:08:46,000 --> 00:08:51,000
+Donc ici on a Windows Defender, Firewall, on or off parce qu'il est toujours activé si je me trompe
+
+118
+00:08:51,000 --> 00:08:51,000
+pas.
+
+119
+00:08:52,000 --> 00:08:56,000
+Et donc ici on met turn off turn off, ok.
+
+120
+00:08:58,000 --> 00:09:02,000
+Vous voyez qu'il met une petite notification pour dire que le pare feu a été désactivé.
+
+121
+00:09:02,000 --> 00:09:07,000
+Donc là on est bon, on n'a plus qu'à régler éventuellement le clavier.
+
+122
+00:09:07,000 --> 00:09:14,000
+Donc pour ça on peut taper région et vous devrez trouver Region and Language Settings.
+
+123
+00:09:14,000 --> 00:09:16,000
+Donc là on va là dedans.
+
+124
+00:09:16,000 --> 00:09:18,000
+Ici on peut régler plusieurs choses.
+
+125
+00:09:18,000 --> 00:09:24,000
+Déjà ici on peut mettre France Ops, ici on peut ajouter une langue, Alors je vais pas le faire parce
+
+126
+00:09:24,000 --> 00:09:25,000
+que c'est assez long, je me souviens.
+
+127
+00:09:25,000 --> 00:09:29,000
+Et puis c'est vraiment pas nécessaire puisque vous serez guidé.
+
+128
+00:09:29,000 --> 00:09:34,000
+Et puis on a pas besoin d'utiliser Windows vraiment ici, donc on va le laisser dans le English.
+
+129
+00:09:34,000 --> 00:09:39,000
+On peut par contre cliquer ici sur le Additional Date time, etc settings.
+
+130
+00:09:49,000 --> 00:09:56,000
+On va ici, hop, on va chercher le French, Je vais prendre French France.
+
+131
+00:09:56,000 --> 00:09:57,000
+Ok.
+
+132
+00:09:59,000 --> 00:10:01,000
+Les formats de date et d'heure pareil.
+
+133
+00:10:01,000 --> 00:10:06,000
+Donc vraiment, ici, il faudrait en fait faire add a language, chercher French.
+
+134
+00:10:08,000 --> 00:10:10,000
+France et France.
+
+135
+00:10:15,000 --> 00:10:23,000
+Voilà, ici on peut faire peut être option A d'un input method et on lui dit qu'on veut le azerty.
+
+136
+00:10:27,000 --> 00:10:28,000
+Le French kiss est tout simplement déjà sélectionné ici.
+
+137
+00:10:28,000 --> 00:10:30,000
+Donc ça c'est bon.
+
+138
+00:10:30,000 --> 00:10:31,000
+Ok.
+
+139
+00:10:31,000 --> 00:10:37,000
+Et donc je crois qu'il va falloir redémarrer cette fois ci pour avoir les changements puisque j'ai toujours
+
+140
+00:10:37,000 --> 00:10:38,000
+le clavier en QWERTY.
+
+141
+00:10:41,000 --> 00:10:47,000
+Quoique ici je vais peut être pouvoir mettre maintenant English, je passe à français et là j'ai mon
+
+142
+00:10:47,000 --> 00:10:48,000
+clavier azerty.
+
+143
+00:10:48,000 --> 00:10:50,000
+Voilà, donc je vous laisse changer la langue si vous le souhaitez.
+
+144
+00:10:50,000 --> 00:10:54,000
+C'est vraiment pas nécessaire ici, vous pouvez le faire, Je vais tout laisser comme ça.
+
+145
+00:10:54,000 --> 00:10:59,000
+On va maintenant faire les mêmes vérifications qu'on a fait avec Metasploit et Kali auparavant.
+
+146
+00:10:59,000 --> 00:11:05,000
+Donc j'ai à nouveau ici ma machine Kali qui est lancée Pour comparaison, j'ai encore mon terminal là.
+
+147
+00:11:05,000 --> 00:11:10,000
+J'avais d'ailleurs l'adresse IP de Kali qui était la 1.32 chez moi dans Windows.
+
+148
+00:11:10,000 --> 00:11:16,000
+On va donc en bas dans le menu Démarrer et on va taper cmd cmd exe.
+
+149
+00:11:16,000 --> 00:11:23,000
+Donc on arrive sur le command prompt et ici on n'a pas ifconfig mais ipconfig sous Windows pour voir
+
+150
+00:11:23,000 --> 00:11:26,000
+à nouveau les paramètres du réseau.
+
+151
+00:11:26,000 --> 00:11:39,000
+Et donc on voit que mon adresse IPv4 c'est sur Windows la 1.47 donc j'ai 1.32, je vais faire ping 192.168
+
+152
+00:11:39,000 --> 00:11:41,000
+point 1.32.
+
+153
+00:11:41,000 --> 00:11:45,000
+Donc là de nouveau, je dis à Windows est ce que tu arrives à voir Kali?
+
+154
+00:11:45,000 --> 00:11:50,000
+Il me dit ok, pas de soucis, j'en ai envoyé quatre, j'en ai reçu quatre, j'ai perdu zéro, ça fonctionne.
+
+155
+00:11:50,000 --> 00:11:53,000
+Est ce que maintenant Kali peut en faire de même?
+
+156
+00:11:53,000 --> 00:11:58,000
+Ping C'est pas la 42 qui était metasploit chez moi mais c'est la 47.
+
+157
+00:11:58,000 --> 00:12:04,000
+Donc ici je vais mettre 47 et vous voyez que Kali aussi arrive à joindre Windows, donc c'est parfait,
+
+158
+00:12:04,000 --> 00:12:10,000
+Les deux se voient et notre test habituel avec le huit point 8.8 pour voir si on arrive à accéder à
+
+159
+00:12:10,000 --> 00:12:11,000
+internet également.
+
+160
+00:12:11,000 --> 00:12:13,000
+C'est le cas, ça fonctionne.
+
+161
+00:12:13,000 --> 00:12:15,000
+Éventuellement, on peut essayer de faire.
+
+162
+00:12:15,000 --> 00:12:19,000
+Alors j'ai fait Control C ici pour quitter la commande avant qu'elle termine elle même, ça change pas
+
+163
+00:12:19,000 --> 00:12:20,000
+grand chose.
+
+164
+00:12:20,000 --> 00:12:25,000
+Je vais faire ping google fr pour vérifier les serveurs DNS, ça fonctionne également.
+
+165
+00:12:25,000 --> 00:12:26,000
+Je fais Control C.
+
+166
+00:12:26,000 --> 00:12:28,000
+Pour terminer, vous voyez qu'il y a zéro pour 100 de perte.
+
+167
+00:12:28,000 --> 00:12:32,000
+Donc à présent j'ai ma machine Kali qui est installée, qui fonctionne.
+
+168
+00:12:32,000 --> 00:12:36,000
+J'ai ma machine metasploit qui est installée, qui fonctionne et qu'on va pouvoir attaquer.
+
+169
+00:12:36,000 --> 00:12:40,000
+Et c'est la même chose qu'on vient de faire avec Windows.
+
+170
+00:12:40,000 --> 00:12:47,000
+Alors je n'avais pas précisé, mais on peut à nouveau faire un snapshot comme on l'avait fait avec Kali
+
+171
+00:12:47,000 --> 00:12:50,000
+en sélectionnant ici la machine instantanée.
+
+172
+00:12:50,000 --> 00:12:51,000
+Puis faire prendre comme ça.
+
+173
+00:12:51,000 --> 00:12:57,000
+C'est pareil avec Metasploit aussi, et on récupère donc des des instantanés.
+
+174
+00:12:57,000 --> 00:13:01,000
+Si jamais on peut, on a un bug, ensuite on pourra revenir dessus.
+
+175
+00:13:01,000 --> 00:13:07,000
+Et autre remarque par exemple ici avec Kali, lorsque je ferme la fenêtre de VirtualBox, au lieu de
+
+176
+00:13:07,000 --> 00:13:12,000
+faire éteindre la machine, je peux dire enregistrer l'état de la machine pour sauvegarder l'état comme
+
+177
+00:13:12,000 --> 00:13:14,000
+il est, comme si on faisait en fait une veille.
+
+178
+00:13:14,000 --> 00:13:18,000
+Et ainsi, lorsque je la relancerai, et bien je pourrais directement reprendre mon travail là où j'en
+
+179
+00:13:18,000 --> 00:13:25,000
+suis, sans faire un redémarrage classique de mes machines virtuelles.
+
+180
+00:13:25,000 --> 00:13:26,000
+Donc ça c'est aussi important.
+
+181
+00:13:26,000 --> 00:13:29,000
+Si vous souhaitez le faire bien, n'hésitez pas.
+

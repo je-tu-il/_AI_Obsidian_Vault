@@ -1,0 +1,213 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 002 Les Bases de Metasploit (architecture et fonctionnalités).mp4
+# Généré le : 2026-10-26 16:56:19 via Faster-Whisper (base)
+# Durée audio : 13:04 | Langue : fr (1.00)
+======================================================================
+
+[00:01 -> 00:04] Il est l'heure pour nous, chers amis, de parler de Metasploit.
+[00:04 -> 00:07] Tout d'abord, qu'est-ce que Metasploit ?
+[00:07 -> 00:12] Eh bien, c'est un environnement de tests d'intrusions détenus par la société Rapid7.
+[00:12 -> 00:17] Il est décliné en plusieurs versions dont le fameux Metasploit Framework qui est gratuit.
+[00:17 -> 00:22] Il y a aussi des versions payantes, mais on se concentrera ici sur la version gratuite uniquement.
+[00:22 -> 00:30] Par extension, on utilisera le terme Metasploit tout court pour parler de Metasploit Framework en version gratuite.
+[00:30 -> 00:38] Metasploit consiste à utiliser des exploits, c'est-à-dire des bout de code permettant d'exploiter des vulnérabilités
+[00:38 -> 00:45] et on peut le régalement de payloads ou charge utiles en français qui sont eux des codes exécutés une fois l'exploite réussi.
+[00:45 -> 00:51] En d'autres termes, les exploits permettent d'exploiter une vulnérabilité pour entrer par exemple dans un système
+[00:51 -> 00:59] tandis que les payloads permettent ensuite d'effectuer des actions comme créer des portes des robets pour y revenir plus facilement plus tard.
+[00:59 -> 01:07] L'ensemble, lui a testé la sécurité des systèmes à fournir un environnement de test et de recherche tout en un pour tous les experts en cyber-sécurité.
+[01:07 -> 01:10] Voyons donc ce Framework plus en détail.
+[01:10 -> 01:12] Il y en fait trois grandes bases.
+[01:12 -> 01:18] La première, c'est la bibliothèque Rex qui permet de gérer toutes les tâches quantes.
+[01:18 -> 01:25] Ensuite, on a MSF Core, le cœur du Framework, c'est le Framework en lui-même avec toutes les bibliothèques, les API,
+[01:25 -> 01:32] permettant au programmeur ou utilisateur d'utiliser les fonctionnités proposées et on a ensuite MSF Base qui sont en fait les bibliothèques,
+[01:32 -> 01:38] les API simplifiés pour utiliser le Framework avec des modules comme on va faire plus tard.
+[01:38 -> 01:41] Voyons maintenant les interfaces de Metasplot.
+[01:41 -> 01:52] On a la plus populaire MSF console Metasplot Framework console qui permet d'accéder au Framework en ligne de commande via un programme en fait qu'on va lancer dans notre terminal.
+[01:52 -> 01:59] On a également une interface web mais celle-ci réserve à la version payante et si vous avez utilisé le Framework par le passé,
+[01:59 -> 02:09] vous avez peut-être entendu parler d'une autre interface, c'est MSF CLE command line interface qui elle permettait également d'utiliser le Framework par ligne de commande,
+[02:09 -> 02:17] mais celle-ci n'est plus utilisé ni maintenue à jour tout simplement au profil de MSF console plus simple, plus fluide et plus pratique tout simplement.
+[02:17 -> 02:21] Ok, parlons un peu plus en détail de l'architecture de Metasplot.
+[02:21 -> 02:31] J'ai déjà ouvert le gestionnaire de fichiers via la petite icon de dossier dans la barre de t en haut de déchets et après on va cliquer ici sur système de fichiers dans le menu dans l'onglet périphérique,
+[02:31 -> 02:39] on va se rendre dans le dossier USR, puis dans le dossier Cher, et puis dans le dossier Metasplot Framework.
+[02:39 -> 02:47] Là vous êtes à la racine en quelque sorte de ce Framework avec voyés différents programmes et différents dossiers.
+[02:47 -> 02:57] Ici ils récemment des fichiers textuels, mais ce sont en fait des programmes comme justement MSF console que l'on va pouvoir utiliser ensuite pour interagir avec tout ce Framework.
+[02:57 -> 03:04] Alors pour parler rapidement de celui-ci, je dis rapidement parce qu'il est bien sûr ceci petit dévolué et peut-être que certaines choses vont ensuite un petit peu changer,
+[03:04 -> 03:07] et puis il faut différer si vous avez une version ultérieure.
+[03:07 -> 03:12] Donc l'histoire de bien comprendre ce qu'on a dit, je vais quand même passer un petit peu dans certains dossiers.
+[03:12 -> 03:19] Par exemple, d'ossiers configurations, moi tout simplement, ce sont les configurations liées au Framework qu'on n'a pas besoin de détoucher en tant que tel.
+[03:19 -> 03:26] On a les dossiers de data, un peu plus intéressant, celui-ci contient en fait toutes les données qui sont utilisées ensuite dans divers exploits.
+[03:26 -> 03:34] Par exemple, là vous voyez justement que vous avez le Aikar, si vous ne connaissez pas Aikar, c'est justement un fichier qui a été conçu exprès
+[03:34 -> 03:43] pour tester les antivirus. Donc il n'est pas ma veillant, je crois que c'est juste un texte tout simple dedans, mais c'est utile pour tous les édites sortes antivirus.
+[03:43 -> 03:50] Enfin, de détecter en fait ce fichier, et je crois même que si vous avez un antivirus sur votre système, que vous téléchargez ce fichier,
+[03:50 -> 03:57] il sera bloqué, vous êtes un antivirus qui vous dire à attention à l'herde, et ça marque quand même que je crois ceci n'est pas un virus ou test virus,
+[03:57 -> 04:00] mais c'est juste pour tester les antivirus.
+[04:00 -> 04:07] Bref, je refais un cette parenthèse, vous voyez par exemple, word list, toutes les listes de mot clés, par exemple les mots de passe par défaut,
+[04:07 -> 04:14] les emails, enfin bref, toutes les choses comme ça, vous voyez que ça sera ensuite vraiment utilisée dans divers modules, par exemple un module ici
+[04:14 -> 04:20] qui pourrait tester, je sais pas, les identifiants envers une vulnérabilité donnée, il va stocquer ici ces fichiers.
+[04:20 -> 04:28] On a aussi les fameux Shell Code, on a exploits bien sûr, vous voyez ici, ils sont placés par CV, donc par vulnérabilité en question,
+[04:28 -> 04:36] par exemple ce fichier point d'éalelle, c'est sans doute un squelette de fichier dans lequel on va intégrer par exemple, nous en raciper ou des choses comme ceci,
+[04:36 -> 04:40] et celui-ci sera donc utilisé à travers l'exploit.
+[04:40 -> 04:48] Bien je reviens donc en arrière, jusque dans mon dossier met un sproid framework à nouveau, et cette voici, on va parler du dossier db, ça c'est database,
+[04:48 -> 04:53] pareil on n'a pas besoin d'y toucher, c'est tout ce qui est bas de donner que le framework peut gérer,
+[04:53 -> 05:00] le dossier d'ocumentation pratique, je sais, mais c'est même si c'est fastidial, mais c'est là où sont expliqués un petit peu tout ce que je vous dis,
+[05:00 -> 05:08] on a le dossier lib, bibliothèque, qui contient par exemple, avec le bibliothèque, c'est tout ce qui est le cœur ici,
+[05:08 -> 05:14] ce qui a été développé pour que tout ça fonctionne, donc si vous n'êtes pas développeur de mes exploits, vous n'avez pas grand chose à faire dedans,
+[05:14 -> 05:19] mais vous savez maintenant que c'est ce dossier là, on a ensuite diverses autres dossiers,
+[05:19 -> 05:25] le plus important est celui qu'on utilisera souvent cette dossier module, c'est en fait lui qui contient ces fameux exploits,
+[05:25 -> 05:32] qui sont ici, qui sont classés, vous le voyez par système ou par technologie, alors on verra plus tard comment le faire avec MSF console,
+[05:32 -> 05:39] mais en fait ce qu'on fera justement dans MSF console, c'est qu'on va naviguer en quelque sorte à plus de terminal, la clap commande,
+[05:39 -> 05:46] dans ces dossiers on va par exemple dire qu'on veut viser Windows, que sur Windows c'est une vulnérabilité HTTP que l'on vis,
+[05:46 -> 05:51] et là vous voyez tous les modules en question qui sont écrits en langage Ruby comme tout le framework metasploits,
+[05:51 -> 05:56] et vous pouvez double-tiquer dessus pour ouvrir le module en question et directement afficher son code source,
+[05:56 -> 06:02] avec même la description et d'autres informations par exemple sur l'auteur, etc.
+[06:02 -> 06:07] On va même pouvoir créer ensuite nos propres modules, ça on va voir plus tard dans l'une des autres vidéos,
+[06:07 -> 06:12] mais vous voyez que tout se trouve ici avec vraiment, c'est là que sont développés,
+[06:12 -> 06:17] tout simplement c'est module de base dans MSF, vous voyez qu'il y en a beaucoup,
+[06:17 -> 06:19] alors je vais nous vous revenir en arrière,
+[06:19 -> 06:23] on a également un d'autres types de modules, par exemple les modules auxiliaires,
+[06:23 -> 06:26] les modules d'évasion, les charges utiles, etc.
+[06:26 -> 06:30] Ça paraît, c'est pas besoin de s'en occuper pour un instant, on le verra déjà au fur et à mesure.
+[06:30 -> 06:35] Je reviens donc dans notre dossier MSF framework, j'espère que je ne vais pas trop vite,
+[06:35 -> 06:38] mais si jamais n'hésitez pas à mettre la vidéo en pause,
+[06:38 -> 06:41] et on a également des dossiers ici, plugins, scripts,
+[06:41 -> 06:45] alors c'est pareil, des détails, je crois même que le dossier script
+[06:45 -> 06:51] n'est plus censé être utilisé à l'avenir, je crois que ça change un petit peu souvent ici et là.
+[06:51 -> 06:56] On a le dossier tous, par contre, qui regroupe des outils, par exemple dans Exploit ici,
+[06:56 -> 07:00] on a différents outils, toujours écrit en Ruby, en langage Ruby,
+[07:00 -> 07:04] et qui peuvent être utilisés cela en dehors normalement du framework,
+[07:04 -> 07:07] par exemple le fichier virus total.rb.
+[07:07 -> 07:11] J'en parlais dans la précédente vidéo, ça le s'y est ennemis à jour,
+[07:11 -> 07:16] et les problèmes c'est que elle bug un petit peu, ce module bug, un petit peu, cette outil.
+[07:16 -> 07:22] Donc c'est ça, arrive, c'est pas que votre système n'est pas à jour ou des choses comme ça.
+[07:22 -> 07:26] Je ne vais donc plus en parler dans cette vidéo, mais si jamais vous souhaitez utiliser ces outils,
+[07:26 -> 07:30] vous pouvez faire un clic droit dans l'espace vide, ouvrir un terminal ici.
+[07:30 -> 07:34] Et donc là, vous êtes directement dans le chemin en question,
+[07:34 -> 07:39] metta-sploit framework, tools exploit, et là vous pouvez faire point slash,
+[07:39 -> 07:43] par exemple virus total, rb, j'appuie sur table pour l'auto-completion,
+[07:43 -> 07:48] et je fais tirer h pour help pour afficher l'aide du module en question.
+[07:48 -> 07:50] Ça arrive un petit peu de temps à se charger,
+[07:50 -> 07:55] mais en fait vous voyez que je lance directement ceci comme un véritable script
+[07:55 -> 07:57] qui est indépendant du framework.
+[07:57 -> 07:59] Là vous voyez qu'il m'a fiché l'aide en question,
+[07:59 -> 08:03] et il me dit également que je peux le lancer en tant que commande MSF,
+[08:03 -> 08:05] tirer virus total.
+[08:05 -> 08:09] Normalement, si je reprends un commande avec tirer f comme indiqué ici,
+[08:09 -> 08:12] on peut simplement donner un fichier à ce canier.
+[08:12 -> 08:14] Par exemple, je peux scanner, alors je n'en ai pas beaucoup sous la main,
+[08:14 -> 08:18] mais on pourrait imaginer que je risque un et pour un slash, pas de terrain,
+[08:18 -> 08:21] offset celui-ci que je vois juste là à l'écran,
+[08:21 -> 08:25] je peux donc normalement faire ceci et donc utiliser ce service virus total
+[08:25 -> 08:31] sans même spécifier ces paramètres optionnels afin de scanner le fichier en question.
+[08:31 -> 08:34] Mais le problème c'est que vous voyez à l'heure actuelle du moins,
+[08:34 -> 08:37] il ne veut jamais chez vous, ça fonctionne, c'est parfait,
+[08:37 -> 08:40] c'est qu'il a sans nous être résolu, mais en tout cas,
+[08:40 -> 08:44] l'heure actuelle ce n'est pas le cas et d'autres outils fonctionnent bien ainsi.
+[08:44 -> 08:47] C'est donc que celui-ci rencontre peut-être un souci.
+[08:47 -> 08:49] Quand je vous le dis à l'heure actuelle la réponse,
+[08:49 -> 08:52] mais si jamais je trouve, vous si vous trouvez,
+[08:52 -> 08:54] n'hésitez pas et comme ça je ferai une mise à jour.
+[08:54 -> 08:57] Je referme donc cette parenthèse,
+[08:57 -> 09:00] et je crois qu'on a tout vu par rapport à ce Metasploit Framework.
+[09:00 -> 09:03] Alors éventuellement pour voir comment le mettre à jour,
+[09:03 -> 09:05] si jamais vous avez besoin de le mettre à jour,
+[09:05 -> 09:07] normalement de base vous n'avez pas besoin de le faire,
+[09:07 -> 09:09] essayer de faire l'initulation qui suivent,
+[09:09 -> 09:11] mais si jamais quelque chose plante,
+[09:11 -> 09:13] vous aurez peut-être besoin de le faire.
+[09:13 -> 09:16] Et dans ce cas-là, on va par exemple réouvrir un terminal,
+[09:16 -> 09:18] je vais me mettre dans le même dossier,
+[09:18 -> 09:20] c'est pas très grave, ça changera pas grand chose.
+[09:20 -> 09:25] On va commencer par faire Sud-O APT Update.
+[09:25 -> 09:27] Le répète encore,
+[09:27 -> 09:29] ça ne vous venez pas obligé de le faire maintenant,
+[09:29 -> 09:33] mais si vous voulez le mettre à jour ou surtout si vous avez quelque chose qui plante,
+[09:33 -> 09:34] et bien faites ce qui suit.
+[09:34 -> 09:37] Donc Sud-O APT Update vous mettre à jour la liste dépaqué,
+[09:37 -> 09:43] et ensuite on fait Sud-O APT install Metasploit Framework.
+[09:43 -> 09:46] On n'oublie pas le tirer au milieu et on fait ainsi,
+[09:46 -> 09:48] là vous voyez que chez moi qu'il est à jour,
+[09:48 -> 09:50] donc j'en ai plus grand chose à faire,
+[09:50 -> 09:52] mais s'il n'est pas à jour,
+[09:52 -> 09:56] vous aurez à taper le grand taux ou oui ou yes,
+[09:56 -> 09:58] vous le faites, et après,
+[09:58 -> 10:02] vous, donc toujours en étant bien ici dans le dossier Metasploit Framework,
+[10:02 -> 10:05] vous aurez à faire Sud-O,
+[10:05 -> 10:07] Gem install, Bandler,
+[10:07 -> 10:09] là encore si jamais ça plante,
+[10:09 -> 10:11] parce que parfois avec ça,
+[10:11 -> 10:13] ça risque de poser ceci,
+[10:13 -> 10:15] et en faisant cela, vous allez les récler tout simplement,
+[10:15 -> 10:18] et comme j'ai déjà vu certains étudiants rencontrés des ceci,
+[10:18 -> 10:21] je vous donne directement la commande dans cette vidéo.
+[10:21 -> 10:23] Voilà donc, si je fais contrôle elle,
+[10:23 -> 10:25] maintenant je fais MSF console,
+[10:25 -> 10:30] là on va pouvoir lancer ces fameux interfaces
+[10:30 -> 10:34] en ligne de commande de Metasploit Framework.
+[10:34 -> 10:37] Alors on verra comment le faire plus tard dans d'autres vidéos,
+[10:37 -> 10:41] mais vous pouvez déjà rapidement voir que vous avez la commande Yuz,
+[10:41 -> 10:45] et là c'est directement lié à cette architecture que je vous disais précédemment,
+[10:45 -> 10:48] où on est par exemple ici dans module,
+[10:48 -> 10:50] on est par défaut ici,
+[10:50 -> 10:53] si je fais donc Yuz exploit,
+[10:53 -> 10:55] je fais table pour l'ocomplétion,
+[10:55 -> 10:58] je peux ensuite donc séquenter si j'ai entré là dedans,
+[10:58 -> 11:00] je peux ensuite choisir Windows,
+[11:00 -> 11:02] donc je tape Windows, voyez, avec tab, j'entre là dedans,
+[11:02 -> 11:04] j'avais dit avant HTTP,
+[11:04 -> 11:06] donc c'est facile je vais dire HTTP,
+[11:06 -> 11:09] et là je peux choisir l'un de ces modules,
+[11:09 -> 11:12] alors par exemple, je ne sais pas à page mode,
+[11:12 -> 11:14] ici j'en vois comme ça,
+[11:14 -> 11:16] je fais encore l'auto-complétion,
+[11:16 -> 11:19] et je fais entrer là j'entre dans ce module RB,
+[11:19 -> 11:22] où je vais pouvoir ensuite faire différentes configurations,
+[11:22 -> 11:25] par exemple je vais pouvoir taper chaud,
+[11:25 -> 11:28] il faut pouvoir les informations sur ce module,
+[11:28 -> 11:30] et on va pouvoir remplir ces différents champs.
+[11:30 -> 11:32] Encore une fois on va voir tout ça dans une prochaine vidéo,
+[11:32 -> 11:35] mais c'est juste pour vous montrer ici vraiment le lien entre
+[11:35 -> 11:38] l'architecture en forme de dossier et MSF console,
+[11:38 -> 11:40] qui étuise directement ceci,
+[11:40 -> 11:42] donc si jamais un jour vous cherchez quelque chose,
+[11:42 -> 11:44] vous vous êtes perdu par rapport aux commandes à taper,
+[11:44 -> 11:47] et bien référez vous éventuellement à ces dossiers.
+[11:47 -> 11:50] Autre point avant de terminer,
+[11:50 -> 11:52] vous avez également dans MetaSploitFreyMorque,
+[11:52 -> 11:55] un dossier personnel qui sera créé,
+[11:55 -> 11:57] alors pour cela on va aller dans Slashroom,
+[11:57 -> 12:00] SlashCali, donc ici j'ai cliqué sur Cali pour me rendre,
+[12:00 -> 12:02] on va ouvrir un terminal ici à nouveau,
+[12:02 -> 12:04] alors je fais un click draw,
+[12:04 -> 12:05] ouvrir un terminal,
+[12:05 -> 12:07] bien sûr on peut aussi ouvrir un terminal
+[12:07 -> 12:09] et puis se rendre le chemin en question,
+[12:09 -> 12:11] ici c'est simplement ce caractère tilde,
+[12:11 -> 12:15] et je fais LS tirer à elle pour tout listé,
+[12:15 -> 12:17] notamment l'effiché cachée,
+[12:17 -> 12:19] que l'on ne voit pas avoir des faux,
+[12:19 -> 12:21] même si il est encore, je peux faire affichage,
+[12:21 -> 12:22] affiché l'effiché cachée,
+[12:22 -> 12:25] et on voit donc tous ces fameux fichés cachés,
+[12:25 -> 12:28] et là vous avez un dossier point MSF4,
+[12:28 -> 12:29] qui devrait s'afficher.
+[12:29 -> 12:31] Alors c'est possible qu'il ne s'affiche pas par défaut,
+[12:31 -> 12:33] si vous n'avez pas encore lancé le FreyMorque,
+[12:33 -> 12:35] si vous n'avez pas encore tapé de commande,
+[12:35 -> 12:36] c'est tout à fait normal,
+[12:36 -> 12:37] mais dès lors que vous le ferrez,
+[12:37 -> 12:39] vous aurez ce dossier qui apparaîtra avec ici
+[12:39 -> 12:41] vos propres configurations,
+[12:41 -> 12:43] votre historique de commande,
+[12:43 -> 12:45] vos propres plugins, vos propres modules,
+[12:45 -> 12:46] si vous voulez les mettre,
+[12:46 -> 12:48] ainsi que de faire autres fichés,
+[12:48 -> 12:51] par exemple des fichés qui contiendront le résultat
+[12:51 -> 12:54] de ce que vous exportez de certains commandes,
+[12:54 -> 12:57] le résultat de fichés que vous allez personnaliser, etc.
+[12:57 -> 12:59] ça s'affichera dans ceux de ces personnels.
+[12:59 -> 13:02] Voilà, après ça vous savez tout sur la chitecture de Metasploit
+[13:02 -> 13:04] et vous êtes prêt à continuer.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Il est l'heure pour nous, chers amis, de parler de Metasploit. Tout d'abord, qu'est-ce que Metasploit ? Eh bien, c'est un environnement de tests d'intrusions détenus par la société Rapid7. Il est décliné en plusieurs versions dont le fameux Metasploit Framework qui est gratuit. Il y a aussi des versions payantes, mais on se concentrera ici sur la version gratuite uniquement. Par extension, on utilisera le terme Metasploit tout court pour parler de Metasploit Framework en version gratuite. Metasploit consiste à utiliser des exploits, c'est-à-dire des bout de code permettant d'exploiter des vulnérabilités et on peut le régalement de payloads ou charge utiles en français qui sont eux des codes exécutés une fois l'exploite réussi. En d'autres termes, les exploits permettent d'exploiter une vulnérabilité pour entrer par exemple dans un système tandis que les payloads permettent ensuite d'effectuer des actions comme créer des portes des robets pour y revenir plus facilement plus tard. L'ensemble, lui a testé la sécurité des systèmes à fournir un environnement de test et de recherche tout en un pour tous les experts en cyber-sécurité. Voyons donc ce Framework plus en détail. Il y en fait trois grandes bases. La première, c'est la bibliothèque Rex qui permet de gérer toutes les tâches quantes. Ensuite, on a MSF Core, le cœur du Framework, c'est le Framework en lui-même avec toutes les bibliothèques, les API, permettant au programmeur ou utilisateur d'utiliser les fonctionnités proposées et on a ensuite MSF Base qui sont en fait les bibliothèques, les API simplifiés pour utiliser le Framework avec des modules comme on va faire plus tard. Voyons maintenant les interfaces de Metasplot. On a la plus populaire MSF console Metasplot Framework console qui permet d'accéder au Framework en ligne de commande via un programme en fait qu'on va lancer dans notre terminal. On a également une interface web mais celle-ci réserve à la version payante et si vous avez utilisé le Framework par le passé, vous avez peut-être entendu parler d'une autre interface, c'est MSF CLE command line interface qui elle permettait également d'utiliser le Framework par ligne de commande, mais celle-ci n'est plus utilisé ni maintenue à jour tout simplement au profil de MSF console plus simple, plus fluide et plus pratique tout simplement. Ok, parlons un peu plus en détail de l'architecture de Metasplot. J'ai déjà ouvert le gestionnaire de fichiers via la petite icon de dossier dans la barre de t en haut de déchets et après on va cliquer ici sur système de fichiers dans le menu dans l'onglet périphérique, on va se rendre dans le dossier USR, puis dans le dossier Cher, et puis dans le dossier Metasplot Framework. Là vous êtes à la racine en quelque sorte de ce Framework avec voyés différents programmes et différents dossiers. Ici ils récemment des fichiers textuels, mais ce sont en fait des programmes comme justement MSF console que l'on va pouvoir utiliser ensuite pour interagir avec tout ce Framework. Alors pour parler rapidement de celui-ci, je dis rapidement parce qu'il est bien sûr ceci petit dévolué et peut-être que certaines choses vont ensuite un petit peu changer, et puis il faut différer si vous avez une version ultérieure. Donc l'histoire de bien comprendre ce qu'on a dit, je vais quand même passer un petit peu dans certains dossiers. Par exemple, d'ossiers configurations, moi tout simplement, ce sont les configurations liées au Framework qu'on n'a pas besoin de détoucher en tant que tel. On a les dossiers de data, un peu plus intéressant, celui-ci contient en fait toutes les données qui sont utilisées ensuite dans divers exploits. Par exemple, là vous voyez justement que vous avez le Aikar, si vous ne connaissez pas Aikar, c'est justement un fichier qui a été conçu exprès pour tester les antivirus. Donc il n'est pas ma veillant, je crois que c'est juste un texte tout simple dedans, mais c'est utile pour tous les édites sortes antivirus. Enfin, de détecter en fait ce fichier, et je crois même que si vous avez un antivirus sur votre système, que vous téléchargez ce fichier, il sera bloqué, vous êtes un antivirus qui vous dire à attention à l'herde, et ça marque quand même que je crois ceci n'est pas un virus ou test virus, mais c'est juste pour tester les antivirus. Bref, je refais un cette parenthèse, vous voyez par exemple, word list, toutes les listes de mot clés, par exemple les mots de passe par défaut, les emails, enfin bref, toutes les choses comme ça, vous voyez que ça sera ensuite vraiment utilisée dans divers modules, par exemple un module ici qui pourrait tester, je sais pas, les identifiants envers une vulnérabilité donnée, il va stocquer ici ces fichiers. On a aussi les fameux Shell Code, on a exploits bien sûr, vous voyez ici, ils sont placés par CV, donc par vulnérabilité en question, par exemple ce fichier point d'éalelle, c'est sans doute un squelette de fichier dans lequel on va intégrer par exemple, nous en raciper ou des choses comme ceci, et celui-ci sera donc utilisé à travers l'exploit. Bien je reviens donc en arrière, jusque dans mon dossier met un sproid framework à nouveau, et cette voici, on va parler du dossier db, ça c'est database, pareil on n'a pas besoin d'y toucher, c'est tout ce qui est bas de donner que le framework peut gérer, le dossier d'ocumentation pratique, je sais, mais c'est même si c'est fastidial, mais c'est là où sont expliqués un petit peu tout ce que je vous dis, on a le dossier lib, bibliothèque, qui contient par exemple, avec le bibliothèque, c'est tout ce qui est le cœur ici, ce qui a été développé pour que tout ça fonctionne, donc si vous n'êtes pas développeur de mes exploits, vous n'avez pas grand chose à faire dedans, mais vous savez maintenant que c'est ce dossier là, on a ensuite diverses autres dossiers, le plus important est celui qu'on utilisera souvent cette dossier module, c'est en fait lui qui contient ces fameux exploits, qui sont ici, qui sont classés, vous le voyez par système ou par technologie, alors on verra plus tard comment le faire avec MSF console, mais en fait ce qu'on fera justement dans MSF console, c'est qu'on va naviguer en quelque sorte à plus de terminal, la clap commande, dans ces dossiers on va par exemple dire qu'on veut viser Windows, que sur Windows c'est une vulnérabilité HTTP que l'on vis, et là vous voyez tous les modules en question qui sont écrits en langage Ruby comme tout le framework metasploits, et vous pouvez double-tiquer dessus pour ouvrir le module en question et directement afficher son code source, avec même la description et d'autres informations par exemple sur l'auteur, etc. On va même pouvoir créer ensuite nos propres modules, ça on va voir plus tard dans l'une des autres vidéos, mais vous voyez que tout se trouve ici avec vraiment, c'est là que sont développés, tout simplement c'est module de base dans MSF, vous voyez qu'il y en a beaucoup, alors je vais nous vous revenir en arrière, on a également un d'autres types de modules, par exemple les modules auxiliaires, les modules d'évasion, les charges utiles, etc. Ça paraît, c'est pas besoin de s'en occuper pour un instant, on le verra déjà au fur et à mesure. Je reviens donc dans notre dossier MSF framework, j'espère que je ne vais pas trop vite, mais si jamais n'hésitez pas à mettre la vidéo en pause, et on a également des dossiers ici, plugins, scripts, alors c'est pareil, des détails, je crois même que le dossier script n'est plus censé être utilisé à l'avenir, je crois que ça change un petit peu souvent ici et là. On a le dossier tous, par contre, qui regroupe des outils, par exemple dans Exploit ici, on a différents outils, toujours écrit en Ruby, en langage Ruby, et qui peuvent être utilisés cela en dehors normalement du framework, par exemple le fichier virus total.rb. J'en parlais dans la précédente vidéo, ça le s'y est ennemis à jour, et les problèmes c'est que elle bug un petit peu, ce module bug, un petit peu, cette outil. Donc c'est ça, arrive, c'est pas que votre système n'est pas à jour ou des choses comme ça. Je ne vais donc plus en parler dans cette vidéo, mais si jamais vous souhaitez utiliser ces outils, vous pouvez faire un clic droit dans l'espace vide, ouvrir un terminal ici. Et donc là, vous êtes directement dans le chemin en question, metta-sploit framework, tools exploit, et là vous pouvez faire point slash, par exemple virus total, rb, j'appuie sur table pour l'auto-completion, et je fais tirer h pour help pour afficher l'aide du module en question. Ça arrive un petit peu de temps à se charger, mais en fait vous voyez que je lance directement ceci comme un véritable script qui est indépendant du framework. Là vous voyez qu'il m'a fiché l'aide en question, et il me dit également que je peux le lancer en tant que commande MSF, tirer virus total. Normalement, si je reprends un commande avec tirer f comme indiqué ici, on peut simplement donner un fichier à ce canier. Par exemple, je peux scanner, alors je n'en ai pas beaucoup sous la main, mais on pourrait imaginer que je risque un et pour un slash, pas de terrain, offset celui-ci que je vois juste là à l'écran, je peux donc normalement faire ceci et donc utiliser ce service virus total sans même spécifier ces paramètres optionnels afin de scanner le fichier en question. Mais le problème c'est que vous voyez à l'heure actuelle du moins, il ne veut jamais chez vous, ça fonctionne, c'est parfait, c'est qu'il a sans nous être résolu, mais en tout cas, l'heure actuelle ce n'est pas le cas et d'autres outils fonctionnent bien ainsi. C'est donc que celui-ci rencontre peut-être un souci. Quand je vous le dis à l'heure actuelle la réponse, mais si jamais je trouve, vous si vous trouvez, n'hésitez pas et comme ça je ferai une mise à jour. Je referme donc cette parenthèse, et je crois qu'on a tout vu par rapport à ce Metasploit Framework. Alors éventuellement pour voir comment le mettre à jour, si jamais vous avez besoin de le mettre à jour, normalement de base vous n'avez pas besoin de le faire, essayer de faire l'initulation qui suivent, mais si jamais quelque chose plante, vous aurez peut-être besoin de le faire. Et dans ce cas-là, on va par exemple réouvrir un terminal, je vais me mettre dans le même dossier, c'est pas très grave, ça changera pas grand chose. On va commencer par faire Sud-O APT Update. Le répète encore, ça ne vous venez pas obligé de le faire maintenant, mais si vous voulez le mettre à jour ou surtout si vous avez quelque chose qui plante, et bien faites ce qui suit. Donc Sud-O APT Update vous mettre à jour la liste dépaqué, et ensuite on fait Sud-O APT install Metasploit Framework. On n'oublie pas le tirer au milieu et on fait ainsi, là vous voyez que chez moi qu'il est à jour, donc j'en ai plus grand chose à faire, mais s'il n'est pas à jour, vous aurez à taper le grand taux ou oui ou yes, vous le faites, et après, vous, donc toujours en étant bien ici dans le dossier Metasploit Framework, vous aurez à faire Sud-O, Gem install, Bandler, là encore si jamais ça plante, parce que parfois avec ça, ça risque de poser ceci, et en faisant cela, vous allez les récler tout simplement, et comme j'ai déjà vu certains étudiants rencontrés des ceci, je vous donne directement la commande dans cette vidéo. Voilà donc, si je fais contrôle elle, maintenant je fais MSF console, là on va pouvoir lancer ces fameux interfaces en ligne de commande de Metasploit Framework. Alors on verra comment le faire plus tard dans d'autres vidéos, mais vous pouvez déjà rapidement voir que vous avez la commande Yuz, et là c'est directement lié à cette architecture que je vous disais précédemment, où on est par exemple ici dans module, on est par défaut ici, si je fais donc Yuz exploit, je fais table pour l'ocomplétion, je peux ensuite donc séquenter si j'ai entré là dedans, je peux ensuite choisir Windows, donc je tape Windows, voyez, avec tab, j'entre là dedans, j'avais dit avant HTTP, donc c'est facile je vais dire HTTP, et là je peux choisir l'un de ces modules, alors par exemple, je ne sais pas à page mode, ici j'en vois comme ça, je fais encore l'auto-complétion, et je fais entrer là j'entre dans ce module RB, où je vais pouvoir ensuite faire différentes configurations, par exemple je vais pouvoir taper chaud, il faut pouvoir les informations sur ce module, et on va pouvoir remplir ces différents champs. Encore une fois on va voir tout ça dans une prochaine vidéo, mais c'est juste pour vous montrer ici vraiment le lien entre l'architecture en forme de dossier et MSF console, qui étuise directement ceci, donc si jamais un jour vous cherchez quelque chose, vous vous êtes perdu par rapport aux commandes à taper, et bien référez vous éventuellement à ces dossiers. Autre point avant de terminer, vous avez également dans MetaSploitFreyMorque, un dossier personnel qui sera créé, alors pour cela on va aller dans Slashroom, SlashCali, donc ici j'ai cliqué sur Cali pour me rendre, on va ouvrir un terminal ici à nouveau, alors je fais un click draw, ouvrir un terminal, bien sûr on peut aussi ouvrir un terminal et puis se rendre le chemin en question, ici c'est simplement ce caractère tilde, et je fais LS tirer à elle pour tout listé, notamment l'effiché cachée, que l'on ne voit pas avoir des faux, même si il est encore, je peux faire affichage, affiché l'effiché cachée, et on voit donc tous ces fameux fichés cachés, et là vous avez un dossier point MSF4, qui devrait s'afficher. Alors c'est possible qu'il ne s'affiche pas par défaut, si vous n'avez pas encore lancé le FreyMorque, si vous n'avez pas encore tapé de commande, c'est tout à fait normal, mais dès lors que vous le ferrez, vous aurez ce dossier qui apparaîtra avec ici vos propres configurations, votre historique de commande, vos propres plugins, vos propres modules, si vous voulez les mettre, ainsi que de faire autres fichés, par exemple des fichés qui contiendront le résultat de ce que vous exportez de certains commandes, le résultat de fichés que vous allez personnaliser, etc. ça s'affichera dans ceux de ces personnels. Voilà, après ça vous savez tout sur la chitecture de Metasploit et vous êtes prêt à continuer.

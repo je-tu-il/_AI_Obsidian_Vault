@@ -1,0 +1,210 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 7. Mise en page.mp4
+# Date de génération : 2026-10-26 00:40:31
+# Durée audio : 10:23 | Langue détectée : fr (1.00)
+# Fichier source : D:\Formation\Copiwriting\7. Mise en page.mp4
+======================================================================
+
+[00:00 -> 00:06] Dans cette vidéo, on va parler rapidement de comment mettre en page votre page de vote,
+[00:06 -> 00:10] vous passez rapidement dessus parce que c'est pas vraiment un sujet sur lequel j'ai vraiment envie de materner.
+[00:10 -> 00:14] La chose que je voudrais que vous retenez, c'est vraiment ça.
+[00:14 -> 00:18] Quand vous mettez des pages de vote, si vous avez fait votre travail de recherche,
+[00:18 -> 00:23] ce est votre travail de détermination d'une proposition de valeur qui soit attractive,
+[00:23 -> 00:29] vous n'avez pas besoin de transformer votre page de vote en un sapein de Noël pour garder la tension des gens.
+[00:29 -> 00:32] Vous n'avez pas besoin d'une belle page de vendre pour vendre.
+[00:32 -> 00:35] Et parce que c'est assez important, je vous le mettrai plus gros.
+[00:35 -> 00:37] Voilà, c'est mieux.
+[00:37 -> 00:42] La lisibilité doit toujours venir avant la beauté sur une page de vente.
+[00:42 -> 00:44] C'est un peu comme quand vous faites du marketing et par la clarté,
+[00:44 -> 00:46] il doit toujours venir avant la persuasion.
+[00:46 -> 00:53] Ici, il faut comprendre que bien souvent les gens vont mettre leur page de vente en forme
+[00:53 -> 00:57] d'une façon à ce que le texte devienne moins visible
+[00:57 -> 01:00] et au final, il desserre leur message de vente
+[01:00 -> 01:05] parce que, si le texte n'est pas agréable, il y a plus de mal à garder la tension des gens.
+[01:05 -> 01:10] C'est pour ça que les bonnes pratiques pour mettre une page de vente en forme,
+[01:10 -> 01:11] c'est assez simple.
+[01:11 -> 01:12] Il faut que ce soit lisible maximum.
+[01:12 -> 01:18] Et pour ça, d'abord, il y a la largeur de la page si les vente est trop longue sur la largeur.
+[01:18 -> 01:19] C'est illisible.
+[01:19 -> 01:23] J'irais que 7% pixel est vraiment un maximum sur la largeur d'une page de vente,
+[01:23 -> 01:29] mais je suis partisant de la faire encore plus et trois, plus à 6 ans, aussi à 50 pixels de large.
+[01:29 -> 01:36] Taille de la police, minimum 14 pixels, il y a des sites qui ont des pixels beaucoup de police beaucoup trop petites.
+[01:36 -> 01:40] Je veux dire que je n'ai pas une super bonne vue, je porte des lunettes,
+[01:40 -> 01:44] mais même comme ça, les sites qui ont une police à faire avec 14 pixels,
+[01:44 -> 01:45] je trouve ça désagréable.
+[01:46 -> 01:50] Police sombre sur un fond clair,
+[01:50 -> 01:55] vous pouvez sur vos éléments traditionnels, sur vos titres, avoir l'inverse,
+[01:55 -> 01:56] c'est-à-dire une police claire sur un fond sombre,
+[01:56 -> 01:59] mais jamais dans du texte que les gens doivent vivre et jamais dans des paragraphs.
+[02:01 -> 02:03] Des lignes qui soient espacées de façon correcte,
+[02:03 -> 02:05] donc ça donne...
+[02:05 -> 02:06] Après, c'est subjective.
+[02:06 -> 02:07] C'est un petit peu comme la longueur de la ligne,
+[02:07 -> 02:13] c'est-à-dire plus vos lignes sont courtes et plus vos paragraphs et plus vos lignes sont espacées,
+[02:13 -> 02:17] plus les gens vont l'envoyer sur votre texte et à érrer et facile à lire,
+[02:17 -> 02:19] indépendamment du contenu.
+[02:19 -> 02:22] Autant mettre toutes les chances de votre côté pour que les gens lisse votre page.
+[02:22 -> 02:25] Alors, des sous-titres qui soient fréquents et clairs,
+[02:25 -> 02:28] donc si vous avez des paragraphs d'abord et il y est beaucoup de paragraphs,
+[02:28 -> 02:32] allez souvent la ligne, parfois de toute la chacfraise ou de toutes les deux phrases,
+[02:32 -> 02:34] c'est largement mieux en termes de lisibilité,
+[02:34 -> 02:37] mais surtout, il y a des titres de paragraphs fréquents
+[02:37 -> 02:41] qui donne aux gens l'impression qu'ils avancent dans votre page du vent,
+[02:41 -> 02:45] et surtout qui permet aux gens de facilement scanner de sauter d'un paragraph à l'autre,
+[02:45 -> 02:46] de comprendre la où ils sont,
+[02:46 -> 02:48] de ne pas avoir forcément besoin de lire mot de ta mode dans votre page
+[02:48 -> 02:50] pour comprendre les tenuels et les aboutissants.
+[02:50 -> 02:56] Donc si vous avez des sous-titres sur vos sections qui sont clairs et qui sont fréquents,
+[02:56 -> 02:58] et bien, c'est pas même aux gens de se rianter facilement dans la page.
+[03:00 -> 03:03] Pour aller plus en termes de lisibilité, c'est bien d'avoir dans votre page
+[03:03 -> 03:05] des sections faciles à distinguer.
+[03:05 -> 03:07] C'est-à-dire comprendre que là, je suis dans l'introduction,
+[03:07 -> 03:11] que là, je suis dans la description du produit que là, je suis dans la partie
+[03:11 -> 03:13] où on est sur la garantie, etc.
+[03:13 -> 03:17] Donc avoir des indices visuels de ces différentes sections, ça c'est une bonne chose.
+[03:18 -> 03:20] Avoir des images, donc des images,
+[03:20 -> 03:25] si possible, éviter les stock photos, les visuels complètement cheesy
+[03:25 -> 03:28] avec un mec en chemise blanche qui sourit,
+[03:28 -> 03:31] qui sert à la main dans notre cas, les images d'équipe multiculturel, etc.
+[03:31 -> 03:32] C'est pas possible.
+[03:32 -> 03:36] Ça vous donne directement l'air de la matière, ça fait très vieillot,
+[03:36 -> 03:40] c'est très débus années 2000, éviter si possible, ça n'importe rien.
+[03:40 -> 03:43] Si vous n'avez pas des visuels qui apporte quelques jours à votre message,
+[03:43 -> 03:45] n'ayez pas de visuels.
+[03:45 -> 03:48] Donc les meilleurs visuels à voir sur votre pageur,
+[03:48 -> 03:51] c'est pas assez mal à votre photo ou la photo de votre équipe
+[03:51 -> 03:53] ou la photo de votre produit.
+[03:53 -> 03:56] L'été au maximum des visuels de votre produit,
+[03:56 -> 03:58] mais c'est un produit immatériel, donc si c'est un produit immatériel,
+[03:58 -> 04:03] comme une formation, et bien, souvent vous verrez qu'on a créé un modèle 3D
+[04:03 -> 04:06] du la formation comme une cétère un livre,
+[04:06 -> 04:09] comme c'était une boîte avec l'intérieur des des choses.
+[04:09 -> 04:12] C'est un peu con, mais ça marche dans le sens où,
+[04:12 -> 04:15] ça permet aux gens de concrétiser le concept de ce qui est votre produit
+[04:15 -> 04:17] et si on a possible que c'est quelque chose qui peuvent toucher,
+[04:17 -> 04:19] même si ça va, la pointe internationale,
+[04:19 -> 04:22] qu'il recevra rien, il recevra juste des choses,
+[04:22 -> 04:26] des annexés à un compte ou à WAPDF,
+[04:26 -> 04:28] le fait de pouvoir se ralenter les choses de façon visuelle,
+[04:28 -> 04:31] bon, un point de vue immatériel, ça fonctionne, c'est tout bête.
+[04:32 -> 04:38] Si vous venez quelque chose d'y immatériel du type du logiciel,
+[04:38 -> 04:41] et ça vous le coûte d'avoir beaucoup de screenshots,
+[04:41 -> 04:43] de montrer comment ça fonctionne à l'intérieur,
+[04:43 -> 04:47] de concrétiser un peu votre produit, de permettre de rejant de se rappresenter.
+[04:47 -> 04:49] A quoi l'utilisation va fonctionner,
+[04:49 -> 04:51] évidemment, si vous venez un produit physique,
+[04:51 -> 04:54] en récommerçant, ça vaut vraiment le coûte investi en une bonne photo.
+[04:54 -> 04:55] C'était toujours été prouvé que, voilà,
+[04:55 -> 05:00] si vous avez des belles photos, ça vaut le coûte et l'investissement sera rentable.
+[05:01 -> 05:05] Si vous voulez, voilà, coloriser votre page de vente,
+[05:05 -> 05:08] limitez-vous à deux couleurs différentes sur la page,
+[05:08 -> 05:10] que vous pouvez alterner, mais pas plus au-delà,
+[05:10 -> 05:13] vous avez un effet sapin de noël qui devient assez désagréable.
+[05:13 -> 05:18] Si vous voulez, il va des trucs un peu fanci du type scrolling parallax, etc.
+[05:18 -> 05:23] Pourquoi pas, mais vous avez intérêt de savoir ce que vous faites.
+[05:23 -> 05:26] Ce qui vous n'est pas designer, si vous n'avez pas un pont designer dans votre équipe
+[05:26 -> 05:28] et que vous voulez ajouter ce genre de choses,
+[05:28 -> 05:31] de bonnes évovraiment, pourquoi est-ce que vous ajoutez des fonctions de scrolling
+[05:31 -> 05:33] et être en votre page de vente.
+[05:33 -> 05:38] Au final, une page de vente avec du texte noir sur un fond blanc,
+[05:38 -> 05:39] ça fonctionne.
+[05:39 -> 05:43] Cette formation, en particulier, a été vendue comme ça avec une page de vente,
+[05:43 -> 05:45] avec une page de prévente, plutôt,
+[05:45 -> 05:49] qui n'avait aucun visuel qui était très simple et ça fonctionne de la mesure
+[05:49 -> 05:53] ou le message qui est dans la page de vente et les raisons avec son marché cible.
+[05:53 -> 05:55] Donc, voilà, si vous voulez faire des choses,
+[05:55 -> 05:59] il y a des travails de page de vente qui est encore porte sur vos sujets de fonctionnalités,
+[05:59 -> 06:02] elles sont en général créées par des designers professionnels.
+[06:02 -> 06:05] Et si ce n'est pas à votre cas, moi je vous conseille d'éviter ça
+[06:05 -> 06:09] et de vous concentrer sur une page de vente qui soit visible et simple à consommer.
+[06:09 -> 06:13] Donc, prenez en exames rapidement de ce type de page de vente.
+[06:13 -> 06:17] Ici, on est sur la caisse de ma université qu'on a vu plusieurs fois
+[06:17 -> 06:20] qui est un bon exemple puisque ils ont fait une page de vente,
+[06:20 -> 06:22] vraiment, c'est du texte et un argumentaire,
+[06:22 -> 06:25] mais c'est plutôt bien mis en forme, c'est plutôt agréable à regarder.
+[06:25 -> 06:30] Donc là, vous avez voulu le titre avec une image de fond qui est pas trop complexe.
+[06:30 -> 06:33] Ici, vous avez ce petit élément d'animation,
+[06:33 -> 06:37] l'image du guide qui a fait le truc, mais vous voyez que le texte est vraiment mis en avant.
+[06:37 -> 06:42] Il ne faut confiance, disons, dans leur capacité à écrire.
+[06:42 -> 06:45] Et vous voyez que certaines choses sont mises en avant, donc ici on a une situation
+[06:45 -> 06:48] qui est mis en avant de transition,
+[06:48 -> 06:53] qui est un peu intising. Ici, on a des éléments qui sont mis en avant avec une couleur verte.
+[06:53 -> 06:56] Donc les couleurs ici sont le verre et le bleu.
+[06:56 -> 07:00] Vous voyez qu'ils vont vraiment faire confiance à leur texte et se dire que les gens qui sont intéressés par le problème
+[07:00 -> 07:03] et vont lire leur texte. Avec des choses qui sont mis en avant,
+[07:03 -> 07:07] soit avec du gras, soit avec des éléments, vous voyez qu'on a une liste à puce qui se trouvient ici.
+[07:07 -> 07:09] Donc c'est relativement facile de pouvoir scanner cette page,
+[07:09 -> 07:12] de pouvoir lire des choses qui sont mis en avant.
+[07:12 -> 07:15] Ici, vous avez des témoignages. Vous voyez qu'on a fond légèrement différent
+[07:15 -> 07:18] pour les témoignages qui signalent qu'on change de la section.
+[07:18 -> 07:21] Ici, on a commencé à annoncer le produit.
+[07:21 -> 07:26] On a commencé à expliquer de quoi il s'agit.
+[07:26 -> 07:29] Encore une section de témoignage avec un fond légèrement différent.
+[07:29 -> 07:35] Ici, on a quelque chose qui est très facile à scanner.
+[07:35 -> 07:38] De quoi s'agit-il ? Vous vous demandez probablement.
+[07:38 -> 07:40] Mais qu'est-ce que c'est exactement ?
+[07:40 -> 07:43] Et là, ils vous signalent qui vont exactement vous expliquer de quoi il s'agit.
+[07:43 -> 07:46] Vous avez ici les boulettes traditionnelles ou une liste à puce.
+[07:46 -> 07:49] Vraiment, complète, puisque là, on arrive dans la section des irres,
+[07:49 -> 07:52] où vous explique toutes les bénéfices du produit.
+[07:52 -> 07:55] Et puis après, il met en avant, évidemment, la garantie.
+[07:55 -> 07:59] Et puis ici, on va avoir, comme je vous dis, les éléments du produit.
+[07:59 -> 08:02] Donc ici, ils ont été jusqu'à le mettre sur le donnateur pour concrétiser encore plus.
+[08:02 -> 08:05] C'est ce que vous allez voir concrètement.
+[08:05 -> 08:09] Ici, il y a le message subtil que ça marche sur tous les appareils.
+[08:10 -> 08:12] Et encore une fois, c'est partie de ces objections.
+[08:12 -> 08:14] Si vous vous somme que de mon débit, évidemment,
+[08:14 -> 08:16] que c'est un site web avec une connexion,
+[08:16 -> 08:18] ça marche sur tous les appareils.
+[08:18 -> 08:22] Mais certaines personnes ont besoin qu'ils ne sont pas forcément super techs et vie.
+[08:22 -> 08:23] On besoin que vous leur répétiez.
+[08:23 -> 08:25] Ici, il y a des éléments très concrets.
+[08:25 -> 08:28] Donc, on arrive vraiment dans les détails,
+[08:28 -> 08:31] de combien de temps ça va prendre chaque jour, etc.
+[08:31 -> 08:34] Et ici, on arrive, vous voyez, que le fond encore une fois change.
+[08:34 -> 08:38] On arrive et on concrétise les différents modules avec chaque fois une image.
+[08:38 -> 08:42] On arrive dans la description de chaque module, avec à chaque fois les boulettes pour chaque module.
+[08:42 -> 08:44] Oui, qui sont bien avant, qui sont alternés.
+[08:44 -> 08:48] Visuellement, c'est très sobres, mais ça reste,
+[08:48 -> 08:51] suffisamment varié pour que les gens qui lisent la page
+[08:51 -> 08:53] et un sens de progression.
+[08:53 -> 08:56] Et puis avec ces petits éléments-là,
+[08:56 -> 09:00] qui sont pas très compliqués à faire et qui permettent de concrétiser un peu ce qu'on leur raconte.
+[09:00 -> 09:03] Et avec la mise en avant, on va la des systèmes de bonus,
+[09:03 -> 09:04] qui sont ici.
+[09:04 -> 09:05] Vous voyez, en particulier,
+[09:05 -> 09:07] c'est que ils ont travaillé sur la couleur bleue,
+[09:07 -> 09:08] ici, la couleur jaune ici,
+[09:08 -> 09:11] qui met en avant les bonus, ce qui est plutôt pas mal fait,
+[09:11 -> 09:15] avec ici, on recommenfer.
+[09:15 -> 09:17] Donc là, on est dans la section action,
+[09:17 -> 09:19] action avec les différents éléments,
+[09:19 -> 09:21] combien ça coûte.
+[09:21 -> 09:23] On s'en donne de ce que vous allez recevoir ici.
+[09:23 -> 09:27] Il vous montre tout d'un coup ce qui est censé vous donner un effet de,
+[09:27 -> 09:29] wow, il y a beaucoup de choses.
+[09:29 -> 09:32] Boutons d'achat qui sont mis en orange,
+[09:32 -> 09:35] qui sont très bien mises en avant,
+[09:35 -> 09:37] vis-à-vis du reste de la page,
+[09:37 -> 09:39] qui était en blanc,
+[09:39 -> 09:41] et après, vous avez les couleurs bleuvers.
+[09:41 -> 09:43] Ici, on a le orange qui ressort,
+[09:43 -> 09:45] donc ça c'est toujours bien d'avoir votre bouton d'action,
+[09:45 -> 09:48] qui sont une couleur différente de tout le reste pour ressortir clairement.
+[09:48 -> 09:49] Et puis après, c'est classique.
+[09:49 -> 09:51] On a encore un autre appel à l'action.
+[09:51 -> 09:58] Et après, on a une section de Q&A avec des questions et penses,
+[09:58 -> 10:01] qui servent à attaquer des dernières objections.
+[10:02 -> 10:04] Avec la garantie, etc.
+[10:04 -> 10:06] Oui, les garanties remis en avant par un petit badge.
+[10:06 -> 10:08] Il y a un peu de très classique,
+[10:08 -> 10:10] mais c'est plutôt efficace.
+[10:10 -> 10:12] Si votre page devait être ressemblée à ça,
+[10:12 -> 10:14] vous avez fait un bon travail.
+[10:14 -> 10:18] Ce qui est important ici, c'est de savoir si le texte va avendre.
+[10:18 -> 10:20] Parce que les gens n'achètent pas sur vos designs.
+[10:20 -> 10:23] Les gens achètent sur la persuasion de votre copyright.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, on va parler rapidement de comment mettre en page votre page de vote, vous passez rapidement dessus parce que c'est pas vraiment un sujet sur lequel j'ai vraiment envie de materner. La chose que je voudrais que vous retenez, c'est vraiment ça. Quand vous mettez des pages de vote, si vous avez fait votre travail de recherche, ce est votre travail de détermination d'une proposition de valeur qui soit attractive, vous n'avez pas besoin de transformer votre page de vote en un sapein de Noël pour garder la tension des gens. Vous n'avez pas besoin d'une belle page de vendre pour vendre. Et parce que c'est assez important, je vous le mettrai plus gros. Voilà, c'est mieux. La lisibilité doit toujours venir avant la beauté sur une page de vente. C'est un peu comme quand vous faites du marketing et par la clarté, il doit toujours venir avant la persuasion. Ici, il faut comprendre que bien souvent les gens vont mettre leur page de vente en forme d'une façon à ce que le texte devienne moins visible et au final, il desserre leur message de vente parce que, si le texte n'est pas agréable, il y a plus de mal à garder la tension des gens. C'est pour ça que les bonnes pratiques pour mettre une page de vente en forme, c'est assez simple. Il faut que ce soit lisible maximum. Et pour ça, d'abord, il y a la largeur de la page si les vente est trop longue sur la largeur. C'est illisible. J'irais que 7% pixel est vraiment un maximum sur la largeur d'une page de vente, mais je suis partisant de la faire encore plus et trois, plus à 6 ans, aussi à 50 pixels de large. Taille de la police, minimum 14 pixels, il y a des sites qui ont des pixels beaucoup de police beaucoup trop petites. Je veux dire que je n'ai pas une super bonne vue, je porte des lunettes, mais même comme ça, les sites qui ont une police à faire avec 14 pixels, je trouve ça désagréable. Police sombre sur un fond clair, vous pouvez sur vos éléments traditionnels, sur vos titres, avoir l'inverse, c'est-à-dire une police claire sur un fond sombre, mais jamais dans du texte que les gens doivent vivre et jamais dans des paragraphs. Des lignes qui soient espacées de façon correcte, donc ça donne... Après, c'est subjective. C'est un petit peu comme la longueur de la ligne, c'est-à-dire plus vos lignes sont courtes et plus vos paragraphs et plus vos lignes sont espacées, plus les gens vont l'envoyer sur votre texte et à érrer et facile à lire, indépendamment du contenu. Autant mettre toutes les chances de votre côté pour que les gens lisse votre page. Alors, des sous-titres qui soient fréquents et clairs, donc si vous avez des paragraphs d'abord et il y est beaucoup de paragraphs, allez souvent la ligne, parfois de toute la chacfraise ou de toutes les deux phrases, c'est largement mieux en termes de lisibilité, mais surtout, il y a des titres de paragraphs fréquents qui donne aux gens l'impression qu'ils avancent dans votre page du vent, et surtout qui permet aux gens de facilement scanner de sauter d'un paragraph à l'autre, de comprendre la où ils sont, de ne pas avoir forcément besoin de lire mot de ta mode dans votre page pour comprendre les tenuels et les aboutissants. Donc si vous avez des sous-titres sur vos sections qui sont clairs et qui sont fréquents, et bien, c'est pas même aux gens de se rianter facilement dans la page. Pour aller plus en termes de lisibilité, c'est bien d'avoir dans votre page des sections faciles à distinguer. C'est-à-dire comprendre que là, je suis dans l'introduction, que là, je suis dans la description du produit que là, je suis dans la partie où on est sur la garantie, etc. Donc avoir des indices visuels de ces différentes sections, ça c'est une bonne chose. Avoir des images, donc des images, si possible, éviter les stock photos, les visuels complètement cheesy avec un mec en chemise blanche qui sourit, qui sert à la main dans notre cas, les images d'équipe multiculturel, etc. C'est pas possible. Ça vous donne directement l'air de la matière, ça fait très vieillot, c'est très débus années 2000, éviter si possible, ça n'importe rien. Si vous n'avez pas des visuels qui apporte quelques jours à votre message, n'ayez pas de visuels. Donc les meilleurs visuels à voir sur votre pageur, c'est pas assez mal à votre photo ou la photo de votre équipe ou la photo de votre produit. L'été au maximum des visuels de votre produit, mais c'est un produit immatériel, donc si c'est un produit immatériel, comme une formation, et bien, souvent vous verrez qu'on a créé un modèle 3D du la formation comme une cétère un livre, comme c'était une boîte avec l'intérieur des des choses. C'est un peu con, mais ça marche dans le sens où, ça permet aux gens de concrétiser le concept de ce qui est votre produit et si on a possible que c'est quelque chose qui peuvent toucher, même si ça va, la pointe internationale, qu'il recevra rien, il recevra juste des choses, des annexés à un compte ou à WAPDF, le fait de pouvoir se ralenter les choses de façon visuelle, bon, un point de vue immatériel, ça fonctionne, c'est tout bête. Si vous venez quelque chose d'y immatériel du type du logiciel, et ça vous le coûte d'avoir beaucoup de screenshots, de montrer comment ça fonctionne à l'intérieur, de concrétiser un peu votre produit, de permettre de rejant de se rappresenter. A quoi l'utilisation va fonctionner, évidemment, si vous venez un produit physique, en récommerçant, ça vaut vraiment le coûte investi en une bonne photo. C'était toujours été prouvé que, voilà, si vous avez des belles photos, ça vaut le coûte et l'investissement sera rentable. Si vous voulez, voilà, coloriser votre page de vente, limitez-vous à deux couleurs différentes sur la page, que vous pouvez alterner, mais pas plus au-delà, vous avez un effet sapin de noël qui devient assez désagréable. Si vous voulez, il va des trucs un peu fanci du type scrolling parallax, etc. Pourquoi pas, mais vous avez intérêt de savoir ce que vous faites. Ce qui vous n'est pas designer, si vous n'avez pas un pont designer dans votre équipe et que vous voulez ajouter ce genre de choses, de bonnes évovraiment, pourquoi est-ce que vous ajoutez des fonctions de scrolling et être en votre page de vente. Au final, une page de vente avec du texte noir sur un fond blanc, ça fonctionne. Cette formation, en particulier, a été vendue comme ça avec une page de vente, avec une page de prévente, plutôt, qui n'avait aucun visuel qui était très simple et ça fonctionne de la mesure ou le message qui est dans la page de vente et les raisons avec son marché cible. Donc, voilà, si vous voulez faire des choses, il y a des travails de page de vente qui est encore porte sur vos sujets de fonctionnalités, elles sont en général créées par des designers professionnels. Et si ce n'est pas à votre cas, moi je vous conseille d'éviter ça et de vous concentrer sur une page de vente qui soit visible et simple à consommer. Donc, prenez en exames rapidement de ce type de page de vente. Ici, on est sur la caisse de ma université qu'on a vu plusieurs fois qui est un bon exemple puisque ils ont fait une page de vente, vraiment, c'est du texte et un argumentaire, mais c'est plutôt bien mis en forme, c'est plutôt agréable à regarder. Donc là, vous avez voulu le titre avec une image de fond qui est pas trop complexe. Ici, vous avez ce petit élément d'animation, l'image du guide qui a fait le truc, mais vous voyez que le texte est vraiment mis en avant. Il ne faut confiance, disons, dans leur capacité à écrire. Et vous voyez que certaines choses sont mises en avant, donc ici on a une situation qui est mis en avant de transition, qui est un peu intising. Ici, on a des éléments qui sont mis en avant avec une couleur verte. Donc les couleurs ici sont le verre et le bleu. Vous voyez qu'ils vont vraiment faire confiance à leur texte et se dire que les gens qui sont intéressés par le problème et vont lire leur texte. Avec des choses qui sont mis en avant, soit avec du gras, soit avec des éléments, vous voyez qu'on a une liste à puce qui se trouvient ici. Donc c'est relativement facile de pouvoir scanner cette page, de pouvoir lire des choses qui sont mis en avant. Ici, vous avez des témoignages. Vous voyez qu'on a fond légèrement différent pour les témoignages qui signalent qu'on change de la section. Ici, on a commencé à annoncer le produit. On a commencé à expliquer de quoi il s'agit. Encore une section de témoignage avec un fond légèrement différent. Ici, on a quelque chose qui est très facile à scanner. De quoi s'agit-il ? Vous vous demandez probablement. Mais qu'est-ce que c'est exactement ? Et là, ils vous signalent qui vont exactement vous expliquer de quoi il s'agit. Vous avez ici les boulettes traditionnelles ou une liste à puce. Vraiment, complète, puisque là, on arrive dans la section des irres, où vous explique toutes les bénéfices du produit. Et puis après, il met en avant, évidemment, la garantie. Et puis ici, on va avoir, comme je vous dis, les éléments du produit. Donc ici, ils ont été jusqu'à le mettre sur le donnateur pour concrétiser encore plus. C'est ce que vous allez voir concrètement. Ici, il y a le message subtil que ça marche sur tous les appareils. Et encore une fois, c'est partie de ces objections. Si vous vous somme que de mon débit, évidemment, que c'est un site web avec une connexion, ça marche sur tous les appareils. Mais certaines personnes ont besoin qu'ils ne sont pas forcément super techs et vie. On besoin que vous leur répétiez. Ici, il y a des éléments très concrets. Donc, on arrive vraiment dans les détails, de combien de temps ça va prendre chaque jour, etc. Et ici, on arrive, vous voyez, que le fond encore une fois change. On arrive et on concrétise les différents modules avec chaque fois une image. On arrive dans la description de chaque module, avec à chaque fois les boulettes pour chaque module. Oui, qui sont bien avant, qui sont alternés. Visuellement, c'est très sobres, mais ça reste, suffisamment varié pour que les gens qui lisent la page et un sens de progression. Et puis avec ces petits éléments-là, qui sont pas très compliqués à faire et qui permettent de concrétiser un peu ce qu'on leur raconte. Et avec la mise en avant, on va la des systèmes de bonus, qui sont ici. Vous voyez, en particulier, c'est que ils ont travaillé sur la couleur bleue, ici, la couleur jaune ici, qui met en avant les bonus, ce qui est plutôt pas mal fait, avec ici, on recommenfer. Donc là, on est dans la section action, action avec les différents éléments, combien ça coûte. On s'en donne de ce que vous allez recevoir ici. Il vous montre tout d'un coup ce qui est censé vous donner un effet de, wow, il y a beaucoup de choses. Boutons d'achat qui sont mis en orange, qui sont très bien mises en avant, vis-à-vis du reste de la page, qui était en blanc, et après, vous avez les couleurs bleuvers. Ici, on a le orange qui ressort, donc ça c'est toujours bien d'avoir votre bouton d'action, qui sont une couleur différente de tout le reste pour ressortir clairement. Et puis après, c'est classique. On a encore un autre appel à l'action. Et après, on a une section de Q&A avec des questions et penses, qui servent à attaquer des dernières objections. Avec la garantie, etc. Oui, les garanties remis en avant par un petit badge. Il y a un peu de très classique, mais c'est plutôt efficace. Si votre page devait être ressemblée à ça, vous avez fait un bon travail. Ce qui est important ici, c'est de savoir si le texte va avendre. Parce que les gens n'achètent pas sur vos designs. Les gens achètent sur la persuasion de votre copyright.

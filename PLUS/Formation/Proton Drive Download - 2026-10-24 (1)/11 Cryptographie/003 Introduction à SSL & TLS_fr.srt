@@ -1,0 +1,364 @@
+1
+00:00:00,000 --> 00:00:06,000
+Lorsqu'on parle de sécurité informatique et de réseau, on a forcément deux acronymes en tête SSL et
+
+2
+00:00:06,000 --> 00:00:07,000
+TLS.
+
+3
+00:00:07,000 --> 00:00:09,000
+Voyons dans cette vidéo de quoi il s'agit.
+
+4
+00:00:11,000 --> 00:00:17,000
+Alors SSL vient de Secure Socket Layer et TLS vient de Transport Layer Security.
+
+5
+00:00:17,000 --> 00:00:22,000
+Ça ne nous aide pas beaucoup, mais il faut savoir que ce sont des protocoles réseau qui permettent
+
+6
+00:00:22,000 --> 00:00:23,000
+de chiffrer des données.
+
+7
+00:00:24,000 --> 00:00:28,000
+Plus précisément, ils sont prévus pour utiliser TCP en tant que services.
+
+8
+00:00:28,000 --> 00:00:29,000
+Bout en bout.
+
+9
+00:00:29,000 --> 00:00:30,000
+Sécurisé.
+
+10
+00:00:30,000 --> 00:00:32,000
+Alors ici on parle de services de bout en bout.
+
+11
+00:00:32,000 --> 00:00:37,000
+C'est une notion qui signifie que l'intelligence se situe sur les extrémités du réseau.
+
+12
+00:00:37,000 --> 00:00:42,000
+Par exemple, sur l'ordinateur du client, on fait les opérations de chiffrement, et cetera On en retrouve
+
+13
+00:00:42,000 --> 00:00:45,000
+sur le réseau et on déchiffre tout, une fois sur le serveur.
+
+14
+00:00:45,000 --> 00:00:50,000
+Le but ici, c'est de faire tout cela de façon sécurisée entre le client et le serveur, et inversement.
+
+15
+00:00:51,000 --> 00:00:52,000
+Ah c'est ça?
+
+16
+00:00:52,000 --> 00:00:56,000
+L'été et TLS sont en fait les mêmes protocoles avec différents algorithmes.
+
+17
+00:00:57,000 --> 00:00:59,000
+On parle habituellement de SSL ou de TLS.
+
+18
+00:00:59,000 --> 00:01:00,000
+Pour signifier la même chose.
+
+19
+00:01:00,000 --> 00:01:06,000
+Il faut savoir en fait que TLS est une version de SSL et on devrait à présent parler uniquement de TLS,
+
+20
+00:01:06,000 --> 00:01:10,000
+puisque TLS est en quelque sorte le successeur de SSL.
+
+21
+00:01:10,000 --> 00:01:14,000
+Si vous vous rendez par exemple sur Wikipédia, sur la page SSL, vous verrez qu'elle redirige vers
+
+22
+00:01:14,000 --> 00:01:15,000
+TLS.
+
+23
+00:01:17,000 --> 00:01:20,000
+TLS permet donc de faire trois choses.
+
+24
+00:01:20,000 --> 00:01:23,000
+Donc, rappelez vous des bases de la sécurité informatique.
+
+25
+00:01:23,000 --> 00:01:28,000
+On a l'authentification, la confidentialité, la disponibilité et l'intégrité.
+
+26
+00:01:28,000 --> 00:01:30,000
+Le protocole gère trois de ces quatre piliers.
+
+27
+00:01:30,000 --> 00:01:35,000
+Ici, j'ai mis l'authentification server, tout simplement parce que par exemple, lorsqu'on visite
+
+28
+00:01:35,000 --> 00:01:42,000
+un site HTTPS, on authentifie le serveur, on vérifie qu'on est bien sur le serveur de Google par exemple.
+
+29
+00:01:42,000 --> 00:01:45,000
+Mais Google ne va pas s'assurer que chaque internaute est bien celui qu'il prétend être.
+
+30
+00:01:45,000 --> 00:01:49,000
+Donc l'authentification, même si on peut la faire dans les deux sens, on la fait principalement sur
+
+31
+00:01:49,000 --> 00:01:51,000
+le web pour le serveur.
+
+32
+00:01:54,000 --> 00:01:54,000
+Alors.
+
+33
+00:01:54,000 --> 00:01:57,000
+Le fonctionnement de TLS se fait en trois phases principales.
+
+34
+00:01:57,000 --> 00:02:03,000
+D'abord, les négociations portant sur l'algorithme à employer on va décider quels algorithmes de chiffrement
+
+35
+00:02:03,000 --> 00:02:04,000
+on va employer ensemble.
+
+36
+00:02:04,000 --> 00:02:06,000
+On va préparer la communication.
+
+37
+00:02:06,000 --> 00:02:09,000
+Et d'abord, bien entendu, il faudra se mettre d'accord sur ce qu'on va chiffrer, sur comment on va
+
+38
+00:02:09,000 --> 00:02:13,000
+le chiffrer pour pouvoir le chiffrer et le déchiffrer correctement aux extrémités.
+
+39
+00:02:15,000 --> 00:02:19,000
+On veut ensuite l'échange des clés et on authentifie ici principalement le serveur.
+
+40
+00:02:19,000 --> 00:02:22,000
+Mais on pourrait, comme je l'ai dit auparavant, authentifie le client.
+
+41
+00:02:23,000 --> 00:02:27,000
+Et enfin, on fait du chiffrement symétrique et authentification du message.
+
+42
+00:02:27,000 --> 00:02:32,000
+Ce qu'on fait d'abord, c'est qu'on passe par le chiffrement à clé, publique ou asymétrique.
+
+43
+00:02:32,000 --> 00:02:36,000
+Mais comme ce chiffrement est relativement lent ensuite pour chiffrer les données telles quelles.
+
+44
+00:02:36,000 --> 00:02:40,000
+Une fois qu'on a fait l'échange de clés, et cetera, on fait du chiffrement symétrique beaucoup plus
+
+45
+00:02:40,000 --> 00:02:40,000
+rapide.
+
+46
+00:02:40,000 --> 00:02:44,000
+On chiffre les données d'un serveur au client et du client au serveur.
+
+47
+00:02:44,000 --> 00:02:45,000
+Et ça fonctionne très bien.
+
+48
+00:02:45,000 --> 00:02:49,000
+Alors j'ai lancé wireshark et j'ai fait une petite recherche sur Google tout simplement.
+
+49
+00:02:49,000 --> 00:02:53,000
+Puis j'ai tapé SSL dans la barre de recherche ici.
+
+50
+00:02:53,000 --> 00:02:57,000
+Ou vous voyez qu'on tombe sur TLS et on a trouvé le paquet.
+
+51
+00:02:57,000 --> 00:02:58,000
+Par exemple.
+
+52
+00:02:58,000 --> 00:02:58,000
+Client.
+
+53
+00:02:58,000 --> 00:03:03,000
+Hello donc qui fait le premier qui fait la première étape de la poignée de main pour se connecter?
+
+54
+00:03:03,000 --> 00:03:09,000
+Donc de mon adresse locale à l'adresse de Google, il demande ici vous avez dans Secure Socket Layer
+
+55
+00:03:09,000 --> 00:03:13,000
+les différents chiffrement qu'utilise donc mon client.
+
+56
+00:03:13,000 --> 00:03:14,000
+C'est mon navigateur qui envoie ça.
+
+57
+00:03:14,000 --> 00:03:16,000
+Et vous voyez qu'il accepte tout cela.
+
+58
+00:03:16,000 --> 00:03:22,000
+Donc RSA avec a US, le CDS ça a US aussi etc et cetera.
+
+59
+00:03:23,000 --> 00:03:25,000
+Google me répond ici avec un serveur.
+
+60
+00:03:25,000 --> 00:03:26,000
+Hello!
+
+61
+00:03:26,000 --> 00:03:29,000
+Et lui aussi indique le chiffrement qu'il utilise.
+
+62
+00:03:29,000 --> 00:03:31,000
+En l'occurrence c'est celui ci.
+
+63
+00:03:31,000 --> 00:03:36,000
+Donc on a CDH deux CDS avec à eux 128 ainsi que le H.
+
+64
+00:03:36,000 --> 00:03:41,000
+En fait, ici le serveur envoie son certificat et sa clé publique au client.
+
+65
+00:03:41,000 --> 00:03:46,000
+On arrive au paquet suivant ou ici on termine la poignée de main, on s'accorde sur le cipher.
+
+66
+00:03:46,000 --> 00:03:51,000
+Donc c'est la méthode de chiffrement à utiliser et on commence l'échange de deux données chiffrées.
+
+67
+00:03:51,000 --> 00:03:53,000
+Vous voyez que juste après on a applications de data ici.
+
+68
+00:03:54,000 --> 00:03:55,000
+Et les applications?
+
+69
+00:03:55,000 --> 00:03:56,000
+Les données sont chiffrées.
+
+70
+00:03:56,000 --> 00:04:01,000
+Donc comme je le disais, avant que le chiffrement symétrique, les données sont transmises, on n'arrive
+
+71
+00:04:01,000 --> 00:04:02,000
+plus à les lire.
+
+72
+00:04:02,000 --> 00:04:04,000
+Si par exemple je fais un clic droit.
+
+73
+00:04:05,000 --> 00:04:05,000
+Suivre.
+
+74
+00:04:05,000 --> 00:04:06,000
+Flux SSL.
+
+75
+00:04:07,000 --> 00:04:08,000
+Eh bien vous voyez qu'on a rien.
+
+76
+00:04:08,000 --> 00:04:09,000
+C'est tout à fait normal.
+
+77
+00:04:09,000 --> 00:04:13,000
+On n'arrive plus à remettre le flux en ordre, tout simplement parce qu'il est chiffré et il est donc
+
+78
+00:04:13,000 --> 00:04:17,000
+impossible de le lire sans avoir la clé de déchiffrement pour voir tout ça en clair.
+
+79
+00:04:17,000 --> 00:04:20,000
+Et donc notre confidentialité ici est bien assurée.
+
+80
+00:04:21,000 --> 00:04:27,000
+Alors tout au long de cette vidéo, on a surtout parlé de SSL et de TLS pour HTTP, donc principalement.
+
+81
+00:04:27,000 --> 00:04:32,000
+Ce qu'on a vu, ça s'applique à HTTPS, mais il faut savoir que le protocole TLS s'applique également
+
+82
+00:04:32,000 --> 00:04:34,000
+à d'autres protocoles.
+
+83
+00:04:34,000 --> 00:04:38,000
+Ici, je vous ai trouvé un petit graphique qui vous montre que vous pouvez l'appliquer avec IMAP avec
+
+84
+00:04:38,000 --> 00:04:39,000
+FTP.
+
+85
+00:04:39,000 --> 00:04:41,000
+Donc le fameux ftp s avec LDAP.
+
+86
+00:04:41,000 --> 00:04:44,000
+Avec SMTP, vous pouvez également le faire.
+
+87
+00:04:44,000 --> 00:04:50,000
+Et même certaines applications pour VPN comme OpenVPN peuvent se réaliser, c'est à dire retransmettre
+
+88
+00:04:50,000 --> 00:04:51,000
+les données via TLS.
+
+89
+00:04:52,000 --> 00:04:56,000
+Voici donc pour cette petite introduction à SSL et TLS.
+
+90
+00:04:56,000 --> 00:05:02,000
+Souvenez vous que on va principalement parler de TLS à présent, même si le terme SSL reste encore en
+
+91
+00:05:02,000 --> 00:05:04,000
+vogue et largement utilisé.
+

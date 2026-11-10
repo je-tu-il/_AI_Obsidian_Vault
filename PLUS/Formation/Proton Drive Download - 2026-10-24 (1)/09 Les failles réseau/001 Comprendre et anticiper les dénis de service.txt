@@ -1,0 +1,106 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 001 Comprendre et anticiper les dénis de service.mp4
+# Généré le : 2026-10-26 17:15:26 via Faster-Whisper (base)
+# Durée audio : 09:02 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Dans cette vidéo, les alloires comment fonctionnent les dénis de service, quelles sont les
+[00:04 -> 00:08] divers types de dénis et commencent sans préminir concrètement ?
+[00:08 -> 00:14] Alors déjà qu'est-ce qu'un dénis de service ? Eh bien c'est le fait de bloquer la disponibilité
+[00:14 -> 00:19] d'un service. Il y a beaucoup d'entreprises qui ont des sites web, certaines sont même entièrement
+[00:19 -> 00:24] en ligne et forcément il y a des transactions, des achats et beaucoup d'opérations qui sont
+[00:24 -> 00:29] réalisées sur un tel site. Bloquer, le site en question, revient à mettre orjeux
+[00:29 -> 00:34] tout simplement une entreprise et il est donc vital de protéger l'infrastructure et d'assurer
+[00:34 -> 00:41] la disponibilité d'un service d'un site web par exemple. Il y a donc deux grands
+[00:41 -> 00:46] types de dénis de service en ligne comme ce dont on vient de parler avec les sites web, il
+[00:46 -> 00:51] est aussi des services orlignes par exemple les rangsons logicales ou rangsons ouaires en anglais
+[00:51 -> 00:56] qui consistent à prendre nos tages le PC d'une victime, de bloquer tous ces fichiers et de lui
+[00:56 -> 01:00] demander une rangsons pour les débloquer. Donc c'est aussi une sorte de dénis de service, on n'en
+[01:00 -> 01:03] ne peut pas être à l'appareil ici puisqu'on se concentrer sur le réseau et sur les sites web.
+[01:03 -> 01:08] Il y a enfin deux catégories de dénis de service, il y a une dénis de service simple,
+[01:08 -> 01:14] dose pour dénial of service et le dénis de service distribué un peu plus problématique qu'on
+[01:14 -> 01:21] appelle des doses, distribuées de tainier de service. Il y a également un autre type, c'est l'attaque
+[01:21 -> 01:27] par amplification ou cette fois-ci on utilise un service légitime pour attaquer quelqu'un.
+[01:28 -> 01:32] Par exemple un pirate va se servir d'un service pour faire une requête en se faisant passer
+[01:32 -> 01:37] pour une victime. Le service en question envoie une grosse réponse mais de façon légitime par
+[01:37 -> 01:42] exemple un gros fichier, doule l'amplification et cette réponse est directement redirigée vers
+[01:42 -> 01:46] la victime. Donc on pourrait très bien imaginer une personne qui fait beaucoup beaucoup de requêtes
+[01:46 -> 01:52] à un service, le service répond à toutes ces requêtes avec un gros message et va forcément
+[01:52 -> 01:55] le destinataire de tous ces messages risque d'être hors service, donc c'est ça l'attaque par
+[01:55 -> 02:02] amplification. Alors voilà ici sur digital attaque map.com, en temps réel les dénis de service
+[02:02 -> 02:07] qui sont en cours où vous vous donne ici sur la partie de gauche la légende, donc les attaques
+[02:07 -> 02:14] entre les pays, ici vous voyez par exemple que entre les États-Unis et la Corée actuellement il
+[02:14 -> 02:19] y a des attaques, ici ce sont les attaques interne et ici ce sont les attaques dont les sources
+[02:19 -> 02:24] ou les destinations sont inconnues, donc encore une fois c'est probablement ici. Donc vous voyez que les
+[02:24 -> 02:28] pays sont en train de s'attaquer et tout cela pour dire qu'il y a beaucoup d'attaques en temps
+[02:28 -> 02:32] réel partout dans le monde et qu'on n'est forcément pas à l'abris surtout si une personne a décidé
+[02:32 -> 02:39] de nous cibler. Alors parlons des attaques basés sur le réseau, il y en a plein, il y a tout d'abord
+[02:39 -> 02:45] le plus populaire le TCP sin-flude. Pour bien comprendre et bien on va devoir parler de la poignée de
+[02:45 -> 02:50] mains en trois temps de TCP. Vous avez ici sur le graphique un client, donc un l'utilisateur avec son
+[02:50 -> 02:56] ordinateur et un serveur qui est berge par exemple un site web. TCP va donc procéder de la manière
+[02:56 -> 03:00] suivante le client se connecte au serveur. On a donc une première étape de connexion qui est
+[03:00 -> 03:07] sin, le serveur répond avec un sin-ac, donc act pour acknowledgement, donc un accusé de réception et
+[03:07 -> 03:13] enfin le client envoie les données avec un accusé de réception acte. C'est ici que les données sont
+[03:13 -> 03:18] concrètement envoyées au serveur et qui peut être été. Donc tout simplement on fait ça pour
+[03:18 -> 03:22] s'assurer que les deux parties sont bien prêtes à communiquer et le TCP sin-flude consiste à ne
+[03:22 -> 03:28] pas faire cette étape en entier, mais à la arrêter lorsqu'on en voit le message de synchronisation.
+[03:28 -> 03:33] Donc sin, en effet lorsqu'on en voit un message de synchronisation, le serveur à l'eau ou de la
+[03:33 -> 03:38] place il attend d'avoir les données de l'utilisateur avant de fermer concrètement la connexion et ainsi
+[03:38 -> 03:42] si on en voit des sinnes, des sinnes, des sinnes, des sinnes mais quand on n'en voit jamais de la
+[03:42 -> 03:47] accusé de réception et bien le serveur va garder un mémoire à attendre de recevoir la réponse du
+[03:47 -> 03:51] client qu'il n'allait jamais. Le fait d'attendre et de reçoire et d'enregistrer toutes les
+[03:51 -> 03:55] requêtes, et bien ça prend de la place de la mémoire, ce serveur ça prend, ça consomme de l'énergie
+[03:55 -> 04:00] et c'est là que le déni de service peut se produire puisque le serveur n'a trop de choses en mémoire
+[04:00 -> 04:07] et il ne peut plus répondre aux requêtes légitimes. On a également le SMERF, donc l'ICMP Flude, on a
+[04:07 -> 04:12] l'UDP Flude qui lui ne fait pas de peigner en entreattant, on en voit simplement des données d'une
+[04:12 -> 04:17] très grosse quantité par exemple à travers plusieurs machines, donc des réseaux de PCZombie,
+[04:17 -> 04:22] disperser sur la planète, et bien imaginons qu'il y ait un million d'ordinateurs qui en voit
+[04:22 -> 04:28] des paquets UDP sur un seul tout cela en même temps, et bien forcément la masse de paquet qu'on reçoit
+[04:28 -> 04:36] rend le service saturé rapidement indisponible. On a aussi l'ARP Flude, la réflexion DNS et bien
+[04:36 -> 04:41] surtout d'autres types d'attaques, donc ce les réseaux sans fil, sur HDDP, sur RFTP, etc. On a
+[04:41 -> 04:45] rappelant de toutes les cités mais il faut savoir que les données de service touche forcément tous les
+[04:45 -> 04:52] systèmes informatiques qui sont reliés à un réseau. Alors faisons une démonstration avec le
+[04:52 -> 04:59] programme Hping Sukali. Donc je vais tout d'abord lancer ma machine vulnérable Windows 7 et
+[04:59 -> 05:04] égélancer le gestionnaire de tâche selon les performances où vous voyez ici l'utilisation du CPU,
+[05:04 -> 05:12] donc du processeur qui est relativement basse entre 0 et 5% ainsi que la mémoire Ram ici qui est remplie de
+[05:12 -> 05:20] moitié. Sukali est bien, je vais lancer la commande suivante donc Hping 3, l'adresse IP locale de ma
+[05:20 -> 05:26] machine Windows, tirer tirer Flude pour justement faire attaque par Adeline de service, moins grand
+[05:26 -> 05:33] test c'est pour le flag Syn, donc synchronisation de TCP, souvenez vous TCP Syn, Flude, moins paye pour le
+[05:33 -> 05:41] port, je précie 445 et moins d'épargner la taille d'édonc ici 1200. J'active la commande et on se
+[05:41 -> 05:49] rend en Windows et regardez l'utilisation CPU, on est passé entre 0 et 5% et ici on est monté jusqu'à
+[05:49 -> 05:57] 60% 70% presque et vous voyez que la machine ici reçoit les paquets, elle attend, elle garde en mémoire
+[05:57 -> 06:02] la connexion, on entend une réponse mais il ne ressard jamais de réponse et du coup c'est pour ça que le
+[06:02 -> 06:07] CPU est beaucoup demandé et forcément si maintenant la machine était déjà utilisé par autre chose
+[06:07 -> 06:13] et bien on aurait facilement réussi à atteindre 100% d'utilisation et ainsi de bloquer le système.
+[06:13 -> 06:20] Je vais arrêter une voe, vous voyez qu'il y a eu 2 millions de paquets transmis et vous voyez que ici
+[06:20 -> 06:33] une fois qu'on arrête, Windows redevient stable avec 0,25% d'utilisation CPU. Alors commences
+[06:33 -> 06:41] prémunir, c'est difficile déjà, il faut savoir que le dénis de service est assez difficile à gérer,
+[06:41 -> 06:46] on pense par exemple prendre mettre en place un parfait qui bloque rélésconnection mais si on a
+[06:46 -> 06:50] oua des données en masse, c'est le parfait lui-même qui n'aura pu attendir le coup parce que c'est lui-même
+[06:50 -> 06:55] qui va devoir faire face à toute la masse de données. Donc il y a des solutions qui ne fonctionnent pas
+[06:55 -> 07:02] forcément très bien, il faut savoir qu'il y a 2 types de mitigations, la première c'est la mitigation
+[07:02 -> 07:07] entre àvers le design, on va filtrer, on va gérer des priorités, on va essayer de bloquer des
+[07:07 -> 07:14] connexions illégitimes, on a la mitigation opérationnelle où ici on va vérifier des adressipés, on va essayer
+[07:14 -> 07:21] de détecter le trafic malveillant notamment avec des systèmes et des logiciels spécifiques et on peut
+[07:21 -> 07:26] également donc ça peut-être la meilleure des solutions c'est utiliser des services de mitigations par
+[07:26 -> 07:33] exemple Cloudflare ou OVH qui servent de proxie inversée et qui font en fait un barrage à toutes ces
+[07:33 -> 07:39] données de service en s'oppuant sur le rénorme infrastructure et on pouvoir tenir la charge tout
+[07:39 -> 07:46] en séparant le trafic légitime du trafic illégitime. Alors vous voyez ici sur le site Cloudflare.com
+[07:46 -> 07:53] leur service de protection avancée de données de service vous pouvez directement opter pour un service
+[07:53 -> 07:59] payant par défaut le service est gratuit vous protège déjà relativement bien des données de service vous
+[07:59 -> 08:04] avez également OVH qui vient à sa grande infrastructure permet de se protéger contre les
+[08:04 -> 08:09] dînes de service ici vous voyez notamment qu'ils ont fait un article à ce sujet où ils ont réussi
+[08:09 -> 08:14] à tenir le choc d'une des plus grandes attaques si ce n'est la plus grande attaque par d'unis de
+[08:14 -> 08:19] service distribué on vous dit également qu'il y a plusieurs types d'attaques donc rendre un service
+[08:19 -> 08:26] indisponible dérobé ou faire fuite et déficier alterer les données etc donc il y a plusieurs niveaux d'attaques
+[08:26 -> 08:30] on peut attaquer les applications le réseau comme on a vu il y a plusieurs choses même les ordinateurs
+[08:30 -> 08:35] avec les rangs sont gisels et on parle également de machines zombies ici donc comme je le disais aussi c'est
+[08:35 -> 08:41] ne sont des réseaux de PC zombies une personne qui aura infectée des millions en tout cas des centaines de milliers
+[08:41 -> 08:48] de machines pourra tous les faire attaquer en même temps un système de données vous également mis un lien
+[08:48 -> 08:54] vers project shield de google qui utilise la technologie google pour se protéger contre les attaques des doses
+[08:54 -> 08:58] donc encore ce sont divers services la plupart étant ils sont payants mais ça vous le
+[08:58 -> 09:03] coup de se protéger contre ces attaques
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, les alloires comment fonctionnent les dénis de service, quelles sont les divers types de dénis et commencent sans préminir concrètement ? Alors déjà qu'est-ce qu'un dénis de service ? Eh bien c'est le fait de bloquer la disponibilité d'un service. Il y a beaucoup d'entreprises qui ont des sites web, certaines sont même entièrement en ligne et forcément il y a des transactions, des achats et beaucoup d'opérations qui sont réalisées sur un tel site. Bloquer, le site en question, revient à mettre orjeux tout simplement une entreprise et il est donc vital de protéger l'infrastructure et d'assurer la disponibilité d'un service d'un site web par exemple. Il y a donc deux grands types de dénis de service en ligne comme ce dont on vient de parler avec les sites web, il est aussi des services orlignes par exemple les rangsons logicales ou rangsons ouaires en anglais qui consistent à prendre nos tages le PC d'une victime, de bloquer tous ces fichiers et de lui demander une rangsons pour les débloquer. Donc c'est aussi une sorte de dénis de service, on n'en ne peut pas être à l'appareil ici puisqu'on se concentrer sur le réseau et sur les sites web. Il y a enfin deux catégories de dénis de service, il y a une dénis de service simple, dose pour dénial of service et le dénis de service distribué un peu plus problématique qu'on appelle des doses, distribuées de tainier de service. Il y a également un autre type, c'est l'attaque par amplification ou cette fois-ci on utilise un service légitime pour attaquer quelqu'un. Par exemple un pirate va se servir d'un service pour faire une requête en se faisant passer pour une victime. Le service en question envoie une grosse réponse mais de façon légitime par exemple un gros fichier, doule l'amplification et cette réponse est directement redirigée vers la victime. Donc on pourrait très bien imaginer une personne qui fait beaucoup beaucoup de requêtes à un service, le service répond à toutes ces requêtes avec un gros message et va forcément le destinataire de tous ces messages risque d'être hors service, donc c'est ça l'attaque par amplification. Alors voilà ici sur digital attaque map.com, en temps réel les dénis de service qui sont en cours où vous vous donne ici sur la partie de gauche la légende, donc les attaques entre les pays, ici vous voyez par exemple que entre les États-Unis et la Corée actuellement il y a des attaques, ici ce sont les attaques interne et ici ce sont les attaques dont les sources ou les destinations sont inconnues, donc encore une fois c'est probablement ici. Donc vous voyez que les pays sont en train de s'attaquer et tout cela pour dire qu'il y a beaucoup d'attaques en temps réel partout dans le monde et qu'on n'est forcément pas à l'abris surtout si une personne a décidé de nous cibler. Alors parlons des attaques basés sur le réseau, il y en a plein, il y a tout d'abord le plus populaire le TCP sin-flude. Pour bien comprendre et bien on va devoir parler de la poignée de mains en trois temps de TCP. Vous avez ici sur le graphique un client, donc un l'utilisateur avec son ordinateur et un serveur qui est berge par exemple un site web. TCP va donc procéder de la manière suivante le client se connecte au serveur. On a donc une première étape de connexion qui est sin, le serveur répond avec un sin-ac, donc act pour acknowledgement, donc un accusé de réception et enfin le client envoie les données avec un accusé de réception acte. C'est ici que les données sont concrètement envoyées au serveur et qui peut être été. Donc tout simplement on fait ça pour s'assurer que les deux parties sont bien prêtes à communiquer et le TCP sin-flude consiste à ne pas faire cette étape en entier, mais à la arrêter lorsqu'on en voit le message de synchronisation. Donc sin, en effet lorsqu'on en voit un message de synchronisation, le serveur à l'eau ou de la place il attend d'avoir les données de l'utilisateur avant de fermer concrètement la connexion et ainsi si on en voit des sinnes, des sinnes, des sinnes, des sinnes mais quand on n'en voit jamais de la accusé de réception et bien le serveur va garder un mémoire à attendre de recevoir la réponse du client qu'il n'allait jamais. Le fait d'attendre et de reçoire et d'enregistrer toutes les requêtes, et bien ça prend de la place de la mémoire, ce serveur ça prend, ça consomme de l'énergie et c'est là que le déni de service peut se produire puisque le serveur n'a trop de choses en mémoire et il ne peut plus répondre aux requêtes légitimes. On a également le SMERF, donc l'ICMP Flude, on a l'UDP Flude qui lui ne fait pas de peigner en entreattant, on en voit simplement des données d'une très grosse quantité par exemple à travers plusieurs machines, donc des réseaux de PCZombie, disperser sur la planète, et bien imaginons qu'il y ait un million d'ordinateurs qui en voit des paquets UDP sur un seul tout cela en même temps, et bien forcément la masse de paquet qu'on reçoit rend le service saturé rapidement indisponible. On a aussi l'ARP Flude, la réflexion DNS et bien surtout d'autres types d'attaques, donc ce les réseaux sans fil, sur HDDP, sur RFTP, etc. On a rappelant de toutes les cités mais il faut savoir que les données de service touche forcément tous les systèmes informatiques qui sont reliés à un réseau. Alors faisons une démonstration avec le programme Hping Sukali. Donc je vais tout d'abord lancer ma machine vulnérable Windows 7 et égélancer le gestionnaire de tâche selon les performances où vous voyez ici l'utilisation du CPU, donc du processeur qui est relativement basse entre 0 et 5% ainsi que la mémoire Ram ici qui est remplie de moitié. Sukali est bien, je vais lancer la commande suivante donc Hping 3, l'adresse IP locale de ma machine Windows, tirer tirer Flude pour justement faire attaque par Adeline de service, moins grand test c'est pour le flag Syn, donc synchronisation de TCP, souvenez vous TCP Syn, Flude, moins paye pour le port, je précie 445 et moins d'épargner la taille d'édonc ici 1200. J'active la commande et on se rend en Windows et regardez l'utilisation CPU, on est passé entre 0 et 5% et ici on est monté jusqu'à 60% 70% presque et vous voyez que la machine ici reçoit les paquets, elle attend, elle garde en mémoire la connexion, on entend une réponse mais il ne ressard jamais de réponse et du coup c'est pour ça que le CPU est beaucoup demandé et forcément si maintenant la machine était déjà utilisé par autre chose et bien on aurait facilement réussi à atteindre 100% d'utilisation et ainsi de bloquer le système. Je vais arrêter une voe, vous voyez qu'il y a eu 2 millions de paquets transmis et vous voyez que ici une fois qu'on arrête, Windows redevient stable avec 0,25% d'utilisation CPU. Alors commences prémunir, c'est difficile déjà, il faut savoir que le dénis de service est assez difficile à gérer, on pense par exemple prendre mettre en place un parfait qui bloque rélésconnection mais si on a oua des données en masse, c'est le parfait lui-même qui n'aura pu attendir le coup parce que c'est lui-même qui va devoir faire face à toute la masse de données. Donc il y a des solutions qui ne fonctionnent pas forcément très bien, il faut savoir qu'il y a 2 types de mitigations, la première c'est la mitigation entre àvers le design, on va filtrer, on va gérer des priorités, on va essayer de bloquer des connexions illégitimes, on a la mitigation opérationnelle où ici on va vérifier des adressipés, on va essayer de détecter le trafic malveillant notamment avec des systèmes et des logiciels spécifiques et on peut également donc ça peut-être la meilleure des solutions c'est utiliser des services de mitigations par exemple Cloudflare ou OVH qui servent de proxie inversée et qui font en fait un barrage à toutes ces données de service en s'oppuant sur le rénorme infrastructure et on pouvoir tenir la charge tout en séparant le trafic légitime du trafic illégitime. Alors vous voyez ici sur le site Cloudflare.com leur service de protection avancée de données de service vous pouvez directement opter pour un service payant par défaut le service est gratuit vous protège déjà relativement bien des données de service vous avez également OVH qui vient à sa grande infrastructure permet de se protéger contre les dînes de service ici vous voyez notamment qu'ils ont fait un article à ce sujet où ils ont réussi à tenir le choc d'une des plus grandes attaques si ce n'est la plus grande attaque par d'unis de service distribué on vous dit également qu'il y a plusieurs types d'attaques donc rendre un service indisponible dérobé ou faire fuite et déficier alterer les données etc donc il y a plusieurs niveaux d'attaques on peut attaquer les applications le réseau comme on a vu il y a plusieurs choses même les ordinateurs avec les rangs sont gisels et on parle également de machines zombies ici donc comme je le disais aussi c'est ne sont des réseaux de PC zombies une personne qui aura infectée des millions en tout cas des centaines de milliers de machines pourra tous les faire attaquer en même temps un système de données vous également mis un lien vers project shield de google qui utilise la technologie google pour se protéger contre les attaques des doses donc encore ce sont divers services la plupart étant ils sont payants mais ça vous le coup de se protéger contre ces attaques

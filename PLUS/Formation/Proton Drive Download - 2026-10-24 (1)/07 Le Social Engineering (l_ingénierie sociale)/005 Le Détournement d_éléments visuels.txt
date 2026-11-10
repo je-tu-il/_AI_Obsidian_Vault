@@ -1,0 +1,87 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 005 Le Détournement d_éléments visuels.mp4
+# Généré le : 2026-10-26 17:07:08 via Faster-Whisper (base)
+# Durée audio : 05:11 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Dans cette vidéo, nous allons parler du détournement d'éléments visuels.
+[00:04 -> 00:09] Alors, le détournement d'éléments visuels consiste à jouer sur les éléments visuels
+[00:09 -> 00:12] pour propager des virus principalement.
+[00:12 -> 00:16] Le pirate profite en fait des habitudes des internaux.
+[00:16 -> 00:22] Alors, prenant un exemple, imaginons un utilisateur qui a l'habitude d'alimer son PC, de
+[00:22 -> 00:27] cliquer sur l'icône, de Photoshop, sur son bureau, puis de l'ouvrir et de commencer
+[00:27 -> 00:28] ses arts graphiques.
+[00:28 -> 00:34] Si maintenant on prend un autre programme et puis on remplace son icône par celle de Photoshop
+[00:34 -> 00:39] et qu'on enlève le programme Photoshop, et bien par habitudes, la personne en question
+[00:39 -> 00:40] va allumer son ordinateur.
+[00:40 -> 00:45] Il va faire un double clique sur le programme en question et exécuter un programme malveillant
+[00:45 -> 00:47] en pensant qu'il s'agit de Photoshop.
+[00:47 -> 00:51] Ce détournement, donc, d'éléments visuels, passe outre les antivirus.
+[00:51 -> 00:54] Alors peut-être pas dans le cas d'un programme malveillant puisque le programme malveillant en
+[00:54 -> 00:57] lui-même serait potentiellement tout de même détecté.
+[00:57 -> 01:02] Mais on verra un peu plus tard un exemple sur le web où l'antivirus ne peut plus rien
+[01:02 -> 01:04] faire d'autre dans une certaine mesure.
+[01:04 -> 01:11] Alors en pratique, enfin un petit démonstration avec Avatar 2.
+[01:11 -> 01:20] Alors, me voici donc sur le bureau où vous voyez ici que j'ai Avatar 2 le film.
+[01:20 -> 01:23] Donc, dans ce dossier, je vais vous le montrer.
+[01:23 -> 01:28] Et bien, en fait non, je ne vais pas vous le montrer puisque comme vous voulez de le voir, j'ai
+[01:28 -> 01:31] tout le cliquer sur ce supposé dossier.
+[01:31 -> 01:36] Et on voit que c'est un programme qui s'est lancé qui pourrait être très bien être un programme
+[01:36 -> 01:37] malveillant.
+[01:37 -> 01:41] Donc ici, on n'a pas un dossier ici, mais on a bien un programme.
+[01:41 -> 01:46] C'est très facile de se faire avoir puisque en un habitude d'ouvrir des dossiers, on se
+[01:46 -> 01:51] dit que d'avance un dossier n'est pas malveillant puisqu'il contient quelque chose.
+[01:51 -> 01:57] Mais ici, ça peut très bien être une icone, seulement et derrière, c'est un programme exécutable
+[01:57 -> 01:58] qui se lance.
+[01:58 -> 02:01] Donc ça, c'est un exemple parfait de détournement d'éléments visuels.
+[02:01 -> 02:06] De plus, on pourrait très bien changer la taille du programme en question.
+[02:06 -> 02:12] Par exemple, lui ajouter 700 méga pour faire croire que ça gait bien un film si on venait
+[02:12 -> 02:13] à regarder la taille.
+[02:13 -> 02:18] Et se dire que forcément c'est un film qu'on exécute qu'on ouvre.
+[02:18 -> 02:19] Et bien, pourtant il n'en est rien.
+[02:19 -> 02:24] On peut modifier les tailles, on peut modifier les noms, on peut modifier les icônes.
+[02:24 -> 02:28] C'est forcément ça rend les choses compliquées, mais il faut savoir que ça existe.
+[02:28 -> 02:34] Alors, deuxième exemple avec Facebook.
+[02:34 -> 02:39] Ici, c'est un commentaire qui a été pris de la page Facebook de Remy Gahyard.
+[02:39 -> 02:45] Vous voyez qu'il commence soit disant ici son propre poste, donc sa publication, je crois
+[02:45 -> 02:46] que c'était une vidéo.
+[02:46 -> 02:49] Et il publie un lien.
+[02:49 -> 02:53] Alors, de première vue, tout semble normal.
+[02:53 -> 02:59] Si l'on passe la souris sur son nom, on est bien sur la page officielle, avec le
+[02:59 -> 03:01] badge magnifié, etc.
+[03:01 -> 03:04] L'image est les 7 millions de personnes qui aiment la page.
+[03:04 -> 03:08] Le problème, c'est que ce commentaire n'a pas été publié par Remy Gahyard.
+[03:08 -> 03:13] Il a été publié par une autre page qui n'avait pas de nom, qui avait un caractère spécial
+[03:13 -> 03:17] à la place du nom, qui fait que le nom était vide.
+[03:17 -> 03:21] Et ici, Remy Gahyard a été identifié dans ce commentaire.
+[03:21 -> 03:26] Et lorsqu'on identifie une personne, mais que le nom de la page évite, ce nom identifié
+[03:26 -> 03:28] prend la place du nom de la page.
+[03:28 -> 03:33] Et du coup, la personne ne se fait passer par Remy Gahyard sans aucun problème.
+[03:33 -> 03:38] On remarque tout de même une toute petite différence par rapport à la police.
+[03:38 -> 03:44] Ici, les utilisateurs légitimes ont des noms et des prénoms en gras, tentent que les utilisateurs
+[03:44 -> 03:47] identifiés n'ont pas des noms en gras.
+[03:47 -> 03:52] C'est une toute petite différence qui est changée de tout, mais visiblement, après les commentaires
+[03:52 -> 03:58] et les mentions gènes, l'arnaque a très bien fonctionné et il était très difficile de leur repérer.
+[03:58 -> 04:05] Surtout si l'on était sur mobile, par exemple ici, très difficile de savoir qui est le vrai Remy Gahyard.
+[04:05 -> 04:11] On remarque tout de même une toute petite différence par rapport à l'alignement du nom et de l'image
+[04:11 -> 04:12] de profils.
+[04:12 -> 04:16] On voit que le nom est un petit peu en dessous puisque justement le carrétaire spécial
+[04:16 -> 04:20] a pris une place ici au dessus de l'identification.
+[04:20 -> 04:26] Mais tout de même, c'est unearnaque qui fonctionne très bien pour les utilisateurs qui ne prennent
+[04:26 -> 04:30] pas forcément le temps de vérifier et de repérer les petites détails visuels.
+[04:30 -> 04:36] Alors comment faire pour se protéger de tous ces détournements ? Et bien l'idéal
+[04:36 -> 04:38] c'est de rester toujours au méfiant.
+[04:38 -> 04:43] Ça se remarque si l'on prend le temps d'analyser un petit peu ce qui se passe,
+[04:43 -> 04:46] de ne pas cliquer trop vite ou en tout cas de ne pas télécharger trop vite,
+[04:46 -> 04:48] si on ne propose quelque chose ensuite.
+[04:48 -> 04:52] Donc le but principal, comme on l'a vu, l'antivirus ne peut pas nous aider,
+[04:52 -> 04:54] eh bien c'est de rester méfiant.
+[04:54 -> 04:57] Faire attention à ce qu'on l'ont télécharge donc c'est ce que j'ai dit.
+[04:57 -> 04:59] Et ne pas agir trop vite.
+[04:59 -> 05:03] Donc il n'y a pas de solution miracle, le idéal c'est déjà d'être tenu au courant
+[05:03 -> 05:08] que ces attaques, cesarnaques existent et de rester vigilant pour éviter qu'on se
+[05:08 -> 05:10] passe à voir tout simplement.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, nous allons parler du détournement d'éléments visuels. Alors, le détournement d'éléments visuels consiste à jouer sur les éléments visuels pour propager des virus principalement. Le pirate profite en fait des habitudes des internaux. Alors, prenant un exemple, imaginons un utilisateur qui a l'habitude d'alimer son PC, de cliquer sur l'icône, de Photoshop, sur son bureau, puis de l'ouvrir et de commencer ses arts graphiques. Si maintenant on prend un autre programme et puis on remplace son icône par celle de Photoshop et qu'on enlève le programme Photoshop, et bien par habitudes, la personne en question va allumer son ordinateur. Il va faire un double clique sur le programme en question et exécuter un programme malveillant en pensant qu'il s'agit de Photoshop. Ce détournement, donc, d'éléments visuels, passe outre les antivirus. Alors peut-être pas dans le cas d'un programme malveillant puisque le programme malveillant en lui-même serait potentiellement tout de même détecté. Mais on verra un peu plus tard un exemple sur le web où l'antivirus ne peut plus rien faire d'autre dans une certaine mesure. Alors en pratique, enfin un petit démonstration avec Avatar 2. Alors, me voici donc sur le bureau où vous voyez ici que j'ai Avatar 2 le film. Donc, dans ce dossier, je vais vous le montrer. Et bien, en fait non, je ne vais pas vous le montrer puisque comme vous voulez de le voir, j'ai tout le cliquer sur ce supposé dossier. Et on voit que c'est un programme qui s'est lancé qui pourrait être très bien être un programme malveillant. Donc ici, on n'a pas un dossier ici, mais on a bien un programme. C'est très facile de se faire avoir puisque en un habitude d'ouvrir des dossiers, on se dit que d'avance un dossier n'est pas malveillant puisqu'il contient quelque chose. Mais ici, ça peut très bien être une icone, seulement et derrière, c'est un programme exécutable qui se lance. Donc ça, c'est un exemple parfait de détournement d'éléments visuels. De plus, on pourrait très bien changer la taille du programme en question. Par exemple, lui ajouter 700 méga pour faire croire que ça gait bien un film si on venait à regarder la taille. Et se dire que forcément c'est un film qu'on exécute qu'on ouvre. Et bien, pourtant il n'en est rien. On peut modifier les tailles, on peut modifier les noms, on peut modifier les icônes. C'est forcément ça rend les choses compliquées, mais il faut savoir que ça existe. Alors, deuxième exemple avec Facebook. Ici, c'est un commentaire qui a été pris de la page Facebook de Remy Gahyard. Vous voyez qu'il commence soit disant ici son propre poste, donc sa publication, je crois que c'était une vidéo. Et il publie un lien. Alors, de première vue, tout semble normal. Si l'on passe la souris sur son nom, on est bien sur la page officielle, avec le badge magnifié, etc. L'image est les 7 millions de personnes qui aiment la page. Le problème, c'est que ce commentaire n'a pas été publié par Remy Gahyard. Il a été publié par une autre page qui n'avait pas de nom, qui avait un caractère spécial à la place du nom, qui fait que le nom était vide. Et ici, Remy Gahyard a été identifié dans ce commentaire. Et lorsqu'on identifie une personne, mais que le nom de la page évite, ce nom identifié prend la place du nom de la page. Et du coup, la personne ne se fait passer par Remy Gahyard sans aucun problème. On remarque tout de même une toute petite différence par rapport à la police. Ici, les utilisateurs légitimes ont des noms et des prénoms en gras, tentent que les utilisateurs identifiés n'ont pas des noms en gras. C'est une toute petite différence qui est changée de tout, mais visiblement, après les commentaires et les mentions gènes, l'arnaque a très bien fonctionné et il était très difficile de leur repérer. Surtout si l'on était sur mobile, par exemple ici, très difficile de savoir qui est le vrai Remy Gahyard. On remarque tout de même une toute petite différence par rapport à l'alignement du nom et de l'image de profils. On voit que le nom est un petit peu en dessous puisque justement le carrétaire spécial a pris une place ici au dessus de l'identification. Mais tout de même, c'est unearnaque qui fonctionne très bien pour les utilisateurs qui ne prennent pas forcément le temps de vérifier et de repérer les petites détails visuels. Alors comment faire pour se protéger de tous ces détournements ? Et bien l'idéal c'est de rester toujours au méfiant. Ça se remarque si l'on prend le temps d'analyser un petit peu ce qui se passe, de ne pas cliquer trop vite ou en tout cas de ne pas télécharger trop vite, si on ne propose quelque chose ensuite. Donc le but principal, comme on l'a vu, l'antivirus ne peut pas nous aider, eh bien c'est de rester méfiant. Faire attention à ce qu'on l'ont télécharge donc c'est ce que j'ai dit. Et ne pas agir trop vite. Donc il n'y a pas de solution miracle, le idéal c'est déjà d'être tenu au courant que ces attaques, cesarnaques existent et de rester vigilant pour éviter qu'on se passe à voir tout simplement.

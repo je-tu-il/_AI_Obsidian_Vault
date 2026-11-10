@@ -1,0 +1,252 @@
+1
+00:00:00,000 --> 00:00:04,000
+Nous arrivons à présent à la deuxième étape du hacking éthique qui est le scanning réseau.
+
+2
+00:00:04,000 --> 00:00:09,000
+Il suit l'étape de la reconnaissance et se base donc sur les informations récupérées précédemment.
+
+3
+00:00:09,000 --> 00:00:14,000
+Dans cette phase, on cherche plus d'informations par rapport à ce qu'on a trouvé précédemment et surtout
+
+4
+00:00:14,000 --> 00:00:16,000
+des informations plus précises.
+
+5
+00:00:16,000 --> 00:00:20,000
+Plus particulièrement, on cherchera des ports ouverts sur les serveurs trouvés lors de l'étape de la
+
+6
+00:00:20,000 --> 00:00:21,000
+reconnaissance.
+
+7
+00:00:21,000 --> 00:00:25,000
+On va notamment chercher ce qu'on va scanner et comment on va le faire.
+
+8
+00:00:25,000 --> 00:00:28,000
+On va chercher quels services se trouvent sur les serveurs en question.
+
+9
+00:00:28,000 --> 00:00:32,000
+Par analogie, on peut imaginer un serveur comme un hôtel avec plusieurs portes.
+
+10
+00:00:32,000 --> 00:00:38,000
+Chaque porte permet d'accéder à une chambre donnée, mais aussi à un éventuel local de stockage ou à
+
+11
+00:00:38,000 --> 00:00:40,000
+un bureau du responsable, et cetera.
+
+12
+00:00:40,000 --> 00:00:45,000
+Ces portes sont l'équivalent des ports sur un serveur qui permettent de se connecter à un service donné.
+
+13
+00:00:45,000 --> 00:00:52,000
+En l'occurrence, on peut avoir le port numéro 80 pour les connexions web, le port 25 pour les emails,
+
+14
+00:00:52,000 --> 00:00:52,000
+et cetera.
+
+15
+00:00:53,000 --> 00:00:58,000
+On va également étudier le système d'exploitation utilisé pour faire fonctionner tous ces services et
+
+16
+00:00:58,000 --> 00:01:03,000
+on va s'occuper des défenses qui sont en place, notamment pour savoir si elles sont bonnes et peuvent
+
+17
+00:01:03,000 --> 00:01:05,000
+repérer des tentatives de scanning réseau.
+
+18
+00:01:05,000 --> 00:01:10,000
+On parle aussi d'énumération en tant que phase qui complète le scanning réseau.
+
+19
+00:01:10,000 --> 00:01:13,000
+Disons que ce n'est pas forcément une phase à proprement parler.
+
+20
+00:01:13,000 --> 00:01:20,000
+On va la placer ici dans le cadre du scanning réseau et via l'énumération, on extrait en fait des noms
+
+21
+00:01:20,000 --> 00:01:25,000
+d'utilisateur d'un système au service, on récupère des listes d'adresses email, des noms de machines,
+
+22
+00:01:25,000 --> 00:01:27,000
+des paramètres donnés, entre autres.
+
+23
+00:01:28,000 --> 00:01:33,000
+Attention cependant à ne pas tout scanner par défaut, sans réflexion et ciblage au préalable.
+
+24
+00:01:33,000 --> 00:01:39,000
+Il y a par exemple des plages d'adresses IP comme celle commençant par 128 et 129, qui sont réservées
+
+25
+00:01:39,000 --> 00:01:40,000
+à l'armée américaine.
+
+26
+00:01:40,000 --> 00:01:43,000
+Et y toucher serait un peu risquée.
+
+27
+00:01:43,000 --> 00:01:48,000
+En fait, jusqu'à présent, on était dans une phase de reconnaissance, généralement passive, ou l'on
+
+28
+00:01:48,000 --> 00:01:52,000
+ne faisait que de récupérer des informations qu'on avait sous la main via Internet.
+
+29
+00:01:52,000 --> 00:01:57,000
+Mais à partir de maintenant, la recherche d'information devient plus active, plus volontaire et de
+
+30
+00:01:57,000 --> 00:02:03,000
+ce fait, des défenses en place risquent de signaler les tentatives de scanning ou d'intrusion.
+
+31
+00:02:03,000 --> 00:02:09,000
+Et c'est d'ailleurs une bonne chose pour tester notre première ligne de défense, je devrais dire notre
+
+32
+00:02:09,000 --> 00:02:13,000
+deuxième ligne de défense, car on est déjà dans la phase deux du hacking éthique.
+
+33
+00:02:13,000 --> 00:02:15,000
+Alors on a différents types de scans.
+
+34
+00:02:15,000 --> 00:02:19,000
+Je vais en parler de façon générale, même si on ne s'en sert pas toujours.
+
+35
+00:02:20,000 --> 00:02:24,000
+On a le ping sweep qui permet d'identifier les machines qui répondent sur le réseau.
+
+36
+00:02:24,000 --> 00:02:30,000
+Le but même du ping étant justement de tester la connectivité des équipements informatiques.
+
+37
+00:02:30,000 --> 00:02:32,000
+On a également le scan de ports dont on a déjà parlé.
+
+38
+00:02:32,000 --> 00:02:36,000
+On va s'intéresser ici aux services qui écoutent sur des ports de données.
+
+39
+00:02:36,000 --> 00:02:42,000
+On a ensuite le network mapping, la cartographie réseau qui permet de se représenter, l'architecture
+
+40
+00:02:42,000 --> 00:02:45,000
+réseau de l'entreprise en listant les machines et leur but.
+
+41
+00:02:45,000 --> 00:02:48,000
+Et on a l'os, l'open writing system fingerprinting.
+
+42
+00:02:48,000 --> 00:02:51,000
+Ou l'on cherche les systèmes d'exploitation utilisés.
+
+43
+00:02:51,000 --> 00:02:56,000
+Comme dit précédemment, là encore une note juridique avant de continuer.
+
+44
+00:02:56,000 --> 00:03:01,000
+Je l'ai brièvement mentionné, le scanning réseau est souvent pris pour une action malveillante car
+
+45
+00:03:01,000 --> 00:03:05,000
+elle est volontaire et vise à récupérer des informations précises sur une entreprise, sur un serveur
+
+46
+00:03:05,000 --> 00:03:06,000
+donné.
+
+47
+00:03:06,000 --> 00:03:12,000
+On risque donc de faire réagir divers systèmes de détection d'intrusion, ce qui ne pose pas de problème
+
+48
+00:03:12,000 --> 00:03:18,000
+si on a bien sûr les autorisations nécessaires et dans le cas contraire, ça risque de poser bel et
+
+49
+00:03:18,000 --> 00:03:18,000
+bien problème.
+
+50
+00:03:19,000 --> 00:03:23,000
+Toujours de façon théorique, comment se protège t on du scanning réseau?
+
+51
+00:03:23,000 --> 00:03:27,000
+Pour cela, on peut commencer par mettre en place un pare feu nous permettant justement d'autoriser
+
+52
+00:03:27,000 --> 00:03:28,000
+ou de bloquer des ports.
+
+53
+00:03:28,000 --> 00:03:30,000
+On en parlera plus tard.
+
+54
+00:03:30,000 --> 00:03:36,000
+La règle de base qui peut être indépendante du pare feu et de désactiver les ports ou les services non
+
+55
+00:03:36,000 --> 00:03:36,000
+utilisés.
+
+56
+00:03:36,000 --> 00:03:41,000
+Pour reprendre notre analogie de l'hôtel, c'est comme si le local du vélo était ouvert en permanence
+
+57
+00:03:41,000 --> 00:03:43,000
+car il ne serait plus utilisé.
+
+58
+00:03:43,000 --> 00:03:46,000
+L'air de rien, c'est une porte d'entrée potentielle pour un cambrioleur.
+
+59
+00:03:46,000 --> 00:03:51,000
+Et enfin, on peut utiliser des IBS, des in trojan de détection de système pour nous protéger.
+
+60
+00:03:51,000 --> 00:03:54,000
+Ce sont des systèmes de détection d'intrusion tout simplement.
+
+61
+00:03:54,000 --> 00:03:59,000
+Il en existe de plusieurs types des systèmes de détection d'intrusion réseau ou de détection d'intrusion
+
+62
+00:03:59,000 --> 00:04:01,000
+système ou même hybride.
+
+63
+00:04:01,000 --> 00:04:06,000
+On notera notamment le fameux IDE réseau Snort que nous verrons également plus tard.
+

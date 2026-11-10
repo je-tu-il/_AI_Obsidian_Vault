@@ -1,0 +1,163 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 7. 7. Itération & Optimisation.mp4
+# Date de génération : 2026-10-26 01:21:49
+# Durée audio : 07:40 | Langue détectée : fr (1.00)
+# Fichier source : D:\Formation\Copiwriting\7. 7. Itération & Optimisation.mp4
+======================================================================
+
+[00:00 -> 00:05] Dans cette vidéo, on va rapidement parler des deux dernières étapes de la création de votre tunnel de ventre, qui sont les tapes numéres 4.
+[00:05 -> 00:11] La mise en ligne de vos pages, de vos emails, la partie un plus technique de la faire, vraiment de l'effort le faire,
+[00:11 -> 00:17] et à l'étape numéro 5, qui est à l'hiterration et l'optimisation sur laquelle on va passer rapidement,
+[00:17 -> 00:23] parce que ça sort un peu de l'objectif de ce module qui est d'écrire vraiment à le tunnel de ventre 4.
+[00:23 -> 00:25] On parlera plus en détail dans les bonus.
+[00:25 -> 00:28] Donc, l'étape numéro 4, c'est là mise en ligne.
+[00:28 -> 00:30] Mettre en ligne la page sur l'outil de votre choix.
+[00:30 -> 00:34] Bien sûr, c'est une très mauvaise idée de rédiger votre page dans l'outil final que vous allez utiliser,
+[00:34 -> 00:37] mais vous la rédigez dans le document de rédaction de texte.
+[00:37 -> 00:39] Personnellement, je vous conseille de utiliser Google Docs.
+[00:39 -> 00:42] Et ensuite, une fois que tout est finalisé, vous allez pouvoir la mettre en ligne.
+[00:42 -> 00:46] Nous, on utilise Lead Pay Gis pour la plupart des pages gérantes,
+[00:46 -> 00:49] Travarchitecte et aussi pas mal sur certaines pages.
+[00:49 -> 00:52] Ce qui est un certaine page, l'ucide l'utilise,
+[00:52 -> 00:58] et notamment le site de formation utilise Travarchitecte et Active Campaign et l'outil qu'on utilise pour les emails.
+[00:58 -> 00:59] Rien de vous oblige de utiliser les tools.
+[00:59 -> 01:01] Je parle beaucoup plus en détail de certaines une autre formation,
+[01:01 -> 01:04] qui s'appelle le déclique sur le choix des tools.
+[01:04 -> 01:07] Donc, utilisez ce que vous utilisez, ce que vous avez.
+[01:07 -> 01:12] Ça n'a pas d'impact sur la partie dont on parle dans cette formation, c'est-à-dire le copyrighting.
+[01:12 -> 01:15] Il est vraiment dedans important que je voudrais vous donner en matière de visual.
+[01:15 -> 01:18] Le premier note, c'est d'éviter la tentation de distraire l'attention d'autre lecteur
+[01:18 -> 01:21] avec trop de visual qui ne serve pas un arc narrative.
+[01:21 -> 01:24] Donc, chaque visual que vous mettez dans la page, doit servir un arc narrative.
+[01:24 -> 01:27] Parfois, d'impression que on a écrit un long paver de textes
+[01:27 -> 01:30] et qu'il faut acheter les images de personnes sur des couches et de soleil,
+[01:30 -> 01:32] qui sont heureux en famille, qui se...
+[01:32 -> 01:35] L'image la plus cliché du monde d'un businessman qui se sert à la main.
+[01:35 -> 01:37] Ça n'a pas de sens.
+[01:37 -> 01:39] C'est un manque de confiance dans le texte que vous avez écrit.
+[01:39 -> 01:43] Le texte doit être fort en soi, et même si le texte n'est pas forcément fort en soi
+[01:43 -> 01:47] pour garder la tension d'allan, ce n'est pas votre image débile,
+[01:47 -> 01:51] trouvez sur un site de stock photo, qui va faire la faire et qui va retenir un tension d'allan.
+[01:51 -> 01:52] C'est difficile.
+[01:52 -> 01:56] C'est dur à dire, ça paraît un petit peu dur de ma part de dire ça,
+[01:56 -> 01:57] mais c'est la vérité.
+[01:57 -> 02:02] Donc, ce manque de confiance dans votre texte doit être laissé de côté,
+[02:02 -> 02:05] et vous devez partir sur le principe, et vous allez à meilleur texte jusqu'au point où
+[02:05 -> 02:08] il y aura un topo que les sains, le texte, il me sera intéressant.
+[02:08 -> 02:11] Et les visuels qui seront là doivent renforcer l'arc narrative
+[02:11 -> 02:13] et doivent renforcer le topo qu'en glissant.
+[02:13 -> 02:15] Le deuxième élément, c'est de réfléchir à un meilleur d'on vaut,
+[02:15 -> 02:16] section peuvent être structurés.
+[02:16 -> 02:20] Et donc là, l'arc narrative va avoir un impact direct sur le design.
+[02:20 -> 02:23] Finalement, si vous travaillez avec un designer extérieur, ça peut être intéressant
+[02:23 -> 02:27] de transmettre une compréhension, de comment est-ce que les sections se organisent
+[02:27 -> 02:30] de manière à ce que le page soit plus facile à lire et notamment sur plus facile à surevoler.
+[02:30 -> 02:33] Donc, pour ça, je vais vous montrer un exemple d'une de mes pages,
+[02:33 -> 02:36] vous allez montrer plutôt le Google Doc, maintenant, voyons la page mise en forme.
+[02:36 -> 02:41] Ici, vous n'est sur la page de vente de la méthode des 4 fois des jours de information sur la productivité.
+[02:41 -> 02:44] Oui, qui s'agit d'une mise en page très simple en matière de design,
+[02:44 -> 02:47] ce que je voulais vous montrer, c'est la manière dont les sections sont chènes pour rendre la page
+[02:47 -> 02:49] plus lisible pour mettre en valeur le texte.
+[02:49 -> 02:53] Donc ici, on a la proposition de valeur qui se trouve sur fond bleu et qui mise en avant.
+[02:53 -> 02:57] Ensuite, on a le début de la section intérée qui va être mise comme ça,
+[02:57 -> 02:59] avec un élément un petit peu intrigant.
+[02:59 -> 03:02] Ensuite, on a une séquue qui s'appelle le petit secret d'entrepreneur à succès,
+[03:02 -> 03:07] qui voyait et mise en avant différemment ici avec un fond bleu,
+[03:07 -> 03:11] comment avoir ces beaux complies avec différents messages, toute une section ici.
+[03:11 -> 03:15] On a un schéma visual mais qui est intégré complètement
+[03:15 -> 03:18] l'art narrative de la page.
+[03:18 -> 03:21] On a ensuite un apparté comment les plans de 90 jours ont changé ma vie.
+[03:21 -> 03:22] Pourquoi 90 jours ?
+[03:22 -> 03:25] Donc on aurait pour une question liée avec différentes sections.
+[03:25 -> 03:32] Ici, on a une visualisation un bénéfice qui va enchaîner sur la présentation de la formation
+[03:32 -> 03:35] avec ce l'organe qui permet de dire, voilà, on présente la formation.
+[03:35 -> 03:36] Ici, on va parler de la formation.
+[03:36 -> 03:39] Le contenu détaillé avec le sommaire qui est la partie la plus colorée,
+[03:39 -> 03:42] la plus visuelle, la partie sur lequel je veux que les gens s'arrêtent
+[03:43 -> 03:45] quand vous surrez la page, qui vous allez surrez la page jusqu'ici.
+[03:45 -> 03:50] Je vous arrêtais sur le sommaire et que vous lesiez détails puisque chaque fraction de mots ici, chaque virgule,
+[03:50 -> 03:51] ici en fait, est un bénéfice.
+[03:51 -> 03:54] Donc c'est important pour moi que vous lesiez à ces détails.
+[03:54 -> 03:57] La garantie qui voyait encore une fois et mise en forme de manière différente
+[03:57 -> 03:59] pour vraiment ressortir de manière visuelle.
+[03:59 -> 04:04] Il y a plein de manière de faire ressortir les garanties où pour y avoir le logo rond
+[04:04 -> 04:09] avec 40, 60 jours, on pourrait y avoir un truc doré avec marquée certifiée, satisfait rentre pour ses.
+[04:09 -> 04:12] Pour y mettre la garantie en valeur de la manière que vous voulez, ça c'est un choix de design.
+[04:12 -> 04:14] Mais dans les deux cas, c'est important que ça te guérant y ressort
+[04:14 -> 04:15] pour une personne qui se survolent la page.
+[04:15 -> 04:18] Je suis commandé avec un bouton à la action clair.
+[04:18 -> 04:22] Toutes une autre longue section ici, il y a juste de textes qui vont faire suite à ça.
+[04:22 -> 04:25] Mais ensuite, quand on part dans les témoignages, il y a une mise en design
+[04:25 -> 04:28] qui est légèrement différent encore une fois.
+[04:28 -> 04:31] Les questions répondent à leur propre mise en page qui permet de se canner.
+[04:31 -> 04:35] Il y a encore une section texte à guérant y revient, le bouton de commande, etc.
+[04:35 -> 04:41] Donc ici, ce qu'on a vu simplement que les différentes sections sont séparées de manière claire,
+[04:41 -> 04:44] ce qui permet à la personne qui n'a pas forcément envie de lire ça par exemple,
+[04:44 -> 04:47] de pouvoir le sauter assez facilement et pouvoir aller voir les témoignages.
+[04:47 -> 04:51] Donc plus la page est facile à survoler et à se canner et plus facile d'identifier.
+[04:51 -> 04:54] Le moment où je suis dans la page, plus je vais pouvoir si je n'ai pas envie,
+[04:54 -> 04:59] et nécessairement de tout lire, sauter une section qui m'intéresse moins et me faire trapper par une autre section
+[04:59 -> 05:00] et rentrer dans la page autre part.
+[05:00 -> 05:04] C'est rare que j'en ai sur votre page et qu'il le lise de la dernière ligne,
+[05:04 -> 05:05] de la première ligne, la dernière ligne.
+[05:05 -> 05:08] Bien souvent, si on va lire le début, on va regarder un petit peu
+[05:08 -> 05:12] « ok, c'est pas ce quoi sur cette page, on va survoler, on va lire l'étitre, on va comprendre de quoi il s'agit.
+[05:12 -> 05:15] Et si on dit tiens, ça pourrait vraiment être intéressant, je vais lire tout ça,
+[05:15 -> 05:19] et je vais revenir et je vais aller lire de manière plus détaillée où je vais lire différents passages,
+[05:19 -> 05:23] pas exactement dans leur lit. L'important ici, c'est de comprendre comment est ce que le design,
+[05:23 -> 05:27] mais en avant le texte, en facilitant la capacité de se canner la page et le se retrouver
+[05:27 -> 05:29] de savoir exactement où est ce qu'on est.
+[05:29 -> 05:33] Les tappes suivantes va donc être l'optimisation et l'iterration sur votre page.
+[05:33 -> 05:37] Nous aussi, tout simplement, on va surveiller les résultats de la page et les retours client.
+[05:37 -> 05:40] Donc typiquement, si vous avez une question qui revient souvent par email,
+[05:40 -> 05:45] c'est-à-dire que vous avez ici identifié une objection à laquelle vous devez répondre dans la page.
+[05:45 -> 05:49] Puis que c'est comme à l'école, si vous avez que une personne pose la question à un prolement trois autres,
+[05:49 -> 05:51] qui ava aussi la même question mais qui ne vous n'est pas levée la main.
+[05:51 -> 05:53] Donc ici, par exemple, il y a une personne qui vous aura un mail,
+[05:53 -> 05:56] vous savez qu'il y a dix autres personnes qui ont eu cette même problématique,
+[05:56 -> 05:57] mais qui n'ont pas fait la démarche, vous envoyer un mail.
+[05:57 -> 05:59] Et ça peut être des questions très simples,
+[05:59 -> 06:01] qui proberent de temps du remont d'accès à la formation.
+[06:01 -> 06:04] Ça peut être évident pour vous qu'une formation en ligne, un accès à vie,
+[06:04 -> 06:06] sauf, mention contraire,
+[06:06 -> 06:07] c'est forcément évident pour tout le monde.
+[06:07 -> 06:11] Et si vous remarquez que pour votre client, ça n'est pas évident,
+[06:11 -> 06:12] ajoutez-le à la page de ventes,
+[06:12 -> 06:16] saut dans l'IFAQ, soit directement dans les boulet de pommes qui vont accompagner le produit,
+[06:16 -> 06:17] mais ce soit très clair.
+[06:17 -> 06:24] Donc là, vous allez avoir des éléments faciles d'amélioration sur la levée des objections,
+[06:24 -> 06:26] juste en suivant les retours clients, les questions qu'on vous pose.
+[06:26 -> 06:28] Un sondage non d'acheter,
+[06:28 -> 06:30] donc qui pose des questions aux gens n'ayant pas acheté,
+[06:30 -> 06:33] en comprenant à qui elle est leur besoin et pourquoi s'ils n'ont pas acheté,
+[06:33 -> 06:35] peut vous donner des informations également sur les objections
+[06:35 -> 06:37] et aussi sur des éléments éliminionnels ou sur des bonnes e-mails,
+[06:37 -> 06:40] ou sur des éléments vous pourriez mieux mettre en avant,
+[06:40 -> 06:42] ou ajouter à la formation pour renforcer son attrait,
+[06:42 -> 06:43] le taux de verture des emails.
+[06:43 -> 06:45] Et intéressant sur votre séquence email,
+[06:45 -> 06:47] si le taux des emails est stable,
+[06:47 -> 06:50] ça vous indique que le niveau de qualité est constant,
+[06:50 -> 06:54] si le taux des croissants, ça vous indique que vos emails
+[06:54 -> 06:57] ne sont pas forcément extrêmement intéressants, les gens sont ennuis et cela,
+[06:57 -> 06:58] c'est rare de les ouvrir.
+[06:58 -> 07:02] Si le taux des croissants, ça vous indique vos emails sont excellents quand les gens les ouvrent,
+[07:02 -> 07:05] mais potentiellement, les titres ne sont pas terrible,
+[07:05 -> 07:08] puisque ça prend vraiment pour les gens de découvrir que les emails sont bien.
+[07:08 -> 07:11] Si le taux des emails est irrégulier, donc ça monte des salles des sands,
+[07:11 -> 07:13] ça vous indique que c'est un email ou un meilleur titre,
+[07:13 -> 07:16] que d'autres, et que dans ce cas-là, il faut voir les emails qui performent le moins,
+[07:16 -> 07:18] et les remplacer ou au moins changer le titre.
+[07:18 -> 07:20] Pour ça, je ne suis pas entrain de les tais de tous les chiffres,
+[07:20 -> 07:22] je vous pouvez suivre sur un lancement,
+[07:22 -> 07:26] je vous invite à regarder le bonus, analyser un lancement ou un tunnel de ventre,
+[07:26 -> 07:27] puisque ça revient même au final,
+[07:27 -> 07:29] c'est comment comprendre comment tous les étapes performent,
+[07:29 -> 07:32] mon étude de cas, ou j'explique comment je le fais sécher,
+[07:32 -> 07:34] sur un tunnel à lancement, c'est du comprendre ce qui a marché,
+[07:34 -> 07:35] ce qui a moins même marché,
+[07:35 -> 07:40] et on apprend pour faire une iteration suivante sur le prochain lancement.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, on va rapidement parler des deux dernières étapes de la création de votre tunnel de ventre, qui sont les tapes numéres 4. La mise en ligne de vos pages, de vos emails, la partie un plus technique de la faire, vraiment de l'effort le faire, et à l'étape numéro 5, qui est à l'hiterration et l'optimisation sur laquelle on va passer rapidement, parce que ça sort un peu de l'objectif de ce module qui est d'écrire vraiment à le tunnel de ventre 4. On parlera plus en détail dans les bonus. Donc, l'étape numéro 4, c'est là mise en ligne. Mettre en ligne la page sur l'outil de votre choix. Bien sûr, c'est une très mauvaise idée de rédiger votre page dans l'outil final que vous allez utiliser, mais vous la rédigez dans le document de rédaction de texte. Personnellement, je vous conseille de utiliser Google Docs. Et ensuite, une fois que tout est finalisé, vous allez pouvoir la mettre en ligne. Nous, on utilise Lead Pay Gis pour la plupart des pages gérantes, Travarchitecte et aussi pas mal sur certaines pages. Ce qui est un certaine page, l'ucide l'utilise, et notamment le site de formation utilise Travarchitecte et Active Campaign et l'outil qu'on utilise pour les emails. Rien de vous oblige de utiliser les tools. Je parle beaucoup plus en détail de certaines une autre formation, qui s'appelle le déclique sur le choix des tools. Donc, utilisez ce que vous utilisez, ce que vous avez. Ça n'a pas d'impact sur la partie dont on parle dans cette formation, c'est-à-dire le copyrighting. Il est vraiment dedans important que je voudrais vous donner en matière de visual. Le premier note, c'est d'éviter la tentation de distraire l'attention d'autre lecteur avec trop de visual qui ne serve pas un arc narrative. Donc, chaque visual que vous mettez dans la page, doit servir un arc narrative. Parfois, d'impression que on a écrit un long paver de textes et qu'il faut acheter les images de personnes sur des couches et de soleil, qui sont heureux en famille, qui se... L'image la plus cliché du monde d'un businessman qui se sert à la main. Ça n'a pas de sens. C'est un manque de confiance dans le texte que vous avez écrit. Le texte doit être fort en soi, et même si le texte n'est pas forcément fort en soi pour garder la tension d'allan, ce n'est pas votre image débile, trouvez sur un site de stock photo, qui va faire la faire et qui va retenir un tension d'allan. C'est difficile. C'est dur à dire, ça paraît un petit peu dur de ma part de dire ça, mais c'est la vérité. Donc, ce manque de confiance dans votre texte doit être laissé de côté, et vous devez partir sur le principe, et vous allez à meilleur texte jusqu'au point où il y aura un topo que les sains, le texte, il me sera intéressant. Et les visuels qui seront là doivent renforcer l'arc narrative et doivent renforcer le topo qu'en glissant. Le deuxième élément, c'est de réfléchir à un meilleur d'on vaut, section peuvent être structurés. Et donc là, l'arc narrative va avoir un impact direct sur le design. Finalement, si vous travaillez avec un designer extérieur, ça peut être intéressant de transmettre une compréhension, de comment est-ce que les sections se organisent de manière à ce que le page soit plus facile à lire et notamment sur plus facile à surevoler. Donc, pour ça, je vais vous montrer un exemple d'une de mes pages, vous allez montrer plutôt le Google Doc, maintenant, voyons la page mise en forme. Ici, vous n'est sur la page de vente de la méthode des 4 fois des jours de information sur la productivité. Oui, qui s'agit d'une mise en page très simple en matière de design, ce que je voulais vous montrer, c'est la manière dont les sections sont chènes pour rendre la page plus lisible pour mettre en valeur le texte. Donc ici, on a la proposition de valeur qui se trouve sur fond bleu et qui mise en avant. Ensuite, on a le début de la section intérée qui va être mise comme ça, avec un élément un petit peu intrigant. Ensuite, on a une séquue qui s'appelle le petit secret d'entrepreneur à succès, qui voyait et mise en avant différemment ici avec un fond bleu, comment avoir ces beaux complies avec différents messages, toute une section ici. On a un schéma visual mais qui est intégré complètement l'art narrative de la page. On a ensuite un apparté comment les plans de 90 jours ont changé ma vie. Pourquoi 90 jours ? Donc on aurait pour une question liée avec différentes sections. Ici, on a une visualisation un bénéfice qui va enchaîner sur la présentation de la formation avec ce l'organe qui permet de dire, voilà, on présente la formation. Ici, on va parler de la formation. Le contenu détaillé avec le sommaire qui est la partie la plus colorée, la plus visuelle, la partie sur lequel je veux que les gens s'arrêtent quand vous surrez la page, qui vous allez surrez la page jusqu'ici. Je vous arrêtais sur le sommaire et que vous lesiez détails puisque chaque fraction de mots ici, chaque virgule, ici en fait, est un bénéfice. Donc c'est important pour moi que vous lesiez à ces détails. La garantie qui voyait encore une fois et mise en forme de manière différente pour vraiment ressortir de manière visuelle. Il y a plein de manière de faire ressortir les garanties où pour y avoir le logo rond avec 40, 60 jours, on pourrait y avoir un truc doré avec marquée certifiée, satisfait rentre pour ses. Pour y mettre la garantie en valeur de la manière que vous voulez, ça c'est un choix de design. Mais dans les deux cas, c'est important que ça te guérant y ressort pour une personne qui se survolent la page. Je suis commandé avec un bouton à la action clair. Toutes une autre longue section ici, il y a juste de textes qui vont faire suite à ça. Mais ensuite, quand on part dans les témoignages, il y a une mise en design qui est légèrement différent encore une fois. Les questions répondent à leur propre mise en page qui permet de se canner. Il y a encore une section texte à guérant y revient, le bouton de commande, etc. Donc ici, ce qu'on a vu simplement que les différentes sections sont séparées de manière claire, ce qui permet à la personne qui n'a pas forcément envie de lire ça par exemple, de pouvoir le sauter assez facilement et pouvoir aller voir les témoignages. Donc plus la page est facile à survoler et à se canner et plus facile d'identifier. Le moment où je suis dans la page, plus je vais pouvoir si je n'ai pas envie, et nécessairement de tout lire, sauter une section qui m'intéresse moins et me faire trapper par une autre section et rentrer dans la page autre part. C'est rare que j'en ai sur votre page et qu'il le lise de la dernière ligne, de la première ligne, la dernière ligne. Bien souvent, si on va lire le début, on va regarder un petit peu « ok, c'est pas ce quoi sur cette page, on va survoler, on va lire l'étitre, on va comprendre de quoi il s'agit. Et si on dit tiens, ça pourrait vraiment être intéressant, je vais lire tout ça, et je vais revenir et je vais aller lire de manière plus détaillée où je vais lire différents passages, pas exactement dans leur lit. L'important ici, c'est de comprendre comment est ce que le design, mais en avant le texte, en facilitant la capacité de se canner la page et le se retrouver de savoir exactement où est ce qu'on est. Les tappes suivantes va donc être l'optimisation et l'iterration sur votre page. Nous aussi, tout simplement, on va surveiller les résultats de la page et les retours client. Donc typiquement, si vous avez une question qui revient souvent par email, c'est-à-dire que vous avez ici identifié une objection à laquelle vous devez répondre dans la page. Puis que c'est comme à l'école, si vous avez que une personne pose la question à un prolement trois autres, qui ava aussi la même question mais qui ne vous n'est pas levée la main. Donc ici, par exemple, il y a une personne qui vous aura un mail, vous savez qu'il y a dix autres personnes qui ont eu cette même problématique, mais qui n'ont pas fait la démarche, vous envoyer un mail. Et ça peut être des questions très simples, qui proberent de temps du remont d'accès à la formation. Ça peut être évident pour vous qu'une formation en ligne, un accès à vie, sauf, mention contraire, c'est forcément évident pour tout le monde. Et si vous remarquez que pour votre client, ça n'est pas évident, ajoutez-le à la page de ventes, saut dans l'IFAQ, soit directement dans les boulet de pommes qui vont accompagner le produit, mais ce soit très clair. Donc là, vous allez avoir des éléments faciles d'amélioration sur la levée des objections, juste en suivant les retours clients, les questions qu'on vous pose. Un sondage non d'acheter, donc qui pose des questions aux gens n'ayant pas acheté, en comprenant à qui elle est leur besoin et pourquoi s'ils n'ont pas acheté, peut vous donner des informations également sur les objections et aussi sur des éléments éliminionnels ou sur des bonnes e-mails, ou sur des éléments vous pourriez mieux mettre en avant, ou ajouter à la formation pour renforcer son attrait, le taux de verture des emails. Et intéressant sur votre séquence email, si le taux des emails est stable, ça vous indique que le niveau de qualité est constant, si le taux des croissants, ça vous indique que vos emails ne sont pas forcément extrêmement intéressants, les gens sont ennuis et cela, c'est rare de les ouvrir. Si le taux des croissants, ça vous indique vos emails sont excellents quand les gens les ouvrent, mais potentiellement, les titres ne sont pas terrible, puisque ça prend vraiment pour les gens de découvrir que les emails sont bien. Si le taux des emails est irrégulier, donc ça monte des salles des sands, ça vous indique que c'est un email ou un meilleur titre, que d'autres, et que dans ce cas-là, il faut voir les emails qui performent le moins, et les remplacer ou au moins changer le titre. Pour ça, je ne suis pas entrain de les tais de tous les chiffres, je vous pouvez suivre sur un lancement, je vous invite à regarder le bonus, analyser un lancement ou un tunnel de ventre, puisque ça revient même au final, c'est comment comprendre comment tous les étapes performent, mon étude de cas, ou j'explique comment je le fais sécher, sur un tunnel à lancement, c'est du comprendre ce qui a marché, ce qui a moins même marché, et on apprend pour faire une iteration suivante sur le prochain lancement.

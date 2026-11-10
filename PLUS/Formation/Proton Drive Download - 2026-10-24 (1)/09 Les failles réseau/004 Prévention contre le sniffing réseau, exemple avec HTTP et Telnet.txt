@@ -1,0 +1,76 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 004 Prévention contre le sniffing réseau, exemple avec HTTP et Telnet.mp4
+# Généré le : 2026-10-26 17:17:22 via Faster-Whisper (base)
+# Durée audio : 06:24 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:05] Venez nous en haut, sniffing, réseau ou reniflage, réseau en français.
+[00:05 -> 00:11] D'ailleurs ce terme un peu bizarre, ce cache un concept de simple, on va en fait écouter
+[00:11 -> 00:13] ce qui se passe sur le réseau.
+[00:13 -> 00:18] Donc, est-ce que le sniffing réseau, comme on la dit, c'est le fait d'écouter des
+[00:18 -> 00:23] communications réseaux pour récupérer ou analyser le contenu qui est transmis et qui n'est pas
+[00:23 -> 00:28] forcément transmis vers notre destination, mais qui est par exemple transmis entre machines
+[00:28 -> 00:30] d'amèmement réseaux locales.
+[00:32 -> 00:36] Ce sniffing réseau se base sur le manque de chiffrement des protocoles.
+[00:36 -> 00:40] Donc, ça c'est le gros point important, on va voir pourquoi avec des exemples et on va
+[00:40 -> 00:44] commencer le premier avec Weyer Shark et HTTP.
+[00:44 -> 00:52] Alors pour cela, j'ai préparé ma machine, Callie ici avec VuneWeb qui est sur la machine Windows
+[00:52 -> 00:53] Sets, c'est là 1.43.
+[00:53 -> 00:59] Selon un machine Windows 7, ici j'ai préparé Weyer Shark, alors je vais le relancer.
+[01:01 -> 01:09] On va filtrer sur HTTP et dans la machine Callie, je vais me connecter sur le tableau
+[01:09 -> 01:10] de bord Administrator.
+[01:10 -> 01:24] Je suis connecté, je retourne dans la machine Windows et je vois ici qu'on a intercepté
+[01:24 -> 01:31] la connexion, donc de la machine Callie, Adresse Source, à la machine Windows 7, de destination
+[01:31 -> 01:33] et ensuite les échanges de données se sont faits.
+[01:33 -> 01:40] Si maintenant je me rend sur la ligne Post slash admin, donc c'est là qu'on a posté
+[01:40 -> 01:46] des données pour nous connecter, et bien on se rend dans HTML et vous voyez que c'est
+[01:46 -> 01:52] très évident, on a le nom de utilisateurs ici admin et le mode pass Asertic qui a été
+[01:52 -> 01:53] entré.
+[01:53 -> 01:59] Ils ont été directement sniffés, donc récupérés sur le réseau en clair, on a absolument
+[01:59 -> 02:00] aucun problème pour les retrouver.
+[02:00 -> 02:08] Alors je vais faire un deuxième exemple où cette fois-ci de retour sous Callie, alors
+[02:08 -> 02:12] je vais vous remercrer en passant que j'ai mis à jour ma version de Callie et donc les
+[02:12 -> 02:16] vidéos précédentes ont une autre interface du moins à notre fond d'écran, vous devriez
+[02:16 -> 02:20] avoir le même que celui-ci ou déjà un nouveau si vous avez déjà la version d'après.
+[02:20 -> 02:25] Soit ça ne change pas rien dans notre cas, ici je vais maintenant me connecter à la machine
+[02:25 -> 02:29] 10 ohm Metasploit table avec telnet, le protocol telnet.
+[02:29 -> 02:42] Donc telnet, 182, 168.1.12, donc encore une fois si ma machine Metasploit table, on me demande
+[02:42 -> 02:58] un login, alors je juste avance là, redémarrer le stifing ici, donc cmsf admin etmsf admin.
+[02:58 -> 03:05] Voilà, je suis connecté sur ma machine Metasploit table de retour sur ma machine Windows qui
+[03:05 -> 03:14] a sniffé la connexion, on peut filtrer par telnet, ici à nouveau on va pouvoir récupérer
+[03:14 -> 03:16] directement ce qui a été entré.
+[03:16 -> 03:27] Alors vous voyez que c'est l'îne par ligne, ici on a M, en ce temps on a S, F, A, D, Min,
+[03:27 -> 03:32] et le mot de passe qui est là aussi, vous voyez pas s'ouard, on a végétalement voilà, MSF admin.
+[03:32 -> 03:37] Donc là par aille, on a récupéré directement sur le réseau, le nom du utilisateur et le
+[03:37 -> 03:40] mot de passe.
+[03:40 -> 03:46] Alors commence sans pré-munir, et bien il faut absolument chiffrer les communications, on a
+[03:46 -> 03:51] utilisé HTTP et telnet qui sont tous des protocoles, qui ne font pas de chiffrement et qui
+[03:51 -> 03:55] transmettent les données directement sur le réseau tel qu'elle.
+[03:55 -> 04:03] Donc, HTTP doit devenir HTTPS, HTTPS nous assurera que le contenu sera chiffré, on ne pourra
+[04:03 -> 04:07] plus le récupérer sur le réseau, alors quand je dis on ne pourra plus le récupérer, ce n'est
+[04:07 -> 04:11] pas qu'on ne pourra plus le récupérer de façon concrète, on pourra toujours le voir,
+[04:11 -> 04:15] mais on le verra de façon chiffrée, c'est à dire qu'on verra juste des caractères chiffrées,
+[04:15 -> 04:19] on n'aura pas à retomber sur le texte plein, sur le nom du utilisateur et le mot de passe.
+[04:19 -> 04:25] Pour telnet, on peut par exemple passer par SSH, qui est un protocole pour se connecter à distance
+[04:25 -> 04:29] de façon sécurisée, il existe également telnet sécurisé, maintenant ici il y a plusieurs
+[04:29 -> 04:34] alternatives, on va parler de SSH et je vais vous montrer un exemple tout de suite.
+[04:34 -> 04:43] Donc je recommence mon sniffing sur cette machine Windows et donc Ali.
+[04:43 -> 04:50] Je tape cette fois-ci SSH et non plus telnet, et je réentre adressipé de ma machine
+[04:50 -> 04:55] et le métasploadable, on nous demande de confirmer la connexion puisqu'on ne s'est jamais
+[04:55 -> 05:00] connecté au part avant à cette machine, donc SSH ici nous dit qu'il n'a pas vérifié
+[05:00 -> 05:03] la machine en question, est ce qu'on veut bien se connecter ou non.
+[05:03 -> 05:09] On tape PS et on nous demande à présent le mot de passe pour l'utilisateur route par défaut
+[05:09 -> 05:16] sous métasploadable, alors je ne pense pas que le mot passe route soit MSF admin tout de même
+[05:16 -> 05:27] testé, donc je vais juste spécifier le nom d'utilisateur, en tapant SSH, MSF, Admin,
+[05:27 -> 05:36] ATH, 592, 0,168, 0,112, cette fois si on va se connecter avec le nom d'utilisateur,
+[05:36 -> 05:44] MSF, Admin et le mode pass MSF, Admin. Et on est bel et bien connecté. De retour dans
+[05:44 -> 05:59] ma chaîne Windows qui se nifait la réseau, ici, on voit que la communication est chiffrée, on a ici
+[05:59 -> 06:05] SSH V2 avec des paquets chiffrés. Et vous voyez, on a des données aléatoires, on ne sait plus,
+[06:05 -> 06:10] un présent, qu'elle est le nom de utilisateur utilisé et le mode pass. C'est une des principales
+[06:10 -> 06:15] mesures de prévention contre ce se nifine réseau, puisque sans avoir la clé de déchiffrement,
+[06:15 -> 06:20] eh bien, déchiff aura pas le code, et on se protège ainsi contre toutes les écoutes qu'il pourrait
+[06:20 -> 06:23] y avoir, comme on la vit dans un truc à sur un réseau local.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Venez nous en haut, sniffing, réseau ou reniflage, réseau en français. D'ailleurs ce terme un peu bizarre, ce cache un concept de simple, on va en fait écouter ce qui se passe sur le réseau. Donc, est-ce que le sniffing réseau, comme on la dit, c'est le fait d'écouter des communications réseaux pour récupérer ou analyser le contenu qui est transmis et qui n'est pas forcément transmis vers notre destination, mais qui est par exemple transmis entre machines d'amèmement réseaux locales. Ce sniffing réseau se base sur le manque de chiffrement des protocoles. Donc, ça c'est le gros point important, on va voir pourquoi avec des exemples et on va commencer le premier avec Weyer Shark et HTTP. Alors pour cela, j'ai préparé ma machine, Callie ici avec VuneWeb qui est sur la machine Windows Sets, c'est là 1.43. Selon un machine Windows 7, ici j'ai préparé Weyer Shark, alors je vais le relancer. On va filtrer sur HTTP et dans la machine Callie, je vais me connecter sur le tableau de bord Administrator. Je suis connecté, je retourne dans la machine Windows et je vois ici qu'on a intercepté la connexion, donc de la machine Callie, Adresse Source, à la machine Windows 7, de destination et ensuite les échanges de données se sont faits. Si maintenant je me rend sur la ligne Post slash admin, donc c'est là qu'on a posté des données pour nous connecter, et bien on se rend dans HTML et vous voyez que c'est très évident, on a le nom de utilisateurs ici admin et le mode pass Asertic qui a été entré. Ils ont été directement sniffés, donc récupérés sur le réseau en clair, on a absolument aucun problème pour les retrouver. Alors je vais faire un deuxième exemple où cette fois-ci de retour sous Callie, alors je vais vous remercrer en passant que j'ai mis à jour ma version de Callie et donc les vidéos précédentes ont une autre interface du moins à notre fond d'écran, vous devriez avoir le même que celui-ci ou déjà un nouveau si vous avez déjà la version d'après. Soit ça ne change pas rien dans notre cas, ici je vais maintenant me connecter à la machine 10 ohm Metasploit table avec telnet, le protocol telnet. Donc telnet, 182, 168.1.12, donc encore une fois si ma machine Metasploit table, on me demande un login, alors je juste avance là, redémarrer le stifing ici, donc cmsf admin etmsf admin. Voilà, je suis connecté sur ma machine Metasploit table de retour sur ma machine Windows qui a sniffé la connexion, on peut filtrer par telnet, ici à nouveau on va pouvoir récupérer directement ce qui a été entré. Alors vous voyez que c'est l'îne par ligne, ici on a M, en ce temps on a S, F, A, D, Min, et le mot de passe qui est là aussi, vous voyez pas s'ouard, on a végétalement voilà, MSF admin. Donc là par aille, on a récupéré directement sur le réseau, le nom du utilisateur et le mot de passe. Alors commence sans pré-munir, et bien il faut absolument chiffrer les communications, on a utilisé HTTP et telnet qui sont tous des protocoles, qui ne font pas de chiffrement et qui transmettent les données directement sur le réseau tel qu'elle. Donc, HTTP doit devenir HTTPS, HTTPS nous assurera que le contenu sera chiffré, on ne pourra plus le récupérer sur le réseau, alors quand je dis on ne pourra plus le récupérer, ce n'est pas qu'on ne pourra plus le récupérer de façon concrète, on pourra toujours le voir, mais on le verra de façon chiffrée, c'est à dire qu'on verra juste des caractères chiffrées, on n'aura pas à retomber sur le texte plein, sur le nom du utilisateur et le mot de passe. Pour telnet, on peut par exemple passer par SSH, qui est un protocole pour se connecter à distance de façon sécurisée, il existe également telnet sécurisé, maintenant ici il y a plusieurs alternatives, on va parler de SSH et je vais vous montrer un exemple tout de suite. Donc je recommence mon sniffing sur cette machine Windows et donc Ali. Je tape cette fois-ci SSH et non plus telnet, et je réentre adressipé de ma machine et le métasploadable, on nous demande de confirmer la connexion puisqu'on ne s'est jamais connecté au part avant à cette machine, donc SSH ici nous dit qu'il n'a pas vérifié la machine en question, est ce qu'on veut bien se connecter ou non. On tape PS et on nous demande à présent le mot de passe pour l'utilisateur route par défaut sous métasploadable, alors je ne pense pas que le mot passe route soit MSF admin tout de même testé, donc je vais juste spécifier le nom d'utilisateur, en tapant SSH, MSF, Admin, ATH, 592, 0,168, 0,112, cette fois si on va se connecter avec le nom d'utilisateur, MSF, Admin et le mode pass MSF, Admin. Et on est bel et bien connecté. De retour dans ma chaîne Windows qui se nifait la réseau, ici, on voit que la communication est chiffrée, on a ici SSH V2 avec des paquets chiffrés. Et vous voyez, on a des données aléatoires, on ne sait plus, un présent, qu'elle est le nom de utilisateur utilisé et le mode pass. C'est une des principales mesures de prévention contre ce se nifine réseau, puisque sans avoir la clé de déchiffrement, eh bien, déchiff aura pas le code, et on se protège ainsi contre toutes les écoutes qu'il pourrait y avoir, comme on la vit dans un truc à sur un réseau local.

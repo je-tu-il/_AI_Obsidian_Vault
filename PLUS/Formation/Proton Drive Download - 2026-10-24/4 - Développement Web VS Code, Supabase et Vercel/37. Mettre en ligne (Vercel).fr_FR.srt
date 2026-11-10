@@ -1,0 +1,142 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.000
+Alors, on se retrouve sur Google, on va taper Vercel ici, on va se rendre directement sur le site.
+
+2
+00:00:06.000 --> 00:00:13.439
+Donc pourquoi on utilise ici cet outil ? Parce qu'en fait, il va nous permettre de
+
+3
+00:00:13.439 --> 00:00:21.399
+de se synchroniser avec Cloud Code, et on va avoir une fusion, une synergie qui fonctionne très bien.
+
+4
+00:00:21.399 --> 00:00:29.319
+L'idée, c'est qu'on va demander une correction à Cloud sur GitHub, il va créer une branche,
+
+5
+00:00:29.319 --> 00:00:34.799
+et ensuite Vercel va nous générer instantanément un lien pour tester cette version avant de
+
+6
+00:00:34.799 --> 00:00:43.720
+l'accepter. Et ça, c'est vraiment tout le flux à comprendre. Donc on va avoir dans le flux la
+
+7
+00:00:43.720 --> 00:00:48.799
+demande d'une correction à Cloud, ensuite on va envoyer sur GitHub, et ensuite il va créer une
+
+8
+00:00:48.799 --> 00:00:53.959
+branche, donc Cloud va créer une branche sur GitHub. Vercel ensuite va nous générer un lien
+
+9
+00:00:53.959 --> 00:00:59.840
+pour tester la version, on accepte ou non, et ça, ça va correspondre à un flux qui va nous
+
+10
+00:00:59.840 --> 00:01:05.000
+permettre d'envoyer des mises à jour sur notre application en direct sur un lien. Donc vous
+
+11
+00:01:05.000 --> 00:01:11.160
+allez ici sur Vercel.com, vous allez cliquer sur Register Now, et en fait à partir de là,
+
+12
+00:01:11.160 --> 00:01:19.440
+alors peut-être sur Sign Up ici, vous allez sélectionner ici, alors Personal Project. Par
+
+13
+00:01:19.440 --> 00:01:24.839
+exemple si je mets Test ici, et là vous allez vous connecter avec votre compte GitHub, et à
+
+14
+00:01:24.839 --> 00:01:32.400
+partir de là en fait il va synchroniser avec votre projet. Donc vous allez sélectionner votre projet,
+
+15
+00:01:32.400 --> 00:01:41.360
+donc ici vous allez Autoriser, donc vous connectez avec le compte GitHub que vous avez utilisé
+
+16
+00:01:41.360 --> 00:01:45.879
+justement dans votre visual studio code, justement pour créer vos branches.
+
+17
+00:01:49.440 --> 00:01:58.519
+Alors une fois ici, on va utiliser Environnement Variable, donc Environnement Variable ici.
+
+18
+00:02:04.040 --> 00:02:09.679
+Donc l'objectif ici c'est de copier et coller chacune de vos clés qui sont disponibles dans
+
+19
+00:02:09.679 --> 00:02:16.679
+le fichier .env.local de votre application. Vous allez cliquer sur Add Environnement Variable
+
+20
+00:02:16.800 --> 00:02:22.399
+ici, donc la clé, la valeur, vous pouvez en ajouter. Donc on va ajouter vraiment toutes
+
+21
+00:02:22.399 --> 00:02:28.800
+celles qui sont disponibles dans notre projet, donc on va retrouver l'URL superbase, on va
+
+22
+00:02:28.800 --> 00:02:34.800
+retrouver ce qu'on appelle l'anonkey, et surtout la database URL avec le mot de passe. Nous on
+
+23
+00:02:34.800 --> 00:02:39.880
+a trois normalement. On va cliquer ensuite sur Save, et une fois que c'est fait, vous allez
+
+24
+00:02:39.880 --> 00:02:45.800
+pouvoir cliquer donc sur Deploy, donc déployer votre projet, et Vercel va construire votre site,
+
+25
+00:02:45.919 --> 00:02:54.119
+et ensuite il sera mis en ligne. Donc ce qu'il faut comprendre avec cet outil Vercel en fait,
+
+26
+00:02:54.119 --> 00:03:00.199
+c'est que, où ça devient intéressant, c'est qu'il va déployer, donc il va pas seulement déployer
+
+27
+00:03:00.199 --> 00:03:05.039
+votre branche principale, mais il va surveiller tout votre GitHub. Si vous créez une branche
+
+28
+00:03:05.039 --> 00:03:10.520
+appelée par exemple Test d'un bouton, Vercel va créer une URL de prévisualisation unique pour
+
+29
+00:03:10.520 --> 00:03:14.800
+cette branche, et ça veut dire que vous pouvez tester une fonctionnalité sans jamais toucher au
+
+30
+00:03:14.880 --> 00:03:24.279
+site qui est déjà en ligne pour tout le monde en fait. Mais dans tous les cas, je vous précise que
+
+31
+00:03:24.279 --> 00:03:29.240
+pour avoir vos liens de prévisualisation, ensuite Vercel, vous devez être connecté à votre compte
+
+32
+00:03:29.240 --> 00:03:35.960
+Vercel, et vous allez ensuite valider au nom les modifications pour les mettre en ligne sur votre
+
+33
+00:03:35.960 --> 00:03:40.759
+site, et justement ne plus avoir forcément une application qui reste en local, mais là vous
+
+34
+00:03:40.759 --> 00:03:45.520
+allez avoir vraiment une application qui pourra être partagée, et où vous allez pouvoir donc
+
+35
+00:03:45.520 --> 00:03:50.520
+ajouter des modifications, voire même ajouter Stripe par exemple pour pouvoir vendre des choses, etc.
+

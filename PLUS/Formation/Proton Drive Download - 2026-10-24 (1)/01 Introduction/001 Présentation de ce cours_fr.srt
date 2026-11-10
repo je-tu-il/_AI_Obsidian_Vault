@@ -1,0 +1,148 @@
+1
+00:00:00,000 --> 00:00:01,000
+Voilà.
+
+2
+00:00:02,000 --> 00:00:10,000
+Bonjour, bienvenue dans ce cours et félicitations pour votre choix d'apprendre la cybersécurité.
+
+3
+00:00:10,000 --> 00:00:16,000
+Je suis Michel, votre formateur, et je suis on ne peut plus ravi de vous compter parmi nous aujourd'hui.
+
+4
+00:00:16,000 --> 00:00:21,000
+Je tiens vraiment et personnellement à vous souhaiter la bienvenue dans ce cours et à vous remercier
+
+5
+00:00:21,000 --> 00:00:26,000
+pour votre intérêt envers le domaine qui pourrait changer votre vie.
+
+6
+00:00:26,000 --> 00:00:28,000
+Vous allez voir que ce cours n'est pas n'importe quel cours.
+
+7
+00:00:28,000 --> 00:00:35,000
+Celui ci donne des connaissances aussi mystérieuses qu'utiles et qui peuvent littéralement changer le
+
+8
+00:00:35,000 --> 00:00:37,000
+monde numérique de demain.
+
+9
+00:00:37,000 --> 00:00:44,000
+J'ai créé ce cours pour toutes celles et ceux qui ont enfin envie de savoir et d'apprendre la cybersécurité
+
+10
+00:00:44,000 --> 00:00:46,000
+dans les détails techniques.
+
+11
+00:00:46,000 --> 00:00:52,000
+Ce cours est composé de plusieurs grandes sessions ou modules comportant des vidéos, des quiz, des
+
+12
+00:00:52,000 --> 00:00:57,000
+exercices, des challenges et des ressources additionnelles pour aller encore plus loin.
+
+13
+00:00:57,000 --> 00:01:03,000
+Ce cours a été spécialement conçu pour apprendre de la manière la plus souple qu'il soit, avec des
+
+14
+00:01:03,000 --> 00:01:06,000
+parties théoriques mais aussi des parties pratiques.
+
+15
+00:01:06,000 --> 00:01:11,000
+Tout d'abord, vous allez apprendre à bien démarrer dans la sécurité informatique, on parlera des hackers
+
+16
+00:01:11,000 --> 00:01:13,000
+et des bases du hacking éthique.
+
+17
+00:01:13,000 --> 00:01:17,000
+Puis vous mettrez en place vos propres machines virtuelles de test.
+
+18
+00:01:17,000 --> 00:01:23,000
+Ou alors vous utiliserez des machines déjà préconçus dans le cloud pour vous entraîner et pratiquer
+
+19
+00:01:23,000 --> 00:01:26,000
+sans rien casser, voire sans rien installer.
+
+20
+00:01:26,000 --> 00:01:32,000
+Cela nous permettra de voir et de comprendre les principales phases d'un test d'intrusion, en commençant
+
+21
+00:01:32,000 --> 00:01:38,000
+par la reconnaissance jusqu'à l'accès à un système ciblé, en passant bien sûr par le scan in Web et
+
+22
+00:01:38,000 --> 00:01:39,000
+réseau.
+
+23
+00:01:39,000 --> 00:01:44,000
+On parlera ensuite d'une partie très importante sur l'ingénierie sociale.
+
+24
+00:01:44,000 --> 00:01:50,000
+Vous prendrez connaissance de plusieurs techniques jouant sur vos émotions et la psychologie pour vous
+
+25
+00:01:50,000 --> 00:01:50,000
+pirater.
+
+26
+00:01:51,000 --> 00:01:56,000
+Après cela, vous obtiendrez des détails plus pratiques sur les failles Web, avec un exemple de sites
+
+27
+00:01:56,000 --> 00:01:58,000
+vulnérables à télécharger.
+
+28
+00:01:58,000 --> 00:02:04,000
+On parlera ensuite des failles réseaux et des logiciels malveillants avec plein de surprises en vue.
+
+29
+00:02:04,000 --> 00:02:05,000
+J'en ai encore froid dans le dos.
+
+30
+00:02:05,000 --> 00:02:07,000
+Tout cela vous concerne?
+
+31
+00:02:07,000 --> 00:02:12,000
+Peu importe que vous soyez étudiants, salariés, particuliers, retraités ou même indépendants, vous
+
+32
+00:02:12,000 --> 00:02:17,000
+apprendrez bien entendu systématiquement à vous protéger contre toutes ces cyberattaques.
+
+33
+00:02:18,000 --> 00:02:21,000
+Les QCM, quant à eux, vous aideront à vérifier vos connaissances.
+
+34
+00:02:21,000 --> 00:02:23,000
+Alors ne les manquez pas.
+
+35
+00:02:23,000 --> 00:02:28,000
+Je vous invite dès maintenant à visionner la vidéo suivante pour savoir ce que vous allez faire concrètement
+
+36
+00:02:28,000 --> 00:02:29,000
+dans ce cours.
+
+37
+00:02:30,000 --> 00:02:30,000
+Même.
+

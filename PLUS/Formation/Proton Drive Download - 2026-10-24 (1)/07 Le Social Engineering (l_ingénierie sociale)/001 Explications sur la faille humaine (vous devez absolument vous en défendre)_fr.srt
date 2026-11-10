@@ -1,0 +1,512 @@
+1
+00:00:00,000 --> 00:00:05,000
+Les amis, nous entrons dans une nouvelle section qui est l'une des sections les plus importantes,
+
+2
+00:00:05,000 --> 00:00:07,000
+si ce n'est la plus importante.
+
+3
+00:00:07,000 --> 00:00:12,000
+Il s'agit de l'ingénierie sociale, aussi appelée social engineering en anglais.
+
+4
+00:00:12,000 --> 00:00:18,000
+De façon globale, l'ingénierie sociale consiste à manipuler des personnes pour obtenir quelque chose
+
+5
+00:00:18,000 --> 00:00:23,000
+d'elles, ce quelque chose pouvant être de l'argent, évidemment, mais aussi des données personnelles
+
+6
+00:00:23,000 --> 00:00:24,000
+ou une information clé.
+
+7
+00:00:25,000 --> 00:00:31,000
+L'ingénierie sociale se base sur les interactions humaines, sur l'influence et d'autres biais psychologiques.
+
+8
+00:00:32,000 --> 00:00:38,000
+En somme, c'est la faille humaine qui est la clé de réussite de 95 % des piratages, sinon plus.
+
+9
+00:00:39,000 --> 00:00:41,000
+Elle est ainsi difficile à repérer techniquement.
+
+10
+00:00:41,000 --> 00:00:44,000
+Votre antivirus ne vous dit pas, du moins à l'heure actuelle.
+
+11
+00:00:44,000 --> 00:00:49,000
+Si vous êtes en train de vous faire arnaquer, c'est donc l'être humain qui est la meilleure et l'unique
+
+12
+00:00:49,000 --> 00:00:49,000
+défense.
+
+13
+00:00:49,000 --> 00:00:52,000
+D'ou le fait que cette section est très importante.
+
+14
+00:00:52,000 --> 00:00:55,000
+L'ingénierie sociale peut prendre diverses formes.
+
+15
+00:00:55,000 --> 00:00:59,000
+Ça peut être par téléphone, par exemple en se faisant passer pour un support technique en ligne.
+
+16
+00:00:59,000 --> 00:01:05,000
+Ça peut se passer en ligne évidemment par email ou sur un site, mais ça peut aussi être physique.
+
+17
+00:01:05,000 --> 00:01:10,000
+Le doomsday diving, par exemple, qui signifie faire les poubelles en français, dont le but est de
+
+18
+00:01:10,000 --> 00:01:15,000
+récupérer des informations directement sur place auprès d'une entreprise ou d'une entité quelconque.
+
+19
+00:01:15,000 --> 00:01:16,000
+Existe.
+
+20
+00:01:16,000 --> 00:01:21,000
+Dans la même veine, on a le shoulder surfing, qui est simplement le fait d'observer l'écran d'une
+
+21
+00:01:21,000 --> 00:01:23,000
+cible par dessus ses épaules.
+
+22
+00:01:23,000 --> 00:01:26,000
+Là encore, l'antivirus n'y verra rien, de toute évidence.
+
+23
+00:01:26,000 --> 00:01:28,000
+Je vous montre ensuite une très bonne illustration.
+
+24
+00:01:29,000 --> 00:01:34,000
+Disque cd qui montre sur la partie de gauche une personne qui dit son ordinateur et chiffré.
+
+25
+00:01:34,000 --> 00:01:38,000
+On va construire un supercalculateur à 1 million de dollars pour le cracké et l'autre personne ne lui
+
+26
+00:01:38,000 --> 00:01:42,000
+répond aïe c'est pas bon, c'est du RSA 4096 bits.
+
+27
+00:01:43,000 --> 00:01:44,000
+Du coup, la première personne ne lui répond.
+
+28
+00:01:45,000 --> 00:01:47,000
+Dommage, notre plan machiavélique échouera.
+
+29
+00:01:47,000 --> 00:01:53,000
+Et ça, c'est vu comme l'imagination d'un cryptologue qui effectivement fera certainement un algorithme
+
+30
+00:01:53,000 --> 00:01:54,000
+de chiffrement ultra efficace.
+
+31
+00:01:55,000 --> 00:02:00,000
+Mais sur la partie de droite, on a le cas réel ou la première personne va simplement dire à l'autre
+
+32
+00:02:00,000 --> 00:02:05,000
+son ordinateur est chiffré drogue bleu état plus avec cette clé à 5 $ jusqu'à ce qu'il nous dise le
+
+33
+00:02:05,000 --> 00:02:08,000
+mot de passe et l'autre lui répond juste ça marche.
+
+34
+00:02:08,000 --> 00:02:10,000
+Et voilà donc la faille humaine.
+
+35
+00:02:10,000 --> 00:02:13,000
+Ou peu importe à quel point la sécurité technique est efficace.
+
+36
+00:02:13,000 --> 00:02:17,000
+Eh bien, les pirates trouveront toujours des personnes suffisamment aimables pour leur donner, entre
+
+37
+00:02:17,000 --> 00:02:19,000
+guillemets, le mot de passe.
+
+38
+00:02:19,000 --> 00:02:21,000
+Et tous les moyens sont donc bons à ce sujet.
+
+39
+00:02:22,000 --> 00:02:23,000
+Bon, entre guillemets, bien sûr.
+
+40
+00:02:23,000 --> 00:02:28,000
+Au lieu d'utiliser la violence et de taper sur les gens avec des clés, on peut leur proposer des cadeaux.
+
+41
+00:02:28,000 --> 00:02:31,000
+Des gains qui peuvent même être faux d'ailleurs.
+
+42
+00:02:31,000 --> 00:02:36,000
+À l'inverse, on peut menacer les personnes en se faisant passer pour un supérieur par exemple.
+
+43
+00:02:37,000 --> 00:02:41,000
+On a également les demandes d'aide en essayant d'attirer cette fois ci la pitié.
+
+44
+00:02:41,000 --> 00:02:45,000
+C'est très pratique dans les entreprises ou l'on apprend justement aux employés d'être serviable et
+
+45
+00:02:45,000 --> 00:02:47,000
+d'agir rapidement proactivement.
+
+46
+00:02:48,000 --> 00:02:53,000
+On a l'imposture, l'ignorance ou à tout les autres moyens permettant d'exploiter les faiblesses de
+
+47
+00:02:53,000 --> 00:02:54,000
+la victime.
+
+48
+00:02:54,000 --> 00:02:56,000
+Enfin, on a le mal à l'aise.
+
+49
+00:02:56,000 --> 00:03:01,000
+Une situation parfaite pour pousser une personne à l'action afin de se tirer de cette situation.
+
+50
+00:03:02,000 --> 00:03:08,000
+Les compétences de l'attaquant sont donc les suivantes il sait faire des prétextes et donc mentir.
+
+51
+00:03:08,000 --> 00:03:11,000
+Il sait faire des demandes directes, réalistes et même pressantes.
+
+52
+00:03:12,000 --> 00:03:14,000
+Il sait raconter des histoires.
+
+53
+00:03:14,000 --> 00:03:18,000
+C'est un bon narrateur qui utilise ce que l'ont, ce que l'on appelle le storytelling, qui consiste
+
+54
+00:03:18,000 --> 00:03:22,000
+à créer des scénarios fictifs et prenants pour la victime.
+
+55
+00:03:22,000 --> 00:03:26,000
+Il va usurper des identités, bien sûr, pour servir ces divers besoins.
+
+56
+00:03:26,000 --> 00:03:29,000
+Il sait également communiquer de façon non verbale.
+
+57
+00:03:29,000 --> 00:03:32,000
+Il va par exemple toucher la victime, il va s'approcher d'elle.
+
+58
+00:03:32,000 --> 00:03:36,000
+Il va utiliser son corps pour essayer de communiquer des émotions ou des choses afin de faire en sorte
+
+59
+00:03:36,000 --> 00:03:42,000
+que la victime lui donne plus facilement les informations et il peut avoir un partenaire éventuellement
+
+60
+00:03:42,000 --> 00:03:43,000
+pour l'aider.
+
+61
+00:03:43,000 --> 00:03:48,000
+Le pirate n'est donc pas forcément un individu geek et associable avec une capuche, mais au contraire,
+
+62
+00:03:48,000 --> 00:03:51,000
+c'est Monsieur et Madame Tout le monde bien sympathique et amical.
+
+63
+00:03:52,000 --> 00:03:58,000
+Voici enfin un exemple dans le cadre d'une entreprise, on a la secrétaire qui se fait appeler par le
+
+64
+00:03:58,000 --> 00:04:03,000
+soi disant support technique de l'entreprise, lui faisant croire qu'il y a eu un gros problème bien
+
+65
+00:04:03,000 --> 00:04:08,000
+grave que la hiérarchie l'envoie et qu'il doit impérativement avoir des informations sur un employé
+
+66
+00:04:08,000 --> 00:04:13,000
+qui est suspecté ou dont il manque des données pour reconstruire la base de données.
+
+67
+00:04:13,000 --> 00:04:18,000
+La secrétaire non sensibilisée va ainsi se mettre à l'œuvre et fournir potentiellement les données importantes
+
+68
+00:04:18,000 --> 00:04:19,000
+à l'attaquant.
+
+69
+00:04:23,000 --> 00:04:25,000
+Comment reconnaître cette attaque?
+
+70
+00:04:25,000 --> 00:04:28,000
+Déjà, il faut faire attention aux imprévus.
+
+71
+00:04:28,000 --> 00:04:33,000
+Étant donné que l'attaquant souhaite voler des données, il va potentiellement jouer la carte du souci
+
+72
+00:04:33,000 --> 00:04:33,000
+imprévu.
+
+73
+00:04:34,000 --> 00:04:39,000
+Il faut donc prendre le temps de le vérifier ensuite, faire attention à ce qui est urgent.
+
+74
+00:04:39,000 --> 00:04:42,000
+Vous avez vu que la situation était soi disant urgente et problématique?
+
+75
+00:04:42,000 --> 00:04:47,000
+Il fallait faire vite et c'est là qu'il faut justement rester lucide et garder son sang froid.
+
+76
+00:04:47,000 --> 00:04:52,000
+C'est difficile à faire, bien sûr, car justement l'urgence dans l'urgence, on ne réfléchit pas forcément
+
+77
+00:04:52,000 --> 00:04:54,000
+trois fois avant de passer à l'action.
+
+78
+00:04:55,000 --> 00:04:57,000
+Ensuite, faire attention à ce qui nous menace.
+
+79
+00:04:57,000 --> 00:05:00,000
+Sortir d'une situation inconfortable qui nous concerne n'est pas évident.
+
+80
+00:05:00,000 --> 00:05:03,000
+Mais là encore, il faut prendre le temps de vérifier.
+
+81
+00:05:03,000 --> 00:05:05,000
+Au risque de paraître trop incertain.
+
+82
+00:05:06,000 --> 00:05:10,000
+Et bien sûr, il est très important de se renseigner sur les techniques des pirates.
+
+83
+00:05:10,000 --> 00:05:12,000
+C'est justement le but des cours comme celui ci.
+
+84
+00:05:12,000 --> 00:05:17,000
+C'est vraiment apprendre l'attaque pour bien se défendre et aller au delà des simples bonnes pratiques
+
+85
+00:05:17,000 --> 00:05:19,000
+que l'on peut nous dicter ici et là dans les médias.
+
+86
+00:05:20,000 --> 00:05:25,000
+Enfin, vérifier les informations et les identités est également indispensable.
+
+87
+00:05:25,000 --> 00:05:29,000
+Par exemple, dans le cas de l'appel reçu, on va tout de même vérifier que la personne soit bel et
+
+88
+00:05:29,000 --> 00:05:30,000
+bien celle qu'elle prétend être.
+
+89
+00:05:30,000 --> 00:05:35,000
+On peut passer éventuellement par une autre personne pour essayer de valider l'information ou des choses
+
+90
+00:05:35,000 --> 00:05:35,000
+comme ceux ci.
+
+91
+00:05:36,000 --> 00:05:42,000
+Pour éviter les attaques de façon proactive, on peut mettre divers procédés en place, par exemple
+
+92
+00:05:42,000 --> 00:05:47,000
+limiter les accès globaux, tout comme les distributeurs de billets vont mettre de l'encre sur les billets
+
+93
+00:05:47,000 --> 00:05:51,000
+en cas d'attaque ou tout comme les banques d'ailleurs ont des caisses qui sont presque vides ou qui
+
+94
+00:05:51,000 --> 00:05:53,000
+sont vidées régulièrement.
+
+95
+00:05:53,000 --> 00:05:57,000
+Et bien cela dissuade les attaquants d'essayer car ils savent qu'ils n'auront en fait pas ce qu'ils
+
+96
+00:05:57,000 --> 00:05:58,000
+cherchent.
+
+97
+00:05:58,000 --> 00:06:03,000
+La secrétaire pourrait par exemple ne pas connaître les informations précises sur les employés, ne
+
+98
+00:06:03,000 --> 00:06:07,000
+pas connaître certaines informations clés volontairement pour justement éviter ce type d'attaque.
+
+99
+00:06:08,000 --> 00:06:12,000
+Limitées dans le temps, les accès permet aussi d'éviter des surprises lors de changement de poste ou
+
+100
+00:06:12,000 --> 00:06:14,000
+si l'employé quitte l'entreprise, par exemple.
+
+101
+00:06:15,000 --> 00:06:19,000
+Mais aussi pour éviter des changements de politique de sécurité qui changeraient en fait finalement
+
+102
+00:06:19,000 --> 00:06:22,000
+les accès qui changeraient, qui accèdent à quoi, et cetera.
+
+103
+00:06:22,000 --> 00:06:26,000
+Il est également important d'enregistrer et de surveiller les accès.
+
+104
+00:06:26,000 --> 00:06:31,000
+Un système de sécurité peut servir pour cela et une trace restera enregistrée pour remonter au problème
+
+105
+00:06:31,000 --> 00:06:32,000
+si besoin.
+
+106
+00:06:33,000 --> 00:06:38,000
+Faire lire et comprendre les politiques de sécurité revient au point ou je disais qu'il est important
+
+107
+00:06:38,000 --> 00:06:40,000
+de se renseigner sur les cyber menaces.
+
+108
+00:06:40,000 --> 00:06:45,000
+Tous les employés doivent être mis au courant de la politique de sécurité de l'entreprise et doivent
+
+109
+00:06:45,000 --> 00:06:48,000
+mettre en place des protections efficaces sur leurs postes de travail.
+
+110
+00:06:50,000 --> 00:06:54,000
+Il faut également faire attention aux équipements que les employés peuvent emmener, en chiffrant par
+
+111
+00:06:54,000 --> 00:06:57,000
+exemple le disque dur et en mettant en place des systèmes de verrouillage fort.
+
+112
+00:06:58,000 --> 00:07:03,000
+Du côté plus moral, évitez de faire trop confiance, trop vite à trop de personnes.
+
+113
+00:07:03,000 --> 00:07:07,000
+L'attaquant peut très bien venir de l'intérieur de l'entreprise et il peut très bien être beaucoup plus
+
+114
+00:07:07,000 --> 00:07:09,000
+proche de nous que ce que l'on croit.
+
+115
+00:07:10,000 --> 00:07:13,000
+Et puis, observez les comportements suspects et les signaler.
+
+116
+00:07:13,000 --> 00:07:17,000
+Cela permet de mettre fin à une potentielle attaque avant qu'il ne soit trop tard.
+
+117
+00:07:17,000 --> 00:07:19,000
+Enfin, ne pas laisser trop de traces.
+
+118
+00:07:19,000 --> 00:07:24,000
+Point très important car l'attaquant ne va pas tenter sa manipulation sur un coup de tête mais aura
+
+119
+00:07:24,000 --> 00:07:28,000
+planifié cela des semaines, des mois, voire même des années en avance.
+
+120
+00:07:28,000 --> 00:07:32,000
+Chaque bout d'informations trouvées peut lui permettre d'en trouver d'autres.
+
+121
+00:07:32,000 --> 00:07:37,000
+Il peut donc connaître des adresses email, des numéros de téléphone, des noms de personnel, de responsables.
+
+122
+00:07:37,000 --> 00:07:43,000
+Potentiellement et parfois bien plus s'ils ont été publiés de façon négligée ici et là, sur Internet
+
+123
+00:07:43,000 --> 00:07:45,000
+ou peu importe par d'autres employés.
+
+124
+00:07:45,000 --> 00:07:49,000
+Toutes ces techniques sont présentées ici dans le cadre de l'entreprise, mais s'appliquent tout aussi
+
+125
+00:07:49,000 --> 00:07:52,000
+bien pour les particuliers, les indépendants ou peu importe.
+
+126
+00:07:52,000 --> 00:07:55,000
+Tout le monde est concerné par l'ingénierie sociale.
+
+127
+00:07:56,000 --> 00:08:00,000
+On va parler dans les prochaines vidéos d'attaques plus spécifiques liées à cette fameuse ingénierie
+
+128
+00:08:00,000 --> 00:08:03,000
+sociale, avec à chaque fois des moyens de prévention efficaces.
+

@@ -1,0 +1,960 @@
+1
+00:00:00,000 --> 00:00:04,000
+Dans les précédentes vidéos, nous avons vu comment fonctionne le Google Hacking et comment fonctionne
+
+2
+00:00:04,000 --> 00:00:09,000
+divers autres sites nous permettant de récupérer des informations personnelles et privées qu'on aurait
+
+3
+00:00:09,000 --> 00:00:13,000
+laissé s'échapper involontairement ou même volontairement sur Internet.
+
+4
+00:00:13,000 --> 00:00:16,000
+Mais nous n'avons pas encore parlé des façons de s'en protéger concrètement.
+
+5
+00:00:16,000 --> 00:00:21,000
+Je vais donc en parler dans cette vidéo, en prenant en compte bien sûr le Google Hacking, mais également
+
+6
+00:00:21,000 --> 00:00:23,000
+de façon un peu plus générale les divers autres sites web.
+
+7
+00:00:23,000 --> 00:00:27,000
+Et en parlant de général, justement, une note générale par rapport à tout cela.
+
+8
+00:00:27,000 --> 00:00:32,000
+On le dit toujours, ce qui ne devrait pas être sur Internet, ce qui ne devrait pas être visible par
+
+9
+00:00:32,000 --> 00:00:36,000
+tout le monde dans la rue ne devrait tout simplement pas se trouver sur Internet.
+
+10
+00:00:36,000 --> 00:00:41,000
+C'est la solution la plus simple, la plus facile à mettre en place pour éviter tout souci.
+
+11
+00:00:41,000 --> 00:00:45,000
+Même si forcément, c'est facile à dire, mais pas toujours facile à faire, surtout lorsqu'on ne fait
+
+12
+00:00:45,000 --> 00:00:50,000
+pas exprès ou lorsqu'on n'a pas le choix de fournir des informations personnelles sur Internet.
+
+13
+00:00:50,000 --> 00:00:55,000
+On voit donc ici se baser surtout sur un côté préventif ou l'on va voir comment mettre en place diverses
+
+14
+00:00:55,000 --> 00:01:01,000
+mesures de sécurité afin de protéger nos divers documents, nos diverses données du Google Hacking et
+
+15
+00:01:01,000 --> 00:01:02,000
+autres méthodes associées.
+
+16
+00:01:02,000 --> 00:01:07,000
+On commence par la première mesure qui est d'empêcher le listing des répertoires avec notamment le fichier.
+
+17
+00:01:07,000 --> 00:01:08,000
+Htaccess.
+
+18
+00:01:08,000 --> 00:01:11,000
+Pour cela donc je me base sur ce cours sur serveur web apache.
+
+19
+00:01:11,000 --> 00:01:15,000
+Si vous avez un autre serveur web, il faudra adapter les explications.
+
+20
+00:01:15,000 --> 00:01:18,000
+Mais il y a bien sûr des alternatives en fonction des différents serveur Apache.
+
+21
+00:01:19,000 --> 00:01:19,000
+Le plus populaire.
+
+22
+00:01:19,000 --> 00:01:21,000
+C'est pour cela que je parlerai juste de celui ci.
+
+23
+00:01:21,000 --> 00:01:24,000
+Et pour donc revenir sur mon exemple précédent.
+
+24
+00:01:24,000 --> 00:01:30,000
+Vous voyez ici la page interdit ou on avait notre fameux document privé txt qui s'affichait parce que
+
+25
+00:01:30,000 --> 00:01:36,000
+dans le dossier du serveur web ici, voyez interdit, on avait mis notre document privé sans aucune
+
+26
+00:01:36,000 --> 00:01:40,000
+autre protection additionnelle et de ce fait, n'importe qui pouvait retrouver ce document à l'aide
+
+27
+00:01:40,000 --> 00:01:41,000
+du Google Hacking.
+
+28
+00:01:41,000 --> 00:01:43,000
+Comment on fait donc pour protéger cela?
+
+29
+00:01:43,000 --> 00:01:47,000
+Pour éviter que ce fichier se trouve accessible par tous?
+
+30
+00:01:47,000 --> 00:01:49,000
+Eh bien vous voyez ici, j'ai déjà mis un fichier.
+
+31
+00:01:49,000 --> 00:01:52,000
+Htaccess dans le même répertoire.
+
+32
+00:01:52,000 --> 00:01:54,000
+Là encore, on se base sur Apache uniquement.
+
+33
+00:01:54,000 --> 00:01:56,000
+On va supposer que le fichier.
+
+34
+00:01:56,000 --> 00:01:59,000
+Htaccess est bien configuré et qu'il est pris en charge par Apache.
+
+35
+00:01:59,000 --> 00:02:01,000
+Qu'il n'y a pas d'autre configuration plus générale.
+
+36
+00:02:01,000 --> 00:02:05,000
+Là encore, si vous avez des questions plus techniques, n'hésitez pas à me les poser.
+
+37
+00:02:05,000 --> 00:02:08,000
+Je vais garder les explications simples dans la vidéo et le fichier.
+
+38
+00:02:08,000 --> 00:02:08,000
+Htaccess.
+
+39
+00:02:08,000 --> 00:02:09,000
+Je l'ai ici.
+
+40
+00:02:09,000 --> 00:02:13,000
+Vous voyez qu'il contient tout simplement option all index.
+
+41
+00:02:13,000 --> 00:02:19,000
+Qui veut dire que on autorise l'indexation par les moteurs de recherche des fichiers présents dans le
+
+42
+00:02:19,000 --> 00:02:20,000
+dossier interdits.
+
+43
+00:02:20,000 --> 00:02:23,000
+D'ou le fait qu'on peut ensuite le retrouver avec le Google Hacking.
+
+44
+00:02:23,000 --> 00:02:28,000
+Mais heureusement pour nous, Apache du moins les développeurs ont prévu le coup et on peut en fait
+
+45
+00:02:28,000 --> 00:02:34,000
+ici mettre un tiret devant index pour dire que cette fois ci on refuse l'indexation, c'est à dire l'affichage
+
+46
+00:02:34,000 --> 00:02:38,000
+en fait du des documents ou des dossiers qui se trouvent dans ce dossier.
+
+47
+00:02:38,000 --> 00:02:39,000
+Interdit.
+
+48
+00:02:39,000 --> 00:02:40,000
+Je veux donc sauvegarder ce fichier.
+
+49
+00:02:44,000 --> 00:02:47,000
+Et on va à présent rafraîchir la page et regarder ce qui se passe.
+
+50
+00:02:48,000 --> 00:02:50,000
+Cette fois ci, on a1403 Forbidden.
+
+51
+00:02:50,000 --> 00:02:52,000
+Vous n'avez pas la permission d'accéder aux fichiers interdits?
+
+52
+00:02:53,000 --> 00:02:58,000
+Ça, c'est le principe de base pour protéger des dossiers d'un site Web, et notamment d'éviter qu'il
+
+53
+00:02:58,000 --> 00:03:02,000
+se retrouve accessible via une recherche sur Google.
+
+54
+00:03:02,000 --> 00:03:07,000
+Mais là, vous voyez qu'il y a un problème qui se pose, c'est que si vous voulez accéder à votre propre
+
+55
+00:03:07,000 --> 00:03:09,000
+fichier, eh bien vous aussi vous serez exclu.
+
+56
+00:03:09,000 --> 00:03:14,000
+Et du coup, vous perdez un peu l'utilité de cela si jamais c'était votre but d'accéder ensuite à votre
+
+57
+00:03:14,000 --> 00:03:16,000
+document via ce type de dossier.
+
+58
+00:03:17,000 --> 00:03:22,000
+Du coup, heureusement pour nous, il y a une autre alternative, c'est de créer une sorte de mini système
+
+59
+00:03:22,000 --> 00:03:24,000
+de compte avec un accès par mot de passe.
+
+60
+00:03:25,000 --> 00:03:28,000
+Pour cela, je retourne dans mon fichier pour acheter Access.
+
+61
+00:03:28,000 --> 00:03:31,000
+On va de ce fait enlever ceci tout simplement.
+
+62
+00:03:31,000 --> 00:03:34,000
+On va remettre inactive si on l'enlève par défaut.
+
+63
+00:03:34,000 --> 00:03:37,000
+Là encore en fonction des paramètres Apache par défaut.
+
+64
+00:03:37,000 --> 00:03:39,000
+Normalement ou ici vous devriez.
+
+65
+00:03:39,000 --> 00:03:44,000
+Si vous n'avez rien mis afficher les dossiers comme s'il y avait Options all index.
+
+66
+00:03:44,000 --> 00:03:46,000
+Et ici j'ai préparé un autre fichier.
+
+67
+00:03:46,000 --> 00:03:49,000
+Htaccess pour vous montrer plus rapidement les commandes.
+
+68
+00:03:49,000 --> 00:03:55,000
+On va en fait ici faire un type d'authentification que l'on appelle HTTP basique, le nom qui s'affichera
+
+69
+00:03:55,000 --> 00:03:55,000
+à l'écran.
+
+70
+00:03:55,000 --> 00:03:57,000
+Ce sera mot de passe requis.
+
+71
+00:03:57,000 --> 00:04:02,000
+Vous avez également le fichier d'authentification que l'on va utiliser qui est un fichier.
+
+72
+00:04:02,000 --> 00:04:08,000
+Non pas archi access mais HT pass WD pour password et on nous dit qu'il requis.
+
+73
+00:04:08,000 --> 00:04:11,000
+Requiert un utilisateur valide pour continuer.
+
+74
+00:04:11,000 --> 00:04:13,000
+On va donc sauvegarder ceci.
+
+75
+00:04:13,000 --> 00:04:16,000
+Mais si ici je actualise la page, j'aurais certainement une erreur.
+
+76
+00:04:16,000 --> 00:04:19,000
+Parce qu'on a le fameux fichier HT password à créer d'abord.
+
+77
+00:04:19,000 --> 00:04:22,000
+Du coup, on va le mettre lui aussi dans le même répertoire.
+
+78
+00:04:22,000 --> 00:04:24,000
+On va faire un clic droit nouveau.
+
+79
+00:04:25,000 --> 00:04:27,000
+Acheter passe WD.
+
+80
+00:04:27,000 --> 00:04:29,000
+Et que mettre dans ce fichier?
+
+81
+00:04:29,000 --> 00:04:32,000
+Eh bien en fait on va mettre une combinaison, un couple identifiant et mot de passe.
+
+82
+00:04:33,000 --> 00:04:34,000
+Mais pour cela il faut créer déjà ça.
+
+83
+00:04:34,000 --> 00:04:39,000
+D'identifiants et ces mots de passe, ça serait un peu trop facile et peu sécurisé de mettre le mot
+
+84
+00:04:39,000 --> 00:04:39,000
+de passe en clair.
+
+85
+00:04:39,000 --> 00:04:44,000
+On va donc avoir besoin d'abord de générer ce mot de passe, de le chiffrer et de l'indiquer dans ce
+
+86
+00:04:44,000 --> 00:04:44,000
+fichier.
+
+87
+00:04:44,000 --> 00:04:47,000
+Il y a plusieurs solutions pour le faire ici.
+
+88
+00:04:47,000 --> 00:04:50,000
+On va passer à la solution la plus simple, peut être pas la plus sécurisée.
+
+89
+00:04:50,000 --> 00:04:53,000
+Mais en fait, un site en ligne permet de faire cela.
+
+90
+00:04:55,000 --> 00:04:59,000
+Vous avez acheté Access Tools qui ici nous permet de générer le fichier acheté.
+
+91
+00:04:59,000 --> 00:05:00,000
+Password.
+
+92
+00:05:00,000 --> 00:05:06,000
+Alors j'ai créé un nom d'utilisateur que je vais appeler Test et je vais créer un mot de passe ultrasécurisé
+
+93
+00:05:06,000 --> 00:05:07,000
+que je vais également appeler tests.
+
+94
+00:05:07,000 --> 00:05:09,000
+À ne surtout pas faire de votre côté, bien entendu.
+
+95
+00:05:10,000 --> 00:05:15,000
+Je clique ensuite sur Create et Password Fail et vous voyez ici le fameux mot de passe chiffré qui s'affiche.
+
+96
+00:05:15,000 --> 00:05:19,000
+On va copier tout cela, le mettre dans notre fichier acheter password.
+
+97
+00:05:19,000 --> 00:05:22,000
+Je vais juste vérifier qu'il y a bien une seule ligne.
+
+98
+00:05:22,000 --> 00:05:23,000
+On sauvegarde ce fichier.
+
+99
+00:05:23,000 --> 00:05:24,000
+Je vérifie qu'il est bien créé.
+
+100
+00:05:24,000 --> 00:05:27,000
+Vous voyez, on a le fichier HD Access, le fichier acheté.
+
+101
+00:05:27,000 --> 00:05:28,000
+Password.
+
+102
+00:05:28,000 --> 00:05:30,000
+Je vais ensuite sur mon site.
+
+103
+00:05:30,000 --> 00:05:31,000
+J'en vois rafraichir la page.
+
+104
+00:05:31,000 --> 00:05:36,000
+Et vous voyez que cette fois ci, la page reste en suspens et nous indique qu'une authentification est
+
+105
+00:05:36,000 --> 00:05:38,000
+requise avec mot de passe requis.
+
+106
+00:05:38,000 --> 00:05:41,000
+Ce qu'on avait écrit auparavant dans le fichier point.
+
+107
+00:05:41,000 --> 00:05:42,000
+Htaccess.
+
+108
+00:05:42,000 --> 00:05:47,000
+Et puis si maintenant admettons que je me trompe de mot de passe, on va juste taper autre chose.
+
+109
+00:05:47,000 --> 00:05:49,000
+Eh bien, on me dit que ça ne fonctionne pas.
+
+110
+00:05:49,000 --> 00:05:50,000
+Vous ne pouvez pas accéder à la page.
+
+111
+00:05:50,000 --> 00:05:55,000
+Par contre, bien sûr, si je donne le bon mot de passe et si je ne me suis pas trompé, on arrive à
+
+112
+00:05:55,000 --> 00:05:57,000
+accéder au dossier.
+
+113
+00:05:57,000 --> 00:06:01,000
+Mais vous voyez qu'ici, il est en forbidden parce que je n'ai pas retiré justement le option.
+
+114
+00:06:01,000 --> 00:06:03,000
+All in the axis dont je parlais précédemment.
+
+115
+00:06:05,000 --> 00:06:07,000
+En fait, par défaut, c'était justement l'inverse.
+
+116
+00:06:07,000 --> 00:06:10,000
+C'est comme si j'avais mis le moins inactif si je ne mets pas.
+
+117
+00:06:10,000 --> 00:06:14,000
+On a donc par défaut, en tout cas sur mon site, un refus d'affichage du répertoire.
+
+118
+00:06:14,000 --> 00:06:20,000
+Je dois donc explicitement ici mettre qu'on autorise l'affichage bien sûr en dessous.
+
+119
+00:06:20,000 --> 00:06:21,000
+De recourir valide.
+
+120
+00:06:21,000 --> 00:06:24,000
+User pour d'abord m'assurer que est un utilisateur valide.
+
+121
+00:06:24,000 --> 00:06:26,000
+Et ensuite on affiche les répertoires.
+
+122
+00:06:27,000 --> 00:06:29,000
+Je sauvegarde donc ce fichier et je rafraîchis la page.
+
+123
+00:06:29,000 --> 00:06:31,000
+Vous voyez que cette fois ci ça fonctionne.
+
+124
+00:06:32,000 --> 00:06:38,000
+De ce fait, seuls les utilisateurs ayant un mot de passe et un nom d'utilisateur valide pourront voir
+
+125
+00:06:38,000 --> 00:06:43,000
+ce fichier et de ce fait, on a un petit peu mieux sécurisé tout cela car avec le Google à qui on ne
+
+126
+00:06:43,000 --> 00:06:47,000
+tombera pas dessus et bien sûr, si on n'a pas le mot de passe, on ne tombera pas de manière générale
+
+127
+00:06:47,000 --> 00:06:47,000
+dessus non plus.
+
+128
+00:06:48,000 --> 00:06:51,000
+Voilà donc pour la première mesure de sécurité que vous pouvez mettre en place.
+
+129
+00:06:51,000 --> 00:06:56,000
+Je passe à la deuxième qui est empêcher le listing avec les fichiers robots txt.
+
+130
+00:06:56,000 --> 00:06:58,000
+Mais là il faut faire très attention.
+
+131
+00:06:58,000 --> 00:07:00,000
+Je vais vous expliquer pourquoi.
+
+132
+00:07:00,000 --> 00:07:06,000
+Tout d'abord je vais me rendre sur non pas ce site là, mais sur le fichier robots txt que vous voyez
+
+133
+00:07:06,000 --> 00:07:07,000
+à la racine du site.
+
+134
+00:07:07,000 --> 00:07:08,000
+Le blog du hacker.
+
+135
+00:07:08,000 --> 00:07:13,000
+Les fichiers robots txt sont en fait destinés aux moteurs de recherche comme Google, Bing, et cetera
+
+136
+00:07:14,000 --> 00:07:19,000
+et vous avez des commandes un peu spécifiques à ce type de fichier, notamment User Agent qui cible
+
+137
+00:07:19,000 --> 00:07:21,000
+le type de robots en question.
+
+138
+00:07:21,000 --> 00:07:25,000
+En l'occurrence, l'étoile dit que tout le monde, tous les robots de recherche sont concernés.
+
+139
+00:07:25,000 --> 00:07:30,000
+On pourrait plus simplement taper Google Bot ou n'importe quel robot en fonction du nom qu'il porte.
+
+140
+00:07:31,000 --> 00:07:33,000
+Google et Google botte par défaut.
+
+141
+00:07:33,000 --> 00:07:37,000
+On laisse l'étoile, c'est à dire tout le monde, et on nous dit disent allo, allô, c'est à dire qu'on
+
+142
+00:07:37,000 --> 00:07:39,000
+n'autorise pas l'accès au répertoire.
+
+143
+00:07:39,000 --> 00:07:43,000
+WP Admin, c'est le répertoire d'administration par défaut de WordPress.
+
+144
+00:07:43,000 --> 00:07:47,000
+En l'occurrence, on dit aux moteurs de recherche ne touchez pas à ce dossier, c'est l'administration.
+
+145
+00:07:47,000 --> 00:07:53,000
+Vous n'avez pas besoin de récupérer une seule de ses pages et de l'afficher sur Google ou ou Bing ensemble.
+
+146
+00:07:53,000 --> 00:07:54,000
+Ne vous en occupez pas.
+
+147
+00:07:54,000 --> 00:07:56,000
+Mais on nous dit ensuite en dessous par contre.
+
+148
+00:07:56,000 --> 00:07:59,000
+Autorisé Admin, ajax, pw, php.
+
+149
+00:07:59,000 --> 00:08:01,000
+Vous pouvez donc jouer avec ces directives.
+
+150
+00:08:01,000 --> 00:08:08,000
+Disent Allo, allo pour autoriser ou interdire l'accès à des robots d'indexation en fonction des divers
+
+151
+00:08:08,000 --> 00:08:09,000
+répertoires et fichiers.
+
+152
+00:08:09,000 --> 00:08:12,000
+On pourrait mettre une deuxième ligne de mise à l'eau, un autre dossier Disable ou encore un autre
+
+153
+00:08:12,000 --> 00:08:14,000
+dossier, et cetera.
+
+154
+00:08:14,000 --> 00:08:15,000
+Six mois.
+
+155
+00:08:15,000 --> 00:08:19,000
+Et puis si vous pouvez l'ignorer, il ne servira pas à grand chose dans le cadre de cette vidéo.
+
+156
+00:08:19,000 --> 00:08:25,000
+Je vous met également aux ressources additionnelles le site Robots com qui vous explique tout cela.
+
+157
+00:08:25,000 --> 00:08:27,000
+Comment fonctionne les fichiers robots txt?
+
+158
+00:08:27,000 --> 00:08:32,000
+Vous voyez ici que vous pouvez également dire que tous les robots d'indexation en disent allo?
+
+159
+00:08:32,000 --> 00:08:34,000
+Rien, c'est à dire que tout est autorisé.
+
+160
+00:08:34,000 --> 00:08:37,000
+Vous avez plusieurs façons d'écrire comme vous pouvez le constater, et inversement.
+
+161
+00:08:37,000 --> 00:08:44,000
+Vous pouvez dire que tout le monde se retrouve avec un accès interdit avec Slash, c'est à dire tout
+
+162
+00:08:44,000 --> 00:08:44,000
+le site.
+
+163
+00:08:44,000 --> 00:08:49,000
+Si vous mettez ceci, votre site ne devrait donc plus apparaitre du tout sur les moteurs de recherche.
+
+164
+00:08:49,000 --> 00:08:53,000
+Mais là, c'est là qu'intervient mon attention les fichiers robots txt.
+
+165
+00:08:53,000 --> 00:08:56,000
+Et bien chacun est en fait libre ou non de le suivre.
+
+166
+00:08:56,000 --> 00:09:02,000
+C'est à dire que si un robot d'indexation a décidé de s'en moquer totalement du robot txt et si Google
+
+167
+00:09:02,000 --> 00:09:06,000
+venait à le faire demain, eh bien tous vos répertoires apparaitront tout de même sur les moteurs de
+
+168
+00:09:06,000 --> 00:09:07,000
+recherche.
+
+169
+00:09:07,000 --> 00:09:12,000
+C'est pour cela que ce n'est pas du tout une sécurité, mais c'est plutôt quelque chose à voir, comme
+
+170
+00:09:12,000 --> 00:09:16,000
+une suggestion, comme une suggestion pour dire aux robots de recherche cela ne vous intéressera pas.
+
+171
+00:09:16,000 --> 00:09:19,000
+Ce n'est pas la peine que vous vous en occupiez.
+
+172
+00:09:19,000 --> 00:09:23,000
+Et en fait, il est encore plus risqué de mettre des répertoires sensibles ici parce que le fichier
+
+173
+00:09:23,000 --> 00:09:26,000
+robots txt en lui même est accessible publiquement.
+
+174
+00:09:26,000 --> 00:09:30,000
+C'est à dire que si maintenant ici j'avais caché un dossier privé, je ne sais pas trop quoi.
+
+175
+00:09:30,000 --> 00:09:35,000
+Et bien n'importe qui aurait pu tomber sur ce fichier robotisé qui est un standard et ainsi trouver
+
+176
+00:09:35,000 --> 00:09:38,000
+mon dossier, ce qui aurait eu l'effet inverse de celui voulu.
+
+177
+00:09:39,000 --> 00:09:44,000
+Si je retourne sur ce site, vous pouvez également voir dans Meta robots, il y a une autre façon de
+
+178
+00:09:44,000 --> 00:09:48,000
+faire pour cacher une page HTML ou PHP.
+
+179
+00:09:48,000 --> 00:09:49,000
+Des moteurs de recherche.
+
+180
+00:09:49,000 --> 00:09:52,000
+C'est en incluant la balise meta que vous voyez ici.
+
+181
+00:09:52,000 --> 00:09:54,000
+Meta name robot.
+
+182
+00:09:54,000 --> 00:09:57,000
+Et on dit que le contenu de la page est en haut.
+
+183
+00:09:57,000 --> 00:09:58,000
+Index no follow.
+
+184
+00:09:58,000 --> 00:10:03,000
+Les moteurs de recherche ne doivent donc pas indexer cette page et ne doivent donc pas suivre les liens
+
+185
+00:10:03,000 --> 00:10:04,000
+non plus.
+
+186
+00:10:04,000 --> 00:10:07,000
+C'est un petit peu comme les robots txt, mais c'est spécifique à une page web.
+
+187
+00:10:08,000 --> 00:10:13,000
+Si par exemple vous avez justement une page d'administration, au lieu ici de faire Didelot pour WP
+
+188
+00:10:13,000 --> 00:10:18,000
+Admin, on aurait pu prendre chaque fichier un par un et mettre cette balise, ça serait revenu à la
+
+189
+00:10:18,000 --> 00:10:19,000
+même chose.
+
+190
+00:10:19,000 --> 00:10:23,000
+Bien sûr, c'est plus facile de le faire directement ici, mais là encore la même remarque que je le
+
+191
+00:10:23,000 --> 00:10:24,000
+disais précédemment.
+
+192
+00:10:24,000 --> 00:10:29,000
+Peut être que Google va bien prendre en compte cette balise, mais d'autres moteurs de recherche pourront
+
+193
+00:10:29,000 --> 00:10:30,000
+s'en moquer totalement.
+
+194
+00:10:30,000 --> 00:10:34,000
+C'est pour cela que c'est une sécurité à prendre avec des pincettes, avec des guillemets.
+
+195
+00:10:35,000 --> 00:10:37,000
+Mais toujours est il que c'est toujours mieux que rien.
+
+196
+00:10:37,000 --> 00:10:43,000
+Et je dirai quand même que dans la grande majorité des cas, les moteurs de recherche suivent bien ce
+
+197
+00:10:43,000 --> 00:10:46,000
+type de balises ou de directives que vous leur donnez.
+
+198
+00:10:46,000 --> 00:10:48,000
+Donc ce n'est pas du tout quelque chose à jeter.
+
+199
+00:10:48,000 --> 00:10:51,000
+C'est bien quelque chose à mettre en place sur vos sites quand même.
+
+200
+00:10:52,000 --> 00:10:54,000
+Donc ça gène d'en parler un tantinet.
+
+201
+00:10:54,000 --> 00:10:55,000
+d'Indexation avec des balises meta.
+
+202
+00:10:56,000 --> 00:11:01,000
+Ensuite on a par rapport aux images, on peut supprimer les données EXIF des images.
+
+203
+00:11:01,000 --> 00:11:08,000
+Pour cela, je suis ici sur le fameux site EXIF Regex Info qui permet de voir les métadonnées EXIF des
+
+204
+00:11:08,000 --> 00:11:12,000
+images, c'est à dire les données qui parlent de l'image en elle même.
+
+205
+00:11:12,000 --> 00:11:15,000
+Par exemple, la taille d'une image, c'est une métadonnée.
+
+206
+00:11:15,000 --> 00:11:19,000
+L'auteur également la description éventuelle, l'appareil photo utilisé également.
+
+207
+00:11:19,000 --> 00:11:23,000
+Mais aussi vous allez voir que d'autres données peuvent s'y trouver et qui sont un peu plus personnelles
+
+208
+00:11:23,000 --> 00:11:25,000
+et un petit peu plus risqué.
+
+209
+00:11:25,000 --> 00:11:30,000
+D'un point de vue reconnaissance pour cela, j'ai trouvé une image par je ne sais quelle recherche sur
+
+210
+00:11:30,000 --> 00:11:32,000
+internet qui se présente à six.
+
+211
+00:11:32,000 --> 00:11:35,000
+Voyez que c'est une photo d'un bateau à Ibiza.
+
+212
+00:11:35,000 --> 00:11:38,000
+Rien de particulier, si ce n'est que ça nous donne envie de partir en vacances.
+
+213
+00:11:38,000 --> 00:11:41,000
+Et je vais le mettre ici dans URL.
+
+214
+00:11:42,000 --> 00:11:43,000
+On va dire qu'on n'est pas un robot.
+
+215
+00:11:47,000 --> 00:11:49,000
+Et on clique sur View Image Data.
+
+216
+00:11:51,000 --> 00:11:52,000
+Et puis voyez ce qui s'affiche.
+
+217
+00:11:53,000 --> 00:11:54,000
+Il y a tout d'abord ici.
+
+218
+00:11:54,000 --> 00:11:57,000
+On nous dit que la caméra qui a pris cette photo, c'est un iPhone quatre.
+
+219
+00:11:57,000 --> 00:11:59,000
+On donne déjà une précieuse information.
+
+220
+00:11:59,000 --> 00:12:03,000
+On nous dit également qu'elle a été prise le 4 septembre 2011.
+
+221
+00:12:03,000 --> 00:12:08,000
+On nous donne même la latitude et la longitude, c'est à dire que techniquement, on peut voir précisément
+
+222
+00:12:08,000 --> 00:12:10,000
+ou a été prise cette photo.
+
+223
+00:12:10,000 --> 00:12:14,000
+Vous voyez que si je tape juste les coordonnées dans Google, et bien on voit que la photo a été prise
+
+224
+00:12:14,000 --> 00:12:16,000
+très précisément à cet endroit.
+
+225
+00:12:19,000 --> 00:12:21,000
+Et voyez si sur la photo notamment, que ça y ressemble.
+
+226
+00:12:22,000 --> 00:12:23,000
+Du moins ici.
+
+227
+00:12:23,000 --> 00:12:26,000
+A gauche de l'écran, on trouve bien sûr la taille et d'autres informations.
+
+228
+00:12:26,000 --> 00:12:30,000
+Encore une fois ici, Apple, iPhone 2011 etc, il n'y a pas eu de flash utilisé.
+
+229
+00:12:31,000 --> 00:12:36,000
+Bref, ce sont ces fameuses méta données EXIF qui n'était encore que très peu connues, voire totalement
+
+230
+00:12:36,000 --> 00:12:38,000
+inconnues il y a quelques années.
+
+231
+00:12:38,000 --> 00:12:42,000
+Et pourtant, beaucoup d'informations se trouvent à présent sur Internet, cachées dans des images que
+
+232
+00:12:42,000 --> 00:12:47,000
+l'on partage ici et là, sur les réseaux sociaux, sur les blogs, sur des forums, mais qui en fait
+
+233
+00:12:47,000 --> 00:12:51,000
+contiennent des informations précises sur notre propre géolocalisation.
+
+234
+00:12:51,000 --> 00:12:57,000
+C'est notre propre localisation et sur l'appareil qui a été pris, ce qui peut bien entendu être problématique.
+
+235
+00:12:57,000 --> 00:13:02,000
+Et ça ne m'étonnerait pas qu'on se retrouve à l'avenir avec un moteur de recherche de type Shodan,
+
+236
+00:13:02,000 --> 00:13:06,000
+mais pour les métadonnées des images, c'est pour cela qu'il faut faire très attention aux images,
+
+237
+00:13:06,000 --> 00:13:08,000
+même qu'on publie en ligne.
+
+238
+00:13:08,000 --> 00:13:13,000
+Et vous avez également des services qui permettent de supprimer par défaut toutes les métadonnées afin
+
+239
+00:13:13,000 --> 00:13:17,000
+de vous assurer qu'aucune information privée ne se trouve dans vos images.
+
+240
+00:13:17,000 --> 00:13:20,000
+Je vous donne également le lien en ressources additionnelles.
+

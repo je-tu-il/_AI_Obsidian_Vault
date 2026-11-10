@@ -1,0 +1,205 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 001 Introduction à la Cryptographie.mp4
+# Généré le : 2026-10-26 17:22:02 via Faster-Whisper (base)
+# Durée audio : 13:43 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Je souhaite à présent vous faire une petite introduction à la cryptographie.
+[00:04 -> 00:10] Alors en faisant pour commencer une mise au point sur toutes les définitions entre chiffrement
+[00:10 -> 00:16] cryptage, encryption en anglais, achage, etc. et bien faisons de l'ordre.
+[00:16 -> 00:22] Tout d'abord ce qu'on appelle le chiffrement consiste à transformer un texte plein, on a un texte
+[00:22 -> 00:23] chiffré.
+[00:23 -> 00:27] Ce qu'on appelle ici un texte plein, c'est un texte lisible comme celui que vous lisez
+[00:27 -> 00:28] à votre écran.
+[00:28 -> 00:33] Et le texte chiffré, c'est une série de caractères de chiffres ou peu importe et quelque
+[00:33 -> 00:35] chose qu'on n'arrive pas à comprendre tel qu'elle.
+[00:35 -> 00:43] En parlant de chiffrement, on a deux types de chiffrement, on a le chiffrement asymmétrique
+[00:43 -> 00:44] et le chiffrement symétrique.
+[00:44 -> 00:51] Alors je vous explique que ces termes en image, le chiffrement symétrique, tient son nom,
+[00:51 -> 00:56] de par le fait que pour chiffrer un message et pour le déchiffrer, on utilise une même
+[00:56 -> 00:57] clé.
+[00:57 -> 01:00] On va parler de clé un peu plus tard, c'est dans quelque sorte un mot de passe.
+[01:00 -> 01:04] Alors voyez, c'est la partie de gauche lorsqu'on chiffre qu'un message en texte plein
+[01:04 -> 01:06] et on utilise une clé.
+[01:06 -> 01:09] Donc, admettons la clé c'est abeissé.
+[01:09 -> 01:14] On prend notre message, on prend notre clé abeissé, on le passe dans l'algorithme de
+[01:14 -> 01:16] chiffrement et on obtient un message chiffré.
+[01:16 -> 01:18] Ce message là, on peut le transmettre, etc.
+[01:18 -> 01:24] Et pour le déchiffré, on reprend ce même message chiffré, on reprend la même clé, donc
+[01:24 -> 01:29] abeissé, doule terme symétrique, c'est la même clé utilisé pour chiffrer et pour déchiffrer.
+[01:30 -> 01:35] Donc, cette fois-ci, le message chiffré plus notre clé abeissé redonne le message d'origine.
+[01:35 -> 01:41] Voici donc un chiffrement symétrique très rapide et très utilisé sur Internet, par exemple,
+[01:41 -> 01:44] ou dans divers d'autres fonctions qui nécessite un chiffrement.
+[01:44 -> 01:48] Le chiffrement asymmétrique est un petit peu plus différent, on l'appelle également
+[01:48 -> 01:52] le chiffrement à clé public et je vais vous expliquer pourquoi.
+[01:52 -> 01:59] On reprend donc ici le chiffrement, on a notre message en clé et on a une clé public, cette
+[01:59 -> 02:03] fois-ci, admettons d'une personne qui s'appelle Alice et elle utilise cette clé public qui
+[02:03 -> 02:09] peut très bien être encore une fois abeissé pour chiffrer un message et obtenir que ce message
+[02:09 -> 02:10] chiffrait.
+[02:10 -> 02:15] Alice, dans le cas, a en fait deux clés cette fois-ci et la clé privée qu'elle garde pour
+[02:15 -> 02:19] elle, qu'elle ne fournie jamais à personne et une clé publique qu'elle fournie puisqu'elle
+[02:19 -> 02:20] est publique à tout autre personne.
+[02:20 -> 02:27] Une personne qui souhaite donc chiffrer un message à destination d'Alice va utiliser sa clé
+[02:27 -> 02:31] publique, comment le voit ici dans la partie chiffrement, il va chiffrer son message avec
+[02:31 -> 02:34] la clé publique d'Alice et lui envoyer son message chiffré.
+[02:34 -> 02:39] Lorsqu'on arrive au déchiffrement, c'est seulement Alice avec sa clé privée correspondant
+[02:39 -> 02:42] à sa clé publique qui pourra déchiffrer la message chiffrée.
+[02:42 -> 02:48] Ce chiffrement est plus solide, on va dire que le chiffrement symétrique puisque là on
+[02:48 -> 02:53] a des clés différentes pour chiffrer et pour déchiffrer ainsi si une personne tombe ce
+[02:53 -> 02:58] clé publique et bien il ne pourra pas déchiffrer avec une clé publique, il faudra la clé
+[02:58 -> 02:59] privée correspondante.
+[02:59 -> 03:03] Cela évite que n'importe quel autre personne puisse retrouver un message chiffré juste en
+[03:03 -> 03:04] trouvant la clé.
+[03:04 -> 03:08] On a également un autre type de chiffrement plus simple et c'est celui qui est un petit
+[03:08 -> 03:11] peu à l'origine de tout ça, c'est la chiffrement par décalage.
+[03:11 -> 03:15] On parle par exemple du chiffre de ces arts, vous en avez peut-être déjà entendu parler,
+[03:15 -> 03:19] en parlant aussi de l'algorithme ROT 13 pour rotation 13.
+[03:19 -> 03:21] Je vais vous expliquer rapidement comment ça fonctionne.
+[03:21 -> 03:26] Je suis ici sur le site cryptage.org où on vous explique très bien ce qu'est le chiffre
+[03:26 -> 03:27] de ces arts.
+[03:27 -> 03:32] En fait vous avez l'alphabet avec les 26 lettres et on lit des clés de trois rang.
+[03:32 -> 03:37] Par exemple, A devient D, B devient E, C devient F, etc.
+[03:37 -> 03:42] Du coup en faisant cette transposition, ce décalage, vous pouvez écrire un message en
+[03:42 -> 03:47] texte plein, admettons, vive les mottes et en le passant dans cette petite algorithme, vous
+[03:47 -> 03:49] obtenez ce message chiffré.
+[03:50 -> 03:54] Bien entendu, il suffit juste de remonter de trois caractères.
+[03:54 -> 04:00] Vous voyez qu'on a y si on remonte de trois en obtien V, elle est si on remonte de trois
+[04:00 -> 04:02] en obtien 1, 2, 3, etc.
+[04:02 -> 04:04] Et donc on obtient vive les mottes.
+[04:04 -> 04:07] C'est là-dessus qu'on s'est basé pour faire la logarithm de rotation 13.
+[04:07 -> 04:16] Ici, à 13 décalages tout simplement, vous voyez que le texte, ici, semble tout à fait
+[04:16 -> 04:17] chiffrer.
+[04:17 -> 04:22] Mais bien entendu, si l'on refait l'inverse, on remonte de 13 caractères et bien on retrouve
+[04:22 -> 04:23] le texte initial.
+[04:23 -> 04:28] Donc c'est pas un chiffrement proprement parlé puisque il ne chiffre pas grand chose,
+[04:28 -> 04:32] on peut tout simplement retrouver le texte et on peut notamment le faire.
+[04:32 -> 04:39] Quand on sait qu'il y a, par exemple, en France, des fréquences différentes pour chaque
+[04:39 -> 04:40] lettre de l'alphabet.
+[04:40 -> 04:46] Vous voyez qu'on utilise principalement le E, le A, le S, le T, etc.
+[04:46 -> 04:50] Du coup, avec un tel type de chiffrement, on peut se baser sur ce type de graphique et
+[04:50 -> 04:55] reculcuer la fréquence de chaque lettre pour retrouver du simplement la qu'elle serait
+[04:55 -> 04:57] la lettre E, etc.
+[04:57 -> 05:01] Et si ça ont compté le fait qu'on pourrait essayer manuellement de décalier chaque lettre
+[05:01 -> 05:05] de 1, 2, 2, 3, 4, etc. jusqu'à trouver un texte qui a un sens.
+[05:05 -> 05:12] Lorsque je parlais de clés précédemment, je posais donc référence à toutes les informations,
+[05:12 -> 05:16] donc, habitez-moi, c'est juste un petit code, un petit bout, un petit morceau d'information
+[05:16 -> 05:20] de lettre et de chiffre qui permet de réaliser le chiffrement ou le déchiffrement.
+[05:20 -> 05:25] On parle également d'encodage, c'est-à-dire qu'on change la représentation d'un texte,
+[05:25 -> 05:28] attention, l'encodage n'est pas un chiffrement.
+[05:28 -> 05:33] C'est comme si on faisait une traduction anglais français, on peut toujours essayer de chiffrer
+[05:33 -> 05:35] un texte en français et le placer en anglais.
+[05:35 -> 05:39] Pour ceux qui ne connaisseraient rien en anglais, ce sera sûrement un chiffrement pour eux,
+[05:39 -> 05:42] mais avec un traducteur, il repasse très simplement en français.
+[05:42 -> 05:46] Pour ça, c'est l'encodage, elle n'est pas confondre donc avec le chiffrement.
+[05:46 -> 05:50] Et on a également le achage qui n'est pas confondre non plus avec les thèmes précédents
+[05:50 -> 05:55] et qui lui génère une empreinte d'une donnée d'affichés précis.
+[05:55 -> 05:59] L'empreinte est beaucoup, beaucoup plus courte que les données en question et on ne peut
+[05:59 -> 06:02] pas retrouver le fichier avec cet empreinte.
+[06:02 -> 06:07] C'est donc une opération à sens unique, on fait juste une empreinte d'affichés et c'est
+[06:07 -> 06:08] notamment utile.
+[06:08 -> 06:13] Pour stocker des mots de passe en base de données, on va faire une empreinte du mots de passe
+[06:13 -> 06:14] et on va stocker cet empreinte.
+[06:14 -> 06:18] Si il y a un tombe sur notre base de données, il y a une récupère à part notre mots de passe
+[06:18 -> 06:21] puisqu'il aura juste une empreinte et impossible pour lui de retrouver le mots de passe.
+[06:21 -> 06:26] Alors vous allez me dire mais comment on fait du coup pour vérifier ces mots de passe ?
+[06:26 -> 06:30] C'est très simple, on redemande le mots de passe à l'utilisateur, notamment lorsqu'il
+[06:30 -> 06:35] doit se connecter au site et on recalcule la même empreinte de ces mots de passe.
+[06:35 -> 06:40] Si l'empreinte est égal à celles qui est stocké en base de données, c'est le même mots de passe.
+[06:40 -> 06:43] Si l'empreinte est différente, c'est que le mots de passe de données est différent de
+[06:43 -> 06:44] celui qui est stocké.
+[06:44 -> 06:50] Alors je me suis rendu sur le site creepo.w, qui permet de faire beaucoup d'opérations
+[06:50 -> 06:54] comme cela en ligne très facilement et ça me permet un petit peu de vous donner des exemples
+[06:54 -> 06:55] sur ce que je viens d'aider.
+[06:56 -> 07:01] Alors je vais passer ici sur les fonctions d'un codage comme base 64 qui est très populaire.
+[07:03 -> 07:08] Vous voyez, c'est comme ce que disait avant que la traduction, si j'ai écrit base 64, je chiffre.
+[07:08 -> 07:13] Et si c'est de reputer de autre écrit en code, vous voyez qu'au priori ça ne signifie rien.
+[07:13 -> 07:19] C'est comme si on a été traduit encore une fois en anglais le terme base 64 et là ce qu'on le déchiffre,
+[07:19 -> 07:20] on retombe dessus.
+[07:20 -> 07:23] Donc n'importe qui peut taper une apporte qu'elle taxe ici.
+[07:25 -> 07:29] L'encoder le déco des il n'y a aucun secret dans les données en question.
+[07:31 -> 07:36] Aversement, vous avez ici du vrai chiffrement avec une clé à données.
+[07:36 -> 07:42] Si maintenant je chiffre quelque chose, je l'appelai pareil, ici c'est Aure 256.
+[07:42 -> 07:44] Vous voyez qu'on a une clé qui nous est donnée.
+[07:45 -> 07:49] On chiffre avec cette clé et on déchiffre avec la clé qui est fournie.
+[07:50 -> 07:55] Si maintenant je rechiffre et j'ai donné une autre clé, vous voyez qu'on n'arrive plus à retrouver le message original.
+[07:55 -> 08:02] Là on est dans le cœur du chiffrement simétrique où la clé en question est forcément requise pour déchiffrer notre message.
+[08:04 -> 08:08] Vous avez également le H'Age ici, donc la fameux N-D-5 ou c'est l'emprunte d'un fichier.
+[08:09 -> 08:13] Donc ça peut être une emprunte d'un seul caractère, ça peut être une emprunte d'un texte d'un fichier, etc.
+[08:14 -> 08:16] Et vous voyez que l'emprunte est calculée dynamiquement.
+[08:17 -> 08:24] On ne peut pas retrouver ce texte via cet emprunte, sauf si, encore une fois, on a déjà calculé l'emprunte de ce texte.
+[08:24 -> 08:29] Et dans ce cas là on les compare et on sait donc que le texte original correspond à l'emprunte en question.
+[08:35 -> 08:40] Par exemple, d'autres concepts de cryptographie dont on parle assez souvent dans ce domaine,
+[08:41 -> 08:44] il y a l'histoire de Bob et d'Alice que je vais vous raconter dans un instant.
+[08:45 -> 08:49] Il y a le tiers de confiance et il y a l'infrastructure à clé public.
+[08:50 -> 08:51] Commençons donc par Bob et Alice.
+[08:52 -> 08:58] Et bien c'est un concept créé par l'expert en cryptographie Bruce Schneyer,
+[08:58 -> 09:07] qui en fait simplifie les explications en passant par une histoire avec une personnage à pour Alice et un personnage B pour Bob.
+[09:09 -> 09:13] Cela permet de simplifier des explications et de créer un petit peu des scénarios,
+[09:14 -> 09:18] notamment en ajoutant des personnages secondaires ici Eve pour Eve's Dropping,
+[09:18 -> 09:23] donc pour l'écoute malveillante des communications et Malorie pour Malveillant.
+[09:23 -> 09:27] Alors je voulais juste vous en parler puisqu'on parle souvent de ces personnages en cryptographie
+[09:27 -> 09:31] et voici donc le histoire pourquoi on utilise ces prénoms et non pas d'autres prénoms.
+[09:33 -> 09:34] Par exemple, du tiers de confiance,
+[09:35 -> 09:40] un tiers de confiance est une entité qui est nécessaire pour échanger des clés.
+[09:40 -> 09:43] Donc rappelez-vous du chiffrement à clé public ou asymmétrie,
+[09:44 -> 09:46] où on a une clé publique et une clé privée.
+[09:47 -> 09:54] Si maintenant une personne se fait passer pour Alice et donne sa propre clé publique en indiquant que celle-ci et celle d'Alice,
+[09:55 -> 09:59] eh bien la personne va communiquer de façon chiffrée avec une personne qui n'est pas la vraie.
+[09:59 -> 10:05] Donc il y a un problème ici d'autanticité où l'on va devoir s'assurer qu'une personne
+[10:05 -> 10:08] qui donne sa clé publique et bien celle qu'elle prétentait être et pas une autre.
+[10:09 -> 10:14] Donc voilà, c'est ce que j'ai comment fait pour s'assurer que la personne avec laquelle on communique est bien la vraie.
+[10:15 -> 10:20] Alors il y a plusieurs tiers de confiance, vous connaissez peut-être déjà Verissaine, Digiterte, etc.
+[10:20 -> 10:24] Ce sont des services de certification qu'on considère comme étant de confiance,
+[10:25 -> 10:29] c'est-à-dire qu'on passe par eux pour valider l'authenticité de telle hôtel entité.
+[10:31 -> 10:34] Et pour cela, on utilise ce qu'on appelle des certificres.
+[10:34 -> 10:37] On va voir comment ça fonctionne dans un instant,
+[10:38 -> 10:41] par l'on d'abord des infrastructures à clé publique.
+[10:41 -> 10:47] Alors ce sont des infrastructures donc des moyens, des procédures, des méthodes qui permettent de créer, de gérer,
+[10:47 -> 10:50] délivrer et revier des certificats.
+[10:51 -> 10:52] Voici un image comment ça fonctionne.
+[10:52 -> 10:56] Vous avez en bas gauche, Bob, vous avez en bas à droite, Alice,
+[10:57 -> 11:02] et en haut au milieu, l'autoguité de certification, le fameux tiers de confiance.
+[11:03 -> 11:07] Alors vous voyez ici que tout d'abord, Bob va demander un certificat à l'autoguité en question.
+[11:08 -> 11:12] Ensuite l'autoguité Végyfi, l'identité de Bob et du fourni sont certificats.
+[11:12 -> 11:16] Bob peut ensuite utiliser ce certificat et communiquer avec Alice.
+[11:17 -> 11:21] Alice va d'abord demander à l'autoguité de Végyfi et le certificat de Bob.
+[11:21 -> 11:23] L'autoguité exécute toutes les vérifications.
+[11:24 -> 11:27] Est-ce que le certificat n'est pas expiré ? Est-ce qu'il est bien valid, etc.
+[11:28 -> 11:32] Et renvoie à Alice la réponse, c'est bon, le certificat est juste et vérifié.
+[11:32 -> 11:34] Du coup les changement peut avoir un lieu.
+[11:34 -> 11:38] Bob est sûr qu'il s'adresse à Alice et Alice est sûr qu'elle s'adresse à Bob
+[11:38 -> 11:42] si elle a fait l'opération inverse ou elle a montré à Bob son certificat.
+[11:44 -> 11:46] Alors par rapport à la création d'un certificat,
+[11:48 -> 11:52] eh bien on reprend le schéma précédent, vous avez Bob à Alice et l'autoguité de certification,
+[11:52 -> 11:56] chacune de ses entités à une clé publique et une clé privée.
+[11:56 -> 12:01] Bob va envoyer sa clé publique à l'autoguité de certification, Alice également.
+[12:01 -> 12:02] Donc c'est ce qu'on a dit à l'opération.
+[12:03 -> 12:06] Et où est-ce-ci ? Comment se faire la création de ce certificat ?
+[12:06 -> 12:09] L'autoguité de certification va faire ce qu'on appelle un H,
+[12:09 -> 12:13] donc à qu'une fonction de H âge des clés publics de chacune des entités,
+[12:13 -> 12:16] donc de la clé publique de Bob et de la clé publique d'Alice.
+[12:17 -> 12:22] L'autoguité va ensuite utiliser sa propre clé privée pour signer ce H
+[12:23 -> 12:27] et pour générer donc un nouveau H, certifié qui va t'être ajouté
+[12:28 -> 12:33] avec la clé publique de Bob ou la clé publique d'Alice pour son propre certificat à l.
+[12:33 -> 12:36] De ce fait, c'est bien l'autoguité de certification,
+[12:36 -> 12:39] puisque c'est la clé privée de l'autoguité de certification,
+[12:39 -> 12:41] qui a été utilisée pour signer ces certificats.
+[12:42 -> 12:46] La génération précise un certificat ainsi que la mise en place de tous ces concepts qu'on a vu,
+[12:47 -> 12:49] pour forcément beaucoup de temps et de connaissance techniques,
+[12:49 -> 12:55] mais voici une manière générale, un aperçu de tout ce qui se passe actuellement en cryptographie.
+[12:55 -> 13:00] Par exemple sur le web, vous avez HTTPS qui utilise HTTPS avec le protocol TLS.
+[13:01 -> 13:05] Et bien il faut savoir que lorsque vous contactez un site sécurisé,
+[13:05 -> 13:08] votre navigateur a une liste de certificats,
+[13:08 -> 13:11] ou du ou dans tout cas va demander un certificat si il ne l'a pas.
+[13:11 -> 13:14] Par exemple il va contacter Google, il va récupérer le certificat,
+[13:14 -> 13:18] il va lire que c'est bien le serveur de Google à qui on s'adresse.
+[13:18 -> 13:21] Donc il y a un premier aspect où on va utiliser les chiffres à clé publique
+[13:22 -> 13:24] et une fois qu'on a établi l'authenticité du serveur,
+[13:24 -> 13:30] bien on fait du chiffrement symétrique qui est plus rapide pour chiffrer les données et les envoyer d'un serveur à l'autre.
+[13:30 -> 13:34] Donc on somme, on part de chiffrement asymmétrique et de chiffrement symétrique,
+[13:34 -> 13:37] comme deux algorithmes utilisés à part, alors qu'on peut très bien les cumuler
+[13:37 -> 13:42] et ainsi faire un chiffrement hybride au mixte, comme c'est le cas avec le web.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Je souhaite à présent vous faire une petite introduction à la cryptographie. Alors en faisant pour commencer une mise au point sur toutes les définitions entre chiffrement cryptage, encryption en anglais, achage, etc. et bien faisons de l'ordre. Tout d'abord ce qu'on appelle le chiffrement consiste à transformer un texte plein, on a un texte chiffré. Ce qu'on appelle ici un texte plein, c'est un texte lisible comme celui que vous lisez à votre écran. Et le texte chiffré, c'est une série de caractères de chiffres ou peu importe et quelque chose qu'on n'arrive pas à comprendre tel qu'elle. En parlant de chiffrement, on a deux types de chiffrement, on a le chiffrement asymmétrique et le chiffrement symétrique. Alors je vous explique que ces termes en image, le chiffrement symétrique, tient son nom, de par le fait que pour chiffrer un message et pour le déchiffrer, on utilise une même clé. On va parler de clé un peu plus tard, c'est dans quelque sorte un mot de passe. Alors voyez, c'est la partie de gauche lorsqu'on chiffre qu'un message en texte plein et on utilise une clé. Donc, admettons la clé c'est abeissé. On prend notre message, on prend notre clé abeissé, on le passe dans l'algorithme de chiffrement et on obtient un message chiffré. Ce message là, on peut le transmettre, etc. Et pour le déchiffré, on reprend ce même message chiffré, on reprend la même clé, donc abeissé, doule terme symétrique, c'est la même clé utilisé pour chiffrer et pour déchiffrer. Donc, cette fois-ci, le message chiffré plus notre clé abeissé redonne le message d'origine. Voici donc un chiffrement symétrique très rapide et très utilisé sur Internet, par exemple, ou dans divers d'autres fonctions qui nécessite un chiffrement. Le chiffrement asymmétrique est un petit peu plus différent, on l'appelle également le chiffrement à clé public et je vais vous expliquer pourquoi. On reprend donc ici le chiffrement, on a notre message en clé et on a une clé public, cette fois-ci, admettons d'une personne qui s'appelle Alice et elle utilise cette clé public qui peut très bien être encore une fois abeissé pour chiffrer un message et obtenir que ce message chiffrait. Alice, dans le cas, a en fait deux clés cette fois-ci et la clé privée qu'elle garde pour elle, qu'elle ne fournie jamais à personne et une clé publique qu'elle fournie puisqu'elle est publique à tout autre personne. Une personne qui souhaite donc chiffrer un message à destination d'Alice va utiliser sa clé publique, comment le voit ici dans la partie chiffrement, il va chiffrer son message avec la clé publique d'Alice et lui envoyer son message chiffré. Lorsqu'on arrive au déchiffrement, c'est seulement Alice avec sa clé privée correspondant à sa clé publique qui pourra déchiffrer la message chiffrée. Ce chiffrement est plus solide, on va dire que le chiffrement symétrique puisque là on a des clés différentes pour chiffrer et pour déchiffrer ainsi si une personne tombe ce clé publique et bien il ne pourra pas déchiffrer avec une clé publique, il faudra la clé privée correspondante. Cela évite que n'importe quel autre personne puisse retrouver un message chiffré juste en trouvant la clé. On a également un autre type de chiffrement plus simple et c'est celui qui est un petit peu à l'origine de tout ça, c'est la chiffrement par décalage. On parle par exemple du chiffre de ces arts, vous en avez peut-être déjà entendu parler, en parlant aussi de l'algorithme ROT 13 pour rotation 13. Je vais vous expliquer rapidement comment ça fonctionne. Je suis ici sur le site cryptage.org où on vous explique très bien ce qu'est le chiffre de ces arts. En fait vous avez l'alphabet avec les 26 lettres et on lit des clés de trois rang. Par exemple, A devient D, B devient E, C devient F, etc. Du coup en faisant cette transposition, ce décalage, vous pouvez écrire un message en texte plein, admettons, vive les mottes et en le passant dans cette petite algorithme, vous obtenez ce message chiffré. Bien entendu, il suffit juste de remonter de trois caractères. Vous voyez qu'on a y si on remonte de trois en obtien V, elle est si on remonte de trois en obtien 1, 2, 3, etc. Et donc on obtient vive les mottes. C'est là-dessus qu'on s'est basé pour faire la logarithm de rotation 13. Ici, à 13 décalages tout simplement, vous voyez que le texte, ici, semble tout à fait chiffrer. Mais bien entendu, si l'on refait l'inverse, on remonte de 13 caractères et bien on retrouve le texte initial. Donc c'est pas un chiffrement proprement parlé puisque il ne chiffre pas grand chose, on peut tout simplement retrouver le texte et on peut notamment le faire. Quand on sait qu'il y a, par exemple, en France, des fréquences différentes pour chaque lettre de l'alphabet. Vous voyez qu'on utilise principalement le E, le A, le S, le T, etc. Du coup, avec un tel type de chiffrement, on peut se baser sur ce type de graphique et reculcuer la fréquence de chaque lettre pour retrouver du simplement la qu'elle serait la lettre E, etc. Et si ça ont compté le fait qu'on pourrait essayer manuellement de décalier chaque lettre de 1, 2, 2, 3, 4, etc. jusqu'à trouver un texte qui a un sens. Lorsque je parlais de clés précédemment, je posais donc référence à toutes les informations, donc, habitez-moi, c'est juste un petit code, un petit bout, un petit morceau d'information de lettre et de chiffre qui permet de réaliser le chiffrement ou le déchiffrement. On parle également d'encodage, c'est-à-dire qu'on change la représentation d'un texte, attention, l'encodage n'est pas un chiffrement. C'est comme si on faisait une traduction anglais français, on peut toujours essayer de chiffrer un texte en français et le placer en anglais. Pour ceux qui ne connaisseraient rien en anglais, ce sera sûrement un chiffrement pour eux, mais avec un traducteur, il repasse très simplement en français. Pour ça, c'est l'encodage, elle n'est pas confondre donc avec le chiffrement. Et on a également le achage qui n'est pas confondre non plus avec les thèmes précédents et qui lui génère une empreinte d'une donnée d'affichés précis. L'empreinte est beaucoup, beaucoup plus courte que les données en question et on ne peut pas retrouver le fichier avec cet empreinte. C'est donc une opération à sens unique, on fait juste une empreinte d'affichés et c'est notamment utile. Pour stocker des mots de passe en base de données, on va faire une empreinte du mots de passe et on va stocker cet empreinte. Si il y a un tombe sur notre base de données, il y a une récupère à part notre mots de passe puisqu'il aura juste une empreinte et impossible pour lui de retrouver le mots de passe. Alors vous allez me dire mais comment on fait du coup pour vérifier ces mots de passe ? C'est très simple, on redemande le mots de passe à l'utilisateur, notamment lorsqu'il doit se connecter au site et on recalcule la même empreinte de ces mots de passe. Si l'empreinte est égal à celles qui est stocké en base de données, c'est le même mots de passe. Si l'empreinte est différente, c'est que le mots de passe de données est différent de celui qui est stocké. Alors je me suis rendu sur le site creepo.w, qui permet de faire beaucoup d'opérations comme cela en ligne très facilement et ça me permet un petit peu de vous donner des exemples sur ce que je viens d'aider. Alors je vais passer ici sur les fonctions d'un codage comme base 64 qui est très populaire. Vous voyez, c'est comme ce que disait avant que la traduction, si j'ai écrit base 64, je chiffre. Et si c'est de reputer de autre écrit en code, vous voyez qu'au priori ça ne signifie rien. C'est comme si on a été traduit encore une fois en anglais le terme base 64 et là ce qu'on le déchiffre, on retombe dessus. Donc n'importe qui peut taper une apporte qu'elle taxe ici. L'encoder le déco des il n'y a aucun secret dans les données en question. Aversement, vous avez ici du vrai chiffrement avec une clé à données. Si maintenant je chiffre quelque chose, je l'appelai pareil, ici c'est Aure 256. Vous voyez qu'on a une clé qui nous est donnée. On chiffre avec cette clé et on déchiffre avec la clé qui est fournie. Si maintenant je rechiffre et j'ai donné une autre clé, vous voyez qu'on n'arrive plus à retrouver le message original. Là on est dans le cœur du chiffrement simétrique où la clé en question est forcément requise pour déchiffrer notre message. Vous avez également le H'Age ici, donc la fameux N-D-5 ou c'est l'emprunte d'un fichier. Donc ça peut être une emprunte d'un seul caractère, ça peut être une emprunte d'un texte d'un fichier, etc. Et vous voyez que l'emprunte est calculée dynamiquement. On ne peut pas retrouver ce texte via cet emprunte, sauf si, encore une fois, on a déjà calculé l'emprunte de ce texte. Et dans ce cas là on les compare et on sait donc que le texte original correspond à l'emprunte en question. Par exemple, d'autres concepts de cryptographie dont on parle assez souvent dans ce domaine, il y a l'histoire de Bob et d'Alice que je vais vous raconter dans un instant. Il y a le tiers de confiance et il y a l'infrastructure à clé public. Commençons donc par Bob et Alice. Et bien c'est un concept créé par l'expert en cryptographie Bruce Schneyer, qui en fait simplifie les explications en passant par une histoire avec une personnage à pour Alice et un personnage B pour Bob. Cela permet de simplifier des explications et de créer un petit peu des scénarios, notamment en ajoutant des personnages secondaires ici Eve pour Eve's Dropping, donc pour l'écoute malveillante des communications et Malorie pour Malveillant. Alors je voulais juste vous en parler puisqu'on parle souvent de ces personnages en cryptographie et voici donc le histoire pourquoi on utilise ces prénoms et non pas d'autres prénoms. Par exemple, du tiers de confiance, un tiers de confiance est une entité qui est nécessaire pour échanger des clés. Donc rappelez-vous du chiffrement à clé public ou asymmétrie, où on a une clé publique et une clé privée. Si maintenant une personne se fait passer pour Alice et donne sa propre clé publique en indiquant que celle-ci et celle d'Alice, eh bien la personne va communiquer de façon chiffrée avec une personne qui n'est pas la vraie. Donc il y a un problème ici d'autanticité où l'on va devoir s'assurer qu'une personne qui donne sa clé publique et bien celle qu'elle prétentait être et pas une autre. Donc voilà, c'est ce que j'ai comment fait pour s'assurer que la personne avec laquelle on communique est bien la vraie. Alors il y a plusieurs tiers de confiance, vous connaissez peut-être déjà Verissaine, Digiterte, etc. Ce sont des services de certification qu'on considère comme étant de confiance, c'est-à-dire qu'on passe par eux pour valider l'authenticité de telle hôtel entité. Et pour cela, on utilise ce qu'on appelle des certificres. On va voir comment ça fonctionne dans un instant, par l'on d'abord des infrastructures à clé publique. Alors ce sont des infrastructures donc des moyens, des procédures, des méthodes qui permettent de créer, de gérer, délivrer et revier des certificats. Voici un image comment ça fonctionne. Vous avez en bas gauche, Bob, vous avez en bas à droite, Alice, et en haut au milieu, l'autoguité de certification, le fameux tiers de confiance. Alors vous voyez ici que tout d'abord, Bob va demander un certificat à l'autoguité en question. Ensuite l'autoguité Végyfi, l'identité de Bob et du fourni sont certificats. Bob peut ensuite utiliser ce certificat et communiquer avec Alice. Alice va d'abord demander à l'autoguité de Végyfi et le certificat de Bob. L'autoguité exécute toutes les vérifications. Est-ce que le certificat n'est pas expiré ? Est-ce qu'il est bien valid, etc. Et renvoie à Alice la réponse, c'est bon, le certificat est juste et vérifié. Du coup les changement peut avoir un lieu. Bob est sûr qu'il s'adresse à Alice et Alice est sûr qu'elle s'adresse à Bob si elle a fait l'opération inverse ou elle a montré à Bob son certificat. Alors par rapport à la création d'un certificat, eh bien on reprend le schéma précédent, vous avez Bob à Alice et l'autoguité de certification, chacune de ses entités à une clé publique et une clé privée. Bob va envoyer sa clé publique à l'autoguité de certification, Alice également. Donc c'est ce qu'on a dit à l'opération. Et où est-ce-ci ? Comment se faire la création de ce certificat ? L'autoguité de certification va faire ce qu'on appelle un H, donc à qu'une fonction de H âge des clés publics de chacune des entités, donc de la clé publique de Bob et de la clé publique d'Alice. L'autoguité va ensuite utiliser sa propre clé privée pour signer ce H et pour générer donc un nouveau H, certifié qui va t'être ajouté avec la clé publique de Bob ou la clé publique d'Alice pour son propre certificat à l. De ce fait, c'est bien l'autoguité de certification, puisque c'est la clé privée de l'autoguité de certification, qui a été utilisée pour signer ces certificats. La génération précise un certificat ainsi que la mise en place de tous ces concepts qu'on a vu, pour forcément beaucoup de temps et de connaissance techniques, mais voici une manière générale, un aperçu de tout ce qui se passe actuellement en cryptographie. Par exemple sur le web, vous avez HTTPS qui utilise HTTPS avec le protocol TLS. Et bien il faut savoir que lorsque vous contactez un site sécurisé, votre navigateur a une liste de certificats, ou du ou dans tout cas va demander un certificat si il ne l'a pas. Par exemple il va contacter Google, il va récupérer le certificat, il va lire que c'est bien le serveur de Google à qui on s'adresse. Donc il y a un premier aspect où on va utiliser les chiffres à clé publique et une fois qu'on a établi l'authenticité du serveur, bien on fait du chiffrement symétrique qui est plus rapide pour chiffrer les données et les envoyer d'un serveur à l'autre. Donc on somme, on part de chiffrement asymmétrique et de chiffrement symétrique, comme deux algorithmes utilisés à part, alors qu'on peut très bien les cumuler et ainsi faire un chiffrement hybride au mixte, comme c'est le cas avec le web.

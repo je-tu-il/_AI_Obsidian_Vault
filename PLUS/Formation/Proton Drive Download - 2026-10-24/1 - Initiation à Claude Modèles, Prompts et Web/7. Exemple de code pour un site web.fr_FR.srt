@@ -1,0 +1,338 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.480
+Alors le code et les artefacts, là on va avoir vraiment une première partie initiation au code,
+
+2
+00:00:06.480 --> 00:00:11.520
+qu'est-ce qu'on peut en faire avec, et pareil pour les artefacts. Donc là déjà on va passer un cap,
+
+3
+00:00:11.520 --> 00:00:16.840
+Claude ne se contente plus de répondre, il va nous créer de vraies choses livrables dans un
+
+4
+00:00:16.840 --> 00:00:23.600
+panneau dédié. Aucune compétence technique n'est dédiée, n'est requise. Donc qu'est-ce que j'ai
+
+5
+00:00:23.600 --> 00:00:30.440
+mis ? Ouais ok. Un artefact, qu'est-ce que c'est ici ? Déjà définition, ça va être un livrable que
+
+6
+00:00:30.440 --> 00:00:36.159
+Claude crée dans un panneau séparé à droite de la conversation. En fait au lieu de raconter le
+
+7
+00:00:36.159 --> 00:00:40.400
+résultat dans le chat, Claude va le construire à part entière, ça va être un espace où l'objet va
+
+8
+00:00:40.400 --> 00:00:50.040
+vivre, se tester et se mettre à jour dans chacun des échanges. Donc on le voit vivre ici, le
+
+9
+00:00:50.040 --> 00:00:54.840
+document ou l'appli s'affiche en vrai, on le modifie en dialoguant, par exemple change la
+
+10
+00:00:54.840 --> 00:01:00.400
+couleur et on va voir directement l'artefact se mettre à jour, on le réutilise, on peut le copier,
+
+11
+00:01:00.400 --> 00:01:08.319
+le télécharger, le publier, le partager avec un simple lien. Que vous pouvez faire avec des
+
+12
+00:01:08.319 --> 00:01:13.760
+artefacts ? La liste est bien entendu non exhaustive, j'ai mis ici des documents, des rapports, procédures,
+
+13
+00:01:13.760 --> 00:01:19.760
+du courrier, tout ce qui est tableau de data, pages et blocs web, donc des blocs HTML par exemple
+
+14
+00:01:19.760 --> 00:01:24.519
+prêts à être intégrés sur un site, tout ce qui est mini applications, tout ce qui est visuel simple avec
+
+15
+00:01:24.519 --> 00:01:28.760
+des diagrammes, des ornigrammes ici, et bien entendu tout ce qui est code utile.
+
+16
+00:01:32.160 --> 00:01:38.120
+Donc construire par itération, la méthode c'est vraiment d'itérer, on va décrire dans un
+
+17
+00:01:39.120 --> 00:01:44.760
+premier temps ici pour la première version, être plutôt simple, créer une to-do list où je peux
+
+18
+00:01:44.760 --> 00:01:49.519
+ajouter et cocher des tâches, ne cherchez pas ici la perfection tout de suite. Alors je vais
+
+19
+00:01:49.519 --> 00:01:58.239
+prendre ici mon petit exemple, je vais ouvrir mon petit cloud, donc je vais agrandir un peu,
+
+20
+00:01:58.239 --> 00:02:07.959
+voilà. Alors là ça peut être intéressant, je vais mettre cloud ici sur toute la partie
+
+21
+00:02:07.959 --> 00:02:13.320
+d'écran, on a moins besoin du power point même si tout de suite je vais quand même l'utiliser.
+
+22
+00:02:13.320 --> 00:02:20.399
+Donc cloud ici, vous voyez donc j'ai cliqué sur artefacts, on clique ici sur nouvelles artefacts,
+
+23
+00:02:20.399 --> 00:02:24.880
+vous choisissez ici, choisissez une catégorie d'artefacts, vous commencez à construire votre
+
+24
+00:02:24.880 --> 00:02:32.199
+idée à partir de zéro. Alors ici on va aller le plus logique, une to-do list où je peux ajouter
+
+25
+00:02:32.199 --> 00:02:39.440
+et cocher des listes, c'est plutôt simple. Je vais retourner dans ma liste, ça peut être un
+
+26
+00:02:39.440 --> 00:02:51.160
+outil de productivité, projet créatif aussi, on va choisir ça. Je vais lui mettre ma phrase,
+
+27
+00:02:55.600 --> 00:02:59.479
+et on va lui envoyer ensuite. Alors on va lui mettre autre chose, et on lui envoie.
+
+28
+00:03:02.039 --> 00:03:06.039
+On va mettre par exemple perso quotidien, là on le choisit, là il vous pose des questions,
+
+29
+00:03:06.039 --> 00:03:12.600
+donc le style visuel quelque chose de sobre, et on le laisse. En attendant je vais continuer moi
+
+30
+00:03:12.600 --> 00:03:18.440
+de mon côté à regarder ça, donc regarder, tester, voilà donc là on va, c'est ce que j'ai fait,
+
+31
+00:03:18.440 --> 00:03:23.199
+essayer, repérer ce qui manque ensuite, demander une amélioration à la fois, on va le faire ensuite,
+
+32
+00:03:23.279 --> 00:03:27.880
+on va lui demander d'ajouter une date d'échéance, on va peut-être pas faire toutes les autres,
+
+33
+00:03:27.880 --> 00:03:33.880
+et répéter jusqu'au bon résultat. L'idée c'est vraiment une première version simple,
+
+34
+00:03:33.880 --> 00:03:40.600
+un prompt, là vous pourrez commencer, en fait étant donné qu'on est sur une notion d'artefact,
+
+35
+00:03:40.600 --> 00:03:46.559
+vous allez avoir en fait un livrable qui sera fait en plusieurs prompts, donc là c'est pas
+
+36
+00:03:46.559 --> 00:03:52.479
+nécessaire d'avoir le premier prompt parfait, bien optimisé, ça c'est le cas lorsque vous
+
+37
+00:03:52.479 --> 00:03:57.000
+souhaitez vraiment avoir la réponse d'un coup. Là on est sur de la construction de choses avec
+
+38
+00:03:57.000 --> 00:04:01.679
+des notions et des tâches qui peuvent être séparées, par exemple ici, ajouter une date
+
+39
+00:04:01.679 --> 00:04:08.160
+d'échéance, on peut très bien le séparer de la notion de couleur, sans problème. Donc c'est
+
+40
+00:04:08.160 --> 00:04:12.520
+pour ça que je l'ai mis ici, le piège, donc les pièges à éviter, vouloir tout décrire dans un
+
+41
+00:04:12.520 --> 00:04:18.880
+seul prompt, et là on s'y perd. Alors on va retourner sur clone, on va voir ce qu'on a eu,
+
+42
+00:04:18.880 --> 00:04:26.440
+alors, donc là il nous a mis le plan, les fonctionnalités, la palette, livrable, un fichier
+
+43
+00:04:26.440 --> 00:04:32.519
+html, et là il nous demande, ok, je vais lui mettre tout simplement wego, est-ce que je lui mets
+
+44
+00:04:32.519 --> 00:04:36.040
+ajouter une date d'échéance, non on va le faire après, on va voir comment ça modifie. Donc là on
+
+45
+00:04:36.040 --> 00:04:40.399
+met wego, on va voir directement après, je vais pouvoir dérouler aussi ici, vous pouvez aussi
+
+46
+00:04:40.399 --> 00:04:48.679
+faire de votre côté un artefact. Je l'ai mis aussi un exemple d'application, là j'ai souhaité
+
+47
+00:04:49.000 --> 00:04:53.480
+prendre mon exemple avec la to-do list, en fait ça demande moins de tokens ici à la création,
+
+48
+00:04:53.480 --> 00:04:59.079
+mais en fait tout simplement vous pouvez vous faire ici une to-do list interactive avec des
+
+49
+00:04:59.079 --> 00:05:03.480
+tâches, les cocher quand elles sont faites, et les supprimer, design simple et purée. Alors là
+
+50
+00:05:03.480 --> 00:05:08.559
+on va voir si, là j'ai pas mis le mot interactive, donc ça peut créer quelque chose d'un peu plus
+
+51
+00:05:08.559 --> 00:05:13.559
+complexe pour Claude, donc voilà, là c'était une idée de mise en pratique, j'ai choisi quelque
+
+52
+00:05:13.559 --> 00:05:17.880
+chose d'un peu plus simple qui va me consommer ici moins de tokens volontairement.
+
+53
+00:05:19.679 --> 00:05:25.239
+Et là je lance la création et on attend du coup, à savoir que pour ma part je suis bien entendu sur
+
+54
+00:05:25.239 --> 00:05:30.279
+le modèle pro, j'ai choisi opus 5, donc si vous suivez exactement ma formation et que vous
+
+55
+00:05:30.279 --> 00:05:35.559
+utilisez les mêmes prompts, si vous utilisez ici un autre modèle, il y a de fortes chances que vous
+
+56
+00:05:35.559 --> 00:05:40.200
+n'ayez pas forcément du coup un résultat. Alors que vous ayez le même résultat, très peu probable,
+
+57
+00:05:40.200 --> 00:05:44.720
+ça c'est très peu probable, mais on va dire dans l'idée, dans la structure, vous allez voir des
+
+58
+00:05:44.720 --> 00:05:50.000
+différences de structures selon le modèle que vous allez utiliser. Alors notre to-do list est
+
+59
+00:05:50.000 --> 00:05:57.600
+prête, quelques détails de l'exécution, là vous retrouvez votre artefact, vous voyez ici donc le
+
+60
+00:05:57.600 --> 00:06:03.679
+code html, un code html qui peut être intégré, on va le voir ensuite par exemple dans un site web
+
+61
+00:06:03.679 --> 00:06:11.079
+que vous gérez, via du code directement. Alors là ça met un peu de temps à revenir, donc
+
+62
+00:06:11.079 --> 00:06:18.359
+qu'y a-t-il à faire ? Le ménage, ajouter, ça fonctionne, en cours, terminé, on clique dessus,
+
+63
+00:06:18.359 --> 00:06:24.279
+ça passe en terminé, parfait, donc la fonction ça marche très bien, et là j'avais dit que je
+
+64
+00:06:24.279 --> 00:06:34.920
+souhaitais avoir, alors je reprends rapidement mon diaporama, je m'étais mis ici un autre prompt,
+
+65
+00:06:34.920 --> 00:06:40.480
+ajouter une date d'échéance, ok, donc là c'est la notion justement dont je vous parlais, en fait
+
+66
+00:06:40.480 --> 00:06:57.079
+c'est d'ajouter au fur et à mesure des fonctionnalités. Des dates d'échéance avec des couleurs, c'est
+
+67
+00:06:57.079 --> 00:07:05.559
+respecté ou non. Normalement ça devrait être assez rapide, on est sur une demande assez simple de
+
+68
+00:07:05.559 --> 00:07:10.600
+modification, sauf que là je suis en opus, donc en fait de toute manière il prend déjà un peu
+
+69
+00:07:10.600 --> 00:07:18.600
+plus de temps que dans les autres modèles. Donc un artefact, gardez bien en tête que vous allez
+
+70
+00:07:18.600 --> 00:07:24.119
+créer ici, vous pouvez le partager, mais c'est pas quelque chose qui va être mis en ligne. Pour le
+
+71
+00:07:24.119 --> 00:07:28.119
+mettre en ligne, vous prenez son code et vous l'intégrez dans un site web, je vais vous montrer
+
+72
+00:07:28.119 --> 00:07:32.160
+quelque chose après d'intéressant aussi justement grâce à ça, mais en fait c'est pas comme une
+
+73
+00:07:32.160 --> 00:07:38.079
+application que nous allons créer de A à Z ensuite ou un site web, ici vous ne pouvez pas mettre en
+
+74
+00:07:38.079 --> 00:07:44.440
+ligne en créant, alors vous pouvez, mais pas directement en fait depuis cet artefact, ce sera
+
+75
+00:07:44.440 --> 00:07:49.559
+possible en fait en créant un site web puis comme je vous le dis en intégrant le code HTML. Et voilà,
+
+76
+00:07:49.559 --> 00:07:53.959
+donc là on a le résultat, on a maintenant la possibilité d'ajouter une date d'échéance, donc
+
+77
+00:07:53.959 --> 00:08:02.079
+si je mets ici, je remets ici le ménage, échéance, avec un super calendrier en plus, ah d'ailleurs
+
+78
+00:08:02.079 --> 00:08:08.920
+vous ne voyez pas vous à l'écran le calendrier, c'est étonnant ça, bon de toute façon si vous le mettez
+
+79
+00:08:08.920 --> 00:08:12.920
+vous allez voir en fait en cliquant dessus vous avez un petit calendrier, donc là je sélectionne
+
+80
+00:08:12.920 --> 00:08:21.279
+une date, alors par exemple ça marche ici, les années marchent bien, voilà et là on a
+
+81
+00:08:21.279 --> 00:08:27.679
+l'échéance, on a la date, on peut supprimer, donc là ça fonctionne très bien, mon artefact est bien
+
+82
+00:08:27.679 --> 00:08:34.960
+créé, donc je vais aussi parler de tout ce qui est code HTML pour un site web, on va voir en fait
+
+83
+00:08:34.960 --> 00:08:40.039
+que c'est très facile d'utiliser et d'intégrer des petits bouts de code à votre site web, là on
+
+84
+00:08:40.039 --> 00:08:43.719
+parle pas de création d'un site web entier, on parle d'intégration de bouts de code.
+

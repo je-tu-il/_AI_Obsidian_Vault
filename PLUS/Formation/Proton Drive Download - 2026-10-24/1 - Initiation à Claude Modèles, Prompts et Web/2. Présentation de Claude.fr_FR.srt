@@ -1,0 +1,306 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.239
+Alors c'est parti ! Petite présentation de Claude théorique avant d'aller directement dans l'outil.
+
+2
+00:00:06.239 --> 00:00:11.560
+Bon du coup vous allez voir que certaines choses sont très simples. On part des choses basiques
+
+3
+00:00:11.560 --> 00:00:15.960
+pour passer sur des choses un peu plus complexes ce qui est normal. Ici j'essaye d'avoir un cours
+
+4
+00:00:15.960 --> 00:00:21.760
+qui est adapté pour la plupart des personnes. Donc qui est Claude ? Qu'est-ce qu'est Claude
+
+5
+00:00:21.760 --> 00:00:25.920
+finalement ? A quoi il sert et pourquoi il se distingue des hostes assistants d'intelligence
+
+6
+00:00:25.920 --> 00:00:31.440
+artificielle ? Donc petite diapo ici. Forcément pour présenter Claude on n'est pas dans l'outil
+
+7
+00:00:31.440 --> 00:00:36.720
+pour cette session. Cette session c'est normal. Là c'est vraiment des notions théoriques pour
+
+8
+00:00:36.720 --> 00:00:44.680
+avoir en tête notamment des définitions. Vous voyez ici notamment sur le terme de LLM. Donc
+
+9
+00:00:44.680 --> 00:00:50.000
+pas de panique ici pour ceux qui sont allergiques aux diapositives. J'ai bien entendu bien ça en
+
+10
+00:00:50.000 --> 00:00:53.200
+tête. Je sais que certaines personnes n'aiment pas trop ça et préfèrent la pratique. Vous pouvez
+
+11
+00:00:53.200 --> 00:00:59.279
+soit passer. N'hésitez pas à passer tout ce qui est ici définition si vous n'en avez pas besoin.
+
+12
+00:00:59.279 --> 00:01:02.639
+Vous pouvez passer directement à des choses plus pratiques, il n'y a pas de souci pour suivre le
+
+13
+00:01:02.639 --> 00:01:09.680
+cours. Et pour les personnes qui souhaitent aussi avoir tout ça, ce qui est définition et partie
+
+14
+00:01:09.680 --> 00:01:16.559
+théorique, je vous conseille de tout suivre. Donc on le définit comme un assistant IA
+
+15
+00:01:16.599 --> 00:01:23.400
+conversationnel. On va voir qu'on a aussi une partie agentique avec notamment ClaudeCode.
+
+16
+00:01:23.400 --> 00:01:29.480
+Donc c'est développé par la société Anthropic qui va bientôt s'introduire en bourse. Alors je
+
+17
+00:01:29.480 --> 00:01:33.519
+sais pas s'il y a la date précise pour les personnes qui font un petit peu de bourse et de
+
+18
+00:01:33.519 --> 00:01:39.360
+finance. L'introduction en bourse aux Etats-Unis peut-être fin 2026-2027, j'ai pas la date. Donc
+
+19
+00:01:39.360 --> 00:01:45.279
+une entreprise américaine centrée sur la sécurité de l'intelligence artificielle. On lui écrit en
+
+20
+00:01:45.279 --> 00:01:50.519
+langage naturel, il répond, on échange tout simplement. Ce qu'il faut savoir, et ce qu'il
+
+21
+00:01:50.519 --> 00:01:56.800
+faut avoir en tête, c'est qu'on travaille ici sur un modèle de langage. Donc le sigle c'est le LLM.
+
+22
+00:01:56.800 --> 00:02:03.919
+Donc derrière tout ça, c'est le modèle d'intelligence artificielle qui est utilisé
+
+23
+00:02:03.919 --> 00:02:11.240
+ici par Claude, pour justement nous prédire ici comme je l'ai mis, et nous composer des réponses
+
+24
+00:02:11.279 --> 00:02:17.839
+cohérentes selon ce que nous allons lui demander. De la rédaction, tout ce qui est code, analyse,
+
+25
+00:02:17.839 --> 00:02:22.320
+traduire, raisonner, etc. Accessible partout, alors là on va le voir un petit peu après aussi,
+
+26
+00:02:22.320 --> 00:02:28.880
+sur le site web via directement votre navigateur, sur mobile via l'application, sur ordinateur via
+
+27
+00:02:28.880 --> 00:02:33.240
+l'application pour ordinateur, que ce soit Windows ou, alors là je vais peut-être dire une bêtise
+
+28
+00:02:33.240 --> 00:02:38.440
+parce que Mac, moi je suis un adepte de Windows, je ne sais pas si, je sais qu'à un moment il n'y
+
+29
+00:02:38.440 --> 00:02:43.119
+avait pas l'application pour Mac. On va le voir juste après, j'ai un doute. Et aussi via une API
+
+30
+00:02:43.119 --> 00:02:50.839
+pour les développeurs. Un compte gratuit suffit, et je le mets par contre néanmoins indispensable
+
+31
+00:02:50.839 --> 00:02:57.479
+pour la partie, donc je vais le remettre parce que je ne l'ai pas précisé, pour pas que les gens soient
+
+32
+00:02:57.479 --> 00:03:03.000
+surpris. Claude Code. Vous allez voir que toutes les premières sessions il n'y a pas de soucis,
+
+33
+00:03:03.520 --> 00:03:11.399
+néanmoins, qu'est-ce que j'ai écrit, pourquoi j'ai une faute ? Néanmoins, il n'y a pas d'US ? Bon,
+
+34
+00:03:11.399 --> 00:03:17.440
+peut-être aller vérifier après. Donc néanmoins indispensable ici pour la partie Claude Code,
+
+35
+00:03:17.440 --> 00:03:20.919
+effectivement en fait la fonctionnalité Claude Code et d'autres fonctionnalités comme Claude
+
+36
+00:03:20.919 --> 00:03:28.240
+Cowork et Claude Design, eh bien il faudra au moins la version pro à 20$ par mois. Voilà un petit peu
+
+37
+00:03:29.000 --> 00:03:34.600
+ici. Donc à quoi ça sert ? Bon là je vais pas passer trop de temps parce que c'est pas forcément
+
+38
+00:03:34.600 --> 00:03:40.679
+intéressant, c'est du diaporama théorique, mais vous avez ici des idées. Rédaction,
+
+39
+00:03:40.679 --> 00:03:46.279
+moi j'utilise beaucoup notamment pour tout ce qui est email. Email formel, long, avec notamment
+
+40
+00:03:46.279 --> 00:03:52.119
+correction orthographique, c'est super. Compte rendu, pareil. Tout ce qui est synthétisé,
+
+41
+00:03:52.119 --> 00:03:56.600
+notamment pour tout ce qui est ici effectuer des résumés sur des documents. Codé, pareil,
+
+42
+00:03:56.639 --> 00:04:01.160
+j'utilise énormément pour le code avec Claude Code, qui est un des meilleurs outils ici en
+
+43
+00:04:01.160 --> 00:04:07.080
+termes d'assistant à l'intelligence artificielle pour du code. On va le voir après sur la partie
+
+44
+00:04:07.080 --> 00:04:11.800
+dédiée. Analyser, bien entendu aussi on va le voir pour tout ce qui est envoi de data,
+
+45
+00:04:11.800 --> 00:04:17.440
+pour de l'analyse de data via des fichiers CSV par exemple. Traduire, pareil, j'utilise moins,
+
+46
+00:04:17.440 --> 00:04:21.440
+mais je sais qu'il y a des personnes qui aiment bien traduire avec Claude et de la réflexion pour
+
+47
+00:04:21.480 --> 00:04:27.040
+tout ce qui est brainstorming notamment. Alors pourquoi choisir Claude ? Je ne vais pas essayer
+
+48
+00:04:27.040 --> 00:04:30.359
+de vous vendre Claude, mais si déjà vous êtes dans ma formation, c'est que vous avez fait votre
+
+49
+00:04:30.359 --> 00:04:37.239
+choix normalement. Ce qui distingue Claude finalement, c'est qu'on va avoir un ton naturel
+
+50
+00:04:37.239 --> 00:04:44.200
+et nuancé. Il est réputé pour la qualité et la finesse de sa rédaction. On a des artefacts,
+
+51
+00:04:44.200 --> 00:04:49.440
+donc là il va nous générer directement du document, du code et des mini applications
+
+52
+00:04:49.440 --> 00:04:55.160
+dans un panneau à part. On a une grande mémoire de contexte, pareil la définition de contexte on
+
+53
+00:04:55.160 --> 00:04:59.880
+va le voir après. Notamment sur la version Opus, ici on peut aller jusqu'à un million de tokens
+
+54
+00:04:59.880 --> 00:05:06.720
+par conversation. Pour l'instant en tout cas attention, je répète c'est à date, en tout cas
+
+55
+00:05:06.720 --> 00:05:10.760
+c'est un million, ça peut évoluer, ça va évoluer à la hausse c'est sûr, mais en tout cas aujourd'hui
+
+56
+00:05:10.760 --> 00:05:17.040
+c'est déjà super. Et la sécurité entropique qu'on soit, Claude pour être prudent et honnête,
+
+57
+00:05:17.119 --> 00:05:22.320
+un atout pour un usage professionnel. Il y a eu des petits soucis notamment à la sortie de FAB,
+
+58
+00:05:22.320 --> 00:05:27.720
+des spéculations comme quoi en fait Entropique ne souhaitait pas dans un premier temps sortir
+
+59
+00:05:27.720 --> 00:05:35.279
+le modèle de données FAB parce qu'il pouvait compromettre la sécurité d'énormément de sites
+
+60
+00:05:35.279 --> 00:05:42.200
+et de systèmes informatiques. Donc vous voyez quand même que Claude est très prudent là-dessus sur la
+
+61
+00:05:42.200 --> 00:05:48.959
+puissance de son modèle. Votre tout premier échange avec Claude, alors là bon on peut le
+
+62
+00:05:48.959 --> 00:05:55.559
+faire. Voilà vous vous êtes inscrit, on va aller directement dans l'outil, vous allez ici arriver
+
+63
+00:05:55.559 --> 00:06:01.079
+sur l'interface. Comment puis-je vous aider ? Vous avez tout simplement ici une fenêtre pour écrire
+
+64
+00:06:01.079 --> 00:06:06.799
+des choses. Alors là pas de panique pour les personnes qui ont un profil intermédiaire ou
+
+65
+00:06:06.799 --> 00:06:12.279
+expérimenté. On passe par toutes les étapes. Explique-moi ici en cinq phrases par exemple
+
+66
+00:06:12.279 --> 00:06:24.200
+simple ce qu'est l'IA générative avec un exemple concret. On envoie et c'est tout simple, on a
+
+67
+00:06:24.200 --> 00:06:29.839
+Claude qui nous répond. Alors là j'ai mis Opus 5, ne soyez pas surpris pareil, moi j'ai la version
+
+68
+00:06:29.839 --> 00:06:34.519
+pro. D'ailleurs pour l'information je ne vais pas utiliser Opus 5, ça sert à rien pour ces petites
+
+69
+00:06:34.679 --> 00:06:40.679
+requêtes pour le moment. Instruction, je vais passer sur Sonnet 5 qui est très bien, qui consomme
+
+70
+00:06:40.679 --> 00:06:47.160
+moins de tokens. Et là on a une réponse toute simple, toute basique. Vous voyez un petit peu
+
+71
+00:06:47.160 --> 00:06:51.760
+comment ça fonctionne déjà pour votre premier prompt. Vous avez des petites indications ici,
+
+72
+00:06:51.760 --> 00:06:56.160
+donc bonne réponse, mauvaise vous pouvez lui soumettre. Par exemple réessayer pour avoir une
+
+73
+00:06:56.160 --> 00:07:00.760
+autre réponse, mauvaise pareil il va réessayer. Ou lire à voix haute la réponse. Ou ici copier
+
+74
+00:07:00.880 --> 00:07:08.399
+simplement le bloc de réponse. Voilà donc notre petit premier prompt ici pour vérifier que tout
+
+75
+00:07:08.399 --> 00:07:11.480
+fonctionne aussi, donc ça permet de vérifier que tout fonctionne aussi de votre côté,
+
+76
+00:07:11.480 --> 00:07:16.040
+et que vous avez aussi créé votre compte.
+

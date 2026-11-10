@@ -1,0 +1,103 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 21. RAM vs Persistance.mp4
+# Généré le : 2026-10-26 16:12:40 via Faster-Whisper (base)
+# Durée audio : 07:14 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:07] Alors on arrive maintenant à la notion de contexte, on peut aussi l'appeler la mémoire à court terme disponible dans Claude.
+[00:07 -> 00:11] Donc imaginez le Claude à un bureau devant lui.
+[00:11 -> 00:16] Pour répondre à des questions sur votre fichier, donc sur un fichier en particulier, exemple ici, un fichier Excel,
+[00:16 -> 00:19] il doit poser le fichier à de mettons sur son bureau.
+[00:19 -> 00:25] Il lit les pages, donc par exemple si le fichier fait trois pages, donc il va lire les trois pages.
+[00:25 -> 00:31] Si le fait trois mille pages, il va recouvrir son bureau des trois mille pages.
+[00:31 -> 00:35] Donc admettons que Claude a un bureau immense.
+[00:35 -> 00:45] On va parler par exemple de 200 000 toquennes, alors ce qui fait environ 150 000 mots, mais c'est pas forcément infinie et à chaque fois qu'il va lire votre fichier,
+[00:45 -> 00:48] ce sont fichiers Excel ou autre, il va remplir sa mémoire.
+[00:48 -> 00:54] Le problème c'est que plus son bureau va être encombrée, plus il va mettre du temps à relire et relire ses notes avant de vous répondre.
+[00:54 -> 01:00] Et c'est là où justement il y a, va commencer à ramer ou faire des erreurs.
+[01:00 -> 01:05] Donc la question est de savoir quand t'es ce qu'on sait que notre bureau que le bureau de Claude est rempli.
+[01:05 -> 01:14] Là sur le Powerpoint, j'ai mis un aimer à court terme une jauge qui se remplit, puis on parle plus c'est lourd et il faut vider la mémoire de temps en temps.
+[01:14 -> 01:20] Et là petit indice, c'est une commande que j'ai utilisé tout à l'heure que j'utilise de temps en temps.
+[01:20 -> 01:30] Vous vous êtes dit que c'était une commande à connaître, mais on va déjà rentrer, on va revenir ici en Claude.
+[01:30 -> 01:35] Par exemple, je ouvre une session, je vous montre un minimal ici à droite.
+[01:35 -> 01:41] Alors à savoir que dans le terminal Claude, l'info n'est pas affifié en permanence, voilà comme ça.
+[01:41 -> 01:43] On va devoir taper Statt.
+[01:43 -> 01:50] Si j'ai écrit Statt ici, on va avoir le récap d'étoquienne utilisé.
+[01:50 -> 01:54] Ça va concerner votre pourcentage ici.
+[01:54 -> 02:02] Si vous voyez ici, vous allez pouvoir jouer avec le Pavé directionnel,
+[02:02 -> 02:05] alors hop de votre clavier.
+[02:05 -> 02:12] J'ai les stats ici totaltocaine consommés depuis sur ce compte, ici depuis le début.
+[02:13 -> 02:17] Donc je peux aller dans le modèle ici.
+[02:17 -> 02:21] J'ai le détail par modèle, donc sonnet aux plus à écout.
+[02:21 -> 02:25] Vous avez ici votre détail en pourcentage aussi.
+[02:25 -> 02:30] On l'aura vu ici totaltocaine 1,8 millions.
+[02:30 -> 02:33] Et ici, si je reviens en haut, vous allez retrouver ici.
+[02:33 -> 02:42] Voilà, la consommation en pourcentage là du de votre plan, notamment sur la curante, la session en cours et le week-end ici aussi.
+[02:48 -> 02:51] Mais nous, ce qui nous intéresse, on ne l'a pas en direct ici.
+[02:51 -> 02:57] En fait, ça va être la consommation de token par session.
+[02:57 -> 03:02] Donc ici, j'ai pas trouvé la commande pour le détail par session.
+[03:02 -> 03:05] Je pensais qu'il existait, mais en fait, on ne l'a pas.
+[03:05 -> 03:08] On ne va pas pouvoir voir, mais par contre ici, ce que nous dit Claude.
+[03:08 -> 03:14] C'est ce qu'on voyait ici, la notion de contexte, de mémoire invisible de Claude.
+[03:15 -> 03:19] Comme il est stipule chaque session, maintien de fenêtres de contexte, c'est ce qu'on dit.
+[03:19 -> 03:25] En fait, il faut le voir comme une sorte de ram et tout ce qui se trouve est visi par Claude à chaque message.
+[03:25 -> 03:30] Vous avez envoyé précédemment, les fichiers lues, les résultats, les réponses, etc.
+[03:30 -> 03:34] Et là, c'est ce que je vous parlais au par avant.
+[03:34 -> 03:39] La fenêtre est une taille limitée, environ 200 000 token sur Claude Sonnet 4.6.
+[03:40 -> 03:45] Et quand elle va se remplir, le système comprès automatiquement les anciens messages.
+[03:45 -> 03:48] Et là, vous allez perdre du contexte potentiellement utile.
+[03:48 -> 03:51] Et là, on va parler justement de la commande slash lire.
+[03:51 -> 03:59] On a déjà utilisé, il va nous permettre de nettoyer régulièrement justement notre session.
+[03:59 -> 04:03] Donc ici, pourquoi utiliser cette commande ?
+[04:03 -> 04:06] Chaque message envoie tout le contexte accumulé à la pays.
+[04:06 -> 04:11] Si on a lu d'y fichiers, donc si Claude a lu d'y fichiers, pas d'en fait transer, 30 échanges, chaque nom est message,
+[04:11 -> 04:14] ou de chère en toquienne, même pour une question simple.
+[04:14 -> 04:17] Donc, un jeu contexte peut polluer les réponses.
+[04:17 -> 04:23] C'est pour ça que je vous disais dans une précédente vidéo, si vous changez de contexte, vous changez aussi du coup de session.
+[04:23 -> 04:29] Et Claude, donc, peut se souvenir d'une ancienne version d'un fichier, pas d'emple d'une décision abandonnée,
+[04:29 -> 04:31] ou d'un code qui a changé depuis.
+[04:31 -> 04:35] Ça c'est ce qui nous indique.
+[04:35 -> 04:38] Enfin, ce qu'il faut redire, c'est quand on a une réponse moins de contexte,
+[04:38 -> 04:42] qu'il y a une réponse plus rapide et plus ciblée sur ce que vous lui envoyez à la fin.
+[04:42 -> 04:45] Donc, les situations ont changé de tâches.
+[04:45 -> 04:49] On a fini par exemple une page, une blog, on a fini l'application, slash clear.
+[04:49 -> 04:51] On a lu d'y fichiers, slash clear.
+[04:51 -> 04:53] On veut repartir sur une base prop, idm.
+[04:53 -> 04:57] Et là, donc on a d'autres choses. Par exemple, on continue sur la même tâche,
+[04:57 -> 04:59] là par contre, on peut garder le contexte en cours.
+[04:59 -> 05:05] Et là, on en vient à une notion importante.
+[05:05 -> 05:08] La différence avec la mémoire persistante, la mémoire persistante,
+[05:08 -> 05:15] voyez le comme votre fichier clod.md, qu'on a traité dans une vidéo précédente.
+[05:15 -> 05:21] On va avoir donc ici le contexte qu'on a vu qui peut disparaître.
+[05:21 -> 05:24] Donc, on peut nettoyer avec la commande slash clear.
+[05:24 -> 05:27] Donc ça, ça va être la mémoire vive comme un posteite.
+[05:27 -> 05:31] Une fois qu'on a fini de faire une tâche, eh bien on fait slash clear.
+[05:31 -> 05:34] Et la mémoire persistante, lorsqu'on souhaite que clod ici,
+[05:34 -> 05:40] se souvienne toujours, eh bien, de ce que notre entreprise utilise et souhaite.
+[05:40 -> 05:45] Et bien là, on utilise qu'on a vu tout à l'heure la mémoire persistante avec clod.md.
+[05:45 -> 05:49] Et en résumé, donc clear, vite la ramme de la session.
+[05:49 -> 05:52] Donc la mémoire, pichier est intact.
+[05:52 -> 05:56] Et voilà, c'est comme redémarer une application sans perdre ses données, sauf garder.
+[05:56 -> 06:01] Si je fais slash clear ici, voilà, j'ai nettoyé la session en cours,
+[06:01 -> 06:09] mais mon pichier de mémoire persistant avec clod.md est toujours à l'intérieur de mon application clod.
+[06:09 -> 06:14] Et par contre, petit astuce, du coup, si vous ne voulez pas tout effacer,
+[06:14 -> 06:17] par exemple, si vous avez besoin que clod se souvienne de certaines choses
+[06:17 -> 06:20] dans les dernières discussions de la session en cours,
+[06:20 -> 06:23] on va utiliser ce qu'on appelle la notion de compaction.
+[06:23 -> 06:26] Ça va être une fonction de nettoyage automatique qui va compresser,
+[06:26 -> 06:31] en fait, les dernières promptes, en un résumé de quelques lignes.
+[06:31 -> 06:35] Donc on va tout simplement taper ici, compacte, vous voyez ici.
+[06:35 -> 06:40] Donc clear conversation historie, mais garde un résumé du contexte.
+[06:40 -> 06:42] Donc, bon, là, j'ai rien du coup, je peux faire.
+[06:42 -> 06:45] On va voir, donc là, j'ai nettoyé avant, donc il ne va pas le trouver.
+[06:45 -> 06:48] Mais ça, c'est une petite astuce à connaître.
+[06:48 -> 06:53] Avant de faire un clear, vous pouvez faire un compact pour qu'il vous résume,
+[06:53 -> 06:57] en fait, qui garde quelques lignes résumées du...
+[06:57 -> 07:01] Et bien ici, des conclusions qui ont été faites précédemment.
+[07:01 -> 07:06] Tout en bien entendu, libérant de l'espace dans la mémoire
+[07:06 -> 07:10] et là, le fameux contexte ici, sans que clodes deviennent complètement
+[07:10 -> 07:13] et bien saturées de mémoire vivent.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors on arrive maintenant à la notion de contexte, on peut aussi l'appeler la mémoire à court terme disponible dans Claude. Donc imaginez le Claude à un bureau devant lui. Pour répondre à des questions sur votre fichier, donc sur un fichier en particulier, exemple ici, un fichier Excel, il doit poser le fichier à de mettons sur son bureau. Il lit les pages, donc par exemple si le fichier fait trois pages, donc il va lire les trois pages. Si le fait trois mille pages, il va recouvrir son bureau des trois mille pages. Donc admettons que Claude a un bureau immense. On va parler par exemple de 200 000 toquennes, alors ce qui fait environ 150 000 mots, mais c'est pas forcément infinie et à chaque fois qu'il va lire votre fichier, ce sont fichiers Excel ou autre, il va remplir sa mémoire. Le problème c'est que plus son bureau va être encombrée, plus il va mettre du temps à relire et relire ses notes avant de vous répondre. Et c'est là où justement il y a, va commencer à ramer ou faire des erreurs. Donc la question est de savoir quand t'es ce qu'on sait que notre bureau que le bureau de Claude est rempli. Là sur le Powerpoint, j'ai mis un aimer à court terme une jauge qui se remplit, puis on parle plus c'est lourd et il faut vider la mémoire de temps en temps. Et là petit indice, c'est une commande que j'ai utilisé tout à l'heure que j'utilise de temps en temps. Vous vous êtes dit que c'était une commande à connaître, mais on va déjà rentrer, on va revenir ici en Claude. Par exemple, je ouvre une session, je vous montre un minimal ici à droite. Alors à savoir que dans le terminal Claude, l'info n'est pas affifié en permanence, voilà comme ça. On va devoir taper Statt. Si j'ai écrit Statt ici, on va avoir le récap d'étoquienne utilisé. Ça va concerner votre pourcentage ici. Si vous voyez ici, vous allez pouvoir jouer avec le Pavé directionnel, alors hop de votre clavier. J'ai les stats ici totaltocaine consommés depuis sur ce compte, ici depuis le début. Donc je peux aller dans le modèle ici. J'ai le détail par modèle, donc sonnet aux plus à écout. Vous avez ici votre détail en pourcentage aussi. On l'aura vu ici totaltocaine 1,8 millions. Et ici, si je reviens en haut, vous allez retrouver ici. Voilà, la consommation en pourcentage là du de votre plan, notamment sur la curante, la session en cours et le week-end ici aussi. Mais nous, ce qui nous intéresse, on ne l'a pas en direct ici. En fait, ça va être la consommation de token par session. Donc ici, j'ai pas trouvé la commande pour le détail par session. Je pensais qu'il existait, mais en fait, on ne l'a pas. On ne va pas pouvoir voir, mais par contre ici, ce que nous dit Claude. C'est ce qu'on voyait ici, la notion de contexte, de mémoire invisible de Claude. Comme il est stipule chaque session, maintien de fenêtres de contexte, c'est ce qu'on dit. En fait, il faut le voir comme une sorte de ram et tout ce qui se trouve est visi par Claude à chaque message. Vous avez envoyé précédemment, les fichiers lues, les résultats, les réponses, etc. Et là, c'est ce que je vous parlais au par avant. La fenêtre est une taille limitée, environ 200 000 token sur Claude Sonnet 4.6. Et quand elle va se remplir, le système comprès automatiquement les anciens messages. Et là, vous allez perdre du contexte potentiellement utile. Et là, on va parler justement de la commande slash lire. On a déjà utilisé, il va nous permettre de nettoyer régulièrement justement notre session. Donc ici, pourquoi utiliser cette commande ? Chaque message envoie tout le contexte accumulé à la pays. Si on a lu d'y fichiers, donc si Claude a lu d'y fichiers, pas d'en fait transer, 30 échanges, chaque nom est message, ou de chère en toquienne, même pour une question simple. Donc, un jeu contexte peut polluer les réponses. C'est pour ça que je vous disais dans une précédente vidéo, si vous changez de contexte, vous changez aussi du coup de session. Et Claude, donc, peut se souvenir d'une ancienne version d'un fichier, pas d'emple d'une décision abandonnée, ou d'un code qui a changé depuis. Ça c'est ce qui nous indique. Enfin, ce qu'il faut redire, c'est quand on a une réponse moins de contexte, qu'il y a une réponse plus rapide et plus ciblée sur ce que vous lui envoyez à la fin. Donc, les situations ont changé de tâches. On a fini par exemple une page, une blog, on a fini l'application, slash clear. On a lu d'y fichiers, slash clear. On veut repartir sur une base prop, idm. Et là, donc on a d'autres choses. Par exemple, on continue sur la même tâche, là par contre, on peut garder le contexte en cours. Et là, on en vient à une notion importante. La différence avec la mémoire persistante, la mémoire persistante, voyez le comme votre fichier clod.md, qu'on a traité dans une vidéo précédente. On va avoir donc ici le contexte qu'on a vu qui peut disparaître. Donc, on peut nettoyer avec la commande slash clear. Donc ça, ça va être la mémoire vive comme un posteite. Une fois qu'on a fini de faire une tâche, eh bien on fait slash clear. Et la mémoire persistante, lorsqu'on souhaite que clod ici, se souvienne toujours, eh bien, de ce que notre entreprise utilise et souhaite. Et bien là, on utilise qu'on a vu tout à l'heure la mémoire persistante avec clod.md. Et en résumé, donc clear, vite la ramme de la session. Donc la mémoire, pichier est intact. Et voilà, c'est comme redémarer une application sans perdre ses données, sauf garder. Si je fais slash clear ici, voilà, j'ai nettoyé la session en cours, mais mon pichier de mémoire persistant avec clod.md est toujours à l'intérieur de mon application clod. Et par contre, petit astuce, du coup, si vous ne voulez pas tout effacer, par exemple, si vous avez besoin que clod se souvienne de certaines choses dans les dernières discussions de la session en cours, on va utiliser ce qu'on appelle la notion de compaction. Ça va être une fonction de nettoyage automatique qui va compresser, en fait, les dernières promptes, en un résumé de quelques lignes. Donc on va tout simplement taper ici, compacte, vous voyez ici. Donc clear conversation historie, mais garde un résumé du contexte. Donc, bon, là, j'ai rien du coup, je peux faire. On va voir, donc là, j'ai nettoyé avant, donc il ne va pas le trouver. Mais ça, c'est une petite astuce à connaître. Avant de faire un clear, vous pouvez faire un compact pour qu'il vous résume, en fait, qui garde quelques lignes résumées du... Et bien ici, des conclusions qui ont été faites précédemment. Tout en bien entendu, libérant de l'espace dans la mémoire et là, le fameux contexte ici, sans que clodes deviennent complètement et bien saturées de mémoire vivent.

@@ -1,0 +1,840 @@
+1
+00:00:00,000 --> 00:00:07,000
+Je souhaite à présent vous faire une petite introduction à la cryptographie en faisant pour commencer
+
+2
+00:00:07,000 --> 00:00:13,000
+une mise au point sur toutes les définitions entre chiffrement, cryptage, inscription en anglais,
+
+3
+00:00:13,000 --> 00:00:16,000
+hachage, et cetera et bien faisons de l'ordre.
+
+4
+00:00:16,000 --> 00:00:23,000
+Tout d'abord, ce qu'on appelle le chiffrement consiste à transformer un texte plein en un texte chiffré.
+
+5
+00:00:23,000 --> 00:00:28,000
+Ce qu'on appelle ici un texte plein, c'est un texte lisible comme celui que vous lisez à votre écran.
+
+6
+00:00:28,000 --> 00:00:32,000
+Et le texte chiffré, c'est une série de caractères, de chiffres ou peu importe.
+
+7
+00:00:32,000 --> 00:00:35,000
+C'est quelque chose qu'on n'arrive pas à comprendre tels quels.
+
+8
+00:00:38,000 --> 00:00:39,000
+En parlant de chiffrement.
+
+9
+00:00:39,000 --> 00:00:45,000
+On a deux types de chiffrement le chiffrement asymétrique et le chiffrement symétrique.
+
+10
+00:00:45,000 --> 00:00:47,000
+Je vais vous expliquer ces termes en images.
+
+11
+00:00:48,000 --> 00:00:55,000
+Le chiffrement symétrique tient son nom de par le fait que pour chiffrer un message et pour le déchiffrer,
+
+12
+00:00:55,000 --> 00:00:56,000
+on utilise une même clé.
+
+13
+00:00:56,000 --> 00:00:58,000
+On va parler de clés un peu plus tard.
+
+14
+00:00:58,000 --> 00:01:00,000
+C'est en quelque sorte un mot de passe.
+
+15
+00:01:00,000 --> 00:01:05,000
+Alors vous voyez sur la partie de gauche lorsqu'on chiffre un message en texte plein et on utilise une
+
+16
+00:01:05,000 --> 00:01:06,000
+clé.
+
+17
+00:01:06,000 --> 00:01:08,000
+Donc admettons la clé, c'est ABC.
+
+18
+00:01:09,000 --> 00:01:14,000
+On prend notre message, on prend notre clé ABC, on le passe dans l'algorithme de chiffrement et on
+
+19
+00:01:14,000 --> 00:01:16,000
+obtient un message chiffré.
+
+20
+00:01:16,000 --> 00:01:21,000
+Ce message là, on peut le transmettre, et cetera Et pour le déchiffrer, on reprend ce même message
+
+21
+00:01:21,000 --> 00:01:22,000
+chiffré.
+
+22
+00:01:22,000 --> 00:01:25,000
+On reprend la même clé donc ABC.
+
+23
+00:01:25,000 --> 00:01:26,000
+D'ou le terme symétrique.
+
+24
+00:01:26,000 --> 00:01:29,000
+C'est la même clé utilisée pour chiffrer et pour déchiffrer.
+
+25
+00:01:30,000 --> 00:01:31,000
+Donc cette fois ci le message chiffré.
+
+26
+00:01:31,000 --> 00:01:35,000
+Plus notre clé ABC redonne le message d'origine.
+
+27
+00:01:36,000 --> 00:01:41,000
+Voici donc un chiffrement symétrique, très rapide et très utilisé sur Internet par exemple, ou dans
+
+28
+00:01:41,000 --> 00:01:44,000
+divers autres fonctions qui nécessitent un chiffrement.
+
+29
+00:01:45,000 --> 00:01:48,000
+Le chiffrement asymétrique est un peu plus différent.
+
+30
+00:01:48,000 --> 00:01:51,000
+On l'appelle également le chiffrement à clé publique et je vais vous expliquer pourquoi.
+
+31
+00:01:52,000 --> 00:01:54,000
+On reprend donc ici le chiffrement.
+
+32
+00:01:54,000 --> 00:01:58,000
+On a notre message en clair et on a une clé publique.
+
+33
+00:01:58,000 --> 00:02:03,000
+Cette fois ci, admettons d'une personne qui s'appelle Alice et elle utilise cette clé publique qui
+
+34
+00:02:03,000 --> 00:02:10,000
+peut très bien être encore une fois abaissée pour chiffrer un message et obtenir que ce message chiffré
+
+35
+00:02:10,000 --> 00:02:12,000
+Alice dans notre cas, a en fait deux clés.
+
+36
+00:02:12,000 --> 00:02:17,000
+Cette fois ci, elle a une clé privée qu'elle garde pour elle, qu'elle ne fournit jamais à personne,
+
+37
+00:02:17,000 --> 00:02:20,000
+et une clé publique qu'elle fournit puisqu'elle est publique à tout autre personne.
+
+38
+00:02:21,000 --> 00:02:27,000
+Une personne qui souhaite donc chiffrer un message à destination d'Alice va utiliser sa clé publique,
+
+39
+00:02:27,000 --> 00:02:32,000
+comme on le voit ici dans la partie chiffrement, il va chiffrer son message avec la clé publique d'Alice
+
+40
+00:02:32,000 --> 00:02:34,000
+et lui envoyer son message chiffré.
+
+41
+00:02:35,000 --> 00:02:40,000
+Lorsqu'on arrive au déchiffrement, c'est seulement Alice, avec sa clé privée et correspondant à sa
+
+42
+00:02:40,000 --> 00:02:42,000
+clé publique, qui pourra déchiffrer le message chiffré.
+
+43
+00:02:43,000 --> 00:02:45,000
+Ce chiffrement est plus solide.
+
+44
+00:02:45,000 --> 00:02:50,000
+On va dire que le chiffrement symétrique puisque là on a des clés différentes pour chiffrer et pour
+
+45
+00:02:50,000 --> 00:02:51,000
+déchiffrer.
+
+46
+00:02:51,000 --> 00:02:56,000
+Ainsi, si une personne tombe sur une clé publique, eh bien il ne pourra pas déchiffrer avec une clé
+
+47
+00:02:56,000 --> 00:02:57,000
+publique.
+
+48
+00:02:57,000 --> 00:02:59,000
+Il faudra la clé privée correspondante.
+
+49
+00:02:59,000 --> 00:03:04,000
+Cela évite que n'importe quelle autre personne puisse retrouver un message chiffré juste en trouvant
+
+50
+00:03:04,000 --> 00:03:04,000
+la clé.
+
+51
+00:03:05,000 --> 00:03:09,000
+On a également un autre type de chiffrement, plus simple, et c'est celui qui est un peu à l'origine
+
+52
+00:03:09,000 --> 00:03:09,000
+de tout ça.
+
+53
+00:03:10,000 --> 00:03:11,000
+C'est le chiffrement par décalage.
+
+54
+00:03:12,000 --> 00:03:13,000
+On parle par exemple du chiffre de César.
+
+55
+00:03:13,000 --> 00:03:15,000
+Vous en avez peut être déjà entendu parler.
+
+56
+00:03:15,000 --> 00:03:19,000
+On parle aussi de l'algorithme Route treize pour rotation treize.
+
+57
+00:03:19,000 --> 00:03:21,000
+Je vais vous expliquer rapidement comment ça fonctionne.
+
+58
+00:03:21,000 --> 00:03:27,000
+Je suis ici sur le site cryptage org ou on vous explique très bien ce qu est le chiffre de César.
+
+59
+00:03:27,000 --> 00:03:32,000
+En fait vous avez l'alphabet avec les 26 lettres et on les décale de trois rangs.
+
+60
+00:03:33,000 --> 00:03:37,000
+Par exemple, A deviennent des B et devient eux, c'est devient F, et cetera.
+
+61
+00:03:37,000 --> 00:03:42,000
+Du coup, en faisant cette transposition, ce décalage, vous pouvez écrire un message en texte plein.
+
+62
+00:03:42,000 --> 00:03:43,000
+Admettons.
+
+63
+00:03:43,000 --> 00:03:44,000
+Vive les maths!
+
+64
+00:03:45,000 --> 00:03:49,000
+Et en le passant dans cette petite algorithme, vous obtenez ce message chiffré.
+
+65
+00:03:50,000 --> 00:03:54,000
+Bien entendu, il suffit juste de remonter de trois caractères.
+
+66
+00:03:54,000 --> 00:03:55,000
+Vous voyez qu'on a I.
+
+67
+00:03:55,000 --> 00:03:59,000
+Si on remonte de trois un deux trois, on obtient v l.
+
+68
+00:03:59,000 --> 00:04:03,000
+Si on remonte de trois, on obtient un, deux, trois, i, et cetera et donc on obtient.
+
+69
+00:04:03,000 --> 00:04:04,000
+Vive les maths!
+
+70
+00:04:04,000 --> 00:04:07,000
+C'est là dessus qu'on s'est basé pour faire l'algorithme de rotation treize.
+
+71
+00:04:07,000 --> 00:04:09,000
+Ici, il y a treize décalages, tout simplement.
+
+72
+00:04:14,000 --> 00:04:17,000
+Vous voyez que le tact ici semble tout à fait chiffré.
+
+73
+00:04:17,000 --> 00:04:22,000
+Mais bien entendu, si l'on refait l inverse, on remonte de treize caractères.
+
+74
+00:04:22,000 --> 00:04:24,000
+Eh bien on retrouve le tact initial.
+
+75
+00:04:24,000 --> 00:04:28,000
+Donc ce n'est pas un chiffrement à proprement parler puisque à vrai dire, il ne chiffre pas grand chose.
+
+76
+00:04:28,000 --> 00:04:35,000
+On peut tout simplement retrouver le texte et on peut notamment le faire car on sait qu'il y a par exemple
+
+77
+00:04:35,000 --> 00:04:40,000
+en France en français, des fréquences différentes pour chaque lettre de l'alphabet.
+
+78
+00:04:41,000 --> 00:04:47,000
+Vous voyez qu'on utilise principalement le, le A, le S, le T, et cetera Du coup, avec un tel type
+
+79
+00:04:47,000 --> 00:04:52,000
+de chiffrement, on peut se baser sur ce type de graphique et recalculer la fréquence de chaque lettre
+
+80
+00:04:52,000 --> 00:04:57,000
+pour retrouver tout simplement laquelle serait la lettre U, et cetera.
+
+81
+00:04:57,000 --> 00:05:01,000
+Et c'est sans compter le fait qu'on pourrait essayer manuellement de décaler chaque lettre de un, de
+
+82
+00:05:01,000 --> 00:05:05,000
+deux, de trois, de quatre, et cetera jusqu'à trouver un texte qui a un sens.
+
+83
+00:05:07,000 --> 00:05:11,000
+Lorsque je parlais de clés précédemment, je faisais donc référence à toutes les informations.
+
+84
+00:05:11,000 --> 00:05:16,000
+Donc habituellement, c'est juste un petit code, un petit bout, un petit morceau d'informations,
+
+85
+00:05:16,000 --> 00:05:20,000
+de lettres et de chiffres qui permet de réaliser le chiffrement ou le déchiffrement.
+
+86
+00:05:20,000 --> 00:05:25,000
+On parle également d'encodage, c'est à dire qu'on change la représentation d'un texte.
+
+87
+00:05:25,000 --> 00:05:30,000
+Attention, l'encodage n'est pas un chiffrement, c'est comme si on faisait une traduction anglais français.
+
+88
+00:05:31,000 --> 00:05:35,000
+On peut toujours essayer de chiffrer un texte en français et le placer en anglais.
+
+89
+00:05:35,000 --> 00:05:38,000
+Pour ceux qui ne connaissent rien à l'anglais, ça sera sûrement un chiffrement pour eux.
+
+90
+00:05:39,000 --> 00:05:42,000
+Mais avec un traducteur, il replat et repasse très simplement en français.
+
+91
+00:05:43,000 --> 00:05:46,000
+Ça c'est de l'encodage, à ne pas confondre donc avec le chiffrement.
+
+92
+00:05:46,000 --> 00:05:51,000
+Et on a également le hachage qui n'est pas à confondre non plus avec les termes précédents et qui lui
+
+93
+00:05:51,000 --> 00:05:54,000
+génère une empreinte d'une donnée, d'un fichier précis.
+
+94
+00:05:55,000 --> 00:06:00,000
+L'empreinte est beaucoup, beaucoup plus courte que les données en question et on ne peut pas retrouver
+
+95
+00:06:00,000 --> 00:06:02,000
+le fichier avec cette empreinte.
+
+96
+00:06:02,000 --> 00:06:04,000
+C'est donc une opération à sens unique.
+
+97
+00:06:04,000 --> 00:06:06,000
+On fait juste une empreinte d'un fichier.
+
+98
+00:06:07,000 --> 00:06:10,000
+Et c'est notamment utile pour stocker des mots de passe en base de données.
+
+99
+00:06:10,000 --> 00:06:14,000
+On va faire une empreinte du mot de passe et on va stocker cette empreinte.
+
+100
+00:06:14,000 --> 00:06:18,000
+Si quelqu'un tombe sur notre base de données, eh bien il ne récupérera pas notre mot de passe puisqu'il
+
+101
+00:06:18,000 --> 00:06:21,000
+aura juste une empreinte et impossible pour lui de retrouver le mot de passe.
+
+102
+00:06:23,000 --> 00:06:26,000
+Alors vous allez me dire mais comment on fait du coup pour vérifier ce mot de passe?
+
+103
+00:06:26,000 --> 00:06:30,000
+Eh bien, c'est très simple on redemande le mot de passe à l'utilisateur, notamment lorsqu'il doit
+
+104
+00:06:30,000 --> 00:06:35,000
+se connecter au site, et on recalcule la même empreinte de ce mot de passe.
+
+105
+00:06:35,000 --> 00:06:39,000
+Si l'empreinte est égale à celle qui est stockée en base de donnée, et bien plus simplement, c'est
+
+106
+00:06:39,000 --> 00:06:39,000
+le même mot de passe.
+
+107
+00:06:40,000 --> 00:06:43,000
+Si l'empreinte est différente, c'est que le mot de passe donné est différent de celui qui est stocké.
+
+108
+00:06:44,000 --> 00:06:50,000
+Alors je me suis rendu sur le site crypto pw qui permet de faire beaucoup d'opérations comme cela en
+
+109
+00:06:50,000 --> 00:06:55,000
+ligne très facilement et ça me permet de vous donner des exemples sur ce que je viens de dire.
+
+110
+00:06:56,000 --> 00:07:01,000
+Alors je ne vais passer ici sur les fonctions d'encodage comme base 64 qui est très populaire.
+
+111
+00:07:03,000 --> 00:07:08,000
+Vous voyez, c'est comme ce que je disais avant que la traduction, si j'écris bas à 64 jeux chiffres
+
+112
+00:07:08,000 --> 00:07:10,000
+ici, ça devrait plutôt être écrit en code.
+
+113
+00:07:11,000 --> 00:07:13,000
+Vous voyez qu'a priori ça ne signifie rien.
+
+114
+00:07:13,000 --> 00:07:17,000
+C'est comme si on les traduit encore une fois en anglais, le terme base64.
+
+115
+00:07:18,000 --> 00:07:20,000
+Et lorsqu'on le déchiffre, eh bien on retombe dessus.
+
+116
+00:07:20,000 --> 00:07:23,000
+Donc n'importe qui peut taper n'importe quel texte ici.
+
+117
+00:07:25,000 --> 00:07:27,000
+D'encoder le décoder.
+
+118
+00:07:27,000 --> 00:07:30,000
+Il n'y a aucun secret dans les données en question.
+
+119
+00:07:31,000 --> 00:07:36,000
+Inversement, vous avez ici le vrai chiffrement avec une clé à données.
+
+120
+00:07:36,000 --> 00:07:40,000
+Si maintenant je chiffre quelque chose, je vais l'appeler par ici.
+
+121
+00:07:40,000 --> 00:07:42,000
+C'est Allez 256.
+
+122
+00:07:42,000 --> 00:07:48,000
+Vous voyez qu'on a une clé qui nous est donnée en chiffres avec cette clé et on déchiffre avec la clé
+
+123
+00:07:48,000 --> 00:07:52,000
+qui est fournie si on a un jour chiffre et je donne une autre clé.
+
+124
+00:07:52,000 --> 00:07:55,000
+Vous voyez qu'on n'arrive plus à retrouver le message original.
+
+125
+00:07:55,000 --> 00:08:01,000
+Là, on est dans le cœur du chiffrement symétrique ou la clé en question est forcément requise pour
+
+126
+00:08:01,000 --> 00:08:02,000
+déchiffrer notre message.
+
+127
+00:08:03,000 --> 00:08:07,000
+Vous savez également le hachage ici le fameux MD5 ou C.
+
+128
+00:08:07,000 --> 00:08:08,000
+L'empreinte d'un fichier.
+
+129
+00:08:09,000 --> 00:08:11,000
+Donc ça peut être une empreinte d'un seul caractère.
+
+130
+00:08:11,000 --> 00:08:13,000
+Ça peut être une empreinte d'un texte, d'un fichier, et cetera.
+
+131
+00:08:14,000 --> 00:08:16,000
+Et vous voyez que l'empreinte est calculée dynamiquement.
+
+132
+00:08:17,000 --> 00:08:19,000
+On ne peut pas retrouver ce texte via ses empreintes.
+
+133
+00:08:20,000 --> 00:08:25,000
+Sauf si, encore une fois, on a déjà calculé l'empreinte de ce texte et dans ce cas là, on les compare.
+
+134
+00:08:25,000 --> 00:08:29,000
+Et on sait donc que le texte original correspond à l'empreinte en question.
+
+135
+00:08:35,000 --> 00:08:40,000
+Parlons également d'autres concepts de cryptographie dont on parle assez souvent dans ce domaine.
+
+136
+00:08:41,000 --> 00:08:44,000
+Il y a l'histoire de Bob et d'Alice que je vais vous raconter dans un instant.
+
+137
+00:08:45,000 --> 00:08:49,000
+Il y a le tiers de confiance et il y a l'infrastructure à clé publique.
+
+138
+00:08:50,000 --> 00:08:51,000
+Commençons donc par Bob et Alice.
+
+139
+00:08:52,000 --> 00:09:01,000
+C'est un concept créé par l'expert en cryptographie Bruce Schneier qui en fait simplifier les explications
+
+140
+00:09:01,000 --> 00:09:05,000
+en passant par une histoire avec un personnage a.
+
+141
+00:09:05,000 --> 00:09:07,000
+Pour Alice, il y a un personnage B pour Bob.
+
+142
+00:09:09,000 --> 00:09:14,000
+Cela permet de simplifier des explications et de créer un peu des scénarios, notamment en ajoutant
+
+143
+00:09:14,000 --> 00:09:21,000
+des personnages secondaires ici Eve pour Eve, dropping donc pour l'écoute malveillante des communications
+
+144
+00:09:21,000 --> 00:09:23,000
+et Mallory pour malveillant.
+
+145
+00:09:23,000 --> 00:09:27,000
+Alors je voulais juste vous en parler, puisqu'on parle souvent de ces personnages en cryptographie.
+
+146
+00:09:27,000 --> 00:09:28,000
+Et voici donc leurs histoires.
+
+147
+00:09:28,000 --> 00:09:31,000
+Pourquoi on utilise ces prénoms et non pas d'autres prénoms?
+
+148
+00:09:33,000 --> 00:09:34,000
+Parlons du tiers de confiance.
+
+149
+00:09:35,000 --> 00:09:40,000
+Un tiers de confiance est une entité qui est nécessaire pour échanger des clés.
+
+150
+00:09:40,000 --> 00:09:45,000
+Donc rappelez vous du chiffrement à clé publique ou asymétrique, ou on a une clé publique et une clé
+
+151
+00:09:45,000 --> 00:09:46,000
+privée.
+
+152
+00:09:47,000 --> 00:09:53,000
+Si maintenant une personne se fait passer pour Alice et donne sa propre clé publique en indiquant que
+
+153
+00:09:53,000 --> 00:09:58,000
+celle ci est celle d'Alice, et bien la personne va communiquer de façon chiffrée avec une personne
+
+154
+00:09:58,000 --> 00:09:59,000
+qui n'est pas la vraie.
+
+155
+00:09:59,000 --> 00:10:06,000
+Donc il y a un problème ici d'authenticité ou l'on doit s'assurer qu'une personne qui donne sa clé publique
+
+156
+00:10:06,000 --> 00:10:08,000
+est bien celle qu'elle prétend être et pas une autre.
+
+157
+00:10:09,000 --> 00:10:10,000
+Donc voilà, c'est ce que je disais.
+
+158
+00:10:10,000 --> 00:10:14,000
+Comment on fait pour s'assurer que la personne avec laquelle on communique est bien la vraie?
+
+159
+00:10:15,000 --> 00:10:17,000
+Alors il y a plusieurs tiers de confiance.
+
+160
+00:10:17,000 --> 00:10:22,000
+Vous connaissez peut être déjà Verisign, Digitas, Hertz, et cetera Ce sont des services de certification
+
+161
+00:10:22,000 --> 00:10:28,000
+qu'on considère comme étant de confiance, c'est à dire qu'on passe par eux pour valider l'authenticité
+
+162
+00:10:28,000 --> 00:10:29,000
+de telle ou telle entité.
+
+163
+00:10:31,000 --> 00:10:34,000
+Et pour cela, on utilise ce qu'on appelle des certificats.
+
+164
+00:10:34,000 --> 00:10:37,000
+On va voir comment ça fonctionne dans un instant.
+
+165
+00:10:38,000 --> 00:10:41,000
+Parlons d'abord des infrastructures à clé publique.
+
+166
+00:10:41,000 --> 00:10:46,000
+Alors ce sont des infrastructures, donc des moyens, des procédures, des méthodes qui permettent de
+
+167
+00:10:46,000 --> 00:10:50,000
+créer, de gérer, délivrer et révoquer des certificats.
+
+168
+00:10:51,000 --> 00:10:52,000
+Voici en images comment ça fonctionne.
+
+169
+00:10:52,000 --> 00:10:59,000
+Vous avez en bas à gauche Bob, vous avez en bas à droite Alice et en haut au milieu lors l'autorité
+
+170
+00:10:59,000 --> 00:11:02,000
+de certification, le fameux tiers de confiance.
+
+171
+00:11:03,000 --> 00:11:07,000
+Vous voyez ici que tout d'abord, Bob va demander un certificat à l'autorité en question.
+
+172
+00:11:08,000 --> 00:11:12,000
+Ensuite, l'autorité vérifie l'identité de Bob et lui fournit son certificat.
+
+173
+00:11:12,000 --> 00:11:16,000
+Bob peut ensuite utiliser ce certificat et communiquer avec Alice.
+
+174
+00:11:17,000 --> 00:11:21,000
+Alice va d'abord demander à l'autorité de vérifier le certificat de Bob.
+
+175
+00:11:21,000 --> 00:11:23,000
+l'Autorité exécute toutes les vérifications.
+
+176
+00:11:24,000 --> 00:11:25,000
+Est ce que le certificat n'est pas expiré?
+
+177
+00:11:26,000 --> 00:11:27,000
+Est ce qu'il est bien valide?
+
+178
+00:11:27,000 --> 00:11:30,000
+Et cetera et renvoie à Alice la réponse c'est bon.
+
+179
+00:11:30,000 --> 00:11:32,000
+Le certificat est juste et vérifié.
+
+180
+00:11:32,000 --> 00:11:33,000
+Du coup, l'échange peut avoir lieu.
+
+181
+00:11:34,000 --> 00:11:39,000
+Bob est sûr qu'il s'adresse à Alice et Alice est sûre qu'elle s'adresse à Bob si elle a fait l'opération
+
+182
+00:11:39,000 --> 00:11:42,000
+inverse ou elle a montré à Bob son certificat.
+
+183
+00:11:44,000 --> 00:11:49,000
+Alors par rapport à la création d'un certificat, eh bien, on reprend le schéma précédent vous avez
+
+184
+00:11:49,000 --> 00:11:52,000
+Bob, Alice et l'autorité de certification.
+
+185
+00:11:52,000 --> 00:11:56,000
+Chacune de ces entités a une clé publique et une clé privée.
+
+186
+00:11:56,000 --> 00:12:01,000
+Bob va envoyer sa clé publique à l'autorité de certification, Alice également.
+
+187
+00:12:01,000 --> 00:12:02,000
+Donc, c'est ce qu'on disait auparavant.
+
+188
+00:12:03,000 --> 00:12:06,000
+Et voici comment se fait la création de ce certificat.
+
+189
+00:12:06,000 --> 00:12:07,000
+l'Autorité de certification.
+
+190
+00:12:07,000 --> 00:12:12,000
+On va faire ce qu'on appelle un hash, donc avec une fonction de hachage des clés publiques de chacune
+
+191
+00:12:12,000 --> 00:12:16,000
+des entités, donc de la clé publique de bob et de la clé publique d'Alice.
+
+192
+00:12:17,000 --> 00:12:25,000
+l'Autorité va ensuite utiliser sa propre clé privée pour signer ce hash et pour générer donc un nouveau
+
+193
+00:12:25,000 --> 00:12:31,000
+hash certifié qui va être ajouté avec la clé publique de Bob ou avec la clé publique d'Alice pour son
+
+194
+00:12:31,000 --> 00:12:33,000
+propre certificat à elle.
+
+195
+00:12:33,000 --> 00:12:39,000
+De ce fait, et bien l'authenticité est vérifiée puisque c'est la clé privée de l'autorité de certification
+
+196
+00:12:39,000 --> 00:12:41,000
+qui a été utilisée pour signer ces certificats.
+
+197
+00:12:42,000 --> 00:12:47,000
+La génération précise d'un certificat ainsi que la mise en place de tous ces concepts qu'on a vu prend
+
+198
+00:12:47,000 --> 00:12:49,000
+forcément beaucoup de temps et de connaissances techniques.
+
+199
+00:12:49,000 --> 00:12:55,000
+Mais voici d'une manière générale un aperçu de tout ce qui se passe actuellement en cryptographie.
+
+200
+00:12:55,000 --> 00:13:00,000
+Par exemple, sur le Web, vous avez HTTPS qui utilise HTTP avec le protocole TLS.
+
+201
+00:13:01,000 --> 00:13:07,000
+Et bien, il faut savoir que lorsque vous contacter un site sécurisé, votre navigateur a une liste
+
+202
+00:13:07,000 --> 00:13:12,000
+de certificats ou ou en tout cas va demander un certificat si il ne l'a pas, par exemple il va contacter
+
+203
+00:13:12,000 --> 00:13:14,000
+Google, il va récupérer le certificat.
+
+204
+00:13:14,000 --> 00:13:17,000
+Il va lire que c'est bien le serveur de Google à qui on s'adresse.
+
+205
+00:13:18,000 --> 00:13:21,000
+Donc il y a un premier aspect ou on va utiliser les chiffrement à clé publique.
+
+206
+00:13:22,000 --> 00:13:26,000
+Et une fois qu'on a établi l'authenticité du serveur, et bien on fait du chiffrement symétrique qui
+
+207
+00:13:26,000 --> 00:13:30,000
+est plus rapide pour chiffrer les données et les envoyer d'un serveur à l'autre.
+
+208
+00:13:30,000 --> 00:13:35,000
+Donc en somme, on parle de chiffrement asymétrique et de chiffrement symétrique comme deux algorithmes
+
+209
+00:13:35,000 --> 00:13:40,000
+utilisés à part, alors qu'on peut très bien les cumuler et ainsi faire un chiffrement hybride ou mixte,
+
+210
+00:13:40,000 --> 00:13:42,000
+comme c'est le cas avec le Web.
+

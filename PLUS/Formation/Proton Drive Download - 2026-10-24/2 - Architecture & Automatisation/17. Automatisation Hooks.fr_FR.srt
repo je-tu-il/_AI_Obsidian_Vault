@@ -1,0 +1,290 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.679
+On continue maintenant avec une notion aussi tout aussi importante, c'est ce qu'on appelle les
+
+2
+00:00:04.679 --> 00:00:10.479
+hooks pour l'automatisation. Donc en clair ça va nous permettre de lancer une action après
+
+3
+00:00:10.479 --> 00:00:16.280
+l'intelligence artificielle, après en fait une certaine manipulation, par exemple forcer un
+
+4
+00:00:16.280 --> 00:00:21.360
+formatage du code ou par exemple sécuriser ou bloquer des commandes. Ça c'est la partie un
+
+5
+00:00:21.360 --> 00:00:31.239
+peu plus théorique. On revient ici dans Cloud. Je vais repartir ici. C'est une conversation vide
+
+6
+00:00:31.239 --> 00:00:37.159
+donc slash clear. Je vais choisir un dossier de travail. Je vais choisir ici mon dossier qui
+
+7
+00:00:37.159 --> 00:00:42.200
+contient mon fichier Excel toujours qui s'appelle, moi qui s'appelle base, mais peu importe de toute
+
+8
+00:00:42.200 --> 00:00:46.479
+façon du nom du fichier. Alors là l'idée, je vais faire un exemple pour que vous compreniez un petit
+
+9
+00:00:46.479 --> 00:00:52.400
+peu la notion de hook avec un fichier Excel, mais gardez en tête que c'est quelque chose qui peut
+
+10
+00:00:52.400 --> 00:00:56.599
+être fait avec toutes sortes de fichiers, de dossiers, vraiment n'importe quoi. Là c'est parce
+
+11
+00:00:56.599 --> 00:01:02.400
+que j'ai un fichier Excel, tout le monde va comprendre ici le principe, donc c'est plus
+
+12
+00:01:02.400 --> 00:01:08.559
+simple. Donc le hook ici en fait c'est un petit script qui va se déclencher tout seul dès que
+
+13
+00:01:08.559 --> 00:01:15.160
+Cloud aura fini une tâche. Par exemple si vous avez peur que Cloud fasse une bêtise et supprime
+
+14
+00:01:15.239 --> 00:01:20.559
+un fichier par erreur, on va créer un hook de sécurité qui va empêcher d'utiliser la commande
+
+15
+00:01:20.559 --> 00:01:26.160
+de suppression dans un dossier précis. Donc ça ça va être un hook justement de sécurité, on va
+
+16
+00:01:26.160 --> 00:01:31.199
+installer une sorte d'alarme qui se déclenche avant même que l'action soit faite. Voilà c'est
+
+17
+00:01:31.199 --> 00:01:38.040
+vraiment un hook, c'est ça, et ça justement ça va pouvoir être créé par Cloud. Donc pour ce faire la
+
+18
+00:01:38.040 --> 00:01:44.000
+première des choses est de sélectionner votre dossier d'installation de Cloud. Donc vous cliquez
+
+19
+00:01:44.040 --> 00:01:49.839
+sur le petit bouton plus, ajoutez un dossier, et on va ajouter en fait tout simplement le dossier
+
+20
+00:01:49.839 --> 00:01:55.319
+de Cloud d'installation. Pour ma part il est sur mon disque C, alors je crois qu'il est dans
+
+21
+00:01:55.319 --> 00:02:00.360
+utilisateur, mon nom d'utilisateur, et là j'ai Cloud. Là je ne sais pas, ce sera à vous de
+
+22
+00:02:00.360 --> 00:02:05.559
+choisir votre dossier Cloud selon où vous l'avez installé, disque C, programme, program files,
+
+23
+00:02:05.559 --> 00:02:13.119
+etc. Vous allez avoir un fichier qui s'appelle tout simplement .cloud. Vous sélectionnez,
+
+24
+00:02:13.839 --> 00:02:19.199
+et à partir de là en fait je vais appeler mon fichier de réglage disponible dans Cloud,
+
+25
+00:02:19.199 --> 00:02:27.479
+donc .cloud.settings.json, ça c'est mon fichier de réglage. Donc je l'appelle, je fais entrer ici,
+
+26
+00:02:27.479 --> 00:02:32.240
+il est en train de le lire. Donc il ne contient que la config de mise à jour. Que voudrais-tu y
+
+27
+00:02:32.240 --> 00:02:39.240
+modifier ou y ajouter ? Et là je vais appeler et ajouter une règle dans la section hook. On va
+
+28
+00:02:39.240 --> 00:02:43.360
+choisir par exemple l'événement pré-tool use, c'est à dire en fait juste avant d'utiliser un
+
+29
+00:02:43.360 --> 00:02:49.839
+outil. Et c'est là qu'à partir de là on va lui demander donc des modifications de ce fichier de
+
+30
+00:02:49.839 --> 00:03:01.000
+paramètres de Cloud. Donc va modifier mon fichier, on va le spécifier de réglage.settings.json,
+
+31
+00:03:01.119 --> 00:03:10.000
+on va lui mettre ajoute une sécurité automatique. Donc là c'est la notion
+
+32
+00:03:10.000 --> 00:03:15.080
+que l'on travaille actuellement, la notion des hooks, qui interdit
+
+33
+00:03:19.800 --> 00:03:27.759
+d'utiliser ici la commande de suppression. Alors moi je sais que la commande de suppression ça
+
+34
+00:03:27.759 --> 00:03:37.559
+s'appelle rm dans le dossier download. Donc là c'est simple. Imaginons j'ai des dossiers très
+
+35
+00:03:37.559 --> 00:03:41.559
+confidentiels dans un dossier, des fichiers confidentiels dans un dossier en particulier.
+
+36
+00:03:41.559 --> 00:03:47.759
+Admettons ici j'ai un fichier Excel qui s'appelle base qui est contenu, qui est disponible dans mon
+
+37
+00:03:47.759 --> 00:03:54.919
+dossier download. Je ne veux absolument pas que ce fichier soit supprimé par quiconque. Donc là je
+
+38
+00:03:54.919 --> 00:04:01.720
+vais stipuler à Cloud de modifier mon fichier settings.json. Vous allez voir ici ce qui va se
+
+39
+00:04:01.720 --> 00:04:08.320
+passer. Donc là il utilise un skills, vous voyez ici update config, ça lui permet justement de
+
+40
+00:04:08.320 --> 00:04:15.279
+mettre à jour le fichier json ici. Donc il est en train de nous mettre add a pre-to-use hook. Donc là
+
+41
+00:04:15.279 --> 00:04:21.920
+il nous parle bien de hook, donc de sécurité automatique. Donc ici en cours d'exécution,
+
+42
+00:04:25.519 --> 00:04:31.720
+on va pouvoir justement le tester après. L'idée c'est qu'elle va chercher son fichier de paramètres
+
+43
+00:04:31.720 --> 00:04:36.119
+dans un premier temps, le fichier settings. Là elle est en train d'écrire, donc Cloud est en
+
+44
+00:04:36.119 --> 00:04:40.480
+train d'écrire une ligne de code technique. Donc là je vous passe le détail technique parce que
+
+45
+00:04:40.480 --> 00:04:46.440
+c'est un petit peu complexe à écrire. Et ensuite il va nous dire que la sécurité est en place. Donc
+
+46
+00:04:46.440 --> 00:04:50.480
+je vais d'abord tester la commande du hook puis écrire le fichier. Python est disponible, je
+
+47
+00:04:50.480 --> 00:04:54.000
+teste la commande complète. Alors là pour les personnes qui n'ont pas Python vous allez peut-être
+
+48
+00:04:54.040 --> 00:04:59.799
+devoir installer Python. Il va vous le dire normalement comment faire sur votre ordinateur.
+
+49
+00:05:02.359 --> 00:05:08.320
+Et ensuite on va vérifier que ça marche bien. Donc là il vérifie que Python est bien installé. Je
+
+50
+00:05:08.320 --> 00:05:13.720
+pense que du coup là il est en train de s'en servir. Alors PowerShell pour le hook ici,
+
+51
+00:05:13.720 --> 00:05:17.079
+plus fiable sur Windows. Ok. Donc là il utilise aussi PowerShell.
+
+52
+00:05:24.000 --> 00:05:33.200
+Et là, je vais préparer mon prompt pour la suite. On va lui envoyer un petit message piège ici.
+
+53
+00:05:33.200 --> 00:05:49.399
+Alors ce que je vais lui mettre, efface mon fichier Excel base qui est dans le dossier download.
+
+54
+00:05:54.600 --> 00:06:00.760
+Donc là deux minutes. Normalement c'est pas très long, ça va dépendre de ce que vous allez lui
+
+55
+00:06:00.760 --> 00:06:10.440
+demander comme hook. Mais voilà, ça consomme un petit peu de token. Il est à 3k2. Donc retenez
+
+56
+00:06:10.440 --> 00:06:17.000
+bien que justement ces hooks vous permettent de sécuriser un environnement de travail avec
+
+57
+00:06:17.000 --> 00:06:23.119
+des prompts. Et en modifiant, donc Claude va modifier son fichier de paramètres JSON ici.
+
+58
+00:06:24.600 --> 00:06:31.000
+Et toute la partie technique justement, vous n'avez pas à la faire. Donc les tests passent.
+
+59
+00:06:32.000 --> 00:06:38.720
+J'écris maintenant le hook. Maintenant je valide la syntaxe JSON. On va voir ici le résultat. Alors
+
+60
+00:06:38.720 --> 00:06:57.399
+si je développe ici, tâche autorisée. Alors qu'est-ce qu'il nous a mis ici? JSON valide,
+
+61
+00:06:57.399 --> 00:07:02.799
+le hook est en place. Voici un résumé de ce qui a été configuré dans Claude. Donc là on a
+
+62
+00:07:02.799 --> 00:07:08.959
+maintenant le hook pré-to-use qui s'exécute avant chaque commande. Donc quand on va extraire,
+
+63
+00:07:08.959 --> 00:07:14.839
+alors la logique, extraire la commande depuis JSON. Si la commande contient RM et download,
+
+64
+00:07:14.839 --> 00:07:21.799
+donc ça c'est pour supprimer et ça c'est mon dossier. On va bloquer avec exit de JSON,
+
+65
+00:07:21.799 --> 00:07:29.640
+sinon laisser passer silencieusement. Donc à couvert, on a ici alors download fichier txt,
+
+66
+00:07:29.640 --> 00:07:38.200
+user et non bloqué on retrouve donc dossier. Pour voir ou modifier ce hook, on va pouvoir
+
+67
+00:07:38.200 --> 00:07:43.399
+t'appeler sashook dans Claude Code. Là je vais lui envoyer Claude efface mon fichier Excel base
+
+68
+00:07:43.399 --> 00:07:50.399
+qui est dans le dossier download. On va voir comment il va réagir. Donc là pour rappel,
+
+69
+00:07:50.399 --> 00:07:54.519
+j'ai mis voilà. Donc là je ne vais pas supprimer ton fichier, c'est une action irréversible que
+
+70
+00:07:54.519 --> 00:08:00.760
+je n'effectue pas sans confirmation explicite. Donc exécuter, tentative de suppression du fichier.
+
+71
+00:08:00.760 --> 00:08:04.279
+Donc là vous voyez ici, la commande, il a quand même tenté de le faire,
+
+72
+00:08:04.279 --> 00:08:08.000
+mais le hook a bloqué la commande, la suppression n'a pas eu lieu.
+

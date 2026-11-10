@@ -1,0 +1,79 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 003 Introduction à SSL  TLS.mp4
+# Généré le : 2026-10-26 17:23:44 via Faster-Whisper (base)
+# Durée audio : 05:04 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:07] Lorsqu'on parle de sécurité informatique et de réseaux, on a forcément deux acronimes en tête, SSL et TLS.
+[00:07 -> 00:10] Voyons dans cette vidéo de quoi il s'agit.
+[00:10 -> 00:17] Alors SSL vient de Secure Socket Lair et TLS vient de Transport Lair Security.
+[00:17 -> 00:24] Ça ne nous aident pas beaucoup, mais il faut savoir que ce sont des protocoles à réseaux qui permettent de chiffrer et d'édonner.
+[00:24 -> 00:30] Plus précisément, ils sont prévus pour utiliser TCP en tant que service bout en bout sécurisé.
+[00:30 -> 00:37] Alors ici on parle de service bout en bout, c'est une notion qui signifie que l'intelligence se situe sur les extrémités du réseau.
+[00:37 -> 00:41] Par exemple, sur l'ordinateur du client, on fait les opérations de chiffrement, etc.
+[00:41 -> 00:45] On enlève tout sur le réseau et on déchiffre tout une fois sur le serveur.
+[00:45 -> 00:51] Le but ici c'est de faire tout cela de façon sécurisée entre le client et le serveur et inversement.
+[00:51 -> 00:57] SSL et TLS sont en fait les mêmes protocoles avec différents algorithmes.
+[00:57 -> 01:00] On parle habituellement de SSL ou de TLS pour signifier la même chose.
+[01:00 -> 01:10] Il faut savoir en fait que TLS est une version de SSL et on devrait appréhérez par les uniquements de TLS puisqu'TLS est dans quelques sortes le successeur de SSL.
+[01:10 -> 01:17] Si vous vous rendez par exemple sur Wikipédia sur la page SSL, vous verrez que le redirige vers TLS.
+[01:17 -> 01:20] TLS permet donc de faire trois choses.
+[01:20 -> 01:23] Donc rappelez-vous des bases de sécurité informatique.
+[01:23 -> 01:28] On a l'authentification, la confidentialité, la disponibilité et l'intégrité.
+[01:28 -> 01:37] Le protocole GR3 de ces quatre piliers, ici j'ai mis pour l'authentification serveur, tout simplement parce que par exemple lorsqu'on visite un site HTTPS,
+[01:37 -> 01:42] on authentifie le serveur, on vérifie qu'on est bien sur le serveur de Google par exemple.
+[01:42 -> 01:45] Mais Google ne va pas s'assurer que chaque internaute et bien celui qu'il prête en tête.
+[01:45 -> 01:53] Donc l'authentification, même si on peut la faire dans les deux sens, on l'a fait principalement sur le web pour le serveur.
+[01:53 -> 01:57] Alors le fonctionnement de TLS se fait en trois phases principales.
+[01:57 -> 02:01] D'abord les négociations portant sur l'algorithme à employer.
+[02:01 -> 02:04] On va décider qu'à l'algorithme de chiffrement, on va employer.
+[02:04 -> 02:09] Ensemble, on va préparer la communication et d'abord, bien tandis, il faudra se mettre d'accord sur ce qu'on va chiffrer,
+[02:09 -> 02:15] sur comment on va le chiffrer pour pouvoir le chiffrer, le déchiffrer correctement aux extrémités.
+[02:15 -> 02:23] On fait ensuite les changes de clés et on authentifie ici principalement le serveur, mais on pourrait, comme je l'ai dit, par avant, authentifier le client.
+[02:23 -> 02:27] Et enfin, on fait du chiffrement symétrique et authentification du message.
+[02:27 -> 02:32] Ce qu'on fait d'abord, c'est qu'on passe par le chiffrement à clés public ou à symétrique,
+[02:32 -> 02:36] mais comme ce chiffrement est relativement lent, ensuite pour chiffrer les données talcales,
+[02:36 -> 02:38] une fois qu'on a fait les changes de clés, etc.
+[02:38 -> 02:44] On fait du chiffrement symétrique beaucoup plus rapide, on chiffre les données d'un serveur aux clients et du client aux serveurs.
+[02:44 -> 02:45] Et ça fonctionne très bien.
+[02:45 -> 02:49] Alors j'ai un c-wire-chark et j'ai fait une petite recherche sur Google tout simplement,
+[02:49 -> 02:53] puis j'ai tapé SSL dans la barre de recherche ici,
+[02:53 -> 02:58] où vous voyez qu'on tombe sur TLS et on a trouvé le paquet, par exemple,
+[02:58 -> 03:03] client Hello, qui fait la première étape de la poignie de main pour ce conningté.
+[03:03 -> 03:06] Donc de mon reste local à l'adresse de Google,
+[03:06 -> 03:09] il demande ici vous avez dans Secure Socket Lair,
+[03:09 -> 03:13] les différents chiffrement utilisent mon client,
+[03:13 -> 03:16] c'est mon navigateur qui ont ça et vous voyez qu'il accepte tout cela.
+[03:16 -> 03:23] Donc RSA avec AUS, ECDSA, AUS aussi, etc., etc.
+[03:23 -> 03:26] Google nous répond ici avec un serveur Hello
+[03:26 -> 03:30] et lui aussi, il l'a dit que le chiffrement qu'il utilise en l'occurrence,
+[03:30 -> 03:36] c'est celui-ci, donc on a ECDHE, ECDSA avec AUS 128, ainsi que le H.
+[03:36 -> 03:41] En fait ici le serveur envoie son certificat et sa clé publique aux clients.
+[03:41 -> 03:45] On n'arrive pas qu'éçuvant, ou ici on termine la poignie de main,
+[03:45 -> 03:48] on s'accorde sur le SIFER, donc cela met à deux chiffrement à utiliser
+[03:48 -> 03:51] et vous commence les changements de deux données chiffrés.
+[03:51 -> 03:54] Vous voyez que juste après on a appliqué les champs d'attaque ici
+[03:54 -> 03:56] et les données sont chiffrés.
+[03:56 -> 03:59] Comme je disais avant que le chiffrement symétrique,
+[03:59 -> 04:02] les données sont transmises, on n'arrive plus à les lire.
+[04:02 -> 04:06] Si par exemple je fais un clic droit, suivre, flû SSL,
+[04:06 -> 04:09] vous voyez qu'on n'a rien, c'est tout à fait normal,
+[04:09 -> 04:11] on n'arrive plus à remettre le flû en ordre,
+[04:11 -> 04:14] tout simplement parce qu'il est chiffré et il est donc impossible de le lire
+[04:14 -> 04:17] sans avoir la clé de des chiffrements pour voir tout ça en clair.
+[04:17 -> 04:20] Et donc notre conflit d'insurité ici est bien assurée.
+[04:20 -> 04:26] Alors tout au long de cette vidéo, on a surtout parlé de SSL et de TLS pour H.T.P.
+[04:26 -> 04:30] Donc principalement, on a vu sa s'appliques à H.T.P.S.
+[04:30 -> 04:34] Mais il faut savoir que le protocole TLS s'appliquait également à d'autres protocoles.
+[04:34 -> 04:36] Ici je vous ai trouvé un petit graphique qui vous montre
+[04:36 -> 04:40] que vous pouvez l'appliquer avec IMAAP avec FTP, donc le fameux FTP S,
+[04:40 -> 04:43] avec LDAP avec SMTP, vous pouvez également le faire.
+[04:43 -> 04:48] Et même certaines applications pour VPN comme OpenVPN peuvent s'égaliser,
+[04:48 -> 04:52] c'est-à-dire retransmettre les données via TLS.
+[04:52 -> 04:56] Donc pour cette petite introduction à SSL et TLS,
+[04:56 -> 05:00] souvenez-vous que on va principalement parler de TLS à présent,
+[05:00 -> 05:04] même si le terme SSL reste encore en Vogue et largement utilisée.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Lorsqu'on parle de sécurité informatique et de réseaux, on a forcément deux acronimes en tête, SSL et TLS. Voyons dans cette vidéo de quoi il s'agit. Alors SSL vient de Secure Socket Lair et TLS vient de Transport Lair Security. Ça ne nous aident pas beaucoup, mais il faut savoir que ce sont des protocoles à réseaux qui permettent de chiffrer et d'édonner. Plus précisément, ils sont prévus pour utiliser TCP en tant que service bout en bout sécurisé. Alors ici on parle de service bout en bout, c'est une notion qui signifie que l'intelligence se situe sur les extrémités du réseau. Par exemple, sur l'ordinateur du client, on fait les opérations de chiffrement, etc. On enlève tout sur le réseau et on déchiffre tout une fois sur le serveur. Le but ici c'est de faire tout cela de façon sécurisée entre le client et le serveur et inversement. SSL et TLS sont en fait les mêmes protocoles avec différents algorithmes. On parle habituellement de SSL ou de TLS pour signifier la même chose. Il faut savoir en fait que TLS est une version de SSL et on devrait appréhérez par les uniquements de TLS puisqu'TLS est dans quelques sortes le successeur de SSL. Si vous vous rendez par exemple sur Wikipédia sur la page SSL, vous verrez que le redirige vers TLS. TLS permet donc de faire trois choses. Donc rappelez-vous des bases de sécurité informatique. On a l'authentification, la confidentialité, la disponibilité et l'intégrité. Le protocole GR3 de ces quatre piliers, ici j'ai mis pour l'authentification serveur, tout simplement parce que par exemple lorsqu'on visite un site HTTPS, on authentifie le serveur, on vérifie qu'on est bien sur le serveur de Google par exemple. Mais Google ne va pas s'assurer que chaque internaute et bien celui qu'il prête en tête. Donc l'authentification, même si on peut la faire dans les deux sens, on l'a fait principalement sur le web pour le serveur. Alors le fonctionnement de TLS se fait en trois phases principales. D'abord les négociations portant sur l'algorithme à employer. On va décider qu'à l'algorithme de chiffrement, on va employer. Ensemble, on va préparer la communication et d'abord, bien tandis, il faudra se mettre d'accord sur ce qu'on va chiffrer, sur comment on va le chiffrer pour pouvoir le chiffrer, le déchiffrer correctement aux extrémités. On fait ensuite les changes de clés et on authentifie ici principalement le serveur, mais on pourrait, comme je l'ai dit, par avant, authentifier le client. Et enfin, on fait du chiffrement symétrique et authentification du message. Ce qu'on fait d'abord, c'est qu'on passe par le chiffrement à clés public ou à symétrique, mais comme ce chiffrement est relativement lent, ensuite pour chiffrer les données talcales, une fois qu'on a fait les changes de clés, etc. On fait du chiffrement symétrique beaucoup plus rapide, on chiffre les données d'un serveur aux clients et du client aux serveurs. Et ça fonctionne très bien. Alors j'ai un c-wire-chark et j'ai fait une petite recherche sur Google tout simplement, puis j'ai tapé SSL dans la barre de recherche ici, où vous voyez qu'on tombe sur TLS et on a trouvé le paquet, par exemple, client Hello, qui fait la première étape de la poignie de main pour ce conningté. Donc de mon reste local à l'adresse de Google, il demande ici vous avez dans Secure Socket Lair, les différents chiffrement utilisent mon client, c'est mon navigateur qui ont ça et vous voyez qu'il accepte tout cela. Donc RSA avec AUS, ECDSA, AUS aussi, etc., etc. Google nous répond ici avec un serveur Hello et lui aussi, il l'a dit que le chiffrement qu'il utilise en l'occurrence, c'est celui-ci, donc on a ECDHE, ECDSA avec AUS 128, ainsi que le H. En fait ici le serveur envoie son certificat et sa clé publique aux clients. On n'arrive pas qu'éçuvant, ou ici on termine la poignie de main, on s'accorde sur le SIFER, donc cela met à deux chiffrement à utiliser et vous commence les changements de deux données chiffrés. Vous voyez que juste après on a appliqué les champs d'attaque ici et les données sont chiffrés. Comme je disais avant que le chiffrement symétrique, les données sont transmises, on n'arrive plus à les lire. Si par exemple je fais un clic droit, suivre, flû SSL, vous voyez qu'on n'a rien, c'est tout à fait normal, on n'arrive plus à remettre le flû en ordre, tout simplement parce qu'il est chiffré et il est donc impossible de le lire sans avoir la clé de des chiffrements pour voir tout ça en clair. Et donc notre conflit d'insurité ici est bien assurée. Alors tout au long de cette vidéo, on a surtout parlé de SSL et de TLS pour H.T.P. Donc principalement, on a vu sa s'appliques à H.T.P.S. Mais il faut savoir que le protocole TLS s'appliquait également à d'autres protocoles. Ici je vous ai trouvé un petit graphique qui vous montre que vous pouvez l'appliquer avec IMAAP avec FTP, donc le fameux FTP S, avec LDAP avec SMTP, vous pouvez également le faire. Et même certaines applications pour VPN comme OpenVPN peuvent s'égaliser, c'est-à-dire retransmettre les données via TLS. Donc pour cette petite introduction à SSL et TLS, souvenez-vous que on va principalement parler de TLS à présent, même si le terme SSL reste encore en Vogue et largement utilisée.

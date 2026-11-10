@@ -1,0 +1,93 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 27. Initialisation du projet.mp4
+# Généré le : 2026-10-26 16:17:05 via Faster-Whisper (base)
+# Durée audio : 04:43 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Donc il y a deux raisons, majeure technique à ça.
+[00:04 -> 00:07] Donc la première ce sont les menus interactifs.
+[00:07 -> 00:12] En fait la création d'un projet va nous afficher un menu avec des questions.
+[00:12 -> 00:15] Oui ou non, où il va falloir utiliser des fêches de clavier.
+[00:15 -> 00:21] Et les assistants en ligne de commande comme Claude vont gérer plutôt mal en fait ces sous-menus interactifs
+[00:21 -> 00:23] qui risquent parfois de bloquer.
+[00:23 -> 00:26] Je dis bien parfois parce que c'est de moins en moins vrai.
+[00:27 -> 00:32] On a aussi une question de contexte en fait Claude est conçu pour analyser le dossier dans lequel il va se trouver.
+[00:32 -> 00:34] Si on le lance maintenant,
+[00:34 -> 00:38] donc il va se canner plutôt des documents personnelles, des images, des téléchargements etc.
+[00:38 -> 00:40] Ça va polluer un petit peu sa mémoire et la ralentir.
+[00:40 -> 00:44] Donc c'est pourquoi c'est beaucoup plus propre de créer notre dossier de projet d'abord
+[00:44 -> 00:51] et d'y entrer ensuite et de réveiller Claude uniquement une fois qu'on nous me somme à l'intérieur du projet.
+[00:51 -> 00:53] Donc dans Visual Studio Code,
+[00:54 -> 00:58] la première manipulation ici a effectué c'est d'ouvrir le terminal.
+[00:58 -> 01:01] Donc dans le menu, vous allez avoir tout simplement ici écrit terminal,
+[01:01 -> 01:06] mu terminal et on va commencer ici par envoyer notre première instruction.
+[01:06 -> 01:09] Donc je vais taper et je vous explique ici.
+[01:09 -> 01:14] Donc Npx Crate, Next App, Arbase,
+[01:14 -> 01:19] la test, Mon Dashboard, Perso.
+[01:19 -> 01:24] Donc dans l'explication ici, Npx en fait c'est l'outil inclué avec node Gs.
+[01:24 -> 01:28] C'est ce que vous avez, est ce que nous avons ici installé au début,
+[01:28 -> 01:32] il va servir à exécuter un programme temporairement depuis internet.
+[01:32 -> 01:38] Crate, Next App, ça va être le nom du programme qui va construire notre gimme et notre maison préfabricé.
+[01:38 -> 01:44] La test ici c'est pour garantir qu'on télécharge toujours les dernières versions disponibles.
+[01:44 -> 01:46] Donc les dernières versions disponibles.
+[01:46 -> 01:48] Et ensuite le nom du projet.
+[01:48 -> 01:50] En fait ça va être le nom du dossier ici.
+[01:50 -> 01:53] Donc dans cette formation, nous allons construire un petit tableau de bord personnel.
+[01:53 -> 02:00] Donc un outil très pratique pour afficher tout ce qui est pas en touch du jour, notre personnel, etc.
+[02:00 -> 02:02] Donc là je vais pouvoir cliquer sur Entrée.
+[02:02 -> 02:03] On a un petit message.
+[02:03 -> 02:06] Donc là on va pouvoir cliquer oui, utiliser les paramètres par défaut.
+[02:06 -> 02:13] Et tout ici les différents frameworks et tous les configurations sont en train de s'installer
+[02:13 -> 02:16] dans le dossier que nous venons de créer.
+[02:21 -> 02:24] Et maintenant une fois que vous avez le message succès,
+[02:25 -> 02:29] il nous reste une petite dernière instruction à envoyer,
+[02:29 -> 02:34] à savoir qu'ici notre terminal est toujours à l'extérieur en fait de ce dossier.
+[02:34 -> 02:35] Donc ce nouveau dossier.
+[02:35 -> 02:39] Donc on doit lui dire d'y entrer puis d'ouvrir notre éditeur.
+[02:39 -> 02:43] Donc pour se faire, on va entrer dans le dossier.
+[02:43 -> 02:45] Donc on va taper CD,
+[02:45 -> 02:46] Mondage Board Person,
+[02:46 -> 02:48] Mondage Board Person qui est le nom de Mondossier.
+[02:48 -> 02:51] Donc attention ici si vous avez mis un autre nom de dossier.
+[02:51 -> 02:55] Là pareil, c'est un nom vous pouvez lui donner de votre côté.
+[02:55 -> 02:57] Là vous allez devoir spécifier ce nom en question.
+[02:57 -> 03:02] CD ça veut dire Change Directory, c'est changer de répertoire.
+[03:02 -> 03:06] En fait pour lui dire de franchir la porte ou simplement de notre dossier.
+[03:06 -> 03:07] Nous voilà maintenant dedans.
+[03:07 -> 03:10] Et on va pouvoir ouvrir visual studio code
+[03:10 -> 03:15] spécifiquement dans ce dossier pour bien être résolé dans ce projet.
+[03:15 -> 03:16] Donc on va taper code.
+[03:16 -> 03:18] Point.
+[03:18 -> 03:21] Et ici vous allez avoir donc une nouvelle fenêtre
+[03:21 -> 03:26] qui va s'ouvrir avec toutes les fichiers
+[03:26 -> 03:28] en fait de ce projet en question.
+[03:28 -> 03:35] Donc nous voilà donc on va pouvoir cliquer ici sur oui.
+[03:35 -> 03:38] Donc je autorise ici.
+[03:38 -> 03:41] Et on se retrouve voilà ici dans les dossiers spécifiques
+[03:41 -> 03:44] en fait de l'application que nous venons de créer.
+[03:44 -> 03:47] Donc avec ici tous les fichiers de base.
+[03:47 -> 03:53] Donc vous avez vu maintenant que le terminal a disparu
+[03:53 -> 03:54] dans cette...
+[03:54 -> 03:55] Donc c'est de nouvelles fenêtres.
+[03:55 -> 03:58] Ah je vais juste mieux grandir un petit peu ici.
+[03:58 -> 03:59] Donc c'est normal.
+[03:59 -> 04:03] En fait vu qu'il visualise studio ouvert ici une nouvelle fenêtre.
+[04:03 -> 04:05] Vous allez reclication de terminal,
+[04:05 -> 04:07] ni où terminal ici.
+[04:07 -> 04:09] Vous allez avoir ici le panneau qui s'ouvre.
+[04:09 -> 04:12] Alors je vais fermer à droite le chat ici.
+[04:12 -> 04:13] On pourra régler ici.
+[04:13 -> 04:16] Vous pouvez régler un petit peu la largeur de vos différents paramètres.
+[04:16 -> 04:18] Hop comme ceci celui-là.
+[04:18 -> 04:20] Alors je vais fermer les deux.
+[04:20 -> 04:22] On va ouvrir que un seul ici.
+[04:22 -> 04:25] Et vous voyez ici par défaut.
+[04:25 -> 04:30] En fait il va pointer directement vers le bon dossier.
+[04:30 -> 04:34] Donc dans la prochaine vidéo, on va voir ensemble
+[04:34 -> 04:36] et on va pouvoir justement taper la commande
+[04:36 -> 04:39] pour réveiller Claude à l'intérieur de cette propre espace
+[04:39 -> 04:43] et commencer à discuter avec lui pour développer notre application.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Donc il y a deux raisons, majeure technique à ça. Donc la première ce sont les menus interactifs. En fait la création d'un projet va nous afficher un menu avec des questions. Oui ou non, où il va falloir utiliser des fêches de clavier. Et les assistants en ligne de commande comme Claude vont gérer plutôt mal en fait ces sous-menus interactifs qui risquent parfois de bloquer. Je dis bien parfois parce que c'est de moins en moins vrai. On a aussi une question de contexte en fait Claude est conçu pour analyser le dossier dans lequel il va se trouver. Si on le lance maintenant, donc il va se canner plutôt des documents personnelles, des images, des téléchargements etc. Ça va polluer un petit peu sa mémoire et la ralentir. Donc c'est pourquoi c'est beaucoup plus propre de créer notre dossier de projet d'abord et d'y entrer ensuite et de réveiller Claude uniquement une fois qu'on nous me somme à l'intérieur du projet. Donc dans Visual Studio Code, la première manipulation ici a effectué c'est d'ouvrir le terminal. Donc dans le menu, vous allez avoir tout simplement ici écrit terminal, mu terminal et on va commencer ici par envoyer notre première instruction. Donc je vais taper et je vous explique ici. Donc Npx Crate, Next App, Arbase, la test, Mon Dashboard, Perso. Donc dans l'explication ici, Npx en fait c'est l'outil inclué avec node Gs. C'est ce que vous avez, est ce que nous avons ici installé au début, il va servir à exécuter un programme temporairement depuis internet. Crate, Next App, ça va être le nom du programme qui va construire notre gimme et notre maison préfabricé. La test ici c'est pour garantir qu'on télécharge toujours les dernières versions disponibles. Donc les dernières versions disponibles. Et ensuite le nom du projet. En fait ça va être le nom du dossier ici. Donc dans cette formation, nous allons construire un petit tableau de bord personnel. Donc un outil très pratique pour afficher tout ce qui est pas en touch du jour, notre personnel, etc. Donc là je vais pouvoir cliquer sur Entrée. On a un petit message. Donc là on va pouvoir cliquer oui, utiliser les paramètres par défaut. Et tout ici les différents frameworks et tous les configurations sont en train de s'installer dans le dossier que nous venons de créer. Et maintenant une fois que vous avez le message succès, il nous reste une petite dernière instruction à envoyer, à savoir qu'ici notre terminal est toujours à l'extérieur en fait de ce dossier. Donc ce nouveau dossier. Donc on doit lui dire d'y entrer puis d'ouvrir notre éditeur. Donc pour se faire, on va entrer dans le dossier. Donc on va taper CD, Mondage Board Person, Mondage Board Person qui est le nom de Mondossier. Donc attention ici si vous avez mis un autre nom de dossier. Là pareil, c'est un nom vous pouvez lui donner de votre côté. Là vous allez devoir spécifier ce nom en question. CD ça veut dire Change Directory, c'est changer de répertoire. En fait pour lui dire de franchir la porte ou simplement de notre dossier. Nous voilà maintenant dedans. Et on va pouvoir ouvrir visual studio code spécifiquement dans ce dossier pour bien être résolé dans ce projet. Donc on va taper code. Point. Et ici vous allez avoir donc une nouvelle fenêtre qui va s'ouvrir avec toutes les fichiers en fait de ce projet en question. Donc nous voilà donc on va pouvoir cliquer ici sur oui. Donc je autorise ici. Et on se retrouve voilà ici dans les dossiers spécifiques en fait de l'application que nous venons de créer. Donc avec ici tous les fichiers de base. Donc vous avez vu maintenant que le terminal a disparu dans cette... Donc c'est de nouvelles fenêtres. Ah je vais juste mieux grandir un petit peu ici. Donc c'est normal. En fait vu qu'il visualise studio ouvert ici une nouvelle fenêtre. Vous allez reclication de terminal, ni où terminal ici. Vous allez avoir ici le panneau qui s'ouvre. Alors je vais fermer à droite le chat ici. On pourra régler ici. Vous pouvez régler un petit peu la largeur de vos différents paramètres. Hop comme ceci celui-là. Alors je vais fermer les deux. On va ouvrir que un seul ici. Et vous voyez ici par défaut. En fait il va pointer directement vers le bon dossier. Donc dans la prochaine vidéo, on va voir ensemble et on va pouvoir justement taper la commande pour réveiller Claude à l'intérieur de cette propre espace et commencer à discuter avec lui pour développer notre application.

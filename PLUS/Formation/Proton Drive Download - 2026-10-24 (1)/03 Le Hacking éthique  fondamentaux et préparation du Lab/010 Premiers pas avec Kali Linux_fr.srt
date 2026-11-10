@@ -1,0 +1,556 @@
+1
+00:00:00,000 --> 00:00:05,000
+Dans la partie qui suit, je vous propose de prendre en main Kali Linux et notamment avec la toute dernière
+
+2
+00:00:05,000 --> 00:00:06,000
+version XFCE.
+
+3
+00:00:06,000 --> 00:00:13,000
+Pour rappel, Kali utilisait l'environnement de bureau GNOME dans les versions 2019 et inférieur et
+
+4
+00:00:13,000 --> 00:00:16,000
+depuis il est basé sur XFCE.
+
+5
+00:00:16,000 --> 00:00:21,000
+Comme vous le voyez en ce moment même sur votre écran, il y a donc eu quelques changements, même si
+
+6
+00:00:21,000 --> 00:00:26,000
+de façon générale, cela ne change pas au niveau des commandes, au niveau des outils utilisés ou quoi
+
+7
+00:00:26,000 --> 00:00:28,000
+que ce soit d'autre que nous voyons dans le cours.
+
+8
+00:00:28,000 --> 00:00:34,000
+Et à ce sujet là, si jamais mon écran Kali n'est pas le même durant tout le long du cours, et bien
+
+9
+00:00:34,000 --> 00:00:35,000
+c'est normal.
+
+10
+00:00:35,000 --> 00:00:39,000
+J'utilise plusieurs versions, j'ai fait le cours sur plusieurs mois et même plusieurs années.
+
+11
+00:00:39,000 --> 00:00:43,000
+Mais rassurez vous, les outils, les commandes que nous utiliserons fonctionneront, peu importe le
+
+12
+00:00:43,000 --> 00:00:44,000
+système.
+
+13
+00:00:44,000 --> 00:00:49,000
+Je vous fais quand même cette vidéo et ces vidéos pour prendre en main Kali Linux pour apprendre un
+
+14
+00:00:49,000 --> 00:00:51,000
+petit peu mieux comment utiliser les systèmes Linux.
+
+15
+00:00:51,000 --> 00:00:56,000
+Si vous avez déjà l'habitude avec Ubuntu, Debian ou autre, et bien ce ne sera peut être qu'un rappel
+
+16
+00:00:56,000 --> 00:01:01,000
+pour vous, mais si vous débutez complètement, je vous propose de les suivre attentivement et de pratiquer
+
+17
+00:01:01,000 --> 00:01:02,000
+en même temps.
+
+18
+00:01:02,000 --> 00:01:02,000
+De votre côté.
+
+19
+00:01:02,000 --> 00:01:06,000
+Vous verrez, vous serez un petit peu plus à l'aise avec les systèmes Linux.
+
+20
+00:01:06,000 --> 00:01:07,000
+Bien assez parlé.
+
+21
+00:01:07,000 --> 00:01:13,000
+Vous voyez donc l'interface qui a en haut une barre noire ici, qui est une barre de menu, une barre
+
+22
+00:01:13,000 --> 00:01:17,000
+d'outils et qui vous permet d'accéder à plusieurs icônes de façon rapide.
+
+23
+00:01:17,000 --> 00:01:18,000
+Vous avez bien entendu l'heure.
+
+24
+00:01:18,000 --> 00:01:24,000
+Ici, vous avez les connexions réseau, les options pour le son, les notifications avec le mode ne
+
+25
+00:01:24,000 --> 00:01:27,000
+pas déranger pour ne pas avoir des notifications d'applications.
+
+26
+00:01:27,000 --> 00:01:29,000
+Vous avez ici le mode présentation.
+
+27
+00:01:29,000 --> 00:01:33,000
+Celui là, il est pratique si jamais vous ne voulez pas que votre écran se mette en veille par exemple,
+
+28
+00:01:33,000 --> 00:01:35,000
+il sera toujours allumé.
+
+29
+00:01:35,000 --> 00:01:39,000
+C'est pratique pour ne pas avoir à donner son mot de passe toutes les cinq ou dix minutes.
+
+30
+00:01:39,000 --> 00:01:44,000
+Vous avez bien sûr l'option pour verrouiller la session et ici la possibilité de redémarrer, la machine,
+
+31
+00:01:44,000 --> 00:01:47,000
+de l'éteindre ou encore de changer d'utilisateur.
+
+32
+00:01:48,000 --> 00:01:54,000
+Du côté gauche de cette barre, vous avez le menu Kali classique avec toutes les applications dont on
+
+33
+00:01:54,000 --> 00:01:56,000
+parlera pour la plupart d'entre elles.
+
+34
+00:01:56,000 --> 00:02:00,000
+À travers ce cours, on a également la possibilité de rechercher quelque chose ici.
+
+35
+00:02:00,000 --> 00:02:05,000
+On a ici la possibilité de réduire toutes les fenêtres, d'arriver sur le bureau en quelque.
+
+36
+00:02:05,000 --> 00:02:11,000
+En quelque sorte, on a le dossier personnel qu'on peut ouvrir en cliquant sur Ouvrir le dossier.
+
+37
+00:02:11,000 --> 00:02:18,000
+On est ici dans le chemin slash root avec les divers dossiers qui sont présents dans ce chemin.
+
+38
+00:02:18,000 --> 00:02:22,000
+On parlera un petit peu plus tard de cette architecture de fichiers Linux.
+
+39
+00:02:22,000 --> 00:02:23,000
+Je vais refermer ceci.
+
+40
+00:02:24,000 --> 00:02:28,000
+Vous avez également le terminal, C'est ce qu'on avait déjà vu dans la vidéo précédente.
+
+41
+00:02:28,000 --> 00:02:32,000
+Vous pouvez également l'ouvrir avec le raccourci clavier Control alt t.
+
+42
+00:02:33,000 --> 00:02:36,000
+Je vais le laisser ouvert pour l'instant parce que tout de suite en reparler.
+
+43
+00:02:36,000 --> 00:02:37,000
+Vous avez ici les espaces de travail.
+
+44
+00:02:37,000 --> 00:02:42,000
+Vous en avez deux par défaut et vous voyez ici en petit les fenêtres qu'il contient.
+
+45
+00:02:42,000 --> 00:02:45,000
+En l'occurrence, ce carré gris, c'est mon terminal.
+
+46
+00:02:45,000 --> 00:02:46,000
+Regardez si je le bouge.
+
+47
+00:02:47,000 --> 00:02:49,000
+Vous voyez qu'il bouge en même temps dans la petite fenêtre.
+
+48
+00:02:49,000 --> 00:02:50,000
+C'est pour y voir plus clair.
+
+49
+00:02:50,000 --> 00:02:52,000
+Où est ce que nous sommes?
+
+50
+00:02:52,000 --> 00:02:54,000
+Qu'est ce qu'il y a comme fenêtre dans l'espace de travail courant?
+
+51
+00:02:54,000 --> 00:02:57,000
+Et ici, la case vide, c'est le deuxième espace de travail.
+
+52
+00:02:57,000 --> 00:03:02,000
+En l'occurrence, ici, je peux ouvrir un répertoire, le mettre par exemple là, et vous voyez que
+
+53
+00:03:02,000 --> 00:03:04,000
+je peux basculer d'un espace à l'autre.
+
+54
+00:03:04,000 --> 00:03:08,000
+C'est pratique pour si jamais vous avez beaucoup de fenêtres ouvertes, etc.
+
+55
+00:03:08,000 --> 00:03:13,000
+C'est vraiment quelque chose utile du point de vue accessibilité, mais qui ne changera rien concernant
+
+56
+00:03:13,000 --> 00:03:13,000
+ce cours.
+
+57
+00:03:14,000 --> 00:03:20,000
+Je referme ceci, je retourne dans mon espace de travail numéro un et ici, au milieu de l'écran, vous
+
+58
+00:03:20,000 --> 00:03:21,000
+aurez des fenêtres actives.
+
+59
+00:03:21,000 --> 00:03:24,000
+En l'occurrence, j'ai mon terminal qui s'est ouvert ici.
+
+60
+00:03:24,000 --> 00:03:26,000
+Cette barre d'outils est dynamique.
+
+61
+00:03:26,000 --> 00:03:31,000
+Par exemple, si je clique sur l'heure, je fais un clic droit plus particulièrement et je me rends
+
+62
+00:03:31,000 --> 00:03:31,000
+dans Propriétés.
+
+63
+00:03:31,000 --> 00:03:39,000
+Je peux changer les propriétés de ce petit widget horloge et notamment je peux changer le format pour
+
+64
+00:03:39,000 --> 00:03:43,000
+le mettre en heure française ou en format français, peu importe.
+
+65
+00:03:43,000 --> 00:03:46,000
+Je peux par exemple mettre ici l'heure comme ceci.
+
+66
+00:03:47,000 --> 00:03:49,000
+Le fuseau horaire, vous pouvez l'ajouter ici.
+
+67
+00:03:49,000 --> 00:03:54,000
+Vous pouvez changer également le type d'affichage, numérique, LCD, etc.
+
+68
+00:03:54,000 --> 00:03:59,000
+On va laisser ça Comme c'était de façon standard, vous avez vous avez également la possibilité de retirer
+
+69
+00:03:59,000 --> 00:04:01,000
+ou d'ajouter des éléments à cette barre d'outils.
+
+70
+00:04:01,000 --> 00:04:05,000
+Si vous faites un clic droit dessus, peu importe où vous pouvez vous rendre dans Tableau de bord,
+
+71
+00:04:05,000 --> 00:04:11,000
+ajouter de nouveaux éléments et ici vous voyez les éléments que vous pouvez ajouter à votre barre d'outils.
+
+72
+00:04:11,000 --> 00:04:15,000
+Alors par exemple, si je descends, vous voyez qu'on peut mettre une horloge.
+
+73
+00:04:15,000 --> 00:04:18,000
+On peut mettre par exemple la météo.
+
+74
+00:04:18,000 --> 00:04:20,000
+Je vais cliquer sur Ajouter.
+
+75
+00:04:20,000 --> 00:04:24,000
+On a également le moniteur de la charge système par exemple, moniteur réseau.
+
+76
+00:04:24,000 --> 00:04:29,000
+Également des notes pour vos petites notes comme on vous dit, et vous voyez que tout ceci s'affiche
+
+77
+00:04:29,000 --> 00:04:32,000
+par défaut à droite à la fin de cette barre d'outils.
+
+78
+00:04:32,000 --> 00:04:35,000
+Mais on peut les déplacer en faisant un clic droit déplacer.
+
+79
+00:04:35,000 --> 00:04:40,000
+Et vous voyez que dans ce cas là, on l'aura attaché à notre curseur et on peut par exemple le mettre
+
+80
+00:04:40,000 --> 00:04:41,000
+ici.
+
+81
+00:04:41,000 --> 00:04:43,000
+Alors, vous voyez, j'ai mis ceci à cet endroit.
+
+82
+00:04:43,000 --> 00:04:47,000
+Ici, on a la charge CPU, la charge mémoire RAM, la charge swap.
+
+83
+00:04:47,000 --> 00:04:48,000
+On ne va pas grand chose.
+
+84
+00:04:48,000 --> 00:04:54,000
+C'est les petits graphiques ici qui vont plus ou moins changer en fonction de la charge système.
+
+85
+00:04:54,000 --> 00:05:00,000
+Pour le supprimer, on peut faire un clic droit et supprimer puis accepter et vous voyez que ça disparaît.
+
+86
+00:05:01,000 --> 00:05:03,000
+Alors est ce que ma météo est arrivée ou pas?
+
+87
+00:05:04,000 --> 00:05:06,000
+Je dois définir un emplacement, donc je vais faire un clic droit.
+
+88
+00:05:06,000 --> 00:05:12,000
+Propriétés Et ici vous voyez qu'on peut définir un emplacement de votre choix.
+
+89
+00:05:12,000 --> 00:05:14,000
+Alors par défaut ici, il m'a mis France.
+
+90
+00:05:14,000 --> 00:05:18,000
+Très bien, on va laisser comme ça, on peut changer les unités, etc.
+
+91
+00:05:18,000 --> 00:05:20,000
+Mais tout a été fait correctement a priori.
+
+92
+00:05:20,000 --> 00:05:26,000
+Et vous voyez la température actuelle avec même des informations sur le vent, la pression, le brouillard,
+
+93
+00:05:26,000 --> 00:05:27,000
+etc.
+
+94
+00:05:27,000 --> 00:05:32,000
+Bien sûr, comme je le disais auparavant, c'est pas spécialement utile du point de vue hacking, mais
+
+95
+00:05:32,000 --> 00:05:35,000
+vous voyez que la barre est très dynamique et très pratique.
+
+96
+00:05:35,000 --> 00:05:40,000
+Si jamais vous voulez utiliser Colinux de façon un peu plus avancée que juste dans le cadre des tests
+
+97
+00:05:40,000 --> 00:05:42,000
+de pénétration que nous verrons dans ce cours.
+
+98
+00:05:42,000 --> 00:05:47,000
+Toujours concernant notre interface, vous avez des icônes par défaut sur le bureau avec le système
+
+99
+00:05:47,000 --> 00:05:52,000
+de fichiers qui vous permet d'arriver directement à la racine qui est slash et qui contient tous les
+
+100
+00:05:52,000 --> 00:05:58,000
+dossiers et sous dossiers et fichiers bien sûr de la machine Linux.
+
+101
+00:05:58,000 --> 00:06:03,000
+Vous y retrouvez le fameux dossier root avec la petite maison, car c'est notre dossier personnel qui
+
+102
+00:06:03,000 --> 00:06:09,000
+contient, comme dans Windows d'ailleurs, les documents classiques avec musique, etc.
+
+103
+00:06:09,000 --> 00:06:15,000
+Le bureau également et vous avez un raccourci vers ce même dossier personnel en cliquant directement
+
+104
+00:06:15,000 --> 00:06:17,000
+sur Répertoire personnel.
+
+105
+00:06:17,000 --> 00:06:22,000
+Pour finir avec tout cela, je vais vous montrer les différents paramètres que vous pouvez changer dans
+
+106
+00:06:22,000 --> 00:06:22,000
+Kali.
+
+107
+00:06:22,000 --> 00:06:29,000
+Pour cela, vous pouvez vous rendre dans le menu avec le petit carré de l'icône Kali ici et puis dans
+
+108
+00:06:29,000 --> 00:06:30,000
+l'icône de réglages.
+
+109
+00:06:30,000 --> 00:06:35,000
+Et voici donc la fenêtre des paramètres où là encore, vous pouvez changer ce que vous voulez, notamment
+
+110
+00:06:35,000 --> 00:06:42,000
+du point de vue apparence si vous voulez, Kali au format clair ou plutôt au format Windows dix, etc.
+
+111
+00:06:42,000 --> 00:06:45,000
+Alors moi je préfère le mode dark.
+
+112
+00:06:45,000 --> 00:06:48,000
+Vous avez également la possibilité de changer la police.
+
+113
+00:06:48,000 --> 00:06:51,000
+Si vous préférez une police comme celle ci, libre à vous de la changer.
+
+114
+00:06:51,000 --> 00:06:55,000
+Ça c'est vraiment des paramètres à peaufiner, C'est selon ce que vous préférez.
+
+115
+00:06:55,000 --> 00:07:00,000
+Vous avez tous les paramètres en dessous pour retourner sur le menu principal.
+
+116
+00:07:00,000 --> 00:07:03,000
+Vous avez ici la possibilité d'ajouter ou de supprimer des espaces de travail.
+
+117
+00:07:03,000 --> 00:07:06,000
+Rappelez vous, c'était nos petits espaces qu'on avait ici.
+
+118
+00:07:09,000 --> 00:07:14,000
+Vous avez le tableau de bord gestion, l'alimentation pour tout ce qui est gestion des paramètres de
+
+119
+00:07:14,000 --> 00:07:16,000
+mise en veille, de verrouillage de la session.
+
+120
+00:07:16,000 --> 00:07:21,000
+Vous avez les paramètres clavier qu'on avait déjà vu, vous avez les paramètres d'affichage, etc.
+
+121
+00:07:22,000 --> 00:07:25,000
+Libre à vous de regarder un petit peu tout ce qu'il y a là dessus.
+
+122
+00:07:25,000 --> 00:07:30,000
+C'est vraiment du point de vue utilisateur pur et dur à ce niveau là, on ne touche pas vraiment au
+
+123
+00:07:30,000 --> 00:07:35,000
+système, mais dans les vidéos prochaines, on va parler de ce terminal et voir tout ce qu'on peut faire
+
+124
+00:07:35,000 --> 00:07:37,000
+grâce à celui ci.
+
+125
+00:07:37,000 --> 00:07:42,000
+Et croyez moi, ça va beaucoup plus loin que d'utiliser juste divers outils de l'interface.
+
+126
+00:07:42,000 --> 00:07:49,000
+A ce propos, vous avez également une nouveauté de Kali version 2019 je crois, quatre ou 2020 qui est
+
+127
+00:07:49,000 --> 00:07:50,000
+le mode undercover.
+
+128
+00:07:50,000 --> 00:07:56,000
+Vous pouvez taper directement dans la barre ici undercover et cliquer sur ce bouton pour.
+
+129
+00:07:56,000 --> 00:08:02,000
+Regardez bien modifier directement Kali Linux et le faire ressembler à une interface Windows classique
+
+130
+00:08:02,000 --> 00:08:03,000
+où le menu est à présent.
+
+131
+00:08:03,000 --> 00:08:09,000
+Ici comme dans Windows, le navigateur Web avec l'icône derrière qui ressemble le gestionnaire de fichiers
+
+132
+00:08:09,000 --> 00:08:15,000
+qui ressemblera là encore à Windows avec la corbeille, les différents répertoires avec leurs différentes
+
+133
+00:08:15,000 --> 00:08:16,000
+icônes Windows.
+
+134
+00:08:17,000 --> 00:08:21,000
+Alors franchement, il n'y a pas beaucoup beaucoup d'utilité à ce mode là, à part un petit peu pour
+
+135
+00:08:21,000 --> 00:08:25,000
+en mettre plein les yeux et pour soit disant se cacher en public.
+
+136
+00:08:25,000 --> 00:08:30,000
+Mais dans ce que nous allons faire, nous, dans nos tests d'intrusion, etc, on n'a pas vraiment vraiment
+
+137
+00:08:30,000 --> 00:08:31,000
+besoin de ce mode.
+
+138
+00:08:31,000 --> 00:08:39,000
+Vous pouvez donc le changer en tapant à nouveau Kali Undercover Mode et retourner à Kali qui est quand
+
+139
+00:08:39,000 --> 00:08:40,000
+même plus joli.
+

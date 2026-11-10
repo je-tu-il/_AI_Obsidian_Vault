@@ -1,0 +1,266 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.039
+Alors on passe maintenant, j'en ai parlé un petit peu avant dans différentes vidéos, au mode plan.
+
+2
+00:00:05.039 --> 00:00:09.199
+En d'autres termes, ça veut dire réfléchir avant de coder. C'est vraiment quelque chose
+
+3
+00:00:09.199 --> 00:00:16.600
+qui est unique ici à Cloud. J'ai pas retrouvé ça moi dans Gmini et chat.gpt notamment. C'est
+
+4
+00:00:16.600 --> 00:00:21.600
+vraiment quelque chose aujourd'hui que j'utilise à chaque fois pour des projets complexes,
+
+5
+00:00:21.600 --> 00:00:26.959
+pas forcément pour des petites choses, ça n'a pas forcément d'intérêt. L'objectif c'est
+
+6
+00:00:26.959 --> 00:00:32.799
+qu'il va réfléchir avant de coder. Alors à chaque fois mes petits schémas c'est vraiment
+
+7
+00:00:32.799 --> 00:00:37.840
+histoire d'avoir un petit visuel, mais bon c'est surtout la partie pratique dans Cloud qui permet
+
+8
+00:00:37.840 --> 00:00:43.200
+de comprendre. Là ce que j'ai noté, zéro ligne de code écrite. L'IA propose une méthode, on va
+
+9
+00:00:43.200 --> 00:00:51.240
+voir un brouillon, et vous validez avant d'actionner la chose. Le mode plan, voilà vous avez ici des
+
+10
+00:00:51.240 --> 00:00:55.479
+sections avec des lignes de tâches qu'il va faire et vous approuvez au nom à la fin.
+
+11
+00:00:55.479 --> 00:01:07.000
+Donc l'erreur classique, je vais revenir ici dans Cloud, je vais faire ici slash clear,
+
+12
+00:01:07.000 --> 00:01:12.639
+donc slash clear c'est pour nettoyer mon chat. Je vais fermer ici. L'erreur classique si vous
+
+13
+00:01:12.639 --> 00:01:20.800
+souhaitez ajouter une grosse modification à votre application, fais-moi une nouvelle page
+
+14
+00:01:20.959 --> 00:01:26.839
+sur, trois petits points, voilà une nouvelle page par exemple, avec plein de fonctionnalités dedans.
+
+15
+00:01:26.839 --> 00:01:30.440
+Donc l'erreur classique c'est de demander ici à Cloud de refaire toute la page d'accueil,
+
+16
+00:01:30.440 --> 00:01:37.559
+toute la page ici en question d'un coup. L'IA va commencer à modifier vos fichiers CSS,
+
+17
+00:01:37.559 --> 00:01:41.199
+vos composants, votre base de données, et si elle a mal compris ce que vous souhaitez faire,
+
+18
+00:01:41.199 --> 00:01:45.919
+vous allez vous retrouver avec quelque chose de cassé, mais vous allez pouvoir le corriger
+
+19
+00:01:45.919 --> 00:01:51.360
+ensuite avec itération, donc ça c'est un petit peu embêtant, alors qu'avec le mode plan vous allez
+
+20
+00:01:51.360 --> 00:01:55.199
+en fait freiner l'intelligence artificielle, on va lui demander de faire exactement comme un vrai
+
+21
+00:01:55.199 --> 00:02:01.120
+développeur, c'est à dire de faire une sorte de maquette avant de construire, avant de valider,
+
+22
+00:02:01.120 --> 00:02:07.559
+une sorte de brouillon. Donc l'intérêt c'est que vous allez valider sa réflexion avant que
+
+23
+00:02:07.559 --> 00:02:12.399
+l'intelligence artificielle touche à votre code, et c'est indispensable pour les grosses tâches.
+
+24
+00:02:13.080 --> 00:02:18.880
+Vous êtes ici dans Cloud, vous avez ici mode planification. Je vais cliquer,
+
+25
+00:02:18.880 --> 00:02:24.160
+alors là je vais faire exprès, donc créez moi une nouvelle page sur, alors là moi mon projet
+
+26
+00:02:24.160 --> 00:02:31.039
+BuildDocs c'est de la génération de documents en masse, où je peux mettre par exemple sur des
+
+27
+00:02:31.039 --> 00:02:40.240
+explications écrites de comment générer des documents en masse. Voilà là ça s'adapte bien
+
+28
+00:02:40.320 --> 00:02:46.479
+ici à mon projet, donc je suis bien ici en mode planification, on vérifie, on clique ici même sur
+
+29
+00:02:46.479 --> 00:02:54.000
+le mode plan, on peut l'ouvrir ici, donc exécution de l'agent, explore bloc structure, donc là c'est
+
+30
+00:02:54.000 --> 00:02:59.600
+ce qu'il est en train de faire, donc j'ai ouvert ici les tâches, on retrouve ici les tâches en
+
+31
+00:02:59.600 --> 00:03:03.960
+cours d'exécution de votre agent, ça c'est pas mal, c'est quelque chose qui a été aussi ajouté
+
+32
+00:03:04.399 --> 00:03:11.960
+dans les dernières versions de Cloud. Vous allez retrouver la consommation de tokens ici,
+
+33
+00:03:11.960 --> 00:03:20.320
+là il a terminé, il a validé, donc il est toujours sur le côté agent ici en train d'explorer. Là il
+
+34
+00:03:20.320 --> 00:03:23.559
+est en train de lire, vous voyez ici lecture blog, il est vraiment en train de lire les
+
+35
+00:03:23.559 --> 00:03:31.520
+fichiers pour adapter ce qu'on souhaite avoir ici comme plan. Et ensuite l'objectif c'est
+
+36
+00:03:31.520 --> 00:03:37.320
+que justement il nous propose un plan qu'on puisse valider ou non. Donc gardez en tête que
+
+37
+00:03:37.320 --> 00:03:41.880
+ce genre de choses, c'est vraiment très utile dès que vous avez une tâche complexe, une application
+
+38
+00:03:41.880 --> 00:03:49.080
+complexe notamment, et ça va vous permettre de valider. Donc là il a lu le sitemap, il est en
+
+39
+00:03:49.080 --> 00:03:55.559
+train de lire tout ce qu'il souhaite justement pour écrire le plan, et il est en train de dire
+
+40
+00:03:55.559 --> 00:04:01.240
+laissez-moi écrire le plan. Et là il se met en mode création, justement pas pour modifier votre
+
+41
+00:04:01.240 --> 00:04:07.080
+application mais vraiment pour modifier, pour créer ici un plan. Donc le plan a été généré, il va
+
+42
+00:04:07.080 --> 00:04:14.839
+nous le proposer ici maintenant. Gardez en tête que contrairement aux autres prompts, il ne modifie
+
+43
+00:04:14.839 --> 00:04:19.880
+absolument rien de votre code, ou ici de tout autre projet. Là je parle de code, ça peut être bien
+
+44
+00:04:19.880 --> 00:04:25.559
+entendu, gardez en tête que ça peut être tout simplement une application, ça peut être un pdf,
+
+45
+00:04:25.920 --> 00:04:31.200
+un cv, un document Word, peu importe. Donc vous voyez ici, il va nous demander est-ce qu'on fait,
+
+46
+00:04:31.200 --> 00:04:35.079
+est-ce qu'on autorise les modifications. Donc je vais fermer ici la petite fenêtre, et en fait
+
+47
+00:04:35.079 --> 00:04:41.720
+ici, j'ai ouvert ici le petit mode plan à droite, et vous voyez, vous allez retrouver tout le plan
+
+48
+00:04:41.720 --> 00:04:49.959
+qui a été défini ici par Claude avant de générer le code. Donc on retrouve le contexte, donc
+
+49
+00:04:49.959 --> 00:04:53.799
+l'utilisateur veut une page ici avec des explications, ce que je vais demander sur la
+
+50
+00:04:53.799 --> 00:04:59.480
+génération de documents. Ok, on va retrouver donc tout ce qui est optimisation SEO, ça c'est ce qui
+
+51
+00:04:59.480 --> 00:05:05.559
+est noté dans claude.md, donc il le garde en tête. Il nous dit ensuite les fichiers qui vont être
+
+52
+00:05:05.559 --> 00:05:10.959
+modifiés et créés. Donc là il va ajouter une entrée de poste ici, il va créer un article complet ici,
+
+53
+00:05:10.959 --> 00:05:18.640
+il va ajouter un slug ici, ok. Article structure 1800 mots, donc on est sur une structure intro,
+
+54
+00:05:18.640 --> 00:05:26.440
+h2, h2, donc là c'est optimisation SEO. Les metadata, l'implémentation, ok, et là on va
+
+55
+00:05:26.440 --> 00:05:33.119
+retrouver toutes différentes fonctionnalités. Vérification ici, on va pouvoir ensuite taper
+
+56
+00:05:33.119 --> 00:05:39.440
+npm run dev une fois que ce sera terminé. On navigue sur ce slug, on regarde si tout est bon,
+
+57
+00:05:39.440 --> 00:05:44.679
+on vérifie. On vérifie aussi dans le sitemap ici pour l'optimisation si notre url est bien
+
+58
+00:05:44.679 --> 00:05:50.799
+comprise dedans, et idem dans notre fichier json pour notamment les résultats enrichis de
+
+59
+00:05:50.799 --> 00:05:59.600
+google. Ça, ça permet d'ajouter des informations à google. Donc ici la question, voilà, soit vous
+
+60
+00:05:59.600 --> 00:06:06.359
+révisez, vous lui proposez ici un autre plan, vous lui demandez ici de réviser, soit ici vous
+
+61
+00:06:06.359 --> 00:06:13.160
+acceptez, ou vous acceptez et autorisez les modifications. Et là pour refuser, alors petit
+
+62
+00:06:13.160 --> 00:06:30.359
+piège ici, il n'y a pas de bouton pour décliner, donc ce que je fais ici c'est refuser. Le plan
+
+63
+00:06:30.359 --> 00:06:34.239
+est sauvegardé, il l'a en tête, on va pouvoir revenir dessus en cas de besoin. Là vous avez
+
+64
+00:06:34.239 --> 00:06:39.799
+compris je pense l'intérêt justement du mode plan. C'est justement d'avoir en tête ce qui
+
+65
+00:06:39.799 --> 00:06:43.799
+va vous modifier et d'adapter aux besoins. Non, attention, ne modifie pas ce fichier,
+
+66
+00:06:43.799 --> 00:06:47.920
+laisse le intact, mais touche autre chose, des choses comme ça.
+

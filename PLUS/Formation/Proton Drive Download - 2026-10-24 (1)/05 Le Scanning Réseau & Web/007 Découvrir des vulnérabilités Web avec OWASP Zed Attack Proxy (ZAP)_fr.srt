@@ -1,0 +1,896 @@
+1
+00:00:00,000 --> 00:00:08,000
+Nous allons à présent parler de oA, Z Attack Proxy ou encore Zap Proxy de façon abrégée et il est possible
+
+2
+00:00:08,000 --> 00:00:11,000
+qu'il ne se trouve pas par défaut dans votre machine Kali Linux.
+
+3
+00:00:11,000 --> 00:00:17,000
+Vous pouvez le voir dans le menu Kali et ici dans Applications Web, il devrait se trouver dans la liste.
+
+4
+00:00:17,000 --> 00:00:19,000
+Il n'y est peut être pas comme c'est le cas chez moi.
+
+5
+00:00:25,000 --> 00:00:25,000
+Ce n'est pas un problème.
+
+6
+00:00:25,000 --> 00:00:27,000
+On va l'installer manuellement.
+
+7
+00:00:27,000 --> 00:00:33,000
+Pour cela, j'ai ici ouvert le navigateur Firefox et je me suis rendu aux adresses GitHub comme Zap
+
+8
+00:00:33,000 --> 00:00:34,000
+Proxy, Slash, Zap Proxy.
+
+9
+00:00:35,000 --> 00:00:39,000
+Je vous la donne en ressources additionnelles et si vous ne le savez pas, comment ouvrir Firefox?
+
+10
+00:00:39,000 --> 00:00:43,000
+Il suffit d'aller dans le menu de Kali et de taper Firefox pour le lancer.
+
+11
+00:00:43,000 --> 00:00:45,000
+Ou alors vous pouvez lancer un autre navigateur.
+
+12
+00:00:45,000 --> 00:00:49,000
+Si vous préférez un autre dans GitHub, vous vous descendez un petit peu.
+
+13
+00:00:49,000 --> 00:00:56,000
+Et puis vous avez ici un bouton bleu download zap et plus bas dans la page, vous avez le Linux installé
+
+14
+00:00:56,000 --> 00:01:02,000
+que vous pouvez télécharger ici et qui est un script shell pour faire l'installation de façon automatisée.
+
+15
+00:01:02,000 --> 00:01:05,000
+Je l'ai déjà téléchargé, il est ici.
+
+16
+00:01:05,000 --> 00:01:09,000
+Alors on va peut être le mettre sur le site de l'autre.
+
+17
+00:01:09,000 --> 00:01:10,000
+C'est pas très gênant.
+
+18
+00:01:10,000 --> 00:01:12,000
+On va se rendre dans un terminal.
+
+19
+00:01:12,000 --> 00:01:16,000
+Du coup on va se rendre dans dans l'Aude avec des downloads à la Calais.
+
+20
+00:01:16,000 --> 00:01:17,000
+On vérifie qu'il est bien là.
+
+21
+00:01:17,000 --> 00:01:22,000
+Et justement, maintenant qu'on le affiche comme ça, on voit qu'il n'est pas coloré, c'est à dire
+
+22
+00:01:22,000 --> 00:01:23,000
+qu'il n'est pas exécutable.
+
+23
+00:01:23,000 --> 00:01:26,000
+Et pourtant, il va falloir qu'il soit exécutable pour le lancer.
+
+24
+00:01:26,000 --> 00:01:28,000
+Pour cela, on fait ch mod.
+
+25
+00:01:30,000 --> 00:01:35,000
+On va faire plus X comme ça ça va être réglé et on va donner le nom du fichier zap, et cetera.
+
+26
+00:01:36,000 --> 00:01:40,000
+Si je fais ls, vous voyez qu'à présent il est en vers et il est exécutable.
+
+27
+00:01:40,000 --> 00:01:47,000
+On fait donc un slash ape sh et on lance l'installeur.
+
+28
+00:01:49,000 --> 00:01:50,000
+Vous voyez la petite fenêtre qui s'affiche?
+
+29
+00:01:51,000 --> 00:01:53,000
+Il sera installé sur votre ordinateur, et cetera.
+
+30
+00:01:53,000 --> 00:02:00,000
+Très bien, on fait suivant, on accepte et on lit bien sur les termes de contrat, on clique sur suivant,
+
+31
+00:02:00,000 --> 00:02:05,000
+on garde l'installation standard, on fait suivant et si c'est pareil on va tous laisser comme ceci.
+
+32
+00:02:05,000 --> 00:02:08,000
+USR local app proxy on fait suivant.
+
+33
+00:02:09,000 --> 00:02:11,000
+Et voilà, ZAP est installé.
+
+34
+00:02:12,000 --> 00:02:15,000
+Alors on peut lancer directement en ligne de commande Zap Proxy.
+
+35
+00:02:16,000 --> 00:02:18,000
+Ça va être la façon la plus simple de faire.
+
+36
+00:02:18,000 --> 00:02:21,000
+Alors bon, vu qu'on l'a installé de cette façon, on ne l'aura pas directement via la commande comme
+
+37
+00:02:21,000 --> 00:02:22,000
+ça.
+
+38
+00:02:22,000 --> 00:02:22,000
+C'est pas grave du tout.
+
+39
+00:02:22,000 --> 00:02:24,000
+En fait, on va faire encore plus simple.
+
+40
+00:02:24,000 --> 00:02:29,000
+On va se rendre dans le menu de Cully et puis on va taper au WASP Zap et vous voyez qu'ici, il apparaît.
+
+41
+00:02:31,000 --> 00:02:31,000
+On le lance donc.
+
+42
+00:02:31,000 --> 00:02:37,000
+Et puis vous aurez une petite petite interface d'installation qui se présentera de la manière suivante.
+
+43
+00:02:37,000 --> 00:02:39,000
+On va le laisser tout charger.
+
+44
+00:02:42,000 --> 00:02:45,000
+Et on arrive dans le premier petit tutoriel d'installation.
+
+45
+00:02:45,000 --> 00:02:48,000
+En fait, ce n'est même pas un tutorial, c'est juste qu'on nous demande ou est ce qu'on veut sauvegarder
+
+46
+00:02:48,000 --> 00:02:52,000
+notre session, on peut l'enregistrer avec un nom, et cetera Mais on va faire plus simple.
+
+47
+00:02:52,000 --> 00:02:54,000
+On va l'enregistrer avec l'horodatage actuel.
+
+48
+00:02:54,000 --> 00:02:58,000
+Comme ça, on pourra savoir quand est ce qu'on a sauvegardé ou crée en tout cas notre projet.
+
+49
+00:02:59,000 --> 00:03:00,000
+On clique sur Démarrer.
+
+50
+00:03:00,000 --> 00:03:04,000
+On va également le mettre en mode plein écran pour y voir quelque chose.
+
+51
+00:03:09,000 --> 00:03:12,000
+Voici donc l'interface basique du WASP Zap.
+
+52
+00:03:15,000 --> 00:03:19,000
+Et avant de continuer, je vais supposer que vous avez la machine virtuelle meta.
+
+53
+00:03:19,000 --> 00:03:20,000
+Exploitable.
+
+54
+00:03:20,000 --> 00:03:24,000
+Ouverte, active sur votre ordinateur comme dans la vidéo précédente.
+
+55
+00:03:24,000 --> 00:03:27,000
+A cela près que chez moi, l'adresse IP a changé.
+
+56
+00:03:27,000 --> 00:03:31,000
+Cette fois ci c'est un zéro 47 à la fin et non plus un 1.12.
+
+57
+00:03:31,000 --> 00:03:32,000
+Ça ne change absolument rien.
+
+58
+00:03:32,000 --> 00:03:36,000
+On a toujours cette machine qui est lancée, c'est ça l'essentiel et c'est ça ce qu'il faut faire pour
+
+59
+00:03:36,000 --> 00:03:37,000
+pouvoir continuer.
+
+60
+00:03:38,000 --> 00:03:38,000
+Très bien.
+
+61
+00:03:38,000 --> 00:03:44,000
+On va cliquer ici sur Automated Scan pour faire un scan automatisé et l'URL a attaqué.
+
+62
+00:03:44,000 --> 00:03:47,000
+On va fournir cette fameuse adresse IP deux meta splitter Hubble.
+
+63
+00:03:51,000 --> 00:03:55,000
+Donc pour rappel, chez moi, c'était le zéro 47.
+
+64
+00:03:55,000 --> 00:03:59,000
+Vous devrez adapter ici l'adresse IP en fonction de celle que vous avez chez vous.
+
+65
+00:04:00,000 --> 00:04:02,000
+On laisse tout par défaut et on clique sur attaquer.
+
+66
+00:04:07,000 --> 00:04:13,000
+Et vous voyez que le démarrage du scan se fait automatiquement et l'outil va chercher automatiquement
+
+67
+00:04:13,000 --> 00:04:19,000
+tous les dossiers, tous les sous dossiers, les fichiers et il va chercher toutes les failles web qu'il
+
+68
+00:04:19,000 --> 00:04:19,000
+trouve.
+
+69
+00:04:19,000 --> 00:04:25,000
+On peut bien sûr le faire de façon manuelle, mais de nos jours ce type de test de vulnérabilité et
+
+70
+00:04:25,000 --> 00:04:29,000
+surtout automatisée et vous allez voir qu'il est tout de même assez précis.
+
+71
+00:04:29,000 --> 00:04:33,000
+Alors vous voyez que dans la fenêtre du bas, on peut être un peu l'agrandir si on peut.
+
+72
+00:04:35,000 --> 00:04:35,000
+Voilà.
+
+73
+00:04:35,000 --> 00:04:37,000
+Vous avez des onglets ici.
+
+74
+00:04:37,000 --> 00:04:40,000
+L'historique pour savoir ce que vous avez fait comme scan.
+
+75
+00:04:40,000 --> 00:04:45,000
+D'ailleurs l'alerte la plus élevée que vous voyez ici et qui se retrouve en bas de l'écran.
+
+76
+00:04:45,000 --> 00:04:50,000
+Vous avez en fait des petits drapeaux, un drapeau rouge pour une alerte critique, une alerte de priorité
+
+77
+00:04:50,000 --> 00:04:56,000
+élevée comme on l'appelle ensuite, un drapeau orange qui est une alerte de priorité moyenne et un drapeau
+
+78
+00:04:56,000 --> 00:05:01,000
+jaune pour une alerte de priorité faible, ainsi qu'un drapeau bleu pour donner une information.
+
+79
+00:05:02,000 --> 00:05:03,000
+On s'intéressera pas plus que ça.
+
+80
+00:05:04,000 --> 00:05:10,000
+On a recherché pour rechercher après dans le scan différentes valeurs, par exemple des failles qui
+
+81
+00:05:10,000 --> 00:05:10,000
+ont été trouvées.
+
+82
+00:05:11,000 --> 00:05:17,000
+On a la fenêtre d'alerte ou ici vous pouvez voir en direct que tout augmente les vulnérabilités trouvées
+
+83
+00:05:17,000 --> 00:05:19,000
+par l'outil avec les petits drapeaux.
+
+84
+00:05:19,000 --> 00:05:25,000
+Ici, en l'occurence, vous voyez qu'on a, on a des divulgations par erreur dans l'application.
+
+85
+00:05:25,000 --> 00:05:30,000
+Pour commencer, on a aussi des en têtes X frame options, ce dont j'en ai déjà parlé, qui ne sont
+
+86
+00:05:30,000 --> 00:05:32,000
+pas renseignée, et cetera et cetera.
+
+87
+00:05:32,000 --> 00:05:38,000
+On va laisser le scan continuer, mais si on clique sur celle ci, on peut même la dérouler pour voir
+
+88
+00:05:38,000 --> 00:05:40,000
+précisément la page qui est concernée.
+
+89
+00:05:40,000 --> 00:05:45,000
+Et si on clique sur l'une d'entre elles, eh bien vous voyez qu'on vous récapitule l'URL, le risque,
+
+90
+00:05:46,000 --> 00:05:47,000
+on vous donne une preuve.
+
+91
+00:05:47,000 --> 00:05:52,000
+En quelque sorte, on vous donne un identifiant si il y en a, et on vous donne surtout la description
+
+92
+00:05:52,000 --> 00:05:58,000
+en français pour vous dire que cette page peut divulguer des informations sensibles, et cetera et cetera.
+
+93
+00:05:58,000 --> 00:06:01,000
+Alors je vais revenir à nouveau ici.
+
+94
+00:06:01,000 --> 00:06:02,000
+La fenêtre de sortie en passant est occupée.
+
+95
+00:06:02,000 --> 00:06:04,000
+Ici, il ne s'agira pas grand chose.
+
+96
+00:06:04,000 --> 00:06:11,000
+On a le robot d'indexation qui va en fait d'abord chercher l'arborescence du site et ensuite il va être
+
+97
+00:06:11,000 --> 00:06:16,000
+scanné et les alertes vont s'afficher ici pour la vue du haut.
+
+98
+00:06:16,000 --> 00:06:18,000
+Vous avez en fait la réponse.
+
+99
+00:06:18,000 --> 00:06:23,000
+HTTP pour la page en question et également le corps du message http.
+
+100
+00:06:23,000 --> 00:06:24,000
+Alors soit il est aussi dynamique.
+
+101
+00:06:24,000 --> 00:06:27,000
+En l'occurrence, ici, c'est quand j'ai cliqué sur la preuve.
+
+102
+00:06:27,000 --> 00:06:28,000
+Vous voyez que.
+
+103
+00:06:28,000 --> 00:06:33,000
+Ensuite, si je clic sur autre chose, eh bien on voit directement dans le code source ou se trouve
+
+104
+00:06:33,000 --> 00:06:34,000
+le problème.
+
+105
+00:06:37,000 --> 00:06:40,000
+Je vais laisser le scan avancer.
+
+106
+00:06:40,000 --> 00:06:44,000
+Je ne sais pas si je vais réussir à le laisser se terminer parce que le scan peut être assez long.
+
+107
+00:06:44,000 --> 00:06:45,000
+Tout de même.
+
+108
+00:06:46,000 --> 00:06:51,000
+Mais je vais reprendre ensuite dès qu'on aura trouvé un peu plus d'alerte pour vous en parler de façon
+
+109
+00:06:51,000 --> 00:06:52,000
+plus poussée.
+
+110
+00:06:53,000 --> 00:06:58,000
+Alors je profite encore pendant que le scan est en cours pour ajouter quelques précisions sur cet outil,
+
+111
+00:06:58,000 --> 00:07:01,000
+notamment sur cette fenêtre dont je n'ai pas vraiment parlé.
+
+112
+00:07:01,000 --> 00:07:03,000
+On va traiter ici les petits points verts.
+
+113
+00:07:03,000 --> 00:07:07,000
+Dites disent simplement que tel ou tel URL a été traité normalement.
+
+114
+00:07:07,000 --> 00:07:11,000
+Ils deviennent orange ou rouge lorsque l'URL n'est pas encore traitée ou lorsqu'elle est en cours.
+
+115
+00:07:11,000 --> 00:07:13,000
+La méthode ici, c'est la méthode HTTP.
+
+116
+00:07:13,000 --> 00:07:16,000
+Par exemple, il y a la méthode post ou Voice.
+
+117
+00:07:16,000 --> 00:07:21,000
+Zap va essayer de poster des données afin de trouver une vulnérabilité avec la méthode HTTP post.
+
+118
+00:07:21,000 --> 00:07:25,000
+Et autrement il fait une méthode http get ou il en fait potentiellement d'autres.
+
+119
+00:07:25,000 --> 00:07:32,000
+Et ici bien sûr, vous l'aurez deviné, on a les URL, les URL concernées par le scan en cours.
+
+120
+00:07:32,000 --> 00:07:38,000
+A noter également que ce type de scanneur de vulnérabilités ne doit pas être utilisé sur un site qui
+
+121
+00:07:38,000 --> 00:07:42,000
+ne vous appartient pas et dont vous n'avez pas eu explicitement l'autorisation de le faire.
+
+122
+00:07:42,000 --> 00:07:43,000
+Ça, c'est ça.
+
+123
+00:07:43,000 --> 00:07:45,000
+Il y a des gros risques juridiques.
+
+124
+00:07:45,000 --> 00:07:48,000
+Si vous vous amuser à faire cela sur les sites qui ne vous appartiennent pas.
+
+125
+00:07:49,000 --> 00:07:53,000
+Faites donc bien attention que vous soyez dans votre réseau local et sur la machine méta pirate cible
+
+126
+00:07:53,000 --> 00:07:59,000
+qui pour rappel, a justement un ou plusieurs sites volontairement vulnérables comme le fameux M'utiliser
+
+127
+00:07:59,000 --> 00:08:01,000
+ou encore tes wiki ici.
+
+128
+00:08:01,000 --> 00:08:04,000
+Et c'est pour cela que l'outil devrait trouver plusieurs failles.
+
+129
+00:08:05,000 --> 00:08:08,000
+Vous verrez également que pour l'instant, on est seulement dans le robot d'indexation, mais seulement
+
+130
+00:08:08,000 --> 00:08:09,000
+en train de chercher les URL.
+
+131
+00:08:09,000 --> 00:08:13,000
+Bien sûr, on peut trouver des vulnérabilités en même temps, mais est ce que cette barre sera finie?
+
+132
+00:08:13,000 --> 00:08:18,000
+On passera concrètement au scan de chacune de ces URL et cela prendra encore un petit peu de temps.
+
+133
+00:08:19,000 --> 00:08:19,000
+Bien.
+
+134
+00:08:19,000 --> 00:08:24,000
+Je suis à présent arrivé non pas à la fin du scan, mais en tout cas j'ai arrêté le scan au bout de
+
+135
+00:08:24,000 --> 00:08:27,000
+plus de trois quarts d'heure comme vous pouvez le voir ici.
+
+136
+00:08:27,000 --> 00:08:31,000
+Et près de 20 000 requêtes et 168 alertes trouvées.
+
+137
+00:08:31,000 --> 00:08:35,000
+En fait, pendant le scan, vous aurez cet onglet Scan actif et vous avez la petite icône ici pour ouvrir
+
+138
+00:08:35,000 --> 00:08:41,000
+cette fenêtre et pour ainsi voir le temps écoulé pour chacune des analyses en cours.
+
+139
+00:08:41,000 --> 00:08:45,000
+Vous voyez qu'on en est analyse XSS, les analyses d'injection SQL, et cetera.
+
+140
+00:08:46,000 --> 00:08:51,000
+On a ici une petite barre de progression, le temps écoulé, les requêtes faites et les alertes trouvées
+
+141
+00:08:51,000 --> 00:08:53,000
+pour chacune de ces failles.
+
+142
+00:08:54,000 --> 00:08:58,000
+Et vous avez ici une petite flèche normalement qui s'affichera quand ce n'est pas arrêté pour justement
+
+143
+00:08:58,000 --> 00:08:59,000
+passer à la suivante.
+
+144
+00:08:59,000 --> 00:09:03,000
+Vous voyez que je n'ai pas tout terminé jusqu'au bout parce que le scan prend tout de même beaucoup
+
+145
+00:09:03,000 --> 00:09:04,000
+de temps.
+
+146
+00:09:04,000 --> 00:09:08,000
+Et en l'occurrence pour notre site météo Spot Hubble, ça suffira pour vous montrer.
+
+147
+00:09:08,000 --> 00:09:13,000
+Je vais donc refermer cette fenêtre et dans mon onglet Alertes, vous voyez ce qui a été trouvé avec
+
+148
+00:09:13,000 --> 00:09:19,000
+tout de même six alertes critiques qui sont ici en rouge et quatre alertes de niveau moyen.
+
+149
+00:09:19,000 --> 00:09:21,000
+Vous voyez les fameux XSS?
+
+150
+00:09:21,000 --> 00:09:23,000
+Alors ici on nous donne l'URL en question.
+
+151
+00:09:23,000 --> 00:09:27,000
+C'est du c'est assez classique avec ici un javascript alerte.
+
+152
+00:09:27,000 --> 00:09:28,000
+Et devinez quoi?
+
+153
+00:09:28,000 --> 00:09:29,000
+On va quand même pouvoir le tester en direct.
+
+154
+00:09:30,000 --> 00:09:31,000
+Alors je vais juste remettre.
+
+155
+00:09:33,000 --> 00:09:40,000
+L'écran plus petit comme ceci et vu qu'on a notre navigateur qui est encore ouvert, on va se rendre.
+
+156
+00:09:46,000 --> 00:09:50,000
+Dans notre métaphore politique ball puisqu'il est lancé pour Apple.
+
+157
+00:09:51,000 --> 00:09:53,000
+Ici, je peux accéder à son site.
+
+158
+00:09:53,000 --> 00:09:57,000
+Et là, on va par exemple pouvoir prendre cette URL.
+
+159
+00:09:59,000 --> 00:10:02,000
+On voit la copier et on va la coller.
+
+160
+00:10:04,000 --> 00:10:10,000
+Et puis vous voyez des messages d'erreur qui s'affichent et que justement, l'outil au vase Zap peut
+
+161
+00:10:10,000 --> 00:10:12,000
+utiliser pour détecter des vulnérabilités.
+
+162
+00:10:12,000 --> 00:10:18,000
+Alors vous voyez que si je descends ici, on en a plein d'autres avec à chaque fois que vous avez l'URL
+
+163
+00:10:18,000 --> 00:10:23,000
+en question qui est ici, alors peut être que l'une ou l'autre d'entre elles ne nous permettra de voir
+
+164
+00:10:23,000 --> 00:10:24,000
+une attaque en direct.
+
+165
+00:10:24,000 --> 00:10:29,000
+Eh bien, vous le voyez ici, on a un message d'alerte un qui s'affiche sur le site web.
+
+166
+00:10:29,000 --> 00:10:36,000
+On a bel et bien exploité cette fois ci la faille XSS à l'aide de cette URL qui a été envoyée forger.
+
+167
+00:10:37,000 --> 00:10:38,000
+Pour rendre le site faillible.
+
+168
+00:10:39,000 --> 00:10:42,000
+Il voulait d'ailleurs que sa boucle.
+
+169
+00:10:44,000 --> 00:10:45,000
+C'est donc pour que ça cesse.
+
+170
+00:10:45,000 --> 00:10:53,000
+Vous voyez que la plupart des failles 93 failles sont XSS, sont de type XSS et sont principalement
+
+171
+00:10:53,000 --> 00:10:55,000
+utilisées, mais également dans tous qu'ici.
+
+172
+00:10:56,000 --> 00:10:58,000
+Alors on va aussi essayer, bien sûr.
+
+173
+00:10:58,000 --> 00:10:59,000
+Je vous laisse faire ça de votre côté.
+
+174
+00:10:59,000 --> 00:11:01,000
+Je vais juste vous montrer rapidement.
+
+175
+00:11:01,000 --> 00:11:02,000
+Vous voyez, c'est la même chose.
+
+176
+00:11:02,000 --> 00:11:05,000
+On a ici une erreur, une faille qui est exploitée.
+
+177
+00:11:07,000 --> 00:11:09,000
+Inclusion de fichiers distants.
+
+178
+00:11:09,000 --> 00:11:09,000
+Même choses.
+
+179
+00:11:10,000 --> 00:11:11,000
+On peut ici inclure.
+
+180
+00:11:12,000 --> 00:11:18,000
+Comme vous le voyez, Google, comme on va essayer ça tout de suite et vous voyez que c'est devenu Google
+
+181
+00:11:18,000 --> 00:11:20,000
+comme directement.
+
+182
+00:11:20,000 --> 00:11:25,000
+C'est comme si maintenant notre site métairie potable, si c'était un vrai site, et bien un attaquant
+
+183
+00:11:25,000 --> 00:11:28,000
+pourrait le rediriger vers le site de son choix.
+
+184
+00:11:28,000 --> 00:11:31,000
+On a la fameuse injection SQL également.
+
+185
+00:11:31,000 --> 00:11:32,000
+Ou ici vous voyez.
+
+186
+00:11:35,000 --> 00:11:37,000
+La faille qui a été exploitée.
+
+187
+00:11:38,000 --> 00:11:41,000
+On ne voit pas forcément les détails, comme je le disais précédemment.
+
+188
+00:11:43,000 --> 00:11:47,000
+De toute manière, je passe assez rapidement parce qu'on va encore parler de tout ça plus tard dans
+
+189
+00:11:47,000 --> 00:11:47,000
+le cours.
+
+190
+00:11:47,000 --> 00:11:53,000
+En tout cas, vous pouvez voir que WhatsApp peut récupérer beaucoup d'informations de façon précise,
+
+191
+00:11:53,000 --> 00:12:00,000
+avec bien sûr des informations ensuite sur la faisabilité de la faille sur des identifiants, éventuellement
+
+192
+00:12:00,000 --> 00:12:01,000
+pour pouvoir les corriger en ligne.
+
+193
+00:12:02,000 --> 00:12:10,000
+Vous voyez ici par exemple le top ten WASP avec le SQL Injection Prevention pour faire attention, pour
+
+194
+00:12:10,000 --> 00:12:12,000
+savoir comment on peut faire pour sécuriser cette faille.
+
+195
+00:12:21,000 --> 00:12:26,000
+Alors je prends juste cet exemple de la traversée de chemins ou qui est assez intéressante.
+
+196
+00:12:30,000 --> 00:12:38,000
+Car comme vous allez le voir, si je me trompe pas, on peut inclure un fichier présent sur le serveur,
+
+197
+00:12:38,000 --> 00:12:40,000
+en l'occurrence ma machine virtuelle meta.
+
+198
+00:12:40,000 --> 00:12:43,000
+Exploitable et l'inclure donc directement dans le site.
+
+199
+00:12:43,000 --> 00:12:44,000
+Multi l'idée.
+
+200
+00:12:44,000 --> 00:12:45,000
+Et ça c'est très problématique.
+
+201
+00:12:45,000 --> 00:12:50,000
+Comme ici, vous avez le fichier slash UTC Slash pass WD qui contient les informations sur les comptes
+
+202
+00:12:50,000 --> 00:12:51,000
+présents sur la machine.
+
+203
+00:12:51,000 --> 00:12:52,000
+Mais reste les.
+
+204
+00:12:53,000 --> 00:12:53,000
+Admettons.
+
+205
+00:12:53,000 --> 00:12:56,000
+Par exemple, là je me rends en nouveau sur ma machine meta pour la table.
+
+206
+00:12:57,000 --> 00:12:59,000
+On va se rendre par exemple à la racine.
+
+207
+00:13:00,000 --> 00:13:01,000
+On va faire toch?
+
+208
+00:13:02,000 --> 00:13:04,000
+Là pour les commandes, je vous renvoie de nouveau sur la vidéo.
+
+209
+00:13:04,000 --> 00:13:05,000
+Qui en parlé.
+
+210
+00:13:05,000 --> 00:13:07,000
+Mon mot alors?
+
+211
+00:13:07,000 --> 00:13:11,000
+Clavier qwerty que j'ai mon mot de passe.
+
+212
+00:13:11,000 --> 00:13:12,000
+Point.
+
+213
+00:13:12,000 --> 00:13:17,000
+TXT, on va bien sûr le faire.
+
+214
+00:13:21,000 --> 00:13:22,000
+En tant qu'administrateur.
+
+215
+00:13:23,000 --> 00:13:27,000
+Et on va éditer ce fichier par exemple pour.
+
+216
+00:13:31,000 --> 00:13:34,000
+J'ai dû vous oublier de le lancer en tant qu'administrateur.
+
+217
+00:13:35,000 --> 00:13:36,000
+On va en refaire.
+
+218
+00:13:36,000 --> 00:13:41,000
+Et à présent, si je me rendre dans ma machine attaquante, je modifie mon URL.
+
+219
+00:13:41,000 --> 00:13:44,000
+Ici le pour 100 de f c'est un slash.
+
+220
+00:13:44,000 --> 00:13:49,000
+J'ai donc créé ici mon mot de passe pointer txt.
+
+221
+00:13:49,000 --> 00:13:54,000
+Et vous voyez que ce que je viens de taper dans un nouveau mdp dans méta se pointe able ici.
+
+222
+00:13:54,000 --> 00:13:57,000
+Et bien on peut le récupérer du côté de l'attaquant.
+
+223
+00:13:57,000 --> 00:14:02,000
+En somme, il peut récupérer n'importe quel fichier présent sur le serveur meta pour la table.
+
+224
+00:14:02,000 --> 00:14:05,000
+Une faille qui est donc énorme et qui doit absolument être corrigée.
+

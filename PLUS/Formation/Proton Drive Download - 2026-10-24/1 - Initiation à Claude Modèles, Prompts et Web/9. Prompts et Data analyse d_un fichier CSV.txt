@@ -1,0 +1,170 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 9. Prompts et Data analyse d_un fichier CSV.mp4
+# Généré le : 2026-10-26 16:07:58 via Faster-Whisper (base)
+# Durée audio : 09:43 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:06] Alors compte et data donc je pense que ici cette fonction va intéresser un grand nombre d'entre vous qui
+[00:07 -> 00:11] utilisé tout ce qui est notamment fiché CSV ou Excel pour analyser des données.
+[00:11 -> 00:16] L'idée c'est de faire de clôtes ici un assistant d'analyse pour nettoyer, transformer et
+[00:16 -> 00:19] interroger des données en langage courant.
+[00:19 -> 00:21] Donc on va retrouver notamment
+[00:22 -> 00:25] six usages pourront être fait les lises bien entendu non exhaustives
+[00:26 -> 00:31] par clôtes avec les données que je vous ai proposées en fiché CSV disponible dans les ressources.
+[00:31 -> 00:37] Nétoiller pour tout ce qui est correction de faute repérer des doublons on va aussi transformer des données pour
+[00:37 -> 00:38] réorganiser des colonnes.
+[00:38 -> 00:45] On va les analyser les résumer les visualiser la pareille va nous générer des graphiques et aussi on va pouvoir les expliquer.
+[00:46 -> 00:53] Donc structureusement tu des données pareil donc là on va lui mettre voici mes ventes.
+[00:54 -> 00:56] Alors c'est un fiché de données de 2025 je crois
+[00:58 -> 00:59] Ouais c'était ça.
+[00:59 -> 01:04] Oui donc analyse de chiffres à faire par région d'onement un tableau trié du plus haut au plus bas.
+[01:04 -> 01:07] Donc c'est parti on va prendre ici mon petit prompt.
+[01:08 -> 01:15] On a ici l'explication donc on joue un le fiché CSV si vous avez un fiché Excel ou CSV de votre côté vous pouvez aussi.
+[01:15 -> 01:16] Vous décrivez le contenu ?
+[01:17 -> 01:18] Vous posez une question claire ensuite.
+[01:19 -> 01:22] Par exemple quel région génère le plus de chiffres à faire et vous demandez la forme de sortie.
+[01:23 -> 01:28] Par exemple je souhaite un graphique un tableau un court commentaire pour que ce soit envoyé ensuite parmi.
+[01:30 -> 01:38] Je vais ici passer les d'y appositives avant de rentrer directement sur alors d'un Claude ou alors limite ce que je peux faire c'est que je vais le faire ici en même temps.
+[01:39 -> 01:47] Donc on fait une nouvelle conversation petit plus ajouter des fichiers vous ajoutez le petit fichier CSV ici.
+[01:48 -> 01:54] On envoie le prompt en même temps et on envoie et je vais pouvoir continuer en même temps l'information.
+[01:55 -> 01:57] Donc bonne pratique vérifier les chiffres clés.
+[01:58 -> 02:04] Donc ça vous permet en fait de demander à Claude s'il y a des incorrences vous regardez aussi vos chiffres de votre côté.
+[02:05 -> 02:09] Anonymisez le sensible donc en fait ça vous permet ici de retirer alors avant bien entendu.
+[02:10 -> 02:13] Vous avez fait par exemple que vous n'avez pas laissé des noms des prénoms.
+[02:13 -> 02:16] Enfin voilà des choses comme ça à l'idée c'est quand même d'éviter aux maximum.
+[02:16 -> 02:18] Même si parfois c'est très compliqué.
+[02:18 -> 02:25] Si vous souhaitez analyser sur des personnes, vous allez envoyer les données en toute façon et de monter la méthode.
+[02:25 -> 02:30] Par exemple comment c'est de comprendre un calcul, une colonne, comment on est étés calculés etc.
+[02:31 -> 02:36] Donc Claude va accélérer l'analyse et supprimer tout ce qui est qu'en fait technique dans Excel.
+[02:36 -> 02:37] Donc ça c'est super.
+[02:37 -> 02:42] Vous restez le pilote et c'est vous qui posez les questions jugées de la pertinence et valider avant de décider.
+[02:42 -> 02:49] Et ensuite alors objectif une analyse exploite à me sans écrire une seule formule.
+[02:51 -> 02:53] Alors là voici un tableau.
+[02:53 -> 03:01] Nous on va prendre notre tableau de données et on va lui demander ici par exemple le total que je suis d'affaire, la moyenne, la plus élevée sans pour lui demander.
+[03:02 -> 03:07] On va lui demander aussi après, on va le faire dans un troisième temps parce que ici j'avais mis quelque chose.
+[03:07 -> 03:11] Voilà ici on va prendre ça en deuxième prompt.
+[03:12 -> 03:13] Je vais revenir ici dans mon Claude.
+[03:15 -> 03:15] Alors c'est parti.
+[03:15 -> 03:16] Donc il a commencé.
+[03:16 -> 03:21] Là normalement vous avez même fiché que moi, vous allez avoir les mêmes données.
+[03:21 -> 03:24] On vous voyez la vitesse de d'analyse ici.
+[03:24 -> 03:34] Imaginez ce travail sur Excel qui malheureusement je pense, du coup ça va supprimer peut-être des postes à venir.
+[03:34 -> 03:40] Il y aura forcément encore des postes mais peut-être moins dans tout ce qui analyse de data et des choses comme ça.
+[03:41 -> 03:44] Là vous voyez la puissance notamment de Claude sur l'analyse de données.
+[03:44 -> 03:45] Ça reste un fichier très simple.
+[03:45 -> 03:48] Attention, on n'a pas 50 000 online, on n'a pas voilà de là.
+[03:49 -> 03:50] On fait pas du big data ici.
+[03:50 -> 03:52] Vous voyez il y a 120 l'inici.
+[03:52 -> 03:57] Mais globalement ce genre de tâche qui met un peu de temps, qui demande un peu de temps dans Excel ou Power BI.
+[03:57 -> 04:01] Ici, voilà en 30 secondes on a un super résultat.
+[04:01 -> 04:03] On a une analyse poussée.
+[04:03 -> 04:04] On va continuer.
+[04:04 -> 04:07] D'ailleurs quelle région génère le plus d'y faire.
+[04:07 -> 04:08] Bon en fait on a la réponse ici tout de suite.
+[04:09 -> 04:11] Une usame histogramme, une usame 1000 tableaux.
+[04:12 -> 04:13] Donc en fait c'est bien au verre Ronaldo.
+[04:14 -> 04:15] Je vois ce que j'avais mis ici d'autres.
+[04:15 -> 04:16] Réponds avec un tableau.
+[04:16 -> 04:23] Et bien là on va juste prendre cette instruction.
+[04:23 -> 04:25] On va en faire quelque chose quand même.
+[04:27 -> 04:30] Donc si je demande, donne-moi ici le total.
+[04:30 -> 04:33] La moyenne a été élevée la plus basse et trois observations utiles.
+[04:35 -> 04:36] On va lui demander ça.
+[04:36 -> 04:40] Même si globalement là il nous a mis trois observations, je l'avais mis ici ou pas.
+[04:41 -> 04:42] A si je l'avais déjà mis ici.
+[04:42 -> 04:43] Pour ça je me demandais bien.
+[04:46 -> 04:47] Je n'avais pas demandé la moyenne.
+[04:47 -> 04:49] Il nous a pas mis par exemple la moyenne.
+[04:49 -> 04:52] Regarde, à si pas les moyens ici, mais de la région pas au global.
+[04:53 -> 04:55] Peut-être intéressant, on va voir comment il va nous donner ça.
+[04:56 -> 04:57] Total.
+[04:58 -> 04:59] OK.
+[04:59 -> 05:01] Parvant, donner intéressante ici.
+[05:02 -> 05:04] Alors que la médiane est à 100 euros.
+[05:04 -> 05:05] Vous voyez ici la différence de la moyenne à la médiane.
+[05:06 -> 05:07] Ou ceux qui font un peu de statistique.
+[05:07 -> 05:10] Là, l'île n'a plus élevé, la ligne n'a plus basse.
+[05:10 -> 05:11] On a un rapport et des observations.
+[05:12 -> 05:14] Voilà un petit peu ce qu'on peut en faire.
+[05:14 -> 05:19] On peut bien entendu pousser la chose et demander de l'analyse graphique poussée.
+[05:20 -> 05:22] Avec, on peut lui demander de créer une petite application.
+[05:24 -> 05:26] Par exemple, crée-moi une application.
+[05:26 -> 05:27] Je ne peux pas le faire.
+[05:27 -> 05:36] Mais il me permet d'importer ce genre de data et il se met à jour.
+[05:38 -> 05:42] Et vous allez voir que, eh bien, alors là, ça va être possible.
+[05:42 -> 05:44] Parce qu'en fait, mon chef ici, c'est SV,
+[05:44 -> 05:46] il était déjà tout prêt et on va dire exploitable.
+[05:47 -> 05:49] C'est pas possible si vous avez des données qui sont un petit peu...
+[05:50 -> 05:53] qui vont dans tous les centes et qui ne sont pas déjà un petit peu travaillés.
+[05:54 -> 05:57] Et par exemple, pour imaginer de créer une petite application et vous envoyer à chaque fois,
+[05:58 -> 06:00] en interne, sans passer par la mise en ligne.
+[06:00 -> 06:05] Et vous imaginez ici, à voir une petite application, une sorte de petit Power BI,
+[06:05 -> 06:09] qui vous est dédiée, vous intégrerez votre chez SV et vous avez toute l'analyse que vous souhaitez.
+[06:09 -> 06:13] Vous lui demandez d'avoir, par exemple, un tableau ici, un histogramme ici,
+[06:13 -> 06:17] des petits capets, donc des indicateurs de performance globaux, voilà un chiffre d'affaires,
+[06:17 -> 06:18] des commandes, un panier moyen.
+[06:18 -> 06:22] Et ensuite, vous avez le résultat, selon les données que vous allez importer.
+[06:27 -> 06:30] Voilà, on a un thérogé, analyse graphique et excellne.
+[06:30 -> 06:33] Donc ça, c'est ce qu'on a fait, déposer, alors,
+[06:33 -> 06:37] le fichier Excel, on a le résultat.
+[06:37 -> 06:41] Vous pouvez continuer dans l'analyse, tout simplement que contiens fichés,
+[06:43 -> 06:48] chiffres d'affaires, voilà, si vous avez un peu plus d'imagination que moi sur les données,
+[06:48 -> 06:51] là, on est vraiment sur du chiffre d'affaires par région, tout simple.
+[06:52 -> 06:57] Du fichier brut, au décision, vous voyez, on a vraiment un fichier CSV qui n'est pas du tout exploitable dans Excel,
+[06:57 -> 07:01] et données ne sont pas traités et pourtant, eh bien, Claude, son sort extrêmement bien.
+[07:03 -> 07:06] Et voilà, analyser le fichier de vente fournie.
+[07:06 -> 07:08] Ici, j'avais remis créé son propre artefact.
+[07:09 -> 07:12] Alors, je vais le passer rapidement.
+[07:13 -> 07:15] Je pense que vous avez compris un peu l'idée.
+[07:15 -> 07:16] J'avais une deuxième idée ici d'artéfact.
+[07:16 -> 07:20] Je vais retourner dans un artefact, nouvelle artefact.
+[07:20 -> 07:26] Pour elle faire ici rapidement, en fait, ça permettait de faire un deuxième exemple sur les artefact,
+[07:27 -> 07:28] un peu plus poussé.
+[07:29 -> 07:33] J'ai mis ici une liste d'artéfact utile,
+[07:34 -> 07:37] où c'est calculateur de deux vies, générateur de postes,
+[07:37 -> 07:41] conversisseur, check list, voilà, il y a plein de choses, mini-cérèmes sur une page.
+[07:42 -> 07:45] Donc, du besoin l'outil, l'idée, c'est que vous partez deux quelque chose,
+[07:45 -> 07:49] voilà, une tâche répétitive. J'ai mis ici un irritant, par exemple,
+[07:49 -> 07:52] tout simplement du traitement de données, la jumeur de prendre l'exemple, voilà, c'est pénible,
+[07:52 -> 07:55] c'est répétitif, vous partez de ça.
+[07:55 -> 07:57] Vous décrivez le résultat souhaité un histogramme,
+[07:57 -> 08:01] des tableaux de l'analyse textuelle, des commentaires.
+[08:01 -> 08:03] L'autre va vous proposer, puis ensuite, vous affiner.
+[08:07 -> 08:10] Donc, le dialogue de création, là, on a un exemple,
+[08:10 -> 08:13] créé un calculateur de deux vies où la personne choisit la prestation,
+[08:13 -> 08:16] mais elle n'ombe d'heure, fiche le total ortax, etc.
+[08:16 -> 08:19] On a une première personne, vous ajustez ensuite le fond, la forme,
+[08:19 -> 08:21] et vous figez et vous réutilisez.
+[08:21 -> 08:25] Pas rapidement, c'est volontaire, on a vu un petit peu la structure de l'artéfact.
+[08:26 -> 08:28] Si vous souhaitez en refaire un, bien entendu, faites-le.
+[08:28 -> 08:30] Et ensuite, vous pouvez publier,
+[08:30 -> 08:32] générer le lien, elle partage à vos collègues,
+[08:32 -> 08:34] attention, ce n'est pas quelque chose qui est en ligne,
+[08:34 -> 08:35] c'est qu'elle peut absolument via un lien.
+[08:36 -> 08:40] Et vous pouvez définir, en fait, les personnes qui auront accès à ce lien.
+[08:41 -> 08:43] Concretement, donc, clône, hop,
+[08:43 -> 08:46] sur votre page artéfact, que vous avez tout simplement un trois petits points ici,
+[08:46 -> 08:48] et vous avez copié le lien ici.
+[08:48 -> 08:51] Vous pouvez ensuite partager un des personnes
+[08:52 -> 08:55] qui auront besoin d'un compte clône pour pouvoir bien utiliser.
+[08:56 -> 08:58] Rengez dans un projet, vous pouvez aussi ranger dans un projet,
+[08:58 -> 09:00] et télécharger en récupérant,
+[09:00 -> 09:02] t'amenses que nous avons fait ici, le code que nous avons intégré aussi
+[09:02 -> 09:04] dans un côté, dans un...
+[09:05 -> 09:07] dans un élément HTML, dans un élément tort,
+[09:08 -> 09:10] idée d'un artéfact, c'est de créer l'outil,
+[09:10 -> 09:12] dont vous avez besoin, sans forcément le mettre en ligne.
+[09:13 -> 09:15] Donc, il y a quelque chose en interne qui pourra vous simplifier la vie.
+[09:16 -> 09:18] Il ne soit pas trop complexe,
+[09:18 -> 09:20] parce que ici, on n'a pas besoin non plus de clônes de clône,
+[09:21 -> 09:23] donc ça reste des applications, des mini-applications,
+[09:23 -> 09:26] des mini-outils qui peuvent vous simplifier la vie.
+[09:27 -> 09:29] Et voilà, donc là, c'était la première,
+[09:30 -> 09:33] c'est cecion, donc section, l'idée est de comprendre clône,
+[09:34 -> 09:37] choisir le bon modèle, écrire un prompt ou déprompe,
+[09:37 -> 09:40] créer et comprendre les artéfacts, en richir ainsi de web,
+[09:40 -> 09:42] et analyser ici, des données.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors compte et data donc je pense que ici cette fonction va intéresser un grand nombre d'entre vous qui utilisé tout ce qui est notamment fiché CSV ou Excel pour analyser des données. L'idée c'est de faire de clôtes ici un assistant d'analyse pour nettoyer, transformer et interroger des données en langage courant. Donc on va retrouver notamment six usages pourront être fait les lises bien entendu non exhaustives par clôtes avec les données que je vous ai proposées en fiché CSV disponible dans les ressources. Nétoiller pour tout ce qui est correction de faute repérer des doublons on va aussi transformer des données pour réorganiser des colonnes. On va les analyser les résumer les visualiser la pareille va nous générer des graphiques et aussi on va pouvoir les expliquer. Donc structureusement tu des données pareil donc là on va lui mettre voici mes ventes. Alors c'est un fiché de données de 2025 je crois Ouais c'était ça. Oui donc analyse de chiffres à faire par région d'onement un tableau trié du plus haut au plus bas. Donc c'est parti on va prendre ici mon petit prompt. On a ici l'explication donc on joue un le fiché CSV si vous avez un fiché Excel ou CSV de votre côté vous pouvez aussi. Vous décrivez le contenu ? Vous posez une question claire ensuite. Par exemple quel région génère le plus de chiffres à faire et vous demandez la forme de sortie. Par exemple je souhaite un graphique un tableau un court commentaire pour que ce soit envoyé ensuite parmi. Je vais ici passer les d'y appositives avant de rentrer directement sur alors d'un Claude ou alors limite ce que je peux faire c'est que je vais le faire ici en même temps. Donc on fait une nouvelle conversation petit plus ajouter des fichiers vous ajoutez le petit fichier CSV ici. On envoie le prompt en même temps et on envoie et je vais pouvoir continuer en même temps l'information. Donc bonne pratique vérifier les chiffres clés. Donc ça vous permet en fait de demander à Claude s'il y a des incorrences vous regardez aussi vos chiffres de votre côté. Anonymisez le sensible donc en fait ça vous permet ici de retirer alors avant bien entendu. Vous avez fait par exemple que vous n'avez pas laissé des noms des prénoms. Enfin voilà des choses comme ça à l'idée c'est quand même d'éviter aux maximum. Même si parfois c'est très compliqué. Si vous souhaitez analyser sur des personnes, vous allez envoyer les données en toute façon et de monter la méthode. Par exemple comment c'est de comprendre un calcul, une colonne, comment on est étés calculés etc. Donc Claude va accélérer l'analyse et supprimer tout ce qui est qu'en fait technique dans Excel. Donc ça c'est super. Vous restez le pilote et c'est vous qui posez les questions jugées de la pertinence et valider avant de décider. Et ensuite alors objectif une analyse exploite à me sans écrire une seule formule. Alors là voici un tableau. Nous on va prendre notre tableau de données et on va lui demander ici par exemple le total que je suis d'affaire, la moyenne, la plus élevée sans pour lui demander. On va lui demander aussi après, on va le faire dans un troisième temps parce que ici j'avais mis quelque chose. Voilà ici on va prendre ça en deuxième prompt. Je vais revenir ici dans mon Claude. Alors c'est parti. Donc il a commencé. Là normalement vous avez même fiché que moi, vous allez avoir les mêmes données. On vous voyez la vitesse de d'analyse ici. Imaginez ce travail sur Excel qui malheureusement je pense, du coup ça va supprimer peut-être des postes à venir. Il y aura forcément encore des postes mais peut-être moins dans tout ce qui analyse de data et des choses comme ça. Là vous voyez la puissance notamment de Claude sur l'analyse de données. Ça reste un fichier très simple. Attention, on n'a pas 50 000 online, on n'a pas voilà de là. On fait pas du big data ici. Vous voyez il y a 120 l'inici. Mais globalement ce genre de tâche qui met un peu de temps, qui demande un peu de temps dans Excel ou Power BI. Ici, voilà en 30 secondes on a un super résultat. On a une analyse poussée. On va continuer. D'ailleurs quelle région génère le plus d'y faire. Bon en fait on a la réponse ici tout de suite. Une usame histogramme, une usame 1000 tableaux. Donc en fait c'est bien au verre Ronaldo. Je vois ce que j'avais mis ici d'autres. Réponds avec un tableau. Et bien là on va juste prendre cette instruction. On va en faire quelque chose quand même. Donc si je demande, donne-moi ici le total. La moyenne a été élevée la plus basse et trois observations utiles. On va lui demander ça. Même si globalement là il nous a mis trois observations, je l'avais mis ici ou pas. A si je l'avais déjà mis ici. Pour ça je me demandais bien. Je n'avais pas demandé la moyenne. Il nous a pas mis par exemple la moyenne. Regarde, à si pas les moyens ici, mais de la région pas au global. Peut-être intéressant, on va voir comment il va nous donner ça. Total. OK. Parvant, donner intéressante ici. Alors que la médiane est à 100 euros. Vous voyez ici la différence de la moyenne à la médiane. Ou ceux qui font un peu de statistique. Là, l'île n'a plus élevé, la ligne n'a plus basse. On a un rapport et des observations. Voilà un petit peu ce qu'on peut en faire. On peut bien entendu pousser la chose et demander de l'analyse graphique poussée. Avec, on peut lui demander de créer une petite application. Par exemple, crée-moi une application. Je ne peux pas le faire. Mais il me permet d'importer ce genre de data et il se met à jour. Et vous allez voir que, eh bien, alors là, ça va être possible. Parce qu'en fait, mon chef ici, c'est SV, il était déjà tout prêt et on va dire exploitable. C'est pas possible si vous avez des données qui sont un petit peu... qui vont dans tous les centes et qui ne sont pas déjà un petit peu travaillés. Et par exemple, pour imaginer de créer une petite application et vous envoyer à chaque fois, en interne, sans passer par la mise en ligne. Et vous imaginez ici, à voir une petite application, une sorte de petit Power BI, qui vous est dédiée, vous intégrerez votre chez SV et vous avez toute l'analyse que vous souhaitez. Vous lui demandez d'avoir, par exemple, un tableau ici, un histogramme ici, des petits capets, donc des indicateurs de performance globaux, voilà un chiffre d'affaires, des commandes, un panier moyen. Et ensuite, vous avez le résultat, selon les données que vous allez importer. Voilà, on a un thérogé, analyse graphique et excellne. Donc ça, c'est ce qu'on a fait, déposer, alors, le fichier Excel, on a le résultat. Vous pouvez continuer dans l'analyse, tout simplement que contiens fichés, chiffres d'affaires, voilà, si vous avez un peu plus d'imagination que moi sur les données, là, on est vraiment sur du chiffre d'affaires par région, tout simple. Du fichier brut, au décision, vous voyez, on a vraiment un fichier CSV qui n'est pas du tout exploitable dans Excel, et données ne sont pas traités et pourtant, eh bien, Claude, son sort extrêmement bien. Et voilà, analyser le fichier de vente fournie. Ici, j'avais remis créé son propre artefact. Alors, je vais le passer rapidement. Je pense que vous avez compris un peu l'idée. J'avais une deuxième idée ici d'artéfact. Je vais retourner dans un artefact, nouvelle artefact. Pour elle faire ici rapidement, en fait, ça permettait de faire un deuxième exemple sur les artefact, un peu plus poussé. J'ai mis ici une liste d'artéfact utile, où c'est calculateur de deux vies, générateur de postes, conversisseur, check list, voilà, il y a plein de choses, mini-cérèmes sur une page. Donc, du besoin l'outil, l'idée, c'est que vous partez deux quelque chose, voilà, une tâche répétitive. J'ai mis ici un irritant, par exemple, tout simplement du traitement de données, la jumeur de prendre l'exemple, voilà, c'est pénible, c'est répétitif, vous partez de ça. Vous décrivez le résultat souhaité un histogramme, des tableaux de l'analyse textuelle, des commentaires. L'autre va vous proposer, puis ensuite, vous affiner. Donc, le dialogue de création, là, on a un exemple, créé un calculateur de deux vies où la personne choisit la prestation, mais elle n'ombe d'heure, fiche le total ortax, etc. On a une première personne, vous ajustez ensuite le fond, la forme, et vous figez et vous réutilisez. Pas rapidement, c'est volontaire, on a vu un petit peu la structure de l'artéfact. Si vous souhaitez en refaire un, bien entendu, faites-le. Et ensuite, vous pouvez publier, générer le lien, elle partage à vos collègues, attention, ce n'est pas quelque chose qui est en ligne, c'est qu'elle peut absolument via un lien. Et vous pouvez définir, en fait, les personnes qui auront accès à ce lien. Concretement, donc, clône, hop, sur votre page artéfact, que vous avez tout simplement un trois petits points ici, et vous avez copié le lien ici. Vous pouvez ensuite partager un des personnes qui auront besoin d'un compte clône pour pouvoir bien utiliser. Rengez dans un projet, vous pouvez aussi ranger dans un projet, et télécharger en récupérant, t'amenses que nous avons fait ici, le code que nous avons intégré aussi dans un côté, dans un... dans un élément HTML, dans un élément tort, idée d'un artéfact, c'est de créer l'outil, dont vous avez besoin, sans forcément le mettre en ligne. Donc, il y a quelque chose en interne qui pourra vous simplifier la vie. Il ne soit pas trop complexe, parce que ici, on n'a pas besoin non plus de clônes de clône, donc ça reste des applications, des mini-applications, des mini-outils qui peuvent vous simplifier la vie. Et voilà, donc là, c'était la première, c'est cecion, donc section, l'idée est de comprendre clône, choisir le bon modèle, écrire un prompt ou déprompe, créer et comprendre les artéfacts, en richir ainsi de web, et analyser ici, des données.

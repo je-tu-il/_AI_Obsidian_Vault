@@ -1,0 +1,892 @@
+1
+00:00:00,000 --> 00:00:07,000
+Nous pensons dans cette vidéo à une autre grosse fille web populaire qui s'appelle l'injection SQL.
+
+2
+00:00:07,000 --> 00:00:13,000
+Je supporterai dans cette vidéo et dans les suivantes que vous avez installé OneWeb et que tout fonctionne
+
+3
+00:00:13,000 --> 00:00:16,000
+de votre côté, sans quoi vous aurez un peu de mal à suivre.
+
+4
+00:00:16,000 --> 00:00:21,000
+Et si jamais c'est le cas, n'hésitez pas à revenir dans la vidéo de mise en place de ce site vulnérable.
+
+5
+00:00:21,000 --> 00:00:23,000
+Il devrait s'afficher comme ceci sur votre écran.
+
+6
+00:00:23,000 --> 00:00:25,000
+Vous devriez avoir une barre de menu ici.
+
+7
+00:00:25,000 --> 00:00:29,000
+Si elle ne s'affiche pas, vous avez les trois petites barres pour l'afficher.
+
+8
+00:00:29,000 --> 00:00:36,000
+Et justement, j'en ai besoin car ici on a le menu Admin avec un formulaire de connexion pour se connecter
+
+9
+00:00:36,000 --> 00:00:39,000
+à l'espace administrateur de OneWeb.
+
+10
+00:00:40,000 --> 00:00:40,000
+Très bien.
+
+11
+00:00:40,000 --> 00:00:44,000
+Essayons de nous connecter avec l'identifiant Admin par exemple.
+
+12
+00:00:44,000 --> 00:00:49,000
+Mais comme je ne connais pas de mot de passe, si je tape se connecter, vous voyez qu'on nous dit mauvais
+
+13
+00:00:49,000 --> 00:00:51,000
+nom d'utilisateur ou mot de passe.
+
+14
+00:00:51,000 --> 00:00:55,000
+A priori, c'est un formulaire de connexion basique comme on en rencontre sur Internet.
+
+15
+00:00:56,000 --> 00:01:00,000
+Mais maintenant donc vu qu'on va parler d'injections SQL, il faut commencer par connaitre un peu de
+
+16
+00:01:00,000 --> 00:01:01,000
+code SQL.
+
+17
+00:01:02,000 --> 00:01:03,000
+Et en SQL.
+
+18
+00:01:03,000 --> 00:01:07,000
+On sait notamment qu'on a un caractère spécial qui est le guillemet simple.
+
+19
+00:01:07,000 --> 00:01:12,000
+Alors regardez, je vais entrer un nom d'utilisateur un peu spécifique, un peu comme on le faisait
+
+20
+00:01:12,000 --> 00:01:13,000
+avec la faille XSS.
+
+21
+00:01:13,000 --> 00:01:16,000
+Ou on injecter un script prédéfini dans les champs.
+
+22
+00:01:16,000 --> 00:01:22,000
+Et bien là on va aussi injecter un script, mais qui va communiquer directement avec la base de données
+
+23
+00:01:22,000 --> 00:01:22,000
+SQL.
+
+24
+00:01:22,000 --> 00:01:28,000
+En l'occurrence, le code que vous voyez, c'est un code SQL que je construis spécifiquement et vous
+
+25
+00:01:28,000 --> 00:01:29,000
+allez voir pourquoi.
+
+26
+00:01:29,000 --> 00:01:33,000
+J'entre donc ceci ors un est égal à un avec un dièse et le mot de passe c'est bien peu.
+
+27
+00:01:33,000 --> 00:01:34,000
+Import.
+
+28
+00:01:34,000 --> 00:01:35,000
+Je n'ai même pas besoin d'en mettre.
+
+29
+00:01:35,000 --> 00:01:40,000
+Je clique sur se connecter et regardez bien, je suis connecté à mon tableau de bord.
+
+30
+00:01:40,000 --> 00:01:42,000
+Administrateur en tant que Admin.
+
+31
+00:01:43,000 --> 00:01:48,000
+Alors vous imaginez à quel point cette faille risque de faire des dégâts car on n'a pas besoin de connaitre
+
+32
+00:01:48,000 --> 00:01:50,000
+ni le nom d'utilisateur ni le mot de passe.
+
+33
+00:01:50,000 --> 00:01:55,000
+On a juste injecté un code spécifique dans le formulaire et nous voici connecté.
+
+34
+00:01:55,000 --> 00:01:59,000
+On peut donc tout faire comme si on était connecté en tant qu'administrateur car à vrai dire, on est
+
+35
+00:01:59,000 --> 00:02:02,000
+connecté en tant qu'administrateur.
+
+36
+00:02:02,000 --> 00:02:04,000
+Je me déconnecte à nouveau.
+
+37
+00:02:06,000 --> 00:02:10,000
+Je me rends au niveau sur le formulaire de connexion et avant ça, je vais juste vous montrer dans le
+
+38
+00:02:10,000 --> 00:02:12,000
+code ou se situe le problème.
+
+39
+00:02:12,000 --> 00:02:17,000
+En l'occurrence, ici, j'ai ouvert le fichier démo Admin index php.
+
+40
+00:02:17,000 --> 00:02:24,000
+Il est ici et je me suis rendu à la ligne treize dans la requête SQL en question.
+
+41
+00:02:24,000 --> 00:02:27,000
+Qui est ici select etoile from Admin where.
+
+42
+00:02:27,000 --> 00:02:31,000
+Nom d'utilisateur égal et le dollar poste ici.
+
+43
+00:02:31,000 --> 00:02:33,000
+C'est ce que l'utilisateur fournit en fait.
+
+44
+00:02:33,000 --> 00:02:36,000
+Ce qu'il fourni là ça sera le dollar post.
+
+45
+00:02:36,000 --> 00:02:39,000
+Nom d'utilisateur et ici ça sera le dollar.
+
+46
+00:02:39,000 --> 00:02:46,000
+Post mot de passe, c'est de donner et vont donc être inclus ici et là.
+
+47
+00:02:47,000 --> 00:02:52,000
+Et maintenant, si je reprends ce que j'ai tapé et je fais comme si le code était exécuté avec.
+
+48
+00:02:52,000 --> 00:02:54,000
+J'ai donc tel qu'à ce que j'ai tapé.
+
+49
+00:02:54,000 --> 00:02:57,000
+Or un est égal à un et dièse.
+
+50
+00:02:58,000 --> 00:03:04,000
+Et vous voyez que cela construit en fait une injection SQL tout à fait valide pour le programme.
+
+51
+00:03:05,000 --> 00:03:06,000
+Et qu'est ce qu'elle nous dit?
+
+52
+00:03:06,000 --> 00:03:13,000
+Elle nous dit de sélectionner tout ce qu'il faut de la table administrateur dont le nom d'utilisateur
+
+53
+00:03:13,000 --> 00:03:17,000
+est égal à vide, puisqu'ici on n'a rien ou alors est égal à un.
+
+54
+00:03:18,000 --> 00:03:19,000
+Et le dièse, devinez quoi?
+
+55
+00:03:19,000 --> 00:03:22,000
+Il commente tout le reste de notre instruction.
+
+56
+00:03:22,000 --> 00:03:27,000
+En somme, il va ignorer tout cela, ce qui fait que cette instruction est valide.
+
+57
+00:03:27,000 --> 00:03:33,000
+Il nous dit OK, on sélectionne ce qu'il nous faut de la table administrateur et comme un est égal à
+
+58
+00:03:33,000 --> 00:03:33,000
+un.
+
+59
+00:03:33,000 --> 00:03:34,000
+Et bien c'est valide.
+
+60
+00:03:34,000 --> 00:03:39,000
+OK, il nous renvoie tout ce qu'il faut et on est donc connecté en tant qu'administrateur.
+
+61
+00:03:39,000 --> 00:03:40,000
+Alors je reviens en arrière.
+
+62
+00:03:40,000 --> 00:03:42,000
+Remettre le code comme il était.
+
+63
+00:03:42,000 --> 00:03:44,000
+On verra peu après comment le corriger.
+
+64
+00:03:44,000 --> 00:03:51,000
+En attendant, vu que ce site est faillible du point de vue SQL, et bien le pirate pourrait faire beaucoup
+
+65
+00:03:51,000 --> 00:03:51,000
+de choses.
+
+66
+00:03:51,000 --> 00:03:57,000
+Alors vous vous en doutez bien, il n'est pas là question d'exploiter de A à Z un site et de voir comment
+
+67
+00:03:57,000 --> 00:03:59,000
+concrètement on récupère des mots de passe, et cetera.
+
+68
+00:03:59,000 --> 00:04:03,000
+Le but est avant tout de comprendre comment ça fonctionne et surtout de comprendre comment s'en protéger.
+
+69
+00:04:04,000 --> 00:04:08,000
+Cela dit, j'ai ici préparé un petit fichier texte qui reprend un petit peu ce que l'on peut taper dans
+
+70
+00:04:08,000 --> 00:04:10,000
+ce champ nom d'utilisateur.
+
+71
+00:04:11,000 --> 00:04:14,000
+On a ce que ce qu'on vient de voir ici avec le hors été un est égal à un.
+
+72
+00:04:15,000 --> 00:04:17,000
+On peut aussi à présent obtenir le nombre de colonnes.
+
+73
+00:04:18,000 --> 00:04:22,000
+Et oui, parce que il y a une colonne de données qui est faillible.
+
+74
+00:04:22,000 --> 00:04:25,000
+En l'occurrence, dans mon code, ici on a nom d'utilisateur.
+
+75
+00:04:25,000 --> 00:04:31,000
+On sait qu'il y a cette colonne là, mais le pirate de ce côté là ne sera pas combien de colonnes il
+
+76
+00:04:31,000 --> 00:04:33,000
+y a, ni dans quelle colonne se trouve le problème.
+
+77
+00:04:33,000 --> 00:04:35,000
+Alors vous allez vite comprendre.
+
+78
+00:04:35,000 --> 00:04:43,000
+Si maintenant on fait ceci order by et on met ici un un, on teste, on peut se connecter, c'est qu'il
+
+79
+00:04:43,000 --> 00:04:44,000
+y a au moins une colonne.
+
+80
+00:04:45,000 --> 00:04:48,000
+On va à nouveau réessayer.
+
+81
+00:04:48,000 --> 00:04:50,000
+On met cette fois ci un deux.
+
+82
+00:04:51,000 --> 00:04:52,000
+On arrive à se connecter.
+
+83
+00:04:52,000 --> 00:04:54,000
+Je répète encore l'étape.
+
+84
+00:04:57,000 --> 00:04:58,000
+Avec trois, c'est toujours bon.
+
+85
+00:05:00,000 --> 00:05:02,000
+Puis on essaye à présent avec quatre.
+
+86
+00:05:03,000 --> 00:05:07,000
+Et ici, vous voyez qu'on a un message d'erreur qui signifie qu'il n'y a pas quatre colonnes, mais
+
+87
+00:05:07,000 --> 00:05:08,000
+qu'il y en a trois.
+
+88
+00:05:09,000 --> 00:05:11,000
+Le pirate sera donc il y a trois colonnes dans la base.
+
+89
+00:05:11,000 --> 00:05:14,000
+Et d'ailleurs si je me rends ici dans MySQL.
+
+90
+00:05:14,000 --> 00:05:21,000
+Et puis je tape Select Etoile from Admin qui est la table en question.
+
+91
+00:05:21,000 --> 00:05:25,000
+Vous voyez qu'il a bien trois colonnes ID nom utilisateur et mot de passe.
+
+92
+00:05:25,000 --> 00:05:27,000
+C'est ce que l'on voit dans notre code.
+
+93
+00:05:27,000 --> 00:05:28,000
+Nom utilisateur.
+
+94
+00:05:28,000 --> 00:05:31,000
+Il est ici mot de passe qui est là et idée, on ne le récupère pas.
+
+95
+00:05:31,000 --> 00:05:37,000
+Le pirate cherchera donc à savoir comment se présentent ces tables et il essaiera d'obtenir les informations
+
+96
+00:05:37,000 --> 00:05:39,000
+sensibles, dont ici le mot de passe.
+
+97
+00:05:41,000 --> 00:05:44,000
+Une fois qu'il sait combien il y a de colonnes, il va alors ici.
+
+98
+00:05:44,000 --> 00:05:47,000
+Je racourci un petit peu essayer de trouver dans quelle colonne se situe le problème.
+
+99
+00:05:47,000 --> 00:05:51,000
+En l'occurrence, ici, vous voyez qu'on a zéro virgule quelque chose?
+
+100
+00:05:51,000 --> 00:05:52,000
+1,2?
+
+101
+00:05:52,000 --> 00:05:53,000
+Ce sont les trois colonnes.
+
+102
+00:05:53,000 --> 00:05:59,000
+Idée, nom, utilisateur et mot de passe puisque non utilisateur est faillible.
+
+103
+00:05:59,000 --> 00:06:01,000
+On pourrait ici essayer d'abord l'idée, et cetera et cetera.
+
+104
+00:06:01,000 --> 00:06:02,000
+Comme je dis je.
+
+105
+00:06:02,000 --> 00:06:02,000
+Raccourci.
+
+106
+00:06:03,000 --> 00:06:08,000
+Mais là on va pouvoir injecter à la place du nom d'utilisateur arobase arobase.
+
+107
+00:06:08,000 --> 00:06:14,000
+Version qui est un mot clé spécifique MySQL permettant d'obtenir la version de la base de données.
+
+108
+00:06:15,000 --> 00:06:19,000
+On ajoute également Order by idee pour être sûr qu'on n'obtient qu'un seul résultat.
+
+109
+00:06:19,000 --> 00:06:20,000
+Pour ne pas avoir de bug.
+
+110
+00:06:20,000 --> 00:06:22,000
+Ensuite, on garde toujours le dièse pour commenter la suite.
+
+111
+00:06:22,000 --> 00:06:27,000
+On a toujours le hors et angles un ici et on a rajouté au début.
+
+112
+00:06:27,000 --> 00:06:33,000
+Union Select Union permet en fait de faire une deuxième requête select car dans notre code ici on en
+
+113
+00:06:33,000 --> 00:06:36,000
+fait un select et en temps normal, c'est tout ce qu'on peut faire.
+
+114
+00:06:36,000 --> 00:06:40,000
+On est donc déjà entré dans un select à partir du moment ou on injecte du code ici.
+
+115
+00:06:41,000 --> 00:06:45,000
+Mais grâce à Union, on peut refaire ensuite d'autres requêtes dans cette même requête.
+
+116
+00:06:45,000 --> 00:06:47,000
+Puisque vous vous en doutez, on ne peut pas aller beaucoup plus loin.
+
+117
+00:06:47,000 --> 00:06:49,000
+Ensuite, le code s'arrête là.
+
+118
+00:06:49,000 --> 00:06:54,000
+C'est pour cela que grâce à ce mot clé, on va pouvoir injecter encore et encore des requêtes.
+
+119
+00:06:55,000 --> 00:07:01,000
+Je me connecte comme ceci et regardez maintenant on a le nom de la base de données et surtout sa version
+
+120
+00:07:01,000 --> 00:07:03,000
+qui s'affiche à la place du nom Admin.
+
+121
+00:07:03,000 --> 00:07:12,000
+Et oui car notre code ici a changé et a volontairement sélectionné la base de données en tant que nom
+
+122
+00:07:12,000 --> 00:07:15,000
+d'utilisateur à la place du nom d'utilisateur classique.
+
+123
+00:07:16,000 --> 00:07:19,000
+En fait, je ne l'ai pas précisé, mais on a zéro quelque chose.
+
+124
+00:07:19,000 --> 00:07:25,000
+Deux parce qu'en fait on prend ici dans le code un peu plus tard le un qui vaut la deuxième colonne
+
+125
+00:07:25,000 --> 00:07:30,000
+et cela on dit que ce sera le nom d'utilisateur et plus tard encore.
+
+126
+00:07:32,000 --> 00:07:40,000
+Ici on affiche le nom d'utilisateur administrateur et c'est donc se session Admin qui est définie là.
+
+127
+00:07:43,000 --> 00:07:45,000
+Qui est récupéré du SQL qui s'affiche sur la page.
+
+128
+00:07:45,000 --> 00:07:48,000
+C'est pour cela que nous on s'intéresse à cette deuxième colonne.
+
+129
+00:07:48,000 --> 00:07:52,000
+Nom d'utilisateur et c'est pour cela qu'on fait des select avec le zéro virgule.
+
+130
+00:07:52,000 --> 00:07:53,000
+Les choses qu'on veut là.
+
+131
+00:07:53,000 --> 00:07:54,000
+Et puis un deux.
+
+132
+00:07:55,000 --> 00:07:56,000
+Je me déconnecte à nouveau.
+
+133
+00:07:59,000 --> 00:08:04,000
+Le pirate pourra ainsi potentiellement continuer et chercher à obtenir le nom d'Étables.
+
+134
+00:08:04,000 --> 00:08:05,000
+Regardez cette fois ci, il va taper cela.
+
+135
+00:08:05,000 --> 00:08:07,000
+On garde comme ce qu'on avait avant.
+
+136
+00:08:08,000 --> 00:08:08,000
+Union Select.
+
+137
+00:08:09,000 --> 00:08:10,000
+On a toujours notre zéro.
+
+138
+00:08:10,000 --> 00:08:14,000
+On a toujours notre clone faillible qui est ici ou on fait un groupe Conca.
+
+139
+00:08:14,000 --> 00:08:14,000
+Table Name.
+
+140
+00:08:14,000 --> 00:08:20,000
+On va donc concaténer tout le nom de toutes les tables et on dit à partir de informations de ce.
+
+141
+00:08:21,000 --> 00:08:27,000
+C'est une base spécifique à SQL qui récupère justement qui contient justement le nom des tables.
+
+142
+00:08:27,000 --> 00:08:32,000
+Et on lui dit dont le table est liée à la base de données en question.
+
+143
+00:08:32,000 --> 00:08:33,000
+Et on fait un order by un.
+
+144
+00:08:33,000 --> 00:08:37,000
+Pour être sûr encore une fois qu'on obtient tout en une seule ligne, une seule commande.
+
+145
+00:08:38,000 --> 00:08:41,000
+Si je me connecte, eh bien vous voyez que on a récupéré Admin.
+
+146
+00:08:41,000 --> 00:08:41,000
+Article.
+
+147
+00:08:41,000 --> 00:08:42,000
+Commentaires.
+
+148
+00:08:42,000 --> 00:08:46,000
+Il y a donc trois tables dans notre base de données avec ces noms.
+
+149
+00:08:46,000 --> 00:08:47,000
+Très bien.
+
+150
+00:08:47,000 --> 00:08:53,000
+Le pirate pourra ainsi continuer, par exemple en cherchant à en tenir le nom des colonnes.
+
+151
+00:08:54,000 --> 00:08:58,000
+Cette fois ci, c'est quasiment la même chose qu'auparavant, sauf qu'on va chercher le nom des colonnes
+
+152
+00:08:58,000 --> 00:09:02,000
+de la table Admin et on les à idées.
+
+153
+00:09:02,000 --> 00:09:04,000
+Nom utilisateur, mot de passe.
+
+154
+00:09:04,000 --> 00:09:05,000
+C'est ce qu'on avait là.
+
+155
+00:09:05,000 --> 00:09:06,000
+Idée, nom, utilisateur, mot de passe.
+
+156
+00:09:07,000 --> 00:09:07,000
+Comme je le disais avant.
+
+157
+00:09:07,000 --> 00:09:14,000
+Le pirate va essayer de déterminer notre schéma de table ici et ainsi pouvoir précisément ensuite chercher
+
+158
+00:09:14,000 --> 00:09:15,000
+les données qu'il souhaite.
+
+159
+00:09:16,000 --> 00:09:19,000
+Maintenant, imaginons qu'il a donc le nom de la table Admin.
+
+160
+00:09:19,000 --> 00:09:23,000
+Il a le nom des colonnes et il vient de trouver qu'il y a une colonne mot de passe.
+
+161
+00:09:23,000 --> 00:09:26,000
+Eh bien il peut faire ceci.
+
+162
+00:09:28,000 --> 00:09:33,000
+Il sélectionne Mots de passe qu'il connaît à présent, deux à Table Admin qu'il connaît aussi.
+
+163
+00:09:33,000 --> 00:09:39,000
+Et regardez, on a ici le mot de passe administrateur qui s'affiche directement sur le site.
+
+164
+00:09:40,000 --> 00:09:46,000
+Et puis là, il y a une petite subtilité car malgré notre site vulnérable, très très peu sécurisé,
+
+165
+00:09:46,000 --> 00:09:51,000
+on a tout de même ici un mot de passe qui est haché, c'est à dire qu'une fonction de hachage, notamment
+
+166
+00:09:51,000 --> 00:09:59,000
+MD5 comme on peut le voir là, qui est utilisée pour ne pas mettre le mot de passe en clair dans la
+
+167
+00:09:59,000 --> 00:10:00,000
+base de données.
+
+168
+00:10:00,000 --> 00:10:02,000
+Ça, c'est un standard qu'on voit souvent sur le Web.
+
+169
+00:10:02,000 --> 00:10:09,000
+A cela près que la fonction de hachage MD5 n'est plus utilisée, car elle est aussi faillible dans le
+
+170
+00:10:09,000 --> 00:10:15,000
+sens ou n'importe qui peut générer de nombreux hash MD5 et les comparer à la valeur utilisée pour les
+
+171
+00:10:15,000 --> 00:10:18,000
+générer pour ainsi retrouver le mot de passe initial.
+
+172
+00:10:18,000 --> 00:10:19,000
+Je m'explique un peu.
+
+173
+00:10:19,000 --> 00:10:21,000
+Je vais mettre là dans le commentaire.
+
+174
+00:10:21,000 --> 00:10:25,000
+Si maintenant on admet que le hash md5 d'un mdp pour mot de passe.
+
+175
+00:10:29,000 --> 00:10:31,000
+Est équivalent à AA.
+
+176
+00:10:32,000 --> 00:10:38,000
+C'est à dire que si ici je fais md5 deux mot de passe, c'est égal à AA.
+
+177
+00:10:39,000 --> 00:10:44,000
+On sauvegarde donc ce AA dans la base de données et lorsque l'utilisateur donne un mot de passe, s'il
+
+178
+00:10:44,000 --> 00:10:49,000
+donne md u et bien on aura un autre hash qui sera calcule automatiquement par exemple a a.
+
+179
+00:10:50,000 --> 00:10:53,000
+Et il va comparer à y avec notre A de la base de données.
+
+180
+00:10:53,000 --> 00:10:56,000
+Il va dire ah ben non, c'est pas ça, c'est pas le bon mot de passe.
+
+181
+00:10:56,000 --> 00:11:02,000
+Par contre si l'utilisateur donne bien mdp et bien on aura AA qui est le hash de la base de données
+
+182
+00:11:02,000 --> 00:11:04,000
+et la connexion sera donc valide.
+
+183
+00:11:04,000 --> 00:11:11,000
+Mais n'importe quel site pourrait s'amuser à calculer justement ici les hash md5 de tout plein de texte.
+
+184
+00:11:11,000 --> 00:11:17,000
+Différents dont MDP et ainsi pourraient se dire ah si jamais quelqu'un trouve AA, eh bien nous on sait
+
+185
+00:11:17,000 --> 00:11:19,000
+on la trouver en tapant mdp.
+
+186
+00:11:20,000 --> 00:11:21,000
+Pourquoi je dis ça?
+
+187
+00:11:21,000 --> 00:11:26,000
+Parce que si maintenant on prend notre hash ici, alors je vais essayer de le copier.
+
+188
+00:11:29,000 --> 00:11:32,000
+Comme cela et regardez bien, je vais tous simplement le taper sur internet.
+
+189
+00:11:33,000 --> 00:11:38,000
+Si on tombe sur plusieurs sites qui font justement ces reverse et fonctions dont je viens de parler
+
+190
+00:11:38,000 --> 00:11:43,000
+ou ils calculent à l'avance les haches md5 et regrettées, il nous dit ce hash md5.
+
+191
+00:11:43,000 --> 00:11:46,000
+Il correspond à la chaîne de caractères AZERTY.
+
+192
+00:11:46,000 --> 00:11:51,000
+Cette fois ci, on a bien trouvé le mot de passe administrateur qui est totalement sécurisé, c'est
+
+193
+00:11:51,000 --> 00:11:52,000
+à dire que c'est azerty.
+
+194
+00:11:52,000 --> 00:11:56,000
+Testons le, on va dans la mine.
+
+195
+00:11:57,000 --> 00:12:02,000
+Le nom était donc Admin, le mot de passe azerty.
+
+196
+00:12:02,000 --> 00:12:06,000
+Et là on est aussi connecté comme l'administrateur serait connecté en temps normal.
+
+197
+00:12:07,000 --> 00:12:11,000
+Voilà donc comment exploiter une injection SQL dans notre site vulnérable.
+
+198
+00:12:11,000 --> 00:12:13,000
+On va à présent voir comment s'en défendre.
+
+199
+00:12:13,000 --> 00:12:16,000
+Et pour cela, je vais notamment repartir sur cette instruction là.
+
+200
+00:12:16,000 --> 00:12:25,000
+Et en fait, il y a un moyen relativement simple avec MySQL ou l'on va utiliser la fonction Real Escape
+
+201
+00:12:25,000 --> 00:12:31,000
+String qui va en fait échapper les caractères spéciaux SQL qui pour rappel posaient problème avec ce
+
+202
+00:12:31,000 --> 00:12:36,000
+guillemet simple que l'on va en fait échapper, c'est à dire qui ne sera plus interprété comme une commande
+
+203
+00:12:36,000 --> 00:12:37,000
+à regarder.
+
+204
+00:12:37,000 --> 00:12:40,000
+Je vais utiliser ceci à la place.
+
+205
+00:12:42,000 --> 00:12:45,000
+Dans notre instruction précédente, on fait exactement pareil.
+
+206
+00:12:45,000 --> 00:12:51,000
+En fait, on reprend toujours ce que l'utilisateur donne dans le formulaire, mais on passe à ce nom
+
+207
+00:12:51,000 --> 00:12:52,000
+d'utilisateur.
+
+208
+00:12:52,000 --> 00:12:53,000
+La fonction suivante.
+
+209
+00:12:54,000 --> 00:12:56,000
+On pourrait en faire de même avec tout le reste du code.
+
+210
+00:12:56,000 --> 00:12:59,000
+Il y a encore beaucoup d'endroits ou le code est vulnérable.
+
+211
+00:12:59,000 --> 00:13:02,000
+Si je sauvegarde, je me déconnecte à nouveau.
+
+212
+00:13:04,000 --> 00:13:08,000
+Et maintenant regardez, je vais refaire ce qu'on avait fait au début avec.
+
+213
+00:13:08,000 --> 00:13:09,000
+Or un est égal à un.
+
+214
+00:13:11,000 --> 00:13:16,000
+Et puis on n'arrive plus à se connecter car le code a été échappé et le caractère SQL n est plus pris
+
+215
+00:13:16,000 --> 00:13:17,000
+en compte.
+
+216
+00:13:19,000 --> 00:13:23,000
+C'est donc un exemple classique, basique et facile à retenir.
+
+217
+00:13:23,000 --> 00:13:28,000
+Pour se protéger contre l'injection SQL, il faut savoir qu'il existe également d'autres méthodes comme
+
+218
+00:13:28,000 --> 00:13:29,000
+les requêtes préparées.
+
+219
+00:13:33,000 --> 00:13:38,000
+Dont tout le code ici serait à changer ou l'on va d'abord bien faire attention à ce que l'utilisateur
+
+220
+00:13:38,000 --> 00:13:40,000
+peut donner, à quel type C, et cetera, et cetera.
+
+221
+00:13:40,000 --> 00:13:44,000
+Je veux juste dire par là qu'il n'y a pas juste une seule façon de se protéger contre cette injection
+
+222
+00:13:44,000 --> 00:13:45,000
+SQL.
+
+223
+00:13:45,000 --> 00:13:50,000
+Mais pour le coup, ici vous avez l'exemple typique, classique et qui fonctionne bien.
+

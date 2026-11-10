@@ -1,0 +1,362 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.800
+Alors dans cette section nous allons voir ensemble les fonctionnalités importantes à
+
+2
+00:00:04.800 --> 00:00:11.439
+comprendre pour bien maîtriser les manipulations dans Cloud. Donc ce que je vais faire ici c'est
+
+3
+00:00:11.439 --> 00:00:16.959
+qu'on va partir ici d'une présentation PowerPoint sur chacune des notions et ensuite je vais passer
+
+4
+00:00:16.959 --> 00:00:21.760
+dans Cloud pour vous montrer l'exemple en pratique. On va commencer par une des notions les plus
+
+5
+00:00:21.760 --> 00:00:28.159
+importantes dans Cloud, c'est le fichier ici cloud.md. On pourrait l'appeler la notice du
+
+6
+00:00:28.159 --> 00:00:36.279
+projet. Donc ici dans le diapo ce que je vais vous mettre sur chacune des diapositives, voilà c'est
+
+7
+00:00:36.279 --> 00:00:43.759
+un petit schéma ici avec des formes, deux trois phrases, et ensuite on va passer directement dans
+
+8
+00:00:43.759 --> 00:00:49.639
+Cloud pour avoir justement le côté pratique. Donc l'idée ici de la première notion, gardez
+
+9
+00:00:49.639 --> 00:00:54.159
+en tête que quand on utilise une intelligence artificielle que ce soit Cloud ou autre chose,
+
+10
+00:00:54.319 --> 00:00:59.759
+ou un autre LLM, pour coder, une des choses les plus frustrantes aujourd'hui c'est de devoir
+
+11
+00:00:59.759 --> 00:01:04.879
+le répéter sans arrêt nos habitudes. Par exemple, n'oublie pas qu'on utilise
+
+12
+00:01:04.879 --> 00:01:16.160
+ici TypeScript pour mon projet. Formate le code comme ça. N'oublie pas de ne pas utiliser cette
+
+13
+00:01:16.160 --> 00:01:22.800
+fonctionnalité, cette librairie, etc. C'est là que vient donc le fichier cloud.md. Il sert
+
+14
+00:01:22.800 --> 00:01:28.760
+exactement à ça. Évitez de se répéter. C'est un fichier texte que l'intelligence artificielle va
+
+15
+00:01:28.760 --> 00:01:34.120
+lire tout seul. Quand vous allez lancer un prompt, en fait dans la conversation, il va d'abord lire
+
+16
+00:01:34.120 --> 00:01:40.199
+ce fichier et avoir en tête justement toutes les choses importantes que vous lui avez pré-construites
+
+17
+00:01:40.199 --> 00:01:48.559
+et pré-données. Donc l'intelligence artificielle va s'imprégner de vos règles de base, de vos
+
+18
+00:01:48.559 --> 00:01:52.879
+commandes d'équipe, de l'architecture globale du projet. Concrètement, c'est ce qui va transformer
+
+19
+00:01:52.879 --> 00:01:58.040
+une intelligence artificielle générique en un développeur qui connaît parfaitement votre
+
+20
+00:01:58.040 --> 00:02:04.319
+projet, votre application, tout ce que vous faites justement pour développer avec ici Cloud.
+
+21
+00:02:04.319 --> 00:02:09.759
+En résumé, on peut le définir ici comme la notice du projet, les règles de base pour l'intelligence
+
+22
+00:02:09.759 --> 00:02:14.960
+artificielle. Ça nous permet d'éviter de se répéter et ici on va pouvoir mettre des commandes
+
+23
+00:02:15.119 --> 00:02:23.240
+notamment et des habitudes. Toutes sortes ici de choses qui pourront être utiles à l'intelligence
+
+24
+00:02:23.240 --> 00:02:32.160
+artificielle pour la suite de notre projet. Donc on va se retourner ici dans Cloud. Donc là j'ai
+
+25
+00:02:32.160 --> 00:02:38.240
+commencé ici avec une petite manipulation. Je vais repartir de zéro ici avec ma commande
+
+26
+00:02:38.720 --> 00:02:43.839
+init. Je vais vous expliquer pourquoi. Donc j'ai cliqué ici sur new session,
+
+27
+00:02:43.839 --> 00:02:53.000
+donc on ouvre une nouvelle session ici. Donc je suis dans mon éditeur de code et je suis dans
+
+28
+00:02:53.000 --> 00:02:59.639
+la session ici code. Donc ici Cloud code dans ma version cloud pour desktop ordinateur. Donc la
+
+29
+00:02:59.639 --> 00:03:07.039
+version ici pas sur navigateur mais la version ordinateur. Et à partir de là lorsque je vais
+
+30
+00:03:07.199 --> 00:03:11.559
+commencer un nouveau projet, ou même dans un projet existant justement pour pouvoir créer ce
+
+31
+00:03:11.559 --> 00:03:18.720
+fichier cloud.md, je vais lancer cette instruction donc ici une barre verticale donc un slash init.
+
+32
+00:03:18.720 --> 00:03:27.279
+Vous avez ici la définition donc ça va initialiser un nouveau fichier cloud.md avec donc une base de
+
+33
+00:03:27.279 --> 00:03:35.600
+documentation pour le code et donc ici pour cloud. Je vais appuyer ici sur entrer. Donc la question
+
+34
+00:03:35.600 --> 00:03:39.440
+c'est vous allez me demander pourquoi je fais ça. Cette commande en fait sert à initialiser,
+
+35
+00:03:39.440 --> 00:03:43.240
+ça va être quelque chose d'automatique. Plutôt que de créer le fichier à la main,
+
+36
+00:03:43.240 --> 00:03:48.600
+cette commande demande à cloud.md de scanner tout mon dossier où je travaille. Donc ça peut être un
+
+37
+00:03:48.600 --> 00:03:54.600
+dossier ici vous avez sélectionné par exemple un dossier où vous avez un projet de création
+
+38
+00:03:54.600 --> 00:04:02.199
+d'application. Vous faites ici slash init, il va scanner tout votre dossier de travail et donc là
+
+39
+00:04:02.199 --> 00:04:06.559
+il va lire votre fichier, votre dossier, il va regarder un petit peu tout ce que vous avez dans
+
+40
+00:04:06.559 --> 00:04:13.360
+votre dans votre dossier et il va deviner tout seul que je suis donc par exemple sur un projet react,
+
+41
+00:04:13.360 --> 00:04:20.000
+que j'utilise tel framework, que j'utilise tel police, que j'utilise tel langage de programmation
+
+42
+00:04:20.000 --> 00:04:27.000
+et ensuite il va nous dire qu'il a créé notre fichier ici. Vous voyez maintenant voilà j'ai
+
+43
+00:04:27.000 --> 00:04:31.959
+une image claire du projet. Alors moi j'avais déjà un fichier cloud.md donc c'est pour ça qu'il me
+
+44
+00:04:31.959 --> 00:04:38.559
+dit donc the cloud.md is excellent, ok je pourrais dire de répondre en français. Il a ajouté deux
+
+45
+00:04:38.559 --> 00:04:43.720
+choses donc là il a clarifié certaines choses et ici il nous a parlé aussi de notions API route.
+
+46
+00:04:43.720 --> 00:04:48.600
+Voilà donc là globalement il a lu mon projet, il a mis à jour mon fichier cloud.md, moi il existait
+
+47
+00:04:48.600 --> 00:04:53.440
+déjà, vous ça va créer si vous n'en avez pas dans votre projet et justement ça va vous permettre
+
+48
+00:04:53.440 --> 00:04:58.160
+d'avoir quelque chose de clair. Maintenant lorsque vous allez lui donner des instructions, il va
+
+49
+00:04:58.160 --> 00:05:05.359
+garder ça en tête toujours au début pour donc adapter sa réponse. Et justement ça va lui
+
+50
+00:05:05.359 --> 00:05:10.720
+permettre de toujours avoir une feuille de route claire pour ne pas par exemple utiliser quelque
+
+51
+00:05:10.720 --> 00:05:16.640
+chose qu'il ne doit pas utiliser, qui n'est pas inscrit dans votre fichier cloud.md. Donc là on
+
+52
+00:05:16.640 --> 00:05:22.839
+peut lui demander maintenant concrètement, alors je vais ouvrir ici à droite, on a ici des
+
+53
+00:05:22.839 --> 00:05:27.239
+fonctionnalités qui se sont ajoutées à droite ici de l'interface, donc dans l'interface cloud ça
+
+54
+00:05:27.320 --> 00:05:33.079
+c'est très récent, on peut avoir directement un aperçu de notre application, on peut avoir ici en
+
+55
+00:05:33.079 --> 00:05:40.000
+local sans passer par un navigateur, on a ici toutes les modifications qui ont été faites dans
+
+56
+00:05:40.000 --> 00:05:45.679
+le code directement ici donc sur ma branche principale github ici du projet, donc on voyait
+
+57
+00:05:45.679 --> 00:05:52.000
+ici le fichier cloud.md, on retrouve ici donc le mode plan, alors ça c'est pareil c'est très
+
+58
+00:05:52.000 --> 00:05:55.239
+important on va le voir juste après, c'est en quelque sorte un petit mode brouillon, donc je
+
+59
+00:05:55.720 --> 00:06:02.839
+vais pas rentrer en détail, ça permet en fait avant de lancer donc le code pour des tâches
+
+60
+00:06:02.839 --> 00:06:09.279
+complexes de valider déjà toute une structure, en gros on peut le résumer comme ça. Et moi ce qui
+
+61
+00:06:09.279 --> 00:06:13.959
+va m'intéresser ici ça va être mon terminal, donc vous allez pouvoir avoir ici le terminal
+
+62
+00:06:13.959 --> 00:06:20.239
+directement de cloud en fait, comme si vous ouvrez ici windows powershell, et au lieu de lui
+
+63
+00:06:20.239 --> 00:06:24.559
+demander ici des instructions dans cette barre de recherche, je peux très bien le faire ici,
+
+64
+00:06:24.559 --> 00:06:30.880
+moi par exemple je vais lui demander, alors ici je vais ouvrir cloud, voilà là je suis sur le
+
+65
+00:06:30.880 --> 00:06:36.559
+mode cloud, alors je vais choisir ici par exemple, on va garder le mode dark mode, et là vous allez
+
+66
+00:06:36.559 --> 00:06:42.959
+vous connecter si ce n'est pas déjà fait, soit avec ici donc votre plan d'abonnement, soit ici
+
+67
+00:06:42.959 --> 00:06:48.440
+par usage donc de clé API notamment pour les entreprises, ou alors ici avec une autre plateforme,
+
+68
+00:06:48.440 --> 00:06:53.600
+donc moi je vais sélectionner ici mon compte, vous allez ici vous connecter et valider ensuite,
+
+69
+00:06:53.600 --> 00:07:02.959
+et voilà, on est bon, on presse entrer, voilà, et là on est dans cloud, l'objectif ici c'est
+
+70
+00:07:02.959 --> 00:07:10.079
+lui demander tout simplement, résume moi en français, mon fichier cloud.md, là je suis
+
+71
+00:07:10.079 --> 00:07:15.279
+dans une application un petit peu que j'ai construite pour l'exemple de la formation,
+
+72
+00:07:15.279 --> 00:07:26.920
+et nous voilà, et voilà ce que, eh bien, a en tête ici cloud, il a en tête le projet, donc ici on
+
+73
+00:07:26.920 --> 00:07:31.359
+a le nom du projet, qu'est ce qu'il fait, tout le stack technique qu'il a en tête, donc c'est à dire
+
+74
+00:07:31.359 --> 00:07:38.079
+qu'ici il sait qu'il va devoir rester sur du React, sur du TypeScript, ici sur du Next.js, il ne va pas
+
+75
+00:07:38.079 --> 00:07:43.600
+changer ici le stack technique, c'est écrit d'entrée, il va toujours rester sur ce stack, et là
+
+76
+00:07:43.600 --> 00:07:47.559
+c'est vraiment très important d'avoir ça en tête. Ensuite tout ce qui est app, toutes les pages,
+
+77
+00:07:47.559 --> 00:07:52.519
+voilà, il met un contexte sur les différentes pages, nous avons ici un mode démo, l'authentification
+
+78
+00:07:52.519 --> 00:07:59.000
+ici, on va retrouver tout ce qui est API ici, tout ce qui est design, alors là pareil, le design c'est
+
+79
+00:07:59.000 --> 00:08:03.399
+quelque chose qui doit être ancré dans votre fichier cloud md, comme ça lorsque vous allez
+
+80
+00:08:03.399 --> 00:08:09.279
+avoir des modifications, des ajouts de fonctionnalités, de pages etc, il va toujours ici utiliser
+
+81
+00:08:09.320 --> 00:08:16.679
+cette typographie, le code couleur, voilà, en fait tout le code design ici sera pré-enregistré,
+
+82
+00:08:16.679 --> 00:08:22.000
+et justement il ne va pas aller voir ailleurs, et ça va vous permettre de garder une cohérence et
+
+83
+00:08:22.000 --> 00:08:27.519
+quelque chose d'uniforme en fait sur toute votre application. Ensuite ici donc blog, on retrouve
+
+84
+00:08:27.519 --> 00:08:33.520
+ici une partie sur i18n, c'est pour l'optimisation, ici pour le site français-anglais, donc le projet,
+
+85
+00:08:33.520 --> 00:08:39.559
+et ensuite tout ce qui est SEO, GEO, c'est pour tout ce qui est optimisation pour les langages
+
+86
+00:08:39.559 --> 00:08:44.440
+d'intelligence artificielle, pareil, et voilà, ça c'est vraiment la structure du projet en question,
+
+87
+00:08:44.440 --> 00:08:50.599
+et tout ça maintenant quand je vais lui envoyer des instructions, il va garder ça en tête et ça
+
+88
+00:08:50.599 --> 00:08:55.119
+va lui permettre justement d'économiser à la fin des tokens, parce qu'il ne va pas perdre de temps
+
+89
+00:08:55.119 --> 00:08:59.640
+à faire des choses que je ne souhaite pas, et on va éviter justement des allers-retours. Voilà
+
+90
+00:08:59.640 --> 00:09:04.440
+une des fonctionnalités les plus importantes de Cloud aujourd'hui, le fichier cloud.md.
+

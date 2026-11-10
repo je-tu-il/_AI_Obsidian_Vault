@@ -1,0 +1,73 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 35. Fonctions du Dashboard.mp4
+# Généré le : 2026-10-26 16:20:52 via Faster-Whisper (base)
+# Durée audio : 04:34 | Langue : fr (1.00)
+======================================================================
+
+[00:02 -> 00:07] Alors la petite problème, il nous dit qu'il n'a pas connaissance de l'adresse URL.
+[00:07 -> 00:12] Alors ce qu'on va faire ici, on va modifier notre fichier de Rizol.config.
+[00:12 -> 00:18] Alors est-ce qu'on va la retrouver ici de Rizol.config.txt, normalement vous l'avez ici,
+[00:18 -> 00:25] à la racine de votre projet et on va importer tout en haut.
+[00:25 -> 00:35] Alors je vais y créer ici import apostrophe.nv slash config.
+[00:35 -> 00:38] On ferme avec ici un point vers Google.
+[00:38 -> 00:43] Donc là on dit en fait à Rizol de avant de démarrer,
+[00:43 -> 00:49] on va lire les variables qui sont cachées dans mon fichier.nv.
+[00:49 -> 00:55] Donc là on va pouvoir cliquer sur file, sauf garder, on ferme.
+[00:57 -> 01:02] On va pouvoir relancer la commande, on va, on va, on y aura peut-être encore un petit problème.
+[01:02 -> 01:04] Donc là qu'est-ce qu'on nous met ?
+[01:04 -> 01:10] Ok, donc c'est une petite erreur de ma part, en fait ici dans le fichier 1v local,
+[01:10 -> 01:14] tout à l'heure Claude nous a dit d'ajouter le lien URL.
+[01:14 -> 01:20] En fait j'ai pas modifié ce qui avait un crochet ici, en fait votre mode passe de votre base de données,
+[01:20 -> 01:22] ici de sous-pabase.
+[01:22 -> 01:26] C'est ici, vous enlevez ici toute cette partie, peut-être que vous l'avez fait de votre côté
+[01:26 -> 01:32] et vous mettez le mode passe que vous avez configuré justement pour la base de données.
+[01:32 -> 01:35] Normalement c'est bon, là j'ai retesté, vous renvoie ici votre commande.
+[01:35 -> 01:39] Donc j'ai fait une petite erreur avant, c'est que je vais oublier de mettre le mode passe de ma base de données sous-pabase
+[01:39 -> 01:42] dans la ligne ici de Rizol.
+[01:42 -> 01:47] Vous mettez votre commande ici dans le terminal et normalement vous avez le petit message ici,
+[01:47 -> 01:53] Inject, alors Inject-nv, from-nv local.
+[01:53 -> 02:03] Ça veut dire qu'en fait le courant passe jusqu'à, eh bien, sous-pabase.
+[02:03 -> 02:08] On va pouvoir retourner dans sous-pabase, vérifier tout ça.
+[02:08 -> 02:14] Donc la prochaine manipulation ici, Claude nous indique,
+[02:14 -> 02:18] donc ici qu'il nous manque, en fait.
+[02:18 -> 02:22] Alors si je reviens avant ici,
+[02:22 -> 02:26] Migration à appliquer dans le SQL Editor sous-pabase.
+[02:26 -> 02:29] Donc nous on a fait les modifications avant.
+[02:29 -> 02:35] On va prendre ici la commande SQL et on va voir un message d'erreur.
+[02:35 -> 02:40] Moi j'ai juste vérifié avant, donc je vous laisse ici migrer.
+[02:40 -> 02:46] Donc utiliser ici cette commande à appliquer dans le SQL Editor.
+[02:46 -> 02:51] Et ensuite, on va voir, voilà, c'est ce qui a été créé.
+[02:51 -> 02:55] Donc on va voir ici un message d'erreur.
+[02:55 -> 02:57] Donc la colonne en fait n'existe pas encore,
+[02:57 -> 03:02] donc ça c'est ce qui nous demande d'exécuter.
+[03:02 -> 03:09] Et après, donc on a, donc moi j'ai eu ici ce message d'erreur.
+[03:09 -> 03:12] Et là il nous dit qu'il manque la migration initiale qui crée la table.
+[03:12 -> 03:18] Donc seule l'émigration de RLS et de colonne existent, mais pas la Crée de table.
+[03:18 -> 03:20] Donc je vais créer l'immigration de table, ok ?
+[03:20 -> 03:23] Donc là, migration initiale, création de l'Elyste Task.
+[03:23 -> 03:26] Et là, il nous demande d'appliquer ces trois migrations dans l'ordre
+[03:26 -> 03:28] dans l'esquuel Editor Sopabase.
+[03:28 -> 03:31] Donc l'objectif ici c'est de créer la table.
+[03:31 -> 03:35] Donc en fait, vous prenez ici toutes les informations.
+[03:35 -> 03:38] Vous allez ensuite dans Sopabase.
+[03:38 -> 03:43] Vous ici collez, donc à gauche vous avez SQL Editor.
+[03:43 -> 03:47] Mettez ici la commande SQL, Run ici pour lancer.
+[03:47 -> 03:52] Et vous avez ici un message vous disant que c'est OK.
+[03:52 -> 03:55] Donc là, on aura toujours ici un message d'erreur.
+[03:55 -> 03:59] Donc on va corriger ça de suite.
+[03:59 -> 04:03] On peut maintenant se rendre dans le deuxième englée table Editor
+[04:03 -> 04:07] et on va retrouver cette fois-ci Task avec ID, user ID, etc.
+[04:07 -> 04:09] Déjà, on est mieux.
+[04:09 -> 04:15] On va pouvoir revenir sur la page d'accueil de notre application.
+[04:15 -> 04:17] Donc avec le lien local ici.
+[04:17 -> 04:20] Donc j'avais ici créé un compte précédemment.
+[04:20 -> 04:22] On va re-ferre un compte.
+[04:22 -> 04:25] Donc ce que je vais faire ici, hop.
+[04:25 -> 04:27] Donc je vais cliquer sur ce connecté,
+[04:27 -> 04:28] s'inscrire ici.
+[04:28 -> 04:31] On va créer un compte pour pouvoir justement accéder.
+[04:31 -> 04:33] Voir si on a toujours le même problème.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors la petite problème, il nous dit qu'il n'a pas connaissance de l'adresse URL. Alors ce qu'on va faire ici, on va modifier notre fichier de Rizol.config. Alors est-ce qu'on va la retrouver ici de Rizol.config.txt, normalement vous l'avez ici, à la racine de votre projet et on va importer tout en haut. Alors je vais y créer ici import apostrophe.nv slash config. On ferme avec ici un point vers Google. Donc là on dit en fait à Rizol de avant de démarrer, on va lire les variables qui sont cachées dans mon fichier.nv. Donc là on va pouvoir cliquer sur file, sauf garder, on ferme. On va pouvoir relancer la commande, on va, on va, on y aura peut-être encore un petit problème. Donc là qu'est-ce qu'on nous met ? Ok, donc c'est une petite erreur de ma part, en fait ici dans le fichier 1v local, tout à l'heure Claude nous a dit d'ajouter le lien URL. En fait j'ai pas modifié ce qui avait un crochet ici, en fait votre mode passe de votre base de données, ici de sous-pabase. C'est ici, vous enlevez ici toute cette partie, peut-être que vous l'avez fait de votre côté et vous mettez le mode passe que vous avez configuré justement pour la base de données. Normalement c'est bon, là j'ai retesté, vous renvoie ici votre commande. Donc j'ai fait une petite erreur avant, c'est que je vais oublier de mettre le mode passe de ma base de données sous-pabase dans la ligne ici de Rizol. Vous mettez votre commande ici dans le terminal et normalement vous avez le petit message ici, Inject, alors Inject-nv, from-nv local. Ça veut dire qu'en fait le courant passe jusqu'à, eh bien, sous-pabase. On va pouvoir retourner dans sous-pabase, vérifier tout ça. Donc la prochaine manipulation ici, Claude nous indique, donc ici qu'il nous manque, en fait. Alors si je reviens avant ici, Migration à appliquer dans le SQL Editor sous-pabase. Donc nous on a fait les modifications avant. On va prendre ici la commande SQL et on va voir un message d'erreur. Moi j'ai juste vérifié avant, donc je vous laisse ici migrer. Donc utiliser ici cette commande à appliquer dans le SQL Editor. Et ensuite, on va voir, voilà, c'est ce qui a été créé. Donc on va voir ici un message d'erreur. Donc la colonne en fait n'existe pas encore, donc ça c'est ce qui nous demande d'exécuter. Et après, donc on a, donc moi j'ai eu ici ce message d'erreur. Et là il nous dit qu'il manque la migration initiale qui crée la table. Donc seule l'émigration de RLS et de colonne existent, mais pas la Crée de table. Donc je vais créer l'immigration de table, ok ? Donc là, migration initiale, création de l'Elyste Task. Et là, il nous demande d'appliquer ces trois migrations dans l'ordre dans l'esquuel Editor Sopabase. Donc l'objectif ici c'est de créer la table. Donc en fait, vous prenez ici toutes les informations. Vous allez ensuite dans Sopabase. Vous ici collez, donc à gauche vous avez SQL Editor. Mettez ici la commande SQL, Run ici pour lancer. Et vous avez ici un message vous disant que c'est OK. Donc là, on aura toujours ici un message d'erreur. Donc on va corriger ça de suite. On peut maintenant se rendre dans le deuxième englée table Editor et on va retrouver cette fois-ci Task avec ID, user ID, etc. Déjà, on est mieux. On va pouvoir revenir sur la page d'accueil de notre application. Donc avec le lien local ici. Donc j'avais ici créé un compte précédemment. On va re-ferre un compte. Donc ce que je vais faire ici, hop. Donc je vais cliquer sur ce connecté, s'inscrire ici. On va créer un compte pour pouvoir justement accéder. Voir si on a toujours le même problème.

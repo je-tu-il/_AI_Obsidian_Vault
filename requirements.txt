@@ -1,0 +1,4 @@
+# Dépendances pour AI Obsidian Vault — Deuxième Cerveau & Base Interconnectée 🧠
+customtkinter
+faster_whisper
+numpy

@@ -1,0 +1,298 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.880
+On passe maintenant à la notion des MCP. On va pouvoir la définir comme quelque chose qui
+
+2
+00:00:05.880 --> 00:00:15.000
+s'apparente à une prise universelle ici. Alors en anglais MCP ça veut dire, je l'ai même pas
+
+3
+00:00:15.000 --> 00:00:23.920
+noté ici, modèle, contexte, protocole. Normalement j'ai pas fait de fautes. Alors le modèle ici c'est
+
+4
+00:00:23.920 --> 00:00:28.920
+l'intelligence artificielle, donc c'est Claude. Le contexte ça va être l'information dont elle a
+
+5
+00:00:28.920 --> 00:00:33.240
+besoin pour travailler. Là on va repartir sur l'exemple du fichier Excel, donc une base de données,
+
+6
+00:00:33.240 --> 00:00:37.759
+ça peut être des messages Slack, ça peut être n'importe quoi. Protocole, c'est avec le standard
+
+7
+00:00:37.759 --> 00:00:43.360
+de communication. C'est pour ça qu'on dit la prise universelle, parce qu'en fait c'est le câble qui
+
+8
+00:00:43.360 --> 00:00:49.360
+va relier les deux de manière sécurisée. Donc on va retrouver ici des fonctionnalités pour
+
+9
+00:00:49.360 --> 00:00:56.959
+connecter l'IA à d'autres outils, lire une base de données et l'IA ensuite sort de votre dossier
+
+10
+00:00:56.959 --> 00:01:03.560
+de code. Avec le petit le petit schéma ici avec des formes, toujours pareil, c'est vraiment histoire
+
+11
+00:01:03.560 --> 00:01:13.400
+de dire qu'il y a une prise ici entre Claude et ici notre protocole, enfin ici entre notre
+
+12
+00:01:13.400 --> 00:01:22.720
+fichier Excel. Donc on part du principe que ClaudeCode est très bon pour le texte, mais il ne sait pas
+
+13
+00:01:22.720 --> 00:01:30.080
+lire forcément l'intérieur d'un fichier Excel, XLSX. Donc le MCP, ça va être une prise qu'on va
+
+14
+00:01:30.080 --> 00:01:34.800
+brancher sur Claude pour lui donner en quelque sorte des nouveaux pouvoirs. On va connecter Claude à
+
+15
+00:01:34.800 --> 00:01:40.599
+un outil qui sait lire des fichiers locaux. Au lieu de copier-coller vos colonnes Excel par exemple
+
+16
+00:01:40.599 --> 00:01:44.839
+dans le chat, on va brancher Claude directement dans votre dossier, donc dans mon dossier ici
+
+17
+00:01:44.839 --> 00:01:52.279
+Download, et l'IA va pouvoir ouvrir Excel tout seul pour pouvoir y répondre. On va retourner
+
+18
+00:01:52.360 --> 00:02:01.519
+dans Claude, on va utiliser ici une petite... on va retourner ici, donc nouvelle session toujours,
+
+19
+00:02:01.519 --> 00:02:13.320
+on va repartir ici. Alors si je mets mon dossier, je vais ici, je vais déjà lui copier, alors on va
+
+20
+00:02:13.479 --> 00:02:23.240
+je lui envoie ça pour le moment, là c'est juste histoire d'utiliser la commande. Cette fois-ci,
+
+21
+00:02:23.240 --> 00:02:29.880
+je vais ajouter le dossier qui contient donc mon dossier, mon fichier Excel pardon. Donc je vais
+
+22
+00:02:29.880 --> 00:02:38.399
+ouvrir mon terminal ici, alors ici je vais refuser, peu importe. On va appeler Claude dans mon terminal
+
+23
+00:02:38.479 --> 00:02:42.679
+et on va utiliser cette fonction. Alors est-ce que je peux... je n'arrive pas à la coller là,
+
+24
+00:02:42.679 --> 00:02:53.759
+donc c'est pas grave, on va mettre ici Claude mcp add file system de tirer ici. Alors ici,
+
+25
+00:02:53.759 --> 00:03:02.800
+le symbole est un petit peu bizarre, alors comment je le fais ? Alors la petite vague,
+
+26
+00:03:02.800 --> 00:03:09.320
+vous restez appuyé sur votre touche alt gr de votre clavier et le petit numéro 2 qu'il y a en
+
+27
+00:03:09.320 --> 00:03:15.720
+dessous de votre touche de clavier azerté. Et là vous allez pouvoir mettre une petite vague,
+
+28
+00:03:15.720 --> 00:03:22.600
+ici un oblique, et moi j'ai mon dossier. Donc on va envoyer cette commande, alors cette commande
+
+29
+00:03:22.600 --> 00:03:29.360
+c'est pour ajouter une compétence mcp add, vous ajoutez une compétence file system, ici c'est
+
+30
+00:03:29.360 --> 00:03:32.600
+l'outil qui nous permet de fouiller dans des dossiers, en fait là je lui donne l'autorisation
+
+31
+00:03:32.600 --> 00:03:39.000
+d'aller tout simplement dans mon dossier téléchargement. Donc là il me demande d'approuver,
+
+32
+00:03:39.000 --> 00:03:45.160
+j'approuve ici, et il va effectuer une branche, une connexion justement avec notre dossier
+
+33
+00:03:45.160 --> 00:03:50.759
+téléchargement et donc en fait notre fichier Excel. Donc on va pouvoir lui poser une petite
+
+34
+00:03:50.759 --> 00:03:57.360
+question, donc là il nous a dit donne the file system mcp server has been add, donc notre fichier
+
+35
+00:03:57.360 --> 00:04:03.759
+local, donc là il run, il accèsse tout, donc Cloud a bien accès. Restart Cloud Code to activate it,
+
+36
+00:04:03.759 --> 00:04:09.360
+then you will have tools to read, write and list files in your download folders. Donc là on va pouvoir
+
+37
+00:04:09.360 --> 00:04:13.800
+relancer Cloud, donc là il nous l'indique qu'on peut relancer Cloud, parce que là je crois que
+
+38
+00:04:13.800 --> 00:04:20.519
+si je lui envoie une commande ça va pas fonctionner, on va redémarrer Cloud dans le doute. Donc
+
+39
+00:04:20.519 --> 00:04:24.959
+concrètement ce qu'il a fait, bon là j'ai relancé mon Cloud, j'ai relancé mon terminal ici avec Cloud,
+
+40
+00:04:25.040 --> 00:04:30.320
+ce qu'il a fait ici en fait c'est que Cloud a téléchargé un petit programme en arrière-plan et
+
+41
+00:04:30.320 --> 00:04:37.640
+l'a ajouté à ses réglages. Donc là on a bien relancé Cloud, en fait c'est comme si on
+
+42
+00:04:37.640 --> 00:04:42.000
+installait une nouvelle imprimante, parfois il faut redémarrer l'ordinateur pour que
+
+43
+00:04:42.000 --> 00:04:49.559
+notre ordinateur reconnaisse notre imprimante. Donc je relance Cloud ici, en apparence comme vous
+
+44
+00:04:49.559 --> 00:04:54.359
+pouvez le voir rien n'a changé, mais derrière en fait dans les paramétrages Cloud a une nouvelle
+
+45
+00:04:54.399 --> 00:04:59.200
+compétence, il a le droit d'aller fouiller dans nos téléchargements dans mon dossier download.
+
+46
+00:04:59.200 --> 00:05:09.839
+Donc maintenant si je lui demande ici, alors je vais lui demander Cloud utilise
+
+47
+00:05:09.839 --> 00:05:27.600
+les outils pour lire mon fichier base.xlsx dans mon dossier download et donne moi le nom des
+
+48
+00:05:27.600 --> 00:05:36.359
+trois premiers onglets. J'appuie sur rentrer ici. Donc là Cloud normalement si tout fonctionne bien
+
+49
+00:05:36.359 --> 00:05:47.119
+il va pas nous dire je ne peux pas le faire, j'ai pas les droits etc. Alors qu'est-ce qu'il nous
+
+50
+00:05:47.119 --> 00:05:51.920
+dit ? Le mcp file system est restreint au dossier du projet. Je vais utiliser un script type python
+
+51
+00:05:51.920 --> 00:05:57.600
+ok. Alors effectivement parce que j'étais dans mon dossier bulk docs, je pense que c'est pour ça.
+
+52
+00:05:57.600 --> 00:06:04.200
+Donc voilà donc là c'est bon, il a utilisé python donc là je vais utiliser bash python ok,
+
+53
+00:06:04.239 --> 00:06:08.559
+import donc il a trouvé les trois onglets et il a maintenant, il nous a donné les trois
+
+54
+00:06:08.559 --> 00:06:17.679
+premiers onglets de notre fichier sont feuille 18, 135 et 13. Donc voilà là on a appris justement à
+
+55
+00:06:17.679 --> 00:06:24.320
+connecter ici notre Cloud à d'autres outils. Donc ça peut être plein d'autres choses. Là on a utilisé
+
+56
+00:06:24.320 --> 00:06:29.720
+dans le cas pour un fichier excel et voilà ça peut être des bases de données, ça peut être ici
+
+57
+00:06:29.720 --> 00:06:37.600
+slack, voilà il y a plein d'autres choses. Moi par exemple ici alors sur ce compte, sur Cloud,
+
+58
+00:06:37.600 --> 00:06:42.880
+si je vais dans le petit plus ici, vous allez retrouver en fait vos connecteurs. Vous allez
+
+59
+00:06:42.880 --> 00:06:49.519
+retrouver ici alors Power BI modeling mcp, ça c'est un par exemple c'est une extension donc
+
+60
+00:06:49.519 --> 00:06:55.440
+c'est un mcp pour Power BI qui permet justement de lire directement des fichiers Power BI et
+
+61
+00:06:55.480 --> 00:07:01.480
+qu'ils puissent directement interagir et manipuler dedans parce que là c'est tout
+
+62
+00:07:01.480 --> 00:07:10.679
+l'intérêt. Par exemple ici dans mon Cloud je vais lui dire ok, ajoute un nouvel onglet avec
+
+63
+00:07:10.679 --> 00:07:20.239
+en colonne A les chiffres, non je vais mettre les lettres de l'alphabet. On va pouvoir le vérifier
+
+64
+00:07:20.239 --> 00:07:24.559
+après mais justement il va modifier directement dans le fichier. Là il a les droits et d'où
+
+65
+00:07:24.559 --> 00:07:30.359
+l'intérêt aussi de cette connexion pour Power BI et qui existe aussi justement pour plein d'autres
+
+66
+00:07:30.359 --> 00:07:34.959
+connecteurs. Si je clique ici sur plus, vous allez retrouver justement ce dont je vous parlais ici
+
+67
+00:07:34.959 --> 00:07:39.799
+avec Slack notamment. Là vous allez retrouver tous les différents connecteurs qui existent
+
+68
+00:07:39.799 --> 00:07:47.119
+aujourd'hui dans Cloud, à savoir que tous les jours on a d'autres outils qui viennent s'ajouter
+
+69
+00:07:47.119 --> 00:07:54.880
+ici. Donc nous si on reprend notre petit Cloud ici, donc c'est fait et là il nous a ajouté,
+
+70
+00:07:54.880 --> 00:08:01.079
+alors je pourrais ouvrir mon fichier pour vérifier avec vous, même si j'ai aucun doute sur ce qu'il
+
+71
+00:08:01.079 --> 00:08:07.880
+vient de nous faire. Alors si je vous le partage ici à l'écran, la petite base Excel, voilà donc
+
+72
+00:08:07.880 --> 00:08:11.399
+est-ce qu'il nous l'a mis à la fin ? Parce que j'ai beaucoup d'onglets qui ne servent à rien.
+
+73
+00:08:12.399 --> 00:08:15.480
+On retrouve l'alphabet ici, bon il nous l'a mis en majuscule,
+
+74
+00:08:15.480 --> 00:08:19.640
+peu importe, mais en tout cas il a réalisé ici la tâche qu'on lui a demandé.
+

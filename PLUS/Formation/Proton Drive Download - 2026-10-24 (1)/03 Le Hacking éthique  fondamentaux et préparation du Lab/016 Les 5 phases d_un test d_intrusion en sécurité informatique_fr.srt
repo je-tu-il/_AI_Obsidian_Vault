@@ -1,0 +1,596 @@
+1
+00:00:00,000 --> 00:00:04,000
+Il est temps de parler des cinq phases d'un test d'intrusion.
+
+2
+00:00:04,000 --> 00:00:11,000
+Ces cinq phases là se basent sur des standards plus ou moins reconnus, comme la cyber kill chain qui
+
+3
+00:00:11,000 --> 00:00:15,000
+d'ailleurs peut développer plus que cinq phases pour un test d'intrusion.
+
+4
+00:00:15,000 --> 00:00:20,000
+Mais ici, de façon vraiment commune, dans le hacking éthique, on a les cinq phases que l'on va voir
+
+5
+00:00:20,000 --> 00:00:24,000
+qui s'appliquent de façon générale à peu près à toutes les situations.
+
+6
+00:00:24,000 --> 00:00:29,000
+Et ces cinq phases là, on va ensuite les voir une par une en détail dans ce cours.
+
+7
+00:00:29,000 --> 00:00:36,000
+Mais avant, pourquoi concrètement devrions nous faire un test d'intrusion, que ce soit en environnement
+
+8
+00:00:36,000 --> 00:00:42,000
+professionnel ou même en environnement personnel, où l'on veut tester nos propres capacités, nos propres
+
+9
+00:00:42,000 --> 00:00:42,000
+défenses?
+
+10
+00:00:42,000 --> 00:00:49,000
+Et bien tout d'abord, on veut justement tester les mécanismes de sécurité, donc les défenses qui sont
+
+11
+00:00:49,000 --> 00:00:56,000
+mises en place sur un système et par défense, je pense notamment à l'authentification, c'est à dire
+
+12
+00:00:56,000 --> 00:01:01,000
+les identifiants, donc le nom d'utilisateur, le mot de passe et toutes ces choses qui permettent en
+
+13
+00:01:01,000 --> 00:01:06,000
+fait de séparer le contenu, disons public, du contenu privé.
+
+14
+00:01:06,000 --> 00:01:11,000
+On va essayer de contourner des éventuels mécanismes, essayer de voir si les mots de passe ne sont
+
+15
+00:01:11,000 --> 00:01:12,000
+pas trop fragiles.
+
+16
+00:01:12,000 --> 00:01:15,000
+Beaucoup de choses comme ceci que l'on va pouvoir tout simplement tester.
+
+17
+00:01:15,000 --> 00:01:18,000
+J'ai mis également chiffrement, c'est la même chose.
+
+18
+00:01:18,000 --> 00:01:21,000
+Toutes les données qui sont chiffrées doivent bien l'être.
+
+19
+00:01:21,000 --> 00:01:25,000
+Et comment est ce qu'on fait pour savoir si toutes ces choses là sont sécurisées?
+
+20
+00:01:25,000 --> 00:01:30,000
+Et bien justement, on va essayer de rentrer dedans, on va essayer de pirater ces choses là et donc
+
+21
+00:01:30,000 --> 00:01:32,000
+de tester leur robustesse.
+
+22
+00:01:32,000 --> 00:01:38,000
+La deuxième façon assez populaire, notamment dans un environnement professionnel, c'est qu'on va tester
+
+23
+00:01:38,000 --> 00:01:43,000
+un nouveau service, c'est à dire la mise en place par exemple, d'un nouveau site web, d'une entreprise
+
+24
+00:01:43,000 --> 00:01:49,000
+ou alors d'une nouvelle application par rapport au site web, voir même une nouvelle infrastructure,
+
+25
+00:01:49,000 --> 00:01:55,000
+un nouvel ordinateur, peu importe un nouveau service informatique tout entier, On va en fait tester
+
+26
+00:01:55,000 --> 00:02:00,000
+sa mise en place soit en amont de le mettre en ligne, soit dès qu'il est mis en ligne.
+
+27
+00:02:00,000 --> 00:02:03,000
+Et bien on va tester si tout cela est bien sécurisé.
+
+28
+00:02:03,000 --> 00:02:06,000
+On peut également tester le personnel.
+
+29
+00:02:06,000 --> 00:02:12,000
+Effectivement, les tests d'intrusion, bien que technique quand on y pense, ne sont pas forcément
+
+30
+00:02:12,000 --> 00:02:18,000
+ciblés, uniquement orientés devrais je dire uniquement sur la technique, sur les systèmes.
+
+31
+00:02:18,000 --> 00:02:23,000
+Ils peuvent tout à fait viser les êtres humains, notamment les collaborateurs d'une entreprise, pour
+
+32
+00:02:23,000 --> 00:02:30,000
+vérifier leur vigilance, leur sensibilisation et ainsi pouvoir les pirater eux mêmes en fin de compte,
+
+33
+00:02:30,000 --> 00:02:36,000
+et donc ensuite leur proposer des solutions pour éviter qu'ils se fassent à nouveau avoir dans le futur.
+
+34
+00:02:37,000 --> 00:02:42,000
+Donc dans les grandes lignes, je disais sécuriser son système et j'aurais pu ici mettre uniquement
+
+35
+00:02:42,000 --> 00:02:49,000
+et vérifier la conformité à une norme, à une loi, peut être même une réglementation de façon très
+
+36
+00:02:49,000 --> 00:02:49,000
+large.
+
+37
+00:02:49,000 --> 00:02:55,000
+C'est à dire que, notamment avec le RGPD, le Règlement général sur la protection des données, voir
+
+38
+00:02:55,000 --> 00:03:01,000
+même avec d'autres lois, et bien ces règlements et ces lois imposent aux entreprises de sécuriser les
+
+39
+00:03:01,000 --> 00:03:04,000
+données, notamment de leurs utilisateurs.
+
+40
+00:03:04,000 --> 00:03:07,000
+Et comment est ce qu'on fait pour sécuriser les données concrètement?
+
+41
+00:03:07,000 --> 00:03:09,000
+Et bien la meilleure façon c'est d'attaquer.
+
+42
+00:03:09,000 --> 00:03:11,000
+Apprendre l'attaque pour se défendre.
+
+43
+00:03:11,000 --> 00:03:17,000
+C'est tout le sens du hacking éthique et c'est donc ici très pertinent de faire un test d'intrusion
+
+44
+00:03:17,000 --> 00:03:21,000
+pour vérifier qu'on est conforme par rapport à tout ça.
+
+45
+00:03:21,000 --> 00:03:23,000
+On a également différents types de tests d'intrusion.
+
+46
+00:03:23,000 --> 00:03:28,000
+Alors j'ai parlé justement de tester le personnel, faire finalement un test humain.
+
+47
+00:03:28,000 --> 00:03:33,000
+Mais on peut aussi tester des applications web, on peut tester un réseau informatique.
+
+48
+00:03:33,000 --> 00:03:40,000
+On va donc cibler le test uniquement sur les failles réseau, par exemple les fameuses failles Wifi.
+
+49
+00:03:40,000 --> 00:03:42,000
+On peut faire un test mobile.
+
+50
+00:03:42,000 --> 00:03:48,000
+On peut imaginer dans un futur plus ou moins proche des tests vis à vis de l'internet des objets, voir
+
+51
+00:03:48,000 --> 00:03:53,000
+même de la bio informatique, car on aura potentiellement dans le futur, si ce n'est pas déjà fait
+
+52
+00:03:53,000 --> 00:03:57,000
+à l'heure actuelle, différentes puces peut être dans notre corps.
+
+53
+00:03:57,000 --> 00:04:03,000
+Et ça, ça va d'ailleurs rajouter un niveau de complexité et d'impact beaucoup plus puissant.
+
+54
+00:04:03,000 --> 00:04:10,000
+Et donc encore une fois, tel d'intrusion sont utiles, voire même obligatoires dans toutes ces différents,
+
+55
+00:04:10,000 --> 00:04:14,000
+dans tout, dans tous ces différents cas pour bien se défendre.
+
+56
+00:04:15,000 --> 00:04:18,000
+Alors, quels sont les trois grands types de tests d'intrusion?
+
+57
+00:04:18,000 --> 00:04:22,000
+Eh bien, le premier, regardez, c'est la boîte noire.
+
+58
+00:04:22,000 --> 00:04:31,000
+C'est à dire que on a en fait pas accès aux détails internes de l'organisation du système ciblé.
+
+59
+00:04:31,000 --> 00:04:37,000
+C'est le cas classique d'un pirate qui a la base en temps normal ne connaît pas les détails techniques
+
+60
+00:04:37,000 --> 00:04:39,000
+de l'entreprise par exemple, qui soit visé.
+
+61
+00:04:39,000 --> 00:04:44,000
+Donc dans ce cas là, le pentesters, le hacker éthique va littéralement se mettre dans la peau du pirate
+
+62
+00:04:44,000 --> 00:04:47,000
+et va essayer d'entrer dans le système sans le connaître.
+
+63
+00:04:47,000 --> 00:04:51,000
+Alternativement, on a la boîte blanche.
+
+64
+00:04:51,000 --> 00:04:52,000
+Là, vous voyez que c'est ouvert.
+
+65
+00:04:52,000 --> 00:04:53,000
+Ici, c'est tout l'inverse.
+
+66
+00:04:53,000 --> 00:04:59,000
+On a accès au détail technique parce que évidemment, l'entreprise qui nous a contacté, qui veut faire
+
+67
+00:04:59,000 --> 00:05:04,000
+le pentest, et bien elle nous donne tous les détails et elle dit voilà, voici les codes source.
+
+68
+00:05:04,000 --> 00:05:05,000
+Voici des identifiants.
+
+69
+00:05:05,000 --> 00:05:11,000
+Vous avez vraiment accès à tout et compte tenu de tout ce que vous avez ici sous les yeux, plus vos
+
+70
+00:05:11,000 --> 00:05:14,000
+connaissances, essayez de trouver des failles et de les sécuriser.
+
+71
+00:05:14,000 --> 00:05:20,000
+Disons que c'est une façon un peu plus sûre de réussir le test et de tout trouver comparé à une attaque
+
+72
+00:05:20,000 --> 00:05:22,000
+typique d'un pirate.
+
+73
+00:05:22,000 --> 00:05:27,000
+Et enfin, finalement, le test d'intrusion le plus populaire, c'est la boîte grise.
+
+74
+00:05:27,000 --> 00:05:31,000
+C'est à dire que on connaît une partie seulement des détails.
+
+75
+00:05:31,000 --> 00:05:37,000
+Par exemple, on connaît les identifiants et mots de passe d'un utilisateur basique, peut être même
+
+76
+00:05:37,000 --> 00:05:39,000
+qui est créé exprès pour l'occasion.
+
+77
+00:05:39,000 --> 00:05:46,000
+Et donc on a accès à une partie, disons client sur le site web ou sur le système en question, et on
+
+78
+00:05:46,000 --> 00:05:51,000
+peut donc tirer parti de ça pour essayer de trouver un petit peu plus facilement des vulnérabilités
+
+79
+00:05:51,000 --> 00:05:53,000
+sans pour autant tout connaître.
+
+80
+00:05:53,000 --> 00:05:58,000
+Donc là, il n'y a pas, disons, de standards absolument précis par rapport à chacun de ces cas.
+
+81
+00:05:58,000 --> 00:06:03,000
+Il n'y a pas d'obligation d'utiliser un test ou un autre, mais en pratique, on fait souvent un test
+
+82
+00:06:03,000 --> 00:06:06,000
+d'intrusion en boîte grise, tout simplement.
+
+83
+00:06:07,000 --> 00:06:12,000
+Alors venons en donc au vif du sujet quels sont les cinq phases d'un test d'intrusion en question?
+
+84
+00:06:12,000 --> 00:06:15,000
+Tout d'abord, on a la reconnaissance.
+
+85
+00:06:15,000 --> 00:06:20,000
+C'est l'étape peut être la plus importante, la plus longue aussi, parce que c'est celle là où on va
+
+86
+00:06:20,000 --> 00:06:26,000
+littéralement, encore une fois, en tant que hacker éthique, mais simulant un pirate, on va prendre
+
+87
+00:06:26,000 --> 00:06:31,000
+des informations sur la cible, on va essayer de savoir quel est son site web, quelle est son activité
+
+88
+00:06:31,000 --> 00:06:35,000
+en ligne, quelles sont les différentes traces qu'elle a laissées sur Internet.
+
+89
+00:06:35,000 --> 00:06:40,000
+Une fois qu'on a récupéré toutes ces informations là, on passe à la phase deux qui est l'énumération,
+
+90
+00:06:40,000 --> 00:06:44,000
+notamment l'énumération réseau ou la cartographie réseau.
+
+91
+00:06:44,000 --> 00:06:50,000
+Si je reprends mon exemple, on a par exemple découvert que l'entreprise a une activité d'informatique,
+
+92
+00:06:50,000 --> 00:06:57,000
+qu'elle a un site web, qu'elle a différentes activités et services proposés sur son système informatique.
+
+93
+00:06:57,000 --> 00:07:03,000
+Et du coup on va essayer de voir en ayant pris connaissance de l'adresse IP du système en question utilisé
+
+94
+00:07:03,000 --> 00:07:08,000
+par l'entreprise, quels sont les ports ouverts sur celle ci, c'est à dire quels sont les services
+
+95
+00:07:08,000 --> 00:07:09,000
+qui fonctionnent.
+
+96
+00:07:09,000 --> 00:07:15,000
+Et pour cela, on va lancer des outils automatisés pour récupérer et énumérer ces différents ports et
+
+97
+00:07:15,000 --> 00:07:22,000
+pour pouvoir ensuite continuer notre phase en passant à la phase trois qui est l'exploitation Ici,
+
+98
+00:07:22,000 --> 00:07:29,000
+on a en fait énuméré un port, on a trouvé une vulnérabilité dans celui ci et on l'exploite.
+
+99
+00:07:29,000 --> 00:07:35,000
+C'est à dire que là on passe à la phase critique où finalement on entre dans le système.
+
+100
+00:07:35,000 --> 00:07:39,000
+On a réussi à tirer parti d'une faiblesse, on passe à la phase numéro quatre.
+
+101
+00:07:39,000 --> 00:07:46,000
+Là, c'est habituellement le maintien de l'accès au sens où cette fois ci, on est dans le système client
+
+102
+00:07:46,000 --> 00:07:49,000
+et on va essayer par exemple de couvrir nos traces.
+
+103
+00:07:49,000 --> 00:07:55,000
+On va essayer de se préparer un accès futur beaucoup plus facile que de refaire toutes les mêmes étapes.
+
+104
+00:07:55,000 --> 00:07:59,000
+Ou encore on va faire ce qu'on appelle de l'élévation de privilèges.
+
+105
+00:07:59,000 --> 00:08:04,000
+Admettons par exemple qu'on ait eu accès à un compte utilisateur, disons basique, et bien on va essayer
+
+106
+00:08:04,000 --> 00:08:09,000
+de devenir administrateur sur la machine en question et donc cette phase quatre peut reprendre finalement
+
+107
+00:08:09,000 --> 00:08:14,000
+des étapes des phases précédentes, notamment la phase d'exploitation où on va essayer d'exploiter peut
+
+108
+00:08:14,000 --> 00:08:20,000
+être d'autres vulnérabilités encore, et enfin arriver à la phase cinq qui sont pour un pirate potentiellement
+
+109
+00:08:20,000 --> 00:08:24,000
+l'exfiltration de données, la réussite en gros de son piratage.
+
+110
+00:08:24,000 --> 00:08:30,000
+Et pour le hacker éthique, et bien on va faire un rapport de pentest, on va en tirer des conséquences
+
+111
+00:08:30,000 --> 00:08:36,000
+et on va surtout sécuriser ce qu'on a rencontré ici pour ne pas que ça se reproduise.
+
+112
+00:08:37,000 --> 00:08:41,000
+Alors phase numéro un la reconnaissance pour ceci.
+
+113
+00:08:41,000 --> 00:08:46,000
+Juste pour aller un petit peu plus dans les détails, la reconnaissance peut être active ou passive.
+
+114
+00:08:46,000 --> 00:08:47,000
+Effectivement.
+
+115
+00:08:47,000 --> 00:08:51,000
+Admettons qu'on cherche des documents sur l'entreprise, on peut le faire de façon passive, c'est à
+
+116
+00:08:51,000 --> 00:08:56,000
+dire avec une bonne vieille recherche sur les moteurs de recherche ou on peut faire une reconnaissance
+
+117
+00:08:56,000 --> 00:09:02,000
+active où cette fois ci on va directement aller sur place dans les locaux de l'entreprise, potentiellement
+
+118
+00:09:02,000 --> 00:09:07,000
+fouiller dans ses poubelles, potentiellement observé directement par dessus le bureau ce qu'il se passe.
+
+119
+00:09:07,000 --> 00:09:13,000
+Vous vous rendez compte qu'il y a bien sûr l'intention qui change et la légalité aussi, potentiellement
+
+120
+00:09:13,000 --> 00:09:13,000
+qui change.
+
+121
+00:09:14,000 --> 00:09:19,000
+Donc c'est vraiment l'étape où on récupère des informations avant de passer à l'attaque.
+
+122
+00:09:19,000 --> 00:09:22,000
+C'est la plus facile, comme je le disais, mais c'est aussi la plus longue.
+
+123
+00:09:22,000 --> 00:09:28,000
+Et on passe ainsi à l'étape numéro deux lorsqu'on a réussi notre reconnaissance ou en tout cas lorsqu'on
+
+124
+00:09:28,000 --> 00:09:30,000
+est satisfait de celle ci.
+
+125
+00:09:30,000 --> 00:09:37,000
+La phase deux, c'est le balayage réseau, donc le scanning réseau également, comme on dit en anglais.
+
+126
+00:09:37,000 --> 00:09:41,000
+Là, on va récupérer les détails plus précis sur les systèmes.
+
+127
+00:09:41,000 --> 00:09:47,000
+On va par exemple se dire sur le système de l'entreprise il y a un port 80 HTTP qui est ouvert.
+
+128
+00:09:47,000 --> 00:09:49,000
+Apparemment, l'entreprise a donc un site web.
+
+129
+00:09:49,000 --> 00:09:51,000
+Quel est le site web en question?
+
+130
+00:09:51,000 --> 00:09:58,000
+Quel est le serveur web qui fonctionne derrière tout cela pour faire fonctionner le site, etc.
+
+131
+00:09:58,000 --> 00:10:01,000
+Ports ouverts donc vulnérabilité également.
+
+132
+00:10:01,000 --> 00:10:04,000
+Est ce qu'il y a des vulnérabilités dans ces différents services proposés?
+
+133
+00:10:04,000 --> 00:10:08,000
+Et on passe ainsi à la phase numéro trois gagner l'accès en.
+
+134
+00:10:08,000 --> 00:10:14,000
+Admettons ici qu'on a bel et bien trouvé une vulnérabilité et qu'on accède ainsi au dit système.
+
+135
+00:10:14,000 --> 00:10:20,000
+On exploite ce qu'on appelle des faiblesses, des vulnérabilités ou des failles et on en arrive à la
+
+136
+00:10:20,000 --> 00:10:21,000
+phase numéro quatre.
+
+137
+00:10:21,000 --> 00:10:25,000
+Je les passe assez rapidement parce qu'encore une fois, on va les voir en pratique ensuite dans ce
+
+138
+00:10:26,000 --> 00:10:26,000
+cours.
+
+139
+00:10:26,000 --> 00:10:29,000
+La phase numéro quatre maintenir l'accès ici, tout simplement.
+
+140
+00:10:29,000 --> 00:10:31,000
+On se facilite un accès futur.
+
+141
+00:10:31,000 --> 00:10:36,000
+On peut créer ce qu'on appelle des backdoor ou des portes dérobées en français, c'est comme ouvrir
+
+142
+00:10:36,000 --> 00:10:41,000
+littéralement une porte sur le serveur pour pouvoir revenir par cette porte plus tard au lieu de devoir
+
+143
+00:10:41,000 --> 00:10:44,000
+refaire ré exploiter toute la vulnérabilité.
+
+144
+00:10:44,000 --> 00:10:49,000
+Et enfin phase cinq couvrir les traces ou encore une fois tirer des conséquences.
+
+145
+00:10:49,000 --> 00:10:54,000
+Bon, là on se met dans la peau de vraiment du pirate qui lui va essayer de détruire des preuves, de
+
+146
+00:10:54,000 --> 00:11:00,000
+supprimer ce qu'on appelle notamment des fichiers logs qui enregistrent l'activité sur un serveur type
+
+147
+00:11:00,000 --> 00:11:05,000
+Linux et ainsi on a également l'élévation de privilèges.
+
+148
+00:11:05,000 --> 00:11:09,000
+N'hésitez pas si vous avez des questions par rapport à ces différentes étapes et je vous retrouve dans
+
+149
+00:11:09,000 --> 00:11:13,000
+la vidéo suivante pour commencer à voir tout cela en pratique.
+

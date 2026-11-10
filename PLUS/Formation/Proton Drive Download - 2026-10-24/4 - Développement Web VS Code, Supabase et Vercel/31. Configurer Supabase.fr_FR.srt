@@ -1,0 +1,394 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.960
+Donc vous retrouvez tous les fichiers ici à gauche de votre projet en question. Nous on a
+
+2
+00:00:05.960 --> 00:00:11.760
+déjà modifié le fichier env local ici pour les paramètres d'API qui sont liés justement à soupa
+
+3
+00:00:11.760 --> 00:00:22.479
+base. Donc pour retrouver notre bouton, alors moi je sais que ça va se trouver ici dans SRC,
+
+4
+00:00:22.479 --> 00:00:33.759
+on va retrouver dans SRC, app, et ça va être le fichier page qui va considérer... Alors si je
+
+5
+00:00:33.759 --> 00:00:41.919
+vais dans app ici, vous retrouvez le fichier page.tsx, je vais ici un petit peu baisser,
+
+6
+00:00:41.919 --> 00:00:47.959
+et en fait le but ici c'est de sélectionner les lignes de code. Donc là c'est un mode pour les
+
+7
+00:00:47.959 --> 00:00:51.759
+personnes qui comprennent déjà un petit peu le code. Vous sélectionnez en fait les lignes de
+
+8
+00:00:51.759 --> 00:00:58.479
+code avec votre souris, et vous allez pouvoir en fait dire à Claude de ne regarder que ces lignes.
+
+9
+00:00:58.479 --> 00:01:02.319
+Donc ça c'est intéressant si vous avez des connaissances en code. Si vous êtes totalement
+
+10
+00:01:02.319 --> 00:01:07.599
+débutant en code, vous pouvez utiliser le terminal, utiliser Claude et lui demander de modifier le
+
+11
+00:01:07.599 --> 00:01:13.319
+le bouton en pop-up. Mais pour diminuer la consommation de tokens, par exemple, vous
+
+12
+00:01:13.319 --> 00:01:24.160
+pouvez lui sélectionner en fait le bouton. Alors si on est au milieu du code, on va retrouver donc
+
+13
+00:01:24.160 --> 00:01:30.120
+la partie authentification ici, et en fait c'est ici qu'on va avoir donc les modifications qu'on
+
+14
+00:01:30.120 --> 00:01:35.760
+souhaite. Donc Claude a mis en place ici une logique conditionnelle, donc le fameux user ici avec un
+
+15
+00:01:35.760 --> 00:01:48.319
+point d'interrogation. En fait c'est si on n'est pas connecté, l'ordinateur va lire la deuxième
+
+16
+00:01:48.319 --> 00:01:55.160
+partie du code et afficher un bouton, qui est en fait un lien cliquable pour aller sur la page de
+
+17
+00:01:55.160 --> 00:02:04.040
+connexion. Donc ça va commencer ici à, alors span class name connecté en tant que, ici c'est
+
+18
+00:02:04.040 --> 00:02:20.600
+non connecté, donc ça va être ici, se connecter. Alors si je sélectionne ici jusqu'à là. Donc ça
+
+19
+00:02:20.600 --> 00:02:26.000
+c'est la partie si on n'est pas connecté. Par contre si on est connecté, donc il va cacher le
+
+20
+00:02:26.000 --> 00:02:37.440
+bouton se connecter. Alors si on est connecté ici, connecté en tant que, je l'ai vu tout de suite ici,
+
+21
+00:02:37.440 --> 00:02:43.520
+voilà c'est là connecté en tant que. Donc là il va cacher le bouton se connecter et afficher à la
+
+22
+00:02:43.520 --> 00:02:47.839
+place ton adresse mail et un vrai bouton pour se déconnecter. Et là ça va être la partie,
+
+23
+00:02:48.039 --> 00:02:55.880
+alors de là jusqu'au bouton se déconnecter avec la fermeture ici. Donc là c'est toute cette partie.
+
+24
+00:02:55.880 --> 00:03:06.759
+Nous ce qui va nous intéresser, ça va être cette portion du code. Alors je vais la reprendre jusqu'à
+
+25
+00:03:06.759 --> 00:03:14.080
+ici. Une fois que j'ai sélectionné mes lignes, là c'est ce qui va être intéressant, c'est que
+
+26
+00:03:14.080 --> 00:03:19.119
+vous allez pouvoir ici, vous avez le petit logo de Claude en fait qui est directement intégré. Si je
+
+27
+00:03:19.119 --> 00:03:25.000
+clique dessus, alors vous allez avoir une petite fenêtre de chat ici avec Claude dans Visual Studio.
+
+28
+00:03:25.000 --> 00:03:29.839
+Et vous voyez ici, on n'a pas tout le dossier, donc tout mon projet de sélectionner, mais on a seulement
+
+29
+00:03:29.839 --> 00:03:35.960
+ici neuf lignes de sélectionner. Là je peux soit dire de travailler dessus ou alors je clique dessus
+
+30
+00:03:35.960 --> 00:03:39.919
+et ça va en fait désactiver justement cette sélection. Et vraiment ça va être là tout
+
+31
+00:03:39.919 --> 00:03:43.880
+l'intérêt. On va par exemple lui poser une question, alors peut-être que je me suis trompé
+
+32
+00:03:43.880 --> 00:03:58.080
+d'endroits. Est-il possible d'afficher le formulaire de connexion SupaBase dans une fenêtre
+
+33
+00:03:58.080 --> 00:04:03.860
+modal ? Ce qu'on appelle une fenêtre modal en fait c'est une fenêtre pop-up qui apparaît sur la
+
+34
+00:04:03.860 --> 00:04:12.399
+même page. Sur cette page sans changer, je vais le préciser ici, sans changer du URL. On peut lui
+
+35
+00:04:12.399 --> 00:04:17.040
+demander en fait de ne pas générer de code pour le moment et juste d'expliquer la logique. Ça ça
+
+36
+00:04:17.040 --> 00:04:22.760
+peut être fait en fait comme ça le code ne va pas être modifié directement. Alors on va lui demander
+
+37
+00:04:22.760 --> 00:04:33.959
+ne génère pas de code pour le moment, explique moi juste la logique. Donc ça c'est dans une option
+
+38
+00:04:33.959 --> 00:04:39.799
+où vous souhaitez comprendre en fait ce qu'il va faire. Donc voilà pour les personnes qui sont
+
+39
+00:04:39.799 --> 00:04:44.720
+totalement débutantes ça peut être intéressant même si parfois ça peut être assez complexe mais
+
+40
+00:04:44.720 --> 00:04:48.720
+vous pouvez lui demander d'expliquer un peu plus simplement. Donc là qu'est-ce qu'il a ? Donc les
+
+41
+00:04:48.720 --> 00:04:55.320
+composants impliqués, donc on va avoir ici un état React dans le composant parent qui stocke OK,
+
+42
+00:04:55.320 --> 00:05:01.559
+le bouton se connecter, un composant modal, le formulaire SupaBase, gestion de la fermeture,
+
+43
+00:05:01.559 --> 00:05:06.880
+on va avoir un petit bouton croix, les contraintes donc serveur, il ne peut pas avoir de reset,
+
+44
+00:05:06.880 --> 00:05:11.399
+il faudra soit extraire la partie interactive ou marquer, tu veux que je vérifie comment il est
+
+45
+00:05:11.399 --> 00:05:15.320
+actuellement avant de le faire. Donc on peut lui demander oui, on va voir ici comment il va pouvoir
+
+46
+00:05:15.320 --> 00:05:27.239
+travailler. Vous voyez ici, alors là je lui ai demandé d'abord de m'expliquer en fait on a le
+
+47
+00:05:27.239 --> 00:05:33.320
+mode ask before edit, c'est demander avant d'éditer, avant de modifier, ou soit on peut se mettre en
+
+48
+00:05:33.320 --> 00:05:40.239
+mode d'édition automatiquement. Donc ce mode d'édition automatique justement va être intéressant
+
+49
+00:05:40.239 --> 00:05:45.880
+si vous êtes sûr de ce que vous faites mais dans la plupart des cas, sinon il y a le mode de plan
+
+50
+00:05:45.880 --> 00:05:50.040
+en fait, il va vous explorer le code, il va vous proposer un plan avant d'éditer. Moi je vous
+
+51
+00:05:50.040 --> 00:05:57.959
+conseille le 1 ou le 3 ici parce que là il peut, sauf si vous avez votre projet sauvegardé par
+
+52
+00:05:57.959 --> 00:06:03.200
+exemple sur Github, mais sinon je vous conseille d'abord d'utiliser ask before edit ou
+
+53
+00:06:03.579 --> 00:06:08.720
+plan mode. On va voir ici, tu veux qu'on passe à l'implémentation, voilà donc là il nous demande
+
+54
+00:06:08.720 --> 00:06:13.200
+clairement. Donc si vous connaissez, voilà il va vous expliquer un petit peu la situation,
+
+55
+00:06:13.200 --> 00:06:19.119
+l'architecture adoptée, le flux de données, et là on va lui demander oui tout simplement, et on va
+
+56
+00:06:19.119 --> 00:06:24.839
+passer à la modification. On va voir en direct donc les modifications dans notre projet et justement
+
+57
+00:06:24.839 --> 00:06:30.679
+c'est ce qui est intéressant là, c'est que ce mode en fait permet justement d'avoir les
+
+58
+00:06:30.679 --> 00:06:37.320
+explications avant de valider les modifications. Donc même si vous êtes un débutant, c'est toujours
+
+59
+00:06:37.320 --> 00:06:41.640
+intéressant de voir un petit peu ce qu'il fait, même si vous comprenez pas forcément tous les
+
+60
+00:06:41.640 --> 00:06:47.000
+termes techniques, et c'est bien normal justement. Donc on va le laisser ici un petit peu modifié,
+
+61
+00:06:47.000 --> 00:06:55.839
+et ensuite le but ça va être de rafraîchir donc la page, donc notre page soupabase, on va cliquer
+
+62
+00:06:55.880 --> 00:07:00.640
+sur connexion ensuite, et là normalement ça devrait être bon, on va avoir une fenêtre
+
+63
+00:07:00.640 --> 00:07:04.920
+type pop-up, donc type modal, par-dessus notre dashboard.
+
+64
+00:07:13.480 --> 00:07:18.880
+Donc normalement c'est terminé, vous allez avoir ici la confirmation, c'est fait, voilà ce qui a
+
+65
+00:07:18.880 --> 00:07:25.760
+été créé. Donc on va avoir une fenêtre modal avec le formulaire login inscription, l'appel client-side
+
+66
+00:07:25.920 --> 00:07:33.160
+à soupabase, ok, on va avoir ici donc ce paramètre qui gère l'état isModalOpen, ok, et simplifier,
+
+67
+00:07:33.160 --> 00:07:37.559
+donc comportement, on clique sur connecter, on ouvre la page modal, connexion réussie, on va
+
+68
+00:07:37.559 --> 00:07:43.399
+réexécuter ici, modal se ferme, ok, on a la petite croix, inscription, vérifier l'email, des connexions,
+
+69
+00:07:43.399 --> 00:07:48.920
+ok. Donc maintenant on va pouvoir vérifier ça directement dans notre interface, donc vous
+
+70
+00:07:48.920 --> 00:07:55.040
+revendez sur votre lien en local, et on va pouvoir, alors je vais actualiser, je vais cliquer sur ce
+
+71
+00:07:55.040 --> 00:08:01.119
+connecter, et voilà. Là c'est parfait, on a effectué notre première modification, le résultat est bon,
+
+72
+00:08:01.119 --> 00:08:05.880
+du coup c'est ce qu'on souhaitait. Vous voyez on a maintenant la fenêtre de connexion qui ouvre sans
+
+73
+00:08:05.880 --> 00:08:11.679
+ouvrir une autre page, et là on l'a fait sans avoir aucune connaissance en code, mais seulement en
+
+74
+00:08:11.679 --> 00:08:21.720
+utilisant Cloud Code dans Visual Studio. Donc avant de terminer cette vidéo, on va utiliser un petit
+
+75
+00:08:21.799 --> 00:08:28.320
+paramètre, alors je vais quitter ici Cloud Code, je vais fermer ici cette page, en fait on va revenir
+
+76
+00:08:28.320 --> 00:08:36.919
+dans notre terminal ici, donc alors je vais revenir ici, voilà, sur mon terminal ici, et on va taper
+
+77
+00:08:37.080 --> 00:08:50.760
+slash context, on va faire entrer ici, alors là c'est un, comment dire, ça va être un gestionnaire
+
+78
+00:08:50.760 --> 00:08:56.520
+ici, une sorte de dashboard, où Cloud va vous montrer la quantité de mémoire, donc de jetons,
+
+79
+00:08:56.520 --> 00:09:04.000
+que notre conversation ici avec Cloud, donc la quantité qui a été utilisée avec Cloud.
+
+80
+00:09:04.039 --> 00:09:11.239
+Donc l'objectif, et ce qu'il faut comprendre ici, c'est que si on continue à coder d'autres choses
+
+81
+00:09:11.239 --> 00:09:17.320
+dans la même discussion, Cloud va se souvenir de toutes ces histoires, notamment l'histoire du
+
+82
+00:09:17.320 --> 00:09:22.760
+bouton de connexion qu'on vient de modifier, et en fait ça va saturer la mémoire, et le rendre
+
+83
+00:09:22.760 --> 00:09:26.919
+moins performant, et surtout consommer votre forfait pour rien. Donc à chaque fois que vous
+
+84
+00:09:26.919 --> 00:09:39.119
+tabinez une fonctionnalité, ma recommandation, c'est de taper slash clear entrée, et là donc vous avez
+
+85
+00:09:39.119 --> 00:09:52.080
+donc Cloud qui efface la mémoire de la conversation, et réinitialise le terminal.
+
+86
+00:09:53.080 --> 00:09:57.799
+Donc en fait on va pouvoir repartir l'esprit entre guillemets clair, et une page blanche.
+
+87
+00:10:00.280 --> 00:10:05.760
+Donc mon conseil, donc ce que je vous donne aujourd'hui comme conseil, la règle d'or à
+
+88
+00:10:05.760 --> 00:10:10.919
+appliquer, c'est de découper vos tâches en micro-tâches, et d'utiliser justement cette
+
+89
+00:10:10.919 --> 00:10:18.840
+fonctionnalité slash clear entre vos micro-tâches, pour que Cloud, et pour ne jamais demander à Cloud
+
+90
+00:10:18.880 --> 00:10:22.400
+de créer par exemple plusieurs fonctionnalités en même temps dans un seul message, ou dans une
+
+91
+00:10:22.400 --> 00:10:31.479
+seule conversation. Donc par exemple exemple de mauvaise méthode, modifie la page d'accueil,
+
+92
+00:10:31.479 --> 00:10:45.760
+modifie la base de données, modifie les couleurs de mon site, voilà tout ça c'est vraiment ça c'est
+
+93
+00:10:45.799 --> 00:10:50.799
+vraiment typiquement un prompt à surtout ne pas faire. En fait la boîte ici, ce qu'on appelle
+
+94
+00:10:50.799 --> 00:10:57.640
+la boîte conversationnelle de Cloud, va être complètement saturée, donc la fenêtre de contexte
+
+95
+00:10:57.640 --> 00:11:04.640
+va être saturée, et en fait vous allez bien en fait gaspiller vos jetons. Donc surtout vous
+
+96
+00:11:04.640 --> 00:11:08.960
+fonctionnez par micro-tâches, une fois que vous avez terminé une tâche, ou par exemple que vous
+
+97
+00:11:08.960 --> 00:11:14.559
+avez fait une modification à un endroit, vous faites slash clear, et ça vous permet de nettoyer
+
+98
+00:11:14.559 --> 00:11:20.559
+justement, et ne pas polluer par la suite le contexte de Cloud.
+

@@ -1,0 +1,190 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.480
+Alors maintenant qu'on a vu un petit peu en détail tout ce qui est compétences, connecteurs, plugins,
+
+2
+00:00:05.480 --> 00:00:09.399
+on va faire un petit récap justement pour ne pas s'entremêler avec ces différentes notions.
+
+3
+00:00:09.399 --> 00:00:17.440
+Je vais nettoyer mon chat. Donc dans Cloud je vais cliquer sur plus, connecteurs, ajouter des
+
+4
+00:00:17.440 --> 00:00:22.760
+connecteurs. On va rentrer dans ici le répertoire des choses que l'on peut ajouter à notre cloud.
+
+5
+00:00:22.760 --> 00:00:29.920
+Donc ici quand on débute on a souvent l'impression que ces trois choses en fait veulent dire
+
+6
+00:00:29.920 --> 00:00:34.959
+la même chose. En fait les trois choses veulent dire d'ajouter tout simplement des choses à Cloud,
+
+7
+00:00:34.959 --> 00:00:39.400
+à l'intelligence artificielle. Mais en réalité donc ils ont des rôles totalement différents.
+
+8
+00:00:39.400 --> 00:00:47.159
+Donc on va utiliser ici une image très simple pour comprendre. Imaginez que Cloud c'est un
+
+9
+00:00:47.159 --> 00:00:52.759
+nouvel employé qui arrive dans votre entreprise. Gardez en tête que les compétences c'est ce
+
+10
+00:00:52.840 --> 00:01:00.319
+qu'on lui apprend, ça va être en fait son cerveau. Les connecteurs ici c'est ce qu'on lui donne à
+
+11
+00:01:00.319 --> 00:01:06.760
+lire. Par exemple on peut dire que ce sont ses lunettes. Et les plugins c'est ce qu'on lui permet
+
+12
+00:01:06.760 --> 00:01:13.599
+de fabriquer ou de modifier avec ses mains par exemple. Donc dans le détail je vais revenir ici
+
+13
+00:01:13.599 --> 00:01:20.959
+aux compétences. Donc je le dis ici le cerveau. Donc une compétence ça se passe 100% à l'intérieur
+
+14
+00:01:20.959 --> 00:01:25.839
+de Cloud. Il n'y a pas de logiciel qui est externe qui est impliqué, c'est juste une façon d'apprendre
+
+15
+00:01:25.839 --> 00:01:31.360
+à Cloud à se comporter d'une certaine manière ou à faire une tâche très spécifique. Donc l'exemple,
+
+16
+00:01:31.360 --> 00:01:36.120
+imaginez que vous êtes développeur et que vous passez votre temps à demander à Cloud de vérifier
+
+17
+00:01:36.120 --> 00:01:41.519
+votre code en lui répétant, fais attention à la sécurité, utilise le format standard et explique
+
+18
+00:01:41.519 --> 00:01:47.720
+des erreurs en français simple. Donc à la fin ça va être assez long. En utilisant ici les compétences
+
+19
+00:01:48.720 --> 00:01:55.239
+vous allez appeler par exemple une compétence expert en révision de code, vous allez enregistrer
+
+20
+00:01:55.239 --> 00:01:59.720
+toutes ces consignes une bonne fois pour toutes et la prochaine fois vous allez simplement connecter
+
+21
+00:01:59.720 --> 00:02:05.160
+sur cette compétence et Cloud va mettre automatiquement sa casquette d'expert et il
+
+22
+00:02:05.160 --> 00:02:10.080
+va adopter le bon ton, la bonne méthode d'analyse sans que vous n'ayez ici besoin de taper une seule
+
+23
+00:02:10.080 --> 00:02:16.160
+ligne de paramétrage. Donc en résumé une compétence sert à formater le cerveau de Cloud pour une tâche
+
+24
+00:02:16.199 --> 00:02:22.320
+récurrente. Par exemple ici si je clique sur Skill Creator, là vous voyez donc là elle est installée,
+
+25
+00:02:22.320 --> 00:02:27.399
+si je clique par exemple ici sur Web Artifact Builder, voilà je peux cliquer ici sur installer
+
+26
+00:02:27.399 --> 00:02:34.520
+pareil. Et pour lui faire justement mettre une casquette spécifique et bien vous allez utiliser
+
+27
+00:02:34.520 --> 00:02:40.080
+une commande. Alors la première façon c'est en utilisant une commande manuelle, vous allez en
+
+28
+00:02:40.080 --> 00:02:49.520
+fait ici avoir des commandes donc slash par exemple ici conva-design et là si vous voulez
+
+29
+00:02:49.520 --> 00:02:55.559
+que Cloud crée un visuel vous allez commencer votre message par par exemple charge le module
+
+30
+00:02:55.559 --> 00:03:00.600
+de design maintenant et ensuite vous lui donnez le détail. Par exemple fais-moi un dessin d'un
+
+31
+00:03:00.600 --> 00:03:07.559
+robot en 3D et là Cloud est assez intelligent pour venir charger tout et bien cette compétence
+
+32
+00:03:07.639 --> 00:03:12.279
+en design et justement il va l'utiliser, il va utiliser ses compétences pour pouvoir créer
+
+33
+00:03:12.279 --> 00:03:20.559
+votre design de robot en 3D. Donc en résumé là ce sont bien ici les skills que nous avons ici
+
+34
+00:03:20.559 --> 00:03:28.240
+vu auparavant donc les compétences et ici la même chose. On a ensuite les connecteurs donc là il y
+
+35
+00:03:28.240 --> 00:03:34.160
+a les connecteurs et les MCP. La différence ici c'est que les connecteurs en fait sont des choses
+
+36
+00:03:34.160 --> 00:03:42.399
+qui sont à disposition ici donc en fait dans une forme d'application. Vous cliquez ici sur une
+
+37
+00:03:42.399 --> 00:03:48.399
+application que vous souhaitez connecter avec Cloud alors que justement les MCP on installe
+
+38
+00:03:48.399 --> 00:03:55.520
+nous même en fait le câble comme on l'a fait tout à l'heure ici avec notre commande mcp add et puis
+
+39
+00:03:55.520 --> 00:03:59.800
+je sais plus trop ce qu'on a on a tapé ensuite mais on a installé nous même dans le terminal de
+
+40
+00:03:59.800 --> 00:04:04.880
+Cloud notre mcp. On n'a pas utilisé ici les connecteurs mais voilà là c'est la façon plus
+
+41
+00:04:04.880 --> 00:04:12.360
+simple de relier avec une application. Ici on a des applications Gmail, Canva, etc.
+
+42
+00:04:14.600 --> 00:04:22.559
+Et on termine donc en résumé par ici les plugins. Donc là on est plus sur des questions d'action,
+
+43
+00:04:22.559 --> 00:04:30.160
+le connecteur le mcp va plus lire et le plugin va plus agir. Donc le plugin ça va être un outil
+
+44
+00:04:30.160 --> 00:04:36.000
+actif que Cloud va pouvoir utiliser pour effectuer une tâche technique à votre place. Comme on l'a
+
+45
+00:04:36.000 --> 00:04:43.079
+vu tout à l'heure le plugin nous a permis de par exemple d'ajouter un onglet, d'ajouter
+
+46
+00:04:43.079 --> 00:04:48.640
+d'ajouter un onglet dans mon fichier Excel, de nous proposer une analyse aussi à partir des
+
+47
+00:04:48.640 --> 00:04:50.279
+données de notre fichier Excel, etc.
+

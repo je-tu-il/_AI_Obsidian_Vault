@@ -1,0 +1,242 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.079
+Alors justement la notion de code HTML, donc ici on va en fait, j'ai mis code HTML pour un site web
+
+2
+00:00:07.079 --> 00:00:11.560
+mais en fait il faut vraiment le voir au sens large du terme, c'est vraiment code pour un site
+
+3
+00:00:11.560 --> 00:00:19.959
+web peu importe le langage utilisé. HTML, CSS, du Java, etc. L'idée c'est de comprendre en fait que
+
+4
+00:00:19.959 --> 00:00:25.360
+vous pouvez intégrer très facilement des blocs HTML, CSS ici, générés par code et les intégrer
+
+5
+00:00:25.360 --> 00:00:32.799
+directement dans un site WordPress, dans un site créé sur mesure par Cloud, dans un site qui vient,
+
+6
+00:00:32.799 --> 00:00:38.799
+qui provient de, alors j'allais dire Shopify mais je suis pas sûr qu'ils ont un bloc d'ajouts de
+
+7
+00:00:38.799 --> 00:00:43.479
+code HTML, j'ai un petit doute. Je crois que c'est possible directement depuis Shopify ou depuis toute
+
+8
+00:00:43.479 --> 00:00:48.319
+autre sorte en fait de création donc de sites internet, d'endroits en fait où vous créez
+
+9
+00:00:48.319 --> 00:00:52.720
+votre site internet. J'ai pris mon exemple WordPress via Elementor parce que c'est ce que
+
+10
+00:00:52.720 --> 00:00:56.560
+j'utilise aussi de mon côté donc ça me permet en fait de vous montrer concrètement à quoi ça
+
+11
+00:00:56.560 --> 00:01:02.520
+sert. Pourquoi générer du HTML avec Cloud ? On va avoir comme je le disais des blocs sur mesure qui
+
+12
+00:01:02.520 --> 00:01:07.800
+sont créés par l'intelligence artificielle qui vont pouvoir être modifiés à la demande. On aura
+
+13
+00:01:07.800 --> 00:01:16.680
+quelque chose d'autonome et léger et modifiable en langage courant. Alors certaines personnes ici
+
+14
+00:01:16.839 --> 00:01:23.199
+forcément n'ont pas de site WordPress. Je l'ai bien en tête comme je le redis ici, j'ai pris un
+
+15
+00:01:23.199 --> 00:01:32.440
+exemple, j'aurais pu très bien, alors par exemple ici je vais mettre HTML test tout simplement,
+
+16
+00:01:32.440 --> 00:01:38.080
+tester mon code HTML, je suis bien sur HTML vous voyez. Où est-ce que je renseigne ici mon code ?
+
+17
+00:01:38.959 --> 00:01:46.959
+Ah oui ici, ok. Je vais reprendre mon petit artefact, je fais copier sur le code. Donc tout
+
+18
+00:01:46.959 --> 00:01:52.919
+le code HTML est là, vous allez retrouver du CSS dedans notamment. Je l'envoie.
+
+19
+00:01:52.919 --> 00:02:02.599
+Alors il veut le CSS c'est pareil.
+
+20
+00:02:08.960 --> 00:02:09.960
+Je vais tester un autre outil.
+
+21
+00:02:09.960 --> 00:02:19.600
+On va dire, hop voilà, parfait ça fonctionne. Donc ce qu'il faut avoir en tête, tout le code,
+
+22
+00:02:19.600 --> 00:02:24.080
+en fait tout ce que vous allez demander ici comme outils notamment de création,
+
+23
+00:02:24.080 --> 00:02:29.039
+comme application, comme analyse notamment des choses pour analyser vos données,
+
+24
+00:02:29.039 --> 00:02:34.479
+vous allez pouvoir avoir le code. Le code pourra être par exemple inséré, vous voyez ici,
+
+25
+00:02:34.479 --> 00:02:40.600
+dans un builder qui utilise tout simplement une structure en HTML. Vous intégrez le code et vous
+
+26
+00:02:40.600 --> 00:02:44.679
+voyez ici, je suis allé sur n'importe quel site pour tester mon HTML et là ça fonctionne.
+
+27
+00:02:44.679 --> 00:02:50.600
+Je vais vous montrer le même test ici depuis ce qu'on appelle Elementor.
+
+28
+00:02:50.600 --> 00:02:56.160
+Elementor sur WordPress, c'est un plugin en fait qui nous permet d'ajouter des
+
+29
+00:02:56.160 --> 00:02:59.559
+éléments sur notre site internet. Je vais vous le montrer en direct.
+
+30
+00:03:00.279 --> 00:03:05.960
+Je tape ici par exemple, vous voyez, je vous explique rapidement parce que c'est pas l'outil
+
+31
+00:03:05.960 --> 00:03:11.199
+de la formation. Par exemple ici je tape titre, je déplace ici et je peux ajouter un titre.
+
+32
+00:03:11.199 --> 00:03:18.039
+C'est très simple. Moi ce qui m'intéresse c'est mon élément HTML. Je le colle, donc là j'ai un
+
+33
+00:03:18.039 --> 00:03:22.520
+élément qui vient ici, donc c'est un élément que j'avais défini sur la création d'une vignette pour
+
+34
+00:03:22.520 --> 00:03:29.199
+une formation. Je reviens, je remets mon HTML, j'aurais pas dû le supprimer comme ça et je
+
+35
+00:03:29.199 --> 00:03:35.960
+vais le modifier, CTRL A, j'enlève, CTRL C et voilà j'ai mon application. Je fais, vous allez
+
+36
+00:03:35.960 --> 00:03:41.960
+voir, publier. Alors là vous allez le voir et en fait là ça va être en ligne directement exploitable.
+
+37
+00:03:41.960 --> 00:03:47.000
+Alors je vais le supprimer après bien entendu, sur mon site internet. Vous voyez, ça y est,
+
+38
+00:03:47.000 --> 00:03:52.360
+mon application est disponible sur mon site internet. Qu'y a-t-il à faire ? Je vais mettre
+
+39
+00:03:52.399 --> 00:04:00.520
+le ménage, ajouter et là ça fonctionne. Je coche, etc. Alors tout ce qui est design ça
+
+40
+00:04:00.520 --> 00:04:04.559
+pourrait être un petit peu différent. Ça c'est le WordPress qui joue un petit peu là-dessus. Vous
+
+41
+00:04:04.559 --> 00:04:10.039
+voyez, on n'avait pas tout le côté rouge en arrière-plan ici. Je pense que ça doit être des
+
+42
+00:04:10.039 --> 00:04:16.160
+couleurs par défaut qui ont été sélectionnées sur certains éléments. Je vais pouvoir quitter ça et
+
+43
+00:04:16.200 --> 00:04:22.000
+je vais ensuite donc bien entendu enlever ça de mon site internet et dans tous les cas,
+
+44
+00:04:22.000 --> 00:04:29.640
+hop, donc là on est bon. Vous avez je pense compris un petit peu l'idée justement de la
+
+45
+00:04:29.640 --> 00:04:33.559
+génération de blocs de code. On n'est pas sur de la création d'application, on est vraiment sur de la
+
+46
+00:04:33.559 --> 00:04:39.079
+création ici de blocs de code. Ce qui est intéressant aussi c'est qu'en fait ici par
+
+47
+00:04:39.079 --> 00:04:47.440
+exemple, je lui dis change-moi la couleur du bouton ajouté en orange sobre. Je vais avoir
+
+48
+00:04:47.440 --> 00:04:51.519
+ici un bouton orange sobre. Le code va être modifié instantanément. Je recopie le code,
+
+49
+00:04:51.519 --> 00:04:56.040
+je l'intègre au même endroit par exemple dans un site web que j'utilise et voilà c'est mis à jour
+
+50
+00:04:56.040 --> 00:05:04.320
+tout simplement. Donc on va revenir ici rapidement sur le powerpoint. Vous voyez l'idée, générer
+
+51
+00:05:04.320 --> 00:05:15.440
+le code, ouvrir la page Elementor. Je dirais même au sens global le code de votre app. Parce que si
+
+52
+00:05:15.440 --> 00:05:19.880
+vous travaillez par exemple directement via des codes, des fichiers code sur un projet dédié sur
+
+53
+00:05:19.880 --> 00:05:27.600
+votre ordinateur, vous ouvrez ici un fichier dédié à ça. Là j'ai pris l'exemple d'Elementor. Glisser
+
+54
+00:05:27.600 --> 00:05:31.720
+le widget HTML, là on est sur du code HTML, ça aurait pu être toutes sortes de codes collés
+
+55
+00:05:31.720 --> 00:05:37.559
+et publiés. Voilà un petit peu l'exemple. Alors le bloc nos services prêts à l'emploi, là j'ai mis
+
+56
+00:05:37.559 --> 00:05:43.839
+un exemple de code, on va le sauter ici. On a fait l'exemple et intégré le bloc dans une page
+
+57
+00:05:43.839 --> 00:05:48.720
+Elementor. Là pareil, je vais passer parce que vous l'avez bien compris, tout le monde n'a pas
+
+58
+00:05:48.720 --> 00:05:54.959
+forcément de site Elementor. C'est juste comprendre l'idée que ces blocs de code peuvent être importés
+
+59
+00:05:54.959 --> 00:06:01.480
+dans beaucoup d'endroits. Et on y vient justement à la notion de prompt et de data. Là vous allez
+
+60
+00:06:01.480 --> 00:06:05.640
+avoir besoin donc du fichier CSV.
+

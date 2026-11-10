@@ -1,0 +1,229 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 007 Se protéger du Google Hacking.mp4
+# Généré le : 2026-10-26 16:45:55 via Faster-Whisper (base)
+# Durée audio : 13:20 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:05] Dans les précédents de vidéos, nous avons vu comment fonctionne le Google hacking et comment fonctionne divers d'autres sites,
+[00:05 -> 00:09] nous permettant de récupérer des informations personnelles et privées qu'on aurait laissé,
+[00:09 -> 00:13] s'échapper à un vôtre entièrement ou même sur internet.
+[00:13 -> 00:16] Mais n'en avons pas encore parlé des façons de sang protégées concrètement.
+[00:16 -> 00:22] Je vais donc en parler dans cette vidéo, en prenant en compte, bien sûr, le Google hacking, mais également de façon plus générale,
+[00:22 -> 00:27] les divers autres sites web. Et en parlant de général, justement une note générale par rapport à tout cela,
+[00:27 -> 00:33] on le dit toujours, ce qui ne devrait pas être sur internet, ce qui ne devrait pas être visi par tout le monde dans la rue,
+[00:33 -> 00:39] ne devrait tout simplement pas se trouver sur internet, c'est la solution la plus simple, la plus facile
+[00:39 -> 00:44] à mettre en place pour éviter tout ceci, même si forcément c'est facile à dire, mais pas toujours facile à faire,
+[00:44 -> 00:50] surtout lorsqu'on ne fait pas exprès ou lorsqu'on n'a pas le choix de fournir des informations personnelles sur internet.
+[00:50 -> 00:56] On va donc ici se baser sur un côté préventif, où l'on va voir comment mettre en place divers ce mesure de sécurité,
+[00:56 -> 01:02] afin de protéger nos divers documents, nos divers se donner du Google hacking et autres méthodes associées.
+[01:02 -> 01:06] On commence par la première mesure qui est d'empêcher le listing des répertoires,
+[01:06 -> 01:11] avec notamment le fichier HT-AXS, pour cela, je me basse sur ce cours sur ce salaire web à Pâche,
+[01:11 -> 01:18] si vous avez un autre salaire web, il faudra adapter les explications, mais il y a, bien sûr, des alternatives en fonction des différents serveurs.
+[01:18 -> 01:21] A part chez le plus populaire, c'est pour cela que je parlerai juste de celui-ci.
+[01:22 -> 01:26] Et pour donc revenir sur un exemple précédent, vous voyez ici la page interdit,
+[01:26 -> 01:32] où on avait notre fameux document privé.txt qui s'affichait, parce que dans le dossier du serveur web,
+[01:32 -> 01:37] ici vous voyez interdit, on avait mis notre document privé sans aucune autre protection additionnelle,
+[01:37 -> 01:41] et de ce fait n'importe qui pouvait retrouver ce document à l'aide du Google hacking.
+[01:41 -> 01:47] Comment on fait donc pour protéger cela, pour éviter que ce fichier se trouve accessible partout,
+[01:47 -> 01:52] vous voyez ici, j'ai déjà mis un fichier point HT-AXS dans le même répertoire.
+[01:52 -> 01:58] Là encore, on se basse sur A Pâche uniquement, on va supposer que le fichier HT-AXS est bien configuré,
+[01:58 -> 02:02] qui est prise en charge par A Pâche, qui n'y a pas d'autres configurations plus générales.
+[02:02 -> 02:05] Là encore, si vous avez des questions plus techniques, n'hésitez pas à me les poser.
+[02:05 -> 02:07] Je vais les garder des explications simples dans la vidéo,
+[02:07 -> 02:11] et le fichier HT-AXS, je les ai ici, vous voyez qu'il contient tout simplement,
+[02:11 -> 02:17] options all indexes, qui veut dire que on autogise l'indexage par les moteurs de recherche
+[02:17 -> 02:20] des fichiers présents dans les dossiers interdits,
+[02:20 -> 02:23] d'où le fait qu'on peut ensuite le retrouver avec le Google hacking.
+[02:23 -> 02:27] Mais heureusement pour nous, A Pâche du moins les développeurs ont prévu le coup,
+[02:27 -> 02:33] et on peut en fait ici mettre un tirer devant indexes pour dire que cette fois-ci on refuse l'indexage,
+[02:33 -> 02:39] c'est à dire l'affichage en fait du dédocument ou des dossiers qui se trouvent dans ce dossier interdit.
+[02:39 -> 02:46] Je vais donc se regarder ce fichier, et on va présenter un rafraîchage à la page,
+[02:46 -> 02:48] et puis regarder ce qui se passe.
+[02:48 -> 02:53] Cette fois-ci on a un 403, Fortbidden, vous n'avez pas la permission d'accéder aux fichiers interdit.
+[02:53 -> 02:57] Ça, c'est le principe de base pour protéger des dossiers d'un site web,
+[02:57 -> 03:02] et notamment d'éviter qu'il se retrouve accessible via une recherche sur Google.
+[03:02 -> 03:04] Mais là vous voyez qu'il y a un problème qui se pose,
+[03:04 -> 03:07] c'est que si vous voulez accéder à votre propre fichier,
+[03:07 -> 03:12] vous aussi, vous serez exclu et du coup vous perdez un petit peu l'utilité de cela,
+[03:12 -> 03:17] si jamais c'était votre but d'accéder ensuite à votre document via ce type d'ocier.
+[03:17 -> 03:19] Du coup, au revoir pour nous, il y a une autre alternative,
+[03:19 -> 03:25] c'est de créer une sorte de mini-sytemme de compte avec un accès par mode pass.
+[03:25 -> 03:28] Pour cela, je retourne dans mon fichier point HD access.
+[03:28 -> 03:30] On va de se faire enlever ceci,
+[03:30 -> 03:34] ou tout simplement on va remettre indexes si on enlève par défaut,
+[03:35 -> 03:38] là encore en fonction des paramètres à page par défaut.
+[03:38 -> 03:42] Normalement, ici vous devriez si vous n'avez rien mis affiché également et de si,
+[03:42 -> 03:44] comme si y avait options all indexes,
+[03:44 -> 03:49] et ici j'ai préparé un autre fichier HD access pour vous montrer plus rapidement les commandes.
+[03:49 -> 03:54] On va en fait ici faire un type d'autantification qu'on appelle HDP Basique,
+[03:54 -> 03:57] le nom qui s'affichera les grans, ça sera mode pass, Rokie.
+[03:57 -> 04:01] Vous allez également le fichier d'autantification que l'on va utiliser,
+[04:01 -> 04:04] qui est un fichier non pas point HD access,
+[04:04 -> 04:06] mais HDP Basique WD pour Password,
+[04:06 -> 04:11] et on nous dit qu'il requiert un utilisateur valid pour continuer.
+[04:11 -> 04:13] On va donc sauver le guide ceci,
+[04:13 -> 04:16] mais si ici j'actuais à pas, je vous récertainement une erreur,
+[04:16 -> 04:19] parce qu'on a les fameux fichiers HD Password à créer d'abord.
+[04:19 -> 04:22] Du coup, on va le mettre lui aussi dans le même répertoire,
+[04:22 -> 04:26] on va faire un clic droit nouveau point HD PAS
+[04:26 -> 04:29] WD et que mettre dans ce fichier,
+[04:29 -> 04:33] et bien en fait, on va mettre une combinaison, un coup, identifiant et mode PAS.
+[04:33 -> 04:36] Mais pour cela, il faut créer déjà cette identifiant en este mode pass,
+[04:36 -> 04:39] ça serait un petit peu trop facile et peut sécuriser de mettre le mode pass en clair.
+[04:39 -> 04:44] On va donc avoir besoin d'abord de générer ce mode pass de le chiffrer et de l'indiquer dans ce fichier.
+[04:44 -> 04:47] Il y a plusieurs solutions pour le faire ici,
+[04:47 -> 04:50] on va passer la solution la plus simple, peut-être pas la plus sécurisée,
+[04:50 -> 04:54] mais en fait, un site en ligne permet de faire cela.
+[04:54 -> 05:00] Vous avez HD Access Tools, qui s'il ne permet de générer le fichier HD Password.
+[05:00 -> 05:03] Je vais créer un nom du utilisateur que je vais appeler,
+[05:03 -> 05:06] et je vais créer un mode passue, le trace sécurisé,
+[05:06 -> 05:07] que je vais également en poler test,
+[05:07 -> 05:10] surtout pour faire de votre côté bien entendu.
+[05:10 -> 05:12] Je clique ensuite sur coulier HD Password File,
+[05:12 -> 05:15] et vous voyez ici, le fameux mode pass chiffré qui s'affiche.
+[05:15 -> 05:19] On va copier tout cela, le mettre dans notre fichier HD Password.
+[05:19 -> 05:22] Je vais juste vérifier qu'il y a bien une seule ligne.
+[05:22 -> 05:25] On s'oblure ce fichier, je vérifie qu'il est bien créé.
+[05:25 -> 05:28] Vous voyez, on a fichier HD Access, le fichier HD Password.
+[05:28 -> 05:31] Je vais ensuite sur mon site, on va raffrocher la page,
+[05:31 -> 05:35] et vous voyez que cette fois-ci la page reste en suspens et nous indique
+[05:35 -> 05:38] qu'une authentification est en case avec mode passue-quise,
+[05:38 -> 05:42] qu'on avait écrit au par-avant dans le fichier.hxt,
+[05:42 -> 05:45] et puis si maintenant, un metton que je me trompe de mode passue,
+[05:45 -> 05:49] on va juste taper autre chose, et bien, on le dit que cela ne fonctionne pas.
+[05:49 -> 05:50] Vous ne pouvez pas accéder à la page.
+[05:50 -> 05:53] Pas contre, bien sûr, si je donne le bon mode passue,
+[05:53 -> 05:56] et si je ne me suis pas trompé, on arrive à accéder au dossier,
+[05:56 -> 05:58] mais vous voyez qu'ici il est en formelon,
+[05:58 -> 06:01] parce que je n'ai pas retiré le options all indexes,
+[06:01 -> 06:03] dont je parlais précédemment.
+[06:03 -> 06:08] Par défaut, c'était justement la verse, c'est comme si j'avais mis le moins indexi,
+[06:08 -> 06:11] si je ne le mets pas, ou donc par défaut, en tout cas sur mon site,
+[06:11 -> 06:13] un refus d'affichage des répertoires.
+[06:13 -> 06:17] Je dois donc explicitement mettre qu'on autogise la fichage,
+[06:17 -> 06:20] bien sûr, en dessous de Require Valide User,
+[06:20 -> 06:23] pour d'abord m'assurer qu'on est un utilisateur valid,
+[06:23 -> 06:26] et ensuite on affiche les répertoires.
+[06:26 -> 06:29] Je se regarde donc ce fichier, et je refraîchis la page,
+[06:29 -> 06:31] vous voyez que cette fois-ci ça fonctionne.
+[06:31 -> 06:36] De ce fait, seul les utilisateurs ayant un mot de passe
+[06:36 -> 06:39] et un nom du utilisateur valid pourront voir ce fichier,
+[06:39 -> 06:41] et de ce fait, on a un petit peu mieux sécurisé tout cela,
+[06:41 -> 06:44] car avec le Google, à qui on tombera pas dessus,
+[06:44 -> 06:47] et bien sûr, si on n'a pas le mot de passe, on ne tombera pas de manière générale,
+[06:47 -> 06:48] dessus, non plus.
+[06:48 -> 06:51] Voilà donc pour la première mesure de sécurité que vous pouvez mettre en place,
+[06:51 -> 06:56] je passe à la deuxième, qui est empêché le listing avec les fichiers robot.téctés.
+[06:56 -> 07:00] Mais là, il faut faire très attention, je vais vous expliquer pourquoi,
+[07:00 -> 07:03] tout d'abord, je vais me rendre sur, non pas ce site là,
+[07:03 -> 07:06] mais sur le fichier robot.txt que vous voyez,
+[07:06 -> 07:08] à la racine du site, le blog du hacker,
+[07:08 -> 07:11] les fichiers robot.txt sont en fait destinés aux moteurs de recherche,
+[07:11 -> 07:13] comme Google, Bing, etc.
+[07:13 -> 07:17] et vous avez des commandes un petit peu spécifiques à ce type de fichiers,
+[07:17 -> 07:21] notamment User Agent, qui cible le type de robot en question.
+[07:21 -> 07:23] On l'occurrence, les toil dits que tout le monde,
+[07:23 -> 07:25] tous les robots de recherche sont concernés.
+[07:25 -> 07:27] On pourrait tout simplement taper Google Bot,
+[07:27 -> 07:31] ou une importante qu'elle robot en fonction du nom qu'il porte,
+[07:31 -> 07:34] Google C Google Bot, par défaut on laisse étoile, c'est-à-dire tout le monde.
+[07:34 -> 07:40] Et on dit 10 à l'eau, c'est-à-dire qu'on n'autorise pas l'accès aux répertoires WP Admin.
+[07:40 -> 07:43] C'est les répertoires d'administration par défaut de WordPress.
+[07:43 -> 07:45] En l'occurrence, on dit aux moteurs de recherche,
+[07:45 -> 07:50] ne touchez pas ce dossier, c'est l'administration où vous n'avez pas de récupérer une seule de ces pages
+[07:50 -> 07:52] et de la fichier sur Google ou au Bing.
+[07:52 -> 07:54] Ensemble, ne vous en occupez pas,
+[07:54 -> 07:59] mais on nous dit en site en dessous, par contre, autoguisé AdminAjax.php.
+[07:59 -> 08:02] Vous pouvez donc jouer avec ces directives 10 à l'eau à l'eau,
+[08:02 -> 08:07] pour autoguiser ou interdire l'accès à des robots d'indexation,
+[08:07 -> 08:09] en fonction des divers répertoires répertoires et fichiers.
+[08:09 -> 08:11] On pourrait mettre une deuxième ligne 10 à l'eau à notre dossier,
+[08:11 -> 08:14] 10 à l'eau encore à notre dossier, etc.
+[08:14 -> 08:16] Si je m'appuie ici, vous pouvez l'ingérer,
+[08:16 -> 08:19] il ne savira pas qu'on choise dans le cadre de cette vidéo.
+[08:19 -> 08:23] Je vous mets également au sceau traditionnel le site robot-t-ilreté.com,
+[08:23 -> 08:27] qui vous explique tout cela comment fonctionne l'effichier robot-t-ilreté.
+[08:27 -> 08:31] Vous voyez ici que vous pouvez également dire que tous les robots d'indexation,
+[08:31 -> 08:34] en 10 à l'eau, rien, c'est-à-dire que tout est autoguisé.
+[08:34 -> 08:36] Vous avez plusieurs façons d'écrire, comme vous pouvez le constater.
+[08:36 -> 08:43] Et, alertement, vous pouvez dire que tout le monde se retrouve avec un accès interdit avec slash,
+[08:43 -> 08:44] ça veut dire tout le site.
+[08:44 -> 08:48] Si vous m'aitez ceci, votre site ne devrait donc plus apparaître du tout,
+[08:48 -> 08:49] ça ne m'autorise de recherche.
+[08:49 -> 08:51] Mais là, c'est là qu'à tout bien, m'ont attention.
+[08:51 -> 08:56] L'effichier robot-t-ilreté, et bien chacun est en fait libre ou non de le suivre,
+[08:56 -> 09:01] c'est-à-dire que si un robot d'indexation a décidé de s'en moquer totalement du robot-t-ilreté,
+[09:01 -> 09:05] et si Google venaient le faire demain, et bien tout vous répertoire apparaîtrons tout de même
+[09:05 -> 09:09] sur les moteurs de recherche, c'est pour cela que ce n'est pas du tout une sécurité,
+[09:09 -> 09:14] mais c'est plutôt quelque chose à voir comme une suggestion pour dire au robot-t-ilreté.
+[09:14 -> 09:19] Pour dire au robot-t-ilreté, cela ne vous intéresse pas, c'est pas la peine que vous vous en occupiez.
+[09:19 -> 09:23] Et en fait, il est encore plus ou disqué de mettre des répartois sensibles ici,
+[09:23 -> 09:26] parce que le fichier robot-t-ilreté en lui-même est accessible publiquement,
+[09:26 -> 09:30] c'est-à-dire que si, maintenant ici, j'avais caché un dossier privé, je sais pas trop quoi,
+[09:30 -> 09:34] et bien n'importe qui aurait pu tomber sur ce fichier robot-t-ilreté qui est un standard,
+[09:34 -> 09:39] et ainsi trouver mon dossier ce qui aurait eu l'effet inverse de celui voulu.
+[09:39 -> 09:43] Si je retourne ce site, vous pouvez également voir dans Meta Robot,
+[09:43 -> 09:48] il y a une autre façon de faire pour cacher une page HTML ou PHP.
+[09:48 -> 09:52] Des moteurs de recherche, c'est en incluant la balise Meta que vous voyez ici,
+[09:52 -> 09:58] Meta Name, robots, et on dit que le contenu de la page est en no-index, no-follow.
+[09:58 -> 10:04] Les moteurs de recherche ne dravenons pas indexer cette page et nous devons pas suivre les liens non plus.
+[10:04 -> 10:07] C'est un petit peu comme le robot-t-ex-t, mais c'est spécifique à une page web.
+[10:07 -> 10:10] Si par exemple vous avez justement une page d'administration,
+[10:10 -> 10:17] au lieu ici, de faire 10 allos pour WP-1, on aurait pu prendre chaque fichier un par un et mettre cette balise.
+[10:17 -> 10:21] Ça serait revenu à la même chose, bien sûr c'est plus facile de le faire directement ici,
+[10:21 -> 10:24] mais là encore la même remarque que je le disais précédemment,
+[10:24 -> 10:27] peut-être que Google va bien prendre en compte cette balise,
+[10:27 -> 10:30] mais d'autres moteurs de recherche pourront s'en manquer totalement,
+[10:30 -> 10:34] c'est pour cela que c'est une sécurité à prendre avec des pensettes, avec des guillemets.
+[10:34 -> 10:37] Mais toujours est-il que c'est toujours mieux que rien,
+[10:37 -> 10:40] et je dirais quand même que dans la grande majorité des cas,
+[10:40 -> 10:46] les moteurs de recherche suivent bien ce type de balise ou de directives que vous leur donnez.
+[10:46 -> 10:48] Donc ce n'est pas du tout quelque chose à jeter,
+[10:48 -> 10:51] c'est bien quelque chose à mettre en place sur vos sites quand même.
+[10:51 -> 10:55] Donc ça j'ai d'en parler, interterre l'indexation avec des balises meta,
+[10:55 -> 11:00] ensuite on a par rapport aux images, on peut supprimer les données exif des images.
+[11:00 -> 11:04] Pour cela je suis ici sur le fameux site exifredex.info
+[11:04 -> 11:08] qui permet de voir les méthadonnées exif des images,
+[11:08 -> 11:11] c'est-à-dire les données qui parlent de l'image en elle-même.
+[11:11 -> 11:14] Par exemple la taille d'une image, c'est d'une méthadonnée.
+[11:14 -> 11:16] L'auteur également, la description éventuelle,
+[11:16 -> 11:18] l'appareil photo utilisée également,
+[11:18 -> 11:21] mais aussi vous allez voir que d'autres données peuvent s'y trouver
+[11:21 -> 11:24] et qui sont un petit peu plus personnelles et un petit peu plus risqués,
+[11:24 -> 11:26] d'un point de vue reconnaissance.
+[11:26 -> 11:30] Pour cela j'ai trouvé une image par je ne sais qu'elle recherche sur internet,
+[11:30 -> 11:33] qui se présente si vous voyez que c'est une photo d'un bateau,
+[11:33 -> 11:35] à Ibiza, rien de particulier,
+[11:35 -> 11:37] si ce n'est que ça nous donne envie de partir en vacances,
+[11:37 -> 11:40] et je vais le mettre ici dans URL.
+[11:40 -> 11:48] On va dire qu'on n'est pas un robot et on clique sur View Image Data.
+[11:48 -> 11:51] Et puis, voyez ce qui s'affiche,
+[11:51 -> 11:55] il y a tout d'abord ici on lui dit que la caméra qui a pris cette photo,
+[11:55 -> 11:58] c'est un iPhone 4, on donne déjà une précieuse information,
+[11:58 -> 12:02] on lui dit également qu'elle a été prise de le 4 septembre 2011,
+[12:02 -> 12:04] on nous donne même la latitude et la longitude,
+[12:04 -> 12:07] c'est à dire que techniquement on peut voir précisément
+[12:07 -> 12:11] où a été prise cette photo, vous voyez que si je tape juste les corps donnés dans Google,
+[12:11 -> 12:16] on voit que la photo a été prise très précisément à 7 endroits.
+[12:16 -> 12:23] Et vous voyez ici sur la photo notamment que ça y ressemble du moins ici à gauche de l'écran.
+[12:23 -> 12:25] On trouve bien sûr la taille et d'autres informations,
+[12:25 -> 12:28] quand une fois ici appel à iPhone 2011, etc.
+[12:28 -> 12:30] Il n'y a pas eu de flash utilisé.
+[12:30 -> 12:33] Bref ce sont ces fameuses métadonnées exif,
+[12:33 -> 12:38] qui n'était encore que très peu connus, voire totalement inconnus il y a quelques années.
+[12:38 -> 12:41] Et pourtant beaucoup d'informations se trouvent à présent sur Internet,
+[12:41 -> 12:44] cachées dans des images que l'on partage ici et là sur les réseaux sociaux,
+[12:44 -> 12:48] sur des blogs, des forums, mais qui en fait contiennent des informations précis
+[12:48 -> 12:51] sur une entrepropre géolocalisation,
+[12:51 -> 12:54] c'est une entrepropre localisation et sur l'appareil qui a été pris,
+[12:54 -> 12:56] ce qui peut bien entendu être problématique
+[12:56 -> 13:00] et ça ne mettons pas qu'on se retrouve à l'avenir avec un moteur de recherche,
+[13:00 -> 13:03] un petit peu de type Chaudin, mais pour les métadonnées des images,
+[13:03 -> 13:07] c'est pour cela qu'il faut faire très attention aux images même qu'on publie en ligne
+[13:07 -> 13:12] et vous avez également des services qui permettent de supprimer par des fautes toutes les métadonnées.
+[13:12 -> 13:17] Afin de vous assurer que aucune information privée ne se trouve à vos images,
+[13:17 -> 13:20] je vous donne également le lien en ressources additionnelles.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans les précédents de vidéos, nous avons vu comment fonctionne le Google hacking et comment fonctionne divers d'autres sites, nous permettant de récupérer des informations personnelles et privées qu'on aurait laissé, s'échapper à un vôtre entièrement ou même sur internet. Mais n'en avons pas encore parlé des façons de sang protégées concrètement. Je vais donc en parler dans cette vidéo, en prenant en compte, bien sûr, le Google hacking, mais également de façon plus générale, les divers autres sites web. Et en parlant de général, justement une note générale par rapport à tout cela, on le dit toujours, ce qui ne devrait pas être sur internet, ce qui ne devrait pas être visi par tout le monde dans la rue, ne devrait tout simplement pas se trouver sur internet, c'est la solution la plus simple, la plus facile à mettre en place pour éviter tout ceci, même si forcément c'est facile à dire, mais pas toujours facile à faire, surtout lorsqu'on ne fait pas exprès ou lorsqu'on n'a pas le choix de fournir des informations personnelles sur internet. On va donc ici se baser sur un côté préventif, où l'on va voir comment mettre en place divers ce mesure de sécurité, afin de protéger nos divers documents, nos divers se donner du Google hacking et autres méthodes associées. On commence par la première mesure qui est d'empêcher le listing des répertoires, avec notamment le fichier HT-AXS, pour cela, je me basse sur ce cours sur ce salaire web à Pâche, si vous avez un autre salaire web, il faudra adapter les explications, mais il y a, bien sûr, des alternatives en fonction des différents serveurs. A part chez le plus populaire, c'est pour cela que je parlerai juste de celui-ci. Et pour donc revenir sur un exemple précédent, vous voyez ici la page interdit, où on avait notre fameux document privé.txt qui s'affichait, parce que dans le dossier du serveur web, ici vous voyez interdit, on avait mis notre document privé sans aucune autre protection additionnelle, et de ce fait n'importe qui pouvait retrouver ce document à l'aide du Google hacking. Comment on fait donc pour protéger cela, pour éviter que ce fichier se trouve accessible partout, vous voyez ici, j'ai déjà mis un fichier point HT-AXS dans le même répertoire. Là encore, on se basse sur A Pâche uniquement, on va supposer que le fichier HT-AXS est bien configuré, qui est prise en charge par A Pâche, qui n'y a pas d'autres configurations plus générales. Là encore, si vous avez des questions plus techniques, n'hésitez pas à me les poser. Je vais les garder des explications simples dans la vidéo, et le fichier HT-AXS, je les ai ici, vous voyez qu'il contient tout simplement, options all indexes, qui veut dire que on autogise l'indexage par les moteurs de recherche des fichiers présents dans les dossiers interdits, d'où le fait qu'on peut ensuite le retrouver avec le Google hacking. Mais heureusement pour nous, A Pâche du moins les développeurs ont prévu le coup, et on peut en fait ici mettre un tirer devant indexes pour dire que cette fois-ci on refuse l'indexage, c'est à dire l'affichage en fait du dédocument ou des dossiers qui se trouvent dans ce dossier interdit. Je vais donc se regarder ce fichier, et on va présenter un rafraîchage à la page, et puis regarder ce qui se passe. Cette fois-ci on a un 403, Fortbidden, vous n'avez pas la permission d'accéder aux fichiers interdit. Ça, c'est le principe de base pour protéger des dossiers d'un site web, et notamment d'éviter qu'il se retrouve accessible via une recherche sur Google. Mais là vous voyez qu'il y a un problème qui se pose, c'est que si vous voulez accéder à votre propre fichier, vous aussi, vous serez exclu et du coup vous perdez un petit peu l'utilité de cela, si jamais c'était votre but d'accéder ensuite à votre document via ce type d'ocier. Du coup, au revoir pour nous, il y a une autre alternative, c'est de créer une sorte de mini-sytemme de compte avec un accès par mode pass. Pour cela, je retourne dans mon fichier point HD access. On va de se faire enlever ceci, ou tout simplement on va remettre indexes si on enlève par défaut, là encore en fonction des paramètres à page par défaut. Normalement, ici vous devriez si vous n'avez rien mis affiché également et de si, comme si y avait options all indexes, et ici j'ai préparé un autre fichier HD access pour vous montrer plus rapidement les commandes. On va en fait ici faire un type d'autantification qu'on appelle HDP Basique, le nom qui s'affichera les grans, ça sera mode pass, Rokie. Vous allez également le fichier d'autantification que l'on va utiliser, qui est un fichier non pas point HD access, mais HDP Basique WD pour Password, et on nous dit qu'il requiert un utilisateur valid pour continuer. On va donc sauver le guide ceci, mais si ici j'actuais à pas, je vous récertainement une erreur, parce qu'on a les fameux fichiers HD Password à créer d'abord. Du coup, on va le mettre lui aussi dans le même répertoire, on va faire un clic droit nouveau point HD PAS WD et que mettre dans ce fichier, et bien en fait, on va mettre une combinaison, un coup, identifiant et mode PAS. Mais pour cela, il faut créer déjà cette identifiant en este mode pass, ça serait un petit peu trop facile et peut sécuriser de mettre le mode pass en clair. On va donc avoir besoin d'abord de générer ce mode pass de le chiffrer et de l'indiquer dans ce fichier. Il y a plusieurs solutions pour le faire ici, on va passer la solution la plus simple, peut-être pas la plus sécurisée, mais en fait, un site en ligne permet de faire cela. Vous avez HD Access Tools, qui s'il ne permet de générer le fichier HD Password. Je vais créer un nom du utilisateur que je vais appeler, et je vais créer un mode passue, le trace sécurisé, que je vais également en poler test, surtout pour faire de votre côté bien entendu. Je clique ensuite sur coulier HD Password File, et vous voyez ici, le fameux mode pass chiffré qui s'affiche. On va copier tout cela, le mettre dans notre fichier HD Password. Je vais juste vérifier qu'il y a bien une seule ligne. On s'oblure ce fichier, je vérifie qu'il est bien créé. Vous voyez, on a fichier HD Access, le fichier HD Password. Je vais ensuite sur mon site, on va raffrocher la page, et vous voyez que cette fois-ci la page reste en suspens et nous indique qu'une authentification est en case avec mode passue-quise, qu'on avait écrit au par-avant dans le fichier.hxt, et puis si maintenant, un metton que je me trompe de mode passue, on va juste taper autre chose, et bien, on le dit que cela ne fonctionne pas. Vous ne pouvez pas accéder à la page. Pas contre, bien sûr, si je donne le bon mode passue, et si je ne me suis pas trompé, on arrive à accéder au dossier, mais vous voyez qu'ici il est en formelon, parce que je n'ai pas retiré le options all indexes, dont je parlais précédemment. Par défaut, c'était justement la verse, c'est comme si j'avais mis le moins indexi, si je ne le mets pas, ou donc par défaut, en tout cas sur mon site, un refus d'affichage des répertoires. Je dois donc explicitement mettre qu'on autogise la fichage, bien sûr, en dessous de Require Valide User, pour d'abord m'assurer qu'on est un utilisateur valid, et ensuite on affiche les répertoires. Je se regarde donc ce fichier, et je refraîchis la page, vous voyez que cette fois-ci ça fonctionne. De ce fait, seul les utilisateurs ayant un mot de passe et un nom du utilisateur valid pourront voir ce fichier, et de ce fait, on a un petit peu mieux sécurisé tout cela, car avec le Google, à qui on tombera pas dessus, et bien sûr, si on n'a pas le mot de passe, on ne tombera pas de manière générale, dessus, non plus. Voilà donc pour la première mesure de sécurité que vous pouvez mettre en place, je passe à la deuxième, qui est empêché le listing avec les fichiers robot.téctés. Mais là, il faut faire très attention, je vais vous expliquer pourquoi, tout d'abord, je vais me rendre sur, non pas ce site là, mais sur le fichier robot.txt que vous voyez, à la racine du site, le blog du hacker, les fichiers robot.txt sont en fait destinés aux moteurs de recherche, comme Google, Bing, etc. et vous avez des commandes un petit peu spécifiques à ce type de fichiers, notamment User Agent, qui cible le type de robot en question. On l'occurrence, les toil dits que tout le monde, tous les robots de recherche sont concernés. On pourrait tout simplement taper Google Bot, ou une importante qu'elle robot en fonction du nom qu'il porte, Google C Google Bot, par défaut on laisse étoile, c'est-à-dire tout le monde. Et on dit 10 à l'eau, c'est-à-dire qu'on n'autorise pas l'accès aux répertoires WP Admin. C'est les répertoires d'administration par défaut de WordPress. En l'occurrence, on dit aux moteurs de recherche, ne touchez pas ce dossier, c'est l'administration où vous n'avez pas de récupérer une seule de ces pages et de la fichier sur Google ou au Bing. Ensemble, ne vous en occupez pas, mais on nous dit en site en dessous, par contre, autoguisé AdminAjax.php. Vous pouvez donc jouer avec ces directives 10 à l'eau à l'eau, pour autoguiser ou interdire l'accès à des robots d'indexation, en fonction des divers répertoires répertoires et fichiers. On pourrait mettre une deuxième ligne 10 à l'eau à notre dossier, 10 à l'eau encore à notre dossier, etc. Si je m'appuie ici, vous pouvez l'ingérer, il ne savira pas qu'on choise dans le cadre de cette vidéo. Je vous mets également au sceau traditionnel le site robot-t-ilreté.com, qui vous explique tout cela comment fonctionne l'effichier robot-t-ilreté. Vous voyez ici que vous pouvez également dire que tous les robots d'indexation, en 10 à l'eau, rien, c'est-à-dire que tout est autoguisé. Vous avez plusieurs façons d'écrire, comme vous pouvez le constater. Et, alertement, vous pouvez dire que tout le monde se retrouve avec un accès interdit avec slash, ça veut dire tout le site. Si vous m'aitez ceci, votre site ne devrait donc plus apparaître du tout, ça ne m'autorise de recherche. Mais là, c'est là qu'à tout bien, m'ont attention. L'effichier robot-t-ilreté, et bien chacun est en fait libre ou non de le suivre, c'est-à-dire que si un robot d'indexation a décidé de s'en moquer totalement du robot-t-ilreté, et si Google venaient le faire demain, et bien tout vous répertoire apparaîtrons tout de même sur les moteurs de recherche, c'est pour cela que ce n'est pas du tout une sécurité, mais c'est plutôt quelque chose à voir comme une suggestion pour dire au robot-t-ilreté. Pour dire au robot-t-ilreté, cela ne vous intéresse pas, c'est pas la peine que vous vous en occupiez. Et en fait, il est encore plus ou disqué de mettre des répartois sensibles ici, parce que le fichier robot-t-ilreté en lui-même est accessible publiquement, c'est-à-dire que si, maintenant ici, j'avais caché un dossier privé, je sais pas trop quoi, et bien n'importe qui aurait pu tomber sur ce fichier robot-t-ilreté qui est un standard, et ainsi trouver mon dossier ce qui aurait eu l'effet inverse de celui voulu. Si je retourne ce site, vous pouvez également voir dans Meta Robot, il y a une autre façon de faire pour cacher une page HTML ou PHP. Des moteurs de recherche, c'est en incluant la balise Meta que vous voyez ici, Meta Name, robots, et on dit que le contenu de la page est en no-index, no-follow. Les moteurs de recherche ne dravenons pas indexer cette page et nous devons pas suivre les liens non plus. C'est un petit peu comme le robot-t-ex-t, mais c'est spécifique à une page web. Si par exemple vous avez justement une page d'administration, au lieu ici, de faire 10 allos pour WP-1, on aurait pu prendre chaque fichier un par un et mettre cette balise. Ça serait revenu à la même chose, bien sûr c'est plus facile de le faire directement ici, mais là encore la même remarque que je le disais précédemment, peut-être que Google va bien prendre en compte cette balise, mais d'autres moteurs de recherche pourront s'en manquer totalement, c'est pour cela que c'est une sécurité à prendre avec des pensettes, avec des guillemets. Mais toujours est-il que c'est toujours mieux que rien, et je dirais quand même que dans la grande majorité des cas, les moteurs de recherche suivent bien ce type de balise ou de directives que vous leur donnez. Donc ce n'est pas du tout quelque chose à jeter, c'est bien quelque chose à mettre en place sur vos sites quand même. Donc ça j'ai d'en parler, interterre l'indexation avec des balises meta, ensuite on a par rapport aux images, on peut supprimer les données exif des images. Pour cela je suis ici sur le fameux site exifredex.info qui permet de voir les méthadonnées exif des images, c'est-à-dire les données qui parlent de l'image en elle-même. Par exemple la taille d'une image, c'est d'une méthadonnée. L'auteur également, la description éventuelle, l'appareil photo utilisée également, mais aussi vous allez voir que d'autres données peuvent s'y trouver et qui sont un petit peu plus personnelles et un petit peu plus risqués, d'un point de vue reconnaissance. Pour cela j'ai trouvé une image par je ne sais qu'elle recherche sur internet, qui se présente si vous voyez que c'est une photo d'un bateau, à Ibiza, rien de particulier, si ce n'est que ça nous donne envie de partir en vacances, et je vais le mettre ici dans URL. On va dire qu'on n'est pas un robot et on clique sur View Image Data. Et puis, voyez ce qui s'affiche, il y a tout d'abord ici on lui dit que la caméra qui a pris cette photo, c'est un iPhone 4, on donne déjà une précieuse information, on lui dit également qu'elle a été prise de le 4 septembre 2011, on nous donne même la latitude et la longitude, c'est à dire que techniquement on peut voir précisément où a été prise cette photo, vous voyez que si je tape juste les corps donnés dans Google, on voit que la photo a été prise très précisément à 7 endroits. Et vous voyez ici sur la photo notamment que ça y ressemble du moins ici à gauche de l'écran. On trouve bien sûr la taille et d'autres informations, quand une fois ici appel à iPhone 2011, etc. Il n'y a pas eu de flash utilisé. Bref ce sont ces fameuses métadonnées exif, qui n'était encore que très peu connus, voire totalement inconnus il y a quelques années. Et pourtant beaucoup d'informations se trouvent à présent sur Internet, cachées dans des images que l'on partage ici et là sur les réseaux sociaux, sur des blogs, des forums, mais qui en fait contiennent des informations précis sur une entrepropre géolocalisation, c'est une entrepropre localisation et sur l'appareil qui a été pris, ce qui peut bien entendu être problématique et ça ne mettons pas qu'on se retrouve à l'avenir avec un moteur de recherche, un petit peu de type Chaudin, mais pour les métadonnées des images, c'est pour cela qu'il faut faire très attention aux images même qu'on publie en ligne et vous avez également des services qui permettent de supprimer par des fautes toutes les métadonnées. Afin de vous assurer que aucune information privée ne se trouve à vos images, je vous donne également le lien en ressources additionnelles.

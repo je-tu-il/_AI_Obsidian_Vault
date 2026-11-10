@@ -1,0 +1,868 @@
+1
+00:00:00,000 --> 00:00:01,000
+Bien.
+
+2
+00:00:01,000 --> 00:00:07,000
+On enchaîne cette vidéo en faisant directement suite à ce qu'on a vu dans la vidéo précédente avec la
+
+3
+00:00:07,000 --> 00:00:10,000
+commande nmap que j'ai reprise ici.
+
+4
+00:00:10,000 --> 00:00:11,000
+Pour rappel, Gemma machine.
+
+5
+00:00:11,000 --> 00:00:12,000
+Méthode employée.
+
+6
+00:00:12,000 --> 00:00:15,000
+Table de lancer avec l'adresse IP chez moi.
+
+7
+00:00:15,000 --> 00:00:18,000
+192 168 zéro 27.
+
+8
+00:00:18,000 --> 00:00:19,000
+Et alors?
+
+9
+00:00:19,000 --> 00:00:26,000
+Pour l'exemple, je vais reprendre un tiré SV qui pour rappel liste les services et leurs versions et
+
+10
+00:00:26,000 --> 00:00:31,000
+on va donc se baser là dessus pour maintenant mettre un moyen de sécurisation.
+
+11
+00:00:31,000 --> 00:00:38,000
+Voir un peu comment fonctionnent les pare feu pour se protéger entre guillemets de ce type de scan.
+
+12
+00:00:38,000 --> 00:00:39,000
+Avec nmap.
+
+13
+00:00:40,000 --> 00:00:45,000
+Alors c'est peut être pas trop adapté parce que meta ce portable est fait exprès pour qu'on puisse l'attaquer,
+
+14
+00:00:45,000 --> 00:00:51,000
+mais pour le coup c'est aussi pratique pour justement voir comment est ce qu'on sécuriserait ce type
+
+15
+00:00:51,000 --> 00:00:52,000
+de système faillible.
+
+16
+00:00:52,000 --> 00:00:53,000
+Bien donc.
+
+17
+00:00:53,000 --> 00:00:55,000
+Je reviens donc sur cette commande.
+
+18
+00:00:55,000 --> 00:00:59,000
+Ou pour rappel vous aviez les ports ouverts vous que l'on voit ici.
+
+19
+00:00:59,000 --> 00:01:03,000
+Les états donc tous ouverts, les services en question et les versions en question.
+
+20
+00:01:04,000 --> 00:01:09,000
+Maintenant, imaginons que nous sommes l'auteur de ce site, de ce serveur méta portable et que l'on
+
+21
+00:01:09,000 --> 00:01:13,000
+souhaite se protéger contre ce type de scan.
+
+22
+00:01:13,000 --> 00:01:14,000
+Alors comment est ce qu'on va faire?
+
+23
+00:01:14,000 --> 00:01:20,000
+Eh bien, il faut savoir que sous Linux sur lequel est basé meta stratégie Bell, il y a un parefeu
+
+24
+00:01:21,000 --> 00:01:23,000
+qui s'appelle Netfilter.
+
+25
+00:01:23,000 --> 00:01:27,000
+Ce parefeu, on peut le configurer à travers différents outils.
+
+26
+00:01:27,000 --> 00:01:32,000
+Et l'outil le plus connu et le plus souple pour faire cela s'appelle iptables.
+
+27
+00:01:32,000 --> 00:01:39,000
+Avec un S à la fin on peut faire tirer grand L pour lister les règles iptables.
+
+28
+00:01:39,000 --> 00:01:40,000
+Donc par rapport au pare feu.
+
+29
+00:01:40,000 --> 00:01:41,000
+Et alors?
+
+30
+00:01:41,000 --> 00:01:44,000
+Bien sûr, ça y est, ça commence mal parce qu'il nous dit je ne peux pas vous ouvrir ça.
+
+31
+00:01:44,000 --> 00:01:46,000
+Il y a un problème de permissions.
+
+32
+00:01:46,000 --> 00:01:47,000
+Là c'est classique.
+
+33
+00:01:47,000 --> 00:01:52,000
+Sous Linux, c'est parce qu'il nous faut la commande sudo pour exécuter la commande iptables en tant
+
+34
+00:01:52,000 --> 00:01:53,000
+qu'administrateur.
+
+35
+00:01:53,000 --> 00:01:54,000
+On fait donc sudo.
+
+36
+00:01:54,000 --> 00:01:57,000
+Soit on retape la commande, soit on lui dit point d'exclamation.
+
+37
+00:01:57,000 --> 00:02:01,000
+Pour information, un petit peu comme si on criait sur le système, on le dit, on veut ça avec sudo.
+
+38
+00:02:01,000 --> 00:02:05,000
+Il en fait les double point d'exclamation vont reprendre la commande précédente.
+
+39
+00:02:05,000 --> 00:02:06,000
+Donc iptables.
+
+40
+00:02:07,000 --> 00:02:10,000
+Vous voyez qu'ici il a écrit juste en dessous iptables.
+
+41
+00:02:10,000 --> 00:02:12,000
+Tiré grand L et donc on redonne le mot de passe.
+
+42
+00:02:12,000 --> 00:02:14,000
+MSF Admin.
+
+43
+00:02:14,000 --> 00:02:16,000
+Et voici donc ce que je voulais vous montrer.
+
+44
+00:02:16,000 --> 00:02:24,000
+Vous voyez ici qu'on a trois chaines la chaîne Input d'entrée, la chaîne Forward qui permet de rediriger
+
+45
+00:02:24,000 --> 00:02:29,000
+les requêtes et la chaine Output qui est en fait la chaine de sortie.
+
+46
+00:02:29,000 --> 00:02:32,000
+Effectivement le parefeu, on peut le voir avec ces trois points là ou on en a.
+
+47
+00:02:33,000 --> 00:02:38,000
+Les connexions entrantes, les connexions sortantes et les connexions qui sont juste passées par le
+
+48
+00:02:38,000 --> 00:02:39,000
+système.
+
+49
+00:02:39,000 --> 00:02:40,000
+Et on a par défaut.
+
+50
+00:02:40,000 --> 00:02:44,000
+Vous voyez policy la politique appliquée qui est accepte, accepte, accepte.
+
+51
+00:02:44,000 --> 00:02:46,000
+On accepte donc tout par défaut.
+
+52
+00:02:46,000 --> 00:02:50,000
+En somme, le parefeu n'est pas actif, il accepte toutes les informations.
+
+53
+00:02:50,000 --> 00:02:51,000
+OK très bien.
+
+54
+00:02:51,000 --> 00:02:58,000
+Donc ce qu'on va faire maintenant c'est que soit on peut configurer ce parefeu netfilter avec iptables
+
+55
+00:02:58,000 --> 00:03:01,000
+directement, soit on peut utiliser des alternatives.
+
+56
+00:03:01,000 --> 00:03:06,000
+Alors juste pour vous parler d'IP stable, il faut savoir que je vous joins ici un fichier pare feu
+
+57
+00:03:07,000 --> 00:03:13,000
+sh que vous commentez et que vous pouvez directement utiliser sur un serveur en production qui va bien
+
+58
+00:03:13,000 --> 00:03:20,000
+sûr adapter mais qui va ouvrir et fermer les bons ports et tout faire correctement.
+
+59
+00:03:21,000 --> 00:03:24,000
+Ce script là, vous pouvez l'héberger sur votre serveur.
+
+60
+00:03:24,000 --> 00:03:32,000
+Pare feu ssh et puis taper ensuite point slash pare feu pwd sh.
+
+61
+00:03:32,000 --> 00:03:35,000
+Appuyez sur Entrée et puis ça va automatiquement le faire ici.
+
+62
+00:03:35,000 --> 00:03:36,000
+J'ai pas le faire.
+
+63
+00:03:36,000 --> 00:03:39,000
+C'est vraiment juste pour la démonstration et pour vous donner quelque chose sous la main.
+
+64
+00:03:39,000 --> 00:03:43,000
+Je ne vais pas non plus passer mon temps dessus parce qu'on va voir une alternative beaucoup plus facile
+
+65
+00:03:43,000 --> 00:03:43,000
+d'utilisation.
+
+66
+00:03:44,000 --> 00:03:49,000
+En effet, vous voyez que Iptables c'est plutôt de la grosse configuration assez précise qui demande
+
+67
+00:03:49,000 --> 00:03:50,000
+des connaissances.
+
+68
+00:03:50,000 --> 00:03:55,000
+On a notamment plusieurs tables avec tirettes et la table filter nat mangel.
+
+69
+00:03:55,000 --> 00:03:59,000
+On fait tirer f pour tout mettre a zéro, tirer x pour tout supprimer.
+
+70
+00:03:59,000 --> 00:04:03,000
+Après vous voyez qu'on en niveau le input forward output on bloque tout par défaut.
+
+71
+00:04:03,000 --> 00:04:07,000
+Ça c'est souvent comme ça qu'on configure les pare feu, on bloque tout par défaut.
+
+72
+00:04:08,000 --> 00:04:10,000
+L'inverse donc de ce qu'on vient de voir avant ou tout était accepté.
+
+73
+00:04:10,000 --> 00:04:16,000
+On aurait tout bloqué ici, donc plus aucune connexion possible et ensuite on accepte ceux de ceux dont
+
+74
+00:04:16,000 --> 00:04:18,000
+on a besoin, tout simplement.
+
+75
+00:04:18,000 --> 00:04:24,000
+Et si on voyait qu'on peut aussi se protéger contre d'éventuels scans, par exemple de vulnérabilité?
+
+76
+00:04:25,000 --> 00:04:34,000
+On on autorise ici le ping ICMP, donc on le dit en entrée, le protocole ICMP, on l'accepte en sortie
+
+77
+00:04:34,000 --> 00:04:36,000
+également, on l'accepte.
+
+78
+00:04:36,000 --> 00:04:43,000
+On a ssh, DNS, HTTPS, ftp, bref, on prend tous les ports classiques, on les autorise.
+
+79
+00:04:43,000 --> 00:04:47,000
+Et puis je vous ai donné un petit reste ici si jamais vous avez besoin pour restaurer, pour sauvegarder
+
+80
+00:04:47,000 --> 00:04:50,000
+les règles, et cetera Là encore une fois, ça, vous n'avez pas besoin de le savoir.
+
+81
+00:04:50,000 --> 00:04:55,000
+Pour l'instant, c'est de l'administration réseau assez pointilleuse.
+
+82
+00:04:55,000 --> 00:04:59,000
+Parce qu'en fait on en alternative plus simple d'utilisation qui est une FW.
+
+83
+00:05:00,000 --> 00:05:04,000
+Je vais revenir dans Metal Flight, hubble uhf w.
+
+84
+00:05:04,000 --> 00:05:08,000
+C'est ça vient de Young complicated firewall justement.
+
+85
+00:05:08,000 --> 00:05:11,000
+Pare feu, nom compliqué ou auquel on a retiré la complication.
+
+86
+00:05:12,000 --> 00:05:13,000
+Il faut bien suivre le principe.
+
+87
+00:05:13,000 --> 00:05:14,000
+On en a netfilter.
+
+88
+00:05:14,000 --> 00:05:15,000
+Le pare feu.
+
+89
+00:05:15,000 --> 00:05:17,000
+On a iptables que l'on vient de voir.
+
+90
+00:05:17,000 --> 00:05:21,000
+Qui permet d'utiliser de gérer le pare feu netfilter.
+
+91
+00:05:21,000 --> 00:05:27,000
+Et encore au dessus de iptables, on a eu FW qui s'écrit comme ca uhf w et qui permet de gérer iptables
+
+92
+00:05:27,000 --> 00:05:30,000
+encore plus facilement que ce que je viens de vous montrer.
+
+93
+00:05:31,000 --> 00:05:36,000
+Alors on tape uv w espace status status comme ca?
+
+94
+00:05:37,000 --> 00:05:41,000
+Pour avoir le statut du pare feu, il est possible qu'il nous demande d'utiliser sudo.
+
+95
+00:05:41,000 --> 00:05:41,000
+On va voir.
+
+96
+00:05:42,000 --> 00:05:45,000
+Vous voyez qu'il nous dit vous devez être root pour lancer ce script.
+
+97
+00:05:45,000 --> 00:05:47,000
+On refait donc sudo hop!
+
+98
+00:05:47,000 --> 00:05:49,000
+Et puis il nous dit firewall not loaded.
+
+99
+00:05:50,000 --> 00:05:51,000
+Le pare feu n'est pas chargé.
+
+100
+00:05:51,000 --> 00:05:52,000
+Effectivement, c'est ce qu'on a vu.
+
+101
+00:05:52,000 --> 00:05:54,000
+Tout est accepté par défaut.
+
+102
+00:05:54,000 --> 00:05:56,000
+Donc ce qu'on va faire c'est.
+
+103
+00:05:56,000 --> 00:05:57,000
+UF.
+
+104
+00:05:57,000 --> 00:05:59,000
+Du coup, je n'ai plus oublier studio cette fois ci.
+
+105
+00:05:59,000 --> 00:05:59,000
+Sudo?
+
+106
+00:05:59,000 --> 00:06:00,000
+UFS.
+
+107
+00:06:00,000 --> 00:06:02,000
+W et on dit enable.
+
+108
+00:06:02,000 --> 00:06:03,000
+On active u?
+
+109
+00:06:03,000 --> 00:06:04,000
+FW.
+
+110
+00:06:04,000 --> 00:06:05,000
+On fait entrée.
+
+111
+00:06:06,000 --> 00:06:06,000
+Il nous dit OK.
+
+112
+00:06:06,000 --> 00:06:08,000
+Le pare feu est démarré.
+
+113
+00:06:08,000 --> 00:06:10,000
+Il est actif au redémarrage du système.
+
+114
+00:06:10,000 --> 00:06:15,000
+En effet, lorsque l'on va redémarrer notre machine, et bien le pare feu gardera en mémoire ces règles.
+
+115
+00:06:15,000 --> 00:06:18,000
+Ce qui n'est pas forcément le cas avec iptables.
+
+116
+00:06:18,000 --> 00:06:22,000
+OK, donc on va remonter ici dans huit FW status.
+
+117
+00:06:22,000 --> 00:06:24,000
+Et voyez qui nous dit c'est chargé.
+
+118
+00:06:25,000 --> 00:06:29,000
+Alors on peut également refaire un iptables tty réel pour voir ce qu'il s'est passé du coup.
+
+119
+00:06:29,000 --> 00:06:32,000
+Et là, vous voyez qu'on a beaucoup plus de règles qui viennent juste de s'ajouter.
+
+120
+00:06:32,000 --> 00:06:35,000
+Ce sont des règles par défaut qui ont été entrées.
+
+121
+00:06:36,000 --> 00:06:42,000
+Alors on peut remonter un peu ici dans l'interface avec shift et la petite flèche.
+
+122
+00:06:42,000 --> 00:06:48,000
+Page up, page de haut en français ou page down et vous pouvez voir ce qui a été rajouté.
+
+123
+00:06:48,000 --> 00:06:50,000
+Pour l'instant c'est toujours un petit peu du chinois.
+
+124
+00:06:50,000 --> 00:06:52,000
+Je vous avais dit que pour iptables on ne va pas forcément s'en occuper.
+
+125
+00:06:53,000 --> 00:06:57,000
+Je vais faire un contrôle L pour nettoyer tout ça et ce qu'on va faire c'est qu'on va reprendre ici
+
+126
+00:06:57,000 --> 00:07:03,000
+dans Kali notre scan, la même commande et on va voir quelle est la différence cette fois ci par rapport
+
+127
+00:07:03,000 --> 00:07:07,000
+à l'activation du pare feu huit FW sous meta portable.
+
+128
+00:07:08,000 --> 00:07:11,000
+Et regardez bien ce qui s'affiche et bien plus rien.
+
+129
+00:07:11,000 --> 00:07:17,000
+Il nous dit tous les 1000 1000 ports par défaut qui ont été scannés sur l'adresse IP des méta ce potable
+
+130
+00:07:17,000 --> 00:07:25,000
+sont filtrés, c'est à dire que le pare feu a bel et bien agit et il nous a empêché de voir toutes les
+
+131
+00:07:25,000 --> 00:07:27,000
+informations que l'on a vu précédemment.
+
+132
+00:07:28,000 --> 00:07:32,000
+Ça c'est bien, mais maintenant ça veut dire aussi qu'on a un peu du mal à joindre notre machine méta
+
+133
+00:07:32,000 --> 00:07:33,000
+exploitable.
+
+134
+00:07:37,000 --> 00:07:40,000
+Si maintenant j'essaye de faire un ping par exemple, alors ça ça fonctionne encore parce que le parefeu
+
+135
+00:07:40,000 --> 00:07:41,000
+la activez.
+
+136
+00:07:41,000 --> 00:07:44,000
+Mais il y a des choses que l'on ne pourrait plus joindre.
+
+137
+00:07:45,000 --> 00:07:51,000
+Par exemple, on va essayer de joindre le serveur web avec la commande curl crc url et on va faire HTTP
+
+138
+00:07:51,000 --> 00:07:52,000
+2.7.
+
+139
+00:07:52,000 --> 00:07:55,000
+La plage 192.168 point 0.27.
+
+140
+00:07:56,000 --> 00:08:00,000
+Donc on va essayer de joindre le site web en fin de compte qui est hébergé sur méta portable.
+
+141
+00:08:01,000 --> 00:08:04,000
+Si il y en a un et une, il y en a un parce qu'on avait le port 80 qui était ouvert.
+
+142
+00:08:05,000 --> 00:08:11,000
+Mais comme vous le voyez, il est à présent protégé par le pare feu et donc on n'arrive plus à joindre
+
+143
+00:08:11,000 --> 00:08:12,000
+quoi que ce soit.
+
+144
+00:08:13,000 --> 00:08:16,000
+Hormis le ping que l'on vient de voir, ça n'est pas grave.
+
+145
+00:08:16,000 --> 00:08:19,000
+On va du coup réouvrir un petit peu ce qu'il faut.
+
+146
+00:08:19,000 --> 00:08:24,000
+On retourne dans méta ce portable et là on peut faire une FW.
+
+147
+00:08:24,000 --> 00:08:26,000
+Donc comment on fait pour autoriser quelque chose?
+
+148
+00:08:26,000 --> 00:08:33,000
+Eh bien en anglais c'est a on autorise et là on peut lui donner par exemple un port, le port 80 http.
+
+149
+00:08:33,000 --> 00:08:37,000
+On peut lui donner aussi le protocole HTTP directement.
+
+150
+00:08:37,000 --> 00:08:39,000
+On peut éventuellement lui donner un nom de service.
+
+151
+00:08:39,000 --> 00:08:44,000
+Alors je crois que c'était le serveur web apache qu'on pourrait par exemple donner comme ceci.
+
+152
+00:08:46,000 --> 00:08:54,000
+Et je vous joins à nouveau un petit mémo ici que j'ai préparé ou on a vu tout ça déjà avec enable pour
+
+153
+00:08:54,000 --> 00:08:55,000
+activer le statut.
+
+154
+00:08:55,000 --> 00:08:57,000
+On a également vers Bose pour afficher plus d'informations.
+
+155
+00:08:58,000 --> 00:09:03,000
+Là je suis là actuellement a l'eau avec un numéro de port ou alors un protocole et on peut également.
+
+156
+00:09:03,000 --> 00:09:05,000
+Alors c'était ici que j'avais eu FW.
+
+157
+00:09:05,000 --> 00:09:12,000
+A l'eau il y a le in a rajouter et en fait on peut lui donner des noms de services qu'il connait déjà
+
+158
+00:09:12,000 --> 00:09:17,000
+et dont il s'occupe automatiquement de l'ouverture ou la fermeture des bons ports.
+
+159
+00:09:17,000 --> 00:09:24,000
+Alors ce qu'on va faire nous tout simplement ici, c'est qu'on va dire on autorise le port quatre 20.
+
+160
+00:09:27,000 --> 00:09:29,000
+Décidément, on fait sudo, bien sûr.
+
+161
+00:09:29,000 --> 00:09:31,000
+Et puis il nous dit règle ajouter roulade.
+
+162
+00:09:32,000 --> 00:09:35,000
+On peut refaire de nouveau une FW.
+
+163
+00:09:36,000 --> 00:09:41,000
+Sudo v fw ii fw status.
+
+164
+00:09:41,000 --> 00:09:43,000
+Et là on peut mettre Vergoz pour lui dire.
+
+165
+00:09:43,000 --> 00:09:44,000
+Vous rappelez vous?
+
+166
+00:09:44,000 --> 00:09:45,000
+Avec nmap on avait pareil.
+
+167
+00:09:45,000 --> 00:09:46,000
+Les ti révé.
+
+168
+00:09:46,000 --> 00:09:49,000
+C'est pour être verbeux, pour donner plus d'informations.
+
+169
+00:09:49,000 --> 00:09:51,000
+Et là il nous dit OK, pas de problème, voici des informations.
+
+170
+00:09:51,000 --> 00:09:56,000
+Eh bien, vous avez dit que vous autoriser le port 80, il nous dit en TCP et en UDP.
+
+171
+00:09:56,000 --> 00:10:00,000
+En effet on a pas précisé, on a juste dit que 80 on aurait pu dire si je reprends juste la commande
+
+172
+00:10:00,000 --> 00:10:01,000
+comme ça.
+
+173
+00:10:01,000 --> 00:10:04,000
+Slash tcp pour lui dire on veut 80 mais juste sur TCP.
+
+174
+00:10:04,000 --> 00:10:06,000
+On aurait pu le faire ici.
+
+175
+00:10:06,000 --> 00:10:07,000
+On s'en moque un petit peu.
+
+176
+00:10:07,000 --> 00:10:11,000
+On a fait TCP dp, il nous dit action à l'eau, on autorise from de ou.
+
+177
+00:10:11,000 --> 00:10:13,000
+On n'a pas non plus spécifier une ligne de n'importe ou.
+
+178
+00:10:13,000 --> 00:10:19,000
+Donc n'importe qui peut joindre le port 80 de notre machine meta portable.
+
+179
+00:10:20,000 --> 00:10:22,000
+Très bien si on retourne donc dans Kali.
+
+180
+00:10:22,000 --> 00:10:27,000
+Que je refais mon nmap que j'avais fait précédemment, c'était la commande.
+
+181
+00:10:27,000 --> 00:10:32,000
+Rappelez vous ou tout d'abord j'avais eu toutes les tous les services qui étaient repérés.
+
+182
+00:10:32,000 --> 00:10:34,000
+Après je n'avais plus rien et maintenant regardez ce qui va se passer.
+
+183
+00:10:36,000 --> 00:10:41,000
+Eh bien on a le port 80 ici sur TCP justement qui est ouvert.
+
+184
+00:10:41,000 --> 00:10:43,000
+On a bel et bien Apache qui peut être joint.
+
+185
+00:10:43,000 --> 00:10:48,000
+Et si je reprends donc ma commande curl qui imite en fin de compte un navigateur web et que j'essaie
+
+186
+00:10:48,000 --> 00:10:49,000
+d'accéder.
+
+187
+00:10:49,000 --> 00:10:53,000
+Eh bien vous voyez, j'arrive bien à accéder au site en fin de compte.
+
+188
+00:10:53,000 --> 00:10:56,000
+Qui est hébergé par défaut sur mes tableaux et table.
+
+189
+00:10:56,000 --> 00:10:57,000
+Donc on a tout réouvert.
+
+190
+00:10:57,000 --> 00:11:03,000
+Enfin non pas tout, mais justement on a réouvert le port 80 et donc on a accès cette fois ci aussi
+
+191
+00:11:03,000 --> 00:11:04,000
+au site en question.
+
+192
+00:11:04,000 --> 00:11:08,000
+On pourrait faire pareil pour les autres ports si par exemple maintenant on se dit tiens, il me faut
+
+193
+00:11:08,000 --> 00:11:12,000
+également le port ssh pour me connecter dessus à distance.
+
+194
+00:11:13,000 --> 00:11:17,000
+On activera le 22, le 21 pour ftp, et cetera et cetera.
+
+195
+00:11:18,000 --> 00:11:23,000
+Pour vous montrer que l'on peut de nouveau désactiver ce pare feu, eh bien vous pouvez faire avec sudo.
+
+196
+00:11:23,000 --> 00:11:31,000
+Toujours sudo u fw et on me disait bool disable pour dire je désactive mon pare feu.
+
+197
+00:11:31,000 --> 00:11:32,000
+Il nous dit ok, ben ça marche.
+
+198
+00:11:32,000 --> 00:11:37,000
+Écoute, on touche plus, on a désactivé et à présent il soit toujours inactif.
+
+199
+00:11:37,000 --> 00:11:41,000
+Si je reprends une dernière fois ma commande, eh bien vous devriez voir qu'il y a à nouveau tous nos
+
+200
+00:11:41,000 --> 00:11:42,000
+services qui s'affichent.
+
+201
+00:11:42,000 --> 00:11:45,000
+En effet, c'est ce qu'on lui a demandé de faire.
+
+202
+00:11:47,000 --> 00:11:51,000
+Voilà donc pour notre utilisation du pare feu.
+
+203
+00:11:51,000 --> 00:11:52,000
+Et pour l'anecdote.
+
+204
+00:11:52,000 --> 00:12:02,000
+Et bien sûr Kali aussi j'ai eu FW, j'ai pas me trompé avec sudo u fw statius et bien il n'y est pas
+
+205
+00:12:02,000 --> 00:12:02,000
+installé.
+
+206
+00:12:02,000 --> 00:12:05,000
+Donc vous voyez qu'on n'est pas obligé d'installer u FW.
+
+207
+00:12:05,000 --> 00:12:07,000
+On peut l'installer pour nous faciliter les choses.
+
+208
+00:12:07,000 --> 00:12:12,000
+Ce qui est sûr, c'est que sudo iptables réelle lui est installé par défaut.
+
+209
+00:12:12,000 --> 00:12:15,000
+Vous voyez qu'on a exactement la même chose que sous Mehta.
+
+210
+00:12:15,000 --> 00:12:21,000
+Ce portable, en effet, c'est un système Linux ici Kali tout comme méta pour la table.
+
+211
+00:12:21,000 --> 00:12:25,000
+Et on a un niveau, un parefeu en fait qui accepte tout par défaut sous Kali, mais là c'est assez,
+
+212
+00:12:25,000 --> 00:12:27,000
+c'est un niveau pareil et c'est normal.
+
+213
+00:12:27,000 --> 00:12:29,000
+On est ici dans.
+
+214
+00:12:30,000 --> 00:12:34,000
+Dans un réseau local ou on essaie d'apprendre, de viser d'autres machines.
+
+215
+00:12:34,000 --> 00:12:40,000
+Mais évidemment, en production, on va, on ne peut plus s'occuper de fermer les ports qu'on n'utilise
+
+216
+00:12:40,000 --> 00:12:43,000
+pas et autoriser ceux dont on a besoin.
+
+217
+00:12:43,000 --> 00:12:47,000
+Je vous réfère donc au script pare feu sh que je vous ai donné.
+

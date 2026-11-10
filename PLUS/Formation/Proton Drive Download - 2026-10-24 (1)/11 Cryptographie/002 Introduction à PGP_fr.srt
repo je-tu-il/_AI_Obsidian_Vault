@@ -1,0 +1,780 @@
+1
+00:00:00,000 --> 00:00:04,000
+Vous en avez déjà peut être entendu parler, mais vous ne savez pas trop ce que c'est.
+
+2
+00:00:04,000 --> 00:00:09,000
+Nous allons parler de PGP, alors PGP vient de Pretty Good Privacy.
+
+3
+00:00:09,000 --> 00:00:15,000
+Plutôt bonne vie privée en français et c'est un programme de chiffrement qui a été développé en 1991
+
+4
+00:00:15,000 --> 00:00:17,000
+par Paul Zimmermann.
+
+5
+00:00:18,000 --> 00:00:24,000
+PGP fournit toutes les caractéristiques d'un chiffrement asymétrique à clé publique, de l'échange des
+
+6
+00:00:24,000 --> 00:00:28,000
+clés au signature digitale en passant par le chiffrement en lui même.
+
+7
+00:00:29,000 --> 00:00:31,000
+On a également des notions de clé PGP.
+
+8
+00:00:31,000 --> 00:00:34,000
+Ces clés contiennent le nom, les divers buts.
+
+9
+00:00:34,000 --> 00:00:35,000
+Est ce qu'elles servent à chiffrer?
+
+10
+00:00:35,000 --> 00:00:36,000
+Est ce qu'elles servent à signer?
+
+11
+00:00:36,000 --> 00:00:37,000
+On va en parler.
+
+12
+00:00:37,000 --> 00:00:40,000
+Et ainsi que l'algorithme de chiffrement qui est utilisé.
+
+13
+00:00:40,000 --> 00:00:43,000
+On peut également y ajouter la date d'expiration, par exemple.
+
+14
+00:00:44,000 --> 00:00:46,000
+Alors comment fonctionne concrètement PGP?
+
+15
+00:00:47,000 --> 00:00:49,000
+Eh bien, on stocke plusieurs clés.
+
+16
+00:00:50,000 --> 00:00:56,000
+Il y a déjà sa propre clé privée avec sa propre clé publique, donc la clé privée et sécurisée par un
+
+17
+00:00:56,000 --> 00:00:56,000
+mot de passe.
+
+18
+00:00:56,000 --> 00:01:01,000
+Puisqu'elle est privée, elle ne doit pas être rendue publique, contrairement à la clé publique qui
+
+19
+00:01:01,000 --> 00:01:04,000
+est à les stocker en clair et qui, elle, est partagée au public.
+
+20
+00:01:04,000 --> 00:01:09,000
+Donc je vous réfère à la vidéo sur la cryptographie dans laquelle je parle du chiffrement asymétrique
+
+21
+00:01:09,000 --> 00:01:13,000
+ou à clé publique, dans lequel j'explique un peu plus en détail comment celle ci fonctionne.
+
+22
+00:01:14,000 --> 00:01:20,000
+PGP sert également à stocker des certificats, c'est à dire des copies des clés publiques d'autres personnes
+
+23
+00:01:20,000 --> 00:01:21,000
+qu'on a signées soi même.
+
+24
+00:01:22,000 --> 00:01:27,000
+Alors on a deux façons d'envoyer un message avec PGP soit on envoie un message signé, c'est à dire
+
+25
+00:01:27,000 --> 00:01:33,000
+qu'on chiffre un H du message et on peut envoyer un message chiffré, c'est à dire qu'on va utiliser
+
+26
+00:01:33,000 --> 00:01:36,000
+une clé publique du destinataire pour ce faire.
+
+27
+00:01:36,000 --> 00:01:37,000
+Je vais vous expliquer les deux.
+
+28
+00:01:37,000 --> 00:01:38,000
+Fonctionnement en détail.
+
+29
+00:01:40,000 --> 00:01:41,000
+PGP fonctionne de la façon suivante.
+
+30
+00:01:41,000 --> 00:01:44,000
+Donc ici je vous ai mis sur la colonne de gauche le chiffrement.
+
+31
+00:01:45,000 --> 00:01:48,000
+On a un message et on génère une clé aléatoire.
+
+32
+00:01:48,000 --> 00:01:50,000
+Une clé de session dès que vous voyez ici.
+
+33
+00:01:50,000 --> 00:01:52,000
+Qui commence par TL.
+
+34
+00:01:52,000 --> 00:01:54,000
+Et grâce à cette clé générée.
+
+35
+00:01:54,000 --> 00:01:57,000
+Bien on va chiffrer le message pour obtenir un message, donc chiffré.
+
+36
+00:01:57,000 --> 00:02:02,000
+On va également chiffrer la clé elle même en utilisant la clé publique du destinataire.
+
+37
+00:02:02,000 --> 00:02:08,000
+Donc on chiffre le message avec la clé générée et on chiffre cette même clé avec la clé publique du
+
+38
+00:02:08,000 --> 00:02:08,000
+destinataire.
+
+39
+00:02:09,000 --> 00:02:12,000
+On obtient donc un message chiffré et une clé chiffrée.
+
+40
+00:02:12,000 --> 00:02:15,000
+Grâce à ceci, on aura formé le message chiffré.
+
+41
+00:02:16,000 --> 00:02:19,000
+On arrive au déchiffrement ou l'on reprend cette fois ci le message chiffré.
+
+42
+00:02:19,000 --> 00:02:23,000
+On extrait la clé chiffrée et le message chiffré.
+
+43
+00:02:23,000 --> 00:02:28,000
+On va déchiffrer cette clé en utilisant la clé privée du destinataire, donc notre clé privée.
+
+44
+00:02:28,000 --> 00:02:29,000
+Admettons.
+
+45
+00:02:29,000 --> 00:02:34,000
+Ici, on reçoit le message et comme le message a été chiffré avec notre clé publique, et bien on peut
+
+46
+00:02:34,000 --> 00:02:35,000
+le déchiffrer avec notre clé privée.
+
+47
+00:02:36,000 --> 00:02:42,000
+On déchiffre donc la clé avec notre clé privée et le message en question peut être ré déchiffré avec
+
+48
+00:02:42,000 --> 00:02:45,000
+la clé en question pour obtenir le message en clair.
+
+49
+00:02:47,000 --> 00:02:52,000
+Lorsqu'on souhaite vérifier une signature d'un message, donc un message chiffré, eh bien ça se passe
+
+50
+00:02:52,000 --> 00:02:53,000
+comme ceci.
+
+51
+00:02:53,000 --> 00:02:55,000
+Donc d'abord, vous avez la signature du message.
+
+52
+00:02:55,000 --> 00:03:01,000
+On a de nouveau le message et on a notre propre clé privée, qu'on utilise cette fois ci pour chiffrer
+
+53
+00:03:01,000 --> 00:03:02,000
+notre message.
+
+54
+00:03:03,000 --> 00:03:05,000
+On signe donc notre message avec notre clé privée.
+
+55
+00:03:06,000 --> 00:03:11,000
+Ensuite, si d'autres personnes veulent vérifier le message qu'on a signé, ils peuvent utiliser notre
+
+56
+00:03:11,000 --> 00:03:13,000
+clé publique pour déchiffrer le message.
+
+57
+00:03:14,000 --> 00:03:19,000
+Et forcément, si le message se déchiffre avec notre clé publique, c'est bel et bien qui a été chiffré
+
+58
+00:03:19,000 --> 00:03:20,000
+avec notre clé privée.
+
+59
+00:03:20,000 --> 00:03:22,000
+On vérifie donc l'authenticité.
+
+60
+00:03:22,000 --> 00:03:27,000
+On ne peut que déchiffrer le message avec la clé publique correspondante à la clé privée.
+
+61
+00:03:27,000 --> 00:03:31,000
+Et si on est sûr que la personne qui a signé le message est bel et bien celle qu'elle prétend être.
+
+62
+00:03:31,000 --> 00:03:35,000
+Alors voici de façon plus pratique comment on utilise PGP.
+
+63
+00:03:35,000 --> 00:03:41,000
+Je n'ai pas ici pris le logiciel PGP en tant que tel, mais j'ai pris GPG for Ruin qui permettent d'utiliser
+
+64
+00:03:41,000 --> 00:03:44,000
+toutes ses fonctionnalités sur un système Windows classique.
+
+65
+00:03:45,000 --> 00:03:51,000
+Donc je me suis rendu sur le site officiel gpg for win org et on clique ici sur le bouton vert download.
+
+66
+00:03:52,000 --> 00:03:55,000
+Ici, je vais sélectionner zéro et download.
+
+67
+00:04:05,000 --> 00:04:08,000
+Une fois le téléchargement terminé, on lance l'application.
+
+68
+00:04:10,000 --> 00:04:12,000
+Je vais choisir la langue français.
+
+69
+00:04:13,000 --> 00:04:15,000
+OK suivant.
+
+70
+00:04:15,000 --> 00:04:16,000
+Suivant.
+
+71
+00:04:16,000 --> 00:04:21,000
+Donc ici vous avez Cleopatra, qui est le logiciel qui permet de gérer les certificats.
+
+72
+00:04:21,000 --> 00:04:23,000
+Vous savez également JPA comment installer?
+
+73
+00:04:24,000 --> 00:04:25,000
+Cliquez sur Suivant.
+
+74
+00:04:26,000 --> 00:04:26,000
+Suivant.
+
+75
+00:04:27,000 --> 00:04:29,000
+On va mettre sur le bureau suivant.
+
+76
+00:04:32,000 --> 00:04:34,000
+Et suivant, on n'affichera pas le fichier README ici.
+
+77
+00:04:34,000 --> 00:04:37,000
+Même si je vous conseille de le lire pour bien comprendre comment ça fonctionne.
+
+78
+00:04:38,000 --> 00:04:38,000
+Et fermer.
+
+79
+00:04:40,000 --> 00:04:43,000
+Sur le bureau, on a donc JPA et Cleopatra.
+
+80
+00:04:43,000 --> 00:04:45,000
+Alors j'ai commencé par lancer JPA.
+
+81
+00:04:46,000 --> 00:04:49,000
+On nous dit qu'on n'a pas de clés privées maintenant, donc c'est normal, on vient juste de le lancer.
+
+82
+00:04:50,000 --> 00:04:51,000
+Est ce qu'on veut en générer une?
+
+83
+00:04:51,000 --> 00:04:52,000
+Et bien on dit oui.
+
+84
+00:04:52,000 --> 00:04:54,000
+Donc on va en générer.
+
+85
+00:04:54,000 --> 00:04:59,000
+On lui demande d'insérer notre nom complet puisque ce nom fera partie de la clé en question.
+
+86
+00:04:59,000 --> 00:05:02,000
+Et ça ne sera plus facile pour les autres de nous identifier.
+
+87
+00:05:03,000 --> 00:05:10,000
+Alors dans mon cas, je mets Michel Elle BBH, le blog du hacker Forward.
+
+88
+00:05:10,000 --> 00:05:12,000
+On lui demande d'entrer d'autres adresses email.
+
+89
+00:05:18,000 --> 00:05:21,000
+On clique sur Forward, on lui demande si on veut créer une sauvegarde.
+
+90
+00:05:21,000 --> 00:05:25,000
+Donc j'ai faire oui ici et on lui demande un mot de passe.
+
+91
+00:05:25,000 --> 00:05:27,000
+Donc ce mot de passe là protégera notre clé privée.
+
+92
+00:05:27,000 --> 00:05:32,000
+Il faut faire très attention à ce que ce mot de passe soit sécurisé, soit bien solide et bien sûr ne
+
+93
+00:05:32,000 --> 00:05:33,000
+pas le donner à qui que ce soit.
+
+94
+00:05:36,000 --> 00:05:38,000
+Donc ici, ce n'est pas du tout bon ce que je fais.
+
+95
+00:05:38,000 --> 00:05:42,000
+Vous voyez, on vous dit que la qualité c'est de 60 %, alors on peut rajouter encore des lettres,
+
+96
+00:05:42,000 --> 00:05:44,000
+des caractères spéciaux, des symboles, et cetera.
+
+97
+00:05:44,000 --> 00:05:45,000
+Pour l'instant, je veux juste garder ça comme ça.
+
+98
+00:05:46,000 --> 00:05:51,000
+Et bien entendu, je vous conseille vivement d'avoir 100 % puisque après on vous dira vous voyez que.
+
+99
+00:05:53,000 --> 00:05:54,000
+Le mot de passe n'est pas assez sécurisé.
+
+100
+00:05:54,000 --> 00:05:56,000
+Qu'il faut encore rajouter des caractères.
+
+101
+00:05:56,000 --> 00:05:59,000
+Je vais mettre Typekit One anyway et je vais y un niveau.
+
+102
+00:05:59,000 --> 00:05:59,000
+L'entrée.
+
+103
+00:06:03,000 --> 00:06:04,000
+Voilà.
+
+104
+00:06:04,000 --> 00:06:05,000
+Donc on peut sauvegarder à présent tout cela.
+
+105
+00:06:06,000 --> 00:06:08,000
+Je vais le mettre sur le bureau save.
+
+106
+00:06:09,000 --> 00:06:13,000
+Donc on nous dit que la copie d'une autre clé privée a été enregistrée dans ce fichier.
+
+107
+00:06:14,000 --> 00:06:17,000
+On ferme et on a à présent la paire de clés qui est ici.
+
+108
+00:06:19,000 --> 00:06:22,000
+Vous voyez une partie publique et une partie privée?
+
+109
+00:06:22,000 --> 00:06:23,000
+C'est ce dont on parlait depuis le début.
+
+110
+00:06:23,000 --> 00:06:28,000
+Avec le chiffrement à clé publique en plein écran sera plus facile.
+
+111
+00:06:28,000 --> 00:06:32,000
+Vous pouvez également vous rendre en sélectionnant cette paire de clés.
+
+112
+00:06:32,000 --> 00:06:36,000
+Vous vous rendez dans le menu quiz et puis cette Hofner Trust.
+
+113
+00:06:36,000 --> 00:06:39,000
+Ici, vous pouvez en fait décider quand et comment croire cette clé.
+
+114
+00:06:40,000 --> 00:06:45,000
+Ici c'est sur Ultimate ou l'on dit qu'on croit les messages qui sont chiffrés par cet utilisateur.
+
+115
+00:06:46,000 --> 00:06:47,000
+C'est normal, c'est notre propre clé.
+
+116
+00:06:47,000 --> 00:06:51,000
+Si on ajoute d'autres clés, on peut décider de divers niveaux de confiance.
+
+117
+00:06:51,000 --> 00:06:54,000
+Par exemple, on ne sait pas trop s'il faut la croire ou pas.
+
+118
+00:06:55,000 --> 00:07:00,000
+Ne pas croire cette clé du tout pour vérifier la validité d'autres clés, et cetera.
+
+119
+00:07:00,000 --> 00:07:04,000
+On est ici dans ce qu'on appelle la toile de confiance, c'est à dire qu'au lieu d'avoir une autorité
+
+120
+00:07:04,000 --> 00:07:09,000
+de certification qui nous certifie des personnes et des clés, eh bien ici, on fait confiance à certains
+
+121
+00:07:09,000 --> 00:07:10,000
+utilisateurs.
+
+122
+00:07:10,000 --> 00:07:16,000
+Par exemple, on croit ce qui vient d'eux et on croit aussi les utilisateurs dont eux ont confiance.
+
+123
+00:07:16,000 --> 00:07:18,000
+Donc c'est pour ça qu'il y a une notion de toile.
+
+124
+00:07:18,000 --> 00:07:22,000
+On fait confiance à des personnes habituellement physiques et on fait confiance aux personnes dont elles
+
+125
+00:07:22,000 --> 00:07:23,000
+font confiance.
+
+126
+00:07:23,000 --> 00:07:29,000
+Ici, vous avez l'onglet Server ou vous pouvez en fait envoyer des clés sur des serveurs si je n'ai
+
+127
+00:07:29,000 --> 00:07:29,000
+pas le faire.
+
+128
+00:07:29,000 --> 00:07:34,000
+Mais vous pouvez le faire de façon à ce que ce soit plus facile pour vos correspondants de récupérer
+
+129
+00:07:34,000 --> 00:07:34,000
+vos clés.
+
+130
+00:07:34,000 --> 00:07:36,000
+Pareil, vous pouvez aller rechercher depuis le serveur.
+
+131
+00:07:37,000 --> 00:07:42,000
+Vous pouvez également copier depuis le presse papier les clés qu'on vous donne pour chiffrer des messages,
+
+132
+00:07:42,000 --> 00:07:46,000
+par exemple les clés publiques qu'on vous envoie et dont les destinataires en question sont justement
+
+133
+00:07:46,000 --> 00:07:47,000
+ces mêmes personnes.
+
+134
+00:07:48,000 --> 00:07:50,000
+Vous pouvez très bien régénérer d'autres clés.
+
+135
+00:07:50,000 --> 00:07:51,000
+Vous vous rendez dans quiz ici.
+
+136
+00:07:51,000 --> 00:07:55,000
+Et puis Yuki, je pourrai régénérer une autre clé.
+
+137
+00:07:55,000 --> 00:07:56,000
+Je peux en générer autant que je veux.
+
+138
+00:07:57,000 --> 00:08:01,000
+Et une fois qu'elles sont créées, vous en aurez une comme ici, ou vous pouvez l'exporter et l'envoyer
+
+139
+00:08:01,000 --> 00:08:04,000
+à une personne de votre choix.
+
+140
+00:08:04,000 --> 00:08:05,000
+Alors là, je ne l'ai pas mis sur le bureau.
+
+141
+00:08:06,000 --> 00:08:07,000
+Je vais refaire exporte.
+
+142
+00:08:08,000 --> 00:08:09,000
+Bureau.
+
+143
+00:08:11,000 --> 00:08:12,000
+Ma clé.
+
+144
+00:08:16,000 --> 00:08:16,000
+Voilà.
+
+145
+00:08:17,000 --> 00:08:20,000
+Donc vous voyez si ce fichier là, je vais juste.
+
+146
+00:08:22,000 --> 00:08:23,000
+L'ouvrir avec le bloc note.
+
+147
+00:08:24,000 --> 00:08:29,000
+Vous voyez qu'on a le bloc en question, que vous pouvez ensuite envoyer à des personnes et qui peuvent
+
+148
+00:08:29,000 --> 00:08:32,000
+chiffrer un message avec votre clé publique.
+
+149
+00:08:33,000 --> 00:08:37,000
+Et dès lors que vous aurez un message chiffré avec votre clé publique, vous pourrez retourner dans
+
+150
+00:08:37,000 --> 00:08:40,000
+l'outil et ainsi déchiffrer cette clé.
+
+151
+00:08:41,000 --> 00:08:44,000
+Alors je vais à présent vous montrer avec Cleopatra.
+
+152
+00:08:46,000 --> 00:08:54,000
+Vous voyez qu'ici on a notre certificat qui a été créé juste auparavant et on peut bien sûr importer
+
+153
+00:08:54,000 --> 00:08:56,000
+les certificats ou exporter notre certificat.
+
+154
+00:08:59,000 --> 00:09:04,000
+On peut également cliquer sur fichier et vous avez ici signé ou chiffré des fichiers.
+
+155
+00:09:05,000 --> 00:09:10,000
+Alors admettons maintenant que j'ai sur le bureau mon fichier putty.
+
+156
+00:09:10,000 --> 00:09:11,000
+Juste un exemple.
+
+157
+00:09:11,000 --> 00:09:15,000
+Je l'ouvre et je décide tout d'abord de le signer.
+
+158
+00:09:15,000 --> 00:09:16,000
+Donc je fais suivant.
+
+159
+00:09:17,000 --> 00:09:18,000
+Je laisse tout ça par défaut.
+
+160
+00:09:18,000 --> 00:09:22,000
+Je signe, je donne le mot de passe pour accéder à ma clé privée
+
+161
+00:09:26,000 --> 00:09:28,000
+et on me dit qu'il a été signé avec succès.
+
+162
+00:09:28,000 --> 00:09:29,000
+Je termine.
+
+163
+00:09:29,000 --> 00:09:32,000
+Vous voyez qu'on a le fichier putty qui est signé?
+
+164
+00:09:32,000 --> 00:09:34,000
+Donc avec l'extension point SIG.
+
+165
+00:09:34,000 --> 00:09:36,000
+Si je retourne sur le fichier.
+
+166
+00:09:37,000 --> 00:09:41,000
+Donc admettons maintenant que je sois un autre utilisateur et que je veux vérifier que ce fichier soit
+
+167
+00:09:41,000 --> 00:09:43,000
+bien signé par Michel.
+
+168
+00:09:43,000 --> 00:09:44,000
+Ici qui a créé ce fichier.
+
+169
+00:09:45,000 --> 00:09:47,000
+Et bien je me rends sur des scripts.
+
+170
+00:09:47,000 --> 00:09:50,000
+Verifie files et je prends mon fichier signature.
+
+171
+00:09:50,000 --> 00:09:56,000
+Je l'ouvre, je clique sur d'Eclipse, vérifie et il me dit qu'il a bel et bien été signé par Admin.
+
+172
+00:09:56,000 --> 00:09:57,000
+Le blog de Gawker fr.
+
+173
+00:09:57,000 --> 00:10:01,000
+On est donc sûr que ce fichier vient bien de ma personne.
+
+174
+00:10:02,000 --> 00:10:03,000
+Pareil, on peut faire fichier.
+
+175
+00:10:05,000 --> 00:10:07,000
+Fin inclus de file.
+
+176
+00:10:07,000 --> 00:10:12,000
+Et cette fois ci on va reprendre la même chose et on va choisir ici un script, donc chiffré suivant.
+
+177
+00:10:14,000 --> 00:10:20,000
+On sélectionne ce certificat, donc ici on n'en a que un et on dit coverage chiffré pour nous mêmes.
+
+178
+00:10:20,000 --> 00:10:24,000
+Ici, on aurait très bien pu importer d'autres certificats, d'autres personnes et décider qu'on va
+
+179
+00:10:24,000 --> 00:10:25,000
+chiffrer quelque chose pour eux.
+
+180
+00:10:25,000 --> 00:10:28,000
+Dans ce cas là, seuls eux pourront lire le fichier en question.
+
+181
+00:10:28,000 --> 00:10:30,000
+Donc si je le suis, je le chiffre pour moi même.
+
+182
+00:10:30,000 --> 00:10:33,000
+Je clique sur chiffré finish.
+
+183
+00:10:33,000 --> 00:10:35,000
+Vous voyez qu'on a le fichier pour un gpg qui a été généré?
+
+184
+00:10:35,000 --> 00:10:39,000
+Qui est le fichier chiffré et à présent seul le destinataire en question.
+
+185
+00:10:39,000 --> 00:10:41,000
+Ici moi même peut lire ce fichier.
+
+186
+00:10:42,000 --> 00:10:43,000
+Je vais dire à nouveau sur faille.
+
+187
+00:10:44,000 --> 00:10:51,000
+Décrypte ici, je sélectionne mon fichier gpg open et je demande à décrypter.
+
+188
+00:10:51,000 --> 00:10:56,000
+Donc vu qu'il a été chiffré avec ma clé publique, c'est seulement ma clé privée correspondante qui
+
+189
+00:10:56,000 --> 00:10:57,000
+pourra le déchiffrer.
+
+190
+00:10:57,000 --> 00:10:59,000
+En l'occurrence, ici, il faut que je redonne mon mot de passe
+
+191
+00:11:02,000 --> 00:11:07,000
+et lorsque je fais OK, vous voyez qu'on nous dit que le fichier existe déjà, donc il va le réécrire
+
+192
+00:11:07,000 --> 00:11:07,000
+si on le souhaite.
+
+193
+00:11:08,000 --> 00:11:12,000
+Le chiffrement s'est fait avec succès et notre fichier est à nouveau ici déchiffré.
+
+194
+00:11:13,000 --> 00:11:17,000
+Donc voilà un petit peu comment ça fonctionne cette histoire de PGP gpg et la façon dont fonctionne
+
+195
+00:11:18,000 --> 00:11:20,000
+la clé publique avec la clé privée.
+

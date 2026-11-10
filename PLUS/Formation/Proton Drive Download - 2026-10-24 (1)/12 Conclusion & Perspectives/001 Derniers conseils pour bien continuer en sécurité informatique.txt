@@ -1,0 +1,25 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 001 Derniers conseils pour bien continuer en sécurité informatique.mp4
+# Généré le : 2026-10-26 17:24:32 via Faster-Whisper (base)
+# Durée audio : 01:55 | Langue : fr (1.00)
+======================================================================
+
+[00:02 -> 00:09] Vous êtes agissés à la fin de ce cours vidéo, je vous remercie sincèrement de la voir suivi jusqu'au bout et j'espère qu'il vous a plu.
+[00:09 -> 00:20] Vous avez constaté qu'il existe beaucoup d'outils automatisés pour chercher de façon très rapide et très efficace tout type d'information et de vulnérabilité dans nos systèmes.
+[00:20 -> 00:28] Notre but, en tant qu'acherétique, c'est d'utiliser ces mêmes outils sur nos propres systèmes ou ceux de nos clients avant que les pirates ne le fassent.
+[00:28 -> 00:39] Ces outils sont très pratiques dans le cadre de tests d'intrusions mais les pirates jouent encore et surtout sur nos émotions et sur notre propre comportement pour nous pirater.
+[00:39 -> 00:47] La fin humaine reste ainsi la fin numéro 1 en sécurité informatique et un utilisateur méfiant et sensibilisé vaut plus que 1000 outils.
+[00:47 -> 00:53] Cela passe notamment par la sensibilisation et l'assimilation de tous les concepts vues dans ce cours.
+[00:53 -> 01:01] Mais attendez votre apprentissage ne fait pourtant que de commencer. Rassurons-nous, tout le monde apprend en fait pendant toute la vie en cyber sécurité.
+[01:01 -> 01:04] C'est cela qui rend le domaine si dynamique et pas le pittant.
+[01:04 -> 01:10] Vous avez apprézons toutes les bases pour continuer dans ce domaine et mes conseils pour continuer son simple,
+[01:10 -> 01:16] continuer d'approfondir vos connaissances dans les domaines de vos choix en creusant les sujets qui vous intéressent.
+[01:16 -> 01:23] Et surtout pratiquer le plus possible vous savez comment mettre en place un environnement virtuel à présent alors servez vous en.
+[01:23 -> 01:30] Cela vous permettra éventuellement de passer ensuite un diplôme ou une certification pour approuver officiellement vos compétences.
+[01:30 -> 01:36] Ne vous découragez jamais, vous pouvez atteindre vos buts les plus fou, j'en apprends moi même tous les jours,
+[01:36 -> 01:43] même en ayant commencé il y a plus de 10 ans alors continuez sur votre lancée et vous irrez très loin c'est tout ce que je vous souhaite.
+[01:43 -> 01:48] Exciente continuation à vous et au plaisir de vous retrouver pour un nouveau cours de cyber security.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Vous êtes agissés à la fin de ce cours vidéo, je vous remercie sincèrement de la voir suivi jusqu'au bout et j'espère qu'il vous a plu. Vous avez constaté qu'il existe beaucoup d'outils automatisés pour chercher de façon très rapide et très efficace tout type d'information et de vulnérabilité dans nos systèmes. Notre but, en tant qu'acherétique, c'est d'utiliser ces mêmes outils sur nos propres systèmes ou ceux de nos clients avant que les pirates ne le fassent. Ces outils sont très pratiques dans le cadre de tests d'intrusions mais les pirates jouent encore et surtout sur nos émotions et sur notre propre comportement pour nous pirater. La fin humaine reste ainsi la fin numéro 1 en sécurité informatique et un utilisateur méfiant et sensibilisé vaut plus que 1000 outils. Cela passe notamment par la sensibilisation et l'assimilation de tous les concepts vues dans ce cours. Mais attendez votre apprentissage ne fait pourtant que de commencer. Rassurons-nous, tout le monde apprend en fait pendant toute la vie en cyber sécurité. C'est cela qui rend le domaine si dynamique et pas le pittant. Vous avez apprézons toutes les bases pour continuer dans ce domaine et mes conseils pour continuer son simple, continuer d'approfondir vos connaissances dans les domaines de vos choix en creusant les sujets qui vous intéressent. Et surtout pratiquer le plus possible vous savez comment mettre en place un environnement virtuel à présent alors servez vous en. Cela vous permettra éventuellement de passer ensuite un diplôme ou une certification pour approuver officiellement vos compétences. Ne vous découragez jamais, vous pouvez atteindre vos buts les plus fou, j'en apprends moi même tous les jours, même en ayant commencé il y a plus de 10 ans alors continuez sur votre lancée et vous irrez très loin c'est tout ce que je vous souhaite. Exciente continuation à vous et au plaisir de vous retrouver pour un nouveau cours de cyber security.

@@ -1,0 +1,9 @@
+<?php
+//On supprime l'éventuelle session précédente
+unset($_SESSION['jeton']);
+
+//On définit une session
+$_SESSION['jeton'] = bin2hex(openssl_random_pseudo_bytes(6));
+
+
+?>

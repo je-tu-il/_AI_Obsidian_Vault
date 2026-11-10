@@ -1,0 +1,403 @@
+# TRANSCRIPTION AUDIO/VIDÉO : Le triangle jaune qui a fait tomber l’iPhone.mp3
+# Date de génération : 2026-10-26 00:28:50
+# Durée audio : 21:13 | Langue détectée : fr (1.00)
+# Fichier source : D:\Formation\Anoter_Podcast\Le triangle jaune qui a fait tomber l’iPhone.mp3
+======================================================================
+
+[00:00 -> 00:04] Cette iPhone pourrait être piratée sans que je le sache, mon micro mais donner de localisation
+[00:04 -> 00:09] tous mes contacts mot de passe ou même mes messages tout pourrait être siphonné en continu sans que je m'arrête compte.
+[00:09 -> 00:13] Et pour être infectée, personne n'aurait eu besoin d'y toucher, qu'ils auraient juste eu besoin de mon numéro de téléphone.
+[00:13 -> 00:20] Ce scénario fait bien fluper et c'est pourtant ce qu'on découvert des chercheurs de Casper Skis et derniers mois, car ils aient un nom et étaient victimes eux-mêmes.
+[00:20 -> 00:27] Et ils ont raconté tout ça dans une conférence et une série d'articles passionnants qui retrasent comment ils ont découvert ce maloi extrêmement sophistiqué sur leurs iPhone.
+[00:27 -> 00:31] Évidemment tout ça est extrêmement technique donc on va faire le maximum pour rendre ça accessible.
+[00:31 -> 00:35] Alors on ne pourra pas tout aborder déjà qu'ils ne révèlent pas tout mais on va se concentrer sur le plus intéressant.
+[00:35 -> 00:41] Pour nous épauler on a donc la chance d'avoir Matisse Amel, un ami consultant en cyber-sécurité que je vous conseille de suivre sur Twitter ou Twitch.
+[00:41 -> 00:46] Bon je le harcèle pour qu'ils reprennent les lives. D'ailleurs moi aussi je l'ai chaque semaine donc passait me voir par Pity.
+[00:46 -> 00:50] Tout commence dans les locaux de Casper Skis à Moscou en fin 2022.
+[00:50 -> 00:55] Parmi tous les emplois qui bossent régulièrement sur les questions de cyber-sécurité, il y a une équipe spécialisée.
+[00:55 -> 01:01] La Grate Team. Ce sont des normes craques qui sont spécialisés sur les APT, c'est à dire les groupes de hack les plus dangereux du moment.
+[01:01 -> 01:05] C'est donc eux qui sont chargés de comprendre comment ces groupes agissent mais aussi comment fonctionnent leurs virus.
+[01:05 -> 01:10] D'habitude il regarde tout ça un peu de loin, on a pu à leurs clients, mais ce jour là la lert vient de chez eux.
+[01:10 -> 01:16] Et il découvre quelque chose de l'ouch sur leurs réseaux. Et qui plus est un réseau wifi où il n'y a que leurs iPhone qui sont connectés.
+[01:16 -> 01:22] Alors qu'est-ce qui se passe ? Et bien leur système de sécurité détecte une activité suspecte, ultra figue, qui faire des noms de domaines qui n'ont rien à faire là.
+[01:22 -> 01:26] Et à chaque fois juste avant une requête à une message qui vient des serveurs d'Apple.
+[01:26 -> 01:28] Le problème c'est qu'aucun des chercheurs ne comprends ce que c'est.
+[01:28 -> 01:32] Si ils utilisent bien leurs iPhone, ils n'ont pourtant pas reçu ou immis de messages aux horaires indiqués.
+[01:32 -> 01:37] Alors certes il y a du trafic régulier en bas grande, mais là ce truc avec les domaines est vraiment très suspeux.
+[01:37 -> 01:41] Première alerte. Et en creusant un peu il se rend compte que tous ces noms de domaines ont des points communs.
+[01:41 -> 01:47] Ils sont tous déposés chez Name Chip, un hébergeur de Domaine, ils sont tous protégés par Cloud Flare et ils sont toujours nommés de la même façon.
+[01:47 -> 01:50] Deuxième alerte. Mais rien ne semble montrer que leur iPhone est infecté.
+[01:50 -> 01:54] Tout fonctionne normalement. Il n'y a pas d'avoir particulière ni de comportement suspés.
+[01:54 -> 01:56] Juste ces connexions louches encore et encore.
+[01:56 -> 02:00] À partir de là, il se doute que quelque chose ne va pas alors il passe un mode contre espionnage.
+[02:00 -> 02:02] Ils n'en discute pas à l'oral et ils mettent de côté leurs téléphones.
+[02:02 -> 02:05] Et lorsqu'ils les analysent, ils les isolent dans des boîtes de faradés,
+[02:05 -> 02:07] histoire des tirs de bloquer, toutes les communications.
+[02:07 -> 02:12] Le mode opératoire à partir de là, c'est de vérifier ce qui se passe sur les téléphones et aussi du côté des serveurs.
+[02:12 -> 02:13] Premièrement, le téléphone.
+[02:13 -> 02:17] Ils vont essayer de du clacique de Forensique, mais ils ne fonctionnent pas sur ces versions de iOS.
+[02:18 -> 02:20] Alors ils passent par le bac Pyrton's de leurs iPhones.
+[02:20 -> 02:26] Qui aussi est au nom de cela puisse paraître est encore très utilisé car il permet d'obtenir une copie presque parfaite de votre iPhone.
+[02:26 -> 02:29] C'est aussi une excellente façon de fouiller sans éveiller le moins de ressoups.
+[02:29 -> 02:32] Et là encore, il n'y a aucune trace habituels qu'on pourrait retrouver lors d'Arak.
+[02:32 -> 02:35] Mais en fouillant toute la structure, ils finissent enfin par trouver un début de piste.
+[02:35 -> 02:37] Des dossiers de pièces jointes complètement vides.
+[02:37 -> 02:42] Alors forcément, s'il y a des dossiers qui sont créés, ça veut dire qu'il y avait une pièce jointe dedans à un moment.
+[02:42 -> 02:46] Quand tu fais un peu de reverse, tu te dis qu'il y a un truc un peu bizarre qui se passe,
+[02:46 -> 02:50] tu as du de l'activité, mais derrière tout est nettoyé.
+[02:50 -> 02:54] Ça forcément, c'est que il y a du monde qui est passé par là.
+[02:54 -> 02:58] Et puis on a la regarder d'autres figiers, il se ponche sur une base de données, data usage.sculite,
+[02:58 -> 03:01] qui enregistre les connexions réseaux du téléphone.
+[03:01 -> 03:03] L'encore vous avez compris, rien de suspecte prime à bord.
+[03:03 -> 03:06] Si ce n'est les traces d'un processus qui n'a rien à faire là,
+[03:06 -> 03:07] basque payjote.
+[03:07 -> 03:11] C'est un processus qui existe bel et bien sur iOS, mais qui est obsolète depuis déjà plusieurs années.
+[03:11 -> 03:14] Mais en plus, ce qui n'est pas du tout censé recevoir ou envoyer des données.
+[03:14 -> 03:16] Ce qui pourtant le cas ici.
+[03:16 -> 03:20] On a donc de toute évidence une pièce jointe reçue par les iPhone et qui est immédiatement supprimé
+[03:20 -> 03:22] et qui en vont ensuite des données sur des sites étranges.
+[03:22 -> 03:23] Au moins ça progrès.
+[03:23 -> 03:25] À partir de là, ce qui serait vraiment pratique,
+[03:25 -> 03:27] ce serait d'avoir la pièce jointe en question,
+[03:27 -> 03:29] sauf qu'elle n'apparaît jamais sur les backup.
+[03:29 -> 03:34] Alors les chercheurs de casse-persquive ont tenté d'intercepter tout le trafie des iPhones grâce à un proxy.
+[03:34 -> 03:36] On appelle ça « du man idomidol ».
+[03:36 -> 03:38] Il n'y a plus qu'à attendre une réinfection et pour le savoir,
+[03:38 -> 03:41] il mette d'ailleurs en place un bot telegram pour recevoir des alertes comme c'est le cas.
+[03:41 -> 03:45] Casse-persquive devrait pouvoir à ce moment-là intercéter tout ce qui rentre ou sort de l'iPhone.
+[03:45 -> 03:48] Sauf qu'en réalité, Apple protège tout ce qui passe par un message.
+[03:48 -> 03:52] Un possible de lire en clair ce qui se passe et un possible de choper cette foutue pièce jointe.
+[03:52 -> 03:54] Bon ils ont malgré tout pas mal pour graisser.
+[03:54 -> 03:56] Ils peuvent pas aller plus loin pour le moment côté iPhone,
+[03:56 -> 03:59] alors ils vont voir ce qui se passe après l'infection initiale du côté des requêtes vers le serveur.
+[03:59 -> 04:02] Sauf que le serveur attend une clé spéciale pour accepter la requête.
+[04:02 -> 04:05] Une clé qui repose sur une autre clé privée gérée par le serveur.
+[04:05 -> 04:07] Sauf que Casse-persquive ne dispose pas de ses clés,
+[04:07 -> 04:09] mais il pourrait essayer à générer leur propre clé,
+[04:09 -> 04:14] publier privée et à les utiliser en faisant croire grâce au proxie que tout est ok et ça passe.
+[04:14 -> 04:18] En gros, Casse-persquive a juste de changer la clé et la sérieure de la porte qu'il voulait ouvrir.
+[04:18 -> 04:20] Et derrière cette hurelle, il y a un script.
+[04:20 -> 04:23] Et le tave d'une partie de ce script, c'est d'afficher ceci.
+[04:23 -> 04:24] Intrionglejon.
+[04:24 -> 04:27] Ce trianglejon permet de savoir qu'elle processore graphique
+[04:27 -> 04:30] vous avez la résolution de votre écran, la version d'une navigateur,
+[04:30 -> 04:33] et donc sur mon l'OS et plus l'un d'autres choses.
+[04:33 -> 04:35] Juste en affichant, intriongle.
+[04:35 -> 04:37] On appelle ça du canvas finger printing.
+[04:37 -> 04:41] C'est ça que tu vas avoir différents moteurs de renders en fonction des navigateurs.
+[04:41 -> 04:44] Typiquement, sur comment tu gères les pixels qui sont au bord du triumple.
+[04:44 -> 04:47] L'alliasing, en fait, la surface pleine et la background.
+[04:47 -> 04:52] C'est petite valeur de pixel là qui peut être quasiment toujours identique d'un iPhone à l'autre.
+[04:52 -> 04:54] En fait, même juste un bit de différence,
+[04:54 -> 04:57] ça te permet d'identifier exactement sur quel iPhone tu vas être.
+[04:57 -> 05:02] Mais c'est vrai que intuitivement, moi, je me dis que à quel point c'est efficace ce truc-là,
+[05:02 -> 05:06] ça marche bien, mais c'est surprenant qu'il fasse ça comme ça,
+[05:06 -> 05:08] plutôt que de juste récolter en masse,
+[05:08 -> 05:11] mais c'est aussi une manière de le faire, de le faire, de super discrète.
+[05:11 -> 05:13] Pourquoi ils font tout ça ?
+[05:13 -> 05:14] Et bien on sait pas trop.
+[05:14 -> 05:16] Ce qui est sûr, c'est qu'il cherche à savoir quel type de bateau,
+[05:16 -> 05:17] et si on t'en infecte.
+[05:17 -> 05:19] C'est ce qu'on appelle un validateur.
+[05:19 -> 05:21] Si ils sont satisfaits, balance la suite de l'attaque,
+[05:21 -> 05:24] sinon ils se contente de supprimer toutes les traces de leur passage.
+[05:24 -> 05:26] Et dans cette suppression, il y a deux lignes de code
+[05:26 -> 05:28] qui vous particulièrement interpellent les chercheurs.
+[05:28 -> 05:31] Une requête pour supprimer un fichier.watchFace.
+[05:31 -> 05:33] C'est-à-dire un fichier de quatre ans d'Apple Watch
+[05:33 -> 05:35] qui peut se partager par aïe message.
+[05:35 -> 05:38] Le tout évident, c'est un très bon candidat pour être la piège juin
+[05:38 -> 05:40] de qu'il cherche désespérément depuis le début.
+[05:40 -> 05:42] Alors étonnamment, il ne mentionne qu'une seule fois
+[05:42 -> 05:44] se fichier pour un watchFace dans un de leurs articles.
+[05:44 -> 05:46] Dans le reste de la conférence, il dit que c'est un point de PDF
+[05:46 -> 05:47] qui a lancé l'infection.
+[05:47 -> 05:49] Alors on a trouvé ça curieux, on a écrit à un des chercheurs
+[05:49 -> 05:52] qui nous a dit la suite au prochain épisode dans un autre article.
+[05:52 -> 05:55] En attendant, on aime bien croire que ça fichier pour un watchFace
+[05:55 -> 05:57] plutôt qu'un PDF, dans le doute, vous savez tout.
+[05:57 -> 05:59] Ok, on va s'arrêter là sur cette partie,
+[05:59 -> 06:02] on va repartir au début, chercher cette piège juin.
+[06:02 -> 06:04] Dans tous les cas, ils ont enfin une preuve concrète
+[06:04 -> 06:06] qu'il y avait les biens et une piège juin qui se fait supprimer.
+[06:06 -> 06:08] Alors, c'est leur motif à croder de ce côté et ils vont se taper
+[06:08 -> 06:11] des journées sur mon tréphone à éplucher les docs possibles
+[06:11 -> 06:13] des pièges juins de la message et leurs chiffres.
+[06:13 -> 06:15] Ce qui était plutôt une bonne idée
+[06:15 -> 06:17] car ils vont découvrir quelque chose d'essentiel.
+[06:17 -> 06:19] Si Apple chiffre tout ce qui passe sur la message,
+[06:19 -> 06:21] genre les numéros ou les messages,
+[06:21 -> 06:23] il y a une exception à ça et c'est les pièges juin.
+[06:23 -> 06:25] Avec un peu de savoir faire, enfin,
+[06:25 -> 06:27] surtout une équipe de cyber-sécurité à ses béton,
+[06:27 -> 06:28] il va être possible de les récupérer.
+[06:29 -> 06:31] En gros, une piège juin d'in-message, c'est deux choses.
+[06:31 -> 06:34] Le fichier qui est chiffré est la clé pour le déchiffrer.
+[06:34 -> 06:36] Et casse-père-ski se rend compte d'un truc très intéressant.
+[06:36 -> 06:38] Si le téléchargement du fichier est corrompue en corde-roule,
+[06:38 -> 06:41] alors le téléchargement ne se termine pas correctement.
+[06:41 -> 06:43] Et dans ce cas précis, si le téléchargement s'annule,
+[06:43 -> 06:44] la suite de l'attaque ne se lanceera pas.
+[06:44 -> 06:46] Et dans la suite de l'attaque, il y a quoi ?
+[06:46 -> 06:48] Les fonctions pour supprimer toutes les traces suspectes.
+[06:48 -> 06:50] Et dans ces traces, Kout de Boll, il a justement la clé
+[06:50 -> 06:52] qui permet de déchiffrer la piège juin.
+[06:52 -> 06:55] Casper-ski peut donc désormais choper le fichier chiffré
+[06:58 -> 07:00] qui sont la piège juin de comprométante,
+[07:00 -> 07:02] leur watch face ou le PDF, mais c'est pas trop.
+[07:02 -> 07:04] Et c'est donc parti pour des mois de travail afin de comprendre ce qui se passe.
+[07:04 -> 07:07] Il découvre alors que la piège juin devait activer une faille zéro-day
+[07:07 -> 07:09] basée sur TrueType, informe à de police,
+[07:09 -> 07:12] créée par appel dans la fin des années 80, toujours très utilisée aujourd'hui.
+[07:12 -> 07:14] Et qui comportait une faille extrêmement vieille,
+[07:14 -> 07:16] jamais trop remarqué jusque-là.
+[07:16 -> 07:19] C'était des vieilles fonctions, donc les fonctions adjustes
+[07:19 -> 07:23] qui sont plus utilisées et qui sont plus d'utus dans la spec officielle de TrueType,
+[07:23 -> 07:26] mais qui sont quand même là dans l'implementation des iPhones.
+[07:26 -> 07:28] Malheureusement, il y a une vulne de suite.
+[07:28 -> 07:31] On est donc face à des gens qui ont une connaissance extrêmement pointue
+[07:31 -> 07:33] ou alors qui ont passé un peu trop de temps à fouiller
+[07:33 -> 07:35] ou alors qui ont cette faille depuis très très longtemps.
+[07:35 -> 07:39] Elle travaille sur une section mémoire et sauf qu'en fait de la manière
+[07:39 -> 07:43] où c'est implementée, tu peux t'arranger pour qu'elle a immodifié
+[07:43 -> 07:47] en octet ou une valeur à l'extérieur de cette zone mémoire-là.
+[07:47 -> 07:51] Et en fait à partir de ça, tu peux prendre le contrôle sur la section suivante
+[07:51 -> 07:53] et en fait de fil en néguille, tu peux exécuter le code que tu veux
+[07:53 -> 07:58] en utilisant juste ce petit octet d'erreur.
+[07:58 -> 08:01] Bon, sur ce passage-là, on va le lever un peu le pé sur la technique
+[08:01 -> 08:03] car voici des fonctions que je ne peux clairement pas vous expliquer.
+[08:03 -> 08:05] Quand je ne veux pas mentir, j'y comprends rien du tout.
+[08:05 -> 08:07] Mais toutes les dans des descriptions si vraiment vous voulez vous pencher dessus.
+[08:07 -> 08:10] Mais dans l'idée, tout ça permet de préparer le terrain pour la suite de l'attaque
+[08:10 -> 08:11] qui va se dérouler en javascript.
+[08:11 -> 08:14] Ils exploitent des failles mémoire qui leur permettent d'élever les privilèges
+[08:14 -> 08:17] et de déployer un gigacode javascript de 11000 lignes.
+[08:17 -> 08:19] Genre, c'est très solide et c'est un peu le cœur du réacte.
+[08:20 -> 08:23] Et pour nous rien à ranger, tout est habitable vu qu'ils ont au pusquet le code.
+[08:23 -> 08:25] Il a curse à la quête de s'inscrire pour pouvoir être intercepté un moment
+[08:25 -> 08:27] alors ils ont rendu le code dégueulasse.
+[08:27 -> 08:31] L'oppusquation c'est ça, tu prends ton code et ton but c'est de le rendre illisible
+[08:31 -> 08:32] pour qu'il soit d'autre.
+[08:32 -> 08:34] Par exemple, enlever les noms de variables.
+[08:34 -> 08:37] Moi j'ai vu déjà des oppusquateurs en faisant du reverse.
+[08:37 -> 08:40] En fait, les noms de variables ça va être des mixes entre des L-mins-cules
+[08:40 -> 08:42] et des images-uscules, dans la genre 15 d'affilée.
+[08:42 -> 08:45] Et entre deux noms de variables, t'as juste un caractère qui change.
+[08:45 -> 08:48] Et du coup, tu dois te retaper à la main, le truc.
+[08:48 -> 08:51] Le comportement du logiciel c'est exactement le même,
+[08:51 -> 08:54] sauf qu'en fait, de le relire c'est impossible.
+[08:54 -> 09:01] C'est la première étape, quand tu veux empêcher quelqu'un de comprendre ton code de le reverse,
+[09:01 -> 09:04] ça va être de mettre de l'oppusquation.
+[09:04 -> 09:07] Et en plus rendu sans, il parvient de malgré tout et démêner tout ça.
+[09:07 -> 09:09] Et sur prise, il découvre deux nouvelles files à zéro day.
+[09:09 -> 09:11] La première, c'est un intégueur overflow,
+[09:11 -> 09:13] que le groupe qualifie d'extrêmement simple et puissant.
+[09:13 -> 09:16] Mais je vais laisser Mathie s'estchaîte de vous expliquer ça simplement,
+[09:16 -> 09:18] puisque c'est super simple.
+[09:18 -> 09:21] Ils vont exploiter une file dans une des fonctions du carnel.
+[09:21 -> 09:25] Tu mets la somme de deux valeurs dans la somme des passes de puissance 64.
+[09:25 -> 09:29] Et du coup, le dernier bit, le de puissance 64, il va être ignoré.
+[09:29 -> 09:32] Du coup, tu peux passer dans un registre à 64 bits.
+[09:32 -> 09:34] Du coup, c'est ça, il va revenir à zéro.
+[09:34 -> 09:38] Et donc, en fait, le pointeur de début et de fin de tazons de mémoire que tu réserves
+[09:38 -> 09:43] sont effectivement toutes les deux incluses dans la zone du processus par an.
+[09:43 -> 09:45] C'est un truc que je suis obligé d'avoir, normalement,
+[09:45 -> 09:48] la fin de tazons qui sont l'une avant l'autre.
+[09:48 -> 09:52] Et voilà, t'en as l'une, qui fait tout le tour qui va venir et qui est là.
+[09:52 -> 09:54] Et en fait, tu vas pouvoir dépasser et dire,
+[09:54 -> 09:57] je vais réserver toute la mémoire du système et dire, ok.
+[09:57 -> 10:02] Et du coup, à partir de ce moment-là, tu as un accès complet à la mémoire physique de tout l'iPhone.
+[10:02 -> 10:06] Et tu peux aller taper, aller gremandre dans les mémoires de différents processus.
+[10:06 -> 10:08] Ça, c'est ce qu'il casse sur la plupart des systèmes.
+[10:08 -> 10:10] Il faut qu'ils ont encore une couche de protection,
+[10:10 -> 10:14] qui fait qu'au niveau hardware, il va y avoir une vérification en plus qui va être faite,
+[10:14 -> 10:17] qui va du coup pas permettre de faire ce genre de truc.
+[10:17 -> 10:21] Donc, dans n'importe quel système, tu pourrais aller chercher, par exemple,
+[10:21 -> 10:24] directement en mémoire les motopasses de Google Chrome, par exemple.
+[10:24 -> 10:28] Pour aller lire les SMS, signales et tout comme ça, tu peux t'accécompler.
+[10:28 -> 10:30] Ici, ça va être un petit peu différent pour la lecture et l'écriture.
+[10:30 -> 10:33] Sur la iPhone, ils ont des protections physiques qui disent, bah voilà,
+[10:33 -> 10:36] tel le process, il n'a pas le droit d'aller lire à tel endroit.
+[10:36 -> 10:39] Donc, même si tu trouves une faille qui te permet d'aller lire n'importe où dans la mémoire,
+[10:39 -> 10:42] donc vraiment, si tu arrives à trouver une faille dans le carnel,
+[10:42 -> 10:45] et bah malgré tout, tu peux pas t'en servir.
+[10:45 -> 10:48] Voilà, donc j'espère que c'était simple et donc arrive la deuxième faille.
+[10:48 -> 10:51] Celle qui s'attaque directement à des zones de mémoire bien spécifiques de l'iPhone,
+[10:51 -> 10:54] mais pour ça, il faut connaître un peu le matériel sur lequel on bosse.
+[10:54 -> 10:57] Sur iPhone, les pusses, les pusses des iPhones et des Mac,
+[10:57 -> 11:00] c'est du Soc, donc System On Tip, qui fait qu'en fait dans une pousse,
+[11:00 -> 11:03] tu vas avoir ton processeur, ta ram, ta carte graphique et tout ça,
+[11:03 -> 11:05] dans le même type sur ta carte mère.
+[11:05 -> 11:07] La mémoire est partagée entre tous les appareils,
+[11:07 -> 11:11] et du coup pour communiquer, en fait, il mette des valeurs dans la mémoire
+[11:11 -> 11:13] des endroits bien précis, qui leur sont réservés,
+[11:13 -> 11:16] et ça, du coup, ça leur permet de communiquer entre différents devices.
+[11:16 -> 11:19] Et toutes ces zones sont dans une liste documentée et publique.
+[11:19 -> 11:22] C'est par exemple que si je mets des instructions de telle adresse à telle adresse,
+[11:22 -> 11:23] ça va aller aux GPU.
+[11:23 -> 11:27] On trouve donc des suites de milliers d'adresses pour communiquer à chaque composant,
+[11:27 -> 11:31] sauf qu'il y a parfois des plages de milliers d'adresses dont on ne connaît pas l'utilité
+[11:31 -> 11:32] et qui ne sont jamais évoqués.
+[11:32 -> 11:35] C'est une zone mémoire, elle est inscrite nulle part,
+[11:35 -> 11:38] elle est documentée nulle part, elle est utilisée nulle part.
+[11:38 -> 11:43] Probablement, c'est des trucs de debug pour les ingéries de shiaple.
+[11:43 -> 11:45] Et parmi ces dizaines de milliers d'adresses,
+[11:45 -> 11:48] l'exploit va en utiliser très précisément 6.
+[11:48 -> 11:51] Des adresses qui vont se révéler être extrêmement utiles.
+[11:51 -> 11:54] Si t'écris donc ces données dans ces 6 zones,
+[11:54 -> 11:58] t'as un process, au-part, qui va le faire pour toi et l'écrire,
+[11:58 -> 12:00] en contournant complètement ces protections hardware
+[12:00 -> 12:03] qui t'empêchent de le faire sur les autres zones mémoires que tu veux.
+[12:03 -> 12:05] Tu fais la passe décisive à ce truc-là,
+[12:05 -> 12:10] qui lui va faire très gentiment mettre les valeurs que tu veux,
+[12:10 -> 12:11] ou tu veux dans la mémoire.
+[12:11 -> 12:14] Et donc là, après, tu peux remplacer le code d'un processus
+[12:14 -> 12:16] que tu veux, qui va être exécuté avec des permissions routes.
+[12:16 -> 12:20] Tu peux faire vraiment tes chétois et là,
+[12:20 -> 12:23] tu es la roi du monde et tu peux faire vraiment ce que tu veux.
+[12:23 -> 12:26] Le problème, c'est que ces 6 adresses et milliers ont un peu magiques.
+[12:26 -> 12:28] C'est pas du tout, il n'y a pas de public.
+[12:34 -> 12:35] Donc là, il y a plusieurs possibilités.
+[12:35 -> 12:37] Soit ce sont des normes trahardeurs qui ont trouvé ça,
+[12:37 -> 12:39] soit il n'y a que les ingénieurs d'Apple qui peuvent s'apparça.
+[12:39 -> 12:40] Alors, est-ce qu'il y a une top chez eux,
+[12:40 -> 12:42] ou est-ce que les accords ont réussi à infiltrer leurs serveurs
+[12:42 -> 12:43] sans jamais se faire repérer ?
+[12:43 -> 12:45] Et bien, c'est impossible à dire et les remords vont montrant.
+[12:45 -> 12:46] Reste la dernière possibilité,
+[12:46 -> 12:48] qui sera de toute façon impossible à vérifier,
+[12:48 -> 12:50] une collab entre une avance de renseignement,
+[12:50 -> 12:52] là il est ça par exemple, et Apple.
+[12:52 -> 12:54] Du côté d'Apple, il dit que tu veux que tu devais faire des choses
+[12:54 -> 12:55] et que tu devrais faire des choses,
+[12:55 -> 12:56] et que tu devrais faire des choses,
+[12:56 -> 12:57] et que tu devrais faire des choses,
+[12:57 -> 12:58] qui sont impossible à vérifier,
+[12:58 -> 13:00] une collab entre une avance de renseignement,
+[13:00 -> 13:02] là il est ça par exemple, et Apple.
+[13:02 -> 13:04] Du côté d'Apple, il démente officiellement toute implication.
+[13:04 -> 13:08] Et là il est ça comme d'hab n'a aucun commentaire à faire à ce sujet.
+[13:08 -> 13:09] À ce moment-là, eux s'épliés,
+[13:09 -> 13:11] ils ont tout ce qu'il faut pour s'éclater sur votre iPhone.
+[13:11 -> 13:13] Genre-là maintenant, tout serait déjà parfait.
+[13:13 -> 13:14] Ouais, cette étape-là,
+[13:14 -> 13:16] t'es déjà le droit du monde sur la iPhone,
+[13:16 -> 13:17] et pourtant les attaquants,
+[13:17 -> 13:20] ils ont encore et encore et vont être exploités,
+[13:20 -> 13:21] ils vont remettre une pilote,
+[13:21 -> 13:24] pour être vraiment sur et certain que ils sont pas observés,
+[13:24 -> 13:26] pour être sur et certain que la cible,
+[13:26 -> 13:30] c'est la bonne, etc. pour vraiment encore plus qu'à m'offrir leur attaque.
+[13:30 -> 13:33] Il n'encore rien mis en place pour expilter vos données, mais il pourrait juste télécharger un mal
+[13:33 -> 13:37] ouer qui fraîle taf. Et c'est ce que les chercheurs pensaient trouver après l'utilisation
+[13:37 -> 13:41] d'un tel exploit. Et pourtant, non. Car tout ça ne va servir qu'il y a une seule chose,
+[13:41 -> 13:45] lancé la chaîne de validatorze qu'on a vu à vous. Et oui, le script qui fait le gros triangolo
+[13:45 -> 13:49] jaune est son petit frère. Il y a un deuxième validator qui va s'étefoi aller chercher davantage d'infos
+[13:49 -> 13:52] sur la cible. Mais de façon beaucoup plus poussée qu'avant.
+[13:52 -> 13:57] Histoire d'être sûr que c'est bien tassible que t'es en train de péter et que t'es pas sûr
+[13:57 -> 14:00] un iPhone qui est en train d'être scruté par 15 chercheurs de sécus.
+[14:00 -> 14:06] C'est vrai que ce serait coquasse quoi. On voit un numéro de tel, un email, un identifiant
+[14:06 -> 14:11] Apple, l'alice de toutes les applications installées et si la machine est déjà le bréquet ou non.
+[14:11 -> 14:16] Dès qu'il voit qu'il y a le moindre truc, le moindre souci potentiel, déjà il nettoit
+[14:16 -> 14:22] tout, il plie les goals et il reste caché, il exécutera du tout. Et en plus, il en voit
+[14:22 -> 14:26] un petit rapport créateur du virus pour qu'il puisse se préparer potentiellement et est-ce
+[14:26 -> 14:30] que effectivement hier une défense qui soit en train de se mettre en place. Il y a même
+[14:30 -> 14:32] une fonction pour détecter un éventuel anti-virus.
+[14:32 -> 14:35] Est-ce qu'il est espensé que ça pourrait aussi infecter des Mac ?
+[14:35 -> 14:40] En fait, les architectures de Mac et Diphones sont très proches. Le Cardel, c'est
+[14:40 -> 14:45] quasi il-même, il s'appelle XNU. Tu vas avoir pareil, en fait les puces, c'est des
+[14:45 -> 14:49] saucés pour les deux qui vont utiliser. Alors je ne sais pas si c'est exactement les mêmes
+[14:49 -> 14:55] fonctionnalités, mais effectivement, il y a des grosses similarités entre les deux,
+[14:55 -> 14:59] qui laissent entendre que soit l'exploite a été développée mais pas mis en oeuvre, soit
+[14:59 -> 15:03] ils ont commencé à le développer, mais ils n'ont pas les oboues encore, soit qu'il a été
+[15:03 -> 15:08] développé mis en oeuvre et que là actuellement il est dans la nature et que là du coup, pour
+[15:08 -> 15:09] le coup, il n'a pas du tout été détectée.
+[15:09 -> 15:13] Est-ce qu'il y a mal? C'est qu'il n'y a plus d'autre fuscation du tout. Toutes les
+[15:13 -> 15:16] fonctions dont on parle ici, elles sont écrits en clair. Il y a un cœur pensé
+[15:16 -> 15:20] sûrement pas que des gens arrivent à aller jusque là, mais pourtant qu'est-ce qu'il
+[15:20 -> 15:22] a réussi. Bref, si tous les faisons vert et que vous êtes
+[15:22 -> 15:25] bel et bien une cible qui les intéresse, une enquête est envoyée pour vous envoyer le maloi
+[15:25 -> 15:28] air final.
+[15:28 -> 15:30] Félicitations vous venez d'être triangulés.
+[15:30 -> 15:33] Votre iPhone est désormais directement connecté au hacker à n'importe quel moment.
+[15:33 -> 15:38] Enfin presque car ce virus n'est pas persistant. C'est-à-dire que si vous redémarriez votre
+[15:38 -> 15:42] iPhone, vous en êtes débarrassé. Enfin, jusqu'au prochain MSL, je pirateais qui vous en verrons
+[15:42 -> 15:44] dès qu'ils se seront rendus compte que ça ne fonctionne plus.
+[15:44 -> 15:48] Ah bah tu peux pas le savoir du tout hein, tu as aucun comportement suspect parce qu'en
+[15:48 -> 15:52] fait même tu vois le logistrement du micro qui est normalement même un truc que tu vois
+[15:52 -> 15:56] pas quoi. Il s'assure que l'écran soit éteint quand ils enregistrent le micro, il
+[15:56 -> 15:59] s'estort d'être 100% sûr que tu t'en comptes de rien. Enfin tu as vraiment ta
+[15:59 -> 16:04] aucun signe qui te dit que c'est ça ou pas quoi. Et en finale, ils pourront prendre tout
+[16:04 -> 16:05] ce qu'ils veulent.
+[16:05 -> 16:10] L'onqualisation de ton réel, fichier, processus, micro, motepasse, album photo.
+[16:10 -> 16:14] En toutant pourquoi ce privé, ils ont quand même bien charbonné pour en arriver jusque
+[16:14 -> 16:19] là, ce serait dommage de ne pas tout récupérer quoi. Et dans tout ça, il y a même l'utilisation
+[16:19 -> 16:22] du machine learning. Les hackers vont se servir de la pousse d'Apple qui s'occupe d'assigner
+[16:22 -> 16:26] automatiquement des labels à vos photos. C'est comme ça par exemple que comme vous cherchez
+[16:26 -> 16:30] chiens dans votre galerie, votre iPhone vous montre uniquement des photos qui ont des chiens.
+[16:30 -> 16:35] Pour pas avoir à traiter des centaines de milliers de photos qui reçoivent en flux continu,
+[16:35 -> 16:39] en fait au lieu d'ex filtrer les photos, ils vont d'abord être filtrés les tags. Donc typiquement,
+[16:39 -> 16:43] il y a tellement qui a été détectée sur le truc. C'est un document scanner.
+[16:43 -> 16:49] Voilà, l'iPhone va appliquer le plainteig d'acte, porte une photo dans la galerie. Et du coup,
+[16:49 -> 16:53] ils vont utiliser ces tags là pour faire leur filtre. Et en fait, qu'ils n'aient pas
+[16:53 -> 16:59] le traiter de leur côté à mettre au place, de suite de traitement là-dessus. Bref, vous l'avez
+[16:59 -> 17:02] compris, on est sur quelque chose d'extrémons sérieux. Quitte au nommant n'a pas fait en
+[17:02 -> 17:07] druxendeur de la sphère tech et encore c'est très précis. Pourtant, on a vu des vulnérabilités
+[17:07 -> 17:11] déployées et du malware qui est mis en place. On est clairement dans la même gamme que Pegasus.
+[17:11 -> 17:16] Functionnellement, l'outil, il est tout aussi puissant que Pegasus. Je sais plus exactement
+[17:16 -> 17:21] comment ça marche à Pegasus, mais je crois que c'est un peu préparé, il suffit d'avoir le 06 de
+[17:21 -> 17:29] ta victime et tu le donne à ta accueur et puis en 5 minutes, le truc est up et il tourne sur le système
+[17:29 -> 17:36] et il aspire tout activement. Donc ouais, fonctionnellement, c'est la même chose, c'est les mêmes dangers,
+[17:36 -> 17:40] sauf que là, on ne sait pas qui l'utilise, on ne sait pas qu'ils vend, on ne sait pas tout ça.
+[17:40 -> 17:45] Donc, je dirais même presque encore plus dangereux et on ne sait pas de sa vieur et on ne sait pas.
+[17:45 -> 17:50] On parle de 4FY 0D d'une affection, on n'a zéro clique, donc sans aucune interaction de l'utilisateur
+[17:50 -> 17:55] et qui indétextable, sans faire un backup et de creuser très très loin. D'après des experts,
+[17:55 -> 17:58] on s'y verrit sécurité, toute cette chaîne d'attaque pourrait facilement valoir dans les plus de
+[17:58 -> 18:03] 10 millions de dollars. On est sur du travail de qualité et sur des moyens potentiellement démesurés.
+[18:03 -> 18:05] Alors pourquoi est-ce que ça a fait aussi peu de bruit ?
+[18:05 -> 18:09] Et bien possiblement qu'il n'y a aucune attribution derrière. On ne sait pas qui attaque et on n'est pas
+[18:09 -> 18:14] certains des cibles non plus. Mais bon, vu les moyens employés, on se doute que c'est probablement
+[18:14 -> 18:18] un groupe étatique derrière tout ça. Qu'est-ce qu'il y a décidé de la jouer safe et il n'on
+[18:18 -> 18:21] nommé personne comme responsable. Ils n'ont pas de profitant jibes donc ils ne préfèrent pas s'avancer.
+[18:21 -> 18:24] Mais vous savez qu'il n'a aucun mal à s'avancer et qu'il y a communiquer dessus ?
+[18:24 -> 18:29] Et bien la Russie, via son agence de cyber sécurité, mais également par le FSB, son agence de renseignement.
+[18:29 -> 18:33] Et ils n'y vont pas avec d'autres la cuillère. Il balance que c'est de les américains,
+[18:33 -> 18:37] tout simplement et plus précisément la NSA, qui serait derrière tout ça. Et ils affirment même que se
+[18:37 -> 18:42] serait en collaboration avec Apple. Il n'importe aucune preuve, mais voilà, c'est sur des communiqués
+[18:42 -> 18:46] officiels. Qui sortent pile le même jour que le premier apport public de Casperski. La NSA comme
+[18:46 -> 18:50] d'hab se contente de dire qu'elle n'a aucun commentaire à faire à ce sujet. Bon évidemment on connaît la Russie,
+[18:50 -> 18:54] il peuvent dire un petit peu ce qu'il veulent, d'un autre côté il n'empêche qu'il y a malgré tout
+[18:54 -> 18:58] de grandes chances que ce balloir provienne d'une grande puissance. Et c'est clairement duquel livre de
+[18:58 -> 19:01] ce qu'il n'a déjà pu mettre en place, la NSA. La seule trace que les hackers ont laissé, c'est une
+[19:01 -> 19:06] liste de 40 emails chiffrées en MD5, depuis lesquels ils envoyaient les pièces jointes. Elles ont été
+[19:06 -> 19:10] retrouvées dans un des scripts qui permettait de supprimer les IMS-SELG provenant des adresse-mails en question.
+[19:10 -> 19:14] Et ne leur pas fallu longtemps pour les casser. Ils les ont donc fourni à Apple qui en sera peut-être
+[19:14 -> 19:18] plus sur la source de la tague grâce à ça. Mais de leur côté, toujours aucune prise de parle. On
+[19:18 -> 19:21] sait juste qu'ils ont patché toutes les failles suite au travail de Casperski. Et de leur côté, les
+[19:21 -> 19:27] chercheurs ont sorti un soft qui vous permet d'analyser un backup iTunes pour voir si vous avez été infecté ou non. Il reste
+[19:27 -> 19:31] ce pendant beaucoup de mystères autour de cet affaire. Vu les failles exploitaient en pouce demander si Apple
+[19:31 -> 19:34] était au courant, voir s'ils sont impliqués. Car on le sait, il y a plusieurs boîtes qui n'hésitent pas à
+[19:34 -> 19:39] collaborer avec les autorités. Votre même affilé leur code source. Mais Apple lutte pour garder son image
+[19:39 -> 19:44] d'un dépendance. Même l'en de grosses affaires criminels ou terroristes, il reste toujours sur la même
+[19:44 -> 19:49] ligne directrice, il n'aideront ni le vieil, ni la NSA, à dévéruer leur matos. Et sur cet affaire,
+[19:49 -> 19:53] ils se contiennent de commenter ceci. Nous n'avons jamais collaboré avec un gouvernement pour insérer des
+[19:53 -> 19:58] backdoor dans nos produits et nous ne le ferons jamais. Ce qui est certain, c'est que cet attaque est
+[19:58 -> 20:03] démantiel. Les premières traces d'infection ont réellus en 2019 et ont continué jusqu'en juin 2023. Si
+[20:03 -> 20:06] blanc aussi vient des iPhones, il y a plus de 10 ans que la dernière version de l'époque.
+[20:06 -> 20:12] T'as des vulnérabilités qui s'exploitent des trucs plus ou moins récents. Mais dans le code quand même
+[20:12 -> 20:18] du virus, ça peut exploiter des iPhones qui sont jusqu'à 10 ans qui vont exploiter des fonctions
+[20:18 -> 20:24] spécifiques des super vieux iPhones. Donc pareil, depuis combien de temps ce truc là est actif, on ne sait
+[20:24 -> 20:28] pas non plus. Alors, on ne saura sûrement jamais qu'il est derrière ni ceci de nous exacte et
+[20:28 -> 20:32] encore moins ce qu'il est en retirée. On sait juste qu'ils ont déployé des moyens colossaux pour ça et
+[20:32 -> 20:37] qu'ils ont tous mis en œuvre pour ne jamais détecter jusqu'à aujourd'hui. Voilà, on espère que ça vous
+[20:37 -> 20:41] a plu. Merci à Mathis d'avoir participé et répondu à une question et surtout nous avoir éclairé,
+[20:41 -> 20:44] c'était vraiment pas évident. Tous les liens sont en description si vous voulez plus de détails
+[20:44 -> 20:48] techniques. On a un type-i à Patreon si jamais vous voulez ne donner des sourds, on a un discord
+[20:48 -> 20:53] comme je l'ai dit, je suis sur Twitch, Insta TikTok, on fait des formats courts, les shorts. J'ai un
+[20:53 -> 20:58] ribque que je peux vous envoyer, si vraiment vous voulez nous soutenir, d'ici là, merci, on se retrouve
+[20:58 -> 21:00] bientôt pour une prochaine vidéo. Bisous, salut !
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Cette iPhone pourrait être piratée sans que je le sache, mon micro mais donner de localisation tous mes contacts mot de passe ou même mes messages tout pourrait être siphonné en continu sans que je m'arrête compte. Et pour être infectée, personne n'aurait eu besoin d'y toucher, qu'ils auraient juste eu besoin de mon numéro de téléphone. Ce scénario fait bien fluper et c'est pourtant ce qu'on découvert des chercheurs de Casper Skis et derniers mois, car ils aient un nom et étaient victimes eux-mêmes. Et ils ont raconté tout ça dans une conférence et une série d'articles passionnants qui retrasent comment ils ont découvert ce maloi extrêmement sophistiqué sur leurs iPhone. Évidemment tout ça est extrêmement technique donc on va faire le maximum pour rendre ça accessible. Alors on ne pourra pas tout aborder déjà qu'ils ne révèlent pas tout mais on va se concentrer sur le plus intéressant. Pour nous épauler on a donc la chance d'avoir Matisse Amel, un ami consultant en cyber-sécurité que je vous conseille de suivre sur Twitter ou Twitch. Bon je le harcèle pour qu'ils reprennent les lives. D'ailleurs moi aussi je l'ai chaque semaine donc passait me voir par Pity. Tout commence dans les locaux de Casper Skis à Moscou en fin 2022. Parmi tous les emplois qui bossent régulièrement sur les questions de cyber-sécurité, il y a une équipe spécialisée. La Grate Team. Ce sont des normes craques qui sont spécialisés sur les APT, c'est à dire les groupes de hack les plus dangereux du moment. C'est donc eux qui sont chargés de comprendre comment ces groupes agissent mais aussi comment fonctionnent leurs virus. D'habitude il regarde tout ça un peu de loin, on a pu à leurs clients, mais ce jour là la lert vient de chez eux. Et il découvre quelque chose de l'ouch sur leurs réseaux. Et qui plus est un réseau wifi où il n'y a que leurs iPhone qui sont connectés. Alors qu'est-ce qui se passe ? Et bien leur système de sécurité détecte une activité suspecte, ultra figue, qui faire des noms de domaines qui n'ont rien à faire là. Et à chaque fois juste avant une requête à une message qui vient des serveurs d'Apple. Le problème c'est qu'aucun des chercheurs ne comprends ce que c'est. Si ils utilisent bien leurs iPhone, ils n'ont pourtant pas reçu ou immis de messages aux horaires indiqués. Alors certes il y a du trafic régulier en bas grande, mais là ce truc avec les domaines est vraiment très suspeux. Première alerte. Et en creusant un peu il se rend compte que tous ces noms de domaines ont des points communs. Ils sont tous déposés chez Name Chip, un hébergeur de Domaine, ils sont tous protégés par Cloud Flare et ils sont toujours nommés de la même façon. Deuxième alerte. Mais rien ne semble montrer que leur iPhone est infecté. Tout fonctionne normalement. Il n'y a pas d'avoir particulière ni de comportement suspés. Juste ces connexions louches encore et encore. À partir de là, il se doute que quelque chose ne va pas alors il passe un mode contre espionnage. Ils n'en discute pas à l'oral et ils mettent de côté leurs téléphones. Et lorsqu'ils les analysent, ils les isolent dans des boîtes de faradés, histoire des tirs de bloquer, toutes les communications. Le mode opératoire à partir de là, c'est de vérifier ce qui se passe sur les téléphones et aussi du côté des serveurs. Premièrement, le téléphone. Ils vont essayer de du clacique de Forensique, mais ils ne fonctionnent pas sur ces versions de iOS. Alors ils passent par le bac Pyrton's de leurs iPhones. Qui aussi est au nom de cela puisse paraître est encore très utilisé car il permet d'obtenir une copie presque parfaite de votre iPhone. C'est aussi une excellente façon de fouiller sans éveiller le moins de ressoups. Et là encore, il n'y a aucune trace habituels qu'on pourrait retrouver lors d'Arak. Mais en fouillant toute la structure, ils finissent enfin par trouver un début de piste. Des dossiers de pièces jointes complètement vides. Alors forcément, s'il y a des dossiers qui sont créés, ça veut dire qu'il y avait une pièce jointe dedans à un moment. Quand tu fais un peu de reverse, tu te dis qu'il y a un truc un peu bizarre qui se passe, tu as du de l'activité, mais derrière tout est nettoyé. Ça forcément, c'est que il y a du monde qui est passé par là. Et puis on a la regarder d'autres figiers, il se ponche sur une base de données, data usage.sculite, qui enregistre les connexions réseaux du téléphone. L'encore vous avez compris, rien de suspecte prime à bord. Si ce n'est les traces d'un processus qui n'a rien à faire là, basque payjote. C'est un processus qui existe bel et bien sur iOS, mais qui est obsolète depuis déjà plusieurs années. Mais en plus, ce qui n'est pas du tout censé recevoir ou envoyer des données. Ce qui pourtant le cas ici. On a donc de toute évidence une pièce jointe reçue par les iPhone et qui est immédiatement supprimé et qui en vont ensuite des données sur des sites étranges. Au moins ça progrès. À partir de là, ce qui serait vraiment pratique, ce serait d'avoir la pièce jointe en question, sauf qu'elle n'apparaît jamais sur les backup. Alors les chercheurs de casse-persquive ont tenté d'intercepter tout le trafie des iPhones grâce à un proxy. On appelle ça « du man idomidol ». Il n'y a plus qu'à attendre une réinfection et pour le savoir, il mette d'ailleurs en place un bot telegram pour recevoir des alertes comme c'est le cas. Casse-persquive devrait pouvoir à ce moment-là intercéter tout ce qui rentre ou sort de l'iPhone. Sauf qu'en réalité, Apple protège tout ce qui passe par un message. Un possible de lire en clair ce qui se passe et un possible de choper cette foutue pièce jointe. Bon ils ont malgré tout pas mal pour graisser. Ils peuvent pas aller plus loin pour le moment côté iPhone, alors ils vont voir ce qui se passe après l'infection initiale du côté des requêtes vers le serveur. Sauf que le serveur attend une clé spéciale pour accepter la requête. Une clé qui repose sur une autre clé privée gérée par le serveur. Sauf que Casse-persquive ne dispose pas de ses clés, mais il pourrait essayer à générer leur propre clé, publier privée et à les utiliser en faisant croire grâce au proxie que tout est ok et ça passe. En gros, Casse-persquive a juste de changer la clé et la sérieure de la porte qu'il voulait ouvrir. Et derrière cette hurelle, il y a un script. Et le tave d'une partie de ce script, c'est d'afficher ceci. Intrionglejon. Ce trianglejon permet de savoir qu'elle processore graphique vous avez la résolution de votre écran, la version d'une navigateur, et donc sur mon l'OS et plus l'un d'autres choses. Juste en affichant, intriongle. On appelle ça du canvas finger printing. C'est ça que tu vas avoir différents moteurs de renders en fonction des navigateurs. Typiquement, sur comment tu gères les pixels qui sont au bord du triumple. L'alliasing, en fait, la surface pleine et la background. C'est petite valeur de pixel là qui peut être quasiment toujours identique d'un iPhone à l'autre. En fait, même juste un bit de différence, ça te permet d'identifier exactement sur quel iPhone tu vas être. Mais c'est vrai que intuitivement, moi, je me dis que à quel point c'est efficace ce truc-là, ça marche bien, mais c'est surprenant qu'il fasse ça comme ça, plutôt que de juste récolter en masse, mais c'est aussi une manière de le faire, de le faire, de super discrète. Pourquoi ils font tout ça ? Et bien on sait pas trop. Ce qui est sûr, c'est qu'il cherche à savoir quel type de bateau, et si on t'en infecte. C'est ce qu'on appelle un validateur. Si ils sont satisfaits, balance la suite de l'attaque, sinon ils se contente de supprimer toutes les traces de leur passage. Et dans cette suppression, il y a deux lignes de code qui vous particulièrement interpellent les chercheurs. Une requête pour supprimer un fichier.watchFace. C'est-à-dire un fichier de quatre ans d'Apple Watch qui peut se partager par aïe message. Le tout évident, c'est un très bon candidat pour être la piège juin de qu'il cherche désespérément depuis le début. Alors étonnamment, il ne mentionne qu'une seule fois se fichier pour un watchFace dans un de leurs articles. Dans le reste de la conférence, il dit que c'est un point de PDF qui a lancé l'infection. Alors on a trouvé ça curieux, on a écrit à un des chercheurs qui nous a dit la suite au prochain épisode dans un autre article. En attendant, on aime bien croire que ça fichier pour un watchFace plutôt qu'un PDF, dans le doute, vous savez tout. Ok, on va s'arrêter là sur cette partie, on va repartir au début, chercher cette piège juin. Dans tous les cas, ils ont enfin une preuve concrète qu'il y avait les biens et une piège juin qui se fait supprimer. Alors, c'est leur motif à croder de ce côté et ils vont se taper des journées sur mon tréphone à éplucher les docs possibles des pièges juins de la message et leurs chiffres. Ce qui était plutôt une bonne idée car ils vont découvrir quelque chose d'essentiel. Si Apple chiffre tout ce qui passe sur la message, genre les numéros ou les messages, il y a une exception à ça et c'est les pièges juin. Avec un peu de savoir faire, enfin, surtout une équipe de cyber-sécurité à ses béton, il va être possible de les récupérer. En gros, une piège juin d'in-message, c'est deux choses. Le fichier qui est chiffré est la clé pour le déchiffrer. Et casse-père-ski se rend compte d'un truc très intéressant. Si le téléchargement du fichier est corrompue en corde-roule, alors le téléchargement ne se termine pas correctement. Et dans ce cas précis, si le téléchargement s'annule, la suite de l'attaque ne se lanceera pas. Et dans la suite de l'attaque, il y a quoi ? Les fonctions pour supprimer toutes les traces suspectes. Et dans ces traces, Kout de Boll, il a justement la clé qui permet de déchiffrer la piège juin. Casper-ski peut donc désormais choper le fichier chiffré qui sont la piège juin de comprométante, leur watch face ou le PDF, mais c'est pas trop. Et c'est donc parti pour des mois de travail afin de comprendre ce qui se passe. Il découvre alors que la piège juin devait activer une faille zéro-day basée sur TrueType, informe à de police, créée par appel dans la fin des années 80, toujours très utilisée aujourd'hui. Et qui comportait une faille extrêmement vieille, jamais trop remarqué jusque-là. C'était des vieilles fonctions, donc les fonctions adjustes qui sont plus utilisées et qui sont plus d'utus dans la spec officielle de TrueType, mais qui sont quand même là dans l'implementation des iPhones. Malheureusement, il y a une vulne de suite. On est donc face à des gens qui ont une connaissance extrêmement pointue ou alors qui ont passé un peu trop de temps à fouiller ou alors qui ont cette faille depuis très très longtemps. Elle travaille sur une section mémoire et sauf qu'en fait de la manière où c'est implementée, tu peux t'arranger pour qu'elle a immodifié en octet ou une valeur à l'extérieur de cette zone mémoire-là. Et en fait à partir de ça, tu peux prendre le contrôle sur la section suivante et en fait de fil en néguille, tu peux exécuter le code que tu veux en utilisant juste ce petit octet d'erreur. Bon, sur ce passage-là, on va le lever un peu le pé sur la technique car voici des fonctions que je ne peux clairement pas vous expliquer. Quand je ne veux pas mentir, j'y comprends rien du tout. Mais toutes les dans des descriptions si vraiment vous voulez vous pencher dessus. Mais dans l'idée, tout ça permet de préparer le terrain pour la suite de l'attaque qui va se dérouler en javascript. Ils exploitent des failles mémoire qui leur permettent d'élever les privilèges et de déployer un gigacode javascript de 11000 lignes. Genre, c'est très solide et c'est un peu le cœur du réacte. Et pour nous rien à ranger, tout est habitable vu qu'ils ont au pusquet le code. Il a curse à la quête de s'inscrire pour pouvoir être intercepté un moment alors ils ont rendu le code dégueulasse. L'oppusquation c'est ça, tu prends ton code et ton but c'est de le rendre illisible pour qu'il soit d'autre. Par exemple, enlever les noms de variables. Moi j'ai vu déjà des oppusquateurs en faisant du reverse. En fait, les noms de variables ça va être des mixes entre des L-mins-cules et des images-uscules, dans la genre 15 d'affilée. Et entre deux noms de variables, t'as juste un caractère qui change. Et du coup, tu dois te retaper à la main, le truc. Le comportement du logiciel c'est exactement le même, sauf qu'en fait, de le relire c'est impossible. C'est la première étape, quand tu veux empêcher quelqu'un de comprendre ton code de le reverse, ça va être de mettre de l'oppusquation. Et en plus rendu sans, il parvient de malgré tout et démêner tout ça. Et sur prise, il découvre deux nouvelles files à zéro day. La première, c'est un intégueur overflow, que le groupe qualifie d'extrêmement simple et puissant. Mais je vais laisser Mathie s'estchaîte de vous expliquer ça simplement, puisque c'est super simple. Ils vont exploiter une file dans une des fonctions du carnel. Tu mets la somme de deux valeurs dans la somme des passes de puissance 64. Et du coup, le dernier bit, le de puissance 64, il va être ignoré. Du coup, tu peux passer dans un registre à 64 bits. Du coup, c'est ça, il va revenir à zéro. Et donc, en fait, le pointeur de début et de fin de tazons de mémoire que tu réserves sont effectivement toutes les deux incluses dans la zone du processus par an. C'est un truc que je suis obligé d'avoir, normalement, la fin de tazons qui sont l'une avant l'autre. Et voilà, t'en as l'une, qui fait tout le tour qui va venir et qui est là. Et en fait, tu vas pouvoir dépasser et dire, je vais réserver toute la mémoire du système et dire, ok. Et du coup, à partir de ce moment-là, tu as un accès complet à la mémoire physique de tout l'iPhone. Et tu peux aller taper, aller gremandre dans les mémoires de différents processus. Ça, c'est ce qu'il casse sur la plupart des systèmes. Il faut qu'ils ont encore une couche de protection, qui fait qu'au niveau hardware, il va y avoir une vérification en plus qui va être faite, qui va du coup pas permettre de faire ce genre de truc. Donc, dans n'importe quel système, tu pourrais aller chercher, par exemple, directement en mémoire les motopasses de Google Chrome, par exemple. Pour aller lire les SMS, signales et tout comme ça, tu peux t'accécompler. Ici, ça va être un petit peu différent pour la lecture et l'écriture. Sur la iPhone, ils ont des protections physiques qui disent, bah voilà, tel le process, il n'a pas le droit d'aller lire à tel endroit. Donc, même si tu trouves une faille qui te permet d'aller lire n'importe où dans la mémoire, donc vraiment, si tu arrives à trouver une faille dans le carnel, et bah malgré tout, tu peux pas t'en servir. Voilà, donc j'espère que c'était simple et donc arrive la deuxième faille. Celle qui s'attaque directement à des zones de mémoire bien spécifiques de l'iPhone, mais pour ça, il faut connaître un peu le matériel sur lequel on bosse. Sur iPhone, les pusses, les pusses des iPhones et des Mac, c'est du Soc, donc System On Tip, qui fait qu'en fait dans une pousse, tu vas avoir ton processeur, ta ram, ta carte graphique et tout ça, dans le même type sur ta carte mère. La mémoire est partagée entre tous les appareils, et du coup pour communiquer, en fait, il mette des valeurs dans la mémoire des endroits bien précis, qui leur sont réservés, et ça, du coup, ça leur permet de communiquer entre différents devices. Et toutes ces zones sont dans une liste documentée et publique. C'est par exemple que si je mets des instructions de telle adresse à telle adresse, ça va aller aux GPU. On trouve donc des suites de milliers d'adresses pour communiquer à chaque composant, sauf qu'il y a parfois des plages de milliers d'adresses dont on ne connaît pas l'utilité et qui ne sont jamais évoqués. C'est une zone mémoire, elle est inscrite nulle part, elle est documentée nulle part, elle est utilisée nulle part. Probablement, c'est des trucs de debug pour les ingéries de shiaple. Et parmi ces dizaines de milliers d'adresses, l'exploit va en utiliser très précisément 6. Des adresses qui vont se révéler être extrêmement utiles. Si t'écris donc ces données dans ces 6 zones, t'as un process, au-part, qui va le faire pour toi et l'écrire, en contournant complètement ces protections hardware qui t'empêchent de le faire sur les autres zones mémoires que tu veux. Tu fais la passe décisive à ce truc-là, qui lui va faire très gentiment mettre les valeurs que tu veux, ou tu veux dans la mémoire. Et donc là, après, tu peux remplacer le code d'un processus que tu veux, qui va être exécuté avec des permissions routes. Tu peux faire vraiment tes chétois et là, tu es la roi du monde et tu peux faire vraiment ce que tu veux. Le problème, c'est que ces 6 adresses et milliers ont un peu magiques. C'est pas du tout, il n'y a pas de public. Donc là, il y a plusieurs possibilités. Soit ce sont des normes trahardeurs qui ont trouvé ça, soit il n'y a que les ingénieurs d'Apple qui peuvent s'apparça. Alors, est-ce qu'il y a une top chez eux, ou est-ce que les accords ont réussi à infiltrer leurs serveurs sans jamais se faire repérer ? Et bien, c'est impossible à dire et les remords vont montrant. Reste la dernière possibilité, qui sera de toute façon impossible à vérifier, une collab entre une avance de renseignement, là il est ça par exemple, et Apple. Du côté d'Apple, il dit que tu veux que tu devais faire des choses et que tu devrais faire des choses, et que tu devrais faire des choses, et que tu devrais faire des choses, qui sont impossible à vérifier, une collab entre une avance de renseignement, là il est ça par exemple, et Apple. Du côté d'Apple, il démente officiellement toute implication. Et là il est ça comme d'hab n'a aucun commentaire à faire à ce sujet. À ce moment-là, eux s'épliés, ils ont tout ce qu'il faut pour s'éclater sur votre iPhone. Genre-là maintenant, tout serait déjà parfait. Ouais, cette étape-là, t'es déjà le droit du monde sur la iPhone, et pourtant les attaquants, ils ont encore et encore et vont être exploités, ils vont remettre une pilote, pour être vraiment sur et certain que ils sont pas observés, pour être sur et certain que la cible, c'est la bonne, etc. pour vraiment encore plus qu'à m'offrir leur attaque. Il n'encore rien mis en place pour expilter vos données, mais il pourrait juste télécharger un mal ouer qui fraîle taf. Et c'est ce que les chercheurs pensaient trouver après l'utilisation d'un tel exploit. Et pourtant, non. Car tout ça ne va servir qu'il y a une seule chose, lancé la chaîne de validatorze qu'on a vu à vous. Et oui, le script qui fait le gros triangolo jaune est son petit frère. Il y a un deuxième validator qui va s'étefoi aller chercher davantage d'infos sur la cible. Mais de façon beaucoup plus poussée qu'avant. Histoire d'être sûr que c'est bien tassible que t'es en train de péter et que t'es pas sûr un iPhone qui est en train d'être scruté par 15 chercheurs de sécus. C'est vrai que ce serait coquasse quoi. On voit un numéro de tel, un email, un identifiant Apple, l'alice de toutes les applications installées et si la machine est déjà le bréquet ou non. Dès qu'il voit qu'il y a le moindre truc, le moindre souci potentiel, déjà il nettoit tout, il plie les goals et il reste caché, il exécutera du tout. Et en plus, il en voit un petit rapport créateur du virus pour qu'il puisse se préparer potentiellement et est-ce que effectivement hier une défense qui soit en train de se mettre en place. Il y a même une fonction pour détecter un éventuel anti-virus. Est-ce qu'il est espensé que ça pourrait aussi infecter des Mac ? En fait, les architectures de Mac et Diphones sont très proches. Le Cardel, c'est quasi il-même, il s'appelle XNU. Tu vas avoir pareil, en fait les puces, c'est des saucés pour les deux qui vont utiliser. Alors je ne sais pas si c'est exactement les mêmes fonctionnalités, mais effectivement, il y a des grosses similarités entre les deux, qui laissent entendre que soit l'exploite a été développée mais pas mis en oeuvre, soit ils ont commencé à le développer, mais ils n'ont pas les oboues encore, soit qu'il a été développé mis en oeuvre et que là actuellement il est dans la nature et que là du coup, pour le coup, il n'a pas du tout été détectée. Est-ce qu'il y a mal? C'est qu'il n'y a plus d'autre fuscation du tout. Toutes les fonctions dont on parle ici, elles sont écrits en clair. Il y a un cœur pensé sûrement pas que des gens arrivent à aller jusque là, mais pourtant qu'est-ce qu'il a réussi. Bref, si tous les faisons vert et que vous êtes bel et bien une cible qui les intéresse, une enquête est envoyée pour vous envoyer le maloi air final. Félicitations vous venez d'être triangulés. Votre iPhone est désormais directement connecté au hacker à n'importe quel moment. Enfin presque car ce virus n'est pas persistant. C'est-à-dire que si vous redémarriez votre iPhone, vous en êtes débarrassé. Enfin, jusqu'au prochain MSL, je pirateais qui vous en verrons dès qu'ils se seront rendus compte que ça ne fonctionne plus. Ah bah tu peux pas le savoir du tout hein, tu as aucun comportement suspect parce qu'en fait même tu vois le logistrement du micro qui est normalement même un truc que tu vois pas quoi. Il s'assure que l'écran soit éteint quand ils enregistrent le micro, il s'estort d'être 100% sûr que tu t'en comptes de rien. Enfin tu as vraiment ta aucun signe qui te dit que c'est ça ou pas quoi. Et en finale, ils pourront prendre tout ce qu'ils veulent. L'onqualisation de ton réel, fichier, processus, micro, motepasse, album photo. En toutant pourquoi ce privé, ils ont quand même bien charbonné pour en arriver jusque là, ce serait dommage de ne pas tout récupérer quoi. Et dans tout ça, il y a même l'utilisation du machine learning. Les hackers vont se servir de la pousse d'Apple qui s'occupe d'assigner automatiquement des labels à vos photos. C'est comme ça par exemple que comme vous cherchez chiens dans votre galerie, votre iPhone vous montre uniquement des photos qui ont des chiens. Pour pas avoir à traiter des centaines de milliers de photos qui reçoivent en flux continu, en fait au lieu d'ex filtrer les photos, ils vont d'abord être filtrés les tags. Donc typiquement, il y a tellement qui a été détectée sur le truc. C'est un document scanner. Voilà, l'iPhone va appliquer le plainteig d'acte, porte une photo dans la galerie. Et du coup, ils vont utiliser ces tags là pour faire leur filtre. Et en fait, qu'ils n'aient pas le traiter de leur côté à mettre au place, de suite de traitement là-dessus. Bref, vous l'avez compris, on est sur quelque chose d'extrémons sérieux. Quitte au nommant n'a pas fait en druxendeur de la sphère tech et encore c'est très précis. Pourtant, on a vu des vulnérabilités déployées et du malware qui est mis en place. On est clairement dans la même gamme que Pegasus. Functionnellement, l'outil, il est tout aussi puissant que Pegasus. Je sais plus exactement comment ça marche à Pegasus, mais je crois que c'est un peu préparé, il suffit d'avoir le 06 de ta victime et tu le donne à ta accueur et puis en 5 minutes, le truc est up et il tourne sur le système et il aspire tout activement. Donc ouais, fonctionnellement, c'est la même chose, c'est les mêmes dangers, sauf que là, on ne sait pas qui l'utilise, on ne sait pas qu'ils vend, on ne sait pas tout ça. Donc, je dirais même presque encore plus dangereux et on ne sait pas de sa vieur et on ne sait pas. On parle de 4FY 0D d'une affection, on n'a zéro clique, donc sans aucune interaction de l'utilisateur et qui indétextable, sans faire un backup et de creuser très très loin. D'après des experts, on s'y verrit sécurité, toute cette chaîne d'attaque pourrait facilement valoir dans les plus de 10 millions de dollars. On est sur du travail de qualité et sur des moyens potentiellement démesurés. Alors pourquoi est-ce que ça a fait aussi peu de bruit ? Et bien possiblement qu'il n'y a aucune attribution derrière. On ne sait pas qui attaque et on n'est pas certains des cibles non plus. Mais bon, vu les moyens employés, on se doute que c'est probablement un groupe étatique derrière tout ça. Qu'est-ce qu'il y a décidé de la jouer safe et il n'on nommé personne comme responsable. Ils n'ont pas de profitant jibes donc ils ne préfèrent pas s'avancer. Mais vous savez qu'il n'a aucun mal à s'avancer et qu'il y a communiquer dessus ? Et bien la Russie, via son agence de cyber sécurité, mais également par le FSB, son agence de renseignement. Et ils n'y vont pas avec d'autres la cuillère. Il balance que c'est de les américains, tout simplement et plus précisément la NSA, qui serait derrière tout ça. Et ils affirment même que se serait en collaboration avec Apple. Il n'importe aucune preuve, mais voilà, c'est sur des communiqués officiels. Qui sortent pile le même jour que le premier apport public de Casperski. La NSA comme d'hab se contente de dire qu'elle n'a aucun commentaire à faire à ce sujet. Bon évidemment on connaît la Russie, il peuvent dire un petit peu ce qu'il veulent, d'un autre côté il n'empêche qu'il y a malgré tout de grandes chances que ce balloir provienne d'une grande puissance. Et c'est clairement duquel livre de ce qu'il n'a déjà pu mettre en place, la NSA. La seule trace que les hackers ont laissé, c'est une liste de 40 emails chiffrées en MD5, depuis lesquels ils envoyaient les pièces jointes. Elles ont été retrouvées dans un des scripts qui permettait de supprimer les IMS-SELG provenant des adresse-mails en question. Et ne leur pas fallu longtemps pour les casser. Ils les ont donc fourni à Apple qui en sera peut-être plus sur la source de la tague grâce à ça. Mais de leur côté, toujours aucune prise de parle. On sait juste qu'ils ont patché toutes les failles suite au travail de Casperski. Et de leur côté, les chercheurs ont sorti un soft qui vous permet d'analyser un backup iTunes pour voir si vous avez été infecté ou non. Il reste ce pendant beaucoup de mystères autour de cet affaire. Vu les failles exploitaient en pouce demander si Apple était au courant, voir s'ils sont impliqués. Car on le sait, il y a plusieurs boîtes qui n'hésitent pas à collaborer avec les autorités. Votre même affilé leur code source. Mais Apple lutte pour garder son image d'un dépendance. Même l'en de grosses affaires criminels ou terroristes, il reste toujours sur la même ligne directrice, il n'aideront ni le vieil, ni la NSA, à dévéruer leur matos. Et sur cet affaire, ils se contiennent de commenter ceci. Nous n'avons jamais collaboré avec un gouvernement pour insérer des backdoor dans nos produits et nous ne le ferons jamais. Ce qui est certain, c'est que cet attaque est démantiel. Les premières traces d'infection ont réellus en 2019 et ont continué jusqu'en juin 2023. Si blanc aussi vient des iPhones, il y a plus de 10 ans que la dernière version de l'époque. T'as des vulnérabilités qui s'exploitent des trucs plus ou moins récents. Mais dans le code quand même du virus, ça peut exploiter des iPhones qui sont jusqu'à 10 ans qui vont exploiter des fonctions spécifiques des super vieux iPhones. Donc pareil, depuis combien de temps ce truc là est actif, on ne sait pas non plus. Alors, on ne saura sûrement jamais qu'il est derrière ni ceci de nous exacte et encore moins ce qu'il est en retirée. On sait juste qu'ils ont déployé des moyens colossaux pour ça et qu'ils ont tous mis en œuvre pour ne jamais détecter jusqu'à aujourd'hui. Voilà, on espère que ça vous a plu. Merci à Mathis d'avoir participé et répondu à une question et surtout nous avoir éclairé, c'était vraiment pas évident. Tous les liens sont en description si vous voulez plus de détails techniques. On a un type-i à Patreon si jamais vous voulez ne donner des sourds, on a un discord comme je l'ai dit, je suis sur Twitch, Insta TikTok, on fait des formats courts, les shorts. J'ai un ribque que je peux vous envoyer, si vraiment vous voulez nous soutenir, d'ici là, merci, on se retrouve bientôt pour une prochaine vidéo. Bisous, salut !

@@ -1,0 +1,804 @@
+1
+00:00:00,000 --> 00:00:06,000
+Je vous retrouve sous Kali cette fois ci pour parler d'un outil de reconnaissance tout en un, j'ai
+
+2
+00:00:06,000 --> 00:00:08,000
+nommé Maltego.
+
+3
+00:00:08,000 --> 00:00:14,000
+On peut le lancer directement dans Kali en se rendant dans le menu, puis dans Récupération d'informations,
+
+4
+00:00:14,000 --> 00:00:15,000
+puis Maltego.
+
+5
+00:00:15,000 --> 00:00:23,000
+Sinon, on peut ouvrir un terminal s'il n'est pas installé et faire sudo apt get install maltego.
+
+6
+00:00:23,000 --> 00:00:28,000
+Sinon, vous pouvez vous rendre sur le site officiel également et télécharger la version pour Windows,
+
+7
+00:00:28,000 --> 00:00:34,000
+pour Mac ou pour Linux et l'installer en suivant les instructions qui sont directement fournies et qui
+
+8
+00:00:34,000 --> 00:00:36,000
+seront à jour par rapport à la vidéo.
+
+9
+00:00:37,000 --> 00:00:44,000
+Maltego se lance et par défaut, il se présente sous cette forme d'interface là.
+
+10
+00:00:44,000 --> 00:00:47,000
+Mais avant, il va nous dire quelle est la version que l'on souhaite utiliser.
+
+11
+00:00:47,000 --> 00:00:52,000
+En effet, il y a plusieurs versions, notamment des versions payantes, dont l'une d'elle d'ailleurs,
+
+12
+00:00:52,000 --> 00:00:57,000
+qui a fait un petit peu réagir la communauté parce que le prix a beaucoup augmenté.
+
+13
+00:00:57,000 --> 00:01:02,000
+Mais rassurons nous, on peut utiliser nous la version ce Community Edition qui est gratuite.
+
+14
+00:01:02,000 --> 00:01:07,000
+Mais pour ce faire, il faut d'abord cliquer sur le bouton ici Register, puis ensuite il faudra revenir
+
+15
+00:01:07,000 --> 00:01:08,000
+et faire login.
+
+16
+00:01:08,000 --> 00:01:09,000
+En cliquant sur register.
+
+17
+00:01:09,000 --> 00:01:14,000
+On vous demandera peut être d'utiliser une adresse email dite professionnelle, sous entendu pas de
+
+18
+00:01:14,000 --> 00:01:16,000
+Hotmail, gmail, etc.
+
+19
+00:01:16,000 --> 00:01:19,000
+Donc si vous avez une adresse comme ceci, vous pouvez le faire.
+
+20
+00:01:19,000 --> 00:01:25,000
+Sinon je sais pas, je vais pas vous recommander non plus d'utiliser des adresses email jetables, mais
+
+21
+00:01:25,000 --> 00:01:29,000
+faites en sorte que vous puissiez vous inscrire tout simplement pour pouvoir continuer.
+
+22
+00:01:29,000 --> 00:01:31,000
+Pour se connecter, on fait donc login.
+
+23
+00:01:31,000 --> 00:01:35,000
+On clique ici sur Accepte pour accepter les règles de Maltego.
+
+24
+00:01:36,000 --> 00:01:40,000
+On fait Next pour arriver sur un lien de login tout simplement.
+
+25
+00:01:40,000 --> 00:01:46,000
+On va ici cliquer sur Browser login pour se connecter avec le navigateur et retourner ensuite dans l'interface
+
+26
+00:01:46,000 --> 00:01:49,000
+avec la connexion qui est active.
+
+27
+00:01:51,000 --> 00:01:58,000
+Voilà, je me suis connectée avec le navigateur et là vous allez voir que je devrais pouvoir directement
+
+28
+00:01:58,000 --> 00:01:59,000
+me connecter.
+
+29
+00:01:59,000 --> 00:02:03,000
+Vous voyez, il me dit c'est bon, je suis connectée, je fais next.
+
+30
+00:02:05,000 --> 00:02:08,000
+Il me dit qu'il a téléchargé des transforme.
+
+31
+00:02:08,000 --> 00:02:08,000
+On voit tout de suite en parler.
+
+32
+00:02:08,000 --> 00:02:12,000
+C'est ce qui permet à partir d'une information d'en trouver d'autres.
+
+33
+00:02:12,000 --> 00:02:15,000
+Et il a trouvé également d'autres informations ici.
+
+34
+00:02:15,000 --> 00:02:18,000
+On va pouvoir les voir aussi ça on va laisser tout par défaut.
+
+35
+00:02:18,000 --> 00:02:20,000
+Next On va faire next.
+
+36
+00:02:20,000 --> 00:02:24,000
+Là, on a des modes, on peut en fait faire le mode normal comme on nous dit ici c'est le mode tout
+
+37
+00:02:24,000 --> 00:02:27,000
+simplement pour tester Maltego pour voir comment ça fonctionne.
+
+38
+00:02:27,000 --> 00:02:28,000
+Et on a le mode stealth.
+
+39
+00:02:28,000 --> 00:02:34,000
+Le mode en fait privé si on est un investigateur, qu'on ne doit surtout pas faire fuiter notre propre
+
+40
+00:02:34,000 --> 00:02:37,000
+adresse IP lors des recherches, nous on n'est pas concernés.
+
+41
+00:02:37,000 --> 00:02:42,000
+On garde donc le mode normal ici nous dit Ready set go open graph.
+
+42
+00:02:42,000 --> 00:02:45,000
+Ouvrir un graphe blanc et on fait OK finish.
+
+43
+00:02:45,000 --> 00:02:49,000
+On arrive donc ici par défaut sur l'interface.
+
+44
+00:02:50,000 --> 00:02:53,000
+Alors bon, il m'a affiché un message d'accueil avant, c'est pas bien grave, on n'a pas besoin de
+
+45
+00:02:53,000 --> 00:02:54,000
+s'en occuper.
+
+46
+00:02:54,000 --> 00:02:59,000
+Il me dit ici qu'ils ont détecté une version de 32 bits Java et il me dit mieux vaut avoir une version
+
+47
+00:02:59,000 --> 00:02:59,000
+64 bits.
+
+48
+00:02:59,000 --> 00:03:00,000
+Est ce qu'on veut le ouvrir?
+
+49
+00:03:00,000 --> 00:03:01,000
+Je vais dire non.
+
+50
+00:03:01,000 --> 00:03:04,000
+Pour l'instant, on va s'arrêter là, on va continuer tant que ça fonctionne.
+
+51
+00:03:04,000 --> 00:03:06,000
+Et voici donc l'interface.
+
+52
+00:03:06,000 --> 00:03:10,000
+Alors un petit peu ici, écrasée chez moi, c'est pour que vous puissiez bien tout voir dans les détails
+
+53
+00:03:10,000 --> 00:03:13,000
+sans avoir à naviguer trop dans l'écran.
+
+54
+00:03:13,000 --> 00:03:15,000
+Et donc comment est ce que ça fonctionne tout ceci?
+
+55
+00:03:16,000 --> 00:03:21,000
+Eh bien, on a ce qu'on appelle une palette d'entités sur la partie gauche de l'écran.
+
+56
+00:03:21,000 --> 00:03:23,000
+Je vais fermer ceci et ces entités là.
+
+57
+00:03:23,000 --> 00:03:31,000
+Ce sont justement différentes façons de commencer notre récupération d'informations ou des façons de
+
+58
+00:03:31,000 --> 00:03:33,000
+faire de la cascade d'informations.
+
+59
+00:03:33,000 --> 00:03:37,000
+La cascade d'informations, c'est simplement que, à partir d'une information donnée, on trouve une
+
+60
+00:03:37,000 --> 00:03:41,000
+autre, puis grâce à celle là, on en trouve d'autres et ainsi de suite.
+
+61
+00:03:41,000 --> 00:03:46,000
+Donc ce qu'on peut faire par exemple, c'est taper site et on a website un site web.
+
+62
+00:03:46,000 --> 00:03:52,000
+Là je peux soit cliquer dessus, soit le faire glisser dans mon interface au milieu et par défaut.
+
+63
+00:03:52,000 --> 00:03:57,000
+J'ai donc ici placer l'entité website tout simplement et il me donne.
+
+64
+00:03:57,000 --> 00:03:59,000
+Donc vous avez vu la partie de gauche?
+
+65
+00:03:59,000 --> 00:04:01,000
+C'est la palette d'entités, tout simplement.
+
+66
+00:04:01,000 --> 00:04:05,000
+La partie centrale, c'est là où on va faire notre graphique, la partie de droite.
+
+67
+00:04:05,000 --> 00:04:10,000
+On a ici un aperçu général parce que si ce graphique devient très grand, on pourra voir où est ce qu'on
+
+68
+00:04:10,000 --> 00:04:12,000
+est et puis naviguer comme ça dessus.
+
+69
+00:04:12,000 --> 00:04:18,000
+Et là on a la vue de détail où justement on a ce qu'il y a comme propriétés par rapport à une entité
+
+70
+00:04:18,000 --> 00:04:19,000
+donnée.
+
+71
+00:04:19,000 --> 00:04:24,000
+En l'occurrence ici, il nous dit c'est Maltego, le site en question qu'on peut évidemment changer
+
+72
+00:04:24,000 --> 00:04:26,000
+ici, et on peut mettre des notes, etc.
+
+73
+00:04:26,000 --> 00:04:31,000
+Moi, je ne vais pas aller là, je vais pouvoir directement faire et en fait un double clic ici, c'est
+
+74
+00:04:31,000 --> 00:04:33,000
+encore plus simple pour choisir le site que je vais cibler.
+
+75
+00:04:33,000 --> 00:04:38,000
+Et en l'occurrence, comme c'est mon propre site, je vais cibler le blog du hacker ici point fr.
+
+76
+00:04:38,000 --> 00:04:42,000
+Je fais Entrée et vous voyez que j'ai mis à jour cette propriété.
+
+77
+00:04:42,000 --> 00:04:47,000
+D'ailleurs, trouver la jolie petite icône en passant à présent comment utiliser Maltego?
+
+78
+00:04:47,000 --> 00:04:49,000
+C'est très simple, on n'a pas besoin de s'occuper pour l'instant.
+
+79
+00:04:49,000 --> 00:04:54,000
+Tout le reste, on peut faire à tout moment un clic droit sur l'entité qu'on vient de poser et là on
+
+80
+00:04:54,000 --> 00:04:58,000
+a accès au menu des fameux transforme.
+
+81
+00:04:58,000 --> 00:05:04,000
+C'est en fait toutes les opérations que l'on peut exécuter à partir d'une entité donnée.
+
+82
+00:05:04,000 --> 00:05:09,000
+On nous dit par défaut qu'on a toutes les transforme, qu'on peut lancer toutes celles qui sont disponibles.
+
+83
+00:05:09,000 --> 00:05:13,000
+Si on le pourrait lancer, on a la petite flèche ici qui se met en orange.
+
+84
+00:05:13,000 --> 00:05:19,000
+Sinon, je peux cliquer sur plus pour avoir plus de détails sur justement ce qui m'est proposé, en
+
+85
+00:05:19,000 --> 00:05:22,000
+sachant que j'ai également un petit champ de recherche si je le souhaite.
+
+86
+00:05:22,000 --> 00:05:26,000
+Donc là, ce qu'on va faire pour commencer, c'est par exemple dire moi j'aimerais bien.
+
+87
+00:05:26,000 --> 00:05:30,000
+Alors malheureusement c'est en anglais ici, mais il me dit tout.
+
+88
+00:05:30,000 --> 00:05:32,000
+Donc convertir en adresse IP.
+
+89
+00:05:32,000 --> 00:05:38,000
+Donc mon site web, je peux dire écoute, donne moi s'il te plaît les adresses IP de ce site.
+
+90
+00:05:38,000 --> 00:05:45,000
+Et là, en faisant run ici, Maltego va faire un petit peu sa magie et trouver les adresses IP associées.
+
+91
+00:05:45,000 --> 00:05:49,000
+Et vous voyez que mon graphique commence à se construire sur la partie de droite.
+
+92
+00:05:49,000 --> 00:05:54,000
+Il me montre le schéma général où on voit un petit peu mieux et sur la partie là.
+
+93
+00:05:54,000 --> 00:06:00,000
+Alors pour déplacer mon écran, je peux maintenir la touche la, le bouton droit, le clic droit de
+
+94
+00:06:00,000 --> 00:06:01,000
+la souris tout simplement.
+
+95
+00:06:01,000 --> 00:06:07,000
+Et comme ça vous voyez que en faisant glisser, je peux naviguer tout simplement dans ce dans cette
+
+96
+00:06:07,000 --> 00:06:08,000
+architecture.
+
+97
+00:06:08,000 --> 00:06:14,000
+Et là il a trouvé qu'il y a trois adresses IP, même quatre d'ailleurs, qui sont associées au nom de
+
+98
+00:06:14,000 --> 00:06:15,000
+domaine.
+
+99
+00:06:15,000 --> 00:06:17,000
+Et maintenant là, vous allez tout comprendre.
+
+100
+00:06:17,000 --> 00:06:21,000
+Lorsque je fais de nouveau un clic droit là dessus, j'ai de nouveau d'autres propriétés, d'autres
+
+101
+00:06:21,000 --> 00:06:24,000
+transforment qui sont à présent disponibles.
+
+102
+00:06:24,000 --> 00:06:31,000
+Je peux par exemple chercher les adresses email correspondantes à cette adresse IP.
+
+103
+00:06:31,000 --> 00:06:34,000
+Alors regardez, on va le faire pour l'exemple, voir si je trouve quelque chose.
+
+104
+00:06:34,000 --> 00:06:39,000
+Vous voyez en passant que on a une petite fenêtre qui s'affiche en bas de l'écran qui nous dit les output,
+
+105
+00:06:39,000 --> 00:06:41,000
+c'est en fait tout simplement le résultat.
+
+106
+00:06:41,000 --> 00:06:47,000
+Que nous indiquent ces transform par exemple nous disent que j'ai réussi à trouver ceci ou cela, ou
+
+107
+00:06:47,000 --> 00:06:49,000
+il y a eu une erreur, ou il n'y a pas de résultat.
+
+108
+00:06:49,000 --> 00:06:50,000
+Je peux aussi.
+
+109
+00:06:50,000 --> 00:06:52,000
+Fermer cette fenêtre pour y voir plus clair.
+
+110
+00:06:52,000 --> 00:06:58,000
+Et là, si je navigue de nouveau dans mon architecture, je vois qu'il a trouvé trois adresses email
+
+111
+00:06:58,000 --> 00:07:00,000
+par rapport à Cloudflare.
+
+112
+00:07:00,000 --> 00:07:04,000
+Et là vous allez vous dire mais qu'est ce que ça vient faire avec le blog du hacker ou avec Michel?
+
+113
+00:07:04,000 --> 00:07:05,000
+Tout simplement.
+
+114
+00:07:05,000 --> 00:07:11,000
+Le blog du hacker est hébergé en tout cas utilise le service de proxy de Cloudflare et c'est pour ça
+
+115
+00:07:11,000 --> 00:07:16,000
+que ces adresses IP là sont des adresses IP de Cloudflare et que donc on retrouve les adresses email
+
+116
+00:07:16,000 --> 00:07:19,000
+pour pouvoir contacter des personnes de chez eux.
+
+117
+00:07:19,000 --> 00:07:24,000
+Et là, à nouveau, je peux reprendre mon adresse email cette fois ci et puis dire je veux convertir
+
+118
+00:07:24,000 --> 00:07:26,000
+en domaine, ça serait par exemple Cloudflare.
+
+119
+00:07:26,000 --> 00:07:31,000
+Ici, je peux chercher un compte Flickr, je peux chercher un compte MySpace, je peux transformer en
+
+120
+00:07:31,000 --> 00:07:33,000
+personne, je peux trouver des URL.
+
+121
+00:07:33,000 --> 00:07:36,000
+J'ai vraiment beaucoup de choses que je peux faire en liaison avec tout ça.
+
+122
+00:07:36,000 --> 00:07:41,000
+Alors si je retourne l'adresse IP d'abord, qu'est ce que je vais pouvoir faire ici?
+
+123
+00:07:41,000 --> 00:07:41,000
+Les adresses email.
+
+124
+00:07:41,000 --> 00:07:43,000
+J'ai fait adresse IP, j'ai fait.
+
+125
+00:07:43,000 --> 00:07:50,000
+Je peux faire to location en localisant l'adresse IP directement dans Maltego et trouver la ville et
+
+126
+00:07:50,000 --> 00:07:51,000
+le pays.
+
+127
+00:07:51,000 --> 00:07:57,000
+Donc faisons ceci on fait run là pareil, Maltego est en train de s'exécuter par rapport à ces transforms
+
+128
+00:07:57,000 --> 00:07:57,000
+et.
+
+129
+00:07:58,000 --> 00:08:00,000
+Il ne les a pas forcément trouvé quelque chose.
+
+130
+00:08:00,000 --> 00:08:06,000
+On peut refaire ici Windows si on le souhaite et cliquer sur le output Windows pour le réafficher.
+
+131
+00:08:06,000 --> 00:08:10,000
+Là, vous voyez qu'il m'a dit il a retourné zéro entités donc il n'a pas trouvé.
+
+132
+00:08:10,000 --> 00:08:14,000
+Je vais donc exceptionnellement refaire un test pour quand même vous montrer un exemple, si possible
+
+133
+00:08:14,000 --> 00:08:15,000
+fonctionnel.
+
+134
+00:08:15,000 --> 00:08:16,000
+On avait ici tout location.
+
+135
+00:08:16,000 --> 00:08:18,000
+Je vais juste prendre country.
+
+136
+00:08:18,000 --> 00:08:25,000
+D'ailleurs ici on a le petit point de petit point pour l'information qui nous permet d'avoir des informations
+
+137
+00:08:25,000 --> 00:08:26,000
+sur cette transform.
+
+138
+00:08:26,000 --> 00:08:30,000
+On peut la sauvegarder en tant que favoris ou on peut les configurer.
+
+139
+00:08:30,000 --> 00:08:32,000
+Si par exemple je veux ajouter des détails.
+
+140
+00:08:32,000 --> 00:08:35,000
+Parfois d'ailleurs des transform peuvent me demander elle même.
+
+141
+00:08:35,000 --> 00:08:37,000
+Donc je vais essayer le deuxième point.
+
+142
+00:08:37,000 --> 00:08:38,000
+Est ce qu'il me trouve quelque chose ici?
+
+143
+00:08:38,000 --> 00:08:39,000
+Non, toujours zéro.
+
+144
+00:08:39,000 --> 00:08:43,000
+Bon, c'est peut être que voilà, comme quoi ça ne fonctionne pas toujours.
+
+145
+00:08:43,000 --> 00:08:46,000
+Et puis finalement, c'est pas plus mal de vous montrer que tout ne fonctionne pas, parce que parfois
+
+146
+00:08:46,000 --> 00:08:50,000
+on peut penser que c'est juste chez soi, que ça plante, etc.
+
+147
+00:08:50,000 --> 00:08:53,000
+Il y a des choses peut être à peaufiner, évidemment, c'est pas bien grave.
+
+148
+00:08:53,000 --> 00:08:56,000
+Ici, je vais encore quand même essayer de faire un autre exemple pour vous montrer.
+
+149
+00:08:57,000 --> 00:09:00,000
+Ici, vous voyez qu'on peut utiliser Shodan également.
+
+150
+00:09:00,000 --> 00:09:05,000
+On a parlé précédemment, donc on peut le dire directement, se baser sur celui ci.
+
+151
+00:09:05,000 --> 00:09:12,000
+On peut trouver des sites web, on peut trouver ici des détails de façon plus générale.
+
+152
+00:09:12,000 --> 00:09:19,000
+Et là vous voyez que quand j'ai fait cette transform, tout mon schéma a été mis à jour et ici on retrouve
+
+153
+00:09:19,000 --> 00:09:20,000
+encore plus d'information.
+
+154
+00:09:20,000 --> 00:09:25,000
+Et justement, on l'a enfin trouvé notre localisation, Elle est là, Cloudflare, il nous a trouvé
+
+155
+00:09:25,000 --> 00:09:27,000
+ça comme étant un service.
+
+156
+00:09:27,000 --> 00:09:31,000
+Là dessus, pareil, on peut repartir, on peut construire ainsi notre schéma.
+
+157
+00:09:31,000 --> 00:09:33,000
+Je pense qu'à présent vous avez compris le principe.
+
+158
+00:09:33,000 --> 00:09:38,000
+On peut ici changer l'affichage également par défaut, c'est le mode que l'on voit.
+
+159
+00:09:38,000 --> 00:09:40,000
+Là on peut mettre un mode circulaire.
+
+160
+00:09:40,000 --> 00:09:45,000
+Ça peut également être utile si on veut voir les choses comme ça, peut être de façons différentes,
+
+161
+00:09:45,000 --> 00:09:48,000
+tout simplement, et on peut ainsi continuer.
+
+162
+00:09:48,000 --> 00:09:50,000
+On peut exporter tout ceci si on le souhaite ensuite.
+
+163
+00:09:50,000 --> 00:09:53,000
+Et donc maltego vous voyez, il n'y a pas de secret, vraiment.
+
+164
+00:09:53,000 --> 00:09:59,000
+Il utilise en fait différentes différents services, différentes applications pour automatiser nos tâches
+
+165
+00:09:59,000 --> 00:10:00,000
+de reconnaissance.
+
+166
+00:10:00,000 --> 00:10:05,000
+Si on va dans l'onglet Transform, on peut en fait littéralement créer nous mêmes nos propres transform.
+
+167
+00:10:05,000 --> 00:10:13,000
+Si on souhaite, on peut aller dans le transform Manager pour voir ce qu'on a comme transform disponibles
+
+168
+00:10:13,000 --> 00:10:15,000
+et celles qu'on peut désactiver ou activer si besoin.
+
+169
+00:10:15,000 --> 00:10:20,000
+Vous voyez que c'est à peu près tout ce qu'on a vu ici, et on a surtout le Transform Hub là, en fait,
+
+170
+00:10:20,000 --> 00:10:26,000
+on tire parti vraiment, là, de toute la puissance de Maltego et des services liés.
+
+171
+00:10:26,000 --> 00:10:30,000
+C'est que, regardez, si je descends un petit peu ici, et bien je peux connecter Maltego à différents
+
+172
+00:10:30,000 --> 00:10:31,000
+services.
+
+173
+00:10:31,000 --> 00:10:38,000
+Par exemple Abu IP Database qui me permet de tester si l'adresse IP est malveillante, le spam, etc.
+
+174
+00:10:38,000 --> 00:10:40,000
+Je peux ici trouver.
+
+175
+00:10:40,000 --> 00:10:41,000
+Alors je vais essayer de trouver d'autres exemples.
+
+176
+00:10:41,000 --> 00:10:46,000
+Domaintools très populaire pour chercher des informations sur un nom de domaine Have been bound pour
+
+177
+00:10:46,000 --> 00:10:54,000
+savoir si une adresse email a été fuité tout simplement ici Hybrid Analysis pour tester s'il y a des
+
+178
+00:10:54,000 --> 00:10:55,000
+choses qui sont malveillantes.
+
+179
+00:10:55,000 --> 00:11:02,000
+Kaspersky également là encore par rapport à la géolocalisation et libre à moi si je le souhaite de m'inscrire
+
+180
+00:11:02,000 --> 00:11:03,000
+probablement sur l'un de ces sites là.
+
+181
+00:11:03,000 --> 00:11:09,000
+D'ajouter la transforme en cliquant ici sur Install et de pouvoir l'utiliser de nouveau un clic droit,
+
+182
+00:11:09,000 --> 00:11:13,000
+la chercher et pouvoir ajouter beaucoup plus de détails.
+
+183
+00:11:13,000 --> 00:11:15,000
+Vous voyez, ici, je suis tombé à présent sur Shodan.
+
+184
+00:11:15,000 --> 00:11:17,000
+L'appareil fera peut être une clé d'API.
+
+185
+00:11:17,000 --> 00:11:19,000
+L'idée ici, c'est d'avoir Tineye aussi.
+
+186
+00:11:19,000 --> 00:11:22,000
+On en a parlé, il y a vraiment pas de secret, mais l'idée ici, c'est pas de vous montrer maintenant
+
+187
+00:11:22,000 --> 00:11:25,000
+exactement tout tout de A à Z.
+
+188
+00:11:25,000 --> 00:11:29,000
+Il faut évidemment d'abord mettre en place des choses, regarder un petit peu comment tout cela fonctionne.
+
+189
+00:11:29,000 --> 00:11:34,000
+Mais en tout cas, j'espère que cette introduction à Maltego vous a permis d'y voir plus clair.
+
+190
+00:11:34,000 --> 00:11:40,000
+J'ai peut être encore conclure par rapport aux entités ici, vous voyez qu'on a des adresses Bitcoin
+
+191
+00:11:40,000 --> 00:11:41,000
+sur lesquelles on peut partir.
+
+192
+00:11:41,000 --> 00:11:47,000
+On peut partir sur un groupe de criminels, un gang littéralement sur une entreprise.
+
+193
+00:11:47,000 --> 00:11:51,000
+Ça, ça pourrait être une base typique pour un test d'intrusion où on part de l'entreprise et puis on
+
+194
+00:11:51,000 --> 00:11:57,000
+construit à partir de celle là, on a tout ce qui est bloc d'adresse, IP, nom de domaine, les ports
+
+195
+00:11:57,000 --> 00:11:57,000
+également.
+
+196
+00:11:57,000 --> 00:11:59,000
+Site web, c'est ce qu'on a vu.
+
+197
+00:11:59,000 --> 00:12:03,000
+Là, vous voyez que j'ai Shodan déjà qui s'est ajouté en tant que tag.
+
+198
+00:12:03,000 --> 00:12:06,000
+On avait vu aussi le tag avec Honeypot, etc.
+
+199
+00:12:06,000 --> 00:12:08,000
+On a la ville, le pays.
+
+200
+00:12:08,000 --> 00:12:14,000
+Bref, je vais vous laisser voir ça de votre côté si ça vous intéresse et vraiment, n'hésitez pas à
+
+201
+00:12:14,000 --> 00:12:19,000
+pratiquer un petit peu avec tout cela et voir comment ça fonctionne dans les détails.
+

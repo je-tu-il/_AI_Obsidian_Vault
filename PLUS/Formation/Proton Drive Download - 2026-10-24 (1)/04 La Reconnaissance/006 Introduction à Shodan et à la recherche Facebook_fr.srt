@@ -1,0 +1,604 @@
+1
+00:00:00,000 --> 00:00:04,000
+Faisant suite à la vidéo sur le Google Hacking, on va à présent voir d'autres moteurs de recherche
+
+2
+00:00:04,000 --> 00:00:10,000
+et en tout cas d'autres façons de rechercher des informations lors de l'étape de la reconnaissance.
+
+3
+00:00:10,000 --> 00:00:17,000
+Pour cela, j'introduis le fameux Shodan, aussi appelé le moteur de recherche des hackers, au sens
+
+4
+00:00:17,000 --> 00:00:23,000
+où il permet en fait de trouver des informations qui sont plutôt liées à tous les objets connectés et
+
+5
+00:00:23,000 --> 00:00:26,000
+qui nous permet de les filtrer, de les organiser, de les exporter.
+
+6
+00:00:26,000 --> 00:00:31,000
+Bref, on a vraiment toute une interface à notre disposition, même si on pourrait éventuellement trouver
+
+7
+00:00:31,000 --> 00:00:34,000
+des choses avec d'autres moteurs de recherche.
+
+8
+00:00:34,000 --> 00:00:38,000
+Celui ci est vraiment vu comme une complémentarité à Google.
+
+9
+00:00:38,000 --> 00:00:43,000
+Tout d'abord, vous pouvez vous rendre en fait dans le menu Explore ici de Shodan.
+
+10
+00:00:43,000 --> 00:00:44,000
+Là, je suis sur la page d'accueil.
+
+11
+00:00:44,000 --> 00:00:48,000
+Si je clique sur Explore, vous voyez qu'il me donne des grandes catégories, par exemple les systèmes
+
+12
+00:00:48,000 --> 00:00:54,000
+de contrôle industriel, les bases de données, les infrastructures réseau ou même les jeux vidéos.
+
+13
+00:00:54,000 --> 00:00:56,000
+Regardez par exemple si je clique sur jeux vidéo.
+
+14
+00:00:56,000 --> 00:01:02,000
+Et bien il a déjà reconnu et catégorisé plusieurs jeux vidéo, par exemple Minecraft, je peux cliquer
+
+15
+00:01:02,000 --> 00:01:07,000
+sur Explore Minecraft alors bon, il n'y a pas beaucoup de liens avec ici le hacking éthique.
+
+16
+00:01:08,000 --> 00:01:13,000
+Je vais juste me connecter pour pouvoir y accéder.
+
+17
+00:01:14,000 --> 00:01:21,000
+Il faudra effectivement créer un compte sur Shodan gratuitement pour accéder à la plupart des données
+
+18
+00:01:21,000 --> 00:01:21,000
+par la suite.
+
+19
+00:01:21,000 --> 00:01:28,000
+Là vous voyez que je suis donc dans la partie recherche de Shodan où il a entré comment le Google Hacking
+
+20
+00:01:28,000 --> 00:01:34,000
+ici une recherche spécifique de produit de point Minecraft et il nous montre ici par défaut une carte
+
+21
+00:01:34,000 --> 00:01:37,000
+des pays en géolocalisant les adresses IP.
+
+22
+00:01:37,000 --> 00:01:42,000
+Ici on retrouve les différents pays, on retrouve les ports utilisés par 25 zéro zéro zéro, etc.
+
+23
+00:01:42,000 --> 00:01:47,000
+Les organisations, donc les fournisseurs d'accès, notamment les versions qui sont utilisées.
+
+24
+00:01:47,000 --> 00:01:52,000
+Et là on a tous les résultats avec les adresses IP et de nouveau les différentes informations où je
+
+25
+00:01:52,000 --> 00:01:56,000
+peux ensuite encore cliquer dessus pour étudier l'hôte en question, donc l'adresse IP.
+
+26
+00:01:56,000 --> 00:01:58,000
+Qu'est ce qu'il y a comme détails par rapport à ça?
+
+27
+00:01:58,000 --> 00:02:00,000
+Quels sont les ports ouverts?
+
+28
+00:02:00,000 --> 00:02:03,000
+On avait parlé de ça par rapport à l'énumération au scanning réseau.
+
+29
+00:02:03,000 --> 00:02:04,000
+Là c'est pareil.
+
+30
+00:02:04,000 --> 00:02:08,000
+Ensuite, je peux trouver et de nouveau creuser par rapport à ces différents ports.
+
+31
+00:02:08,000 --> 00:02:12,000
+Donc, si je reviens rapidement, c'était juste pour vous montrer comment ça fonctionne.
+
+32
+00:02:12,000 --> 00:02:21,000
+Je peux ici chercher, faire une recherche, par exemple en tapant IP webcam ou je crois IP, webcam
+
+33
+00:02:21,000 --> 00:02:27,000
+server, webcam, peu importe, et je trouve des résultats par rapport à des webcams potentiellement
+
+34
+00:02:27,000 --> 00:02:28,000
+connectées.
+
+35
+00:02:28,000 --> 00:02:33,000
+Je fais cet exemple là tout simplement parce que c'est celui qui a fait un petit peu la réputation et
+
+36
+00:02:33,000 --> 00:02:38,000
+qui a fait connaître Shodan au sens où il récupère toutes les webcams qui sont connectées.
+
+37
+00:02:38,000 --> 00:02:43,000
+L'idée ici c'est pas de faire le pirate et de récupérer toutes les webcams du monde, mais c'est plutôt
+
+38
+00:02:43,000 --> 00:02:50,000
+de savoir qu'une entreprise donnée pourrait avoir une caméra ou un objet connecté à son système pour
+
+39
+00:02:50,000 --> 00:02:55,000
+surveiller quelque chose par exemple, et que des pirates pourraient en tirer parti pour justement se
+
+40
+00:02:55,000 --> 00:03:00,000
+connecter, voir ce qu'il se passe et ainsi à nouveau gagner des informations.
+
+41
+00:03:00,000 --> 00:03:06,000
+Alors ici, on a des honeypot, ça c'est plutôt des pièges en fin de compte à Pirate pour les attirer
+
+42
+00:03:06,000 --> 00:03:09,000
+justement et pour les signaler ou pour les noter.
+
+43
+00:03:09,000 --> 00:03:15,000
+Donc ici Shodan l'a repéré, donc on va peut être pas cliquer sur un Honeypot, on va pouvoir peut être
+
+44
+00:03:15,000 --> 00:03:17,000
+faire directement un filtre.
+
+45
+00:03:17,000 --> 00:03:23,000
+Je vais taper country fr pour trouver le tout ce qui est en relation avec la France, les adresses IP
+
+46
+00:03:23,000 --> 00:03:24,000
+françaises.
+
+47
+00:03:24,000 --> 00:03:26,000
+Là vous voyez que j'ai déjà trouvé autre chose.
+
+48
+00:03:26,000 --> 00:03:30,000
+Il me dit par exemple par contre qu'il y a une autorisation requise, mais celui ci, vous voyez qu'il
+
+49
+00:03:30,000 --> 00:03:36,000
+y a une adresse IP ici, il me dit 200, OK, c'est accessible, il me dit que c'est un honeypot de
+
+50
+00:03:36,000 --> 00:03:40,000
+nouveau, mais j'ai a priori la possibilité de voir la webcam, alors je vais vraiment essayer de trouver
+
+51
+00:03:40,000 --> 00:03:42,000
+un exemple juste par principe.
+
+52
+00:03:45,000 --> 00:03:46,000
+Voilà, ici, vous voyez par exemple.
+
+53
+00:03:46,000 --> 00:03:51,000
+Alors bon, c'est pas l'exemple le plus pertinent, mais à priori une personne filme son intérieur,
+
+54
+00:03:51,000 --> 00:03:57,000
+on voit sa chambre, son lit derrière et on voit à priori une cage avec des animaux qu'elle surveille
+
+55
+00:03:57,000 --> 00:04:00,000
+donc en ligne de façon totalement légitime.
+
+56
+00:04:00,000 --> 00:04:02,000
+Elle souhaite sûrement s'assurer que tout se passe bien.
+
+57
+00:04:02,000 --> 00:04:08,000
+Le problème, c'est que tout internet a accès à cette webcam sans potentiellement même qu'elle le sache.
+
+58
+00:04:08,000 --> 00:04:14,000
+Et ça, ça retombe sur l'exemple que je disais de l'entreprise qui pourrait ainsi nous donner accès
+
+59
+00:04:14,000 --> 00:04:17,000
+ou donner accès à un pirate à travers le web sans le savoir.
+
+60
+00:04:17,000 --> 00:04:22,000
+Donc lorsqu'on clique ensuite dessus, on a la page complète par rapport à ça, où on retrouve le port
+
+61
+00:04:22,000 --> 00:04:28,000
+ouvert, les informations, les technologies qui sont utilisées, la capture d'écran avec potentiellement
+
+62
+00:04:29,000 --> 00:04:36,000
+la possibilité pour nous même d'accéder évidemment au dit à la dite webcam, ce qui pose un problème
+
+63
+00:04:36,000 --> 00:04:37,000
+de confidentialité à nouveau.
+
+64
+00:04:37,000 --> 00:04:39,000
+Et bien sûr, je vais pas aller jusqu'au bout pour l'exemple.
+
+65
+00:04:39,000 --> 00:04:43,000
+En tout cas, vous voyez que c'est de ça notamment que Shodan a été popularisé.
+
+66
+00:04:43,000 --> 00:04:48,000
+Comme je le disais, on a ici d'autres plutôt statistiques, etc qui sont disponibles.
+
+67
+00:04:48,000 --> 00:04:54,000
+Et je vous joins également le GitHub Shodan Fighterz qui reprend en fait les filtres Shodan.
+
+68
+00:04:54,000 --> 00:04:55,000
+Je vous en ai montré un à l'instant.
+
+69
+00:04:55,000 --> 00:04:56,000
+Country deux point fr.
+
+70
+00:04:56,000 --> 00:04:59,000
+C'est comme avec le Google Hacking où on peut spécifier des choses.
+
+71
+00:04:59,000 --> 00:05:04,000
+Par exemple j'ai cité donc je pourrais taper tout simplement City Strasbourg pour voir tout ce qui est
+
+72
+00:05:04,000 --> 00:05:10,000
+lié avec la ville de Strasbourg et vous voyez que j'ai 1 million de résultats.
+
+73
+00:05:10,000 --> 00:05:14,000
+Et j'ai donc ce site là, par exemple, qui est hébergé à Strasbourg, celui ci également.
+
+74
+00:05:14,000 --> 00:05:21,000
+Il y a toujours des informations ici en noir, des tags où on a en fait des informations sur ce dont
+
+75
+00:05:21,000 --> 00:05:22,000
+il s'agit.
+
+76
+00:05:22,000 --> 00:05:26,000
+Je peux filtrer par les systèmes d'exploitation, je peux filtrer par les produits à nouveau comme ils
+
+77
+00:05:26,000 --> 00:05:28,000
+les appellent, etc.
+
+78
+00:05:28,000 --> 00:05:34,000
+Donc, littéralement, je peux orienter ma recherche, je peux filtrer ma recherche, je peux la spécialiser
+
+79
+00:05:34,000 --> 00:05:35,000
+également.
+
+80
+00:05:35,000 --> 00:05:37,000
+Et vous voyez que je peux chercher par adresse IP.
+
+81
+00:05:37,000 --> 00:05:42,000
+On est exactement dans l'exemple de l'entreprise qui pourrait être ciblée par son adresse IP.
+
+82
+00:05:42,000 --> 00:05:45,000
+Les ports également les produits en fonction de ce qui est reconnu.
+
+83
+00:05:45,000 --> 00:05:51,000
+Version les filtres HTTP par rapport au site web de l'entreprise par exemple, son titre des filtres
+
+84
+00:05:51,000 --> 00:05:52,000
+SSL.
+
+85
+00:05:52,000 --> 00:05:54,000
+Bref, vous voyez qu'il y a beaucoup de choses faisables.
+
+86
+00:05:54,000 --> 00:06:00,000
+Je ne vais pas m'étendre sur Shodan en tout cas, essayez de vous renseigner là dessus, Regardez un
+
+87
+00:06:00,000 --> 00:06:03,000
+petit peu comment ça fonctionne, les filtres, etc.
+
+88
+00:06:03,000 --> 00:06:06,000
+Et puis vous pourrez les utiliser dans votre dans votre boîte à outils.
+
+89
+00:06:06,000 --> 00:06:08,000
+Finalement, du hacker éthique.
+
+90
+00:06:08,000 --> 00:06:14,000
+Je passe au deuxième exemple Tineye, encore peu populaire il y a quelques années, il est devenu aujourd'hui
+
+91
+00:06:14,000 --> 00:06:15,000
+de plus en plus connu.
+
+92
+00:06:15,000 --> 00:06:18,000
+C'est en fait un moteur de recherche d'image inversée.
+
+93
+00:06:18,000 --> 00:06:22,000
+J'ai parlé avant de Google la recherche d'image inversée.
+
+94
+00:06:22,000 --> 00:06:31,000
+Et bien il existe tineye comme alternative un peu plus disons sur crédible fonctionnelle qui ne va pas
+
+95
+00:06:31,000 --> 00:06:36,000
+chercher spécialement à étudier l'image et à essayer de comprendre ce qu'il y a dedans.
+
+96
+00:06:36,000 --> 00:06:39,000
+Ils vont plutôt comparer l'image qu'on lui fournit.
+
+97
+00:06:39,000 --> 00:06:44,000
+En l'occurrence ici, j'ai fourni cette image de cette femme et lorsque je l'ai entrée ici ou lorsque
+
+98
+00:06:44,000 --> 00:06:49,000
+je l'ai mise en ligne, eh bien, Tineye me donne tous les sites qui parlent de la personne en question.
+
+99
+00:06:49,000 --> 00:06:54,000
+Imaginons donc que ce soit, je sais pas, l'employé d'une entreprise visée, ou en tout cas une personne
+
+100
+00:06:54,000 --> 00:06:56,000
+qui aurait un lien avec.
+
+101
+00:06:56,000 --> 00:07:01,000
+Et bien en faisant ceci, je trouve les sites qui parlent de cette photo en tout cas sur lesquels était
+
+102
+00:07:01,000 --> 00:07:02,000
+hébergée cette photo.
+
+103
+00:07:02,000 --> 00:07:09,000
+Je peux ici dire que je souhaite l'image la plus vieille all dust comme ça il me tri par date et il
+
+104
+00:07:09,000 --> 00:07:16,000
+me dit notamment qu'elle a été trouvée apparemment le 8 juin en le 8 juin 2020.
+
+105
+00:07:16,000 --> 00:07:18,000
+Et je peux accéder à la photo.
+
+106
+00:07:18,000 --> 00:07:23,000
+En tout cas, je peux me rendre sur le site en question qui l'héberger et là vous la retrouvez tout
+
+107
+00:07:23,000 --> 00:07:24,000
+simplement ici.
+
+108
+00:07:24,000 --> 00:07:27,000
+Et je peux me rendre sur le profil qui l'a mise en ligne.
+
+109
+00:07:27,000 --> 00:07:30,000
+Apparemment, c'est celui ci qui s'appelle Teague.
+
+110
+00:07:30,000 --> 00:07:34,000
+Et regardez, je retrouve le nom, le prénom de la femme en question.
+
+111
+00:07:34,000 --> 00:07:39,000
+Je retrouve son âge, je retrouve sa localisation et je vois qu'elle était bien inscrite en 2020.
+
+112
+00:07:39,000 --> 00:07:45,000
+Je retrouve donc plus de photos, plus d'informations sur cette personne et littéralement, ceci pourrait
+
+113
+00:07:45,000 --> 00:07:46,000
+être fait.
+
+114
+00:07:46,000 --> 00:07:47,000
+Alors là c'est exprès.
+
+115
+00:07:47,000 --> 00:07:53,000
+Un exemple disons légal et qui utilise Pixabay, un site d'image publique.
+
+116
+00:07:54,000 --> 00:08:00,000
+Mais par principe, vous voyez qu'on peut retrouver des informations à partir d'une image, comme on
+
+117
+00:08:00,000 --> 00:08:02,000
+l'avait vu déjà un petit peu précédemment.
+
+118
+00:08:02,000 --> 00:08:05,000
+Et enfin, je parle tout de même de Facebook.
+
+119
+00:08:05,000 --> 00:08:06,000
+Il.
+
+120
+00:08:06,000 --> 00:08:12,000
+Alors Facebook se trouve qu'il change assez souvent, assez rapidement, notamment suite à toutes les
+
+121
+00:08:12,000 --> 00:08:16,000
+problématiques avec les données personnelles dont vous avez évidemment entendu parler à l'époque.
+
+122
+00:08:16,000 --> 00:08:22,000
+On pouvait littéralement faire aussi des filtres de recherche sur Facebook en disant les personnes qui
+
+123
+00:08:22,000 --> 00:08:26,000
+aiment telle ou telle chose et qui habitent à ceci et cela.
+
+124
+00:08:26,000 --> 00:08:31,000
+Aujourd'hui, les gens font beaucoup plus attention et Facebook a retiré tout simplement cette fonctionnalité
+
+125
+00:08:31,000 --> 00:08:32,000
+là.
+
+126
+00:08:32,000 --> 00:08:37,000
+Ceci étant dit, on a toujours la possibilité d'aller dans le lien Search people par défaut sans avoir
+
+127
+00:08:37,000 --> 00:08:41,000
+à créer d'application de développeur ni quoi que ce soit.
+
+128
+00:08:41,000 --> 00:08:44,000
+On peut chercher par exemple à Hotmail.fr, c'est à dire des.
+
+129
+00:08:44,000 --> 00:08:47,000
+Adresse email que des personnes pourraient avoir dans leur profil.
+
+130
+00:08:47,000 --> 00:08:52,000
+On peut filtrer par personne, ville, formation, emploi, photo, etc.
+
+131
+00:08:52,000 --> 00:08:58,000
+On a le marketplace de Facebook également qui peut faire fuiter finalement des informations et une note
+
+132
+00:08:58,000 --> 00:08:59,000
+que je vous ai donné avec ça.
+
+133
+00:08:59,000 --> 00:09:01,000
+Alors je sais pas si on a un exemple ici.
+
+134
+00:09:01,000 --> 00:09:06,000
+Souvent on a eu une espèce de mode sur Facebook où les personnes raccourcissaient leurs noms de famille.
+
+135
+00:09:06,000 --> 00:09:08,000
+Elles mettaient par exemple que les consonnes.
+
+136
+00:09:08,000 --> 00:09:13,000
+Mais ce qu'il faut savoir, c'est que n'importe quel profil comme celui ci, on en fait un nom de compte
+
+137
+00:09:13,000 --> 00:09:20,000
+qui est facilement changeable, et également une URL de profil Facebook qui parfois elle contient le
+
+138
+00:09:20,000 --> 00:09:21,000
+nom et prénom en entier.
+
+139
+00:09:21,000 --> 00:09:28,000
+Et donc les personnes sur Facebook ne savent pas forcément toutes que les informations qu'elles ont
+
+140
+00:09:28,000 --> 00:09:33,000
+publié sont plus ou moins accessibles par rapport à leur volonté initiale.
+
+141
+00:09:33,000 --> 00:09:36,000
+Donc là, je voulais faire cette remarque importante par rapport à ça.
+
+142
+00:09:36,000 --> 00:09:41,000
+Sans compter que, évidemment, les comptes qui sont publics, où que ce soit, volontaire ou non,
+
+143
+00:09:41,000 --> 00:09:47,000
+peuvent fournir énormément d'informations à un cours éthique ou à un pirate pour toujours plus trouver
+
+144
+00:09:47,000 --> 00:09:54,000
+d'informations sur, par exemple des collaborateurs de l'entreprise, sur éventuellement le chef d'entreprise
+
+145
+00:09:54,000 --> 00:09:55,000
+en question.
+
+146
+00:09:55,000 --> 00:10:01,000
+Et tous ces points de contacts humains finalement permettent au pirate ce fameux contact et en faisant
+
+147
+00:10:01,000 --> 00:10:07,000
+un contact, il peut sympathiser avec la victime entre guillemets, récupérer des informations sur celle
+
+148
+00:10:07,000 --> 00:10:08,000
+ci.
+
+149
+00:10:08,000 --> 00:10:10,000
+Donc vraiment, c'est évident ce que je dis là.
+
+150
+00:10:10,000 --> 00:10:16,000
+Mais comme quoi tout fait sens sur dans la phase de la reconnaissance et tout les réseaux sociaux,
+
+151
+00:10:16,000 --> 00:10:23,000
+tous les sites où il y a une activité récupérable, et bien ça les pirates vont s'en servir.
+

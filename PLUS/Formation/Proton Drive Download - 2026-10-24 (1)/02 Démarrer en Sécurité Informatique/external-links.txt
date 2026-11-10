@@ -1,0 +1,33 @@
+
+001 D-lais-apr-s-intrusion
+https://www.helpnetsecurity.com/2019/03/05/breach-response-times-improvements/
+
+001 IPLogger
+https://iplogger.org/
+
+001 Grabify
+https://grabify.link/
+
+001 WebResolver
+https://webresolver.nl/tools/iplogger
+
+001 Bitly
+https://bitly.com/
+
+001 Tutoriel-t-l-charger-pour-savoir-ou-cacher-vos-liens-pi-g-s
+https://www.leblogduhacker.fr/ressources-cours-hacking-ethique/Endroits-ou-placer-votre-lien-piege.pdf
+
+004 Liste-des-identifiants-CVE-sur-Mitre.org
+https://cve.mitre.org
+
+004 Exemple-vuln-rabilit-Wordpress-CVE-2016-5834
+https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-5834
+
+004 Exploit-PHP-Mailer
+https://www.exploit-db.com/exploits/40969/
+
+005 D-fense-en-profondeur-https-fr.wikipedia.org-wiki-D-C3-A9fense-en-profondeur
+https://fr.wikipedia.org/wiki/D%C3%A9fense_en_profondeur
+
+006 Document-PDF-r-capitulant-les-lois-autour-du-Hacking
+https://www.leblogduhacker.fr/ressources-cours-hacking-ethique/Lois-Hacking.pdf

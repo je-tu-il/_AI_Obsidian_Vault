@@ -1,0 +1,238 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.079
+Alors, petit aparté à partir de cette vidéo, nous allons commencer les manipulations dans
+
+2
+00:00:06.079 --> 00:00:14.520
+Cloud Code. Afin d'utiliser Cloud Code, vous allez avoir besoin ici aussi de Git. Donc,
+
+3
+00:00:14.520 --> 00:00:21.280
+depuis une mise à jour récente, vous allez avoir un message dans Cloud Code vous indiquant que
+
+4
+00:00:21.280 --> 00:00:27.399
+Git est requis pour les sessions locales. Pour les personnes qui n'ont pas ce message,
+
+5
+00:00:27.520 --> 00:00:33.360
+je pense que vous avez déjà Git installé de votre côté, donc pas de souci. Donc déjà,
+
+6
+00:00:33.360 --> 00:00:38.439
+petite explication de ce qu'est Git. Je vous invite déjà à taper Git sur Internet. Vous
+
+7
+00:00:38.439 --> 00:00:43.759
+allez arriver sur la page d'accueil. Et sinon, vous avez directement l'URL ici pour pouvoir
+
+8
+00:00:43.759 --> 00:00:52.520
+télécharger la bonne version selon votre OS. Donc, git-scm.com install. Alors là,
+
+9
+00:00:52.520 --> 00:00:55.880
+j'étais sur la partie Windows. Je vais pouvoir enlever. Et là, en fait, vous allez choisir
+
+10
+00:00:56.000 --> 00:01:02.639
+votre OS. Windows, Mac, Linux ou etc. d'autres manières ici. Pour les utilisateurs Windows,
+
+11
+00:01:02.639 --> 00:01:08.599
+je vous conseille ce lien tout simple ici. Donc, je vais passer rapidement l'installation. C'est
+
+12
+00:01:08.599 --> 00:01:12.879
+tout simple. Vous avez un fichier exécutable. Vous le lancez. Vous installez l'application.
+
+13
+00:01:12.879 --> 00:01:18.400
+Et ensuite, vous coupez l'interface de Cloud et vous la relancez. Et ensuite,
+
+14
+00:01:18.400 --> 00:01:24.400
+normalement, ça va être détecté. Je vais juste parler du cas où Cloud ne détecte pas Git.
+
+15
+00:01:25.319 --> 00:01:31.160
+Mise à part ça, petit aparté justement sur ce qu'est Git, parce que je sais que la plupart des
+
+16
+00:01:31.160 --> 00:01:35.440
+personnes ne connaissent pas cet outil. En quelques phrases, c'est un outil,
+
+17
+00:01:35.440 --> 00:01:42.080
+un logiciel de gestion de version des projets que vous allez faire. Donc, ça va tourner en local
+
+18
+00:01:42.080 --> 00:01:46.879
+sur votre machine, sur votre ordinateur. Et en fait, ça va enregistrer l'historique des
+
+19
+00:01:46.879 --> 00:01:55.519
+modifications des fichiers que va effectuer Cloud. Par exemple, un fichier X va être modifié,
+
+20
+00:01:55.519 --> 00:02:00.400
+on va lui ajouter 10 lignes de code. Eh bien, on va avoir une version précédente sans ces 10
+
+21
+00:02:00.400 --> 00:02:04.599
+lignes de code que nous allons pouvoir charger à tout moment pour revenir en arrière. Voilà un
+
+22
+00:02:04.599 --> 00:02:10.000
+petit peu l'idée ici de Git. Il nous permet de revenir en arrière, de pouvoir comparer des
+
+23
+00:02:10.000 --> 00:02:14.520
+versions et de travailler en parallèle sur plusieurs versions d'un projet, ce qu'on appelle
+
+24
+00:02:14.520 --> 00:02:18.039
+des branches. Je ne vais pas rentrer dans le détail de Git, il n'y a pas forcément besoin de
+
+25
+00:02:18.039 --> 00:02:23.279
+maîtriser toute l'interface de Git pour utiliser Cloud Code, mais voilà, sachez un petit peu ça.
+
+26
+00:02:23.279 --> 00:02:29.600
+Et attention, c'est à différencier avec GitHub. GitHub, c'est un service en ligne qui héberge des
+
+27
+00:02:29.600 --> 00:02:35.160
+dépôts Git dans le cloud. Vous n'êtes pas obligé, cette fois-ci par contre, d'utiliser GitHub,
+
+28
+00:02:35.160 --> 00:02:41.759
+donc de créer un compte dans le cloud GitHub pour utiliser Cloud Code. Ce qui est obligatoire par
+
+29
+00:02:41.759 --> 00:02:46.559
+contre depuis une dernière mise à jour, une mise à jour récente de Cloud Code, c'est d'installer
+
+30
+00:02:46.559 --> 00:02:53.800
+Git. GitHub, pour la partie ici, comme je vous ai dit, c'est une version en ligne qui va héberger
+
+31
+00:02:53.800 --> 00:03:00.000
+vos projets sur le cloud. Et en fait, on va avoir des fonctionnalités, notamment de collaboration.
+
+32
+00:03:00.000 --> 00:03:04.279
+Par exemple, partager son code avec des personnes de son équipe. Voilà un petit peu en quelques
+
+33
+00:03:04.279 --> 00:03:12.679
+phrases l'explication de Git et GitHub. Une fois que vous avez installé ici Git, vous choisissez
+
+34
+00:03:12.679 --> 00:03:17.839
+comme je vous ai dit la version, ici par exemple sur Windows, vous double cliquez sur le fichier
+
+35
+00:03:17.839 --> 00:03:24.399
+exécutable, vous lancez, et normalement après avoir redémarré votre ordinateur, coupé Cloud
+
+36
+00:03:24.399 --> 00:03:31.320
+et ou relancé, ça devrait être détecté par Cloud. Dans le cas, je sais que certaines personnes sont
+
+37
+00:03:31.320 --> 00:03:42.320
+bloquées. Alors, si je mets Cloud Code blocage Git, on va trouver différents sujets qui parlent
+
+38
+00:03:42.320 --> 00:03:50.679
+de ça. Donc normalement, on l'a ici. On voit ici, à l'absence de dépôt, est-ce qu'il va mettre
+
+39
+00:03:50.679 --> 00:04:00.080
+l'article cité ? Peut-être que ça a été débugué depuis. Je sais que certaines personnes avaient
+
+40
+00:04:00.119 --> 00:04:06.919
+un problème une fois Git installé. En fait, c'était que Cloud Code ne le détectait pas. Pourtant,
+
+41
+00:04:06.919 --> 00:04:12.919
+c'était bien installé. Je vais vous montrer la façon dans le cas où ce n'est toujours pas
+
+42
+00:04:12.919 --> 00:04:18.320
+détecté. L'idée, c'est de créer une variable d'environnement. Dans votre barre de recherche,
+
+43
+00:04:18.320 --> 00:04:28.359
+vous allez chercher, vous tapez variable d'environnement, vous lancez ensuite les
+
+44
+00:04:28.359 --> 00:04:34.079
+propriétés système des variables d'environnement. Je vais vous partager ici ma fenêtre. Une fois
+
+45
+00:04:34.079 --> 00:04:44.839
+ici, on clique sur variable d'environnement. Vous avez ici une nouvelle page. Donc là,
+
+46
+00:04:44.839 --> 00:04:50.799
+ne n'allez pas sur les variables système, mais on va aller sur les variables d'utilisateur pour
+
+47
+00:04:50.799 --> 00:04:55.320
+votre session d'utilisateur. On clique sur nouvelles ici et vous allez rentrer la même
+
+48
+00:04:55.320 --> 00:05:03.480
+chose que moi. L'interface, je rappelle, c'est la manip à effectuer pour les personnes qui
+
+49
+00:05:03.480 --> 00:05:08.959
+rencontrent un problème dans la synchronisation entre Git et Cloud et Cloud Code, si Cloud Code
+
+50
+00:05:08.959 --> 00:05:14.559
+vous indique que Git n'est pas trouvé tout simplement. Ça, c'est la solution. Pour le nom
+
+51
+00:05:14.559 --> 00:05:25.200
+de la variable, c'est cloud-code-git-bash-pass. Pour la valeur ici, il faut le chemin vers le
+
+52
+00:05:25.200 --> 00:05:35.119
+fichier .bash.exe. Donc le fichier .bash.exe. Là, vous ouvrez le dossier où Git a été installé,
+
+53
+00:05:35.119 --> 00:05:42.880
+puis ensuite le dossier bin et vous copiez le chemin. Pour ma part, il était dans mon disque
+
+54
+00:05:42.880 --> 00:05:49.160
+C, dossier Program Files, puis tout simplement vous allez chercher le dossier Git, puis ensuite
+
+55
+00:05:49.160 --> 00:05:55.040
+le sous-dossier bin ici. Vous cliquez ensuite sur OK. Alors moi, je ne le fais pas parce que
+
+56
+00:05:55.119 --> 00:05:57.920
+je n'ai pas de souci avec Cloud. Ça, c'est vraiment pour les personnes qui ont un souci
+
+57
+00:05:57.920 --> 00:06:05.880
+de fusion, entre guillemets, de détectage entre Cloud Code et Git. Donc là, vous cliquez sur OK
+
+58
+00:06:05.880 --> 00:06:13.799
+pour valider la nouvelle variable et ensuite vous redémarrez votre ordinateur. Vous rouvrez
+
+59
+00:06:13.799 --> 00:06:18.519
+ensuite l'application Cloud et normalement dans Cloud Code, vous tapez une demande et tout fonctionne.
+

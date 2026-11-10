@@ -1,0 +1,106 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 001 Explications sur la faille humaine (vous devez absolument vous en défendre).mp4
+# Généré le : 2026-10-26 17:04:41 via Faster-Whisper (base)
+# Durée audio : 08:04 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Les amis nous entronons dans une nouvelle section qui est l'une des sections les plus
+[00:04 -> 00:09] importantes. Si ce n'est la plus importante, il s'agit de l'ingénierie sociale,
+[00:09 -> 00:15] aussi appelée social engineering en anglais. De façon globale, l'ingénierie sociale consiste
+[00:15 -> 00:20] à manipuler des personnes pour obtenir quelque chose d'elle. Ce quelque chose pour
+[00:20 -> 00:24] en être de l'argent évidemment, mais aussi des données personnelles ou une information
+[00:24 -> 00:28] clé. L'ingénierie sociale se basse sur les interactions
+[00:28 -> 00:33] humaines sur l'influence et d'autres biais psychologiques. En somme, c'est la
+[00:33 -> 00:38] faille humaine qui est la clé de réussite de 95 % des pires à tages sinon plus.
+[00:38 -> 00:43] Elle est ainsi difficile à repérer techniquement, votre antivirus ne vous dit pas du moins
+[00:43 -> 00:47] à l'heure actuelle si vous êtes en train de vous faire arnaquer. C'est donc l'être
+[00:47 -> 00:51] humain qui est la meilleure et l'unique des frances, d'où le fait que cette section est
+[00:51 -> 00:54] très importante. L'ingénierie sociale peut prendre diverses
+[00:54 -> 00:59] formes, ça peut être par téléphone par exemple. On se faisant passer pour un support technique
+[00:59 -> 01:04] en ligne, ça peut se passer en ligne évidemment par email ou sur un site, mais ça peut
+[01:04 -> 01:09] aussi être physique. Le Dumbster Diving par exemple qui signifie faire les poubelles en français
+[01:09 -> 01:14] dont le but est de récupérer des informations directement sur place auprès d'une entreprise
+[01:14 -> 01:19] ou d'une entité qu'elle compte existe. Dans la même veine on a le shoulder surfing qui est
+[01:19 -> 01:24] simplement le fait d'observer l'écran d'une cible par dessus ses épaules et encore
+[01:24 -> 01:28] l'antivirus n'y verra rien de toute évidence. Je vous montre ensuite une très bonne
+[01:28 -> 01:33] illustration d'Ixca CD qui montre sur la partie de gauche une personne qui dit son ordinateur
+[01:33 -> 01:38] et chiffrait on va construire un super calculateur à un million de dollars pour le craquer. Et
+[01:38 -> 01:44] l'autre personne lui répond à il c'est pas bon c'est du RSA486 bit du coup la première
+[01:44 -> 01:49] personne lui répond dommage notre planma qui avait l'équation. Et ça c'est vu comme
+[01:49 -> 01:54] l'imagination d'un cryptologue qui effectivement fera certainement un algorithme de chiffrement
+[01:54 -> 01:59] ultra efficace mais sur la partie de droite on a le cas à réel où la première personne
+[01:59 -> 02:03] va simplement dire à l'autre son ordinateur et chiffrait drogue le étapel d'accès à
+[02:03 -> 02:08] 5 dollars jusqu'à ce qu'il nous dise le mot de passe. Et l'autre lui répond juste ça marche.
+[02:08 -> 02:13] Et voilà donc la faillumaine où peu importe à quel point la sécurité technique est efficace
+[02:13 -> 02:17] et bien les pirates trouveront toujours des personnes suffisamment aimables pour leur donner
+[02:17 -> 02:22] entre guillemets le mot de passe. Et tous les moyens sont donc bon à ce sujet. Bon
+[02:22 -> 02:26] entre guillemets bien sûr. Au lieu d'utiliser la violence et le taper sur les gens avec des
+[02:26 -> 02:31] clés on peut leur proposer des cadeaux des gains qui peuvent même être faux d'ailleurs.
+[02:31 -> 02:37] À la verse on peut menacer les personnes on se faisant passer pour un super hier par exemple.
+[02:37 -> 02:41] On a également les demandes d'aide on essayant d'attirer cette fois-ci la pitié c'est très
+[02:41 -> 02:46] pratique dans les entreprises où on apprend justement aux employés d'être servibles et d'agir
+[02:46 -> 02:50] rapidement pour activerement. On a l'imposture, l'ignorance ou toujours
+[02:50 -> 02:57] moyen permettant d'exploiter les faiblesse de la victime. Enfin on a le mal à l'aise une situation
+[02:57 -> 03:03] parfaite pour pousser une personne à l'action afin de se tirer de cette situation. Les compétences
+[03:03 -> 03:09] de attaquance sont donc les suiventes. Il s'est fait des prétextes et donc mentir. Il s'est fait
+[03:09 -> 03:15] des demandes directes réalistes et même pressantes. Il s'est raconté des histoires c'est un bon narrateur
+[03:15 -> 03:20] qui utilise ce que l'on appelle le storytelling qui consiste à créer des scénarios effectifs et
+[03:20 -> 03:27] prenant pour la victime. Il va usurper des identités bien sûr pour servir ces divers besoins. Il
+[03:27 -> 03:32] s'est également communiqué de façon non verbale. Il va par exemple toucher la victime, il va s'approcher
+[03:32 -> 03:35] d'elle, il va utiliser son corps un petit peu pour assez de communiquer des émotions ou des choses
+[03:35 -> 03:40] afin de faire en sorte que la victime lui donne plus facilement les informations et il peut avoir un
+[03:40 -> 03:46] partenaire éventuellement pour l'aider. Le pirate n'est donc pas forcément un individu geek
+[03:46 -> 03:51] et inssociable avec une capuche, mais au contraire c'est monsieur Madame tout le monde, bien sympathique et
+[03:51 -> 03:57] amical. Voici enfin un exemple dans le cadre du d'une entreprise. On a la secrétaire qui se fait
+[03:57 -> 04:02] appelée par le soi-disant support technique de l'entreprise. Lui faisant croire qu'il y a eu un gros
+[04:02 -> 04:08] problème bien grave que la hiérarchie l'envoie et qu'il doit impératement voir des informations sur un
+[04:08 -> 04:13] employé qui est suspecté ou dont il manque des données pour reconstruire la base de données.
+[04:13 -> 04:18] La secrétaire non sensibilisée va ainsi se mettre à l'oeuvre et fournir potentiellement les données
+[04:18 -> 04:27] importantes à l'attaquant. Comment reconnaître cette attaque ? Déjà il faut faire attention aux
+[04:27 -> 04:32] imprévus. Étant donné que l'attaquant souhaite voler des données il va potentiellement jouer la
+[04:32 -> 04:38] carte du souci imprévu, il faut donc prendre le temps de le vérifier. Ensuite faire attention à ce
+[04:38 -> 04:42] qui est urgent. Vous avez vu que la situation était soit disant hurgeante, problématique, il
+[04:42 -> 04:48] fallait faire vite et c'est là qu'il faut justement rester lucide et garder son sang froid. C'est difficile
+[04:48 -> 04:52] à faire à bien sûr car justement l'urgence dans le urgence on ne réfléchit pas forcément trois
+[04:52 -> 04:58] fois avant de passer à l'action. Ensuite faire attention à ce qui nous menace, sortir d'une situation
+[04:58 -> 05:02] inconfortable qui nous concerne n'est pas évident mais là encore il faut prendre le temps de vérifier
+[05:03 -> 05:08] au risque de paraître trop incertain. Et bien sûr il est très important de se renseigner sur
+[05:08 -> 05:13] les techniques des pirates. C'est justement le but des cours comme celui-ci, c'est vraiment apprendre
+[05:13 -> 05:17] l'attaque pour bien se défendre et aller au-delà des simples bonnes pratiques que l'on peut nous
+[05:17 -> 05:23] digter ici et là dans les médias. Enfin vérifier les informations et les identités est également
+[05:23 -> 05:28] indispensable. Par exemple dans le cas de l'appel reçu on va tout de même vérifier que la personne
+[05:28 -> 05:32] soit belle et bien celle qu'elle prétend à être. On peut passer éventuellement par une autre personne
+[05:32 -> 05:38] pour essayer de valider l'information ou des choses comme ceci. Pour éviter les attaques de façon
+[05:38 -> 05:44] proactive on peut mettre divers procédés en place par exemple limiter les accès globaux. Tout
+[05:44 -> 05:49] comme les distributeurs de billets vont mettre de l'encre sur les billets en cas d'attaque ou tout comme les
+[05:49 -> 05:53] banques d'ailleurs on les décaisse qui sont presque vide ou qui sont bidés régulièrement. Il
+[05:53 -> 05:57] vient cela dissuade les attaquants d'essayer qu'à qu'ils savent qu'ils n'auront en fait pas ce qu'ils
+[05:57 -> 06:02] cherchent. Là ce critère pourrait par exemple ne pas connaître les informations précis sur les employés,
+[06:02 -> 06:07] ne pas connaître certaines informations clés vont entièrement pour justement éviter ce type d'attaque.
+[06:07 -> 06:12] Limiter dans le temps les accès permet aussi d'éviter des surprises lors de changements de poste ou
+[06:12 -> 06:17] si l'employé quitte l'entreprise par exemple. Mais aussi pour éviter des changements de politique de
+[06:17 -> 06:22] sécurité qui changeraient en fait finalement les accès qui changeraient qui accès d'acquois etc. Il
+[06:22 -> 06:27] est également important d'enregistrer et de surveiller les accès. Un système de sécurité peut servir
+[06:27 -> 06:33] pour cela et une trace restera enregistrée pour remonter au problème si besoin. Faire lire et
+[06:33 -> 06:38] comprendre les politiques de sécurité revient au point où je disais qu'il est important de se
+[06:38 -> 06:43] renseigner sur les cybermenas, tous les employés doivent être mises au courant de la politique de
+[06:43 -> 06:48] sécurité de l'entreprise et doivent mettre en place des protections efficaces sur leur poste de
+[06:48 -> 06:53] travail. Il faut également faire attention aux équipements que les employés peuvent emmener en
+[06:53 -> 06:59] chiffrant par exemple de disque dure et en mettant en place des systèmes de verrouillage fort. De côté plus
+[06:59 -> 07:04] moral éviter de faire trop confiance trop vite à trop de personnes l'attaque en peut très bien venir
+[07:04 -> 07:09] de l'intérieur de l'entreprise et il peut très bien être beaucoup plus proche de nous que ce que
+[07:09 -> 07:14] l'on croit. Et puis observer les comportements suspects et les signes allés cela permet de mettre fin à
+[07:14 -> 07:19] une potentielle attaque avant qu'il ne soit trop tard. Enfin ne pas laisser trop de traces,
+[07:19 -> 07:23] point très important car l'attaque ne va pas tenter sa manipulation sur un coup de tête mais
+[07:23 -> 07:29] aura planifié cela des semaines, des mois ou même des années en avance. Chaque bout d'information
+[07:29 -> 07:34] trouvait peut lui permettre d'en trouver d'autres. Il peut donc connaître des adresse emails,
+[07:34 -> 07:39] des numéros de téléphone, des noms de personnel de responsables potentiellement et parfois bien plus
+[07:39 -> 07:44] si ils ont été publiés de façon négliger ici et là sur internet ou peu importe par d'autres
+[07:44 -> 07:49] employés. Toutes ces techniques sont présentés ici dans le cadre de l'entreprise mais s'impliquent
+[07:49 -> 07:55] tout aussi bien pour les particuliers, les indépendants ou peu importe. Tout le monde est concerné par l'ingénierie
+[07:55 -> 07:59] sociale. On va parler dans les prochaines vidéos d'attaque plus spécifique, lié à cette fameuse
+[07:59 -> 08:03] ingénierie sociale avec à chaque fois des moyens de prévention efficace.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Les amis nous entronons dans une nouvelle section qui est l'une des sections les plus importantes. Si ce n'est la plus importante, il s'agit de l'ingénierie sociale, aussi appelée social engineering en anglais. De façon globale, l'ingénierie sociale consiste à manipuler des personnes pour obtenir quelque chose d'elle. Ce quelque chose pour en être de l'argent évidemment, mais aussi des données personnelles ou une information clé. L'ingénierie sociale se basse sur les interactions humaines sur l'influence et d'autres biais psychologiques. En somme, c'est la faille humaine qui est la clé de réussite de 95 % des pires à tages sinon plus. Elle est ainsi difficile à repérer techniquement, votre antivirus ne vous dit pas du moins à l'heure actuelle si vous êtes en train de vous faire arnaquer. C'est donc l'être humain qui est la meilleure et l'unique des frances, d'où le fait que cette section est très importante. L'ingénierie sociale peut prendre diverses formes, ça peut être par téléphone par exemple. On se faisant passer pour un support technique en ligne, ça peut se passer en ligne évidemment par email ou sur un site, mais ça peut aussi être physique. Le Dumbster Diving par exemple qui signifie faire les poubelles en français dont le but est de récupérer des informations directement sur place auprès d'une entreprise ou d'une entité qu'elle compte existe. Dans la même veine on a le shoulder surfing qui est simplement le fait d'observer l'écran d'une cible par dessus ses épaules et encore l'antivirus n'y verra rien de toute évidence. Je vous montre ensuite une très bonne illustration d'Ixca CD qui montre sur la partie de gauche une personne qui dit son ordinateur et chiffrait on va construire un super calculateur à un million de dollars pour le craquer. Et l'autre personne lui répond à il c'est pas bon c'est du RSA486 bit du coup la première personne lui répond dommage notre planma qui avait l'équation. Et ça c'est vu comme l'imagination d'un cryptologue qui effectivement fera certainement un algorithme de chiffrement ultra efficace mais sur la partie de droite on a le cas à réel où la première personne va simplement dire à l'autre son ordinateur et chiffrait drogue le étapel d'accès à 5 dollars jusqu'à ce qu'il nous dise le mot de passe. Et l'autre lui répond juste ça marche. Et voilà donc la faillumaine où peu importe à quel point la sécurité technique est efficace et bien les pirates trouveront toujours des personnes suffisamment aimables pour leur donner entre guillemets le mot de passe. Et tous les moyens sont donc bon à ce sujet. Bon entre guillemets bien sûr. Au lieu d'utiliser la violence et le taper sur les gens avec des clés on peut leur proposer des cadeaux des gains qui peuvent même être faux d'ailleurs. À la verse on peut menacer les personnes on se faisant passer pour un super hier par exemple. On a également les demandes d'aide on essayant d'attirer cette fois-ci la pitié c'est très pratique dans les entreprises où on apprend justement aux employés d'être servibles et d'agir rapidement pour activerement. On a l'imposture, l'ignorance ou toujours moyen permettant d'exploiter les faiblesse de la victime. Enfin on a le mal à l'aise une situation parfaite pour pousser une personne à l'action afin de se tirer de cette situation. Les compétences de attaquance sont donc les suiventes. Il s'est fait des prétextes et donc mentir. Il s'est fait des demandes directes réalistes et même pressantes. Il s'est raconté des histoires c'est un bon narrateur qui utilise ce que l'on appelle le storytelling qui consiste à créer des scénarios effectifs et prenant pour la victime. Il va usurper des identités bien sûr pour servir ces divers besoins. Il s'est également communiqué de façon non verbale. Il va par exemple toucher la victime, il va s'approcher d'elle, il va utiliser son corps un petit peu pour assez de communiquer des émotions ou des choses afin de faire en sorte que la victime lui donne plus facilement les informations et il peut avoir un partenaire éventuellement pour l'aider. Le pirate n'est donc pas forcément un individu geek et inssociable avec une capuche, mais au contraire c'est monsieur Madame tout le monde, bien sympathique et amical. Voici enfin un exemple dans le cadre du d'une entreprise. On a la secrétaire qui se fait appelée par le soi-disant support technique de l'entreprise. Lui faisant croire qu'il y a eu un gros problème bien grave que la hiérarchie l'envoie et qu'il doit impératement voir des informations sur un employé qui est suspecté ou dont il manque des données pour reconstruire la base de données. La secrétaire non sensibilisée va ainsi se mettre à l'oeuvre et fournir potentiellement les données importantes à l'attaquant. Comment reconnaître cette attaque ? Déjà il faut faire attention aux imprévus. Étant donné que l'attaquant souhaite voler des données il va potentiellement jouer la carte du souci imprévu, il faut donc prendre le temps de le vérifier. Ensuite faire attention à ce qui est urgent. Vous avez vu que la situation était soit disant hurgeante, problématique, il fallait faire vite et c'est là qu'il faut justement rester lucide et garder son sang froid. C'est difficile à faire à bien sûr car justement l'urgence dans le urgence on ne réfléchit pas forcément trois fois avant de passer à l'action. Ensuite faire attention à ce qui nous menace, sortir d'une situation inconfortable qui nous concerne n'est pas évident mais là encore il faut prendre le temps de vérifier au risque de paraître trop incertain. Et bien sûr il est très important de se renseigner sur les techniques des pirates. C'est justement le but des cours comme celui-ci, c'est vraiment apprendre l'attaque pour bien se défendre et aller au-delà des simples bonnes pratiques que l'on peut nous digter ici et là dans les médias. Enfin vérifier les informations et les identités est également indispensable. Par exemple dans le cas de l'appel reçu on va tout de même vérifier que la personne soit belle et bien celle qu'elle prétend à être. On peut passer éventuellement par une autre personne pour essayer de valider l'information ou des choses comme ceci. Pour éviter les attaques de façon proactive on peut mettre divers procédés en place par exemple limiter les accès globaux. Tout comme les distributeurs de billets vont mettre de l'encre sur les billets en cas d'attaque ou tout comme les banques d'ailleurs on les décaisse qui sont presque vide ou qui sont bidés régulièrement. Il vient cela dissuade les attaquants d'essayer qu'à qu'ils savent qu'ils n'auront en fait pas ce qu'ils cherchent. Là ce critère pourrait par exemple ne pas connaître les informations précis sur les employés, ne pas connaître certaines informations clés vont entièrement pour justement éviter ce type d'attaque. Limiter dans le temps les accès permet aussi d'éviter des surprises lors de changements de poste ou si l'employé quitte l'entreprise par exemple. Mais aussi pour éviter des changements de politique de sécurité qui changeraient en fait finalement les accès qui changeraient qui accès d'acquois etc. Il est également important d'enregistrer et de surveiller les accès. Un système de sécurité peut servir pour cela et une trace restera enregistrée pour remonter au problème si besoin. Faire lire et comprendre les politiques de sécurité revient au point où je disais qu'il est important de se renseigner sur les cybermenas, tous les employés doivent être mises au courant de la politique de sécurité de l'entreprise et doivent mettre en place des protections efficaces sur leur poste de travail. Il faut également faire attention aux équipements que les employés peuvent emmener en chiffrant par exemple de disque dure et en mettant en place des systèmes de verrouillage fort. De côté plus moral éviter de faire trop confiance trop vite à trop de personnes l'attaque en peut très bien venir de l'intérieur de l'entreprise et il peut très bien être beaucoup plus proche de nous que ce que l'on croit. Et puis observer les comportements suspects et les signes allés cela permet de mettre fin à une potentielle attaque avant qu'il ne soit trop tard. Enfin ne pas laisser trop de traces, point très important car l'attaque ne va pas tenter sa manipulation sur un coup de tête mais aura planifié cela des semaines, des mois ou même des années en avance. Chaque bout d'information trouvait peut lui permettre d'en trouver d'autres. Il peut donc connaître des adresse emails, des numéros de téléphone, des noms de personnel de responsables potentiellement et parfois bien plus si ils ont été publiés de façon négliger ici et là sur internet ou peu importe par d'autres employés. Toutes ces techniques sont présentés ici dans le cadre de l'entreprise mais s'impliquent tout aussi bien pour les particuliers, les indépendants ou peu importe. Tout le monde est concerné par l'ingénierie sociale. On va parler dans les prochaines vidéos d'attaque plus spécifique, lié à cette fameuse ingénierie sociale avec à chaque fois des moyens de prévention efficace.

@@ -1,0 +1,292 @@
+1
+00:00:00,000 --> 00:00:04,000
+Nous arrivons dans la vidéo qui est sans doute la moins passionnante de secours, mais qui est absolument
+
+2
+00:00:04,000 --> 00:00:10,000
+nécessaire pour non seulement comprendre le but du cours, mais surtout pour vous éviter des gros soucis
+
+3
+00:00:10,000 --> 00:00:11,000
+à l'avenir.
+
+4
+00:00:11,000 --> 00:00:16,000
+Je ne vais pas vous lire 1 à 1 les articles de la loi française, surtout qu'ils sont amenés à changer.
+
+5
+00:00:16,000 --> 00:00:21,000
+Mais je vais récapituler avec vous les points principaux autour du hacking, des systèmes d'information
+
+6
+00:00:21,000 --> 00:00:22,000
+et des données personnelles.
+
+7
+00:00:23,000 --> 00:00:28,000
+A ce propos, les lois sont sensiblement les mêmes en Europe, mais aussi au Canada et dans d'autres
+
+8
+00:00:28,000 --> 00:00:28,000
+pays.
+
+9
+00:00:28,000 --> 00:00:33,000
+Ne les connaissant pas, je vous invite à rechercher des équivalences pour votre pays si vous n'êtes
+
+10
+00:00:33,000 --> 00:00:34,000
+pas en France.
+
+11
+00:00:35,000 --> 00:00:41,000
+Tout d'abord, commençons par l'article 323 un du Code pénal qui mentionne le fait d'accéder ou de se
+
+12
+00:00:41,000 --> 00:00:47,000
+maintenir frauduleusement dans un système de traitement informatisé qui est puni de 60 000 € d'amende
+
+13
+00:00:47,000 --> 00:00:48,000
+et de deux ans d'emprisonnement.
+
+14
+00:00:49,000 --> 00:00:54,000
+Si, en plus des données sont supprimées ou modifiées suite à cet accès, on passe à 100 000 € d'amende
+
+15
+00:00:54,000 --> 00:00:55,000
+et trois ans d'emprisonnement.
+
+16
+00:00:57,000 --> 00:01:00,000
+Et bien sûr, ça augmente encore si ça concerne les systèmes de l'État.
+
+17
+00:01:02,000 --> 00:01:07,000
+L'article est clair et repose sur le mot frauduleusement, c'est à dire le fait d'accéder par tromperie
+
+18
+00:01:07,000 --> 00:01:13,000
+ou falsification et d'autres moyens non autorisés explicitement par le responsable du système.
+
+19
+00:01:13,000 --> 00:01:18,000
+Mais attention, le responsable du système ici n'est pas seulement celui d'une entreprise, il s'agit
+
+20
+00:01:18,000 --> 00:01:21,000
+également de l'ordinateur, du réseau ou du compte en ligne d'un particulier.
+
+21
+00:01:22,000 --> 00:01:28,000
+Vient ensuite l'article 323 deux qui lui mentionne le fait d'entraver ou de fausser le fonctionnement
+
+22
+00:01:28,000 --> 00:01:28,000
+d'un système.
+
+23
+00:01:28,000 --> 00:01:31,000
+Car vous n'avez pas besoin d'entrer dans un système pour le mettre à mal.
+
+24
+00:01:31,000 --> 00:01:37,000
+Mais tout ce qui est par exemple déni de service consistant à rendre indisponible un système informatique
+
+25
+00:01:37,000 --> 00:01:40,000
+est visé par cet article dont vous pouvez voir les conséquences.
+
+26
+00:01:41,000 --> 00:01:46,000
+On passe à l'article 323 trois qui parle d'introduction de données dans un système ainsi que de tout
+
+27
+00:01:46,000 --> 00:01:52,000
+ce qui est extraction, détention, reproduction, transmission, suppression et modification frauduleuse
+
+28
+00:01:52,000 --> 00:01:53,000
+des données qu'il contient.
+
+29
+00:01:54,000 --> 00:01:58,000
+On a de nouveau l'aspect frauduleux mis en avant ici, qui est facile à montrer.
+
+30
+00:01:58,000 --> 00:02:04,000
+Si vous n'avez pas eu clairement l'autorisation de le faire, on arrive à l'article 323 trois un qui
+
+31
+00:02:04,000 --> 00:02:08,000
+est populaire en sécurité informatique et qui vise non pas seulement l'acte en lui même, mais tout
+
+32
+00:02:08,000 --> 00:02:13,000
+ce qui est dit ou utilisable pour commettre les infractions précédemment citées.
+
+33
+00:02:13,000 --> 00:02:18,000
+L'article dit que l'import, la détention, l'offre, la mise à disposition d'un programme ou d'une
+
+34
+00:02:18,000 --> 00:02:23,000
+donnée spécialement conçus ou adaptés pour commettre les infractions précédentes est punie des mêmes
+
+35
+00:02:23,000 --> 00:02:24,000
+peines.
+
+36
+00:02:24,000 --> 00:02:31,000
+Mais on précise que cela est toléré avec un motif légitime dont il est précisé que la sécurité informatique
+
+37
+00:02:31,000 --> 00:02:32,000
+fait partie.
+
+38
+00:02:32,000 --> 00:02:37,000
+En somme, pour rechercher des vulnérabilités sur vos propres systèmes ou celui d'un client entièrement
+
+39
+00:02:37,000 --> 00:02:40,000
+consentant afin de sécuriser ces systèmes.
+
+40
+00:02:40,000 --> 00:02:46,000
+Est un motif légitime d'importer, de détenir, et cetera, un programme ou une information réprimée
+
+41
+00:02:46,000 --> 00:02:47,000
+par les articles précédents.
+
+42
+00:02:48,000 --> 00:02:53,000
+Si vous détenez donc un outil de cracking WiFi, mais que vous l'utilisez uniquement pour tester la
+
+43
+00:02:53,000 --> 00:02:59,000
+sécurité de votre installation puis que vous le supprimer, vous n'avez aucun souci à vous faire pardonner.
+
+44
+00:02:59,000 --> 00:03:05,000
+On entend également le fait de fournir une information permettant à autrui de pirater sans motif légitime.
+
+45
+00:03:05,000 --> 00:03:10,000
+Cela vise les forums et sites web montrant par exemple comment pirater une clé WiFi sous prétexte que
+
+46
+00:03:10,000 --> 00:03:12,000
+cela permet de sécuriser leur réseau.
+
+47
+00:03:12,000 --> 00:03:16,000
+Le problème, c'est que l'expression motif légitime est à l'appréciation du juge.
+
+48
+00:03:16,000 --> 00:03:21,000
+Qui pourrait bien trouver votre tutoriel super détaillé, pas très légitime dans le sens ou vous pouvez
+
+49
+00:03:21,000 --> 00:03:25,000
+aider par la même occasion des pirates à craquer des clés WiFi à leur tour.
+
+50
+00:03:26,000 --> 00:03:30,000
+C'est pour cela qu'il faut une certaine éthique dans le domaine et c'est d'ailleurs pour cela que certains
+
+51
+00:03:30,000 --> 00:03:35,000
+articles sur le blog du hacker sont bridées ou très explicites sur le motif et le lecteur visé.
+
+52
+00:03:37,000 --> 00:03:40,000
+Je vous propose de lire les autres articles de la liste si besoin.
+
+53
+00:03:40,000 --> 00:03:45,000
+Il parle ensuite de groupements formés ou de bandes organisées pour commettre les infractions citées
+
+54
+00:03:45,000 --> 00:03:48,000
+qui rendent bien entendu la peine encore plus lourde.
+
+55
+00:03:48,000 --> 00:03:53,000
+En somme, si vous souhaitez pirater des sites en faisant en plus partie d'une team je ne sais quoi,
+
+56
+00:03:53,000 --> 00:03:54,000
+vous risquez encore plus gros.
+
+57
+00:03:54,000 --> 00:03:58,000
+Et enfin, l'article 323 sept ne doit pas vous échapper.
+
+58
+00:03:58,000 --> 00:04:00,000
+Les tentatives de délits sont punies des mêmes peines.
+
+59
+00:04:00,000 --> 00:04:05,000
+Donc, même si vous avez juste essayé de pirater sans aller au bout, vous risquez gros également.
+
+60
+00:04:06,000 --> 00:04:12,000
+Je vous précise pour terminer les articles 121 six et 121 sept qui parle du complice qui risque autant
+
+61
+00:04:12,000 --> 00:04:13,000
+que l'auteur.
+
+62
+00:04:13,000 --> 00:04:16,000
+Cela vise les personnes qui demanderaient aux autres de pirater pour eux.
+
+63
+00:04:17,000 --> 00:04:20,000
+Vous êtes aussi responsable et vous risquez également gros.
+
+64
+00:04:21,000 --> 00:04:25,000
+Je vous joins également une copie de l'ancien wiki de back track qui donne encore plus d'explications,
+
+65
+00:04:25,000 --> 00:04:29,000
+notamment sur les lois en Suisse et sur tout ce qui tourne autour des piratages.
+
+66
+00:04:29,000 --> 00:04:30,000
+Je vous recommande vivement de le lire.
+
+67
+00:04:31,000 --> 00:04:36,000
+Vous l'aurez compris, ce cours vise à vous aider à sécuriser vos systèmes uniquement et à apprendre
+
+68
+00:04:36,000 --> 00:04:38,000
+le domaine pour y travailler plus tard.
+
+69
+00:04:38,000 --> 00:04:44,000
+Si cela ne vous intéresse pas et que vous êtes venu pour pirater, arrêtez ici, je vous rembourserait.
+
+70
+00:04:44,000 --> 00:04:48,000
+Je ne me tiendrai aucunement responsable de vos actes en vous indiquant d'ailleurs par avance que vous
+
+71
+00:04:48,000 --> 00:04:53,000
+n'obtiendrez aucune aide via mon cours ou site à ce sujet et au delà même des lois.
+
+72
+00:04:53,000 --> 00:04:57,000
+L'éthique du hacker nous fait agir dans la légalité par définition.
+
+73
+00:04:57,000 --> 00:04:58,000
+Merci pour votre compréhension.
+

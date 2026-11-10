@@ -1,0 +1,521 @@
+Date,Region,Categorie,Produit,Canal,Vendeur,Quantite,Prix_unitaire,Remise_pct,Chiffre_affaires
+2025-01-01,Grand Est,Logiciels,Pack Créatif 1 an,Site web,Yanis Dubois,3,239,0,717.0
+2025-01-02,Auvergne-Rhône-Alpes,Accessoires,Webcam HD,Marketplace,Camille Roux,6,69,15,351.9
+2025-01-03,Occitanie,Ordinateurs,Tour Bureautique,Boutique,Sofia Nguyen,3,649,0,1947.0
+2025-01-04,PACA,Logiciels,Suite Bureautique 1 an,Site web,Yanis Dubois,2,99,5,188.1
+2025-01-04,Grand Est,Ordinateurs,Tour Bureautique,Boutique,Hugo Bernard,6,649,15,3309.9
+2025-01-05,Île-de-France,Services,Formation 2h,Site web,Yanis Dubois,4,150,0,600.0
+2025-01-05,PACA,Ordinateurs,Station Créateur,Téléphone,Sofia Nguyen,5,1990,10,8955.0
+2025-01-07,Bretagne,Écrans,"Écran 24"" FHD",Site web,Yanis Dubois,6,149,10,804.6
+2025-01-09,Bretagne,Accessoires,Casque audio,Téléphone,Léa Martin,1,129,10,116.1
+2025-01-10,Auvergne-Rhône-Alpes,Services,Installation à domicile,Site web,Yanis Dubois,2,120,0,240.0
+2025-01-11,Nouvelle-Aquitaine,Ordinateurs,Station Créateur,Site web,Sofia Nguyen,6,1990,0,11940.0
+2025-01-11,Hauts-de-France,Logiciels,Antivirus 1 an,Téléphone,Emma Petit,3,49,0,147.0
+2025-01-12,Grand Est,Ordinateurs,"Portable Pro 14""",Boutique,Camille Roux,6,1290,0,7740.0
+2025-01-12,Bretagne,Accessoires,Station d'accueil,Téléphone,Léa Martin,4,179,10,644.4
+2025-01-12,Nouvelle-Aquitaine,Ordinateurs,"Portable Pro 14""",Marketplace,Yanis Dubois,4,1290,15,4386.0
+2025-01-13,Hauts-de-France,Services,Extension garantie,Téléphone,Emma Petit,6,79,0,474.0
+2025-01-13,PACA,Ordinateurs,Station Créateur,Site web,Hugo Bernard,1,1990,0,1990.0
+2025-01-14,Auvergne-Rhône-Alpes,Écrans,"Écran 24"" FHD",Marketplace,Sofia Nguyen,5,149,10,670.5
+2025-01-15,Occitanie,Accessoires,Casque audio,Téléphone,Camille Roux,5,129,0,645.0
+2025-01-16,Bretagne,Logiciels,Antivirus 1 an,Marketplace,Yanis Dubois,4,49,0,196.0
+2025-01-17,Hauts-de-France,Ordinateurs,Station Créateur,Boutique,Emma Petit,2,1990,0,3980.0
+2025-01-17,PACA,Ordinateurs,"Portable Pro 14""",Site web,Léa Martin,4,1290,0,5160.0
+2025-01-17,Nouvelle-Aquitaine,Accessoires,Station d'accueil,Boutique,Sofia Nguyen,2,179,15,304.3
+2025-01-18,PACA,Accessoires,Clavier mécanique,Boutique,Sofia Nguyen,2,89,15,151.3
+2025-01-18,Auvergne-Rhône-Alpes,Services,Formation 2h,Téléphone,Léa Martin,1,150,0,150.0
+2025-01-18,Occitanie,Accessoires,Webcam HD,Téléphone,Camille Roux,4,69,10,248.4
+2025-01-19,Hauts-de-France,Accessoires,Souris ergonomique,Boutique,Hugo Bernard,4,45,0,180.0
+2025-01-19,Hauts-de-France,Accessoires,Station d'accueil,Boutique,Camille Roux,5,179,15,760.75
+2025-01-20,Nouvelle-Aquitaine,Écrans,"Écran 24"" FHD",Téléphone,Léa Martin,1,149,5,141.55
+2025-01-22,Occitanie,Ordinateurs,Station Créateur,Boutique,Emma Petit,3,1990,0,5970.0
+2025-01-23,Île-de-France,Écrans,"Écran 24"" FHD",Site web,Emma Petit,6,149,0,894.0
+2025-01-23,Bretagne,Accessoires,Clavier mécanique,Téléphone,Sofia Nguyen,1,89,5,84.55
+2025-01-23,Occitanie,Services,Formation 2h,Marketplace,Sofia Nguyen,4,150,15,510.0
+2025-01-24,Île-de-France,Accessoires,Souris ergonomique,Boutique,Camille Roux,6,45,5,256.5
+2025-01-25,Île-de-France,Ordinateurs,Station Créateur,Site web,Sofia Nguyen,1,1990,0,1990.0
+2025-01-26,Bretagne,Accessoires,Webcam HD,Boutique,Camille Roux,3,69,10,186.3
+2025-01-26,Nouvelle-Aquitaine,Logiciels,Suite Bureautique 1 an,Site web,Emma Petit,2,99,15,168.3
+2025-01-28,Occitanie,Accessoires,Station d'accueil,Téléphone,Camille Roux,4,179,15,608.6
+2025-01-30,Hauts-de-France,Logiciels,Suite Bureautique 1 an,Téléphone,Sofia Nguyen,6,99,0,594.0
+2025-01-31,PACA,Accessoires,Clavier mécanique,Téléphone,Camille Roux,1,89,10,80.1
+2025-02-02,Auvergne-Rhône-Alpes,Logiciels,Pack Créatif 1 an,Marketplace,Léa Martin,2,239,0,478.0
+2025-02-05,Île-de-France,Accessoires,Casque audio,Boutique,Sofia Nguyen,1,129,0,129.0
+2025-02-05,Occitanie,Écrans,"Écran 24"" FHD",Marketplace,Yanis Dubois,4,149,10,536.4
+2025-02-05,PACA,Logiciels,Antivirus 1 an,Téléphone,Camille Roux,3,49,0,147.0
+2025-02-06,Occitanie,Écrans,"Écran 27"" QHD",Site web,Emma Petit,2,279,10,502.2
+2025-02-07,Auvergne-Rhône-Alpes,Écrans,"Écran 27"" QHD",Site web,Emma Petit,6,279,15,1422.9
+2025-02-07,Île-de-France,Accessoires,Clavier mécanique,Boutique,Camille Roux,3,89,0,267.0
+2025-02-09,Bretagne,Logiciels,Suite Bureautique 1 an,Boutique,Emma Petit,5,99,10,445.5
+2025-02-09,Hauts-de-France,Ordinateurs,"Portable Air 13""",Téléphone,Yanis Dubois,6,899,15,4584.9
+2025-02-09,Nouvelle-Aquitaine,Accessoires,Station d'accueil,Boutique,Camille Roux,6,179,5,1020.3
+2025-02-10,Bretagne,Logiciels,Pack Créatif 1 an,Site web,Emma Petit,3,239,10,645.3
+2025-02-10,Auvergne-Rhône-Alpes,Accessoires,Clavier mécanique,Site web,Emma Petit,5,89,0,445.0
+2025-02-10,Hauts-de-France,Accessoires,Casque audio,Téléphone,Léa Martin,4,129,10,464.4
+2025-02-10,Hauts-de-France,Services,Formation 2h,Téléphone,Léa Martin,3,150,15,382.5
+2025-02-11,Bretagne,Accessoires,Webcam HD,Téléphone,Sofia Nguyen,4,69,10,248.4
+2025-02-12,Hauts-de-France,Accessoires,Souris ergonomique,Marketplace,Emma Petit,1,45,5,42.75
+2025-02-13,Auvergne-Rhône-Alpes,Accessoires,Webcam HD,Boutique,Sofia Nguyen,1,69,10,62.1
+2025-02-14,Bretagne,Écrans,"Écran 27"" QHD",Site web,Emma Petit,2,279,15,474.3
+2025-02-15,Hauts-de-France,Accessoires,Casque audio,Boutique,Hugo Bernard,2,129,0,258.0
+2025-02-16,Grand Est,Services,Formation 2h,Téléphone,Léa Martin,6,150,0,900.0
+2025-02-16,Auvergne-Rhône-Alpes,Ordinateurs,"Portable Pro 14""",Marketplace,Léa Martin,6,1290,15,6579.0
+2025-02-16,Occitanie,Logiciels,Antivirus 1 an,Boutique,Sofia Nguyen,1,49,5,46.55
+2025-02-16,Grand Est,Accessoires,Souris ergonomique,Marketplace,Camille Roux,2,45,10,81.0
+2025-02-16,Auvergne-Rhône-Alpes,Accessoires,Clavier mécanique,Site web,Sofia Nguyen,3,89,15,226.95
+2025-02-17,Hauts-de-France,Accessoires,Station d'accueil,Boutique,Sofia Nguyen,4,179,15,608.6
+2025-02-18,Hauts-de-France,Accessoires,Casque audio,Téléphone,Camille Roux,3,129,0,387.0
+2025-02-19,Île-de-France,Écrans,"Écran 27"" QHD",Marketplace,Emma Petit,1,279,10,251.1
+2025-02-19,Occitanie,Logiciels,Suite Bureautique 1 an,Marketplace,Emma Petit,4,99,5,376.2
+2025-02-19,Grand Est,Écrans,"Écran 27"" QHD",Site web,Léa Martin,5,279,0,1395.0
+2025-02-19,PACA,Accessoires,Webcam HD,Marketplace,Camille Roux,3,69,0,207.0
+2025-02-19,Île-de-France,Ordinateurs,Tour Bureautique,Boutique,Hugo Bernard,1,649,5,616.55
+2025-02-20,Hauts-de-France,Logiciels,Suite Bureautique 1 an,Téléphone,Emma Petit,1,99,0,99.0
+2025-02-21,Occitanie,Accessoires,Casque audio,Boutique,Léa Martin,5,129,15,548.25
+2025-02-21,Hauts-de-France,Écrans,"Écran 24"" FHD",Téléphone,Emma Petit,2,149,15,253.3
+2025-02-22,Nouvelle-Aquitaine,Ordinateurs,"Portable Air 13""",Boutique,Léa Martin,5,899,0,4495.0
+2025-02-22,Auvergne-Rhône-Alpes,Écrans,"Écran 24"" FHD",Site web,Sofia Nguyen,3,149,5,424.65
+2025-02-23,Occitanie,Ordinateurs,Station Créateur,Marketplace,Yanis Dubois,2,1990,0,3980.0
+2025-02-23,Grand Est,Services,Installation à domicile,Téléphone,Léa Martin,5,120,15,510.0
+2025-02-24,Nouvelle-Aquitaine,Écrans,"Écran 32"" 4K",Marketplace,Léa Martin,2,499,15,848.3
+2025-02-24,Auvergne-Rhône-Alpes,Accessoires,Souris ergonomique,Marketplace,Hugo Bernard,2,45,10,81.0
+2025-02-24,Nouvelle-Aquitaine,Accessoires,Casque audio,Marketplace,Léa Martin,4,129,0,516.0
+2025-02-25,Grand Est,Écrans,"Écran 27"" QHD",Boutique,Sofia Nguyen,4,279,10,1004.4
+2025-02-26,Nouvelle-Aquitaine,Accessoires,Webcam HD,Téléphone,Sofia Nguyen,5,69,0,345.0
+2025-02-26,Île-de-France,Ordinateurs,Tour Bureautique,Marketplace,Camille Roux,2,649,10,1168.2
+2025-02-27,Hauts-de-France,Ordinateurs,Station Créateur,Site web,Camille Roux,6,1990,0,11940.0
+2025-02-28,Occitanie,Accessoires,Casque audio,Boutique,Léa Martin,2,129,0,258.0
+2025-02-28,Île-de-France,Accessoires,Webcam HD,Boutique,Hugo Bernard,5,69,5,327.75
+2025-02-28,Occitanie,Accessoires,Station d'accueil,Boutique,Emma Petit,2,179,15,304.3
+2025-02-28,Auvergne-Rhône-Alpes,Accessoires,Station d'accueil,Site web,Hugo Bernard,2,179,0,358.0
+2025-03-02,PACA,Écrans,"Écran 27"" QHD",Marketplace,Emma Petit,6,279,10,1506.6
+2025-03-02,Bretagne,Écrans,"Écran 24"" FHD",Téléphone,Léa Martin,2,149,0,298.0
+2025-03-03,Occitanie,Accessoires,Clavier mécanique,Téléphone,Emma Petit,5,89,0,445.0
+2025-03-03,Occitanie,Écrans,"Écran 32"" 4K",Site web,Léa Martin,5,499,15,2120.75
+2025-03-05,Grand Est,Écrans,"Écran 27"" QHD",Site web,Hugo Bernard,3,279,0,837.0
+2025-03-06,Hauts-de-France,Logiciels,Antivirus 1 an,Téléphone,Camille Roux,1,49,10,44.1
+2025-03-06,Bretagne,Accessoires,Station d'accueil,Marketplace,Sofia Nguyen,5,179,15,760.75
+2025-03-07,Occitanie,Écrans,"Écran 27"" QHD",Site web,Yanis Dubois,6,279,15,1422.9
+2025-03-08,Hauts-de-France,Accessoires,Clavier mécanique,Téléphone,Camille Roux,3,89,0,267.0
+2025-03-09,Auvergne-Rhône-Alpes,Services,Installation à domicile,Site web,Léa Martin,6,120,5,684.0
+2025-03-09,Hauts-de-France,Accessoires,Casque audio,Téléphone,Hugo Bernard,2,129,0,258.0
+2025-03-09,Grand Est,Accessoires,Clavier mécanique,Marketplace,Emma Petit,5,89,5,422.75
+2025-03-09,Occitanie,Ordinateurs,Tour Bureautique,Téléphone,Sofia Nguyen,2,649,15,1103.3
+2025-03-09,Grand Est,Logiciels,Pack Créatif 1 an,Site web,Sofia Nguyen,4,239,0,956.0
+2025-03-09,Nouvelle-Aquitaine,Accessoires,Clavier mécanique,Marketplace,Emma Petit,2,89,0,178.0
+2025-03-11,Auvergne-Rhône-Alpes,Accessoires,Webcam HD,Marketplace,Emma Petit,1,69,15,58.65
+2025-03-12,Grand Est,Accessoires,Webcam HD,Site web,Yanis Dubois,6,69,10,372.6
+2025-03-12,Grand Est,Logiciels,Suite Bureautique 1 an,Site web,Camille Roux,6,99,15,504.9
+2025-03-13,PACA,Accessoires,Clavier mécanique,Marketplace,Léa Martin,1,89,0,89.0
+2025-03-13,Occitanie,Logiciels,Suite Bureautique 1 an,Marketplace,Yanis Dubois,5,99,0,495.0
+2025-03-14,Bretagne,Accessoires,Webcam HD,Boutique,Sofia Nguyen,4,69,0,276.0
+2025-03-14,Hauts-de-France,Logiciels,Suite Bureautique 1 an,Site web,Emma Petit,3,99,0,297.0
+2025-03-15,Grand Est,Logiciels,Suite Bureautique 1 an,Marketplace,Hugo Bernard,1,99,5,94.05
+2025-03-15,PACA,Ordinateurs,"Portable Pro 14""",Marketplace,Hugo Bernard,2,1290,15,2193.0
+2025-03-16,Grand Est,Ordinateurs,"Portable Air 13""",Téléphone,Hugo Bernard,1,899,0,899.0
+2025-03-17,Île-de-France,Écrans,"Écran 24"" FHD",Marketplace,Léa Martin,2,149,10,268.2
+2025-03-18,Bretagne,Ordinateurs,"Portable Air 13""",Téléphone,Yanis Dubois,1,899,10,809.1
+2025-03-18,Grand Est,Ordinateurs,Tour Bureautique,Boutique,Camille Roux,2,649,0,1298.0
+2025-03-19,Grand Est,Accessoires,Webcam HD,Boutique,Léa Martin,2,69,0,138.0
+2025-03-20,Occitanie,Accessoires,Clavier mécanique,Boutique,Emma Petit,3,89,5,253.65
+2025-03-21,Occitanie,Services,Installation à domicile,Téléphone,Camille Roux,1,120,0,120.0
+2025-03-22,Grand Est,Accessoires,Webcam HD,Site web,Hugo Bernard,4,69,15,234.6
+2025-03-23,Auvergne-Rhône-Alpes,Écrans,"Écran 24"" FHD",Site web,Sofia Nguyen,4,149,0,596.0
+2025-03-23,PACA,Services,Installation à domicile,Téléphone,Camille Roux,4,120,0,480.0
+2025-03-25,Bretagne,Logiciels,Pack Créatif 1 an,Boutique,Sofia Nguyen,1,239,0,239.0
+2025-03-26,Grand Est,Ordinateurs,"Portable Air 13""",Site web,Emma Petit,6,899,0,5394.0
+2025-03-27,PACA,Écrans,"Écran 24"" FHD",Boutique,Hugo Bernard,3,149,5,424.65
+2025-03-28,Auvergne-Rhône-Alpes,Écrans,"Écran 32"" 4K",Marketplace,Camille Roux,6,499,10,2694.6
+2025-03-28,Hauts-de-France,Ordinateurs,Station Créateur,Boutique,Yanis Dubois,2,1990,10,3582.0
+2025-03-28,Grand Est,Logiciels,Antivirus 1 an,Téléphone,Emma Petit,4,49,0,196.0
+2025-03-29,Auvergne-Rhône-Alpes,Accessoires,Webcam HD,Boutique,Yanis Dubois,6,69,0,414.0
+2025-03-31,Auvergne-Rhône-Alpes,Accessoires,Webcam HD,Site web,Sofia Nguyen,5,69,15,293.25
+2025-03-31,Bretagne,Ordinateurs,Station Créateur,Boutique,Sofia Nguyen,5,1990,0,9950.0
+2025-04-01,Hauts-de-France,Accessoires,Clavier mécanique,Site web,Léa Martin,4,89,0,356.0
+2025-04-02,Auvergne-Rhône-Alpes,Logiciels,Antivirus 1 an,Site web,Léa Martin,6,49,10,264.6
+2025-04-03,Nouvelle-Aquitaine,Accessoires,Webcam HD,Boutique,Camille Roux,1,69,0,69.0
+2025-04-03,Occitanie,Écrans,"Écran 27"" QHD",Site web,Léa Martin,2,279,0,558.0
+2025-04-07,Occitanie,Accessoires,Souris ergonomique,Marketplace,Emma Petit,4,45,0,180.0
+2025-04-07,PACA,Accessoires,Souris ergonomique,Boutique,Camille Roux,4,45,0,180.0
+2025-04-08,Bretagne,Ordinateurs,"Portable Pro 14""",Boutique,Emma Petit,5,1290,15,5482.5
+2025-04-08,Auvergne-Rhône-Alpes,Ordinateurs,Station Créateur,Site web,Emma Petit,4,1990,10,7164.0
+2025-04-08,Grand Est,Accessoires,Station d'accueil,Marketplace,Hugo Bernard,3,179,15,456.45
+2025-04-10,Bretagne,Ordinateurs,"Portable Air 13""",Site web,Hugo Bernard,3,899,0,2697.0
+2025-04-12,Auvergne-Rhône-Alpes,Accessoires,Souris ergonomique,Marketplace,Emma Petit,1,45,15,38.25
+2025-04-13,Nouvelle-Aquitaine,Logiciels,Suite Bureautique 1 an,Marketplace,Yanis Dubois,6,99,5,564.3
+2025-04-13,Hauts-de-France,Services,Installation à domicile,Boutique,Emma Petit,5,120,0,600.0
+2025-04-14,Île-de-France,Logiciels,Suite Bureautique 1 an,Téléphone,Yanis Dubois,3,99,0,297.0
+2025-04-14,Bretagne,Services,Formation 2h,Boutique,Yanis Dubois,3,150,0,450.0
+2025-04-15,Bretagne,Accessoires,Casque audio,Téléphone,Camille Roux,4,129,15,438.6
+2025-04-15,Bretagne,Services,Extension garantie,Marketplace,Camille Roux,3,79,0,237.0
+2025-04-15,Hauts-de-France,Accessoires,Casque audio,Marketplace,Sofia Nguyen,6,129,0,774.0
+2025-04-16,Bretagne,Accessoires,Station d'accueil,Boutique,Sofia Nguyen,1,179,15,152.15
+2025-04-17,Hauts-de-France,Services,Installation à domicile,Marketplace,Léa Martin,5,120,5,570.0
+2025-04-19,Hauts-de-France,Ordinateurs,Station Créateur,Téléphone,Léa Martin,4,1990,15,6766.0
+2025-04-21,PACA,Écrans,"Écran 32"" 4K",Marketplace,Camille Roux,5,499,10,2245.5
+2025-04-23,Île-de-France,Ordinateurs,"Portable Pro 14""",Boutique,Hugo Bernard,2,1290,0,2580.0
+2025-04-24,Nouvelle-Aquitaine,Ordinateurs,Station Créateur,Boutique,Yanis Dubois,3,1990,15,5074.5
+2025-04-24,PACA,Services,Formation 2h,Marketplace,Léa Martin,3,150,10,405.0
+2025-04-25,Auvergne-Rhône-Alpes,Logiciels,Pack Créatif 1 an,Site web,Léa Martin,1,239,0,239.0
+2025-04-26,Auvergne-Rhône-Alpes,Accessoires,Clavier mécanique,Téléphone,Emma Petit,6,89,0,534.0
+2025-04-26,Bretagne,Logiciels,Suite Bureautique 1 an,Téléphone,Sofia Nguyen,4,99,0,396.0
+2025-04-26,Bretagne,Accessoires,Clavier mécanique,Boutique,Camille Roux,6,89,15,453.9
+2025-04-30,Occitanie,Ordinateurs,Station Créateur,Site web,Léa Martin,1,1990,0,1990.0
+2025-05-01,Bretagne,Ordinateurs,"Portable Air 13""",Boutique,Léa Martin,2,899,0,1798.0
+2025-05-01,Île-de-France,Ordinateurs,"Portable Pro 14""",Téléphone,Léa Martin,1,1290,10,1161.0
+2025-05-02,Grand Est,Accessoires,Clavier mécanique,Marketplace,Camille Roux,2,89,15,151.3
+2025-05-02,Auvergne-Rhône-Alpes,Ordinateurs,Station Créateur,Marketplace,Camille Roux,2,1990,0,3980.0
+2025-05-03,Grand Est,Accessoires,Station d'accueil,Boutique,Sofia Nguyen,4,179,0,716.0
+2025-05-03,Île-de-France,Ordinateurs,Station Créateur,Boutique,Hugo Bernard,1,1990,5,1890.5
+2025-05-05,Nouvelle-Aquitaine,Accessoires,Casque audio,Téléphone,Léa Martin,5,129,5,612.75
+2025-05-06,PACA,Accessoires,Casque audio,Téléphone,Sofia Nguyen,3,129,5,367.65
+2025-05-07,Occitanie,Ordinateurs,"Portable Pro 14""",Site web,Yanis Dubois,5,1290,10,5805.0
+2025-05-07,PACA,Écrans,"Écran 27"" QHD",Boutique,Camille Roux,2,279,15,474.3
+2025-05-08,Île-de-France,Ordinateurs,"Portable Air 13""",Marketplace,Hugo Bernard,4,899,0,3596.0
+2025-05-08,Hauts-de-France,Ordinateurs,"Portable Pro 14""",Téléphone,Hugo Bernard,5,1290,15,5482.5
+2025-05-08,Île-de-France,Accessoires,Casque audio,Marketplace,Hugo Bernard,6,129,0,774.0
+2025-05-09,Île-de-France,Ordinateurs,"Portable Pro 14""",Boutique,Léa Martin,6,1290,0,7740.0
+2025-05-09,PACA,Logiciels,Suite Bureautique 1 an,Boutique,Léa Martin,4,99,5,376.2
+2025-05-10,Île-de-France,Écrans,"Écran 24"" FHD",Boutique,Yanis Dubois,3,149,0,447.0
+2025-05-12,Auvergne-Rhône-Alpes,Accessoires,Clavier mécanique,Téléphone,Léa Martin,4,89,5,338.2
+2025-05-13,Hauts-de-France,Services,Extension garantie,Téléphone,Yanis Dubois,1,79,5,75.05
+2025-05-13,Grand Est,Écrans,"Écran 32"" 4K",Site web,Hugo Bernard,1,499,10,449.1
+2025-05-14,Grand Est,Écrans,"Écran 27"" QHD",Téléphone,Hugo Bernard,3,279,0,837.0
+2025-05-14,PACA,Ordinateurs,Tour Bureautique,Site web,Camille Roux,6,649,5,3699.3
+2025-05-14,Auvergne-Rhône-Alpes,Ordinateurs,"Portable Air 13""",Boutique,Yanis Dubois,4,899,0,3596.0
+2025-05-15,Occitanie,Logiciels,Pack Créatif 1 an,Boutique,Camille Roux,1,239,0,239.0
+2025-05-16,Nouvelle-Aquitaine,Ordinateurs,Tour Bureautique,Téléphone,Yanis Dubois,6,649,10,3504.6
+2025-05-16,Grand Est,Ordinateurs,Tour Bureautique,Boutique,Camille Roux,4,649,0,2596.0
+2025-05-17,PACA,Ordinateurs,"Portable Pro 14""",Téléphone,Yanis Dubois,1,1290,0,1290.0
+2025-05-17,Grand Est,Ordinateurs,Station Créateur,Site web,Emma Petit,4,1990,10,7164.0
+2025-05-18,Grand Est,Accessoires,Clavier mécanique,Site web,Sofia Nguyen,2,89,5,169.1
+2025-05-19,Auvergne-Rhône-Alpes,Ordinateurs,"Portable Air 13""",Téléphone,Camille Roux,4,899,5,3416.2
+2025-05-20,Hauts-de-France,Écrans,"Écran 32"" 4K",Site web,Léa Martin,1,499,0,499.0
+2025-05-20,Occitanie,Logiciels,Suite Bureautique 1 an,Boutique,Hugo Bernard,3,99,5,282.15
+2025-05-22,PACA,Accessoires,Casque audio,Marketplace,Léa Martin,4,129,0,516.0
+2025-05-23,Île-de-France,Logiciels,Suite Bureautique 1 an,Marketplace,Hugo Bernard,6,99,5,564.3
+2025-05-23,PACA,Accessoires,Casque audio,Marketplace,Léa Martin,2,129,0,258.0
+2025-05-23,Bretagne,Ordinateurs,Tour Bureautique,Site web,Emma Petit,3,649,15,1654.95
+2025-05-24,Île-de-France,Ordinateurs,Tour Bureautique,Site web,Emma Petit,1,649,0,649.0
+2025-05-24,Île-de-France,Logiciels,Antivirus 1 an,Site web,Léa Martin,5,49,0,245.0
+2025-05-26,PACA,Ordinateurs,"Portable Air 13""",Site web,Hugo Bernard,3,899,5,2562.15
+2025-05-26,Hauts-de-France,Accessoires,Souris ergonomique,Marketplace,Emma Petit,5,45,5,213.75
+2025-05-27,Grand Est,Ordinateurs,"Portable Air 13""",Téléphone,Hugo Bernard,6,899,15,4584.9
+2025-05-28,Nouvelle-Aquitaine,Ordinateurs,Tour Bureautique,Téléphone,Emma Petit,5,649,0,3245.0
+2025-05-29,Île-de-France,Ordinateurs,"Portable Pro 14""",Téléphone,Emma Petit,3,1290,0,3870.0
+2025-05-30,Bretagne,Écrans,"Écran 27"" QHD",Téléphone,Yanis Dubois,4,279,0,1116.0
+2025-05-30,Île-de-France,Écrans,"Écran 32"" 4K",Téléphone,Yanis Dubois,3,499,0,1497.0
+2025-06-01,Bretagne,Accessoires,Clavier mécanique,Marketplace,Hugo Bernard,2,89,0,178.0
+2025-06-02,Grand Est,Ordinateurs,"Portable Air 13""",Marketplace,Sofia Nguyen,2,899,0,1798.0
+2025-06-03,Bretagne,Accessoires,Casque audio,Marketplace,Yanis Dubois,4,129,15,438.6
+2025-06-03,Auvergne-Rhône-Alpes,Écrans,"Écran 32"" 4K",Site web,Camille Roux,1,499,10,449.1
+2025-06-04,Grand Est,Ordinateurs,"Portable Pro 14""",Téléphone,Camille Roux,1,1290,0,1290.0
+2025-06-04,Nouvelle-Aquitaine,Logiciels,Antivirus 1 an,Marketplace,Hugo Bernard,1,49,15,41.65
+2025-06-04,Grand Est,Accessoires,Clavier mécanique,Marketplace,Yanis Dubois,5,89,15,378.25
+2025-06-06,Auvergne-Rhône-Alpes,Ordinateurs,"Portable Air 13""",Téléphone,Yanis Dubois,5,899,5,4270.25
+2025-06-07,Bretagne,Accessoires,Webcam HD,Téléphone,Hugo Bernard,6,69,0,414.0
+2025-06-07,Bretagne,Ordinateurs,"Portable Pro 14""",Téléphone,Yanis Dubois,6,1290,10,6966.0
+2025-06-08,Grand Est,Services,Formation 2h,Téléphone,Sofia Nguyen,4,150,10,540.0
+2025-06-09,Grand Est,Services,Formation 2h,Téléphone,Camille Roux,3,150,5,427.5
+2025-06-09,Auvergne-Rhône-Alpes,Accessoires,Casque audio,Téléphone,Sofia Nguyen,5,129,15,548.25
+2025-06-09,Hauts-de-France,Accessoires,Souris ergonomique,Marketplace,Sofia Nguyen,5,45,5,213.75
+2025-06-10,Île-de-France,Ordinateurs,Station Créateur,Site web,Camille Roux,5,1990,10,8955.0
+2025-06-10,Grand Est,Accessoires,Webcam HD,Téléphone,Camille Roux,3,69,0,207.0
+2025-06-11,Bretagne,Écrans,"Écran 27"" QHD",Téléphone,Sofia Nguyen,5,279,0,1395.0
+2025-06-11,Nouvelle-Aquitaine,Accessoires,Webcam HD,Marketplace,Hugo Bernard,4,69,15,234.6
+2025-06-14,Bretagne,Accessoires,Clavier mécanique,Site web,Yanis Dubois,6,89,10,480.6
+2025-06-14,Occitanie,Accessoires,Souris ergonomique,Marketplace,Emma Petit,4,45,0,180.0
+2025-06-14,Occitanie,Écrans,"Écran 32"" 4K",Boutique,Yanis Dubois,3,499,0,1497.0
+2025-06-16,Île-de-France,Ordinateurs,"Portable Pro 14""",Marketplace,Camille Roux,3,1290,5,3676.5
+2025-06-16,Auvergne-Rhône-Alpes,Logiciels,Suite Bureautique 1 an,Boutique,Emma Petit,2,99,10,178.2
+2025-06-16,Nouvelle-Aquitaine,Logiciels,Pack Créatif 1 an,Marketplace,Camille Roux,4,239,15,812.6
+2025-06-16,Bretagne,Accessoires,Clavier mécanique,Téléphone,Camille Roux,6,89,10,480.6
+2025-06-16,Bretagne,Ordinateurs,Tour Bureautique,Site web,Camille Roux,2,649,0,1298.0
+2025-06-17,Grand Est,Accessoires,Clavier mécanique,Téléphone,Emma Petit,3,89,15,226.95
+2025-06-18,Bretagne,Logiciels,Antivirus 1 an,Téléphone,Emma Petit,3,49,15,124.95
+2025-06-19,Bretagne,Ordinateurs,Tour Bureautique,Téléphone,Sofia Nguyen,4,649,5,2466.2
+2025-06-20,Nouvelle-Aquitaine,Ordinateurs,Tour Bureautique,Téléphone,Emma Petit,6,649,0,3894.0
+2025-06-20,Bretagne,Services,Extension garantie,Boutique,Emma Petit,2,79,0,158.0
+2025-06-21,Grand Est,Écrans,"Écran 24"" FHD",Boutique,Sofia Nguyen,3,149,15,379.95
+2025-06-21,Auvergne-Rhône-Alpes,Ordinateurs,"Portable Air 13""",Téléphone,Hugo Bernard,6,899,0,5394.0
+2025-06-22,Grand Est,Accessoires,Webcam HD,Boutique,Sofia Nguyen,2,69,10,124.2
+2025-06-22,Nouvelle-Aquitaine,Accessoires,Souris ergonomique,Site web,Emma Petit,2,45,0,90.0
+2025-06-22,Bretagne,Accessoires,Souris ergonomique,Téléphone,Sofia Nguyen,2,45,10,81.0
+2025-06-23,Auvergne-Rhône-Alpes,Accessoires,Clavier mécanique,Téléphone,Yanis Dubois,2,89,0,178.0
+2025-06-23,Occitanie,Écrans,"Écran 24"" FHD",Boutique,Yanis Dubois,1,149,10,134.1
+2025-06-23,Nouvelle-Aquitaine,Accessoires,Webcam HD,Marketplace,Camille Roux,3,69,10,186.3
+2025-06-24,Auvergne-Rhône-Alpes,Écrans,"Écran 24"" FHD",Marketplace,Yanis Dubois,4,149,0,596.0
+2025-06-24,Nouvelle-Aquitaine,Services,Installation à domicile,Site web,Yanis Dubois,1,120,0,120.0
+2025-06-25,Nouvelle-Aquitaine,Ordinateurs,Station Créateur,Téléphone,Emma Petit,4,1990,0,7960.0
+2025-06-27,Auvergne-Rhône-Alpes,Accessoires,Casque audio,Site web,Hugo Bernard,3,129,0,387.0
+2025-06-27,Île-de-France,Ordinateurs,"Portable Air 13""",Téléphone,Hugo Bernard,1,899,0,899.0
+2025-06-28,Auvergne-Rhône-Alpes,Ordinateurs,Station Créateur,Site web,Camille Roux,5,1990,0,9950.0
+2025-06-29,Bretagne,Logiciels,Suite Bureautique 1 an,Site web,Sofia Nguyen,2,99,0,198.0
+2025-06-30,Occitanie,Accessoires,Station d'accueil,Site web,Emma Petit,3,179,15,456.45
+2025-07-01,Bretagne,Écrans,"Écran 32"" 4K",Boutique,Yanis Dubois,6,499,0,2994.0
+2025-07-01,Grand Est,Logiciels,Pack Créatif 1 an,Marketplace,Hugo Bernard,1,239,0,239.0
+2025-07-03,Hauts-de-France,Accessoires,Clavier mécanique,Boutique,Sofia Nguyen,6,89,5,507.3
+2025-07-04,Hauts-de-France,Accessoires,Station d'accueil,Boutique,Camille Roux,2,179,10,322.2
+2025-07-06,Île-de-France,Services,Extension garantie,Boutique,Hugo Bernard,6,79,0,474.0
+2025-07-07,Auvergne-Rhône-Alpes,Logiciels,Suite Bureautique 1 an,Boutique,Sofia Nguyen,3,99,10,267.3
+2025-07-08,Bretagne,Accessoires,Casque audio,Site web,Sofia Nguyen,1,129,15,109.65
+2025-07-08,Hauts-de-France,Ordinateurs,Tour Bureautique,Téléphone,Camille Roux,2,649,0,1298.0
+2025-07-08,Auvergne-Rhône-Alpes,Logiciels,Pack Créatif 1 an,Boutique,Yanis Dubois,2,239,5,454.1
+2025-07-08,Occitanie,Écrans,"Écran 27"" QHD",Site web,Sofia Nguyen,6,279,10,1506.6
+2025-07-08,PACA,Services,Extension garantie,Site web,Léa Martin,6,79,10,426.6
+2025-07-09,Auvergne-Rhône-Alpes,Accessoires,Casque audio,Téléphone,Camille Roux,1,129,5,122.55
+2025-07-09,Auvergne-Rhône-Alpes,Accessoires,Souris ergonomique,Téléphone,Emma Petit,1,45,0,45.0
+2025-07-09,Grand Est,Écrans,"Écran 27"" QHD",Téléphone,Sofia Nguyen,1,279,0,279.0
+2025-07-10,Bretagne,Écrans,"Écran 27"" QHD",Boutique,Emma Petit,6,279,10,1506.6
+2025-07-10,Auvergne-Rhône-Alpes,Accessoires,Clavier mécanique,Boutique,Sofia Nguyen,2,89,0,178.0
+2025-07-10,Bretagne,Accessoires,Webcam HD,Boutique,Emma Petit,1,69,5,65.55
+2025-07-11,Nouvelle-Aquitaine,Accessoires,Station d'accueil,Marketplace,Sofia Nguyen,1,179,10,161.1
+2025-07-11,Grand Est,Accessoires,Station d'accueil,Site web,Hugo Bernard,6,179,10,966.6
+2025-07-12,Grand Est,Ordinateurs,Station Créateur,Marketplace,Léa Martin,1,1990,10,1791.0
+2025-07-14,PACA,Ordinateurs,Tour Bureautique,Téléphone,Yanis Dubois,3,649,5,1849.65
+2025-07-14,PACA,Accessoires,Casque audio,Marketplace,Yanis Dubois,3,129,0,387.0
+2025-07-14,Hauts-de-France,Accessoires,Webcam HD,Site web,Hugo Bernard,6,69,10,372.6
+2025-07-15,Hauts-de-France,Accessoires,Casque audio,Téléphone,Hugo Bernard,1,129,15,109.65
+2025-07-15,PACA,Logiciels,Antivirus 1 an,Site web,Emma Petit,4,49,0,196.0
+2025-07-16,Nouvelle-Aquitaine,Accessoires,Clavier mécanique,Marketplace,Yanis Dubois,4,89,5,338.2
+2025-07-16,Île-de-France,Accessoires,Webcam HD,Téléphone,Camille Roux,3,69,0,207.0
+2025-07-16,Auvergne-Rhône-Alpes,Accessoires,Clavier mécanique,Marketplace,Hugo Bernard,1,89,0,89.0
+2025-07-17,PACA,Logiciels,Antivirus 1 an,Boutique,Léa Martin,5,49,15,208.25
+2025-07-17,Auvergne-Rhône-Alpes,Ordinateurs,"Portable Pro 14""",Marketplace,Hugo Bernard,5,1290,0,6450.0
+2025-07-18,Grand Est,Accessoires,Casque audio,Site web,Emma Petit,3,129,5,367.65
+2025-07-19,Bretagne,Services,Installation à domicile,Téléphone,Léa Martin,3,120,5,342.0
+2025-07-19,Hauts-de-France,Écrans,"Écran 24"" FHD",Téléphone,Hugo Bernard,1,149,0,149.0
+2025-07-21,Bretagne,Accessoires,Station d'accueil,Téléphone,Emma Petit,5,179,10,805.5
+2025-07-22,Île-de-France,Accessoires,Casque audio,Téléphone,Sofia Nguyen,2,129,0,258.0
+2025-07-22,Hauts-de-France,Accessoires,Clavier mécanique,Marketplace,Hugo Bernard,6,89,5,507.3
+2025-07-23,Auvergne-Rhône-Alpes,Écrans,"Écran 32"" 4K",Téléphone,Emma Petit,2,499,10,898.2
+2025-07-23,Bretagne,Accessoires,Station d'accueil,Téléphone,Camille Roux,4,179,5,680.2
+2025-07-23,PACA,Accessoires,Casque audio,Téléphone,Léa Martin,1,129,15,109.65
+2025-07-24,Hauts-de-France,Ordinateurs,"Portable Air 13""",Boutique,Camille Roux,5,899,5,4270.25
+2025-07-24,Occitanie,Ordinateurs,"Portable Pro 14""",Site web,Léa Martin,1,1290,5,1225.5
+2025-07-25,Île-de-France,Accessoires,Souris ergonomique,Marketplace,Camille Roux,3,45,10,121.5
+2025-07-26,Hauts-de-France,Logiciels,Suite Bureautique 1 an,Site web,Yanis Dubois,2,99,0,198.0
+2025-07-27,Grand Est,Écrans,"Écran 27"" QHD",Boutique,Emma Petit,1,279,15,237.15
+2025-07-27,Nouvelle-Aquitaine,Ordinateurs,Station Créateur,Site web,Sofia Nguyen,4,1990,0,7960.0
+2025-07-30,PACA,Écrans,"Écran 27"" QHD",Téléphone,Camille Roux,5,279,0,1395.0
+2025-07-31,Île-de-France,Ordinateurs,Tour Bureautique,Site web,Hugo Bernard,4,649,15,2206.6
+2025-07-31,Hauts-de-France,Accessoires,Clavier mécanique,Boutique,Yanis Dubois,6,89,0,534.0
+2025-07-31,Île-de-France,Accessoires,Souris ergonomique,Boutique,Hugo Bernard,6,45,0,270.0
+2025-07-31,PACA,Logiciels,Antivirus 1 an,Boutique,Sofia Nguyen,5,49,5,232.75
+2025-08-01,Nouvelle-Aquitaine,Ordinateurs,"Portable Pro 14""",Boutique,Hugo Bernard,1,1290,10,1161.0
+2025-08-02,Grand Est,Ordinateurs,Station Créateur,Téléphone,Léa Martin,2,1990,10,3582.0
+2025-08-03,Occitanie,Services,Extension garantie,Marketplace,Léa Martin,3,79,10,213.3
+2025-08-04,Bretagne,Logiciels,Antivirus 1 an,Boutique,Hugo Bernard,1,49,15,41.65
+2025-08-05,Hauts-de-France,Accessoires,Station d'accueil,Téléphone,Camille Roux,1,179,0,179.0
+2025-08-05,Grand Est,Ordinateurs,Station Créateur,Téléphone,Yanis Dubois,5,1990,5,9452.5
+2025-08-05,Auvergne-Rhône-Alpes,Services,Installation à domicile,Site web,Yanis Dubois,2,120,15,204.0
+2025-08-06,Auvergne-Rhône-Alpes,Accessoires,Souris ergonomique,Marketplace,Camille Roux,5,45,0,225.0
+2025-08-07,Nouvelle-Aquitaine,Écrans,"Écran 24"" FHD",Téléphone,Léa Martin,3,149,0,447.0
+2025-08-07,Auvergne-Rhône-Alpes,Écrans,"Écran 32"" 4K",Téléphone,Léa Martin,6,499,10,2694.6
+2025-08-08,Grand Est,Accessoires,Webcam HD,Boutique,Yanis Dubois,4,69,0,276.0
+2025-08-09,Auvergne-Rhône-Alpes,Services,Installation à domicile,Boutique,Emma Petit,5,120,0,600.0
+2025-08-09,Nouvelle-Aquitaine,Ordinateurs,Station Créateur,Site web,Léa Martin,5,1990,15,8457.5
+2025-08-09,Nouvelle-Aquitaine,Logiciels,Pack Créatif 1 an,Marketplace,Camille Roux,3,239,5,681.15
+2025-08-09,Auvergne-Rhône-Alpes,Ordinateurs,Tour Bureautique,Site web,Sofia Nguyen,2,649,10,1168.2
+2025-08-10,Hauts-de-France,Accessoires,Webcam HD,Téléphone,Léa Martin,6,69,0,414.0
+2025-08-12,Auvergne-Rhône-Alpes,Ordinateurs,Station Créateur,Téléphone,Hugo Bernard,5,1990,0,9950.0
+2025-08-13,Île-de-France,Écrans,"Écran 32"" 4K",Téléphone,Yanis Dubois,6,499,0,2994.0
+2025-08-13,Occitanie,Accessoires,Clavier mécanique,Marketplace,Léa Martin,2,89,10,160.2
+2025-08-14,Occitanie,Services,Extension garantie,Site web,Hugo Bernard,6,79,15,402.9
+2025-08-15,Grand Est,Accessoires,Clavier mécanique,Site web,Yanis Dubois,1,89,15,75.65
+2025-08-16,Nouvelle-Aquitaine,Ordinateurs,Tour Bureautique,Téléphone,Camille Roux,1,649,0,649.0
+2025-08-17,Nouvelle-Aquitaine,Logiciels,Antivirus 1 an,Site web,Emma Petit,4,49,0,196.0
+2025-08-17,PACA,Écrans,"Écran 32"" 4K",Téléphone,Hugo Bernard,5,499,5,2370.25
+2025-08-18,Nouvelle-Aquitaine,Accessoires,Casque audio,Boutique,Sofia Nguyen,4,129,0,516.0
+2025-08-18,Hauts-de-France,Accessoires,Clavier mécanique,Site web,Yanis Dubois,4,89,10,320.4
+2025-08-18,Nouvelle-Aquitaine,Services,Extension garantie,Site web,Camille Roux,2,79,0,158.0
+2025-08-19,PACA,Écrans,"Écran 24"" FHD",Marketplace,Emma Petit,3,149,15,379.95
+2025-08-20,Bretagne,Ordinateurs,"Portable Air 13""",Boutique,Léa Martin,2,899,10,1618.2
+2025-08-20,Bretagne,Accessoires,Clavier mécanique,Marketplace,Emma Petit,1,89,0,89.0
+2025-08-21,Auvergne-Rhône-Alpes,Accessoires,Casque audio,Site web,Sofia Nguyen,6,129,10,696.6
+2025-08-21,Auvergne-Rhône-Alpes,Accessoires,Souris ergonomique,Téléphone,Sofia Nguyen,4,45,5,171.0
+2025-08-21,Hauts-de-France,Écrans,"Écran 32"" 4K",Site web,Léa Martin,4,499,10,1796.4
+2025-08-22,Île-de-France,Services,Installation à domicile,Site web,Emma Petit,2,120,15,204.0
+2025-08-22,Hauts-de-France,Ordinateurs,"Portable Air 13""",Marketplace,Camille Roux,3,899,0,2697.0
+2025-08-23,Auvergne-Rhône-Alpes,Ordinateurs,"Portable Air 13""",Site web,Hugo Bernard,5,899,0,4495.0
+2025-08-23,Auvergne-Rhône-Alpes,Ordinateurs,Station Créateur,Marketplace,Yanis Dubois,5,1990,15,8457.5
+2025-08-24,Hauts-de-France,Accessoires,Casque audio,Site web,Léa Martin,5,129,5,612.75
+2025-08-25,Grand Est,Écrans,"Écran 32"" 4K",Site web,Emma Petit,6,499,10,2694.6
+2025-08-25,Occitanie,Accessoires,Casque audio,Téléphone,Emma Petit,6,129,0,774.0
+2025-08-26,Grand Est,Écrans,"Écran 27"" QHD",Téléphone,Léa Martin,3,279,0,837.0
+2025-08-26,Grand Est,Accessoires,Clavier mécanique,Site web,Hugo Bernard,6,89,0,534.0
+2025-08-27,Grand Est,Ordinateurs,Station Créateur,Boutique,Yanis Dubois,4,1990,10,7164.0
+2025-08-29,PACA,Services,Extension garantie,Téléphone,Camille Roux,5,79,5,375.25
+2025-08-29,Hauts-de-France,Écrans,"Écran 27"" QHD",Site web,Hugo Bernard,6,279,0,1674.0
+2025-08-30,Hauts-de-France,Écrans,"Écran 24"" FHD",Téléphone,Léa Martin,2,149,0,298.0
+2025-08-31,Grand Est,Écrans,"Écran 32"" 4K",Téléphone,Camille Roux,6,499,0,2994.0
+2025-08-31,Bretagne,Ordinateurs,"Portable Air 13""",Boutique,Emma Petit,3,899,0,2697.0
+2025-08-31,Bretagne,Services,Formation 2h,Boutique,Yanis Dubois,5,150,0,750.0
+2025-09-01,Nouvelle-Aquitaine,Écrans,"Écran 32"" 4K",Site web,Emma Petit,4,499,0,1996.0
+2025-09-01,Auvergne-Rhône-Alpes,Accessoires,Station d'accueil,Téléphone,Sofia Nguyen,2,179,15,304.3
+2025-09-01,PACA,Accessoires,Clavier mécanique,Site web,Sofia Nguyen,1,89,0,89.0
+2025-09-01,Nouvelle-Aquitaine,Services,Installation à domicile,Boutique,Yanis Dubois,1,120,0,120.0
+2025-09-02,Auvergne-Rhône-Alpes,Logiciels,Antivirus 1 an,Boutique,Léa Martin,4,49,0,196.0
+2025-09-02,Grand Est,Accessoires,Souris ergonomique,Boutique,Léa Martin,1,45,0,45.0
+2025-09-03,Nouvelle-Aquitaine,Logiciels,Suite Bureautique 1 an,Boutique,Hugo Bernard,6,99,5,564.3
+2025-09-03,Nouvelle-Aquitaine,Accessoires,Station d'accueil,Site web,Camille Roux,4,179,0,716.0
+2025-09-03,Occitanie,Accessoires,Souris ergonomique,Marketplace,Hugo Bernard,4,45,0,180.0
+2025-09-06,PACA,Ordinateurs,Station Créateur,Téléphone,Camille Roux,1,1990,0,1990.0
+2025-09-06,Hauts-de-France,Logiciels,Pack Créatif 1 an,Marketplace,Emma Petit,2,239,0,478.0
+2025-09-07,Île-de-France,Accessoires,Souris ergonomique,Marketplace,Léa Martin,6,45,15,229.5
+2025-09-07,Hauts-de-France,Ordinateurs,Tour Bureautique,Site web,Sofia Nguyen,2,649,15,1103.3
+2025-09-08,PACA,Ordinateurs,Station Créateur,Marketplace,Hugo Bernard,5,1990,10,8955.0
+2025-09-10,Nouvelle-Aquitaine,Ordinateurs,Station Créateur,Marketplace,Sofia Nguyen,3,1990,5,5671.5
+2025-09-11,Auvergne-Rhône-Alpes,Accessoires,Casque audio,Boutique,Emma Petit,5,129,0,645.0
+2025-09-12,PACA,Ordinateurs,Station Créateur,Marketplace,Hugo Bernard,3,1990,0,5970.0
+2025-09-13,Nouvelle-Aquitaine,Accessoires,Souris ergonomique,Site web,Emma Petit,3,45,15,114.75
+2025-09-14,PACA,Accessoires,Station d'accueil,Marketplace,Yanis Dubois,1,179,5,170.05
+2025-09-15,Hauts-de-France,Ordinateurs,"Portable Pro 14""",Boutique,Hugo Bernard,3,1290,0,3870.0
+2025-09-15,Bretagne,Ordinateurs,"Portable Pro 14""",Téléphone,Emma Petit,3,1290,0,3870.0
+2025-09-16,Île-de-France,Accessoires,Station d'accueil,Téléphone,Yanis Dubois,4,179,0,716.0
+2025-09-17,Bretagne,Logiciels,Antivirus 1 an,Téléphone,Léa Martin,6,49,0,294.0
+2025-09-17,Grand Est,Ordinateurs,"Portable Pro 14""",Site web,Camille Roux,2,1290,0,2580.0
+2025-09-18,Auvergne-Rhône-Alpes,Logiciels,Suite Bureautique 1 an,Site web,Sofia Nguyen,5,99,0,495.0
+2025-09-18,Occitanie,Ordinateurs,"Portable Air 13""",Téléphone,Camille Roux,2,899,0,1798.0
+2025-09-19,Occitanie,Services,Installation à domicile,Site web,Léa Martin,3,120,15,306.0
+2025-09-21,Hauts-de-France,Ordinateurs,"Portable Pro 14""",Téléphone,Hugo Bernard,2,1290,0,2580.0
+2025-09-21,Bretagne,Accessoires,Casque audio,Marketplace,Yanis Dubois,4,129,5,490.2
+2025-09-23,Nouvelle-Aquitaine,Écrans,"Écran 24"" FHD",Site web,Hugo Bernard,3,149,15,379.95
+2025-09-23,Bretagne,Logiciels,Antivirus 1 an,Marketplace,Léa Martin,2,49,15,83.3
+2025-09-23,PACA,Ordinateurs,"Portable Air 13""",Marketplace,Léa Martin,3,899,10,2427.3
+2025-09-23,Occitanie,Logiciels,Antivirus 1 an,Site web,Sofia Nguyen,6,49,0,294.0
+2025-09-24,Occitanie,Écrans,"Écran 27"" QHD",Site web,Emma Petit,1,279,10,251.1
+2025-09-24,Nouvelle-Aquitaine,Accessoires,Souris ergonomique,Marketplace,Hugo Bernard,2,45,0,90.0
+2025-09-24,Hauts-de-France,Accessoires,Souris ergonomique,Marketplace,Léa Martin,3,45,5,128.25
+2025-09-24,Bretagne,Accessoires,Souris ergonomique,Boutique,Hugo Bernard,4,45,0,180.0
+2025-09-25,Bretagne,Accessoires,Station d'accueil,Téléphone,Emma Petit,4,179,5,680.2
+2025-09-25,Bretagne,Ordinateurs,"Portable Air 13""",Boutique,Camille Roux,6,899,0,5394.0
+2025-09-25,Grand Est,Services,Formation 2h,Site web,Sofia Nguyen,4,150,10,540.0
+2025-09-27,Île-de-France,Écrans,"Écran 27"" QHD",Téléphone,Hugo Bernard,1,279,15,237.15
+2025-09-29,Hauts-de-France,Services,Installation à domicile,Téléphone,Yanis Dubois,5,120,15,510.0
+2025-09-29,Occitanie,Écrans,"Écran 27"" QHD",Marketplace,Hugo Bernard,3,279,0,837.0
+2025-09-29,Île-de-France,Accessoires,Souris ergonomique,Site web,Emma Petit,4,45,0,180.0
+2025-10-01,Grand Est,Ordinateurs,Station Créateur,Marketplace,Hugo Bernard,2,1990,5,3781.0
+2025-10-02,Hauts-de-France,Services,Extension garantie,Marketplace,Camille Roux,3,79,0,237.0
+2025-10-02,Hauts-de-France,Logiciels,Antivirus 1 an,Téléphone,Yanis Dubois,4,49,15,166.6
+2025-10-03,Nouvelle-Aquitaine,Écrans,"Écran 32"" 4K",Marketplace,Yanis Dubois,3,499,0,1497.0
+2025-10-04,Hauts-de-France,Écrans,"Écran 32"" 4K",Boutique,Yanis Dubois,2,499,15,848.3
+2025-10-06,PACA,Logiciels,Suite Bureautique 1 an,Marketplace,Léa Martin,5,99,5,470.25
+2025-10-06,Île-de-France,Services,Formation 2h,Téléphone,Hugo Bernard,3,150,5,427.5
+2025-10-07,Auvergne-Rhône-Alpes,Accessoires,Clavier mécanique,Site web,Léa Martin,1,89,0,89.0
+2025-10-07,Occitanie,Accessoires,Casque audio,Boutique,Sofia Nguyen,4,129,5,490.2
+2025-10-08,Occitanie,Accessoires,Souris ergonomique,Téléphone,Camille Roux,2,45,0,90.0
+2025-10-09,Auvergne-Rhône-Alpes,Ordinateurs,"Portable Pro 14""",Site web,Sofia Nguyen,1,1290,0,1290.0
+2025-10-09,Hauts-de-France,Écrans,"Écran 27"" QHD",Marketplace,Léa Martin,3,279,0,837.0
+2025-10-11,Grand Est,Écrans,"Écran 24"" FHD",Téléphone,Yanis Dubois,3,149,0,447.0
+2025-10-12,Île-de-France,Accessoires,Station d'accueil,Boutique,Sofia Nguyen,5,179,0,895.0
+2025-10-12,Occitanie,Ordinateurs,"Portable Pro 14""",Boutique,Camille Roux,2,1290,0,2580.0
+2025-10-13,Nouvelle-Aquitaine,Écrans,"Écran 27"" QHD",Boutique,Sofia Nguyen,2,279,0,558.0
+2025-10-14,Grand Est,Services,Formation 2h,Site web,Léa Martin,2,150,0,300.0
+2025-10-14,Hauts-de-France,Ordinateurs,"Portable Pro 14""",Téléphone,Camille Roux,4,1290,0,5160.0
+2025-10-16,Bretagne,Accessoires,Clavier mécanique,Boutique,Sofia Nguyen,3,89,0,267.0
+2025-10-17,Occitanie,Ordinateurs,"Portable Air 13""",Site web,Hugo Bernard,5,899,0,4495.0
+2025-10-17,Hauts-de-France,Écrans,"Écran 24"" FHD",Site web,Camille Roux,1,149,0,149.0
+2025-10-19,Bretagne,Écrans,"Écran 24"" FHD",Site web,Sofia Nguyen,3,149,0,447.0
+2025-10-19,Île-de-France,Accessoires,Clavier mécanique,Site web,Hugo Bernard,2,89,15,151.3
+2025-10-19,PACA,Ordinateurs,"Portable Air 13""",Marketplace,Emma Petit,1,899,5,854.05
+2025-10-20,PACA,Ordinateurs,Station Créateur,Boutique,Camille Roux,4,1990,0,7960.0
+2025-10-21,Bretagne,Accessoires,Webcam HD,Boutique,Hugo Bernard,3,69,0,207.0
+2025-10-21,Nouvelle-Aquitaine,Accessoires,Webcam HD,Marketplace,Léa Martin,3,69,15,175.95
+2025-10-21,Auvergne-Rhône-Alpes,Ordinateurs,Station Créateur,Site web,Sofia Nguyen,3,1990,5,5671.5
+2025-10-21,Auvergne-Rhône-Alpes,Ordinateurs,"Portable Pro 14""",Site web,Camille Roux,1,1290,0,1290.0
+2025-10-22,Auvergne-Rhône-Alpes,Ordinateurs,Tour Bureautique,Téléphone,Sofia Nguyen,6,649,0,3894.0
+2025-10-22,Hauts-de-France,Accessoires,Casque audio,Site web,Emma Petit,2,129,0,258.0
+2025-10-22,Grand Est,Écrans,"Écran 24"" FHD",Marketplace,Emma Petit,2,149,0,298.0
+2025-10-23,Occitanie,Ordinateurs,Station Créateur,Site web,Hugo Bernard,1,1990,10,1791.0
+2025-10-23,Bretagne,Accessoires,Station d'accueil,Boutique,Sofia Nguyen,4,179,10,644.4
+2025-10-23,Occitanie,Ordinateurs,"Portable Pro 14""",Boutique,Hugo Bernard,1,1290,0,1290.0
+2025-10-23,Nouvelle-Aquitaine,Accessoires,Clavier mécanique,Téléphone,Emma Petit,2,89,10,160.2
+2025-10-24,Hauts-de-France,Accessoires,Webcam HD,Téléphone,Emma Petit,6,69,0,414.0
+2025-10-25,Île-de-France,Accessoires,Station d'accueil,Marketplace,Yanis Dubois,6,179,0,1074.0
+2025-10-26,Hauts-de-France,Services,Extension garantie,Marketplace,Léa Martin,6,79,15,402.9
+2025-10-26,Nouvelle-Aquitaine,Ordinateurs,Tour Bureautique,Boutique,Sofia Nguyen,4,649,0,2596.0
+2025-10-26,Bretagne,Logiciels,Pack Créatif 1 an,Boutique,Yanis Dubois,6,239,15,1218.9
+2025-10-26,Île-de-France,Ordinateurs,Tour Bureautique,Boutique,Emma Petit,6,649,0,3894.0
+2025-10-26,Auvergne-Rhône-Alpes,Accessoires,Souris ergonomique,Téléphone,Yanis Dubois,5,45,0,225.0
+2025-10-28,Occitanie,Ordinateurs,"Portable Air 13""",Boutique,Camille Roux,6,899,0,5394.0
+2025-10-28,Bretagne,Services,Extension garantie,Site web,Emma Petit,1,79,0,79.0
+2025-10-29,Hauts-de-France,Logiciels,Pack Créatif 1 an,Site web,Yanis Dubois,6,239,5,1362.3
+2025-10-30,Île-de-France,Écrans,"Écran 24"" FHD",Téléphone,Camille Roux,3,149,5,424.65
+2025-10-31,Île-de-France,Ordinateurs,Station Créateur,Site web,Camille Roux,2,1990,5,3781.0
+2025-10-31,Bretagne,Écrans,"Écran 24"" FHD",Téléphone,Léa Martin,1,149,0,149.0
+2025-10-31,Grand Est,Écrans,"Écran 32"" 4K",Marketplace,Emma Petit,2,499,0,998.0
+2025-11-02,PACA,Accessoires,Station d'accueil,Marketplace,Emma Petit,1,179,15,152.15
+2025-11-02,Occitanie,Logiciels,Antivirus 1 an,Téléphone,Hugo Bernard,7,49,0,343.0
+2025-11-02,Bretagne,Accessoires,Station d'accueil,Boutique,Emma Petit,4,179,15,608.6
+2025-11-02,Île-de-France,Accessoires,Station d'accueil,Téléphone,Camille Roux,3,179,0,537.0
+2025-11-04,Auvergne-Rhône-Alpes,Logiciels,Pack Créatif 1 an,Téléphone,Emma Petit,3,239,10,645.3
+2025-11-04,Grand Est,Accessoires,Souris ergonomique,Téléphone,Hugo Bernard,6,45,15,229.5
+2025-11-05,Grand Est,Accessoires,Clavier mécanique,Marketplace,Sofia Nguyen,2,89,15,151.3
+2025-11-06,Île-de-France,Logiciels,Suite Bureautique 1 an,Téléphone,Léa Martin,9,99,0,891.0
+2025-11-08,PACA,Ordinateurs,Tour Bureautique,Téléphone,Camille Roux,5,649,10,2920.5
+2025-11-11,Hauts-de-France,Ordinateurs,Station Créateur,Marketplace,Camille Roux,2,1990,10,3582.0
+2025-11-12,Occitanie,Accessoires,Souris ergonomique,Marketplace,Yanis Dubois,3,45,5,128.25
+2025-11-16,Grand Est,Accessoires,Casque audio,Marketplace,Emma Petit,10,129,5,1225.5
+2025-11-16,Île-de-France,Accessoires,Clavier mécanique,Boutique,Camille Roux,6,89,15,453.9
+2025-11-17,Bretagne,Accessoires,Clavier mécanique,Site web,Léa Martin,6,89,10,480.6
+2025-11-18,PACA,Accessoires,Station d'accueil,Marketplace,Emma Petit,8,179,15,1217.2
+2025-11-18,Bretagne,Accessoires,Casque audio,Téléphone,Hugo Bernard,5,129,15,548.25
+2025-11-19,Occitanie,Ordinateurs,"Portable Air 13""",Téléphone,Hugo Bernard,2,899,10,1618.2
+2025-11-24,Auvergne-Rhône-Alpes,Ordinateurs,Tour Bureautique,Boutique,Emma Petit,3,649,0,1947.0
+2025-11-24,Île-de-France,Ordinateurs,Station Créateur,Site web,Camille Roux,7,1990,15,11840.5
+2025-11-24,Nouvelle-Aquitaine,Écrans,"Écran 27"" QHD",Site web,Yanis Dubois,5,279,0,1395.0
+2025-11-27,Nouvelle-Aquitaine,Ordinateurs,Station Créateur,Site web,Hugo Bernard,8,1990,10,14328.0
+2025-11-27,Auvergne-Rhône-Alpes,Ordinateurs,Tour Bureautique,Marketplace,Léa Martin,6,649,15,3309.9
+2025-11-28,Hauts-de-France,Ordinateurs,"Portable Pro 14""",Marketplace,Emma Petit,8,1290,0,10320.0
+2025-11-28,Bretagne,Écrans,"Écran 24"" FHD",Marketplace,Emma Petit,4,149,0,596.0
+2025-11-28,Nouvelle-Aquitaine,Écrans,"Écran 27"" QHD",Boutique,Hugo Bernard,7,279,15,1660.05
+2025-11-30,Occitanie,Accessoires,Souris ergonomique,Téléphone,Sofia Nguyen,6,45,5,256.5
+2025-12-01,Île-de-France,Accessoires,Station d'accueil,Marketplace,Camille Roux,3,179,0,537.0
+2025-12-01,Nouvelle-Aquitaine,Accessoires,Webcam HD,Marketplace,Léa Martin,2,69,0,138.0
+2025-12-03,Bretagne,Ordinateurs,Tour Bureautique,Marketplace,Camille Roux,8,649,0,5192.0
+2025-12-03,Nouvelle-Aquitaine,Écrans,"Écran 32"" 4K",Marketplace,Emma Petit,7,499,0,3493.0
+2025-12-03,Nouvelle-Aquitaine,Écrans,"Écran 27"" QHD",Site web,Emma Petit,4,279,15,948.6
+2025-12-04,Grand Est,Écrans,"Écran 27"" QHD",Boutique,Camille Roux,4,279,15,948.6
+2025-12-04,Hauts-de-France,Logiciels,Pack Créatif 1 an,Boutique,Emma Petit,1,239,0,239.0
+2025-12-05,Auvergne-Rhône-Alpes,Ordinateurs,"Portable Air 13""",Boutique,Sofia Nguyen,5,899,0,4495.0
+2025-12-05,Grand Est,Accessoires,Clavier mécanique,Boutique,Yanis Dubois,3,89,0,267.0
+2025-12-06,Occitanie,Accessoires,Station d'accueil,Site web,Léa Martin,1,179,0,179.0
+2025-12-06,Nouvelle-Aquitaine,Ordinateurs,Tour Bureautique,Marketplace,Hugo Bernard,6,649,15,3309.9
+2025-12-08,Nouvelle-Aquitaine,Ordinateurs,"Portable Air 13""",Téléphone,Hugo Bernard,6,899,0,5394.0
+2025-12-09,Hauts-de-France,Logiciels,Antivirus 1 an,Boutique,Sofia Nguyen,6,49,10,264.6
+2025-12-10,Bretagne,Accessoires,Clavier mécanique,Site web,Léa Martin,6,89,10,480.6
+2025-12-10,Auvergne-Rhône-Alpes,Accessoires,Webcam HD,Marketplace,Hugo Bernard,7,69,0,483.0
+2025-12-13,Grand Est,Services,Installation à domicile,Boutique,Hugo Bernard,4,120,0,480.0
+2025-12-13,Hauts-de-France,Accessoires,Clavier mécanique,Site web,Emma Petit,1,89,0,89.0
+2025-12-14,PACA,Accessoires,Casque audio,Boutique,Camille Roux,2,129,5,245.1
+2025-12-14,PACA,Accessoires,Casque audio,Téléphone,Léa Martin,8,129,10,928.8
+2025-12-14,Grand Est,Accessoires,Clavier mécanique,Marketplace,Emma Petit,6,89,10,480.6
+2025-12-14,Auvergne-Rhône-Alpes,Ordinateurs,Station Créateur,Site web,Emma Petit,3,1990,15,5074.5
+2025-12-15,Hauts-de-France,Ordinateurs,"Portable Air 13""",Boutique,Camille Roux,5,899,10,4045.5
+2025-12-15,Auvergne-Rhône-Alpes,Accessoires,Station d'accueil,Boutique,Camille Roux,8,179,0,1432.0
+2025-12-15,Occitanie,Accessoires,Webcam HD,Boutique,Sofia Nguyen,5,69,5,327.75
+2025-12-17,PACA,Écrans,"Écran 27"" QHD",Boutique,Léa Martin,5,279,0,1395.0
+2025-12-17,Auvergne-Rhône-Alpes,Services,Extension garantie,Téléphone,Hugo Bernard,4,79,15,268.6
+2025-12-18,Bretagne,Accessoires,Casque audio,Téléphone,Hugo Bernard,1,129,15,109.65
+2025-12-18,Auvergne-Rhône-Alpes,Accessoires,Webcam HD,Site web,Camille Roux,1,69,0,69.0
+2025-12-20,PACA,Écrans,"Écran 24"" FHD",Téléphone,Hugo Bernard,8,149,10,1072.8
+2025-12-20,Occitanie,Écrans,"Écran 32"" 4K",Site web,Yanis Dubois,4,499,15,1696.6
+2025-12-20,Auvergne-Rhône-Alpes,Écrans,"Écran 27"" QHD",Téléphone,Emma Petit,5,279,0,1395.0
+2025-12-21,Occitanie,Écrans,"Écran 32"" 4K",Marketplace,Sofia Nguyen,6,499,10,2694.6
+2025-12-22,Bretagne,Services,Extension garantie,Marketplace,Hugo Bernard,3,79,0,237.0
+2025-12-22,PACA,Services,Extension garantie,Téléphone,Hugo Bernard,6,79,0,474.0
+2025-12-23,PACA,Ordinateurs,"Portable Air 13""",Téléphone,Emma Petit,4,899,0,3596.0
+2025-12-23,Grand Est,Accessoires,Souris ergonomique,Téléphone,Hugo Bernard,4,45,5,171.0
+2025-12-23,Hauts-de-France,Logiciels,Antivirus 1 an,Boutique,Léa Martin,7,49,5,325.85
+2025-12-23,Île-de-France,Ordinateurs,Tour Bureautique,Site web,Hugo Bernard,2,649,15,1103.3
+2025-12-24,Grand Est,Ordinateurs,"Portable Pro 14""",Marketplace,Léa Martin,7,1290,5,8578.5
+2025-12-24,Hauts-de-France,Services,Extension garantie,Site web,Yanis Dubois,8,79,10,568.8
+2025-12-25,Bretagne,Logiciels,Suite Bureautique 1 an,Boutique,Léa Martin,9,99,15,757.35
+2025-12-25,Occitanie,Accessoires,Clavier mécanique,Site web,Sofia Nguyen,6,89,0,534.0
+2025-12-27,PACA,Écrans,"Écran 27"" QHD",Boutique,Yanis Dubois,7,279,0,1953.0
+2025-12-27,Nouvelle-Aquitaine,Logiciels,Pack Créatif 1 an,Téléphone,Yanis Dubois,3,239,0,717.0
+2025-12-27,Grand Est,Écrans,"Écran 24"" FHD",Téléphone,Hugo Bernard,8,149,0,1192.0
+2025-12-28,Bretagne,Services,Formation 2h,Boutique,Léa Martin,2,150,0,300.0
+2025-12-30,Auvergne-Rhône-Alpes,Ordinateurs,Tour Bureautique,Site web,Emma Petit,6,649,15,3309.9
+2025-12-30,Bretagne,Accessoires,Webcam HD,Site web,Sofia Nguyen,6,69,0,414.0

@@ -1,0 +1,206 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.719
+Alors dans cette vidéo nous allons voir ce qu'on appelle ici les checkpoints. On peut appeler ça
+
+2
+00:00:05.719 --> 00:00:13.960
+comme le ctrl z magique dans cloud. Donc même si vous avez un bon plan qui a été généré par cloud,
+
+3
+00:00:13.960 --> 00:00:19.719
+il se peut qu'il va casser quelque chose. L'idée c'est de trouver la commande pour pouvoir revenir
+
+4
+00:00:19.719 --> 00:00:25.639
+en arrière sans utiliser des versions qui ont été enregistrées dans votre git. Ça va mettre un peu
+
+5
+00:00:25.639 --> 00:00:29.360
+plus de temps à charger et surtout que tout le monde n'utilise pas forcément git selon votre
+
+6
+00:00:29.360 --> 00:00:37.040
+projet, la complexité, et bien si vous en avez la nécessité. Donc normalement quand on code on
+
+7
+00:00:37.040 --> 00:00:43.439
+utilise comme je disais git surtout pour revenir en arrière. On utilise la commande git reset pour
+
+8
+00:00:43.439 --> 00:00:49.759
+une petite erreur d'IA. Par contre ça va être trop lourd et ça peut effacer votre travail. Donc ça
+
+9
+00:00:49.759 --> 00:00:54.959
+c'est vraiment à utiliser pour des tâches un petit peu plus complexes. Mais par contre ce qui
+
+10
+00:00:54.959 --> 00:00:58.959
+existe dans cloud, et ça c'est vraiment tout l'intérêt, c'est ce qu'on appelle les checkpoints.
+
+11
+00:00:58.959 --> 00:01:04.080
+C'est une fonctionnalité intégrée à cloud qui va agir comme un filet de sécurité. Avant chaque
+
+12
+00:01:04.080 --> 00:01:10.440
+modification, l'outil va faire une petite copie de ce cours entre guillemets, et si le
+
+13
+00:01:10.440 --> 00:01:14.599
+résultat ne vous plaît pas vous pouvez annuler cette action précise très rapidement. Donc on va
+
+14
+00:01:14.599 --> 00:01:18.400
+le voir tout de suite dans cloud. Alors là j'ai mis sauvegarde juste avant l'erreur. Ne pollue pas
+
+15
+00:01:18.400 --> 00:01:23.199
+votre git. Donc là sauvegarde juste avant l'erreur, c'est pas vous, c'est vraiment une image
+
+16
+00:01:23.360 --> 00:01:30.559
+à avoir en tête. On ne pollue pas le git, pour ceux qui utilisent ici git et github. Et on va
+
+17
+00:01:30.559 --> 00:01:36.559
+utiliser double échappe dans le terminal. Je peux préciser dans le terminal. Parce que ça ne fonctionne
+
+18
+00:01:36.559 --> 00:01:42.160
+pas je crois dans le prompt classique. Donc on va revenir ici dans cloud. Je vais ouvrir
+
+19
+00:01:42.160 --> 00:01:49.239
+alors un aperçu de mon application. Je vais ouvrir mon terminal. Donc je vais utiliser ici, hop, je vais
+
+20
+00:01:49.239 --> 00:01:57.519
+monter un petit peu. Donc l'idée c'est qu'ici je vais demander à modifier. Alors je vais ici,
+
+21
+00:01:57.519 --> 00:02:05.519
+on va mettre slash clear, pareil ici. Donc cloud ici dans mon terminal. On va pas ici faire de
+
+22
+00:02:05.519 --> 00:02:10.160
+modif dans le prompt, on va passer par le terminal. On est toujours dans le même dossier, ici dans
+
+23
+00:02:10.160 --> 00:02:15.279
+mon dossier de mon application bulk docs. Donc là sélectionnez bien votre dossier. Et on va lui
+
+24
+00:02:15.279 --> 00:02:25.479
+demander, alors tout simplement concernant la zone encadrée. Là je vais lui mettre entre guillemets.
+
+25
+00:02:25.479 --> 00:02:39.759
+Alors je vais ctrl c ici. Ah c'est marrant celui-là. Now in beta. On va lui mettre ici join. J'ai réécrit
+
+26
+00:02:39.800 --> 00:02:50.399
+juste ce que j'ai ici. Ah oui ok. Donc concernant ma zone encadrée, je souhaite que le bleu soit
+
+27
+00:02:50.399 --> 00:02:56.559
+moins foncé et plus clair. Simplement. On va lui demander juste ça. Donc là il va nous faire juste
+
+28
+00:02:56.559 --> 00:03:02.559
+une petite modification sur ma zone ici de contenu en fait. Donc là il nous demande est-ce qu'on
+
+29
+00:03:02.559 --> 00:03:12.600
+procède. Ok. Et là on va juste avoir une petite modification. C'est juste pour l'exemple ici du
+
+30
+00:03:12.600 --> 00:03:19.240
+du retour en arrière facile sans passer par des versions précédentes. Donc là on fait oui. Et
+
+31
+00:03:19.240 --> 00:03:23.080
+voilà. Donc là vous voyez ici c'est passé sur quelque chose de plus clair. Bon là il n'a pas
+
+32
+00:03:23.080 --> 00:03:27.639
+mis beaucoup de temps. Normalement il n'a pas consommé beaucoup de tokens. Donc le badge ici
+
+33
+00:03:28.240 --> 00:03:34.479
+sur fond. Donc là on est bon. Donc la technique c'est le double échappe. Donc soit vous avez ici
+
+34
+00:03:34.479 --> 00:03:39.919
+la commande. Alors je ne sais pas si vous avez la commande dans votre terminal undo aussi qui est
+
+35
+00:03:39.919 --> 00:03:45.199
+intéressante. Vous voyez ici restore the code and conversation to a previous point. Vous pouvez
+
+36
+00:03:45.199 --> 00:03:49.520
+utiliser ça et vous pouvez aussi utiliser la commande double échappe. Donc double échappe. Et
+
+37
+00:03:49.520 --> 00:03:55.119
+en fait ici donc restore the code. Donc en fait c'est la même chose. Vous voyez ici. Et on va
+
+38
+00:03:55.119 --> 00:04:02.039
+choisir justement. On va revenir en fait. Donc soit concernant ma page encadrée. Donc là on va
+
+39
+00:04:02.039 --> 00:04:09.839
+revenir sur ce dernier code. Donc ce dernier prompt avant qu'il soit intégré à mon application. Ou
+
+40
+00:04:09.839 --> 00:04:17.399
+soit clear no code change ici. Ou soit current. Donc on va cliquer ici. Et là on va lui demander
+
+41
+00:04:17.399 --> 00:04:25.920
+de restaurer. Donc si je restore le code. Donc je vais cliquer sur restaurer. Et vous voyez ici.
+
+42
+00:04:25.920 --> 00:04:30.920
+Donc ça a été fait très rapidement. Vous voyez ici j'ai pu mon encadrer en bleu ciel. Il est de
+
+43
+00:04:30.920 --> 00:04:37.600
+retour en bleu foncé. Donc voilà c'était la petite la petite aspuce. C'est soit double échappe ou soit
+
+44
+00:04:37.600 --> 00:04:43.839
+slash undo. Et ici vous choisissez sur quel prompt en fait vous souhaitez revenir en arrière. Voilà
+
+45
+00:04:43.839 --> 00:04:48.399
+ça c'est vraiment pour l'astuce. Pour des choses entre guillemets basiques qui n'ont été pas
+
+46
+00:04:48.399 --> 00:04:53.200
+enregistrées dans un git. Et surtout pour des gens qui n'ont pas de sauvegarde dans un git.
+
+47
+00:04:53.200 --> 00:04:56.799
+Ça c'est à connaître. Parce que c'est pas forcément intuitif. Moi les premières fois je me
+
+48
+00:04:56.799 --> 00:05:01.799
+demandais comment je revenais en arrière. En fait j'écrivais dans le chat. Reviens en arrière se
+
+49
+00:05:01.799 --> 00:05:06.640
+montre. Mais en fait en écrivant dans le chat il va consommer plus de tokens. C'est une astuce qui
+
+50
+00:05:06.640 --> 00:05:12.000
+vous permet encore une fois d'économiser vos tokens sur le prompt. Parce qu'on sait bien
+
+51
+00:05:12.000 --> 00:05:16.200
+qu'aujourd'hui cloud code a tendance à quand même consommer pas mal de votre plan.
+

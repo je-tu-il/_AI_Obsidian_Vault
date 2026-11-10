@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "a9d3183214f14cde",
+    "type": "split",
+    "children": [
+      {
+        "id": "6869d3e62181cd58",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "942c5f99e64313ef",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vue graphique"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f0c115254da05e49",
+    "type": "split",
+    "children": [
+      {
+        "id": "5d7fa67bcb639174",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c8ad62d33c06bc2c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "db8713aa455caa09",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "ee9baec68890cc2e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Signets"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b8d02509861cc89b",
+    "type": "split",
+    "children": [
+      {
+        "id": "a98c42caff736f71",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2a4ceee7d6154301",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétroliens"
+            }
+          },
+          {
+            "id": "ff9906b71dd552ae",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liens sortants"
+            }
+          },
+          {
+            "id": "1a219c5790d0380d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Mots-clés"
+            }
+          },
+          {
+            "id": "7829b790c4723d67",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Toutes les propriétés"
+            }
+          },
+          {
+            "id": "f1334398b10f578b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Plan"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "canvas:Créer un nouveau canvas": false,
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false
+    }
+  },
+  "active": "942c5f99e64313ef",
+  "lastOpenFiles": [
+    "Projets/Projet - Reseau social.md",
+    "Etudes/Competences - Droit et gestion.md",
+    "Etudes/Etudes - Parcours post-bac.md",
+    "MOC/MOC - Etudes et competences.md",
+    "00_NAVIGATION.md",
+    "Projets/Projet - Memoire IA.md",
+    "Sans titre.md",
+    "Maths.md",
+    "Ma.md",
+    "Sans titre 1.md",
+    "Outils/Outils - IA et automatisation.md",
+    "IA/QCM - Profil utilisateur 100 questions.md",
+    "IA/Suggestions - Outils et informations.md",
+    "IA/Workflow IA - Calibration utilisateur.md",
+    "Projets/Projet - Business et revente.md",
+    "Projets/Projet - Jeux et prototypes.md",
+    "Projets/Projet - Hardware et electronique.md",
+    "Projets/Projet - Ecosysteme mobile.md",
+    "Projets/Projet - Applications web.md",
+    "Projets/Projet - Automatisation personnelle.md",
+    "Projets/Projet - Maintenance et organisation.md",
+    "Projets/Projet - Inventaire PROJET_PERSO.md",
+    "Projets/Projets - Tableau de bord.md",
+    "Developpement/Developpement - IA et gestion du contexte.md",
+    "IA/Prompt - Transformer une idee en offre.md",
+    "IA/Prompt - Optimiser un CV.md"
+  ]
+}

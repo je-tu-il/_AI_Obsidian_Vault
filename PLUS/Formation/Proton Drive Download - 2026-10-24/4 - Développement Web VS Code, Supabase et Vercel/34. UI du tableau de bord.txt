@@ -1,0 +1,55 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 34. UI du tableau de bord.mp4
+# Généré le : 2026-10-26 16:20:36 via Faster-Whisper (base)
+# Durée audio : 04:48 | Langue : fr (1.00)
+======================================================================
+
+[00:01 -> 00:07] Alors, nous voilà maintenant après avoir configuré notre projet, on a installé ChatSienne,
+[00:07 -> 00:11] on va maintenant créer notre première page du table-de-bord et on va comprendre à quoi c'est
+[00:11 -> 00:12] ici, Drisel.
+[00:12 -> 00:20] Donc nous allons demander à Cloud Code de construire notre page principale ici, mais juste
+[00:20 -> 00:26] avant, il faut que nous asta nion donc Drisel O-R-M, donc je vais vous expliquer à quoi
+[00:26 -> 00:31] ça sert, en fait, c'est au même titre que SuperBase, donc SuperBase, c'est notre base
+[00:31 -> 00:36] de données, mais pour que Cloud puisse parler à cette base, on ne va pas écrire du langage
+[00:36 -> 00:42] SQL complexe, de côté, on va utiliser Drisel, en fait, c'est un O-R-M, object
+[00:42 -> 00:43] relationnal maiper.
+[00:43 -> 00:51] Imaginez que SuperBase est une immense bibliothèque et que Drisel est, entre guillemets, le bibliothèque
+[00:51 -> 00:58] air, qui connaît en fait l'emplacement de chaque livre, en TypeScript, on va lui dire simplement,
+[00:58 -> 01:01] de sélectionner et de trouver un livre précis.
+[01:01 -> 01:07] Donc ça va être très simple, Cloud va pouvoir en fait lire nos fichiers Drisel pour comprendre
+[01:07 -> 01:12] exactement comment nos données sont rangées et sans Drisel, Cloud Code, en fait, en
+[01:12 -> 01:16] de guillemets en aveugle alors que là, il va bien comprendre notre base de données.
+[01:16 -> 01:23] Donc avant de continuer, avant de lancer Cloud dans cette modification, on va sauvegarder
+[01:23 -> 01:25] notre travail de configuration.
+[01:25 -> 01:30] Donc on va faire une petite sauvegard d'ici de notre travail.
+[01:30 -> 01:38] Donc tout à gauche, regardez, on a une petite barre verticale avec des icons noires,
+[01:38 -> 01:43] donc tout ça, d'ailleurs on retrouve ici Cloud Code aussi tout en bas avec les différentes
+[01:43 -> 01:44] discussions qu'on a eu.
+[01:45 -> 01:51] On va retrouver nos dossiers, enfin nos fichiers du projet, ici, un petit barre de recherche,
+[01:51 -> 01:58] des extensions, ici, un endroit pour lancer des tests et nous ce qui va nous intéresser, ici,
+[01:58 -> 01:59] c'est source contrôle.
+[02:00 -> 02:08] On va cliquer dessus et on va taper mis en place, terminé.
+[02:09 -> 02:15] On va cliquer sur Commite et en fait ici il va vous demander d'ouvrir.
+[02:15 -> 02:21] Donc c'est une petite fenêtre vous demandant d'ouvrir Geet en fait pour pouvoir intégrer
+[02:21 -> 02:29] vos, donc votre email et votre non utilisateur Geetub justement pour pouvoir sauvegarder la
+[02:29 -> 02:31] première version de votre application.
+[02:36 -> 02:41] Vous voyez vous avez un message ici, donc please tell me where you are, run.
+[02:41 -> 02:48] Donc ici, en fait vous envoyez la config, donc l'instruction ici avec votre adresse email de
+[02:48 -> 02:53] Geetub, ici vous envoyez ensuite votre non utilisateur, donc entre Geet Mais ici, le non
+[02:53 -> 02:59] utilisateur Geetub utilisait et ensuite vous allez pouvoir justement cliquer sur le petit
+[02:59 -> 03:02] bouton Commite justement pour envoyer vos données directement vers Geet.
+[03:03 -> 03:09] Donc ça permet ici de sauvegarder des versions de votre projet à savoir ici, donc on a terminé
+[03:09 -> 03:14] tout ce qui est mis en place. Et on va pouvoir justement publier la blanche, la branche directement
+[03:14 -> 03:25] dans Geet. Vous prenez ici les différents codes, vous allez dans le terminal et en fait vous allez
+[03:25 -> 03:34] remplir ici simplement votre non, votre email ici et votre non utilisateur se guiteub ensuite.
+[03:38 -> 03:44] Donc nous on va s'attarder maintenant sur la création de la page, alors de la page principale,
+[03:44 -> 03:55] donc je vais ouvrir ici un nouveau terminal comme ceci. Alors on peut aussi commencer directement par
+[03:55 -> 04:04] un petit, alors si j'utilise, je mets Claude, on va mettre Clire ici, donc là nos contents, content,
+[04:05 -> 04:11] donc là on est bon, là on va repartir 2,0 donc on va lui demander ici de créer notre page
+[04:11 -> 04:25] d'HBOR, donc créer une page d'HBORDE avec un sélecteur de date calendrier, par défaut et la fiche,
+[04:25 -> 04:41] donc la date du jour et cette page doit charger toutes mes pages enregistrés pour la date.
+[04:41 -> 04:46] Là on va appuyer sur Entrée.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors, nous voilà maintenant après avoir configuré notre projet, on a installé ChatSienne, on va maintenant créer notre première page du table-de-bord et on va comprendre à quoi c'est ici, Drisel. Donc nous allons demander à Cloud Code de construire notre page principale ici, mais juste avant, il faut que nous asta nion donc Drisel O-R-M, donc je vais vous expliquer à quoi ça sert, en fait, c'est au même titre que SuperBase, donc SuperBase, c'est notre base de données, mais pour que Cloud puisse parler à cette base, on ne va pas écrire du langage SQL complexe, de côté, on va utiliser Drisel, en fait, c'est un O-R-M, object relationnal maiper. Imaginez que SuperBase est une immense bibliothèque et que Drisel est, entre guillemets, le bibliothèque air, qui connaît en fait l'emplacement de chaque livre, en TypeScript, on va lui dire simplement, de sélectionner et de trouver un livre précis. Donc ça va être très simple, Cloud va pouvoir en fait lire nos fichiers Drisel pour comprendre exactement comment nos données sont rangées et sans Drisel, Cloud Code, en fait, en de guillemets en aveugle alors que là, il va bien comprendre notre base de données. Donc avant de continuer, avant de lancer Cloud dans cette modification, on va sauvegarder notre travail de configuration. Donc on va faire une petite sauvegard d'ici de notre travail. Donc tout à gauche, regardez, on a une petite barre verticale avec des icons noires, donc tout ça, d'ailleurs on retrouve ici Cloud Code aussi tout en bas avec les différentes discussions qu'on a eu. On va retrouver nos dossiers, enfin nos fichiers du projet, ici, un petit barre de recherche, des extensions, ici, un endroit pour lancer des tests et nous ce qui va nous intéresser, ici, c'est source contrôle. On va cliquer dessus et on va taper mis en place, terminé. On va cliquer sur Commite et en fait ici il va vous demander d'ouvrir. Donc c'est une petite fenêtre vous demandant d'ouvrir Geet en fait pour pouvoir intégrer vos, donc votre email et votre non utilisateur Geetub justement pour pouvoir sauvegarder la première version de votre application. Vous voyez vous avez un message ici, donc please tell me where you are, run. Donc ici, en fait vous envoyez la config, donc l'instruction ici avec votre adresse email de Geetub, ici vous envoyez ensuite votre non utilisateur, donc entre Geet Mais ici, le non utilisateur Geetub utilisait et ensuite vous allez pouvoir justement cliquer sur le petit bouton Commite justement pour envoyer vos données directement vers Geet. Donc ça permet ici de sauvegarder des versions de votre projet à savoir ici, donc on a terminé tout ce qui est mis en place. Et on va pouvoir justement publier la blanche, la branche directement dans Geet. Vous prenez ici les différents codes, vous allez dans le terminal et en fait vous allez remplir ici simplement votre non, votre email ici et votre non utilisateur se guiteub ensuite. Donc nous on va s'attarder maintenant sur la création de la page, alors de la page principale, donc je vais ouvrir ici un nouveau terminal comme ceci. Alors on peut aussi commencer directement par un petit, alors si j'utilise, je mets Claude, on va mettre Clire ici, donc là nos contents, content, donc là on est bon, là on va repartir 2,0 donc on va lui demander ici de créer notre page d'HBOR, donc créer une page d'HBORDE avec un sélecteur de date calendrier, par défaut et la fiche, donc la date du jour et cette page doit charger toutes mes pages enregistrés pour la date. Là on va appuyer sur Entrée.

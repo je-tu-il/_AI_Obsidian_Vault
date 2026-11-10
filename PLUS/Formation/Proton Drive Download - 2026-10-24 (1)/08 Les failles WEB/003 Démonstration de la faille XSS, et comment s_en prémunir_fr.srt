@@ -1,0 +1,436 @@
+1
+00:00:00,000 --> 00:00:06,000
+La première faille Web que nous allons voir dans notre site vulnérable, c'est la fameuse faille XSS
+
+2
+00:00:07,000 --> 00:00:08,000
+Cross-Site Scripting.
+
+3
+00:00:08,000 --> 00:00:11,000
+Vous allez donc voir en pratique comment elle fonctionne tout de suite.
+
+4
+00:00:11,000 --> 00:00:15,000
+Et pour cela, eh bien vous voyez qu'en haut, ici, on a un champ de recherche.
+
+5
+00:00:15,000 --> 00:00:17,000
+On peut donc rechercher quelque chose sur le site.
+
+6
+00:00:18,000 --> 00:00:20,000
+Admettons mon terme.
+
+7
+00:00:22,000 --> 00:00:28,000
+De recherche et vous voyez et vous voyez, on vous dit vous avez cherché mon terme de recherche, il
+
+8
+00:00:28,000 --> 00:00:28,000
+n'a rien trouvé.
+
+9
+00:00:29,000 --> 00:00:30,000
+Bon, ça, ce n'est pas grave.
+
+10
+00:00:30,000 --> 00:00:35,000
+Mais maintenant, admettons qu'un attaquant souhaite placer quelque chose ici, qui n'est pas vraiment
+
+11
+00:00:35,000 --> 00:00:39,000
+un simple texte mais qui est un script javascript.
+
+12
+00:00:40,000 --> 00:00:46,000
+Alors regardez comment on fait, on met la balise script pour justement dire à la page web que l'on
+
+13
+00:00:46,000 --> 00:00:48,000
+souhaite afficher un script.
+
+14
+00:00:48,000 --> 00:00:54,000
+Et on a en ce JavaScript la fameuse boîte de dialogue Alerte qui nous permet d'afficher un message.
+
+15
+00:00:57,000 --> 00:01:05,000
+Par exemple, ici je vais ajouter le texte XSS réfléchi et je ferme ma balise pour que mon code soit
+
+16
+00:01:05,000 --> 00:01:05,000
+valide.
+
+17
+00:01:05,000 --> 00:01:07,000
+Et regarder si je cherche ceci.
+
+18
+00:01:07,000 --> 00:01:12,000
+Et bien j'ai cette fameuse boîte de dialogue alerte qui s'affiche avec mon message et qui prouve que
+
+19
+00:01:12,000 --> 00:01:16,000
+le site est faillible par cette faille XSS a réfléchi.
+
+20
+00:01:16,000 --> 00:01:17,000
+Alors pourquoi j'ai dit réfléchis?
+
+21
+00:01:17,000 --> 00:01:18,000
+Eh bien parce que.
+
+22
+00:01:19,000 --> 00:01:22,000
+C'est à chaque fois que l'on va chercher ce terme de recherche.
+
+23
+00:01:22,000 --> 00:01:28,000
+On aura la boîte de dialogue qui s'affiche ou en tout cas, on arrivera à exploiter la faille.
+
+24
+00:01:29,000 --> 00:01:35,000
+C'est, disons, la faille XSS la moins grave car il n'y a pas de stockage dans une base de données
+
+25
+00:01:35,000 --> 00:01:36,000
+de façon stable.
+
+26
+00:01:37,000 --> 00:01:39,000
+Qui rendrait donc ce code visible ensuite par tout le monde?
+
+27
+00:01:39,000 --> 00:01:41,000
+Vous allez voir la différence tout de suite.
+
+28
+00:01:41,000 --> 00:01:46,000
+Je me rends à nouveau dans l'accueil et admettons que l'on souhaite commenter cet article.
+
+29
+00:01:46,000 --> 00:01:50,000
+Vous voyez ici qu'on peut publier un commentaire avec un pseudonyme et un commentaire.
+
+30
+00:01:50,000 --> 00:01:54,000
+Là c'est pareil si je poste quelque chose.
+
+31
+00:01:57,000 --> 00:02:00,000
+Comme ceci est que j'écris mon commentaire, eh bien tout se passe bien.
+
+32
+00:02:00,000 --> 00:02:03,000
+On a le pseudo qui s'affiche et le commentaire.
+
+33
+00:02:03,000 --> 00:02:08,000
+Maintenant admettons qu'une personne mal intentionnée soit à nouveau écrire un script.
+
+34
+00:02:16,000 --> 00:02:17,000
+Et pour le commentaire, peu importe.
+
+35
+00:02:19,000 --> 00:02:22,000
+Et donc vous devinez ce qui va se passer si on en voit, se lisent ceci.
+
+36
+00:02:23,000 --> 00:02:25,000
+Et bien on a une faille cette fois ci.
+
+37
+00:02:25,000 --> 00:02:26,000
+XSS stockée.
+
+38
+00:02:26,000 --> 00:02:32,000
+Et la différence, c'est qu'à chaque fois que l'on va naviguer sur cette page, peu importe si c'est
+
+39
+00:02:32,000 --> 00:02:38,000
+notre navigateur ou un site ou le navigateur d'un autre internaute, eh bien la faille va se lancer.
+
+40
+00:02:38,000 --> 00:02:43,000
+Vous voyez que si elle actualise, c'est à chaque fois la même chose, car en fait le pseudonyme là
+
+41
+00:02:43,000 --> 00:02:49,000
+qui n'existe plus, il est stocké en base de données avec le script que l'on a décidé de lancer.
+
+42
+00:02:51,000 --> 00:02:56,000
+Et cela pose un gros problème de sécurité car au delà d'afficher une simple boîte de dialogue, on pourrait
+
+43
+00:02:56,000 --> 00:02:57,000
+très bien y afficher n'importe quoi d'autre.
+
+44
+00:02:57,000 --> 00:03:03,000
+Par exemple une balise iFrame qui nous permet de changer toute l'apparence du site.
+
+45
+00:03:11,000 --> 00:03:11,000
+Président.
+
+46
+00:03:15,000 --> 00:03:22,000
+J'ai donc ici rédigé une balise high frame avec le site example com que l'on va chercher à afficher.
+
+47
+00:03:22,000 --> 00:03:27,000
+Et si je publie ceci, non seulement on a la première faille qui s'execute, mais on a également, comme
+
+48
+00:03:27,000 --> 00:03:33,000
+vous pouvez le voir, toute la page qui disparait et le site example com remplace tout le contenu.
+
+49
+00:03:33,000 --> 00:03:37,000
+Là encore une fois, si jamais maintenant un autre utilisateur tombe sur cette page, il ne verra plus
+
+50
+00:03:37,000 --> 00:03:38,000
+les commentaires.
+
+51
+00:03:38,000 --> 00:03:40,000
+Du moins après cette boite de dialogue.
+
+52
+00:03:40,000 --> 00:03:43,000
+Il verra le site example com.
+
+53
+00:03:44,000 --> 00:03:49,000
+Voilà donc le gros problème de la faille XSS car ici on donne juste un exemple, mais on pourrait essayer
+
+54
+00:03:49,000 --> 00:03:54,000
+plein d'autres choses, par exemple essayer de voler les fameux fichiers cookies des autres utilisateurs
+
+55
+00:03:54,000 --> 00:03:56,000
+pour se connecter en tant que.
+
+56
+00:03:56,000 --> 00:03:57,000
+On pourrait essayer.
+
+57
+00:03:57,000 --> 00:03:59,000
+Je ne sais pas de modifier certains aspects du site.
+
+58
+00:03:59,000 --> 00:04:05,000
+Il y a vraiment plusieurs possibilités et nous allons à présent voir comment on fait pour s'en prémunir.
+
+59
+00:04:08,000 --> 00:04:11,000
+Pour cela, je retourne donc dans le code source du site.
+
+60
+00:04:11,000 --> 00:04:17,000
+Et plus précisément ici j'étais dans index php dans l'editeur ici.
+
+61
+00:04:17,000 --> 00:04:23,000
+Si jamais vous voulez voir les choses clairement, vous pouvez appuyer sur Edition Préférences Afficher
+
+62
+00:04:23,000 --> 00:04:24,000
+les numéros.
+
+63
+00:04:24,000 --> 00:04:24,000
+Lignes.
+
+64
+00:04:24,000 --> 00:04:29,000
+Ça peut déjà me servir et vous avez dans éditeur à largeur de tabulation, vous pouvez la réduire.
+
+65
+00:04:29,000 --> 00:04:30,000
+Par exemple, je l'ai mis à trois.
+
+66
+00:04:30,000 --> 00:04:34,000
+C'est pour éviter d'avoir un texte trop grand, surtout si votre écran est assez petit.
+
+67
+00:04:35,000 --> 00:04:39,000
+Ici, on va descendre un petit peu et vous voyez qu'on a ici le code qui s'execute.
+
+68
+00:04:39,000 --> 00:04:44,000
+Lorsque l'on cherche quelque chose, on nous dit vous avez cherché comme vous avez pu le voir auparavant
+
+69
+00:04:44,000 --> 00:04:47,000
+avec la requête qui est ici post query en php.
+
+70
+00:04:48,000 --> 00:04:51,000
+Et c'est pour cela que si on tapait un script, on aurait tapé.
+
+71
+00:04:51,000 --> 00:04:53,000
+Vous avez cherché et script et cetera.
+
+72
+00:04:53,000 --> 00:04:53,000
+Ici.
+
+73
+00:04:53,000 --> 00:04:54,000
+Et ce script là.
+
+74
+00:04:54,000 --> 00:04:56,000
+Vaste, exécuté directement.
+
+75
+00:04:56,000 --> 00:04:59,000
+Il va être pris en compte comme si c'était du code HTML classique.
+
+76
+00:05:00,000 --> 00:05:06,000
+Pour la correction, eh bien vous voyez, ici on a la fonction PHP qui s'appelle HTML entity.
+
+77
+00:05:06,000 --> 00:05:08,000
+On a également HTML spécial share.
+
+78
+00:05:09,000 --> 00:05:13,000
+Surtout on va mettre autour de ce poste query pour justement.
+
+79
+00:05:16,000 --> 00:05:23,000
+Filtrer les caractères spéciaux HTML, notamment les caractères de balise qui pourraient être utilisés
+
+80
+00:05:23,000 --> 00:05:23,000
+par le navigateur.
+
+81
+00:05:23,000 --> 00:05:25,000
+Vous allez voir, je vais sauvegarder cette page.
+
+82
+00:05:28,000 --> 00:05:34,000
+On va à nouveau se rendre sur la page principale et on va à nouveau chercher un script réfléchi.
+
+83
+00:05:35,000 --> 00:05:39,000
+Et vous voyez que cette fois ci, il s'affiche bien au lieu d'être exécuté.
+
+84
+00:05:39,000 --> 00:05:41,000
+La différence, c'est que si maintenant.
+
+85
+00:05:44,000 --> 00:05:45,000
+Voir dans le code source.
+
+86
+00:05:45,000 --> 00:05:53,000
+Vous voyez que l'on a à la place du chevron ouvrant comme ici on a une espère lunettes LT avec un point
+
+87
+00:05:53,000 --> 00:05:55,000
+virgule et pour l'autre on en jette.
+
+88
+00:05:55,000 --> 00:06:03,000
+En fait, ce sont des caractères spéciaux en HTML qui vont être remplacés par les dites balises.
+
+89
+00:06:03,000 --> 00:06:09,000
+Ouverture et ferment au lieu de les mettre en dur comme ici alors que là elles étaient exécutées.
+
+90
+00:06:17,000 --> 00:06:23,000
+On passe au deuxième code source, celui qui était en stock dans l'appareil.
+
+91
+00:06:23,000 --> 00:06:24,000
+Vous pouvez corriger tous les codes sources.
+
+92
+00:06:25,000 --> 00:06:27,000
+Il y a plusieurs erreurs qui se répètent dans plusieurs fichiers.
+
+93
+00:06:27,000 --> 00:06:31,000
+Je n'ai pas toutes les montrer car ça n'aurait pas vraiment de sens.
+
+94
+00:06:31,000 --> 00:06:36,000
+Ici, on a le code qui nous dit qu'on publie un commentaire.
+
+95
+00:06:36,000 --> 00:06:43,000
+On nous dit ici que le pseudonyme dit avec des espaces, ça c'est pareil.
+
+96
+00:06:43,000 --> 00:06:49,000
+C'est un caractère spécial en HTML qui va simplement mettre quelques espaces et on publie le commentaire.
+
+97
+00:06:49,000 --> 00:06:54,000
+C'est pour cela que se pose à nouveau le problème qu'il faut corriger de la même manière avec HTML.
+
+98
+00:06:57,000 --> 00:06:59,000
+Ise autour de cela.
+
+99
+00:07:01,000 --> 00:07:02,000
+Et autour d'eux cela.
+
+100
+00:07:06,000 --> 00:07:07,000
+Je vais à nouveau.
+
+101
+00:07:10,000 --> 00:07:12,000
+Dans ma page concernée qui était celle ci.
+
+102
+00:07:16,000 --> 00:07:21,000
+Et puis forcément j'ai une page blanche, c'est à dire une erreur de syntaxe car j'ai mal pris en compte
+
+103
+00:07:21,000 --> 00:07:23,000
+ma parenthèse et mon point virgule qui doit être à la fin.
+
+104
+00:07:26,000 --> 00:07:29,000
+Et là, vous voyez qu'on a corrigé le problème.
+
+105
+00:07:29,000 --> 00:07:29,000
+Cette fois ci, c'est pareil.
+
+106
+00:07:29,000 --> 00:07:33,000
+On affiche les caractères au lieu de les exécuter.
+
+107
+00:07:34,000 --> 00:07:37,000
+Voilà pour notre vidéo sur les failles XSS réfléchies et stockées.
+
+108
+00:07:37,000 --> 00:07:39,000
+Vous pouvez essayer d'en trouver encore d'autres dans le site.
+
+109
+00:07:39,000 --> 00:07:43,000
+Il y en a ici et là et vous pouvez bien sûr les corriger.
+

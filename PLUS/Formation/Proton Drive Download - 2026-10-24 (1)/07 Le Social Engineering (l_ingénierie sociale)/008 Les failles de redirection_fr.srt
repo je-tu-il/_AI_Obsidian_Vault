@@ -1,0 +1,276 @@
+1
+00:00:00,000 --> 00:00:03,000
+Dans cette vidéo, nous allons parler des failles de redirection.
+
+2
+00:00:04,000 --> 00:00:07,000
+Alors qu'est ce que sont les failles de redirection?
+
+3
+00:00:08,000 --> 00:00:13,000
+Eh bien, c'est un site légitime qui fait des redirections vers d'autres sites sans avertissement.
+
+4
+00:00:13,000 --> 00:00:15,000
+Alors c'est un petit peu compliqué à comprendre.
+
+5
+00:00:15,000 --> 00:00:16,000
+On va donner un exemple.
+
+6
+00:00:17,000 --> 00:00:20,000
+Disons qu'on a un blog, qu'on appellerait mon blog.
+
+7
+00:00:21,000 --> 00:00:26,000
+Fr et qui fait un lien vers un autre blog qui s'appelle autre blog fr.
+
+8
+00:00:26,000 --> 00:00:29,000
+C'est le comportement standard du web et des blogs.
+
+9
+00:00:29,000 --> 00:00:33,000
+On pourrait très bien lire un article qui nous parle d'un sondage par exemple.
+
+10
+00:00:33,000 --> 00:00:36,000
+Et ce sondage nous amène sur un autre site.
+
+11
+00:00:36,000 --> 00:00:37,000
+Autre blog fr.
+
+12
+00:00:37,000 --> 00:00:40,000
+On clique dessus, on arrive sur notre blog.
+
+13
+00:00:40,000 --> 00:00:40,000
+Très bien.
+
+14
+00:00:40,000 --> 00:00:43,000
+Le comportement est standard, ça fonctionne.
+
+15
+00:00:43,000 --> 00:00:44,000
+On clique sur un lien, on arrive sur un autre site.
+
+16
+00:00:45,000 --> 00:00:50,000
+La différence entre lien et redirection, c'est que justement, si on a une redirection, on aurait
+
+17
+00:00:50,000 --> 00:00:54,000
+plutôt un lien du type mon blog fr slash quelque chose.
+
+18
+00:00:54,000 --> 00:00:55,000
+Autre blog point fr.
+
+19
+00:00:56,000 --> 00:01:02,000
+Donc on clique sur mon blog, on est censé être sur mon blog mais la redirection est automatique et
+
+20
+00:01:02,000 --> 00:01:03,000
+on passe sur un autre site.
+
+21
+00:01:04,000 --> 00:01:10,000
+Donc la petite différence, c'est que dans le premier cas, avec le lien, on sait qu'on clique sur
+
+22
+00:01:10,000 --> 00:01:11,000
+un autre site.
+
+23
+00:01:11,000 --> 00:01:15,000
+Dans le deuxième cas, eh bien, c'est le site qui nous redirige vers autre chose.
+
+24
+00:01:16,000 --> 00:01:21,000
+Donc on clique sur mon blog, on pense être sur toujours sur mon blog alors qu'on est redirigé vers
+
+25
+00:01:21,000 --> 00:01:22,000
+un autre.
+
+26
+00:01:22,000 --> 00:01:24,000
+On va voir pourquoi ça pose problème un peu plus tard.
+
+27
+00:01:25,000 --> 00:01:29,000
+En fait, c'est une faille qui est encore trop sous estimée puisque justement elle n'est pas encore
+
+28
+00:01:29,000 --> 00:01:30,000
+très très bien comprise.
+
+29
+00:01:31,000 --> 00:01:35,000
+On se dit que faire du redirection, ça me paraît tout à fait normal et en fin de compte, c'est normal.
+
+30
+00:01:35,000 --> 00:01:43,000
+À cela près qu'il faut tout de même se méfier car ce problème de redirection permet de se faire passer
+
+31
+00:01:43,000 --> 00:01:47,000
+pour un site légitime en vue par exemple de faire des attaques par phishing.
+
+32
+00:01:49,000 --> 00:01:51,000
+Alors voici un exemple de faille de redirection.
+
+33
+00:01:52,000 --> 00:01:59,000
+Ou on aurait donc le code php suivant sur un site qui nous dit que l'URL qu'on souhaite vers laquelle
+
+34
+00:01:59,000 --> 00:02:02,000
+on souhaite rediriger, eh bien on la récupère.
+
+35
+00:02:02,000 --> 00:02:03,000
+Des paramètres dans l'URL.
+
+36
+00:02:03,000 --> 00:02:10,000
+Avec avec dollar under score get url et on redirige directement vers cette URL.
+
+37
+00:02:11,000 --> 00:02:15,000
+Ce qui signifie par exemple en dessous, vous avez un site bienveillant?
+
+38
+00:02:15,000 --> 00:02:19,000
+Le fichier exemple php aurait le code qu'on voit au dessus.
+
+39
+00:02:19,000 --> 00:02:26,000
+Et si l'on place n'importe quel site après URL égal, et bien le site nous redirige vers celui ci,
+
+40
+00:02:26,000 --> 00:02:28,000
+peu importe qu'il soit malveillant, peu importe lequel.
+
+41
+00:02:28,000 --> 00:02:30,000
+Il n'y a aucune vérification qui est faite.
+
+42
+00:02:30,000 --> 00:02:35,000
+On redirige systématiquement vers le site qui est donné en paramètre.
+
+43
+00:02:36,000 --> 00:02:43,000
+Le problème se pose par exemple si maintenant on reçoit un email, une tentative de phishing ou admettons
+
+44
+00:02:43,000 --> 00:02:43,000
+lié ce problème.
+
+45
+00:02:43,000 --> 00:02:48,000
+Cette faille dans Facebook, on aurait http www.
+
+46
+00:02:48,000 --> 00:02:49,000
+Facebook com.
+
+47
+00:02:49,000 --> 00:02:50,000
+Slash.
+
+48
+00:02:50,000 --> 00:02:51,000
+Quelque chose?
+
+49
+00:02:51,000 --> 00:02:57,000
+URL avec un autre site lorsqu'on passe sa souris dessus si l'on ne fait pas attention ou si le navigateur
+
+50
+00:02:57,000 --> 00:03:00,000
+coupe automatiquement l'URL parce qu'elle est trop longue.
+
+51
+00:03:00,000 --> 00:03:03,000
+Et puis on voit Facebook com, on se dit qu'on est sur le site officiel.
+
+52
+00:03:03,000 --> 00:03:07,000
+Dès qu'on clique, on se fait rediriger vers l'autre site malveillant.
+
+53
+00:03:07,000 --> 00:03:11,000
+Si ce site là ressemble à Facebook, et bien on croit qu'on est toujours sur Facebook alors qu'on est
+
+54
+00:03:11,000 --> 00:03:12,000
+sur un autre site.
+
+55
+00:03:12,000 --> 00:03:15,000
+Et c'est là que se pose le problème de cette faille.
+
+56
+00:03:16,000 --> 00:03:18,000
+Alors comment s'en prémunir?
+
+57
+00:03:18,000 --> 00:03:21,000
+Eh bien, observer l'URL en entier comme on vient de le dire.
+
+58
+00:03:21,000 --> 00:03:27,000
+Souvent, elle est coupée, souvent exprès, très longue, pour qu'elle sorte du cadre du champ dans
+
+59
+00:03:27,000 --> 00:03:28,000
+le navigateur.
+
+60
+00:03:28,000 --> 00:03:35,000
+Donc il faut bien s'assurer qu'on reste sur le site original après toute redirection.
+
+61
+00:03:37,000 --> 00:03:40,000
+On peut également mettre en place des mécanismes de sécurité et de prévention.
+
+62
+00:03:40,000 --> 00:03:45,000
+Donc il y a un exemple tout de suite avec Facebook justement, puisque j'en parle ici.
+
+63
+00:03:45,000 --> 00:03:50,000
+Si on clique sur un lien, donc en étant sur Facebook et qu'on est redirigé vers un autre site, eh
+
+64
+00:03:50,000 --> 00:03:55,000
+bien Facebook marque un message du type Vous êtes en train de quitter Facebook, vous avez suivi un
+
+65
+00:03:55,000 --> 00:04:02,000
+lien sur Facebook qui vous redirige vers un autre site avec le nom du site et on propose à l'utilisateur
+
+66
+00:04:02,000 --> 00:04:08,000
+de retourner sur Facebook ou de suivre le lien en lui disant bien lequel il s'agit.
+
+67
+00:04:08,000 --> 00:04:11,000
+Donc c'est un moyen de prévenir ce type de faille.
+
+68
+00:04:12,000 --> 00:04:16,000
+Ce n'est pas une des plus grosses failles de sécurité, mais elle peut poser problème, notamment dans
+
+69
+00:04:16,000 --> 00:04:18,000
+le cadre des attaques par hameçonnage.
+

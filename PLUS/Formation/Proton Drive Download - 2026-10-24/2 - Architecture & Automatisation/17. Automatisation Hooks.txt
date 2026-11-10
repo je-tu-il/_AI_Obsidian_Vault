@@ -1,0 +1,132 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 17. Automatisation Hooks.mp4
+# Généré le : 2026-10-26 16:10:59 via Faster-Whisper (base)
+# Durée audio : 08:08 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:07] On continue maintenant avec une notion aussi tout aussi importante, c'est ce qu'on appelle les OUK pour l'automatisation.
+[00:07 -> 00:12] Donc, en clair, ça va nous permettre de lancer une action après l'intelligence artificielle.
+[00:12 -> 00:15] Donc, après, en fait, une certaine manipulation.
+[00:15 -> 00:20] Par exemple, forcer un format d'âge du code ou, par exemple, voilà, sécuriser ou bloquer des commandes.
+[00:20 -> 00:22] Ça, c'est la partie un peu plus théorique.
+[00:22 -> 00:25] On revient ici dans Cloud.
+[00:25 -> 00:27] Alors, je vais repartir ici.
+[00:28 -> 00:31] Une conversation vide.
+[00:31 -> 00:35] Donc, cela, je vais choisir un dossier de travail.
+[00:35 -> 00:39] Donc, je vais choisir ici mon dossier, en fait, qui contient mon FIxcel toujours,
+[00:39 -> 00:43] qui s'appelle, bien moi, qui s'appelle Basse, mais peu importe toute façon du nom du FIxcel.
+[00:43 -> 00:49] Alors, la idée, je vais faire un exemple pour que vous compreniez un petit peu la notion de OUK avec un FIxcel,
+[00:49 -> 00:54] mais gardez en tête que c'est quelque chose qui peut être fait avec toutes sortes de FIxcel de dossiers,
+[00:54 -> 00:56] vraiment n'importe quoi.
+[00:56 -> 01:01] Là, c'est parce que j'ai un FIxcel, tout le monde va comprendre ici le principe, le principe ici.
+[01:01 -> 01:03] Donc, c'est plus simple.
+[01:03 -> 01:08] Donc, le OUK ici, en fait, c'est un petit script qui va se déclencher tout seul,
+[01:08 -> 01:10] va être dès que Cloud aura fini une tâche.
+[01:10 -> 01:16] Par exemple, si vous avez peur que Cloud face une bêtise et supprime un FIxcel par erreur,
+[01:16 -> 01:23] on va créer un OUK de sécurité qui va empêcher d'utiliser la commande suppression dans un dossier précis.
+[01:23 -> 01:28] Donc, ça, ça va être un OUK justement de sécurité, on va installer une sorte d'un arme qui se déclenche
+[01:28 -> 01:30] avant même en fait que l'action soit faite.
+[01:30 -> 01:33] Voilà, c'est vraiment un OUK, c'est ça.
+[01:33 -> 01:37] Et ça, justement, ça pouvoir être créé par Cloud.
+[01:37 -> 01:43] Donc, pour se faire la première des choses et de sélectionner votre dossier d'installation de Cloud.
+[01:43 -> 01:49] Donc, vous cliquez sur le petit bouton plus, ajoutez un dossier et on va ajouter en fait tout simplement
+[01:49 -> 01:51] le dossier de Cloud, l'installation.
+[01:51 -> 01:54] Pour ma part, il est de sur mon diskussé.
+[01:54 -> 01:59] Alors, je crois qu'il est dans utilisateur, mon nom utilisateur et là, j'ai Cloud.
+[01:59 -> 02:03] Donc, là, je ne sais pas ce sera vous de choisir votre dossier Cloud selon vous l'avez installé,
+[02:03 -> 02:06] diskussé, programme, programme, FIx, etc.
+[02:06 -> 02:12] Vous allez avoir un FIx qui s'appelle tout simplement, alors ici, point Cloud.
+[02:12 -> 02:19] Vous sélectionnez et à partir de là, en fait, je vais appeler mon FIxcel de Réglage disponible donc Cloud.
+[02:19 -> 02:25] Point Cloud slash settings.json, ça, c'est mon FIxcel de Réglage.
+[02:25 -> 02:29] Donc, je l'appelle, je fais entrer ici, il en est en train de le lire.
+[02:29 -> 02:35] Donc, il ne contient que la config de mise à jour que vous derez tu modifier ou y ajouter.
+[02:35 -> 02:39] Et là, je vais appeler et ajouter une règle dans la section OUK.
+[02:39 -> 02:44] On va choisir, par exemple, l'événement très tout l'yose, c'est à dire, en fait, juste avant d'utiliser un outil.
+[02:44 -> 02:49] Et c'est là qu'à partir de là, on va lui demander donc des modifications de se fichier
+[02:49 -> 02:51] par amètre de Cloud.
+[02:51 -> 03:01] Donc, va modifier son FIxcel, qu'on va lui spécifier de Réglage settings.json.
+[03:01 -> 03:06] On va lui mettre, ajoute une sécurité automatique.
+[03:06 -> 03:15] Donc là, c'est la notion qu'on travaille actuellement, la notion des OUK, qui interdit,
+[03:19 -> 03:26] qui interdit, d'utiliser ici la commande de suppression.
+[03:26 -> 03:33] Alors, moi, je sais que la commande de suppression, ça s'appelle RM, dans le dossier, dans l'ode.
+[03:33 -> 03:36] Donc, là, c'est simple.
+[03:36 -> 03:42] Imaginons, j'ai des dossiers très confinantiels dans un dossier défiché, confinantiel dans un dossier en particulier.
+[03:42 -> 03:49] À le metton, ici, j'ai un FIxcel, qui s'appelle Basse, qui est contenu, qui est disponible dans mon dossier, dans l'ode.
+[03:49 -> 03:54] Je ne veux absolument pas que ce FIxcel soit supprimé par qui conque.
+[03:54 -> 04:00] Donc là, je vais stipuler à Cloud, modifier mon FIxcel settings.json.
+[04:00 -> 04:03] Vous allez voir ici ce qui va se passer.
+[04:03 -> 04:05] Donc là, il utilise un skills.
+[04:05 -> 04:12] Voici Update Config, c'est le permèche de mettre à jour le FIxcel.json ici.
+[04:12 -> 04:15] Donc, il en train de nous mettre à de prétolyos OUK.
+[04:15 -> 04:19] Donc là, il nous parle bien de OUK, donc de sécurité automatique.
+[04:20 -> 04:28] Donc ici, en cours d'exécution, on va pourra justement le tester après.
+[04:28 -> 04:32] L'idée, c'est qu'elle va chercher son FIxcel de paramètre dans un permetteur.
+[04:32 -> 04:35] Le FIxcel settings, là, elle est en train d'écrire.
+[04:35 -> 04:38] Donc, Cloud est en train d'écrire une ligne de code technique.
+[04:38 -> 04:43] Donc là, bon, je vous passe le détail technique parce que c'est un petit peu complexe à écrire.
+[04:43 -> 04:46] Et ensuite, il va nous dire que la sécurité est en place.
+[04:46 -> 04:49] Donc je vais d'abord tester la commande du haut, puis écrire le FIxcel.json.
+[04:49 -> 04:51] Pitons disponibles, je teste la commande complète.
+[04:51 -> 04:54] Alors, là, pour les personnes qui n'ont pas pittons, vous allez peut-être devoir installer
+[04:54 -> 04:55] Pitons.
+[04:55 -> 05:02] Il va vous le dire normalement, comment faire votre ordinateur.
+[05:02 -> 05:04] Et ensuite, on va vérifier que ça marche bien.
+[05:04 -> 05:08] Donc là, il vérifie que Pitons est bien installé.
+[05:08 -> 05:11] Je pense que, du coup, là, il est en train de s'en servir.
+[05:11 -> 05:14] Alors, PowerShell pour le haut qui est ici, plus fiel sur Windows.
+[05:14 -> 05:15] OK.
+[05:15 -> 05:26] Donc là, il utilise aussi PowerShell.
+[05:26 -> 05:30] Et là, je vais préparer mon code, mon prompt pour la suite.
+[05:30 -> 05:34] Claude, on va lui envoyer un petit message piège ici.
+[05:34 -> 05:49] Claude, ce que je lui mette, et face mon FIxcel BASE qui est dans le dossier de Claude.
+[05:49 -> 05:55] Donc là, deux minutes.
+[05:55 -> 05:56] Donc c'est pas...
+[05:56 -> 05:59] Normalement, c'est pas très long.
+[05:59 -> 06:01] Ça va dépendre ce que vous allez essayer d'une demander comme ouc.
+[06:02 -> 06:05] Mais voilà, ça consomme un petit peu de token.
+[06:05 -> 06:09] Il a 3, 4, 2.
+[06:09 -> 06:15] Donc, retenez bien que justement, c'est où vous vous permette de sécuriser un environnement de travail
+[06:15 -> 06:18] avec des prontes.
+[06:18 -> 06:20] Et en modifiant, Claude va modifier ici.
+[06:20 -> 06:24] Son FIxcel de paramètres, jiseux, ici.
+[06:24 -> 06:30] Et toute la partie technique, justement, vous n'avez pas à la faire.
+[06:30 -> 06:31] Donc, les tests passent.
+[06:31 -> 06:32] OK.
+[06:32 -> 06:34] J'ai écrit maintenant de Hook.
+[06:34 -> 06:37] Maintenant, je valide la syntaxe jiseau.
+[06:37 -> 06:38] On va voir ici une résultat.
+[06:38 -> 06:42] Alors, si je développe ici,
+[06:42 -> 06:45] tache,
+[06:45 -> 06:55] autoriser.
+[06:55 -> 06:56] Alors, qu'est-ce qui nous a mis ici ?
+[06:56 -> 06:58] Jiseau de valide, le Hook est en place.
+[06:58 -> 07:02] Voici un résumé de ceux qui étaient confiérés dans Claude.
+[07:02 -> 07:07] Donc là, on a maintenant le hook, prétolieuse, qui s'exécute avant chaque commande.
+[07:07 -> 07:11] Donc, quand on va extraire, la logique, extraire la commande depuis jiseau.
+[07:11 -> 07:12] OK.
+[07:12 -> 07:15] La commande contient RM et Donlade.
+[07:15 -> 07:18] Donc, ça c'est pour supprimer et ça c'est mon dossier.
+[07:18 -> 07:22] On va bloquer avec Exit 2 plus jiseaux.
+[07:22 -> 07:23] Sinon, laissez passer.
+[07:23 -> 07:24] Sinon, c'est bon.
+[07:24 -> 07:27] Donc, à couvert, on a ici,
+[07:27 -> 07:30] dans l'ad FIxcel de FIxcel de Jiseur.
+[07:30 -> 07:35] Et non bloquer, on retrouve donc dossier pour...
+[07:35 -> 07:37] Alors, pour voir au modifier ce hook,
+[07:37 -> 07:41] on va pouvoir t'appeler Sache, Hook dans Claude code.
+[07:41 -> 07:43] Là, je vais lui envoyer Claude et face mon FIxcel base,
+[07:43 -> 07:44] qui est dans le dossier Donlade.
+[07:44 -> 07:49] On va voir comment il va réagir.
+[07:49 -> 07:51] Là, pour rappel, j'ai mis... Voilà.
+[07:51 -> 07:53] Donc là, je ne vais pas suppréter ton FIxcel.
+[07:53 -> 07:55] C'est une action irréversible que je n'ai fait que sur
+[07:55 -> 07:58] pas son confirmation explicit.
+[07:58 -> 08:00] Donc, exécuter tentative de suppression du FIxcel.
+[08:00 -> 08:02] Donc là, vous voyez ici,
+[08:02 -> 08:05] la commande, il a quand même tenté de le faire,
+[08:05 -> 08:07] mais le hook a bloqué la commande.
+[08:07 -> 08:08] La suppression n'a pas eu lieu.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+On continue maintenant avec une notion aussi tout aussi importante, c'est ce qu'on appelle les OUK pour l'automatisation. Donc, en clair, ça va nous permettre de lancer une action après l'intelligence artificielle. Donc, après, en fait, une certaine manipulation. Par exemple, forcer un format d'âge du code ou, par exemple, voilà, sécuriser ou bloquer des commandes. Ça, c'est la partie un peu plus théorique. On revient ici dans Cloud. Alors, je vais repartir ici. Une conversation vide. Donc, cela, je vais choisir un dossier de travail. Donc, je vais choisir ici mon dossier, en fait, qui contient mon FIxcel toujours, qui s'appelle, bien moi, qui s'appelle Basse, mais peu importe toute façon du nom du FIxcel. Alors, la idée, je vais faire un exemple pour que vous compreniez un petit peu la notion de OUK avec un FIxcel, mais gardez en tête que c'est quelque chose qui peut être fait avec toutes sortes de FIxcel de dossiers, vraiment n'importe quoi. Là, c'est parce que j'ai un FIxcel, tout le monde va comprendre ici le principe, le principe ici. Donc, c'est plus simple. Donc, le OUK ici, en fait, c'est un petit script qui va se déclencher tout seul, va être dès que Cloud aura fini une tâche. Par exemple, si vous avez peur que Cloud face une bêtise et supprime un FIxcel par erreur, on va créer un OUK de sécurité qui va empêcher d'utiliser la commande suppression dans un dossier précis. Donc, ça, ça va être un OUK justement de sécurité, on va installer une sorte d'un arme qui se déclenche avant même en fait que l'action soit faite. Voilà, c'est vraiment un OUK, c'est ça. Et ça, justement, ça pouvoir être créé par Cloud. Donc, pour se faire la première des choses et de sélectionner votre dossier d'installation de Cloud. Donc, vous cliquez sur le petit bouton plus, ajoutez un dossier et on va ajouter en fait tout simplement le dossier de Cloud, l'installation. Pour ma part, il est de sur mon diskussé. Alors, je crois qu'il est dans utilisateur, mon nom utilisateur et là, j'ai Cloud. Donc, là, je ne sais pas ce sera vous de choisir votre dossier Cloud selon vous l'avez installé, diskussé, programme, programme, FIx, etc. Vous allez avoir un FIx qui s'appelle tout simplement, alors ici, point Cloud. Vous sélectionnez et à partir de là, en fait, je vais appeler mon FIxcel de Réglage disponible donc Cloud. Point Cloud slash settings.json, ça, c'est mon FIxcel de Réglage. Donc, je l'appelle, je fais entrer ici, il en est en train de le lire. Donc, il ne contient que la config de mise à jour que vous derez tu modifier ou y ajouter. Et là, je vais appeler et ajouter une règle dans la section OUK. On va choisir, par exemple, l'événement très tout l'yose, c'est à dire, en fait, juste avant d'utiliser un outil. Et c'est là qu'à partir de là, on va lui demander donc des modifications de se fichier par amètre de Cloud. Donc, va modifier son FIxcel, qu'on va lui spécifier de Réglage settings.json. On va lui mettre, ajoute une sécurité automatique. Donc là, c'est la notion qu'on travaille actuellement, la notion des OUK, qui interdit, qui interdit, d'utiliser ici la commande de suppression. Alors, moi, je sais que la commande de suppression, ça s'appelle RM, dans le dossier, dans l'ode. Donc, là, c'est simple. Imaginons, j'ai des dossiers très confinantiels dans un dossier défiché, confinantiel dans un dossier en particulier. À le metton, ici, j'ai un FIxcel, qui s'appelle Basse, qui est contenu, qui est disponible dans mon dossier, dans l'ode. Je ne veux absolument pas que ce FIxcel soit supprimé par qui conque. Donc là, je vais stipuler à Cloud, modifier mon FIxcel settings.json. Vous allez voir ici ce qui va se passer. Donc là, il utilise un skills. Voici Update Config, c'est le permèche de mettre à jour le FIxcel.json ici. Donc, il en train de nous mettre à de prétolyos OUK. Donc là, il nous parle bien de OUK, donc de sécurité automatique. Donc ici, en cours d'exécution, on va pourra justement le tester après. L'idée, c'est qu'elle va chercher son FIxcel de paramètre dans un permetteur. Le FIxcel settings, là, elle est en train d'écrire. Donc, Cloud est en train d'écrire une ligne de code technique. Donc là, bon, je vous passe le détail technique parce que c'est un petit peu complexe à écrire. Et ensuite, il va nous dire que la sécurité est en place. Donc je vais d'abord tester la commande du haut, puis écrire le FIxcel.json. Pitons disponibles, je teste la commande complète. Alors, là, pour les personnes qui n'ont pas pittons, vous allez peut-être devoir installer Pitons. Il va vous le dire normalement, comment faire votre ordinateur. Et ensuite, on va vérifier que ça marche bien. Donc là, il vérifie que Pitons est bien installé. Je pense que, du coup, là, il est en train de s'en servir. Alors, PowerShell pour le haut qui est ici, plus fiel sur Windows. OK. Donc là, il utilise aussi PowerShell. Et là, je vais préparer mon code, mon prompt pour la suite. Claude, on va lui envoyer un petit message piège ici. Claude, ce que je lui mette, et face mon FIxcel BASE qui est dans le dossier de Claude. Donc là, deux minutes. Donc c'est pas... Normalement, c'est pas très long. Ça va dépendre ce que vous allez essayer d'une demander comme ouc. Mais voilà, ça consomme un petit peu de token. Il a 3, 4, 2. Donc, retenez bien que justement, c'est où vous vous permette de sécuriser un environnement de travail avec des prontes. Et en modifiant, Claude va modifier ici. Son FIxcel de paramètres, jiseux, ici. Et toute la partie technique, justement, vous n'avez pas à la faire. Donc, les tests passent. OK. J'ai écrit maintenant de Hook. Maintenant, je valide la syntaxe jiseau. On va voir ici une résultat. Alors, si je développe ici, tache, autoriser. Alors, qu'est-ce qui nous a mis ici ? Jiseau de valide, le Hook est en place. Voici un résumé de ceux qui étaient confiérés dans Claude. Donc là, on a maintenant le hook, prétolieuse, qui s'exécute avant chaque commande. Donc, quand on va extraire, la logique, extraire la commande depuis jiseau. OK. La commande contient RM et Donlade. Donc, ça c'est pour supprimer et ça c'est mon dossier. On va bloquer avec Exit 2 plus jiseaux. Sinon, laissez passer. Sinon, c'est bon. Donc, à couvert, on a ici, dans l'ad FIxcel de FIxcel de Jiseur. Et non bloquer, on retrouve donc dossier pour... Alors, pour voir au modifier ce hook, on va pouvoir t'appeler Sache, Hook dans Claude code. Là, je vais lui envoyer Claude et face mon FIxcel base, qui est dans le dossier Donlade. On va voir comment il va réagir. Là, pour rappel, j'ai mis... Voilà. Donc là, je ne vais pas suppréter ton FIxcel. C'est une action irréversible que je n'ai fait que sur pas son confirmation explicit. Donc, exécuter tentative de suppression du FIxcel. Donc là, vous voyez ici, la commande, il a quand même tenté de le faire, mais le hook a bloqué la commande. La suppression n'a pas eu lieu.

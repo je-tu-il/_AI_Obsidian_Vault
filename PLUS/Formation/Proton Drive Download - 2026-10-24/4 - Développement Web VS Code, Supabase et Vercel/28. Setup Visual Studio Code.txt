@@ -1,0 +1,193 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 28. Setup Visual Studio Code.mp4
+# Généré le : 2026-10-26 16:17:26 via Faster-Whisper (base)
+# Durée audio : 13:10 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:15] Alors on se retrouve maintenant dans cette vidéo donc toujours dans Visual Studio Code, ici avec mon projet ouvert, donc les fichiers qui sont ouvert ici, avec le terminal ouvert donc nous indicons que, eh bien nous sommes bien dans le projet en question.
+[00:15 -> 00:19] Maintenant nous allons pouvoir réveiller le code.
+[00:19 -> 00:26] Donc avant de lui demander de coder quoi que ce soit, nous devons le paramétrer pour qu'il travaille ensuite comme nous le souhaitons.
+[00:26 -> 00:37] Donc assurez-vous ici d'avoir ouvert votre terminal PowerShell ici en bas de votre écran dans Visual Studio Code, on va taper ici Claude.
+[00:37 -> 00:49] On va mettre, oui je, donc je comment dire, j'approuve ce dossier et maintenant Claude peut accéder directement à ce dossier.
+[00:49 -> 00:57] Donc voilà on a un petit message ici pour commencer. Vous allez retrouver ici des petites indications, je vous laisse ici regarder de votre côté.
+[00:59 -> 01:17] Alors si c'est la première fois que vous lancez Claude depuis Visual Studio Code, pas que vous allez avoir en fait des messages là que j'ai pas eu parce que moi j'ai déjà utilisé, notamment pour ce qui est thème, thème sombre ou donc dark mode ou light mode, là vous choisissez de votre côté.
+[01:17 -> 01:27] Et ensuite il va vous demander de vous connecter à votre compte anthropique, vous allez vous connecter, vous appuyez sur entrer, trois que ça va ouvrir un navigateur web, vous connectez.
+[01:27 -> 01:36] Et ensuite en fait ça va revenir dans Visual Studio Code et vous allez accéder ensuite à votre compte qui sera connecté directement dans le terminal ici deux Visual Studio Code.
+[01:36 -> 01:40] Donc ici dans votre projet en question.
+[01:40 -> 01:50] Alors avant de commencer ce qu'il faut savoir c'est que vous allez avoir ce qu'on appelle un panneau de contrôle avec des commandes.
+[01:50 -> 02:00] Donc si je tape ici un slash, en fait je vais avoir à disposition ce qu'on appelle des commandes slash, ce sont des mots clés qui commencent en fait tout simplement par une bar oublique.
+[02:00 -> 02:05] Donc vous tape ici la bar oublique dans votre terminal et vous allez avoir ici une liste qui va apparaître.
+[02:05 -> 02:15] Alors je vais ici un petit peu monter ce que tu as son en arrière ici donc je peux avoir fermé cette fenêtre et travailler exclusivement dans le terminal comme cela pour le moment.
+[02:17 -> 02:21] Donc par exemple si vous tapez alors on va tester par exemple vous voyez ici un tout n'est pas là.
+[02:21 -> 02:24] Il faut taper ici différents notions.
+[02:24 -> 02:35] Là si je tape slash, je fais entrer, je vais pouvoir choisir ici mon mode en fait de configuration donc le style qui va être utilisé ensuite dans le terminal.
+[02:35 -> 02:43] Donc voilà, à vous de choisir, vous voyez ici même le petit logo de clôte de change de couleur ici là en rouge d'arc mode que leur enlit.
+[02:43 -> 02:48] Alors je ne sais pas trop ce que c'est, c'est vrai que j'utilise moi que le dark mode de base.
+[02:48 -> 03:01] Donc là voilà selon vos préférences, vous choisissez, vous choisissez votre thème ensuite on va pouvoir ouvrir donc slash config pour pouvoir changer, ouvrir le panneau de configuration complet cette fois-ci.
+[03:01 -> 03:14] Et si ici qu'on va paramétrer différentes choses par la suite donc là ça va être des choses un peu plus avancées notamment ici fast mode au plus en lit.
+[03:14 -> 03:19] Vous allez voir ici d'autres paramètres, d'autres paramètres de configuration liée justement votre projet.
+[03:19 -> 03:30] Ça va être ici justement qu'on va pouvoir notamment optimiser la gestion de noto-caine pour pas qu'il se fasse en truc qui m'est allumé par nos prontes.
+[03:30 -> 03:37] Donc ça c'était la deuxième commande qu'est ce qu'il y a d'autres sinon comme commande.
+[03:37 -> 03:40] Alors là vous faites double entrer pour sortir.
+[03:40 -> 03:47] En toute façon on va aller voir un petit peu au fur et à mesure slash modèle aussi qui peut être intéressant.
+[03:47 -> 03:51] Alors j'appuie et en fait ici donc c'est aussi à connaître.
+[03:51 -> 04:01] On va beaucoup l'utiliser même si moi j'ai tendance de plus en plus notamment actuellement avec un peu tout ce qui se dit autour du modèle aux plus.
+[04:01 -> 04:07] En fait qui est très énergivore en termes de toquets même si vous avez une version à 100$ par mois.
+[04:07 -> 04:13] Vous allez voir, alors là c'est écrit au plus 4.6, deux fois usage versus sonnette.
+[04:13 -> 04:19] Vous allez avoir en fait une consommation de toquets de beaucoup plus élevés que la version sonnette.
+[04:19 -> 04:25] Moi j'utilise la version sonnette pour les applications, même des applications complexes.
+[04:25 -> 04:28] Je trouve que ça fonctionne très bien.
+[04:28 -> 04:36] Un vaut de choisir, si vous ne souciez pas en fait de la consommation de toquets, mais vous allez voir que vous allez être vachement limités très rapidement.
+[04:36 -> 04:39] Vous choisissez entre sonnette et opus.
+[04:39 -> 04:45] A savoir que je vous déconseille d'utiliser Aïkou pour tout ce qui est création d'application, ça suffit pas.
+[04:45 -> 04:49] C'est juste utile pour les répondre rapides comme c'est indiqué ici.
+[04:49 -> 04:52] Moi par défaut, je suis en sonnette 4.6 ici.
+[04:52 -> 04:53] Voilà.
+[04:53 -> 04:59] A savoir que la deuxième ligne c'est pour ici Bill l'Alextrausage.
+[04:59 -> 05:06] Donc là c'est pour utiliser en fait je crois si vous avez ajouté un petit peu d'argent supplémentaire.
+[05:06 -> 05:11] En plus de votre plan c'est possible quand vous avez plus de consommation disponible.
+[05:11 -> 05:14] Moi je reste sur le recommandé 4.6 sonnette 4.6.
+[05:14 -> 05:21] Le deuxième que je vous recommande, si vous ne souciez pas de la consommation de toquets, c'est le opus 4.6 ici.
+[05:21 -> 05:23] Et bien sûr, il y aura d'autres modèles par la suite.
+[05:23 -> 05:28] Là où je tourne l'information, peu importe entre guillemets et le modèle sur lequel
+[05:28 -> 05:30] et Claude.
+[05:30 -> 05:32] Actuellement c'est sur le 4.6.
+[05:32 -> 05:34] On va avoir mythos par la suite.
+[05:34 -> 05:36] On va avoir d'autres versions.
+[05:36 -> 05:40] Mais voilà. Globalement aujourd'hui, ça reste sonnette ou opus.
+[05:40 -> 05:42] Sachant qu'au plus, consomme plus.
+[05:42 -> 05:44] Donc voilà. C'est tout ce que je peux vous dire actuellement.
+[05:44 -> 05:48] Ce sera à ajuster selon et bien quand vous allez regarder la formation.
+[05:48 -> 05:51] Sachant que tout le reste de la formation, bien entendu,
+[05:51 -> 06:00] est largement, comment dire, ne va pas être modifié par rapport au modèle en fait que Claude va utiliser.
+[06:00 -> 06:12] Là, c'est vraiment quelque chose que vous allez avoir selon en fait le timing de quand vous allez regarder cette formation.
+[06:12 -> 06:14] Et peu importe. Le reste de la formation ne va pas changer.
+[06:14 -> 06:15] Voilà.
+[06:15 -> 06:17] Là, je reste ici sur cette commande.
+[06:17 -> 06:24] Donc pour résumer, gardez en tête que le choix du modèle est important.
+[06:24 -> 06:27] Il faut comprendre la notion de token.
+[06:27 -> 06:30] Chaque fois qu'en fait Claude valire un code.
+[06:30 -> 06:33] Donc valire ou écre du code, il va consommer des jetons de votre abonnement.
+[06:33 -> 06:37] Comme je vous l'ai dit, le modèle opus est très très très recuissant.
+[06:37 -> 06:39] Mais un niveau jeton, voilà.
+[06:39 -> 06:40] Ça consomme énormément.
+[06:40 -> 06:43] Aujourd'hui le modèle, le meilleur compromis ça reste sonnette.
+[06:43 -> 06:45] Il est rapide.
+[06:45 -> 06:48] Il est très bon pour le code et il consomme beaucoup moins.
+[06:48 -> 06:52] Je crois que c'est de l'ordre de deux à quatre fois moins pour un pronte par rapport à un opus.
+[06:52 -> 06:56] Donc, restez, je vous conseille sur sonnet actuellement.
+[06:56 -> 07:01] Alors, autre optimisation, on va désactiver le syncing mode.
+[07:01 -> 07:05] Donc le mode de réflexion, c'est une option qui est très gourmand dans le jeton.
+[07:05 -> 07:09] Quand il activer, Claude va réfléchir à vote avant de coder.
+[07:09 -> 07:11] Ça va consommer du codeur de jeton.
+[07:11 -> 07:16] Donc on va voir comment l'activer, comment le désactiver, pardon.
+[07:17 -> 07:21] Donc, dans votre barre de recherche ici, au lieu de taper une commande, sur votre clavier,
+[07:21 -> 07:23] vous tapez alt.
+[07:23 -> 07:25] Vous appuyez sur alt plus t.
+[07:25 -> 07:30] Donc alt plus t, vous allez avoir ici, donc, toggle syncing mode.
+[07:30 -> 07:33] Et ici, moi, vous voyez que c'est activer.
+[07:33 -> 07:35] Par défaut, je crois que c'est activer.
+[07:35 -> 07:37] Donc je vous conseille de désactiver.
+[07:37 -> 07:39] Par exemple, vous allez gagner de la consommation de token.
+[07:39 -> 07:42] Donc, c'est un petit réflexe, une petite astuce que les gens ne connaissent pas forcément.
+[07:42 -> 07:46] Mais sur le long terme, vous allez vraiment gagner une capacité de production en plus.
+[07:46 -> 07:51] Alors, qu'est-ce qu'on a d'autres comme paramètres après définir avant, qui peut être intéressant?
+[07:51 -> 07:56] On a aussi, donc, je vais revenir dans slâche config.
+[07:56 -> 07:59] On a output style.
+[07:59 -> 08:07] Alors, est-ce que je vais le retrouver ici? Donc là, j'ai mis par défaut.
+[08:07 -> 08:16] Alors là, vous faites entrer, ou alors, je vais tout simplement...
+[08:16 -> 08:27] Et là, vous allez utiliser votre... pas védirectionnel.
+[08:27 -> 08:30] Donc, les flèches, en fait, de votre clavier.
+[08:30 -> 08:35] On va aller ici dans... alors, on va fast mode.
+[08:35 -> 08:39] Output style ici.
+[08:39 -> 08:42] Vous faites ensuite entrer.
+[08:42 -> 08:46] Alors, non, autant pour moi.
+[08:46 -> 08:49] Donc, attends, on va juste recommencer.
+[08:49 -> 08:51] Je vais ici supprimer mon terminal.
+[08:51 -> 08:55] On va ouvrir un, on va repartir si on va faire Claude.
+[08:55 -> 08:57] Donc, slâche config.
+[08:57 -> 09:01] OK. Donc là, avec le pavé directionnel, on arrive ici dans AddPostil.
+[09:01 -> 09:04] Et avec votre flèche vers la droite.
+[09:04 -> 09:07] Et là, on va térir ensuite sur le...
+[09:07 -> 09:10] sur le panneau de configuration ici du...
+[09:10 -> 09:12] et bien se paramètre.
+[09:12 -> 09:16] Donc, à savoir pourquoi je vous en mène ici par défaut Claude,
+[09:16 -> 09:18] Claude est plutôt conci.
+[09:18 -> 09:20] Il va coder, il va peu parler.
+[09:20 -> 09:22] Nous, c'est ce qui va nous intéresser.
+[09:22 -> 09:24] Il y a aussi un mode explicatif.
+[09:24 -> 09:27] Ici, vous avez Claude qui va expliquer en fait les choix.
+[09:27 -> 09:30] Et en fait, les différents...
+[09:30 -> 09:32] les différentes choses qui va modifier ou ajouter.
+[09:32 -> 09:34] Il va vraiment tout détailler.
+[09:34 -> 09:36] Et on a aussi un mode apprentissage.
+[09:36 -> 09:38] Là, je le mentionne parce qu'en fait,
+[09:38 -> 09:40] si vous débutez en programmation,
+[09:40 -> 09:42] moi, c'était mon card il y a quelques années aussi.
+[09:42 -> 09:45] J'aurais vraiment aimé avoir ce mode.
+[09:45 -> 09:48] Claude va faire des poses.
+[09:48 -> 09:49] Et vous demandez, en fait,
+[09:49 -> 09:52] d'écrire des petits bouts de code pour vous faire pratiquer.
+[09:52 -> 09:54] Bien entendu, si vous avez faus, il va corriger.
+[09:54 -> 09:55] Il va pas faire...
+[09:55 -> 09:56] planter tout votre code.
+[09:56 -> 10:00] Et comme je sais que beaucoup de personnes ici ne codent pas du tout.
+[10:00 -> 10:05] Et bien, n'hésitez pas ici à activer le mode learning.
+[10:05 -> 10:08] C'était vraiment un petit parentais pour les personnes qui débute
+[10:08 -> 10:11] ou qu'on ne pas forcément de nos suants code.
+[10:11 -> 10:13] Pour les autres personnes,
+[10:13 -> 10:18] vous conseille de laisser ici sur le défaut mônie.
+[10:18 -> 10:20] Et ensuite, une dernière commande.
+[10:20 -> 10:22] Alors, là, on peut faire échappe pour sortir.
+[10:22 -> 10:26] On va faire slash init.
+[10:26 -> 10:29] Et là, ça va être entre guillemets notre réglement d'intérieur.
+[10:29 -> 10:31] Donc, à chaque nouveau projet,
+[10:31 -> 10:32] vous devez...
+[10:32 -> 10:36] et je vous conseille très fortement même si beaucoup de personnes ne le font pas.
+[10:36 -> 10:40] Donc, vous allez utiliser ici cette commande.
+[10:40 -> 10:42] On va faire entrer ici.
+[10:42 -> 10:47] L'idée, c'est que Claude va scanner tout notre projet
+[10:47 -> 10:49] et créer un fichier que l'on va appeler.
+[10:49 -> 10:52] Donc, Claude va appeler Claude.md.
+[10:52 -> 10:56] En fait, c'est en quelque sorte un fichier réglement intérieur de notre application.
+[10:56 -> 10:58] À chaque fois que vous allez parler à Claude,
+[10:58 -> 11:00] il va lire ce fichier en silence derrière.
+[11:00 -> 11:04] Pour ce rappeler, par exemple, que nous sommes ici sur un projet en ex-tugie,
+[11:04 -> 11:07] ce qu'il doit utiliser tellwind CSS, etc.
+[11:07 -> 11:10] Et ça va le rendre vraiment très précis.
+[11:10 -> 11:13] Et justement, il va encore une fois réduire
+[11:13 -> 11:16] ou en fait optimiser sa consommation d'autocaine.
+[11:16 -> 11:26] Il arrive parfois que pendant qu'ils scanent ici notre projet,
+[11:26 -> 11:30] Claude s'arrête et il va afficher une alerte.
+[11:30 -> 11:33] Donc, il va vous demander l'autorisation d'exécuter une commande sur votre ordinateur.
+[11:33 -> 11:38] Par exemple, ça va être du NPM Renbueild, NPM Test.
+[11:38 -> 11:46] Vous allez voir, vous allez s'autoriser, toujours autoriser ou refuser.
+[11:46 -> 11:50] Nous, on va mettre toujours autoriser pour les commandes.
+[11:50 -> 11:54] Donc, là, on a une autre demande ici.
+[11:54 -> 11:57] OK, un josephalbate.
+[11:57 -> 12:01] Donc, là, on va mettre, oui, toujours autoriser pour le fichier Claude.md,
+[12:01 -> 12:12] comme ça, on est pas en BTH à chaque fois.
+[12:12 -> 12:14] Donc, là, on a une message de confirmation.
+[12:14 -> 12:17] Le fichier Claude.md a été misé jour.
+[12:17 -> 12:19] Voici ce qui était ajouté dans le fichier.
+[12:19 -> 12:21] Donc, commande, stack.
+[12:21 -> 12:24] OK, donc, toutes les tech utilisées.
+[12:24 -> 12:27] OK, donc, les différentes spécifications.
+[12:27 -> 12:29] Vous voyez, donc, là, le projet EVR,
+[12:29 -> 12:31] il a surtout mis les différentes spécifications
+[12:31 -> 12:33] et les technologies utilisées.
+[12:33 -> 12:39] Par exemple, si vous avez un code couleur ou des choses comme un code,
+[12:39 -> 12:41] on va dire de typographie utilisée.
+[12:41 -> 12:44] Par exemple, ça pourra être mis dans le fichier Claude.md.
+[12:44 -> 12:47] Donc, nous voilà.
+[12:47 -> 12:49] Notre projet est très bien configuré.
+[12:49 -> 12:55] On va pouvoir maintenant rentrer dans la phase de modification
+[12:55 -> 12:57] en directe du projet.
+[12:57 -> 13:00] Donc, je vais vous conseille toujours d'utiliser et de paramétrer
+[13:00 -> 13:03] dans un premier temps, n'oubliez surtout pas cette phase de paramétrage
+[13:03 -> 13:05] justement pour l'optimisation de vautocaine
+[13:05 -> 13:10] et pour avoir un projet qui sera ensuite le plus optimisé possible.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors on se retrouve maintenant dans cette vidéo donc toujours dans Visual Studio Code, ici avec mon projet ouvert, donc les fichiers qui sont ouvert ici, avec le terminal ouvert donc nous indicons que, eh bien nous sommes bien dans le projet en question. Maintenant nous allons pouvoir réveiller le code. Donc avant de lui demander de coder quoi que ce soit, nous devons le paramétrer pour qu'il travaille ensuite comme nous le souhaitons. Donc assurez-vous ici d'avoir ouvert votre terminal PowerShell ici en bas de votre écran dans Visual Studio Code, on va taper ici Claude. On va mettre, oui je, donc je comment dire, j'approuve ce dossier et maintenant Claude peut accéder directement à ce dossier. Donc voilà on a un petit message ici pour commencer. Vous allez retrouver ici des petites indications, je vous laisse ici regarder de votre côté. Alors si c'est la première fois que vous lancez Claude depuis Visual Studio Code, pas que vous allez avoir en fait des messages là que j'ai pas eu parce que moi j'ai déjà utilisé, notamment pour ce qui est thème, thème sombre ou donc dark mode ou light mode, là vous choisissez de votre côté. Et ensuite il va vous demander de vous connecter à votre compte anthropique, vous allez vous connecter, vous appuyez sur entrer, trois que ça va ouvrir un navigateur web, vous connectez. Et ensuite en fait ça va revenir dans Visual Studio Code et vous allez accéder ensuite à votre compte qui sera connecté directement dans le terminal ici deux Visual Studio Code. Donc ici dans votre projet en question. Alors avant de commencer ce qu'il faut savoir c'est que vous allez avoir ce qu'on appelle un panneau de contrôle avec des commandes. Donc si je tape ici un slash, en fait je vais avoir à disposition ce qu'on appelle des commandes slash, ce sont des mots clés qui commencent en fait tout simplement par une bar oublique. Donc vous tape ici la bar oublique dans votre terminal et vous allez avoir ici une liste qui va apparaître. Alors je vais ici un petit peu monter ce que tu as son en arrière ici donc je peux avoir fermé cette fenêtre et travailler exclusivement dans le terminal comme cela pour le moment. Donc par exemple si vous tapez alors on va tester par exemple vous voyez ici un tout n'est pas là. Il faut taper ici différents notions. Là si je tape slash, je fais entrer, je vais pouvoir choisir ici mon mode en fait de configuration donc le style qui va être utilisé ensuite dans le terminal. Donc voilà, à vous de choisir, vous voyez ici même le petit logo de clôte de change de couleur ici là en rouge d'arc mode que leur enlit. Alors je ne sais pas trop ce que c'est, c'est vrai que j'utilise moi que le dark mode de base. Donc là voilà selon vos préférences, vous choisissez, vous choisissez votre thème ensuite on va pouvoir ouvrir donc slash config pour pouvoir changer, ouvrir le panneau de configuration complet cette fois-ci. Et si ici qu'on va paramétrer différentes choses par la suite donc là ça va être des choses un peu plus avancées notamment ici fast mode au plus en lit. Vous allez voir ici d'autres paramètres, d'autres paramètres de configuration liée justement votre projet. Ça va être ici justement qu'on va pouvoir notamment optimiser la gestion de noto-caine pour pas qu'il se fasse en truc qui m'est allumé par nos prontes. Donc ça c'était la deuxième commande qu'est ce qu'il y a d'autres sinon comme commande. Alors là vous faites double entrer pour sortir. En toute façon on va aller voir un petit peu au fur et à mesure slash modèle aussi qui peut être intéressant. Alors j'appuie et en fait ici donc c'est aussi à connaître. On va beaucoup l'utiliser même si moi j'ai tendance de plus en plus notamment actuellement avec un peu tout ce qui se dit autour du modèle aux plus. En fait qui est très énergivore en termes de toquets même si vous avez une version à 100$ par mois. Vous allez voir, alors là c'est écrit au plus 4.6, deux fois usage versus sonnette. Vous allez avoir en fait une consommation de toquets de beaucoup plus élevés que la version sonnette. Moi j'utilise la version sonnette pour les applications, même des applications complexes. Je trouve que ça fonctionne très bien. Un vaut de choisir, si vous ne souciez pas en fait de la consommation de toquets, mais vous allez voir que vous allez être vachement limités très rapidement. Vous choisissez entre sonnette et opus. A savoir que je vous déconseille d'utiliser Aïkou pour tout ce qui est création d'application, ça suffit pas. C'est juste utile pour les répondre rapides comme c'est indiqué ici. Moi par défaut, je suis en sonnette 4.6 ici. Voilà. A savoir que la deuxième ligne c'est pour ici Bill l'Alextrausage. Donc là c'est pour utiliser en fait je crois si vous avez ajouté un petit peu d'argent supplémentaire. En plus de votre plan c'est possible quand vous avez plus de consommation disponible. Moi je reste sur le recommandé 4.6 sonnette 4.6. Le deuxième que je vous recommande, si vous ne souciez pas de la consommation de toquets, c'est le opus 4.6 ici. Et bien sûr, il y aura d'autres modèles par la suite. Là où je tourne l'information, peu importe entre guillemets et le modèle sur lequel et Claude. Actuellement c'est sur le 4.6. On va avoir mythos par la suite. On va avoir d'autres versions. Mais voilà. Globalement aujourd'hui, ça reste sonnette ou opus. Sachant qu'au plus, consomme plus. Donc voilà. C'est tout ce que je peux vous dire actuellement. Ce sera à ajuster selon et bien quand vous allez regarder la formation. Sachant que tout le reste de la formation, bien entendu, est largement, comment dire, ne va pas être modifié par rapport au modèle en fait que Claude va utiliser. Là, c'est vraiment quelque chose que vous allez avoir selon en fait le timing de quand vous allez regarder cette formation. Et peu importe. Le reste de la formation ne va pas changer. Voilà. Là, je reste ici sur cette commande. Donc pour résumer, gardez en tête que le choix du modèle est important. Il faut comprendre la notion de token. Chaque fois qu'en fait Claude valire un code. Donc valire ou écre du code, il va consommer des jetons de votre abonnement. Comme je vous l'ai dit, le modèle opus est très très très recuissant. Mais un niveau jeton, voilà. Ça consomme énormément. Aujourd'hui le modèle, le meilleur compromis ça reste sonnette. Il est rapide. Il est très bon pour le code et il consomme beaucoup moins. Je crois que c'est de l'ordre de deux à quatre fois moins pour un pronte par rapport à un opus. Donc, restez, je vous conseille sur sonnet actuellement. Alors, autre optimisation, on va désactiver le syncing mode. Donc le mode de réflexion, c'est une option qui est très gourmand dans le jeton. Quand il activer, Claude va réfléchir à vote avant de coder. Ça va consommer du codeur de jeton. Donc on va voir comment l'activer, comment le désactiver, pardon. Donc, dans votre barre de recherche ici, au lieu de taper une commande, sur votre clavier, vous tapez alt. Vous appuyez sur alt plus t. Donc alt plus t, vous allez avoir ici, donc, toggle syncing mode. Et ici, moi, vous voyez que c'est activer. Par défaut, je crois que c'est activer. Donc je vous conseille de désactiver. Par exemple, vous allez gagner de la consommation de token. Donc, c'est un petit réflexe, une petite astuce que les gens ne connaissent pas forcément. Mais sur le long terme, vous allez vraiment gagner une capacité de production en plus. Alors, qu'est-ce qu'on a d'autres comme paramètres après définir avant, qui peut être intéressant? On a aussi, donc, je vais revenir dans slâche config. On a output style. Alors, est-ce que je vais le retrouver ici? Donc là, j'ai mis par défaut. Alors là, vous faites entrer, ou alors, je vais tout simplement... Et là, vous allez utiliser votre... pas védirectionnel. Donc, les flèches, en fait, de votre clavier. On va aller ici dans... alors, on va fast mode. Output style ici. Vous faites ensuite entrer. Alors, non, autant pour moi. Donc, attends, on va juste recommencer. Je vais ici supprimer mon terminal. On va ouvrir un, on va repartir si on va faire Claude. Donc, slâche config. OK. Donc là, avec le pavé directionnel, on arrive ici dans AddPostil. Et avec votre flèche vers la droite. Et là, on va térir ensuite sur le... sur le panneau de configuration ici du... et bien se paramètre. Donc, à savoir pourquoi je vous en mène ici par défaut Claude, Claude est plutôt conci. Il va coder, il va peu parler. Nous, c'est ce qui va nous intéresser. Il y a aussi un mode explicatif. Ici, vous avez Claude qui va expliquer en fait les choix. Et en fait, les différents... les différentes choses qui va modifier ou ajouter. Il va vraiment tout détailler. Et on a aussi un mode apprentissage. Là, je le mentionne parce qu'en fait, si vous débutez en programmation, moi, c'était mon card il y a quelques années aussi. J'aurais vraiment aimé avoir ce mode. Claude va faire des poses. Et vous demandez, en fait, d'écrire des petits bouts de code pour vous faire pratiquer. Bien entendu, si vous avez faus, il va corriger. Il va pas faire... planter tout votre code. Et comme je sais que beaucoup de personnes ici ne codent pas du tout. Et bien, n'hésitez pas ici à activer le mode learning. C'était vraiment un petit parentais pour les personnes qui débute ou qu'on ne pas forcément de nos suants code. Pour les autres personnes, vous conseille de laisser ici sur le défaut mônie. Et ensuite, une dernière commande. Alors, là, on peut faire échappe pour sortir. On va faire slash init. Et là, ça va être entre guillemets notre réglement d'intérieur. Donc, à chaque nouveau projet, vous devez... et je vous conseille très fortement même si beaucoup de personnes ne le font pas. Donc, vous allez utiliser ici cette commande. On va faire entrer ici. L'idée, c'est que Claude va scanner tout notre projet et créer un fichier que l'on va appeler. Donc, Claude va appeler Claude.md. En fait, c'est en quelque sorte un fichier réglement intérieur de notre application. À chaque fois que vous allez parler à Claude, il va lire ce fichier en silence derrière. Pour ce rappeler, par exemple, que nous sommes ici sur un projet en ex-tugie, ce qu'il doit utiliser tellwind CSS, etc. Et ça va le rendre vraiment très précis. Et justement, il va encore une fois réduire ou en fait optimiser sa consommation d'autocaine. Il arrive parfois que pendant qu'ils scanent ici notre projet, Claude s'arrête et il va afficher une alerte. Donc, il va vous demander l'autorisation d'exécuter une commande sur votre ordinateur. Par exemple, ça va être du NPM Renbueild, NPM Test. Vous allez voir, vous allez s'autoriser, toujours autoriser ou refuser. Nous, on va mettre toujours autoriser pour les commandes. Donc, là, on a une autre demande ici. OK, un josephalbate. Donc, là, on va mettre, oui, toujours autoriser pour le fichier Claude.md, comme ça, on est pas en BTH à chaque fois. Donc, là, on a une message de confirmation. Le fichier Claude.md a été misé jour. Voici ce qui était ajouté dans le fichier. Donc, commande, stack. OK, donc, toutes les tech utilisées. OK, donc, les différentes spécifications. Vous voyez, donc, là, le projet EVR, il a surtout mis les différentes spécifications et les technologies utilisées. Par exemple, si vous avez un code couleur ou des choses comme un code, on va dire de typographie utilisée. Par exemple, ça pourra être mis dans le fichier Claude.md. Donc, nous voilà. Notre projet est très bien configuré. On va pouvoir maintenant rentrer dans la phase de modification en directe du projet. Donc, je vais vous conseille toujours d'utiliser et de paramétrer dans un premier temps, n'oubliez surtout pas cette phase de paramétrage justement pour l'optimisation de vautocaine et pour avoir un projet qui sera ensuite le plus optimisé possible.

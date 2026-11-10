@@ -1,0 +1,1080 @@
+1
+00:00:00,000 --> 00:00:07,000
+Vidéo à présent parlant de l'installation de VirtualBox et donc de machines virtuelles sous Mac.
+
+2
+00:00:07,000 --> 00:00:11,000
+Alors il faut savoir bien évidemment si déjà vous n'avez pas Mac, ces vidéos ne vous concernent pas.
+
+3
+00:00:11,000 --> 00:00:17,000
+Et à ce sujet, je n'utilise pas de Mac à titre personnel ni professionnel.
+
+4
+00:00:17,000 --> 00:00:19,000
+Je n'ai rien contre Apple évidemment.
+
+5
+00:00:19,000 --> 00:00:25,000
+J'utilise d'autres produits de la marque, mais je n'ai jamais eu besoin, disons, d'utiliser de Mac,
+
+6
+00:00:25,000 --> 00:00:27,000
+me contentant de Linux et de Windows.
+
+7
+00:00:27,000 --> 00:00:33,000
+Donc je n'ai pas ce système sous la main pour vous assister, pour vous montrer précisément comment
+
+8
+00:00:33,000 --> 00:00:38,000
+installer VirtualBox, je vais cependant faire tout le nécessaire que je peux, selon le retour d'autres
+
+9
+00:00:38,000 --> 00:00:44,000
+étudiants et selon ce que ce que j'ai appris en utilisant des Mac lorsque je les avais sous la main,
+
+10
+00:00:44,000 --> 00:00:46,000
+mais je ne peux pas en faire beaucoup plus.
+
+11
+00:00:46,000 --> 00:00:52,000
+Je préfère donner la remarque ici et c'est aussi pour ça que j'indique ou j'indiquerai que Mac n'est
+
+12
+00:00:52,000 --> 00:00:57,000
+pas pris en charge à 100 % par défaut au sens où ça peut ne pas fonctionner parce que je ne vais pas
+
+13
+00:00:57,000 --> 00:01:00,000
+tester tout ce que je vais dire dans cette vidéo.
+
+14
+00:01:00,000 --> 00:01:02,000
+Pour commencer, par rapport à VirtualBox.
+
+15
+00:01:02,000 --> 00:01:10,000
+Je vais sur le même lien qu'on avait avant pour Windows où vous retrouverez ici le lien pour le télécharger
+
+16
+00:01:10,000 --> 00:01:19,000
+sur Mac OS avec l'architecture Intel donc OS X par exemple, le Mac Sierra dix point 12.13, etc.
+
+17
+00:01:19,000 --> 00:01:26,000
+Qui était je crois à partir de 2016, peut être jusqu'à 2019, c'est Mac là peuvent peuvent être utilisés
+
+18
+00:01:26,000 --> 00:01:29,000
+avec VirtualBox et avec ce lien là.
+
+19
+00:01:29,000 --> 00:01:34,000
+Sinon, si vous avez notamment un Mac plus récent et c'est le cas, je vois de plus en plus d'étudiants
+
+20
+00:01:34,000 --> 00:01:40,000
+qui nous rejoignent, qui ont des processeurs, des architectures ARM et donc des puces dites Apple
+
+21
+00:01:40,000 --> 00:01:44,000
+M1 ou Apple M2 peut être même M3, j'en sais rien.
+
+22
+00:01:44,000 --> 00:01:49,000
+Au moment où vous regardez cette vidéo, et bien si c'est le cas, ça ne fonctionnera pas puisque naturellement
+
+23
+00:01:49,000 --> 00:01:52,000
+ce n'est pas l'architecture qui est prise en charge par Virtual Box.
+
+24
+00:01:52,000 --> 00:01:58,000
+Du coup, ce qu'on peut faire c'est qu'on peut se rendre ici dans VirtualBox Holder build.
+
+25
+00:01:58,000 --> 00:02:01,000
+Alors bon, je sais pas pourquoi ça s'appelle Holder, c'est pas très grave, on clique sur ce lien,
+
+26
+00:02:01,000 --> 00:02:07,000
+on va ici sur la sur la partie 7.0, même si vous avez autre chose ensuite qui s'affiche.
+
+27
+00:02:07,000 --> 00:02:08,000
+Je crois en tout cas.
+
+28
+00:02:08,000 --> 00:02:13,000
+Mais de ce que j'ai compris, c'est pas la sept zéro douze, pas la sept zéro dix.
+
+29
+00:02:13,000 --> 00:02:19,000
+Et voyez que si je descends ici sur la sept zéro huit et bien il m'affiche Développeur preview pour
+
+30
+00:02:19,000 --> 00:02:22,000
+Mac OS, Arm64, M1 et M2.
+
+31
+00:02:22,000 --> 00:02:29,000
+Donc vous allez pouvoir cliquer sur ce lien là, télécharger ce fichier là et essayer de l'installer.
+
+32
+00:02:29,000 --> 00:02:34,000
+C'est du developer preview comme on le voit ici, c'est à dire que c'est en gros un bêta test.
+
+33
+00:02:34,000 --> 00:02:39,000
+C'est pas certain que ça fonctionne, mais toujours est il que au moins, l'équipe de VirtualBox a fait
+
+34
+00:02:39,000 --> 00:02:43,000
+l'effort de proposer ici une version pour M1 M2.
+
+35
+00:02:43,000 --> 00:02:46,000
+Vous voyez qu'elle a même d'ailleurs été elle aussi maintenue à jour.
+
+36
+00:02:46,000 --> 00:02:51,000
+Peut être que dans le futur, vous aurez une autre version qui s'affichera, j'en sais rien, mais en
+
+37
+00:02:51,000 --> 00:02:53,000
+tout cas c'est C'est possible.
+
+38
+00:02:54,000 --> 00:03:00,000
+Je vais vous montrer le reste de la vidéo que j'avais avant cette mise à jour à la suite.
+
+39
+00:03:00,000 --> 00:03:07,000
+Mais juste avant de terminer, et si jamais vous êtes sur M1 ou M2 et que ceci ne fonctionne pas, vous
+
+40
+00:03:07,000 --> 00:03:12,000
+avez des alternatives, notamment en parallèle de je sais pas de Apple je crois, mais en tout cas ça
+
+41
+00:03:12,000 --> 00:03:15,000
+fonctionne apparemment bien.
+
+42
+00:03:15,000 --> 00:03:18,000
+D'autres étudiants ont l'ont utilisé avec succès.
+
+43
+00:03:18,000 --> 00:03:21,000
+Vous voyez qu'il nous dit qu'on peut lancer un Windows sur Mac, on peut lancer Linux et également on
+
+44
+00:03:21,000 --> 00:03:23,000
+peut jouer à des jeux Windows, etc.
+
+45
+00:03:23,000 --> 00:03:28,000
+Le petit détail, c'est que Parallels, et vous voyez qu'il est d'ailleurs bien noté, il est payant,
+
+46
+00:03:28,000 --> 00:03:32,000
+mais je crois que vous avez une version d'essai de quatorze jours de mémoire, ce qui peut vous laisser
+
+47
+00:03:32,000 --> 00:03:38,000
+le temps, à la limite, de tester gratuitement son fonctionnement et peut être même de faire les manipulations
+
+48
+00:03:38,000 --> 00:03:39,000
+qu'on voit dans ce cours.
+
+49
+00:03:39,000 --> 00:03:46,000
+Sinon, autre alternative, c'est VMware Fusion qui lui aussi est payant mais en version gratuite.
+
+50
+00:03:46,000 --> 00:03:50,000
+Ici vous voyez que entièrement fonctionnel pendant 30 jours cette fois ci.
+
+51
+00:03:50,000 --> 00:03:55,000
+Donc si vous cumulez les deux, vous pouvez quand même atteindre un bon mois et demi d'apprentissage
+
+52
+00:03:55,000 --> 00:03:56,000
+gratuit si besoin.
+
+53
+00:03:56,000 --> 00:04:00,000
+Et c'est pareil, c'est à partir de Mac OS douze et versions ultérieures.
+
+54
+00:04:00,000 --> 00:04:06,000
+Donc normalement la prise en charge est aussi bonne par rapport à ces processeurs M1 M2.
+
+55
+00:04:06,000 --> 00:04:11,000
+Je vous donne encore une autre alternative que j'ai trouvée un peu plus récemment sur le site ZDNet
+
+56
+00:04:12,000 --> 00:04:17,000
+en anglais, qui montre donc une alternative avec le logiciel UTM.
+
+57
+00:04:18,000 --> 00:04:24,000
+Celui ci que vous pouvez aussi télécharger sur le Mac App Store qui coûte un peu moins cher on va dire
+
+58
+00:04:24,000 --> 00:04:31,000
+10 $ et qui permet aussi de faire ce type de virtualisation un peu moins bien noté que les autres,
+
+59
+00:04:31,000 --> 00:04:38,000
+mais quoi qu'il en soit, en l'installant, vous pouvez ensuite vous rendre sur le site dont on était
+
+60
+00:04:38,000 --> 00:04:45,000
+avant avec Windows également sur donc Kali, vous cliquez ici je crois sur ARM, ou plutôt vous descendez
+
+61
+00:04:45,000 --> 00:04:49,000
+jusqu'à le installer, je sais pas si j'arrive à l'afficher.
+
+62
+00:04:49,000 --> 00:04:50,000
+Voilà, c'est ici.
+
+63
+00:04:50,000 --> 00:04:56,000
+Donc ici le premier onglet et vous pouvez choisir 64 32 ou Apple silicone Arm64.
+
+64
+00:04:56,000 --> 00:04:59,000
+Donc ça, ça concerne les processeurs M1, M2, etc.
+
+65
+00:04:59,000 --> 00:05:04,000
+Et vous avez donc ici le installeur, le fichier ISO que vous pouvez télécharger là.
+
+66
+00:05:04,000 --> 00:05:09,000
+Lorsque vous avez téléchargé celui ci et une application de virtualisation comme celles qu'on a vues
+
+67
+00:05:10,000 --> 00:05:15,000
+comme UTM par exemple, et bien vous voyez, vous pouvez créer une nouvelle machine, vous pouvez lui
+
+68
+00:05:15,000 --> 00:05:16,000
+mettre aussi les options.
+
+69
+00:05:16,000 --> 00:05:21,000
+Ça je vous réfère à la vidéo pour l'installation avec VirtualBox, et là vous allez tout simplement
+
+70
+00:05:21,000 --> 00:05:25,000
+lancer le fichier ISO de Kali et puis l'installer manuellement.
+
+71
+00:05:25,000 --> 00:05:27,000
+Je vais en reparler à la fin de cette vidéo.
+
+72
+00:05:27,000 --> 00:05:32,000
+Je vais vous laisser en fait la vidéo que j'avais faite avant cette mise à jour où je vous montre comment
+
+73
+00:05:32,000 --> 00:05:41,000
+l'installer sur Mac OS Sierra je crois 10.12 de mémoire et je vous montre tous ces détails avec l'installation
+
+74
+00:05:41,000 --> 00:05:43,000
+vraiment comme si on mettait le cd de Kali qu'on a installé.
+
+75
+00:05:43,000 --> 00:05:47,000
+Tout ce tutoriel peut également vous guider si jamais vous le souhaitez.
+
+76
+00:05:47,000 --> 00:05:55,000
+C'est tout simplement How to install kali Linux on Apple Silicon Mac sur donc le site suivant.
+
+77
+00:05:55,000 --> 00:06:00,000
+Je vous laisse donc la vidéo et je vous souhaite bonne chance, mais je reste à votre disposition si
+
+78
+00:06:00,000 --> 00:06:04,000
+besoin, je vous propose de voir comment installer VirtualBox sur Mac OS.
+
+79
+00:06:04,000 --> 00:06:10,000
+Plus précisément, j'ai utilisé une machine virtuelle Mac OS 10.12 Sierra pour vous montrer comment
+
+80
+00:06:10,000 --> 00:06:10,000
+procéder.
+
+81
+00:06:12,000 --> 00:06:17,000
+Je m'excuse donc pour la taille de l'écran et j'espère que vous pourrez suivre les démarches sans encombre.
+
+82
+00:06:17,000 --> 00:06:22,000
+D'abord, vous devez vous rendre sur le site officiel de VirtualBox, puis télécharger la version pour
+
+83
+00:06:22,000 --> 00:06:23,000
+Mac OS.
+
+84
+00:06:23,000 --> 00:06:24,000
+Vous aurez un fichier.
+
+85
+00:06:24,000 --> 00:06:28,000
+DMG à lancer qui s'affiche sous forme de tutoriel d'installation.
+
+86
+00:06:28,000 --> 00:06:33,000
+Pour commencer, cliquez sur l'icône à l'étape numéro un ou faites un clic droit, puis ouvrir avec
+
+87
+00:06:33,000 --> 00:06:34,000
+installeur.
+
+88
+00:06:34,000 --> 00:06:36,000
+Le processus d'installation se lance.
+
+89
+00:06:36,000 --> 00:06:42,000
+S'il vous dit qu'une extension système a été bloquée, et bien pas de soucis, vous appuyez sur OK.
+
+90
+00:06:42,000 --> 00:06:44,000
+L'installation aura sûrement échouée.
+
+91
+00:06:44,000 --> 00:06:50,000
+Dans ce cas là, vous allez dans les préférences système dans sécurité et Vie privée et là vous cliquez
+
+92
+00:06:50,000 --> 00:06:52,000
+sur Halo ou Autoriser.
+
+93
+00:06:52,000 --> 00:06:56,000
+Et puis vous pouvez à nouveau fermer ceci et recommencer l'étape d'installation.
+
+94
+00:06:57,000 --> 00:07:02,000
+Une fois l'installation réussie, et bien vous aurez fait la première étape.
+
+95
+00:07:02,000 --> 00:07:03,000
+Donc ça, on peut conserver.
+
+96
+00:07:03,000 --> 00:07:08,000
+Vous pouvez passer à l'étape deux ici, cliquez sur le dossier Applications et vous pourrez normalement
+
+97
+00:07:08,000 --> 00:07:14,000
+retrouver l'icône de VirtualBox directement dans ce dossier chez moi et ici à la fin.
+
+98
+00:07:14,000 --> 00:07:18,000
+Et donc VirtualBox, vous pouvez double cliquer sur cette icône pour essayer de le lancer.
+
+99
+00:07:18,000 --> 00:07:20,000
+Et s'il se lance, c'est que c'est bon.
+
+100
+00:07:20,000 --> 00:07:24,000
+Vous avez réussi l'étape d'installation de VirtualBox sous Mac.
+
+101
+00:07:26,000 --> 00:07:30,000
+Ensuite, vous allez vous rendre sur le lien Offensive Security que je vous donne et qui est d'ailleurs
+
+102
+00:07:30,000 --> 00:07:31,000
+donné dans d'autres vidéos.
+
+103
+00:07:31,000 --> 00:07:38,000
+Pour l'installation sous Windows, n'oubliez pas l'onglet VirtualBox Image et cliquez ici sur Kali Linux
+
+104
+00:07:38,000 --> 00:07:43,000
+VirtualBox 64 bits puisque normalement les dernières versions de Mac sont 64 bits.
+
+105
+00:07:43,000 --> 00:07:49,000
+Donc prenez également cette version et puis attendez que le fichier se télécharge.
+
+106
+00:07:49,000 --> 00:07:53,000
+Une fois que c'est fait de retour dans VirtualBox, cliquez ici sur Importer.
+
+107
+00:07:54,000 --> 00:07:57,000
+Ici, vous avez la petite icône en forme de dossier avec une flèche verte.
+
+108
+00:07:57,000 --> 00:07:58,000
+Cliquez dessus.
+
+109
+00:07:58,000 --> 00:08:03,000
+Alors chez moi il était dans Téléchargements, donc là on va chercher le fichier hova zacali Linux téléchargé
+
+110
+00:08:03,000 --> 00:08:04,000
+précédemment.
+
+111
+00:08:04,000 --> 00:08:05,000
+On le donne ici.
+
+112
+00:08:05,000 --> 00:08:08,000
+Donc le chemin, tout est bon, On clique sur Continuer.
+
+113
+00:08:08,000 --> 00:08:12,000
+Là, vous avez, vous avez les informations que vous pourrez changer sur Kali, le dossier dans lequel
+
+114
+00:08:12,000 --> 00:08:13,000
+il se trouvera.
+
+115
+00:08:13,000 --> 00:08:16,000
+Vérifiez que vous avez assez de place sur votre Mac.
+
+116
+00:08:16,000 --> 00:08:18,000
+Cliquez ensuite sur Importer.
+
+117
+00:08:18,000 --> 00:08:19,000
+Ici, on accepte cela.
+
+118
+00:08:20,000 --> 00:08:22,000
+Et à présent on attend que l'import fini.
+
+119
+00:08:23,000 --> 00:08:27,000
+Donc si là il y a une erreur d'import, c'est sans doute que vous n'avez pas assez d'espace disque ou
+
+120
+00:08:27,000 --> 00:08:30,000
+que vous avez une erreur un peu plus générique par rapport au nom de fichier.
+
+121
+00:08:30,000 --> 00:08:34,000
+Donc il faut qu'il soit bien téléchargé, il faut qu'il soit valide, donc.
+
+122
+00:08:35,000 --> 00:08:38,000
+Et bien sûr qu'il ne soit pas renommé ou qu'il ne soit pas déplacé.
+
+123
+00:08:38,000 --> 00:08:42,000
+Maintenant que Kali est bien importée, vous voyez qu'on a tout qui est bon.
+
+124
+00:08:42,000 --> 00:08:44,000
+On va appuyer sur l'icône Configuration.
+
+125
+00:08:45,000 --> 00:08:45,000
+Et là.
+
+126
+00:08:45,000 --> 00:08:49,000
+Alors je vais rapidement me répéter par rapport à l'autre vidéo que vous pouvez utiliser aussi à présent,
+
+127
+00:08:49,000 --> 00:08:51,000
+parce que c'est les mêmes étapes.
+
+128
+00:08:51,000 --> 00:08:54,000
+Vous avez ici le nom d'utilisateur Kali Kali.
+
+129
+00:08:54,000 --> 00:08:57,000
+Dans ce système, vous pouvez bien sûr changer la mémoire vive si possible.
+
+130
+00:08:57,000 --> 00:09:01,000
+Ici je mets deux gigas, ça normalement laisse par défaut.
+
+131
+00:09:01,000 --> 00:09:04,000
+C'est bon ici, vous voyez que vous aurez sans doute ceci paramètres invalides détectés.
+
+132
+00:09:04,000 --> 00:09:05,000
+Là encore, c'est valide.
+
+133
+00:09:05,000 --> 00:09:07,000
+Peu importe le système que vous utilisez.
+
+134
+00:09:07,000 --> 00:09:09,000
+Enfin, c'est valide, c'est possible.
+
+135
+00:09:09,000 --> 00:09:13,000
+Vous voyez qu'ici j'ai pas USB et donc la virtualisation qui n'est pas activée.
+
+136
+00:09:13,000 --> 00:09:15,000
+Je vais commencer par page USB pour cela.
+
+137
+00:09:15,000 --> 00:09:18,000
+Pour le corriger, c'est assez simple, je vais tout fermer.
+
+138
+00:09:18,000 --> 00:09:23,000
+Je vais me rendre sur le site de VirtualBox et je vais installer le pack d'extension qui va me permettre
+
+139
+00:09:23,000 --> 00:09:25,000
+de résoudre ce premier problème.
+
+140
+00:09:28,000 --> 00:09:33,000
+Alors si jamais le problème de virtualisation est d'actualité sur votre système, tout dépendra en fait
+
+141
+00:09:33,000 --> 00:09:35,000
+de celui ci, de votre installation.
+
+142
+00:09:35,000 --> 00:09:37,000
+Malheureusement, c'est un peu pareil avec tous les systèmes.
+
+143
+00:09:37,000 --> 00:09:44,000
+Vous pouvez en fait vérifier en vous rendant soit ici dans Spotlight, vous tapez terminal, ou alors
+
+144
+00:09:44,000 --> 00:09:49,000
+vous vous rendez directement dans vos applications ou dans l'utilitaire.
+
+145
+00:09:49,000 --> 00:09:53,000
+J'aurais pu appuyer directement dessus Dossiers utilitaires et ici vous avez le terminal.
+
+146
+00:09:53,000 --> 00:09:55,000
+Dans le terminal, vous allez pouvoir taper les commandes.
+
+147
+00:09:55,000 --> 00:09:57,000
+Alors juste un petit peu, essayer de l'agrandir.
+
+148
+00:10:00,000 --> 00:10:02,000
+Un peu de mal sur la machine virtuelle, mais c'est pas bien grave.
+
+149
+00:10:02,000 --> 00:10:10,000
+Donc je vais taper sys ctl System Control et puis on va mettre par exemple tiret a pour tout afficher.
+
+150
+00:10:10,000 --> 00:10:20,000
+Ici vous allez remonter dans Machdep ici et plus précisément, vous allez chercher ensuite le CPU feature.
+
+151
+00:10:20,000 --> 00:10:21,000
+Donc c'est passé.
+
+152
+00:10:21,000 --> 00:10:22,000
+Voilà, c'est celui ci.
+
+153
+00:10:22,000 --> 00:10:30,000
+Vous allez chercher ceci machdep cpu feature et là vous devriez trouver normalement VM xpa VM pas mx
+
+154
+00:10:30,000 --> 00:10:31,000
+mais vmx.
+
+155
+00:10:31,000 --> 00:10:33,000
+Vous voyez qu'ici je ne l'ai pas.
+
+156
+00:10:33,000 --> 00:10:39,000
+Si vous l'avez vmx c'est bon, c'est que la virtualisation est activée si elle n'est pas activée malheureusement,
+
+157
+00:10:40,000 --> 00:10:46,000
+il va falloir chercher sur internet votre système, votre version de Mac et puis enable virtualisation
+
+158
+00:10:46,000 --> 00:10:51,000
+en anglais ou alors activer virtualisation Mac par exemple, Sierra, etc.
+
+159
+00:10:51,000 --> 00:10:55,000
+Là je ne sais pas d'avance vous dire ce qui est, ce qui va ou ce qui ne va pas, mais en tout cas,
+
+160
+00:10:55,000 --> 00:10:58,000
+vous devriez activer cette virtualisation.
+
+161
+00:10:58,000 --> 00:11:02,000
+Normalement c'est fait par défaut, vous devriez avoir vmx autres commandes, vous pouvez taper.
+
+162
+00:11:02,000 --> 00:11:09,000
+Alors ici je reprends en bas, je vais faire comme ceci Sysctl je vais taper directement kernel point.
+
+163
+00:11:11,000 --> 00:11:12,000
+H V.
+
+164
+00:11:14,000 --> 00:11:15,000
+Underscore.
+
+165
+00:11:15,000 --> 00:11:16,000
+Support.
+
+166
+00:11:17,000 --> 00:11:19,000
+Et là vous voyez qu'ici j'ai zéro c'est pareil.
+
+167
+00:11:19,000 --> 00:11:24,000
+Normalement, vous devriez avoir un par défaut pour le support de la virtualisation matérielle.
+
+168
+00:11:24,000 --> 00:11:28,000
+Si les deux commandes que je vous ai montré, vous avez vmx et vous avez un.
+
+169
+00:11:28,000 --> 00:11:31,000
+Et bien dans ce cas là, c'est bon, vous pourrez lancez Kalis Linux.
+
+170
+00:11:31,000 --> 00:11:38,000
+Sinon il faudra faire d'éventuelles manipulations supplémentaires pour pouvoir activer cette virtualisation.
+
+171
+00:11:40,000 --> 00:11:45,000
+Une fois que c'est bon, vous pouvez donc aller dans Configuration et continuer les autres configurations.
+
+172
+00:11:45,000 --> 00:11:47,000
+Vous voyez qu'ici à présent, il n'y a plus d'erreur dans System.
+
+173
+00:11:47,000 --> 00:11:49,000
+Donc ici on a déjà fait ça.
+
+174
+00:11:49,000 --> 00:11:54,000
+On va également aller dans Réseau, et puis ici on va mettre Mode d'accès par pont et dans Avancé,
+
+175
+00:11:54,000 --> 00:11:57,000
+on va mettre mode, promiscuité, Tout autoriser, c'est tout.
+
+176
+00:11:57,000 --> 00:12:01,000
+Normalement, vous pouvez bien sûr changer d'autres paramètres, vous vous rappelez vous ici la mémoire,
+
+177
+00:12:01,000 --> 00:12:01,000
+etc.
+
+178
+00:12:01,000 --> 00:12:04,000
+Si besoin et autrement, vous appuyez sur OK.
+
+179
+00:12:04,000 --> 00:12:09,000
+Et puis vous pouvez lancer la machine en cliquant ici directement sur Démarrer.
+
+180
+00:12:09,000 --> 00:12:11,000
+Je vais à présent vous laisser vous recopier.
+
+181
+00:12:11,000 --> 00:12:17,000
+En fait, l'ancienne partie de la vidéo qui montrait l'installation via le fichier ISO de Kali qui peut
+
+182
+00:12:17,000 --> 00:12:22,000
+servir en fait d'alternative si jamais l'installation actuelle ne fonctionne toujours pas et du moins
+
+183
+00:12:22,000 --> 00:12:24,000
+elle servira de ligne de conduite.
+
+184
+00:12:24,000 --> 00:12:27,000
+Si vous avez par exemple une plus vieille version sur votre système.
+
+185
+00:12:27,000 --> 00:12:30,000
+Vient maintenant l'étape de téléchargement de Kali Linux.
+
+186
+00:12:30,000 --> 00:12:36,000
+Le problème, du moins sur mon installation, c'est que contrairement à Windows, VirtualBox sur Mac
+
+187
+00:12:36,000 --> 00:12:40,000
+ne propose pas l'installation via le fichier OVA.
+
+188
+00:12:40,000 --> 00:12:44,000
+Si vous pouvez le faire, c'est parfait et dans ce cas, il vous reste à suivre les étapes de la vidéo
+
+189
+00:12:44,000 --> 00:12:46,000
+avec Windows.
+
+190
+00:12:46,000 --> 00:12:49,000
+Sinon, et bien il faut passer à l'installation classique de Kali.
+
+191
+00:12:49,000 --> 00:12:53,000
+Pour cela, on va d'abord télécharger le fichier iso sous Mac.
+
+192
+00:12:53,000 --> 00:12:58,000
+Si votre version est plutôt récente, vous devriez télécharger la version 64 bits, mais il est possible
+
+193
+00:12:58,000 --> 00:13:01,000
+que vous deviez finalement prendre la version 32 bits.
+
+194
+00:13:01,000 --> 00:13:02,000
+Dans le doute, téléchargez les deux.
+
+195
+00:13:03,000 --> 00:13:08,000
+Bien, passons à VirtualBox et cliquons sur New ou Nouvelle selon votre langue de l'interface.
+
+196
+00:13:08,000 --> 00:13:14,000
+Pour créer une nouvelle machine virtuelle, on lui donne le nom Kali Linux et les configurations devraient
+
+197
+00:13:14,000 --> 00:13:16,000
+automatiquement se mettre à jour.
+
+198
+00:13:16,000 --> 00:13:20,000
+On continue puis on affecte de la mémoire RAM à notre machine Kali.
+
+199
+00:13:20,000 --> 00:13:25,000
+Choisissez au moins 1024 mégas, donc un giga si possible, puis continuez.
+
+200
+00:13:25,000 --> 00:13:29,000
+On choisit ensuite de créer un disque virtuel maintenant et on continue.
+
+201
+00:13:29,000 --> 00:13:35,000
+On choisit VDI puis on continue, on choisit dynamiquement alloué et on continue encore.
+
+202
+00:13:36,000 --> 00:13:39,000
+Vient à présent l'espace disque de la machine virtuelle.
+
+203
+00:13:39,000 --> 00:13:46,000
+Ici aussi, je vous propose de voir large avec au moins 20 Go, si possible, en sachant que si ça plante
+
+204
+00:13:46,000 --> 00:13:50,000
+plus tard, c'est peut être dû à un manque de place au niveau du disque.
+
+205
+00:13:51,000 --> 00:13:53,000
+Nous arrivons au menu principal.
+
+206
+00:13:53,000 --> 00:13:56,000
+On va sélectionner la machine Kali, puis cliquer sur Configuration.
+
+207
+00:13:56,000 --> 00:14:02,000
+On se rend dans Stockage ou Storage, puis on clique sur controlleur IDE et puis on clique sur la petite
+
+208
+00:14:02,000 --> 00:14:05,000
+icône en forme de disque avec le plus vert.
+
+209
+00:14:05,000 --> 00:14:12,000
+On sélectionne le fichier ISO précédemment téléchargé le 64 bits de préférence, sinon on l'enlèvera
+
+210
+00:14:12,000 --> 00:14:13,000
+et on mettra le 32 bits.
+
+211
+00:14:13,000 --> 00:14:18,000
+Assurez vous également que l'extension du fichier soit bien iso et non pas download ou autre.
+
+212
+00:14:19,000 --> 00:14:26,000
+Et puis on clique également sur Network ou Réseau et on choisit le mode de connexion par Pons Bridge
+
+213
+00:14:26,000 --> 00:14:31,000
+Network en cliquant sur tout autoriser dans le petit menu avancé.
+
+214
+00:14:31,000 --> 00:14:34,000
+Bien, nous pouvons enfin démarrer la machine Kali.
+
+215
+00:14:34,000 --> 00:14:38,000
+A noter que le mode d'installation est sensiblement le même pour d'autres machines virtuelles.
+
+216
+00:14:38,000 --> 00:14:43,000
+Je vous propose à présent les démarches d'installation de Kali en me basant sur Windows car elles sont
+
+217
+00:14:43,000 --> 00:14:48,000
+exactement les mêmes que sous Mac et surtout car je ne peux pas installer une machine virtuelle dans
+
+218
+00:14:48,000 --> 00:14:52,000
+une machine virtuelle pour vous montrer, mais comme dit, ça ne changera rien du tout pour vous.
+
+219
+00:14:54,000 --> 00:14:57,000
+Il est donc l'heure de lancer et d'installer Kali Linux.
+
+220
+00:14:57,000 --> 00:15:02,000
+On va cliquer sur Démarrer et laisser VirtualBox le lancer en tant que machine virtuelle.
+
+221
+00:15:03,000 --> 00:15:04,000
+On arrive sur le menu d'installation.
+
+222
+00:15:04,000 --> 00:15:07,000
+Je vous propose de choisir graphical install.
+
+223
+00:15:07,000 --> 00:15:09,000
+Vous pouvez utiliser les flêches du clavier.
+
+224
+00:15:09,000 --> 00:15:15,000
+Pour ce faire, on va en fait installer Kali comme s'il n'y avait aucun autre système sur notre ordinateur.
+
+225
+00:15:15,000 --> 00:15:19,000
+En effet, Kali ne saura pas qu'il est dans une machine virtuelle.
+
+226
+00:15:19,000 --> 00:15:24,000
+Il ne propose pas non plus d'installer comme une machine virtuelle, car le but de la machine virtuelle
+
+227
+00:15:24,000 --> 00:15:26,000
+est justement d'émuler un vrai système.
+
+228
+00:15:26,000 --> 00:15:31,000
+Alors petite note, ça ne s'affiche pas à mon écran car j'utilise VirtualBox depuis quelques temps,
+
+229
+00:15:31,000 --> 00:15:36,000
+mais vous aurez probablement un message concernant l'intégration de la souris automatiquement.
+
+230
+00:15:36,000 --> 00:15:41,000
+En fait, cela permet de capturer dynamiquement le curseur dès qu'il passe dans la fenêtre de Kali.
+
+231
+00:15:41,000 --> 00:15:48,000
+Vous voyez que le curseur passe de ma machine Windows auth à Kali et change par conséquent d'affichage
+
+232
+00:15:48,000 --> 00:15:48,000
+et inversement.
+
+233
+00:15:48,000 --> 00:15:52,000
+Je peux sortir de Kali et récupérer ma souris Windows.
+
+234
+00:15:52,000 --> 00:15:57,000
+Si vous n'avez pas l'intégration automatique, vous devrez d'abord cliquer dans la fenêtre de la machine
+
+235
+00:15:57,000 --> 00:16:01,000
+virtuelle, puis utiliser Control ou Commande sur Mac.
+
+236
+00:16:02,000 --> 00:16:03,000
+Du côté droit du clavier.
+
+237
+00:16:03,000 --> 00:16:07,000
+Pour en sortir, la touche est indiquée en bas à droite de la fenêtre.
+
+238
+00:16:08,000 --> 00:16:11,000
+Alors on va sélectionner notre langue pour Kali, donc le français.
+
+239
+00:16:11,000 --> 00:16:16,000
+Il est possible que vous n'ayez maintenant pas exactement les mêmes étapes que moi.
+
+240
+00:16:16,000 --> 00:16:19,000
+Ici par exemple, on me dit que la traduction n'est pas complète.
+
+241
+00:16:19,000 --> 00:16:21,000
+Ce n'est pas un problème.
+
+242
+00:16:21,000 --> 00:16:23,000
+On va cliquer sur oui et continuer.
+
+243
+00:16:23,000 --> 00:16:25,000
+Le pays France.
+
+244
+00:16:25,000 --> 00:16:28,000
+La disposition du clavier français.
+
+245
+00:16:28,000 --> 00:16:31,000
+Ensuite, on doit choisir un nom de machine.
+
+246
+00:16:31,000 --> 00:16:36,000
+Je vous propose de mettre Kali pour avoir la même chose que moi, puis continuer le domaine.
+
+247
+00:16:36,000 --> 00:16:38,000
+On ne met rien puis continuer.
+
+248
+00:16:39,000 --> 00:16:44,000
+A présent, on doit définir un mot de passe super utilisateur pour la machine qui sera root.
+
+249
+00:16:44,000 --> 00:16:48,000
+Mettez celui de votre choix deux fois de suite, puis continuer.
+
+250
+00:16:48,000 --> 00:16:51,000
+Ensuite, on doit choisir une méthode de partitionnement.
+
+251
+00:16:51,000 --> 00:16:55,000
+Comme je le disais, Kali ne sait pas qu'il sera installé dans une machine virtuelle.
+
+252
+00:16:55,000 --> 00:17:00,000
+On va donc lui dire qu'on veut utiliser le disque entier et on continue.
+
+253
+00:17:00,000 --> 00:17:03,000
+On a notre disque dur VirtualBox défini plus tôt.
+
+254
+00:17:03,000 --> 00:17:07,000
+Très bien, Continuons tout dans une partition.
+
+255
+00:17:07,000 --> 00:17:09,000
+On continue, on applique les changements.
+
+256
+00:17:10,000 --> 00:17:11,000
+Kali s'installe.
+
+257
+00:17:11,000 --> 00:17:13,000
+J'accélère la vidéo.
+
+258
+00:17:13,000 --> 00:17:15,000
+Nous voilà la fin de l'installation.
+
+259
+00:17:15,000 --> 00:17:18,000
+On nous demande si l'on veut installer un miroir sur le réseau.
+
+260
+00:17:18,000 --> 00:17:21,000
+Dites oui pour que l'on puisse mettre à jour ensuite nos applications.
+
+261
+00:17:21,000 --> 00:17:26,000
+Dans Kali, le mandataire, on laisse vide et on continue.
+
+262
+00:17:29,000 --> 00:17:33,000
+On nous demande maintenant si l'on veut installer le programme de démarrage GRUB.
+
+263
+00:17:33,000 --> 00:17:37,000
+Il nous dit à nouveau que l'installation semble être le seul système d'exploitation.
+
+264
+00:17:37,000 --> 00:17:38,000
+C'est normal.
+
+265
+00:17:38,000 --> 00:17:40,000
+On sélectionne, oui, et on continue.
+
+266
+00:17:41,000 --> 00:17:47,000
+On choisit toujours notre périphérique, ici le disque dur virtuel et on continue.
+
+267
+00:17:47,000 --> 00:17:53,000
+Nous y voilà, L'installation est terminée et on est prêt à démarrer Kali Lorsqu'il redémarre, on tombera
+
+268
+00:17:53,000 --> 00:17:54,000
+sur ce grub.
+
+269
+00:17:55,000 --> 00:17:58,000
+Qui nous propose de démarrer Kali, tout simplement.
+
+270
+00:17:58,000 --> 00:18:01,000
+On n'a même pas besoin de toucher à quoi que ce soit, il le démarre automatiquement.
+

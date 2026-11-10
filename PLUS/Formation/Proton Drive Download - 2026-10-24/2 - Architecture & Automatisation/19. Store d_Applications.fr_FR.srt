@@ -1,0 +1,230 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.440
+Alors on vient de voir ici les MCP, dans la logique maintenant il y a ce qu'on appelle les
+
+2
+00:00:05.440 --> 00:00:10.520
+plugins. Donc les plugins c'est vraiment un store d'applications comme votre App Store,
+
+3
+00:00:10.520 --> 00:00:17.040
+votre Android Store, etc. On vient de voir le MCP qui demande un petit peu de config,
+
+4
+00:00:17.040 --> 00:00:23.319
+les plugins quant à eux ça va être des versions en fait d'applications qui vont pouvoir être
+
+5
+00:00:23.319 --> 00:00:27.719
+installées en un clic. C'est comme je vous le disais un store d'applications, il existe des
+
+6
+00:00:27.719 --> 00:00:32.639
+plugins tout à fait utilisables pour l'analyse de données. Au lieu de configurer votre propre
+
+7
+00:00:32.639 --> 00:00:37.439
+prise pour Excel, vous installez tout simplement un plugin qui va s'appeler Data Analysis qui va
+
+8
+00:00:37.439 --> 00:00:42.360
+déjà contenir tout ce qu'il faut, lecture d'Excel, création graphique, calcul statistique. Voilà c'est
+
+9
+00:00:42.360 --> 00:00:48.919
+une solution qui est déjà clé en main disponible dans Cloud. Donc on va revenir dans Cloud. Vous
+
+10
+00:00:48.919 --> 00:00:58.279
+allez retrouver ici les petits plugins. Alors le petit plus ici, connecteur, gérer, ajouter des
+
+11
+00:00:58.279 --> 00:01:04.400
+connecteurs ici, plugin. Et là vous allez retrouver justement aujourd'hui ce qui existe. Alors là c'est
+
+12
+00:01:04.400 --> 00:01:10.599
+Anthropy qui est partenaire, vous allez retrouver d'autres des choses qui sont, alors je ne crois
+
+13
+00:01:10.599 --> 00:01:16.519
+pas que tout est là, par exemple si j'ai Data ici, donc en fait si voilà. Donc là vous allez
+
+14
+00:01:16.519 --> 00:01:19.879
+retrouver en fait ce qui existe aujourd'hui, Data. Donc vous allez voir ici, si je clique
+
+15
+00:01:19.879 --> 00:01:26.160
+dessus, écrire du SQL, explorer dataset, générer des dashboards, des visualisations, etc.
+
+16
+00:01:26.160 --> 00:01:30.319
+Ce qu'il faut vraiment comprendre c'est que ces plugins vont vous permettre d'ajouter des couches
+
+17
+00:01:30.319 --> 00:01:36.680
+d'intelligence spécialisées dans certains domaines. Là il va vraiment avoir une casquette, donc Cloud
+
+18
+00:01:36.680 --> 00:01:41.599
+on va lui donner une casquette de Data Analyst et non plus de juste codeur. Ça va vraiment devenir
+
+19
+00:01:41.760 --> 00:01:47.599
+un analyse de données qui sait manipuler mon fichier Excel sans que j'ai vraiment rien à faire,
+
+20
+00:01:47.599 --> 00:01:53.839
+sauf lui donner des prompts. Par exemple si je clique sur installer ici, voilà. Là vous allez
+
+21
+00:01:53.839 --> 00:01:59.639
+avoir les compétences, slash ici analyse, build dashboard, data visualisation, plein de choses
+
+22
+00:01:59.639 --> 00:02:05.879
+ici. Des connecteurs avec des bases de données, donc ici Snowflake, Databricks, etc. Donc par
+
+23
+00:02:05.879 --> 00:02:13.279
+exemple si j'utilise ici, alors est-ce qu'on peut mettre ça, parce que là j'ai des onglets qui font
+
+24
+00:02:13.279 --> 00:02:19.080
+un peu n'importe quoi, enfin des onglets un peu, je sais pas comment il va gérer ça dans mon fichier,
+
+25
+00:02:19.080 --> 00:02:25.759
+donc par exemple si je lui mets, hop. Alors sinon il y a une commande, soit vous passez par là,
+
+26
+00:02:25.759 --> 00:02:30.399
+soit vous utilisez une commande directement dans le terminal de Cloud, Cloud plugin install. Alors
+
+27
+00:02:30.399 --> 00:02:34.759
+on va voir ce qu'il va nous proposer ici si je mets data tools, peut-être qu'il va me dire que
+
+28
+00:02:34.759 --> 00:02:40.759
+j'ai déjà installé, en tout cas vous pouvez le faire par là aussi. Alors ok, donc qu'est-ce qu'il
+
+29
+00:02:40.759 --> 00:02:52.759
+met ici, la commande n'existe pas, ce qui existe à la place, mcp server, donc ok, skills. Non,
+
+30
+00:02:52.759 --> 00:02:57.759
+bah là du coup, là c'est bon, en fait on a installé le plugin, on va pouvoir utiliser,
+
+31
+00:02:57.759 --> 00:03:07.759
+alors dashboard, alors là je vais pouvoir utiliser des instructions disponibles. Alors
+
+32
+00:03:07.759 --> 00:03:15.759
+si je fais connecteur, j'ai pas tout en tête, alors je vais revenir en arrière, donc terminal,
+
+33
+00:03:15.759 --> 00:03:24.399
+connecteur ici, ajouter, donc si je reviens dans data, on va retrouver différentes commandes,
+
+34
+00:03:24.559 --> 00:03:30.399
+par exemple, qu'est-ce que j'ai, explore data, pour utiliser explore data par exemple,
+
+35
+00:03:30.399 --> 00:03:46.479
+donc si je mets explore-data sur mon fichier base.xlsx dans download, là on va voir ce qu'il
+
+36
+00:03:46.479 --> 00:03:54.720
+nous fait, alors sur mon fichier arguments, on va changer, on va lui mettre par exemple,
+
+37
+00:03:54.720 --> 00:04:10.399
+regarde mon fichier base.xlsx et fais-moi une analyse des deux premiers onglets,
+
+38
+00:04:10.399 --> 00:04:20.239
+j'appuie ici sur entrer, on voit ici, donc là il est en train d'importer différents éléments de
+
+39
+00:04:20.239 --> 00:04:28.359
+Python, donc via Python il importe justement les onglets en question, alors là par contre il a
+
+40
+00:04:28.359 --> 00:04:34.040
+importé 3, j'ai dit 2 je crois, ouais j'ai dit 2, on va voir ici, ok, donc là il est en train
+
+41
+00:04:34.079 --> 00:04:41.799
+d'analyser, donc toutes les cellules vides et les cellules non-vides ici, et nous voilà donc avec
+
+42
+00:04:41.799 --> 00:04:48.000
+l'analyse des deux premiers onglets, donc feuille 18 avec des données très partielles, voilà une
+
+43
+00:04:48.000 --> 00:04:54.200
+seule ligne de données ici, feuille 35, données produites, donc on va retrouver ici des produits
+
+44
+00:04:54.200 --> 00:04:58.880
+avec mon chiffre d'affaires, observations, chiffre d'affaires, produits, la colonne,
+
+45
+00:04:59.279 --> 00:05:05.079
+là il nous a déjà fait quelques observations ici. Donc pour résumer ici, entre ce qu'on a utilisé
+
+46
+00:05:05.079 --> 00:05:11.160
+auparavant, à savoir le mcp pour installer et connecter Cloud ici, donc notre terminal à notre
+
+47
+00:05:11.160 --> 00:05:17.760
+fichier Excel, ça va être ici le câble qui relie justement Cloud à notre ordinateur, et le plugin,
+
+48
+00:05:17.760 --> 00:05:22.600
+ça va être vraiment, on peut le voir comme une calculatrice en fait que Cloud va utiliser,
+
+49
+00:05:22.600 --> 00:05:28.079
+d'autres éléments que Cloud va avoir en tête pour traiter les données justement qui vont
+
+50
+00:05:28.079 --> 00:05:37.320
+passer par le câble donc de Cloud à mon fichier. Donc bien entendu là c'est pas la seule chose que
+
+51
+00:05:37.320 --> 00:05:42.679
+Cloud peut faire, il ne fait pas que de l'analyse de données ici avec des plugins, ici si je clique
+
+52
+00:05:42.679 --> 00:05:48.000
+sur ajouter un plugin, on va retrouver des choses qui concernent la productivité, le design, le
+
+53
+00:05:48.000 --> 00:05:53.799
+marketing, la finance ici, plein de choses, et vous avez le détail ensuite, alors par exemple si
+
+54
+00:05:53.799 --> 00:06:03.600
+je clique ici sur finance, alors Streamline ici, vous allez avoir donc un plugin qui est prêt
+
+55
+00:06:03.600 --> 00:06:10.079
+justement pour tout ce qui est analyse financier, donc d'état financier ici, de lecture je pense,
+
+56
+00:06:10.079 --> 00:06:15.799
+de compte financier etc. Voilà donc c'est plein de choses qui sont déjà prêtes en fait dans ces
+
+57
+00:06:15.799 --> 00:06:19.720
+plugins qui nous sont proposés par Cloud ici.
+

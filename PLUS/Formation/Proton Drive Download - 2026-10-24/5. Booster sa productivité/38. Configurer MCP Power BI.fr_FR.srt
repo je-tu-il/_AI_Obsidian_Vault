@@ -1,0 +1,158 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.480
+Alors dans cette vidéo on va faire quelque chose qui semblait impossible il y a déjà quelques mois.
+
+2
+00:00:06.480 --> 00:00:13.439
+On va donner à Cloud le contrôle total de nos fichiers Power BI. Donc on va pas juste lui
+
+3
+00:00:13.439 --> 00:00:17.600
+demander d'écrire du code, on va lui demander de manipuler notre modèle, importer des fichiers,
+
+4
+00:00:17.600 --> 00:00:23.520
+créer des mesures et lier des tables à notre place. Donc déjà première chose je suis sur
+
+5
+00:00:23.520 --> 00:00:31.079
+le site Visual Studio Code. C'est un outil à disposition, gratuit, disponible par Microsoft.
+
+6
+00:00:31.079 --> 00:00:36.080
+On va devoir passer par là pour faire une sorte de passerelle entre notre Cloud et notre Power
+
+7
+00:00:36.080 --> 00:00:41.319
+BI. Donc je vous laisse ici installer l'outil pour les personnes qui n'ont pas actuellement Visual
+
+8
+00:00:41.319 --> 00:00:46.400
+Studio Code et on se retrouve tout de suite ensuite dans l'interface de Visual Studio Code.
+
+9
+00:00:46.400 --> 00:00:53.880
+Alors nous y voilà dans l'interface de Visual Studio Code. Je vais passer ici la présentation
+
+10
+00:00:53.880 --> 00:01:01.000
+de l'interface. Nous on va aller directe droite au but, à gauche ici dans le panel des rubans,
+
+11
+00:01:01.000 --> 00:01:07.599
+on a le petit onglet extensions et ici, j'avais déjà écrit Power BI, on va retrouver des
+
+12
+00:01:07.599 --> 00:01:12.760
+extensions que nous allons pouvoir installer. Donc l'extension officielle est celle-ci. Vous
+
+13
+00:01:12.760 --> 00:01:17.279
+allez voir écrit Microsoft, donc les autres je les connais pas. C'est des extensions qui sont
+
+14
+00:01:17.279 --> 00:01:22.680
+peut-être sympas aussi. Là je sais pas ce que c'est celle-ci, mais en tout cas la version officielle
+
+15
+00:01:22.680 --> 00:01:30.080
+c'est celle inscrite ici avec le petit Microsoft. Et c'est cette extension qui va nous permettre
+
+16
+00:01:30.080 --> 00:01:37.599
+justement d'utiliser Power BI dans Cloud pour donner des instructions directement via des
+
+17
+00:01:37.599 --> 00:01:44.360
+prompts. Donc en fait cette extension va tout simplement permettre à Cloud de comprendre ce
+
+18
+00:01:44.360 --> 00:01:51.919
+qu'est un fichier .pbx, ix pardon. Avant c'était quasiment impossible, on utilisait un petit peu
+
+19
+00:01:51.919 --> 00:01:58.000
+des scripts Python, mais globalement c'était un peu fastidieux. Là vous allez voir que ça va vous
+
+20
+00:01:58.000 --> 00:02:08.800
+changer la manipulation dans Power BI. Donc je vous laisse ici cliquer sur install, on va attendre
+
+21
+00:02:08.800 --> 00:02:15.039
+ici que ça s'installe. Donc c'est assez rapide, vous voyez on a un petit message Power BI mcp
+
+22
+00:02:15.039 --> 00:02:24.080
+server registered successfully. Donc là c'est bon. Donc l'idée maintenant c'est de relier Cloud
+
+23
+00:02:24.119 --> 00:02:29.960
+Code avec cette installation que nous voulons d'installer. Actuellement Cloud Code ne le sait
+
+24
+00:02:29.960 --> 00:02:35.919
+pas encore, n'a pas connaissance de cette extension. Il va falloir qu'on lui donne l'adresse de ce
+
+25
+00:02:35.919 --> 00:02:41.279
+nouvel outil pour que l'on puisse s'en servir ensuite. C'est ce qu'on appelle ici configurer
+
+26
+00:02:41.279 --> 00:02:51.399
+le serveur mcp. Alors là je suis sur Cloud Code version ordinateur, donc version desktop. Je vais
+
+27
+00:02:51.399 --> 00:02:59.199
+juste retourner sur la page de Visual Studio, vous allez avoir en fait le détail ici, get started,
+
+28
+00:02:59.199 --> 00:03:03.600
+voilà. You must connect to a Power BI semantic model. Donc là vous allez avoir un petit peu le
+
+29
+00:03:03.600 --> 00:03:09.600
+détail, c'est ce qu'on va faire. Pour Power BI desktop, ici pour les modèles sémantiques dans
+
+30
+00:03:09.600 --> 00:03:17.960
+fabrique, et ici pour Power BI project file. Vous avez des indications ici, alors je sais pas ce
+
+31
+00:03:18.000 --> 00:03:22.639
+qu'il y a d'autre ici, sécurité, data, voilà. En tout cas vous avez des explications ici directement
+
+32
+00:03:22.639 --> 00:03:28.520
+sur la page de l'extension. Alors j'ai maintenant ouvert un fichier Power BI, donc là peu importe le
+
+33
+00:03:28.520 --> 00:03:33.960
+fichier. Moi j'ai pris un fichier test avec une petite base de données importée depuis Excel,
+
+34
+00:03:33.960 --> 00:03:41.240
+donc je l'ai appelé test cloud je crois. Donc vous allez avoir besoin du nom du fichier
+
+35
+00:03:41.240 --> 00:03:49.960
+.pbx et on se retrouve directement depuis cloud. Donc c'est là qu'on va utiliser un prompt classique,
+
+36
+00:03:49.960 --> 00:04:03.320
+donc utilise ton mcp pour te connecter. Alors là dans cloud desktop, vous allez sélectionner le
+
+37
+00:04:03.320 --> 00:04:10.240
+dossier, donc de toute façon il va vous le demander. Donc pour te connecter ici à, alors
+
+38
+00:04:10.240 --> 00:04:18.519
+entre apostrophe ici, donc moi mon fichier il s'appelle, je vais le reprendre, test cloud,
+
+39
+00:04:18.519 --> 00:04:31.440
+alors si je mets test cloud .pbx, donc là je ferme l'apostrophe dans Power BI Desktop.
+

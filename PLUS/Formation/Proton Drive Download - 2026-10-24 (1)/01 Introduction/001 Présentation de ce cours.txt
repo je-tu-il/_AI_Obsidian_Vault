@@ -1,0 +1,40 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 001 Présentation de ce cours.mp4
+# Généré le : 2026-10-26 16:22:13 via Faster-Whisper (base)
+# Durée audio : 02:36 | Langue : fr (1.00)
+======================================================================
+
+[00:02 -> 00:10] Bonjour, bienvenue dans ce cours et félicitations pour votre choix d'apprendre la cyber-sécurité.
+[00:10 -> 00:16] Je suis Michel, votre formateur, et je suis on peut plus ravi de vous compter parmi nous aujourd'hui.
+[00:16 -> 00:20] Je tiens vraiment et personnellement à vous souhaiter la bienvenue dans ce cours,
+[00:20 -> 00:25] et à vous remercier pour votre intérêt envers le domaine qui pourrait changer votre vie.
+[00:25 -> 00:28] Vous allez voir que ce cours n'est pas n'importe quel cours,
+[00:28 -> 00:37] celui-ci donne des connaissances aussi mystérieuses, cutiles et qui peuvent littéralement changer le monde numérique de demain.
+[00:37 -> 00:43] J'écris ce cours pour toutes celles et ceux qui ont enfin envie de savoir et d'apprendre la cyber-sécurité
+[00:43 -> 00:45] dans les détails techniques.
+[00:45 -> 00:54] Ce cours est composé de plusieurs grandes sessions ou modules comportant des vidéos, des cuises, des exercices, des challenges,
+[00:54 -> 00:57] et des ressources additionnelles pour aller encore plus loin.
+[00:57 -> 01:02] Ce cours a été spécialement conçu pour apprendre de la manière la plus souple qu'il soit
+[01:02 -> 01:06] avec des parties théoriques mais aussi des parties pratiques.
+[01:06 -> 01:10] Tout d'abord, vous allez apprendre à bien démarrer dans la cyber-sécurité informatique.
+[01:10 -> 01:13] On parlera des accueurs et des bases du hacking éthique.
+[01:13 -> 01:17] Puis, vous mettez en place vos propres machines virtuelles de test,
+[01:17 -> 01:24] ou alors vous utiliserez des machines déjà préconçues dans le cloud pour vous entraîner et pratiquer sans rien casser,
+[01:24 -> 01:26] voir sans rien installer.
+[01:26 -> 01:31] Cela ne permettra de voir et de comprendre les principales phases d'un test d'intrusions
+[01:31 -> 01:36] en commençant par la reconnaissance jusqu'à l'accès à un système ciblé.
+[01:36 -> 01:39] On passe bien sûr par le scanning web et réseau.
+[01:39 -> 01:44] On parleur ensuite d'une partie très importante sur l'ingénierie sociale.
+[01:44 -> 01:50] Vous prendrez connaissance de plusieurs techniques jouant sur vos émotions et la psychologie pour vous pirater.
+[01:51 -> 01:58] Après cela, vous obtiendrez des détails plus pratiques sur les files web avec un exemple de sites vulnérables à télécharger.
+[01:58 -> 02:04] On parlera ensuite des files réseaux et des logiciels malveillants avec plein de surprises en vue.
+[02:04 -> 02:05] J'en ai encore froid dans le dos.
+[02:05 -> 02:10] Tout cela vous concerne peu importe que vous soyez étudiants, salariés, particuliers,
+[02:10 -> 02:12] retraités ou même indépendants.
+[02:12 -> 02:18] Vous apprendrez bien entendu systématiquement à vous protéger contre toutes ces cyberattacks.
+[02:18 -> 02:23] Les cussènes quand à eux, vous aideront à vérifier vos connaissances alors ne les manquer pas.
+[02:23 -> 02:29] Je vous invite dès maintenant à visionner la vidéo suivante pour savoir ce que vous allez faire concrètement dans ce cours.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Bonjour, bienvenue dans ce cours et félicitations pour votre choix d'apprendre la cyber-sécurité. Je suis Michel, votre formateur, et je suis on peut plus ravi de vous compter parmi nous aujourd'hui. Je tiens vraiment et personnellement à vous souhaiter la bienvenue dans ce cours, et à vous remercier pour votre intérêt envers le domaine qui pourrait changer votre vie. Vous allez voir que ce cours n'est pas n'importe quel cours, celui-ci donne des connaissances aussi mystérieuses, cutiles et qui peuvent littéralement changer le monde numérique de demain. J'écris ce cours pour toutes celles et ceux qui ont enfin envie de savoir et d'apprendre la cyber-sécurité dans les détails techniques. Ce cours est composé de plusieurs grandes sessions ou modules comportant des vidéos, des cuises, des exercices, des challenges, et des ressources additionnelles pour aller encore plus loin. Ce cours a été spécialement conçu pour apprendre de la manière la plus souple qu'il soit avec des parties théoriques mais aussi des parties pratiques. Tout d'abord, vous allez apprendre à bien démarrer dans la cyber-sécurité informatique. On parlera des accueurs et des bases du hacking éthique. Puis, vous mettez en place vos propres machines virtuelles de test, ou alors vous utiliserez des machines déjà préconçues dans le cloud pour vous entraîner et pratiquer sans rien casser, voir sans rien installer. Cela ne permettra de voir et de comprendre les principales phases d'un test d'intrusions en commençant par la reconnaissance jusqu'à l'accès à un système ciblé. On passe bien sûr par le scanning web et réseau. On parleur ensuite d'une partie très importante sur l'ingénierie sociale. Vous prendrez connaissance de plusieurs techniques jouant sur vos émotions et la psychologie pour vous pirater. Après cela, vous obtiendrez des détails plus pratiques sur les files web avec un exemple de sites vulnérables à télécharger. On parlera ensuite des files réseaux et des logiciels malveillants avec plein de surprises en vue. J'en ai encore froid dans le dos. Tout cela vous concerne peu importe que vous soyez étudiants, salariés, particuliers, retraités ou même indépendants. Vous apprendrez bien entendu systématiquement à vous protéger contre toutes ces cyberattacks. Les cussènes quand à eux, vous aideront à vérifier vos connaissances alors ne les manquer pas. Je vous invite dès maintenant à visionner la vidéo suivante pour savoir ce que vous allez faire concrètement dans ce cours.

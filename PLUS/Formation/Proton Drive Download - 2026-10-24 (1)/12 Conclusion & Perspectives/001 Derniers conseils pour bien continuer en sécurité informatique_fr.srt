@@ -1,0 +1,108 @@
+1
+00:00:00,000 --> 00:00:01,000
+Pourquoi?
+
+2
+00:00:02,000 --> 00:00:05,000
+Vous êtes arrivé à la fin de ce court vidéo?
+
+3
+00:00:05,000 --> 00:00:10,000
+Je vous remercie sincèrement de l'avoir suivi jusqu'au bout et j'espère qu'il vous a plu.
+
+4
+00:00:10,000 --> 00:00:15,000
+Vous avez constaté qu'il existe beaucoup d'outils automatisés pour chercher de façon très rapide et
+
+5
+00:00:15,000 --> 00:00:20,000
+très efficace tout type d'informations et de vulnérabilités dans nos systèmes.
+
+6
+00:00:20,000 --> 00:00:25,000
+Notre but en tant qu'acteur éthique, c'est d'utiliser ces mêmes outils sur nos propres systèmes ou
+
+7
+00:00:25,000 --> 00:00:28,000
+ceux de nos clients avant que les pirates ne le fassent.
+
+8
+00:00:29,000 --> 00:00:34,000
+Ces outils sont certes très pratiques dans le cadre de tests d'intrusion, mais les pirates jouent encore
+
+9
+00:00:34,000 --> 00:00:39,000
+et surtout sur nos émotions et sur notre propre comportement pour nous pirater.
+
+10
+00:00:39,000 --> 00:00:44,000
+La faille humaine reste ainsi la faille numéro un en sécurité informatique et un utilisateur méfiant
+
+11
+00:00:44,000 --> 00:00:47,000
+et sensibilisé vaut plus que 1000 outils.
+
+12
+00:00:47,000 --> 00:00:53,000
+Cela passe notamment par la sensibilisation et l'assimilation de tous les concepts vus dans ce cours.
+
+13
+00:00:53,000 --> 00:00:56,000
+Mais attendez, votre apprentissage ne fait pourtant que de commencer.
+
+14
+00:00:57,000 --> 00:01:01,000
+Rassurons nous, tout le monde apprend en fait pendant toute la vie en cyber sécurité.
+
+15
+00:01:01,000 --> 00:01:04,000
+C'est cela qui rend le domaine si dynamique et palpitant.
+
+16
+00:01:04,000 --> 00:01:09,000
+Vous avez à présent toutes les bases pour continuer dans ce domaine et mes conseils pour continuer sont
+
+17
+00:01:09,000 --> 00:01:15,000
+simples continuer d'approfondir vos connaissances dans les domaines de vos choix en creusant les sujets
+
+18
+00:01:15,000 --> 00:01:19,000
+qui vous intéressent et surtout pratiquer le plus possible.
+
+19
+00:01:19,000 --> 00:01:23,000
+Vous savez comment mettre en place un environnement virtuel à présent, alors servez vous en.
+
+20
+00:01:23,000 --> 00:01:28,000
+Cela vous permettra éventuellement de passer ensuite un diplôme ou une certification pour approuver
+
+21
+00:01:28,000 --> 00:01:30,000
+officiellement vos compétences.
+
+22
+00:01:30,000 --> 00:01:34,000
+Ne vous découragez jamais, vous pouvez atteindre vos buts les plus fous.
+
+23
+00:01:34,000 --> 00:01:38,000
+J'en apprends moi même tous les jours, même en ayant commencé il y a plus de dix ans.
+
+24
+00:01:38,000 --> 00:01:41,000
+Alors continuez sur votre lancée et vous irez très loin.
+
+25
+00:01:41,000 --> 00:01:42,000
+C'est tout ce que je vous souhaite.
+
+26
+00:01:42,000 --> 00:01:48,000
+Excellente continuation à vous et au plaisir de vous retrouver pour un nouveau cours de cybersécurité.
+
+27
+00:01:51,000 --> 00:01:51,000
+Tous.
+

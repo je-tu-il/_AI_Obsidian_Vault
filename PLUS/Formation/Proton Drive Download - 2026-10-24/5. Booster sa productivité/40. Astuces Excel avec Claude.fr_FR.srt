@@ -1,0 +1,298 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.880
+Alors on se retrouve tout de suite dans un fichier Excel. Donc on va intégrer Cloud donc à notre
+
+2
+00:00:05.880 --> 00:00:10.359
+environnement Excel. Aujourd'hui donc on a une extension officielle pour Excel, il va falloir
+
+3
+00:00:10.359 --> 00:00:16.799
+par contre un Cloud avec abonnement il me semble. On va voir que c'est vraiment très efficace pour
+
+4
+00:00:16.799 --> 00:00:21.319
+tout ce qui est finance et analyse de données. Globalement pour les personnes qui ont déjà
+
+5
+00:00:21.319 --> 00:00:28.120
+utilisé Copilot dans Excel, vous avez peut-être pu trouver certaines limites, mais avec Cloud je
+
+6
+00:00:28.120 --> 00:00:35.000
+trouve que c'est beaucoup plus puissant que Copilot. Donc je vais vous montrer comment
+
+7
+00:00:35.000 --> 00:00:40.159
+intégrer Cloud de A à Z, comment transformer une base de données brute ici. Donc là on est
+
+8
+00:00:40.159 --> 00:00:47.720
+vraiment sur quelque chose de brut, en un modèle, en un reporting, en un modèle financier. Et on va
+
+9
+00:00:47.720 --> 00:00:54.319
+voir tout ça justement ensemble. Donc pour installer Ladin dans Excel c'est très simple.
+
+10
+00:00:54.319 --> 00:01:01.200
+Donc vous vous connectez en bas, vous vous rendez tout simplement ici dans compléments,
+
+11
+00:01:01.200 --> 00:01:09.760
+donc dans le ruban accueil, et on va taper ici Cloud. On va pouvoir ajouter Cloud. Donc ici vous
+
+12
+00:01:09.760 --> 00:01:16.400
+allez devoir vous connecter, donc login to Cloud, et vous allez être redirigé sur une page. Vous
+
+13
+00:01:16.400 --> 00:01:25.879
+autorisez ici la connexion, alors copie, ok. Donc là on a un code qui a été généré, et on a donc
+
+14
+00:01:25.879 --> 00:01:30.879
+maintenant Cloud qui est connecté directement à notre Excel. Alors voilà, donc là il nous
+
+15
+00:01:30.879 --> 00:01:36.760
+présente des façons dont il pourra nous aider. Sélectionner des cellules, les modifier, créer
+
+16
+00:01:36.760 --> 00:01:42.440
+des modèles financiers, nettoyer nos données. Donc on va pouvoir cliquer sur next. Alors là
+
+17
+00:01:42.440 --> 00:01:50.319
+si je mets par exemple finance, on va mettre ici, alors next, alors peu importe, vous mettez ce que
+
+18
+00:01:50.319 --> 00:02:05.239
+vous souhaitez. Alors je vais plutôt mettre en, alors data science ici, next, skip, hop, on va
+
+19
+00:02:05.239 --> 00:02:11.039
+mettre skip, ok, ok, et voilà. Et là on se retrouve maintenant dans Cloud connecté avec votre compte.
+
+20
+00:02:11.160 --> 00:02:19.679
+Donc là on est toujours sur une version bêta, mais on est quand même sur quelque chose qui est
+
+21
+00:02:19.679 --> 00:02:28.119
+très fonctionnel et qui marche très bien. Donc vous pouvez choisir votre modèle, Opus ou Sonnet.
+
+22
+00:02:28.119 --> 00:02:32.199
+Là on n'est vraiment que sur les modèles qui sont disponibles sur la version payante, à savoir que
+
+23
+00:02:32.199 --> 00:02:36.960
+Opus consomme beaucoup plus de tokens, donc je vous conseille d'utiliser Sonnet qui est déjà très
+
+24
+00:02:37.000 --> 00:02:44.639
+bien pour l'analyse de données et le code, et ça va amplement suffire. Vous avez ici des paramètres,
+
+25
+00:02:44.639 --> 00:02:51.199
+en fait des instructions, que Cloud vous propose, slash audit pour auditer tout notre fichier,
+
+26
+00:02:51.199 --> 00:02:58.839
+dcf model, clean data, etc. Donc on va pouvoir lui demander ici certaines choses, donc par exemple
+
+27
+00:02:58.839 --> 00:03:03.880
+ici on va pouvoir lui demander, alors moi ce que j'ai en produit ici, j'ai des quantités, j'ai un
+
+28
+00:03:03.880 --> 00:03:11.800
+chiffre d'affaires, j'ai des produits, tout simplement ici, alors crée-moi dans un nouvel
+
+29
+00:03:11.800 --> 00:03:23.119
+onglet la somme du chiffre d'affaires, et je vais mettre ici par produit. Donc personnellement je
+
+30
+00:03:23.119 --> 00:03:29.919
+trouve que Cloud est beaucoup plus intéressant et puissant qu'un copilot, après chacun fera
+
+31
+00:03:29.919 --> 00:03:36.479
+son avis, mais je trouve qu'il fonctionne beaucoup mieux, il est beaucoup plus rapide. Là
+
+32
+00:03:36.479 --> 00:03:41.520
+l'onglet est créé, donc on va voir en direct maintenant les différentes modifications, vous voyez
+
+33
+00:03:41.520 --> 00:03:48.440
+ici, donc chiffre d'affaires par produit, on a nos produits, et voilà notre résultat. Je vais juste
+
+34
+00:03:48.440 --> 00:03:54.240
+enlever ici le quadrillage avec le total, donc il l'a fait vraiment en 30 secondes. Bon là on est sur
+
+35
+00:03:54.240 --> 00:03:59.520
+quelque chose qui est assez simple, on peut vérifier, voilà, on sait jamais, peut-être que Cloud peut
+
+36
+00:03:59.520 --> 00:04:05.800
+se tromper, on va vérifier par exemple pour les vestes, on a 80900 euros, alors on vérifie un
+
+37
+00:04:05.800 --> 00:04:13.520
+petit filtre ici sur les vestes, mon chiffre d'affaires est ici, je regarde ma colonne, 80916,
+
+38
+00:04:13.520 --> 00:04:20.839
+ici 80916, et en plus notre colonne n'est même pas en euros ici, il nous l'a directement intégré
+
+39
+00:04:20.839 --> 00:04:26.799
+en euros, donc il a changé ici le format de la cellule, c'est vraiment très puissant. On va voir
+
+40
+00:04:26.799 --> 00:04:30.959
+qu'on peut demander des choses beaucoup plus complexes, par exemple ici on va lui demander,
+
+41
+00:04:34.000 --> 00:04:40.600
+alors on va lui demander, agis comme un modélisateur financier expert,
+
+42
+00:04:42.440 --> 00:04:54.079
+avec l'onglet, on va lui préciser l'onglet entre apostrophes base, fais-moi un résumé rapide de
+
+43
+00:04:54.079 --> 00:05:07.640
+nos marges actuelles par catégorie de produits pour que je puisse comprendre la situation. J'appuie
+
+44
+00:05:07.640 --> 00:05:13.440
+sur entrée, et là ça va vraiment être là tout l'intérêt de Cloud, c'est qu'on va vraiment pouvoir
+
+45
+00:05:13.440 --> 00:05:21.279
+pousser l'analyse très finement en lui demandant des rapports, des analyses sur une base de données,
+
+46
+00:05:21.839 --> 00:05:27.320
+la base de données là est plutôt simple, on a quand même 1220 lignes, ça reste une base de données
+
+47
+00:05:27.320 --> 00:05:33.799
+assez légère quand même pour de la donnée, mais vous voyez qu'il n'a aucun mal à lire une base de
+
+48
+00:05:33.799 --> 00:05:40.559
+données avec 1200 lignes, et c'est le cas pour des fichiers qui font 500000 lignes sans problème.
+
+49
+00:05:40.559 --> 00:05:45.839
+Donc voilà, il est en train de nous mettre dans le détail, il est en train de penser, lire les données,
+
+50
+00:05:45.839 --> 00:05:49.880
+calcul des métriques, donc ça ce qui est bien c'est qu'il nous met vraiment les étapes par
+
+51
+00:05:49.880 --> 00:05:55.440
+étape où il est, je crois que Copylog ne fait pas ça, donc là c'est beaucoup plus intéressant,
+
+52
+00:05:55.440 --> 00:06:00.760
+il calcule les métriques de marge, il va ajouter ensuite l'onglet, il va même nous ajouter des
+
+53
+00:06:00.760 --> 00:06:04.880
+graphiques de visualisation, je ne lui ai pas forcément demandé des graphiques de visualisation,
+
+54
+00:06:04.880 --> 00:06:13.799
+mais là ça peut être intéressant aussi. Et ce qui va être intéressant, ce qu'on va faire ensuite,
+
+55
+00:06:13.799 --> 00:06:19.320
+on va faire un scénario financier à partir de l'onglet base, on va lui demander de construire
+
+56
+00:06:19.320 --> 00:06:23.880
+un prévision de revenus, donc une sorte de budget de revenus sur les années futures pour nos marges
+
+57
+00:06:23.880 --> 00:06:31.279
+brutes, par exemple sur 12 mois. On va attendre qu'il termine ici l'analyse des marges par produit,
+
+58
+00:06:31.279 --> 00:06:37.320
+alors moi j'aime bien ici enlever le quadrillage, on pourrait lui demander ici de mettre une largeur
+
+59
+00:06:37.320 --> 00:06:41.920
+de colonne, parce qu'à chaque fois ça ne le fait pas, mais là on est sur quelque chose de très propre,
+
+60
+00:06:41.920 --> 00:06:47.720
+donc le chiffre d'affaires, le coût total, les marges brutes, quantité vendue, prix moyen pondéré,
+
+61
+00:06:47.720 --> 00:06:54.239
+vous voyez ici on a la formule, on divise ici mon chiffre d'affaires total du produit par les
+
+62
+00:06:54.239 --> 00:06:58.679
+quantités vendues, ça c'est intéressant, c'est un indicateur que je n'avais pas forcément. Et là
+
+63
+00:06:58.679 --> 00:07:04.359
+on va retrouver les insights, alors on va retrouver meilleure marge, on a tout de suite la donnée,
+
+64
+00:07:04.359 --> 00:07:08.760
+on sait que c'est le jean qui effectue une meilleure marge, donc marge la plus faible c'est
+
+65
+00:07:08.760 --> 00:07:13.359
+la paire de chaussettes, plus gros contributeur les vestes, en termes de chiffre d'affaires de
+
+66
+00:07:13.359 --> 00:07:20.440
+volume, plus petit paire de chaussettes, marge brute globale, et alors repricing plus 4% détecté,
+
+67
+00:07:20.440 --> 00:07:24.679
+prix moyen pondéré, supérieur au prix catalogue. Donc là il est en train de construire aussi un
+
+68
+00:07:24.679 --> 00:07:34.519
+graphique, alors Claude want to créer un en barre, oui on peut mettre, alors là on va autoriser,
+
+69
+00:07:34.519 --> 00:07:40.480
+donc marge brute par produit, donc le graphique est bien aussi, il est cohérent, on a les marges
+
+70
+00:07:40.559 --> 00:07:46.720
+brutes, alors ici on a le chiffre d'affaires vs les marges brutes par produit, ça c'est intéressant
+
+71
+00:07:46.720 --> 00:07:53.880
+aussi, on a un tableau récap, je pense qu'il va nous mettre aussi une petite analyse, ouais on a
+
+72
+00:07:53.880 --> 00:08:03.200
+une petite analyse là, ok insight, donc portefeuille très rentable, on a la marge, les jean, ok et là
+
+73
+00:08:03.200 --> 00:08:08.440
+on a tout ce qui nous a détecté, et vous voyez ici, donc si je ferme ma fenêtre Claude, on a
+
+74
+00:08:08.440 --> 00:08:11.279
+maintenant toute une page, voilà, avec l'analyse
+

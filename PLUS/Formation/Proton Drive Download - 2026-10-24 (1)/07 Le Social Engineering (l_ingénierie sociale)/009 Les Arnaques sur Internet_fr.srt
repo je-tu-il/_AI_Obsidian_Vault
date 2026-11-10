@@ -1,0 +1,476 @@
+1
+00:00:00,000 --> 00:00:02,000
+Parlons à présent des arnaques sur Internet.
+
+2
+00:00:03,000 --> 00:00:09,000
+Alors les arnaques sur Internet et bien visent de manière générale à récupérer de l'argent ou des données
+
+3
+00:00:09,000 --> 00:00:12,000
+personnelles auprès des internautes les plus crédules.
+
+4
+00:00:13,000 --> 00:00:21,000
+Les pirates jouent pour réussir leurs attaques sur les émotions, sur les circonstances et sur la méconnaissance
+
+5
+00:00:21,000 --> 00:00:22,000
+des internautes.
+
+6
+00:00:23,000 --> 00:00:28,000
+Alors, les émotions, c'est ce qui pousse à agir lorsqu'il s'agit d'amour, de peur, de joie, et
+
+7
+00:00:28,000 --> 00:00:33,000
+cetera Ce sont des fortes émotions que l'être humain ressent et qui le poussent à agir.
+
+8
+00:00:34,000 --> 00:00:38,000
+Les circonstances visent à améliorer la crédibilité.
+
+9
+00:00:38,000 --> 00:00:43,000
+Par exemple, s'il s'est passé quelque chose dans l'actualité, les pirates peuvent utiliser ce quelque
+
+10
+00:00:43,000 --> 00:00:47,000
+chose pour mieux faire passer leurs messages et surtout leur arnaque.
+
+11
+00:00:48,000 --> 00:00:54,000
+Et la méconnaissance, puisque les victimes, souvent elles, ne savent pas que si elles donnent leur
+
+12
+00:00:54,000 --> 00:00:59,000
+adresse mail, si elles donnent leur mot de passe juste par mail, et bien elles risquent de se faire
+
+13
+00:00:59,000 --> 00:01:00,000
+pirater.
+
+14
+00:01:00,000 --> 00:01:06,000
+Elles ne savent pas que si elles clique sur un lien et que si la page apparaît être celle de leur banque,
+
+15
+00:01:06,000 --> 00:01:12,000
+mais ne savent pas qu'il faut vérifier l'URL, elles ne savent pas qu'il faut se méfier.
+
+16
+00:01:12,000 --> 00:01:16,000
+Il faut comprendre les attaques et bien elles risquent de se faire pirater facilement.
+
+17
+00:01:16,000 --> 00:01:20,000
+Donc ça, ce sont les trois points principaux que les pirates visent chez les internautes.
+
+18
+00:01:20,000 --> 00:01:25,000
+Et c'est cela du coup qu'il faudra aussi vérifier avant de faire quoi que ce soit, avant de donner
+
+19
+00:01:25,000 --> 00:01:31,000
+notre mot de passe, nos données personnelles, nos photos, et cetera Alors c'est souvent les internautes,
+
+20
+00:01:31,000 --> 00:01:36,000
+donc on va dire Monsieur et madame tout le monde contre les arnaqueurs puisque l'antivirus ne peut rien
+
+21
+00:01:36,000 --> 00:01:36,000
+faire.
+
+22
+00:01:36,000 --> 00:01:41,000
+L'antivirus ne saura pas détecter un mail qui essaie de nous attaquer par exemple.
+
+23
+00:01:41,000 --> 00:01:43,000
+Alors en tant que hacker éthique, on connaît sûrement.
+
+24
+00:01:43,000 --> 00:01:49,000
+On sait sûrement détecter ce genre d'arnaques, mais cela est justement l'occasion de sensibiliser l'entourage
+
+25
+00:01:49,000 --> 00:01:54,000
+ou le personnel, par exemple dans le cadre d'une entreprise, à ces fameux arnaques.
+
+26
+00:01:56,000 --> 00:01:57,000
+Exemple d'arnaques sur internet.
+
+27
+00:01:57,000 --> 00:02:01,000
+Et bien j'ai Angelina Jolie qui m'a ajouté comme ami sur Facebook.
+
+28
+00:02:02,000 --> 00:02:05,000
+Alors j'imagine que l'arnaque est évidente.
+
+29
+00:02:06,000 --> 00:02:10,000
+Maintenant, c'est pour faire de façon plus générale référence à tout ce qui est warning dont on a déjà
+
+30
+00:02:10,000 --> 00:02:18,000
+parlé et toutes les arnaques aux sentiments ou une femme soi disant perdue mais très jolie vous ajoute
+
+31
+00:02:18,000 --> 00:02:24,000
+soit sur un réseau social, soit sur soi, vous contacte par mail, soit etc et cetera.
+
+32
+00:02:24,000 --> 00:02:27,000
+Donc faire attention à ce type d'arnaque.
+
+33
+00:02:27,000 --> 00:02:32,000
+Même si forcément une fille qui vous ajoute ou une femme, ce n'est pas systématiquement une arnaque,
+
+34
+00:02:32,000 --> 00:02:33,000
+c'est pour ça qu'il faut bien vérifier.
+
+35
+00:02:34,000 --> 00:02:37,000
+Je vous redirige encore une fois vers la vidéo sur le using.
+
+36
+00:02:38,000 --> 00:02:40,000
+J'ai également, je crois que c'était en 2012.
+
+37
+00:02:40,000 --> 00:02:45,000
+Et bien j'ai gagné 250 000 € à la loterie internationale Bill Gates.
+
+38
+00:02:45,000 --> 00:02:48,000
+Donc là encore, c'est un peu sur les émotions des personnes.
+
+39
+00:02:48,000 --> 00:02:53,000
+Nous, on vous fait croire que vous avez gagné de l'argent et bien sûr on vous félicite et on vous propose
+
+40
+00:02:53,000 --> 00:03:00,000
+de contacter l'adresse mail je ne sais laquelle pour recevoir votre gain, votre gain qui finalement
+
+41
+00:03:01,000 --> 00:03:03,000
+n'arrivera jamais à destination ou il y aura toujours un problème.
+
+42
+00:03:03,000 --> 00:03:07,000
+Et finalement c'est vous qui payerez au lieu de recevoir un gain.
+
+43
+00:03:07,000 --> 00:03:11,000
+Alors j'ai d'autres exemples d'arnaques, il y en a tellement, je ne vais pas pouvoir tous les citer
+
+44
+00:03:11,000 --> 00:03:13,000
+forcément, mais on va essayer de trouver les plus courants.
+
+45
+00:03:15,000 --> 00:03:23,000
+Alors me voilà sur Yop Mail qui est un service permettant d'avoir un email jetable et tous les emails
+
+46
+00:03:23,000 --> 00:03:25,000
+envoyés sont publiques.
+
+47
+00:03:25,000 --> 00:03:30,000
+Il suffit juste de taper des adresses au hasard et d'observer les boites de réception en ligne.
+
+48
+00:03:30,000 --> 00:03:36,000
+Ici je suis tombé sur un message avec soit disant Cindy xxx qui nous a envoyé un beau message.
+
+49
+00:03:37,000 --> 00:03:41,000
+Alors je ne dis pas forcément que c'est une arnaque, mais c'est le type de message qu'on peut recevoir
+
+50
+00:03:41,000 --> 00:03:47,000
+et qui nous fait croire qu'on a reçu soi disant des photos ou un message très important et qu'il nous
+
+51
+00:03:47,000 --> 00:03:49,000
+faut juste cliquer pour lire le message.
+
+52
+00:03:50,000 --> 00:03:51,000
+On ne sait jamais ce qu'il y a derrière.
+
+53
+00:03:51,000 --> 00:03:58,000
+Mieux vaut ne jamais cliquer sur ce lien là, à part si effectivement on est certain que le site qui
+
+54
+00:03:58,000 --> 00:04:03,000
+nous envoie ce mail est légitime, qu'on a bien vérifié le site en question, et cetera.
+
+55
+00:04:04,000 --> 00:04:08,000
+Alors on va essayer de trouver d'autres mail suspects dans ce genre.
+
+56
+00:04:10,000 --> 00:04:12,000
+Voila par exemple ici.
+
+57
+00:04:12,000 --> 00:04:16,000
+Bon, c'est en anglais, c'est assez évident, mais ça aurait très bien pu être en français ou soit
+
+58
+00:04:16,000 --> 00:04:23,000
+disant une Nina qui est comme par hasard russe, cherche un homme, et cetera Il suffit juste de lui
+
+59
+00:04:23,000 --> 00:04:24,000
+répondre pour l'avoir.
+
+60
+00:04:30,000 --> 00:04:32,000
+Alors ici on a un autre exemple.
+
+61
+00:04:34,000 --> 00:04:39,000
+Je pense qu'il ne fonctionne pas, mais par exemple une personne qui envoie juste une URL par mail au
+
+62
+00:04:39,000 --> 00:04:43,000
+cas ou les personnes viennent à cliquer dessus et à donner leurs données personnelles.
+
+63
+00:04:52,000 --> 00:04:55,000
+Encore une fois, avec cette fois ci même des caractères chinois.
+
+64
+00:04:55,000 --> 00:05:00,000
+Alors, comme dit ici, ça paraît très évident ou on se dit que forcément c'est des arnaques.
+
+65
+00:05:00,000 --> 00:05:06,000
+Mais il faut savoir qu'il y a des tentatives beaucoup plus subtiles que cela, avec des fois des personnes
+
+66
+00:05:06,000 --> 00:05:09,000
+qui se font pirater, qui font par exemple partie de vos contacts.
+
+67
+00:05:09,000 --> 00:05:17,000
+Le pirate profite de cette crédibilité car le contact pour vous contacter et écrire par exemple qu'il
+
+68
+00:05:17,000 --> 00:05:21,000
+a besoin d'aide, qu'il est bloqué, donc toujours en se faisant passer pour ce contact en question
+
+69
+00:05:21,000 --> 00:05:27,000
+et qu'il a besoin urgemment de monnaie pour régler son hôtel, et cetera En pensant que la personne
+
+70
+00:05:27,000 --> 00:05:33,000
+est de bonne foi, on lui donne, on lui paye son hôtel, et cetera Jusqu'à remarquer que la vraie personne
+
+71
+00:05:33,000 --> 00:05:36,000
+était en fait chez elle, elle s'est fait pirater.
+
+72
+00:05:36,000 --> 00:05:39,000
+Et puis nous on s'est fait avoir par ce piratage.
+
+73
+00:05:39,000 --> 00:05:43,000
+Il existe bien d'autres arnaques, c'est littéralement impossible de toutes les citer.
+
+74
+00:05:43,000 --> 00:05:48,000
+On a aussi les arnaques sur les sites de vente entre particuliers comme le Bon Coin ou des personnes
+
+75
+00:05:48,000 --> 00:05:52,000
+vendent des objets qui n'existent pas ou essayent de pirater les autres.
+
+76
+00:05:52,000 --> 00:05:57,000
+Via la plateforme, on a des arnaques avec les paiements des cartes bancaires volées, les faux comptes
+
+77
+00:05:57,000 --> 00:05:58,000
+PayPal, et cetera et cetera.
+
+78
+00:06:00,000 --> 00:06:03,000
+Alors comment on fait pour se prémunir de toutes ces arnaques?
+
+79
+00:06:04,000 --> 00:06:06,000
+Et bien il n'y a pas de secret, il faut se méfier.
+
+80
+00:06:07,000 --> 00:06:08,000
+Faire attention aux mails qu'on reçoit.
+
+81
+00:06:09,000 --> 00:06:12,000
+Bien prendre le temps d'agir.
+
+82
+00:06:12,000 --> 00:06:14,000
+Donc ne pas agir trop vite.
+
+83
+00:06:14,000 --> 00:06:21,000
+Par exemple, même si une personne que vous connaissez vous contacte et vous demande subitement des
+
+84
+00:06:21,000 --> 00:06:26,000
+données personnelles ou de l'argent, et bien s'assurer que la demande soit bien originale, quitte
+
+85
+00:06:26,000 --> 00:06:27,000
+à appeler la personne en question.
+
+86
+00:06:28,000 --> 00:06:29,000
+Se renseigner également.
+
+87
+00:06:29,000 --> 00:06:35,000
+Souvent, dans l'actualité ou de manière générale sur Internet, on peut trouver des informations qui
+
+88
+00:06:35,000 --> 00:06:40,000
+nous disent qu'une telle ou telle tentative d'arnaque sont de plus en plus populaires ou que de nouveaux
+
+89
+00:06:40,000 --> 00:06:42,000
+types de menaces ont vu le jour.
+
+90
+00:06:42,000 --> 00:06:47,000
+Là encore, ça nous permet éventuellement d'éviter ces problèmes lorsqu'ils sont connus.
+
+91
+00:06:48,000 --> 00:06:51,000
+Se désabonner, donc, ça, ça concerne notamment les emails.
+
+92
+00:06:51,000 --> 00:06:56,000
+Si vous recevez beaucoup, beaucoup d'emails dont vous n'avez pas toujours demandé la réception, eh
+
+93
+00:06:56,000 --> 00:07:00,000
+bien vous pouvez cliquer habituellement en bas du mail sur ceux des abonnés.
+
+94
+00:07:00,000 --> 00:07:05,000
+Parfois, c'est votre prestataire mail qui vous propose directement de vous désabonner, de supprimer
+
+95
+00:07:05,000 --> 00:07:11,000
+les messages, et cetera Donc l'idée, c'est déjà de nettoyer votre boîte mail si jamais elle est spammé,
+
+96
+00:07:11,000 --> 00:07:12,000
+surchargée de mails.
+
+97
+00:07:12,000 --> 00:07:17,000
+Vous pouvez également signaler et vous devriez même signaler ces problèmes.
+
+98
+00:07:18,000 --> 00:07:19,000
+Alors il y a deux façons de faire.
+
+99
+00:07:20,000 --> 00:07:27,000
+Vous pouvez vous rendre sur des sites comme arnaques internet pour info ou ici vous pouvez signaler
+
+100
+00:07:27,000 --> 00:07:30,000
+des arnaques sur internet, des arnaques téléphoniques.
+
+101
+00:07:30,000 --> 00:07:31,000
+Il y a beaucoup, beaucoup de sites.
+
+102
+00:07:32,000 --> 00:07:35,000
+Celui ci n'est qu'un exemple, mais vous pouvez très bien signaler.
+
+103
+00:07:35,000 --> 00:07:37,000
+Si jamais vous avez envie de le faire.
+
+104
+00:07:37,000 --> 00:07:40,000
+Bien entendu, la personne qui essayerait de vous pirater.
+
+105
+00:07:41,000 --> 00:07:46,000
+Vous pouvez également voir par ce même site des personnes qui seraient des arnaqueurs qui qui ont déjà
+
+106
+00:07:46,000 --> 00:07:47,000
+été signalés en tant que arnaqueurs.
+
+107
+00:07:47,000 --> 00:07:51,000
+Par exemple ici arnaque, paypal, arnaque, emploi, phishing, et cetera.
+
+108
+00:07:52,000 --> 00:07:56,000
+Et enfin vous avez la plateforme française qui s'appelle Internet signalement.
+
+109
+00:08:04,000 --> 00:08:05,000
+Et ici, même chose.
+
+110
+00:08:05,000 --> 00:08:07,000
+Vous cliquez sur Signaler.
+
+111
+00:08:07,000 --> 00:08:13,000
+On vous guidera pas à pas pour signaler les comportements illicites que vous aurez pu repérer sur Internet.
+
+112
+00:08:13,000 --> 00:08:15,000
+Donc, vous cliquez sur Signaler.
+
+113
+00:08:15,000 --> 00:08:20,000
+Vous avez aussi Signal SPAM fr et on vous guide ensuite.
+
+114
+00:08:21,000 --> 00:08:23,000
+Est ce que c'est une agression, un accident, un incendie?
+
+115
+00:08:23,000 --> 00:08:26,000
+Dans ce cas là, il faut composer le 17.
+
+116
+00:08:28,000 --> 00:08:34,000
+Et pour le reste, vous pouvez donc spams, injures, escroquerie, et cetera Donc signalez directement
+
+117
+00:08:34,000 --> 00:08:40,000
+le problème et en donnant les détails qu'il faut sur cette plateforme, n'hésitez pas non plus à vous
+
+118
+00:08:40,000 --> 00:08:45,000
+rendre bien entendu à la gendarmerie la plus proche si jamais vous avez été escroqué d'une somme importante
+
+119
+00:08:45,000 --> 00:08:46,000
+d'argent.
+

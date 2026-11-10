@@ -1,0 +1,65 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 001 Déroulement de la reconnaissance.mp4
+# Généré le : 2026-10-26 16:44:13 via Faster-Whisper (base)
+# Durée audio : 03:26 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Nous aussi à la première étape de notre test d'intrusions qui est la reconnaissance.
+[00:04 -> 00:08] Je vous ferai un peu de théorie au début de chaque section, mais vous aurez des exemples
+[00:08 -> 00:11] pratiques ensuite et des cuisses pour tester vos connaissances.
+[00:11 -> 00:15] Cette première étape du hacking estique est souvent la plus longue car elle consiste à rechercher
+[00:15 -> 00:20] un maximum d'informations sur la cible, qui, quoi ou quand et comment.
+[00:20 -> 00:24] On cherche en fait à établir une sorte de carte d'identité de la cible avec potentiellement
+[00:24 -> 00:26] tous les autres documents la concernant.
+[00:26 -> 00:30] Je dis que ces étapes la plus longue du test d'intrusions car elle peut prendre quelques
+[00:30 -> 00:34] mois, en tout cas un pirate prendra potentiellement tout son temps pour trouver des faiblesse
+[00:34 -> 00:35] dans nos systèmes.
+[00:35 -> 00:40] Et il faut justement faire comme si l'on ne connaissait rien sur nos systèmes ou celui du
+[00:40 -> 00:44] client pour bien comprendre ce qui récupérable pour hauterui.
+[00:44 -> 00:48] On utilise également le terme Foot pointing en anglais lors de la reconnaissance pour faire
+[00:48 -> 00:50] référence aux technologies mises en place.
+[00:50 -> 00:55] Par exemple, qu'elle serve à web et mises en place d'ailleurs telle site avec quelle version, etc.
+[00:56 -> 00:59] On parle de casquades d'informations dans le sens où chaque information trouvait
+[00:59 -> 01:04] permet potentiellement d'en trouver une ou plusieurs autres et ainsi de suite pour aller très loin
+[01:04 -> 01:07] dans la quantité d'informations récupérée au final.
+[01:07 -> 01:08] On a deux types de reconnaissances.
+[01:08 -> 01:12] La reconnaissance active, un travers laquelle on va activement chercher les informations,
+[01:12 -> 01:17] qui est à se rendre sur place pour observer des documents précis et on a la reconnaissance passive
+[01:17 -> 01:22] où l'on utilise internet pour trouver par exemple des documents sensibles publiquement.
+[01:24 -> 01:28] Pour parler des différentes ressources à notre disposition et en admettant un nouveau
+[01:28 -> 01:32] consommé pleinement dans la peau d'un pirate cherchant des informations sur nos systèmes ou celui
+[01:32 -> 01:34] d'un client, on a un trajet, forcément.
+[01:34 -> 01:38] Par exemple, les enregistrements vues d'un domaine, nous permettant de savoir qui est l'auteur
+[01:38 -> 01:40] ou le responsable du site.
+[01:40 -> 01:44] On a les mentions légales également, voire les communiqués de presse et bien d'autres.
+[01:44 -> 01:48] On peut chercher sur internet toujours des informations techniques cette fois-ci,
+[01:48 -> 01:52] comme les adresse IP de serveurs, que pourrais-tu utiliser une entreprise.
+[01:52 -> 01:55] Par exemple, les serveurs mail, les serveurs web, etc.
+[01:55 -> 01:59] On peut également chercher les technologies utilisées par des sites web,
+[01:59 -> 02:03] comme les systèmes de gestion de contenu et les versions, etc.
+[02:03 -> 02:08] Mais aussi des façons plus générales, les diverses technologies utilisent au fonctionnement des systèmes
+[02:08 -> 02:10] et surtout utiles pour les pirates.
+[02:10 -> 02:15] On peut trouver des informations online, comme dans les catalogues ou dans d'autres documents internes
+[02:15 -> 02:18] au format papier, c'est un point d'ailleurs un n'est pas négligé.
+[02:19 -> 02:22] De façon online toujours, mais plus direct, on a le dumpster diving,
+[02:22 -> 02:24] c'est-à-dire faire les poubelles en zone,
+[02:24 -> 02:29] ou des documents privés pour récitrever et forcément être eux aussi utiles,
+[02:29 -> 02:31] voire très utiles à des pirates.
+[02:31 -> 02:36] On a le shoulder serving qui consiste lui aussi à se rendre physiquement auprès d'une cible,
+[02:36 -> 02:41] de façon à observer par dessus son épaule ce qu'elle tape au clavier ou à son écran,
+[02:41 -> 02:43] sur son smartphone par exemple.
+[02:43 -> 02:46] Et enfin Liv's Doping est notre terme utilisée,
+[02:46 -> 02:51] évoquant le fait d'écouter volontairement et activerment des conversations.
+[02:51 -> 02:53] Potentiellement des conversations privées, bien entendu.
+[02:53 -> 02:56] Vous pouvez donc imaginer qu'à travers toutes ces possibilités,
+[02:56 -> 03:00] un individu malveillant pourrait récupérer beaucoup d'informations conflidentielles,
+[03:00 -> 03:06] sugréentités sur vous, sur vos systèmes, sur vos clients et qu'il ne faut donc rien négliger.
+[03:06 -> 03:10] À ce propos, beaucoup de pirates apparaissent totalement impossibles pour beaucoup de personnes
+[03:10 -> 03:12] une fois que ça s'est produit,
+[03:12 -> 03:15] parce qu'elles ne comprennent littéralement pas comment est-ce que c'est possible.
+[03:15 -> 03:20] Comment ça peut être possible à tel point qu'on prend le hacking pour de la magie.
+[03:20 -> 03:26] Mais en prenant du recul, comment l'a fait, les pistes et les possibilités qu'on les pirate deviennent plus claires.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Nous aussi à la première étape de notre test d'intrusions qui est la reconnaissance. Je vous ferai un peu de théorie au début de chaque section, mais vous aurez des exemples pratiques ensuite et des cuisses pour tester vos connaissances. Cette première étape du hacking estique est souvent la plus longue car elle consiste à rechercher un maximum d'informations sur la cible, qui, quoi ou quand et comment. On cherche en fait à établir une sorte de carte d'identité de la cible avec potentiellement tous les autres documents la concernant. Je dis que ces étapes la plus longue du test d'intrusions car elle peut prendre quelques mois, en tout cas un pirate prendra potentiellement tout son temps pour trouver des faiblesse dans nos systèmes. Et il faut justement faire comme si l'on ne connaissait rien sur nos systèmes ou celui du client pour bien comprendre ce qui récupérable pour hauterui. On utilise également le terme Foot pointing en anglais lors de la reconnaissance pour faire référence aux technologies mises en place. Par exemple, qu'elle serve à web et mises en place d'ailleurs telle site avec quelle version, etc. On parle de casquades d'informations dans le sens où chaque information trouvait permet potentiellement d'en trouver une ou plusieurs autres et ainsi de suite pour aller très loin dans la quantité d'informations récupérée au final. On a deux types de reconnaissances. La reconnaissance active, un travers laquelle on va activement chercher les informations, qui est à se rendre sur place pour observer des documents précis et on a la reconnaissance passive où l'on utilise internet pour trouver par exemple des documents sensibles publiquement. Pour parler des différentes ressources à notre disposition et en admettant un nouveau consommé pleinement dans la peau d'un pirate cherchant des informations sur nos systèmes ou celui d'un client, on a un trajet, forcément. Par exemple, les enregistrements vues d'un domaine, nous permettant de savoir qui est l'auteur ou le responsable du site. On a les mentions légales également, voire les communiqués de presse et bien d'autres. On peut chercher sur internet toujours des informations techniques cette fois-ci, comme les adresse IP de serveurs, que pourrais-tu utiliser une entreprise. Par exemple, les serveurs mail, les serveurs web, etc. On peut également chercher les technologies utilisées par des sites web, comme les systèmes de gestion de contenu et les versions, etc. Mais aussi des façons plus générales, les diverses technologies utilisent au fonctionnement des systèmes et surtout utiles pour les pirates. On peut trouver des informations online, comme dans les catalogues ou dans d'autres documents internes au format papier, c'est un point d'ailleurs un n'est pas négligé. De façon online toujours, mais plus direct, on a le dumpster diving, c'est-à-dire faire les poubelles en zone, ou des documents privés pour récitrever et forcément être eux aussi utiles, voire très utiles à des pirates. On a le shoulder serving qui consiste lui aussi à se rendre physiquement auprès d'une cible, de façon à observer par dessus son épaule ce qu'elle tape au clavier ou à son écran, sur son smartphone par exemple. Et enfin Liv's Doping est notre terme utilisée, évoquant le fait d'écouter volontairement et activerment des conversations. Potentiellement des conversations privées, bien entendu. Vous pouvez donc imaginer qu'à travers toutes ces possibilités, un individu malveillant pourrait récupérer beaucoup d'informations conflidentielles, sugréentités sur vous, sur vos systèmes, sur vos clients et qu'il ne faut donc rien négliger. À ce propos, beaucoup de pirates apparaissent totalement impossibles pour beaucoup de personnes une fois que ça s'est produit, parce qu'elles ne comprennent littéralement pas comment est-ce que c'est possible. Comment ça peut être possible à tel point qu'on prend le hacking pour de la magie. Mais en prenant du recul, comment l'a fait, les pistes et les possibilités qu'on les pirate deviennent plus claires.

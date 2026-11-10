@@ -1,0 +1,120 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 14. Utiliser le Mode Plan.mp4
+# Généré le : 2026-10-26 16:09:54 via Faster-Whisper (base)
+# Durée audio : 06:48 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:05] Alors on passe maintenant, on ne va pas parler un petit peu avant dans différents vidéos au mode plan.
+[00:05 -> 00:08] En d'autres termes, ça veut dire réfléchir avant de coder.
+[00:08 -> 00:11] C'est vraiment quelque chose qui est unique ici à Claude.
+[00:11 -> 00:15] J'ai pas retrouvé ça, moi, dans GMI et tu as le GPT notamment.
+[00:15 -> 00:18] C'est vraiment quelque chose de...
+[00:18 -> 00:21] Aujourd'hui, que je dis à chaque fois pour des projets complexes,
+[00:21 -> 00:25] pas forcément pour des petites choses, ça n'a pas forcément d'intérêt.
+[00:25 -> 00:30] L'objectif, c'est qu'il va réfléchir avant de coder.
+[00:30 -> 00:35] Alors, moi, chaque fois, mes petits schémin, c'est vraiment histoire d'avoir un petit visual,
+[00:35 -> 00:39] mais bon, c'est surtout la partie pratique d'enclôtes qui permettent comprendre.
+[00:39 -> 00:41] Là, ce que j'ai noté, 0 ligne de code écrite.
+[00:41 -> 00:47] L'y a propos une méthode, on va voir un brouillon et vous valider avant d'actionner la chose.
+[00:47 -> 00:53] Le mode plan, voilà, vous avez ici des sections avec des lignes de tâches qu'il va faire
+[00:53 -> 00:55] et vous approvez au nom à la fin.
+[00:55 -> 01:00] Donc, l'erreur classique, je vais revenir ici,
+[01:00 -> 01:06] donc, l'ode, hop, je vais faire ici, ça, je pire.
+[01:06 -> 01:09] Donc, slâche, pire, c'est pour nettoyer mon chat.
+[01:09 -> 01:15] Je vais fermer ici l'erreur classique, si vous souhaitez ajouter une grosse modification à votre application,
+[01:15 -> 01:16] c'est moi.
+[01:16 -> 01:24] Alors, une nouvelle page sur, petit point, voilà, une nouvelle page, par exemple,
+[01:24 -> 01:26] avec plein de fonctionnalités dedans.
+[01:26 -> 01:30] Donc l'erreur classique, c'est de demander ici à clôtes de refaire toute la page d'accueil,
+[01:30 -> 01:34] toute la page ici en question, d'un coup.
+[01:34 -> 01:39] Donc, il y a, va commencer à modifier vos Fichets, CCCS, vos composants, votre base de données.
+[01:39 -> 01:43] Et si est la mal compris ce que vous souhaitez faire, vous allez avoir trouvé quelque chose.
+[01:43 -> 01:47] Alors, deux cassés, mais vous allez pouvoir le corriger ensuite avec l'interration.
+[01:47 -> 01:49] Donc, ça c'est un petit peu embêtant.
+[01:49 -> 01:53] Alors, que avec le mode plan, vous allez en fait freiner l'intelligence artificielle,
+[01:53 -> 02:00] on va lui demander de faire exactement comme un vrai développeur, c'est-à-dire de faire une sorte de maquette avant de construire
+[02:00 -> 02:02] avant de valider une sorte de broulon.
+[02:02 -> 02:09] Donc l'intérêt c'est que vous allez valider sa réflexion avant que l'intelligence artificielle touche à votre code.
+[02:09 -> 02:12] Et c'est indispensable pour les grosses tâches.
+[02:12 -> 02:16] Donc, vous êtes ici dans clôtes, vous avez ici mode planification.
+[02:16 -> 02:22] Je vais cliquer, là, je vais faire exprès, on crée moi une nouvelle page sur,
+[02:22 -> 02:27] alors là, moi, mon projet, Bulldox, c'est de la génération de documents en masse.
+[02:27 -> 02:39] Je peux mettre par exemple sur des explications écrites de comment générer les documents en masse.
+[02:39 -> 02:41] Voilà, ça s'adapte bien ici à mon projet.
+[02:41 -> 02:47] Donc, je suis bien ici en mode planification, on vérifie, on clique ici même sur le mode plan, on peut l'ouvrir ici.
+[02:47 -> 02:51] Donc, exactution de la gendarme, explore blog structure.
+[02:52 -> 02:54] Alors, là, c'est ce qu'il est en train de faire.
+[02:54 -> 02:57] Donc, j'ai ouvert ici, les tâches ici.
+[02:57 -> 03:00] On retrouve ici les tâches encore d'exécution de votre agent.
+[03:00 -> 03:06] Ça, c'est pas mal, c'est quelque chose qui a été aussi ajouté récemment dans les dernières versions ici de clôtes.
+[03:06 -> 03:11] Vous allez retrouver la consommation de token ici.
+[03:11 -> 03:15] Là, il a terminé, il a valider.
+[03:15 -> 03:19] Donc, il est toujours sur le côté agent ici en train d'explorer.
+[03:20 -> 03:22] Là, il est en train de lire. Vous voyez ici, lecture blog.
+[03:22 -> 03:26] Il est vraiment en train de lire les fichés pour adapter ce que je souhaite.
+[03:26 -> 03:28] On se consouette à voir ici comme plan.
+[03:28 -> 03:34] Et ensuite, l'objectif, c'est que justement, il nous propose un plan qu'on puisse valider ou non.
+[03:34 -> 03:40] Donc, gardez en tête que ce genre de choses, voilà, c'est vraiment très utile d'être que vous avez une tâche complexe.
+[03:40 -> 03:46] Une application complexe, notamment, et ça va vous permettre de valider.
+[03:46 -> 03:49] Voilà, donc là, il a lu le site map.
+[03:49 -> 03:55] Il est en train de lire tout ce qui soit justement pour écrire le plan.
+[03:55 -> 03:58] Et il est en train de dire, laissez-moi écrire le plan.
+[03:58 -> 04:02] Et là, il a eu ce même mode création, justement, pas pour modifier votre application,
+[04:02 -> 04:05] mais vraiment pour modifier pour créer ici un plan.
+[04:05 -> 04:11] Donc, le plan a été généré. Il va nous le proposer ici maintenant.
+[04:11 -> 04:16] Gardez en tête que, contrairement aux autres promptes, il ne modifie absolument rien de votre code.
+[04:16 -> 04:19] Ou ici, de toute autre projet, là, je parle de code.
+[04:19 -> 04:20] Ça peut être bien entendu.
+[04:20 -> 04:23] Regardez en tête que ça peut être tout simplement une application.
+[04:23 -> 04:28] Ça peut être un PDF, un CV, un document board, peu importe.
+[04:28 -> 04:31] Donc, voyez ici, donc, il va nous demander, est-ce qu'on fait ?
+[04:31 -> 04:33] Est-ce qu'on autorise les modifications ?
+[04:33 -> 04:34] Donc, je vais faire ici la petite fenêtre.
+[04:34 -> 04:39] Et en fait, ici, donc, je vais vous vérifier ici le petit mode plan à droite.
+[04:39 -> 04:45] Et vous voyez, vous allez retrouver tout le plan qui a été définie ici par Claude.
+[04:45 -> 04:47] Avant de générer le code.
+[04:47 -> 04:49] Donc, on retrouve le contexte.
+[04:49 -> 04:54] Donc, l'utilisateur veut une page ici avec des explications que je vais demander sur la génération de documents.
+[04:54 -> 04:58] Ok ? On va retrouver tout ce qui est optimisation SEO.
+[04:58 -> 05:01] Ça c'est ce qui est noté dans Claude.md.
+[05:01 -> 05:03] Donc, il le garde en tête.
+[05:03 -> 05:06] Il nous dit ensuite, les fichiers qui vont être modifiés créés.
+[05:06 -> 05:08] Donc, là, il va ajouter une entreté de poste ici.
+[05:08 -> 05:10] Il va créer un article complet ici.
+[05:10 -> 05:13] Il va ajouter un slug ici.
+[05:13 -> 05:16] Il va ajouter un article structure 1800 mots.
+[05:16 -> 05:19] Donc, on est sur une structure intro, H2H2.
+[05:19 -> 05:21] Donc, là, c'est optimisation SEO.
+[05:21 -> 05:25] Les metta-data, bien implementation.
+[05:25 -> 05:28] Ok ? Et là, on va retrouver toutes différentes...
+[05:28 -> 05:30] différentes et bien fonctionnalités.
+[05:30 -> 05:31] Biennification ici.
+[05:31 -> 05:35] On va pouvoir ensuite taper NPM rendez-vous une fois que ce sera terminé.
+[05:35 -> 05:37] On navigue sur ce slug.
+[05:37 -> 05:39] On regarde tout est bon.
+[05:39 -> 05:40] On vérifie.
+[05:40 -> 05:43] On vérifie aussi dans le site map ici pour l'optimisation
+[05:43 -> 05:45] si notre url est bien comprise dedans.
+[05:45 -> 05:51] Et ideme dans notre fichier gisonne pour notamment les résultats enrichis de Google.
+[05:51 -> 05:55] Ça, ça permet d'ajouter des informations à Google.
+[05:55 -> 05:58] Donc, ici, la question, voilà.
+[05:58 -> 06:01] Soit vous réviser, vous lui proposez ici un autre plan.
+[06:01 -> 06:05] Vous lui demandez ici de réviser.
+[06:05 -> 06:07] Soit ici vous acceptez,
+[06:07 -> 06:10] où vous acceptez et autorisez les modifications.
+[06:11 -> 06:17] Et là, pour refuser, alors, petit pied à l'égisci,
+[06:17 -> 06:20] il n'y a pas de bouton de cliner.
+[06:20 -> 06:22] Donc, ce que je fais ici,
+[06:22 -> 06:24] je refuse.
+[06:24 -> 06:30] Voilà.
+[06:30 -> 06:33] Le point est sauvir des îles-là en tête pour revenir dessus.
+[06:33 -> 06:35] En cas de besoin, là, vous avez compris, je pense,
+[06:35 -> 06:38] l'intérêt justement du matin.
+[06:38 -> 06:41] Et justement d'avoir en tête ce qui va vous modifier
+[06:41 -> 06:44] et d'adapter aux besoins non attention ne modifie pas se fichier.
+[06:44 -> 06:47] Laisse le intact, mais tout chose de chose.
+[06:47 -> 06:49] C'est de choses comme ça.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors on passe maintenant, on ne va pas parler un petit peu avant dans différents vidéos au mode plan. En d'autres termes, ça veut dire réfléchir avant de coder. C'est vraiment quelque chose qui est unique ici à Claude. J'ai pas retrouvé ça, moi, dans GMI et tu as le GPT notamment. C'est vraiment quelque chose de... Aujourd'hui, que je dis à chaque fois pour des projets complexes, pas forcément pour des petites choses, ça n'a pas forcément d'intérêt. L'objectif, c'est qu'il va réfléchir avant de coder. Alors, moi, chaque fois, mes petits schémin, c'est vraiment histoire d'avoir un petit visual, mais bon, c'est surtout la partie pratique d'enclôtes qui permettent comprendre. Là, ce que j'ai noté, 0 ligne de code écrite. L'y a propos une méthode, on va voir un brouillon et vous valider avant d'actionner la chose. Le mode plan, voilà, vous avez ici des sections avec des lignes de tâches qu'il va faire et vous approvez au nom à la fin. Donc, l'erreur classique, je vais revenir ici, donc, l'ode, hop, je vais faire ici, ça, je pire. Donc, slâche, pire, c'est pour nettoyer mon chat. Je vais fermer ici l'erreur classique, si vous souhaitez ajouter une grosse modification à votre application, c'est moi. Alors, une nouvelle page sur, petit point, voilà, une nouvelle page, par exemple, avec plein de fonctionnalités dedans. Donc l'erreur classique, c'est de demander ici à clôtes de refaire toute la page d'accueil, toute la page ici en question, d'un coup. Donc, il y a, va commencer à modifier vos Fichets, CCCS, vos composants, votre base de données. Et si est la mal compris ce que vous souhaitez faire, vous allez avoir trouvé quelque chose. Alors, deux cassés, mais vous allez pouvoir le corriger ensuite avec l'interration. Donc, ça c'est un petit peu embêtant. Alors, que avec le mode plan, vous allez en fait freiner l'intelligence artificielle, on va lui demander de faire exactement comme un vrai développeur, c'est-à-dire de faire une sorte de maquette avant de construire avant de valider une sorte de broulon. Donc l'intérêt c'est que vous allez valider sa réflexion avant que l'intelligence artificielle touche à votre code. Et c'est indispensable pour les grosses tâches. Donc, vous êtes ici dans clôtes, vous avez ici mode planification. Je vais cliquer, là, je vais faire exprès, on crée moi une nouvelle page sur, alors là, moi, mon projet, Bulldox, c'est de la génération de documents en masse. Je peux mettre par exemple sur des explications écrites de comment générer les documents en masse. Voilà, ça s'adapte bien ici à mon projet. Donc, je suis bien ici en mode planification, on vérifie, on clique ici même sur le mode plan, on peut l'ouvrir ici. Donc, exactution de la gendarme, explore blog structure. Alors, là, c'est ce qu'il est en train de faire. Donc, j'ai ouvert ici, les tâches ici. On retrouve ici les tâches encore d'exécution de votre agent. Ça, c'est pas mal, c'est quelque chose qui a été aussi ajouté récemment dans les dernières versions ici de clôtes. Vous allez retrouver la consommation de token ici. Là, il a terminé, il a valider. Donc, il est toujours sur le côté agent ici en train d'explorer. Là, il est en train de lire. Vous voyez ici, lecture blog. Il est vraiment en train de lire les fichés pour adapter ce que je souhaite. On se consouette à voir ici comme plan. Et ensuite, l'objectif, c'est que justement, il nous propose un plan qu'on puisse valider ou non. Donc, gardez en tête que ce genre de choses, voilà, c'est vraiment très utile d'être que vous avez une tâche complexe. Une application complexe, notamment, et ça va vous permettre de valider. Voilà, donc là, il a lu le site map. Il est en train de lire tout ce qui soit justement pour écrire le plan. Et il est en train de dire, laissez-moi écrire le plan. Et là, il a eu ce même mode création, justement, pas pour modifier votre application, mais vraiment pour modifier pour créer ici un plan. Donc, le plan a été généré. Il va nous le proposer ici maintenant. Gardez en tête que, contrairement aux autres promptes, il ne modifie absolument rien de votre code. Ou ici, de toute autre projet, là, je parle de code. Ça peut être bien entendu. Regardez en tête que ça peut être tout simplement une application. Ça peut être un PDF, un CV, un document board, peu importe. Donc, voyez ici, donc, il va nous demander, est-ce qu'on fait ? Est-ce qu'on autorise les modifications ? Donc, je vais faire ici la petite fenêtre. Et en fait, ici, donc, je vais vous vérifier ici le petit mode plan à droite. Et vous voyez, vous allez retrouver tout le plan qui a été définie ici par Claude. Avant de générer le code. Donc, on retrouve le contexte. Donc, l'utilisateur veut une page ici avec des explications que je vais demander sur la génération de documents. Ok ? On va retrouver tout ce qui est optimisation SEO. Ça c'est ce qui est noté dans Claude.md. Donc, il le garde en tête. Il nous dit ensuite, les fichiers qui vont être modifiés créés. Donc, là, il va ajouter une entreté de poste ici. Il va créer un article complet ici. Il va ajouter un slug ici. Il va ajouter un article structure 1800 mots. Donc, on est sur une structure intro, H2H2. Donc, là, c'est optimisation SEO. Les metta-data, bien implementation. Ok ? Et là, on va retrouver toutes différentes... différentes et bien fonctionnalités. Biennification ici. On va pouvoir ensuite taper NPM rendez-vous une fois que ce sera terminé. On navigue sur ce slug. On regarde tout est bon. On vérifie. On vérifie aussi dans le site map ici pour l'optimisation si notre url est bien comprise dedans. Et ideme dans notre fichier gisonne pour notamment les résultats enrichis de Google. Ça, ça permet d'ajouter des informations à Google. Donc, ici, la question, voilà. Soit vous réviser, vous lui proposez ici un autre plan. Vous lui demandez ici de réviser. Soit ici vous acceptez, où vous acceptez et autorisez les modifications. Et là, pour refuser, alors, petit pied à l'égisci, il n'y a pas de bouton de cliner. Donc, ce que je fais ici, je refuse. Voilà. Le point est sauvir des îles-là en tête pour revenir dessus. En cas de besoin, là, vous avez compris, je pense, l'intérêt justement du matin. Et justement d'avoir en tête ce qui va vous modifier et d'adapter aux besoins non attention ne modifie pas se fichier. Laisse le intact, mais tout chose de chose. C'est de choses comme ça.

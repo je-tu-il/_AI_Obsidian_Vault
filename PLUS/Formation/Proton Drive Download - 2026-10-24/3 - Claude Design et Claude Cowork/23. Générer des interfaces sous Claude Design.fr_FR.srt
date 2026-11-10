@@ -1,0 +1,946 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.480
+Alors c'est parti ! Dans cette vidéo nous allons apprendre à manipuler directement dans Cloud
+
+2
+00:00:05.480 --> 00:00:10.079
+Design, donc nous allons effectuer des tâches concrètes. Ici on va pas parler de théorie,
+
+3
+00:00:10.079 --> 00:00:15.560
+on va ici voir en détail comment se compose l'interface et à quoi ça sert concrètement.
+
+4
+00:00:15.560 --> 00:00:24.040
+Donc je vous laisse vous rendre ici sur le lien cloud.ai.design et vous allez atterrir ici dans
+
+5
+00:00:24.040 --> 00:00:31.159
+cette interface. A savoir que cet élément donc cet outil est disponible seulement à ce jour pour
+
+6
+00:00:31.159 --> 00:00:37.080
+les versions payantes parce que vous allez devoir utiliser le modèle opus 4.7. Il me semble que les
+
+7
+00:00:37.080 --> 00:00:43.479
+autres modèles de cloud ici ne sont pas disponibles. Donc on va voir concrètement dans cette vidéo,
+
+8
+00:00:43.479 --> 00:00:49.240
+comme je vous le disais, et bien exactement comment ça marche pas à pas en partant de zéro. Donc je
+
+9
+00:00:49.240 --> 00:00:53.959
+vais vous expliquer où cliquer, ce que chaque bouton fait et surtout pourquoi cet outil est
+
+10
+00:00:53.959 --> 00:01:00.400
+différent de tout ce qu'on a vu jusqu'ici de la part des différents modèles d'intelligence
+
+11
+00:01:00.400 --> 00:01:07.879
+artificielle qu'on a à ce jour comme Gmini, chatgpt, etc. Donc avant de rentrer dans la
+
+12
+00:01:07.879 --> 00:01:13.879
+partie pratique et la création de quelque chose de fonctionnel, quelques mots sur Cloud Design
+
+13
+00:01:13.879 --> 00:01:19.000
+pour bien comprendre dans un premier temps ce que c'est. Cloud Design c'est un espace de création
+
+14
+00:01:19.160 --> 00:01:24.440
+visuelle qui tourne sur cloud, donc le modèle d'intelligence artificielle d'entropique. Mais
+
+15
+00:01:24.440 --> 00:01:29.839
+contrairement ici à un simple chat, ici vous êtes dans un environnement de design. Vous allez pouvoir
+
+16
+00:01:29.839 --> 00:01:36.040
+voir ce que vous créez en direct, modifier les couleurs, tester des variantes et surtout exporter
+
+17
+00:01:36.040 --> 00:01:42.480
+ensuite votre résultat. Et ce qui est le rang unique à ce jour c'est que dessous en fait on
+
+18
+00:01:42.480 --> 00:01:47.879
+utilise Cloud Code, donc le moteur de code d'entropique. Ça veut dire que ce n'est pas
+
+19
+00:01:47.879 --> 00:01:54.919
+juste un générateur de jolis interfaces, de jolis éléments visuels. Ce que vous allez créer
+
+20
+00:01:54.919 --> 00:02:00.040
+c'est vraiment du code fonctionnel que vous allez pouvoir récupérer et utiliser directement par la
+
+21
+00:02:00.040 --> 00:02:08.679
+suite. Donc je vous ai montré ici le lien pour y accéder cloud.ai.design. Je crois qu'il n'y a
+
+22
+00:02:08.679 --> 00:02:13.279
+pas de bouton actuellement encore, ça va venir de toute façon dans l'interface. Donc il va
+
+23
+00:02:13.279 --> 00:02:19.440
+falloir un abonnement premium, donc le modèle pro ou le plan entreprise, et vous allez pouvoir
+
+24
+00:02:19.440 --> 00:02:26.839
+atterrir dans cette interface. Alors dans la partie pratique, moi pour cette vidéo j'ai choisi de créer
+
+25
+00:02:26.839 --> 00:02:32.520
+quelque chose de concret. On va créer un portfolio personnel pour un designer freelance. Voilà c'est
+
+26
+00:02:32.520 --> 00:02:37.800
+un bon exemple ici pratique parce que c'est visuel, on va avoir du contenu et surtout on va
+
+27
+00:02:37.800 --> 00:02:43.759
+vouloir plusieurs pages. Une page d'accueil, une page projet, une page contact. Donc quand vous
+
+28
+00:02:43.759 --> 00:02:48.199
+arrivez ici sur cloud.design, vous avez en bas de l'écran un bouton pour créer un nouveau projet.
+
+29
+00:02:48.199 --> 00:02:53.639
+Donc en fait tout simplement vous allez retrouver en détail dans cette colonne de gauche ici la
+
+30
+00:02:53.639 --> 00:02:59.240
+création de votre projet. Vous allez avoir quatre options. Le prototype, alors ça va être plutôt tout
+
+31
+00:02:59.240 --> 00:03:03.919
+ce qui est site et application. On va retrouver tout ce qui est présentation ici dans l'onglet
+
+32
+00:03:03.919 --> 00:03:09.440
+slide deck. On va retrouver from template, ça veut dire que c'est à partir d'un modèle existant.
+
+33
+00:03:09.440 --> 00:03:15.960
+Et ici on va avoir autre, donc voilà là c'est autre type, on va avoir un peu un for tout ici.
+
+34
+00:03:15.960 --> 00:03:22.360
+Donc le project name, ça va être le nom de votre projet. Le design system, ça va être ici en fait
+
+35
+00:03:22.360 --> 00:03:28.360
+le fait de choisir un système de design existant à appliquer. Donc design system pour le moment par
+
+36
+00:03:28.360 --> 00:03:35.320
+défaut on n'a que celui ci. Si vous en avez déjà créé, vous allez les retrouver dans ce menu
+
+37
+00:03:35.320 --> 00:03:43.080
+déroulant. On retrouve ensuite wireframe et hide fidelity ici. Ce sont deux modes de rendu. En fait
+
+38
+00:03:43.080 --> 00:03:49.600
+ici celui de gauche veut dire que c'est un squelette en niveau de gris, juste la structure. Et à droite
+
+39
+00:03:49.600 --> 00:03:56.199
+ici c'est un rendu visuel avec des couleurs, une police, des images. Voilà donc on va voir, je
+
+40
+00:03:56.199 --> 00:04:01.520
+pense qu'on va utiliser ce modèle, c'est plus sympa. Et on va avoir un rendu qui sera vraiment
+
+41
+00:04:01.520 --> 00:04:07.039
+propre aussi visuellement, c'est tout l'intérêt justement de ce design. En haut sinon on retrouve
+
+42
+00:04:07.039 --> 00:04:13.080
+quatre éléments ici. Alors je vais passer rapidement. Récent, ça va être des derniers projets. Your
+
+43
+00:04:13.080 --> 00:04:17.760
+design, ici ça va être tous vos projets. Les exemples, ici vous allez retrouver en fait des
+
+44
+00:04:17.760 --> 00:04:23.640
+exemples fournis par Anthropic pour pouvoir vous inspirer tout simplement. Voilà vous voyez ici,
+
+45
+00:04:23.640 --> 00:04:33.359
+app onboarding. Ici c'est pour créer des visuels de cartes interactifs. Donc voilà,
+
+46
+00:04:33.359 --> 00:04:38.000
+et là vous allez retrouver tout un tas d'éléments en fait disponibles par Anthropic. Ensuite vous
+
+47
+00:04:38.000 --> 00:04:45.279
+avez design system, là ça va être vos designs sauvegardés tout simplement. Donc c'est parti,
+
+48
+00:04:45.279 --> 00:04:52.079
+on va créer ici notre petite application. On reste ici dans prototype. Vous allez ici affecter un nom
+
+49
+00:04:52.079 --> 00:05:00.160
+à votre application. Par exemple, mon application. Design system, on va laisser par défaut. On va
+
+50
+00:05:00.160 --> 00:05:05.640
+choisir height fidelity ici et on va tout simplement cliquer sur create. C'est à partir de là qu'on va
+
+51
+00:05:05.640 --> 00:05:11.519
+directer justement à Cloud ce que l'on souhaite concrètement dans notre projet. Donc on a plusieurs
+
+52
+00:05:11.519 --> 00:05:16.799
+possibilités. Soit on ajoute ici des captures d'écran de choses existantes. Donc pour vous
+
+53
+00:05:16.799 --> 00:05:22.559
+inspirer ici, demander à Cloud par exemple de vous inspirer, de s'inspirer de choses existantes.
+
+54
+00:05:22.559 --> 00:05:27.959
+Vous allez pouvoir ici lui donner du code existant d'une application. Ici un fichier
+
+55
+00:05:27.959 --> 00:05:35.959
+figma. Et ici ça va être tout ce qui est système de design existant en fait. Notamment si vous
+
+56
+00:05:35.959 --> 00:05:41.239
+avez déjà une charte graphique définie dans Cloud, vous allez pouvoir la lier ici. Et vous allez
+
+57
+00:05:41.239 --> 00:05:48.279
+retrouver la barre classique de prompt. A savoir qu'ici vous allez consommer des
+
+58
+00:05:48.279 --> 00:05:55.239
+tokens avec Opus 4.7 actuellement. Donc attention ça consomme pas mal. Je vous conseille de
+
+59
+00:05:55.239 --> 00:06:01.359
+vérifier de temps en temps un petit peu l'utilisation. Donc on va ici lancer notre projet. Alors je veux
+
+60
+00:06:01.359 --> 00:06:13.359
+créer... Donc on va bien détailler ici notre premier prompt. L'objectif c'est d'avoir un
+
+61
+00:06:13.359 --> 00:06:19.880
+premier résultat sympa dès le premier prompt. Donc pour ma part ici je veux créer un portfolio
+
+62
+00:06:19.880 --> 00:06:32.760
+pour un designer freelance spécialisé en identité de marque. Le ton doit être élégant et
+
+63
+00:06:32.760 --> 00:06:47.839
+minimaliste avec une palette sombre. Donc là on va lui spécifier qu'il me faut une page d'accueil
+
+64
+00:06:47.839 --> 00:07:03.799
+avec une phrase d'accroche. Et une liste de services. Une page projet avec des vignettes.
+
+65
+00:07:03.799 --> 00:07:11.959
+Et une page de contact. On va pouvoir lancer directement. C'est parti. Donc on va avoir
+
+66
+00:07:12.160 --> 00:07:21.519
+Cloud Code ici qui va venir interagir avec notre Cloud Design. Donc il va vous poser des
+
+67
+00:07:21.519 --> 00:07:26.679
+questions. Vous allez avoir ici un portfolio designer freelance. Quelques questions. Nom du
+
+68
+00:07:26.679 --> 00:07:32.559
+designer ici. Ce qui apparaîtra sur le portfolio. On va retrouver la phrase d'accroche. La liste des
+
+69
+00:07:32.559 --> 00:07:38.519
+services. Ici sur fond sombre quelle touche de couleur vous parle le plus. Le style ici. Le
+
+70
+00:07:38.559 --> 00:07:44.640
+nombre de projets etc. Donc là c'est quelque chose qui se différencie concrètement par rapport à un
+
+71
+00:07:44.640 --> 00:07:49.720
+Cloud Code. Toutes ces questions en fait vous n'allez pas les avoir dans un Cloud Code classique.
+
+72
+00:07:49.720 --> 00:07:56.359
+Et c'est ce qui va créer justement un système vraiment unique dans Cloud Design ici. Donc c'est
+
+73
+00:07:56.359 --> 00:08:02.000
+parti. On va essayer de remplir ça assez rapidement. Donc nom du designer. Alors là je vais mettre un
+
+74
+00:08:02.119 --> 00:08:10.959
+par exemple studio. Je vais mettre mon studio. Ici en phrase d'accroche on va noter alors
+
+75
+00:08:10.959 --> 00:08:23.239
+designer d'identité de marque qui donne envie de regarder deux fois. On va retrouver ensuite la
+
+76
+00:08:23.239 --> 00:08:31.799
+liste des services. Donc là vous allez énumérer la liste de vos services. Identité de marque. Logo
+
+77
+00:08:32.799 --> 00:08:44.840
+type. Qu'est-ce qu'on va mettre d'autre ? Chart graphique. Direction artistique. Couleur d'accent
+
+78
+00:08:44.840 --> 00:08:52.239
+ici. Alors pour quelque chose d'élégant et sombre je vais recommander ici. Alors comment ça s'appelle
+
+79
+00:08:52.239 --> 00:08:57.440
+ici ? On a or chaud, blanc cassé, terre brûlée. Je pense terre brûlée est pas mal. Là c'est quelque
+
+80
+00:08:57.559 --> 00:09:03.840
+chose de chaud. Sinon on a or chaud qui peut être pas mal justement. En style typographique on va
+
+81
+00:09:03.840 --> 00:09:12.200
+utiliser serif élégant ici. Donc là c'est vraiment parfait pour notre identité visuelle. Ça c'est
+
+82
+00:09:12.200 --> 00:09:18.679
+quelque chose de très bien. Le nombre de projets à afficher. Alors en fait ici on va en afficher
+
+83
+00:09:18.679 --> 00:09:27.159
+6. Voilà on va pas surcharger non plus. Le style de mise en page on va rester sur éditorial ici. En
+
+84
+00:09:27.200 --> 00:09:33.280
+fait ça va être le style qui impressionne notamment pour ce qui est portfolio de design. Je vous
+
+85
+00:09:33.280 --> 00:09:37.039
+laisse en tout cas si vous souhaitez tester différents styles. Vous allez pouvoir modifier
+
+86
+00:09:37.039 --> 00:09:45.719
+aussi par la suite sans souci. Pour le portfolio ici, moi je vais utiliser ce style. On retrouve
+
+87
+00:09:45.719 --> 00:09:52.159
+ensuite nom de projet. Alors là c'est optionnel vous voyez. On va pas mettre info de contact. Alors
+
+88
+00:09:52.200 --> 00:10:01.440
+on va mettre contact arrobas mon studio.fr. Et éléments supplémentaires. Qu'est-ce qu'on peut
+
+89
+00:10:01.440 --> 00:10:09.200
+cocher ici par exemple une section à propos. Le mode animation d'entrée. Mode clair sombre ça
+
+90
+00:10:09.200 --> 00:10:17.119
+c'est intéressant. On va mettre aussi animation d'entrée élaborée. Et là vous allez avoir
+
+91
+00:10:17.119 --> 00:10:25.239
+quelque chose vraiment de très intéressant. Le reste on peut mettre les deux là finalement
+
+92
+00:10:25.239 --> 00:10:28.640
+aussi. De toute façon bon même si on n'a pas de témoignage. Et là on va pouvoir cliquer sur
+
+93
+00:10:28.640 --> 00:10:34.520
+continuer. Et là CloudCode va pouvoir commencer la création directement de son design. Donc vous
+
+94
+00:10:34.520 --> 00:10:41.919
+allez pouvoir suivre en direct le process à gauche. Il va cocher ici une fois que les différentes
+
+95
+00:10:41.919 --> 00:10:45.719
+étapes seront terminées. Donc là il est en train d'écrire. Vous voyez il est en train d'écrire le
+
+96
+00:10:45.719 --> 00:10:56.239
+fichier ici portfolio.html. Donc là on va se retrouver directement dans le résultat. Donc
+
+97
+00:10:56.239 --> 00:11:01.400
+nous y voilà. Ici Cloud a terminé de charger ce qu'on lui a demandé de faire. Donc on va voir un
+
+98
+00:11:01.400 --> 00:11:06.880
+récap ici avec les pages interactives. Détails de finition etc. Donc il va même nous suggérer
+
+99
+00:11:06.880 --> 00:11:12.479
+ici différentes choses. Vous allez retrouver ici une fenêtre de prévisualisation au centre de
+
+100
+00:11:12.479 --> 00:11:17.640
+l'écran. Donc là c'est pas juste une image c'est vraiment votre site. C'est vraiment votre site qui
+
+101
+00:11:17.640 --> 00:11:23.479
+va tourner. Vous voyez ici donc il est vraiment fonctionnel et complet par rapport à ce qu'on
+
+102
+00:11:23.479 --> 00:11:31.520
+lui a demandé. On a donc un onglet accueil, notre onglet projet ici et notre onglet contact. Première
+
+103
+00:11:31.520 --> 00:11:36.080
+fonctionnalité très sympathique c'est ce qu'on appelle le panneau Tweaks. Vous allez le retrouver
+
+104
+00:11:36.080 --> 00:11:41.119
+ici. Donc par défaut il est coché. Et en fait vous allez avoir ici un petit encadré avec des
+
+105
+00:11:41.119 --> 00:11:48.760
+modifs que vous allez pouvoir directement et bien incorporer à votre design. Les choix qui sont
+
+106
+00:11:48.760 --> 00:11:54.400
+ici montrés ce sont les choix que Cloud a fait pendant la génération. Vous pouvez les modifier
+
+107
+00:11:54.400 --> 00:11:59.599
+instantanément sans retaper ici quoi que ce soit dans le chat. Donc par exemple si je sélectionne
+
+108
+00:11:59.599 --> 00:12:06.280
+une nouvelle couleur avec un ton violet vous voyez on voit toute la modification en direct
+
+109
+00:12:06.280 --> 00:12:11.960
+dans notre design. La typographie c'est pareil. Donc là par exemple si je change de typographie
+
+110
+00:12:11.960 --> 00:12:17.799
+vous voyez ça change concrètement sur notre site. Et vous allez retrouver ici le layout du projet.
+
+111
+00:12:17.799 --> 00:12:23.000
+Donc on peut tester si tout est fonctionnel. On lui a demandé un mode sombre et clair. Vous voyez ici
+
+112
+00:12:23.000 --> 00:12:29.280
+on clique dessus avec un petit effet en fait quand on change de mode ici. Donc c'est
+
+113
+00:12:29.280 --> 00:12:35.000
+vraiment très sympathique. On a vraiment des sites qui font très professionnels et qui demandaient
+
+114
+00:12:35.000 --> 00:12:41.039
+auparavant vraiment une technique assez poussée justement pour pouvoir arriver à ce genre de
+
+115
+00:12:41.039 --> 00:12:47.000
+résultat. Donc encore une fois la puissance du Twix ici c'est que vous pouvez modifier certaines
+
+116
+00:12:47.000 --> 00:12:52.440
+choses notamment ici la couleur prédominante de votre site, la typographie sans repasser par le
+
+117
+00:12:52.440 --> 00:12:57.960
+chat. Donc ça ne consomme pas ici de tokens. Donc on retrouve quoi comme autre option ? On va
+
+118
+00:12:57.960 --> 00:13:03.919
+retrouver ici dans l'interface un petit bouton pour revenir en arrière. Là ça va revenir ici
+
+119
+00:13:04.440 --> 00:13:09.960
+dans le chat en arrière. Ici vous allez avoir un petit message pour recharger. En fait ça va
+
+120
+00:13:09.960 --> 00:13:15.400
+recharger votre prompt pour avoir ici une nouvelle idée. En fait ça va, Claude va vous proposer une
+
+121
+00:13:15.400 --> 00:13:20.719
+nouvelle idée par rapport au prompt initial. Ensuite donc Twix on l'a vu. On a comment ici
+
+122
+00:13:20.719 --> 00:13:26.679
+c'est pour ajouter des petits post-it tout simplement. Des post-it virtuels ici. Donc
+
+123
+00:13:26.679 --> 00:13:32.000
+c'est utile si vous travaillez notamment en équipe ou si vous voulez noter des retours. Voilà par
+
+124
+00:13:32.000 --> 00:13:41.520
+exemple ici et vous tapez un commentaire. On va taper ici send to Claude. Alors là ce qu'il
+
+125
+00:13:41.520 --> 00:13:46.320
+nous a fait c'est qu'il nous a modifié la ligne d'accroche avec le texte que j'ai tapé. Donc si
+
+126
+00:13:46.320 --> 00:13:51.919
+je recharge ici la version, on va voir la dernière version, voilà avec mon commentaire ici. Bon ça
+
+127
+00:13:51.919 --> 00:13:57.080
+n'a plus de sens mais c'est pas grave. On retrouve ensuite le mode d'édition direct. Donc si je
+
+128
+00:13:57.080 --> 00:14:03.520
+clique dessus ici, vous allez pouvoir en fait cliquer sur n'importe quel texte de la page,
+
+129
+00:14:03.520 --> 00:14:11.559
+puis le modifier par un autre texte, ajuster sa phrase. Vous voyez donc par exemple si je clique
+
+130
+00:14:11.559 --> 00:14:17.960
+ici sur designer d'identité, je vais avoir ici toutes les options de mon texte. Vraiment comme
+
+131
+00:14:17.960 --> 00:14:23.679
+un constructeur ici de site internet avec toutes les options disponibles sans passer par du code.
+
+132
+00:14:23.760 --> 00:14:29.440
+Vous avez ici la police, la taille, la couleur, etc. Et ça vraiment pour tous les éléments de
+
+133
+00:14:29.440 --> 00:14:35.960
+votre site. On retrouve ensuite le mode de dessin. Alors ici c'est un mode de dessin à
+
+134
+00:14:35.960 --> 00:14:40.640
+main levée. Vous allez pouvoir dessiner un cercle, des flèches, des éléments et ensuite taper dans
+
+135
+00:14:40.640 --> 00:14:48.400
+le chat en fait ce que vous voulez changer à cet endroit précis. Admettons ici, je vais entourer,
+
+136
+00:14:49.119 --> 00:15:01.640
+voir les projets. Je peux appuyer sur send ici pour envoyer. Donc là il a trouvé le lien,
+
+137
+00:15:01.640 --> 00:15:05.280
+il va nous demander je pense qu'est-ce qu'on souhaite faire. Donc là il est en train d'analyser
+
+138
+00:15:05.280 --> 00:15:13.960
+l'image. Donc ça c'est vraiment le mode dessin, c'est pour montrer un élément à Claude. Donc là
+
+139
+00:15:14.320 --> 00:15:20.640
+il a détecté que c'était voir le projet. Je vais transformer ce bouton en remplaçant le simple
+
+140
+00:15:20.640 --> 00:15:25.400
+seulement par un contour ovale. Donc là il nous a proposé une modification. Je ne l'ai pas
+
+141
+00:15:25.400 --> 00:15:29.320
+forcément demandé. On peut annuler, on peut revenir en arrière si on souhaite. Mais en tout
+
+142
+00:15:29.320 --> 00:15:35.000
+cas ce mode dessin est très sympathique. En fait ça permet d'éviter dans le chat de dire à cet
+
+143
+00:15:35.000 --> 00:15:40.080
+endroit il y a un texte qui me plaît pas, je vais le modifier, etc. Ça c'est plus rapide. On va
+
+144
+00:15:40.080 --> 00:15:52.200
+voir le niveau de zoom ici de votre site. Donc par défaut on est sur 100%. Ici à droite on va
+
+145
+00:15:52.200 --> 00:15:58.760
+avoir un menu avec plusieurs options d'affichage. Vous allez retrouver donc full screen pour plein
+
+146
+00:15:58.760 --> 00:16:05.799
+écran. Vous allez retrouver new tab pour nouvel onglet, vue mobile aussi. Alors ici si je clique
+
+147
+00:16:06.159 --> 00:16:12.719
+sur full screen, ça va rien changer pour vous de toute façon. C'est pour avoir votre site en
+
+148
+00:16:12.719 --> 00:16:20.919
+plein écran ici. Vous allez retrouver nouvel onglet ici et en fait vous allez avoir votre site ici dans
+
+149
+00:16:20.919 --> 00:16:25.520
+un nouvel onglet. Là on va pouvoir le voir directement en direct. Est-ce que tout est
+
+150
+00:16:25.520 --> 00:16:31.479
+fonctionnel ? Les boutons sont cliquables. Ici tout est cliquable, c'est rapide, c'est réactif.
+
+151
+00:16:31.479 --> 00:16:39.119
+Et puis il a respecté ce que je lui ai demandé, à savoir ici quelque chose qui ressemble à un
+
+152
+00:16:39.119 --> 00:16:44.760
+portfolio, un univers sombre ici avec ma couleur violette. Voilà globalement un petit peu les
+
+153
+00:16:44.760 --> 00:16:50.640
+différentes options qu'on a dans ce menu concernant nos modifications. Alors on va voir maintenant la
+
+154
+00:16:50.640 --> 00:16:54.719
+notion de système de design. Là ça va être intéressant. Si vous avez quelque chose qui
+
+155
+00:16:54.719 --> 00:17:01.000
+vous plaît ici en termes de design, à savoir la typographie, on va retrouver tout ce qui est les
+
+156
+00:17:01.000 --> 00:17:05.680
+couleurs utilisées, les tailles du texte, des textes ici, les styles des boutons, etc. Ce qu'on
+
+157
+00:17:05.680 --> 00:17:19.160
+peut faire ici, on peut demander tout simplement à Claude de générer un système de design à
+
+158
+00:17:19.160 --> 00:17:30.199
+partir de ce portfolio. On va pouvoir envoyer. Claude va analyser tout le design qu'on a fait,
+
+159
+00:17:31.160 --> 00:17:35.640
+il va regarder les couleurs utilisées, parce que là par exemple j'ai utilisé du violet,
+
+160
+00:17:35.640 --> 00:17:40.959
+donc j'ai modifié ici la couleur, les polices, les styles de composants, et il va construire
+
+161
+00:17:40.959 --> 00:17:46.719
+automatiquement le système de design qui correspond, qui va pouvoir être ensuite réutilisé par la
+
+162
+00:17:46.719 --> 00:17:52.920
+suite. En définition ici, un système de design en fait c'est un document de référence qui va
+
+163
+00:17:52.920 --> 00:17:57.119
+regrouper les règles visuelles d'un projet. Vous allez retrouver dedans tout ce qui est
+
+164
+00:17:57.119 --> 00:18:01.439
+couleurs, comme je le disais, les polices, les styles de boutons, etc.
+
+165
+00:18:05.439 --> 00:18:09.599
+Donc là il est en train de faire son travail, l'idée c'est que nous allons ensuite aller dans
+
+166
+00:18:09.599 --> 00:18:14.920
+la page d'accueil, et en fait on va retrouver tous les design systèmes qu'on a créés et
+
+167
+00:18:14.920 --> 00:18:18.959
+sauvegardés. Et ça va nous permettre justement d'utiliser pour d'autres projets, et bien si on
+
+168
+00:18:18.959 --> 00:18:24.439
+a d'autres projets à créer, à partir d'un design système existant. Et nous voilà donc avec le
+
+169
+00:18:24.439 --> 00:18:32.719
+résultat. Donc le résultat est sous la forme ici en fait d'onglets qui regroupent en fait les
+
+170
+00:18:32.719 --> 00:18:38.280
+design, donc le design ici de votre application, donc de votre projet. On va retrouver ici tout
+
+171
+00:18:38.280 --> 00:18:43.680
+ce qui touche au logo et à la marque, donc ici avec des différentes tailles de logo, tout ce
+
+172
+00:18:43.680 --> 00:18:49.280
+qui touche à la navigation, aux boutons, ici au label. On va retrouver les composants, donc les
+
+173
+00:18:49.280 --> 00:18:54.280
+composants de formulaire, carte de service, vignettes, témoignages, statistiques. Et bien
+
+174
+00:18:54.280 --> 00:18:59.560
+entendu tout ça, ça va être adaptable selon votre projet. Par exemple ici moi j'ai carte de service
+
+175
+00:18:59.560 --> 00:19:04.280
+parce que dans mon projet j'avais dicté que je souhaitais des cartes de service, mais c'est pas
+
+176
+00:19:04.280 --> 00:19:08.959
+le cas pour tout le monde. Les statistiques, typographie ici, et bien entendu vous allez
+
+177
+00:19:08.959 --> 00:19:15.560
+pouvoir ensuite demander à Claude de par exemple modifier un élément dans un élément particulier.
+
+178
+00:19:15.560 --> 00:19:20.400
+Par exemple ici mon formulaire si je souhaite avoir un autre type de police, je peux lui
+
+179
+00:19:20.400 --> 00:19:26.920
+stipuler de modifier dans mon design system la police en question. Donc maintenant que vous avez
+
+180
+00:19:26.920 --> 00:19:34.640
+créé votre propre design system, vous allez pouvoir l'importer par défaut dans votre page d'accueil,
+
+181
+00:19:34.640 --> 00:19:38.760
+et maintenant quand vous allez créer un projet vous allez pouvoir l'utiliser. Donc pour ce faire
+
+182
+00:19:38.760 --> 00:19:44.640
+vous allez cliquer sur export ici, et on va télécharger en fait le projet dans un fichier
+
+183
+00:19:44.640 --> 00:19:52.280
+zip ici. On revient sur la page d'accueil, on clique sur design system, create ici, et en fait
+
+184
+00:19:52.280 --> 00:19:59.640
+ici vous allez pouvoir sélectionner un dossier. Donc moi je vais sélectionner, alors j'ai tout
+
+185
+00:19:59.640 --> 00:20:07.239
+simplement déplacé le fichier ici, mon application proto.zip, donc ici logo, asset, font, donc ici
+
+186
+00:20:07.280 --> 00:20:13.479
+tout ce qui est police etc. On va cliquer sur continuer pour générer, et alors ici ça va
+
+187
+00:20:13.479 --> 00:20:16.920
+mettre un petit peu de temps, donc vous allez pouvoir cliquer sur générer ensuite, et vous
+
+188
+00:20:16.920 --> 00:20:22.439
+allez avoir ensuite votre design system qui va être intégré en fait et bien directement à votre
+
+189
+00:20:22.439 --> 00:20:27.800
+cloud design. Donc ici j'ai passé un élément important, c'est tout ce qui est export. Vous
+
+190
+00:20:27.800 --> 00:20:34.119
+allez pouvoir exporter votre projet en fichier zip, donc tout le projet que ce soit html, css et
+
+191
+00:20:34.119 --> 00:20:39.880
+javascript, donc tout le code du projet ici dans un seul dossier, et ensuite le déposer par exemple
+
+192
+00:20:39.880 --> 00:20:44.920
+sur votre hébergeur, hostinger ou un autre hébergeur. Et ensuite vous allez pouvoir mettre
+
+193
+00:20:44.920 --> 00:20:51.119
+en ligne votre site, votre application. Ensuite on a ici export as pdf, donc ça va être une version
+
+194
+00:20:51.119 --> 00:20:55.959
+statique page par page. Donc là c'est intéressant si par exemple vous souhaitez envoyer une maquette
+
+195
+00:20:56.079 --> 00:21:02.040
+à un client avant de passer directement à la validation. Le powerpoint, donc là ça va être
+
+196
+00:21:02.040 --> 00:21:08.439
+donc ça va être des slides. Canva ici, ça va être donc si vous continuez à travailler là bas,
+
+197
+00:21:08.439 --> 00:21:13.599
+notamment pour tout ce qui est mise en forme finale. Et cloud code, ici notamment ça va nous
+
+198
+00:21:13.599 --> 00:21:18.479
+permettre justement d'utiliser cloud code pour améliorer et créer d'autres fonctionnalités pour
+
+199
+00:21:18.479 --> 00:21:28.000
+notre site. Donc en pratique ici si je clique sur end of to cloud code, en fait vous allez avoir
+
+200
+00:21:28.000 --> 00:21:35.959
+ici une commande spéciale générée par cloud, donc une sorte d'instruction qui dit à cloud code
+
+201
+00:21:35.959 --> 00:21:42.239
+lis ce fichier de design, récupère les informations, donc couleur, police, etc. Et utilise-les comme
+
+202
+00:21:42.280 --> 00:21:50.479
+référence pour coder et bien la vraie application. Donc beaucoup de personnes en fait utilisent,
+
+203
+00:21:50.479 --> 00:21:56.359
+vont utiliser je pense cloud design pour tout ce qui est justement design, et ensuite ils vont
+
+204
+00:21:56.359 --> 00:22:01.439
+importer le design de leur application dans cloud code pour passer à un développement un peu plus
+
+205
+00:22:01.439 --> 00:22:08.520
+poussé de leur application. Et comme ça on n'a vraiment pas de perte d'informations entre les
+
+206
+00:22:08.520 --> 00:22:16.199
+deux. Sinon là l'option que j'utilise, là que j'ai déjà utilisé, c'est vraiment l'export en
+
+207
+00:22:16.199 --> 00:22:23.000
+fichier zip et ensuite dans cloud code. En fait tout simplement je vais intégrer mon fichier zip
+
+208
+00:22:23.000 --> 00:22:28.160
+dans cloud code, donc là par exemple je peux le faire. Et donc là j'ai ouvert une fenêtre cloud
+
+209
+00:22:28.160 --> 00:22:35.560
+code, je vais pouvoir lui intégrer directement le projet, donc je lui envoie ici le fichier zip,
+
+210
+00:22:35.719 --> 00:22:42.319
+et l'intérêt ici justement c'est que je vais pouvoir travailler en local directement depuis
+
+211
+00:22:42.319 --> 00:22:48.199
+ici mon terminal, et je vais pouvoir continuer à développer dessus avec des instructions à
+
+212
+00:22:48.199 --> 00:22:53.479
+donner ici à cloud code. Et tant que je suis ici dans cloud code, je vais pouvoir aussi vous
+
+213
+00:22:53.479 --> 00:23:02.079
+montrer quelque chose qui est important à connaître. Donc je vais ouvrir les paramètres de mon compte,
+
+214
+00:23:02.400 --> 00:23:08.400
+ici utilisation, et en fait ce qu'il faut savoir pour cloud design c'est que vous allez utiliser
+
+215
+00:23:08.400 --> 00:23:15.040
+un quota séparé de votre abonnement cloud habituel. Donc c'est pas le même compteur
+
+216
+00:23:15.040 --> 00:23:20.040
+que les conversations classiques, en fait vous pouvez voir votre utilisation ici dans les
+
+217
+00:23:20.040 --> 00:23:26.319
+paramètres directement. Donc c'est dans l'application ordinateur, je sais pas si sur
+
+218
+00:23:26.319 --> 00:23:33.520
+le site vous avez accès, et dans les paramètres ici dans utilisation. Mais à savoir, gardez en
+
+219
+00:23:33.520 --> 00:23:42.119
+tête que ici en fait, donc les deux quotas ne se cannibalisent pas. Si vous épuisez ici votre
+
+220
+00:23:42.119 --> 00:23:50.319
+quota de cloud design, vous pouvez quand même accéder à cloud normal sans problème. Donc pour
+
+221
+00:23:50.319 --> 00:23:54.400
+finir, pour conclure, comme je vous le disais en début de vidéo, attention à la consommation de
+
+222
+00:23:54.400 --> 00:24:00.920
+cloud design. Il utilise opus 4.7. Ici j'ai utilisé, alors là c'est un compte ici pour la,
+
+223
+00:24:00.920 --> 00:24:08.280
+c'est un autre compte que j'utilise pour cloud, il a utilisé 50% juste entre guillemets pour la
+
+224
+00:24:08.280 --> 00:24:12.199
+génération du projet qu'on a fait pour cette vidéo. Donc c'est vraiment pour vous montrer,
+
+225
+00:24:12.199 --> 00:24:19.800
+oui c'est puissant, mais attention vous allez vraiment vite atteindre ici la limite. Donc
+
+226
+00:24:19.959 --> 00:24:26.920
+alors là ça reset, je sais pas tous les combien de temps ici, si on peut cliquer, alors là c'est
+
+227
+00:24:26.920 --> 00:24:31.920
+une limite hebdomadaire en plus. Vous voyez donc j'ai l'impression que ça consomme énormément de
+
+228
+00:24:31.920 --> 00:24:38.040
+tokens. Donc mon conseil c'est lorsque vous commencez un projet, lancez d'abord une version
+
+229
+00:24:38.040 --> 00:24:44.400
+simple pour valider la direction globale avant de rentrer dans les designs et les variantes. Vous
+
+230
+00:24:44.400 --> 00:24:49.439
+allez économiser du quota. Donc pour le moment en fait, moi je fonctionne un petit peu comme ça.
+
+231
+00:24:49.439 --> 00:24:57.079
+Et sinon ce que j'ai à dire en conclusion, c'est que globalement donc c'est un très bon outil cloud
+
+232
+00:24:57.079 --> 00:25:02.119
+design, ça va faire sauter un petit peu toutes les phases de prototypage initiales de certains
+
+233
+00:25:02.119 --> 00:25:07.479
+projets pour arriver directement à quelque chose d'exploitable. Aujourd'hui je sais pas si c'est
+
+234
+00:25:07.479 --> 00:25:12.920
+parfait, il y a forcément des imperfections, déjà ça consomme énormément sur votre plan
+
+235
+00:25:12.920 --> 00:25:18.839
+d'abonnement, mais globalement le rapport temps résultat est quand même impressionnant pour
+
+236
+00:25:18.839 --> 00:25:24.239
+avoir, vous l'avez vu ici en direct, des résultats très satisfaisants rapidement.
+

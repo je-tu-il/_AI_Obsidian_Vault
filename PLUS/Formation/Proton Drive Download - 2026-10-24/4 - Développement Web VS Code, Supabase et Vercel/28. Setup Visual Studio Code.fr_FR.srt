@@ -1,0 +1,502 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.639
+Alors on se retrouve maintenant dans cette vidéo, donc toujours dans Visual Studio Code,
+
+2
+00:00:04.639 --> 00:00:10.359
+ici avec mon projet ouvert, donc les fichiers qui sont ouverts ici, avec le terminal ouvert
+
+3
+00:00:10.359 --> 00:00:17.799
+donc nous indiquant que nous sommes bien dans le projet en question. Maintenant nous allons
+
+4
+00:00:17.799 --> 00:00:22.719
+pouvoir réveiller CloudCode. Donc avant de lui demander de coder quoi que ce soit, nous devons
+
+5
+00:00:22.719 --> 00:00:29.040
+le paramétrer pour qu'il travaille ensuite comme nous le souhaitons. Donc assurez-vous ici d'avoir
+
+6
+00:00:29.040 --> 00:00:36.279
+ouvert votre terminal PowerShell ici en bas de votre écran dans Visual Studio Code. On va taper
+
+7
+00:00:36.279 --> 00:00:47.080
+ici Cloud. On va mettre oui, donc j'approuve ce dossier et maintenant donc Cloud peut accéder
+
+8
+00:00:47.080 --> 00:00:54.279
+directement à ce dossier. Donc voilà on a un petit message ici pour commencer. Vous allez
+
+9
+00:00:54.279 --> 00:01:00.400
+retrouver ici des petites indications. Je vous laisse ici regarder de votre côté. Alors si c'est
+
+10
+00:01:00.400 --> 00:01:04.720
+la première fois que vous lancez Cloud depuis Visual Studio Code, je crois que vous allez avoir
+
+11
+00:01:04.720 --> 00:01:11.040
+en fait des messages là que j'ai pas vus parce que moi j'ai déjà utilisé, notamment pour ce qui
+
+12
+00:01:11.040 --> 00:01:18.000
+est thème, thème sombre ou donc dark mode ou light mode. Là vous choisissez de votre côté et ensuite
+
+13
+00:01:18.000 --> 00:01:22.800
+il va vous demander de vous connecter à votre compte Anthropic. Vous allez vous connecter,
+
+14
+00:01:22.800 --> 00:01:28.040
+vous appuyez sur entrée. Je crois que ça va ouvrir un navigateur web. Vous vous connectez et ensuite
+
+15
+00:01:28.040 --> 00:01:32.519
+en fait ça va revenir dans Visual Studio Code et vous allez accéder ensuite à votre compte
+
+16
+00:01:32.519 --> 00:01:40.000
+qui sera connecté directement dans le terminal ici de Visual Studio Code, donc ici dans votre projet
+
+17
+00:01:40.000 --> 00:01:47.639
+en question. Alors avant de commencer ce qu'il faut savoir c'est que vous allez avoir ce qu'on
+
+18
+00:01:47.639 --> 00:01:53.839
+appelle un panneau de contrôle avec des commandes. Donc si je tape ici un slash, en fait je vais
+
+19
+00:01:53.839 --> 00:01:58.959
+avoir à disposition ce qu'on appelle des commandes slash. Ce sont des mots clés qui commencent en
+
+20
+00:01:58.959 --> 00:02:03.040
+fait tout simplement par une barre oblique. Donc vous tapez ici la barre oblique dans votre terminal
+
+21
+00:02:03.040 --> 00:02:07.120
+et vous allez avoir ici une liste qui va apparaître. Alors je vais ici un petit peu monter, de toute
+
+22
+00:02:07.120 --> 00:02:12.720
+façon on n'a rien ici donc je vais pouvoir fermer cette fenêtre et travailler exclusivement dans le
+
+23
+00:02:12.720 --> 00:02:19.919
+terminal comme cela pour le moment. Donc par exemple si vous tapez, alors on va tester par
+
+24
+00:02:19.919 --> 00:02:25.800
+exemple, vous voyez ici tout n'est pas là, il faut taper ici différentes notions. Là si je tape
+
+25
+00:02:25.800 --> 00:02:32.399
+slash theme, je fais entrée, je vais pouvoir choisir ici mon mode en fait de configuration, donc le style
+
+26
+00:02:32.399 --> 00:02:37.919
+qui va être utilisé ensuite dans le terminal. Donc voilà à vous de choisir, vous voyez ici même le
+
+27
+00:02:37.919 --> 00:02:44.679
+petit logo de cloud change de couleur, ici il est en rouge, dark mode, color only, alors je ne sais pas
+
+28
+00:02:44.679 --> 00:02:49.240
+trop ce que c'est, c'est vrai que j'utilise moi que le dark mode de base. Donc là voilà selon vos
+
+29
+00:02:49.240 --> 00:02:55.440
+préférences, vous choisissez, vous choisissez votre thème, ensuite on va pouvoir ouvrir donc
+
+30
+00:02:55.440 --> 00:03:00.880
+slash config pour pouvoir changer, ouvrir le panneau de configuration complet cette fois-ci.
+
+31
+00:03:00.880 --> 00:03:09.839
+Et c'est ici qu'on va paramétrer différentes choses par la suite, donc là ça va être des
+
+32
+00:03:09.839 --> 00:03:15.759
+choses un peu plus avancées, notamment ici fast mode, opus only, vous allez voir ici d'autres
+
+33
+00:03:15.759 --> 00:03:20.399
+paramètres, d'autres paramètres de configuration liés justement à votre projet. Ça va être ici
+
+34
+00:03:20.399 --> 00:03:25.279
+justement qu'on va pouvoir notamment optimiser la gestion de nos tokens pour pas qu'ils se
+
+35
+00:03:25.279 --> 00:03:34.520
+fassent entre guillemets allumés par nos promptes. Voilà donc ça c'était la deuxième commande, qu'est-ce
+
+36
+00:03:34.520 --> 00:03:40.320
+qu'il y a d'autre sinon comme commande ? Alors là vous faites double entrée pour sortir, de toute
+
+37
+00:03:40.320 --> 00:03:45.360
+façon on va les voir un petit peu, un petit peu au fur et à mesure. Slash modèle aussi qui peut
+
+38
+00:03:45.360 --> 00:03:51.360
+être intéressant, alors j'appuie et en fait ici donc c'est aussi à connaître, on va beaucoup
+
+39
+00:03:51.360 --> 00:03:56.520
+l'utiliser, même si moi j'ai tendance de plus en plus, notamment actuellement, avec un peu tout
+
+40
+00:03:56.520 --> 00:04:03.559
+ce qui se dit autour du modèle opus, en fait qui est très énergivore en termes de
+
+41
+00:04:03.559 --> 00:04:08.559
+tokens, même si vous avez une version à 100 dollars par mois. Vous allez voir, alors là c'est écrit
+
+42
+00:04:08.559 --> 00:04:15.960
+opus 4.6, deux fois usage versus sonnet, vous allez avoir en fait une consommation de tokens
+
+43
+00:04:16.000 --> 00:04:23.640
+beaucoup plus élevée que la version sonnet. Moi j'utilise la version sonnet pour les applications,
+
+44
+00:04:23.640 --> 00:04:28.720
+même des applications complexes, je trouve que ça fonctionne très bien. A vous de choisir,
+
+45
+00:04:28.720 --> 00:04:34.200
+à vous de choisir, si vous ne vous souciez pas en fait de la consommation de tokens, mais vous allez
+
+46
+00:04:34.200 --> 00:04:38.839
+voir vous allez être vachement limité très rapidement, vous choisissez entre sonnet et opus,
+
+47
+00:04:38.839 --> 00:04:44.679
+à savoir que je vous déconseille d'utiliser haiku pour tout ce qui est création d'applications,
+
+48
+00:04:44.760 --> 00:04:49.920
+ça ne suffit pas, c'est juste utile pour les réponses rapides comme c'est indiqué ici. Moi par
+
+49
+00:04:49.920 --> 00:04:59.640
+défaut je suis en sonnet 4.6 ici, à savoir que la deuxième ligne c'est pour ici, billet d'extra
+
+50
+00:04:59.640 --> 00:05:06.519
+usage, donc là c'est pour utiliser en fait je crois si vous avez ajouté un petit peu d'argent
+
+51
+00:05:06.519 --> 00:05:10.440
+supplémentaire en plus de votre plan, c'est possible quand vous n'avez plus de consommation
+
+52
+00:05:10.480 --> 00:05:16.799
+disponible. Moi je reste sur le recommandé 4.6, sonnet 4.6, le deuxième que je vous recommande,
+
+53
+00:05:16.799 --> 00:05:22.440
+si vous ne vous souciez pas de la consommation de tokens, c'est le opus 4.6 ici, et bien sûr il y
+
+54
+00:05:22.440 --> 00:05:27.760
+aura d'autres modèles par la suite, là où je tourne l'information, peu importe entre guillemets
+
+55
+00:05:27.760 --> 00:05:35.079
+le modèle sur lequel est cloud, actuellement c'est sur le 4.6, on va avoir mitos par la suite,
+
+56
+00:05:35.079 --> 00:05:40.000
+on va avoir d'autres versions, mais voilà globalement aujourd'hui ça reste sonnet ou opus,
+
+57
+00:05:40.000 --> 00:05:44.200
+sachant qu'opus consomme plus, donc voilà c'est tout ce que je peux vous dire actuellement,
+
+58
+00:05:44.200 --> 00:05:50.200
+ce sera à ajuster selon quand vous allez regarder l'information, sachant que tout le reste de
+
+59
+00:05:50.200 --> 00:05:57.519
+l'information bien entendu est largement, comment dire, ne va pas être modifié par rapport au
+
+60
+00:05:57.600 --> 00:06:05.079
+modèle en fait que cloud va utiliser, là c'est vraiment, ça va vraiment être quelque chose en
+
+61
+00:06:05.079 --> 00:06:12.200
+fait que vous allez avoir selon en fait le timing de quand vous allez regarder cette formation,
+
+62
+00:06:12.200 --> 00:06:17.040
+et peu importe le reste de l'information ne va pas changer, voilà là je reste ici sur cette
+
+63
+00:06:17.040 --> 00:06:25.519
+commande. Donc pour résumer, gardez en tête que le choix du modèle est important, il faut
+
+64
+00:06:25.519 --> 00:06:31.119
+comprendre la notion de token, chaque fois qu'en fait cloud va lire un code, donc va lire ou écrire
+
+65
+00:06:31.119 --> 00:06:34.760
+du code, il va consommer des jetons de votre abonnement, comme je vous l'ai dit le modèle
+
+66
+00:06:34.760 --> 00:06:41.279
+opus est très très très puissant, mais niveau jetons voilà ça consomme énormément, aujourd'hui
+
+67
+00:06:41.279 --> 00:06:46.640
+le modèle le meilleur compromis ça reste sonnet, il est rapide, il est très bon pour le code et
+
+68
+00:06:46.640 --> 00:06:50.880
+il consomme beaucoup moins, je crois que c'est de l'ordre de 2 à 4 fois moins pour un prompt par
+
+69
+00:06:50.880 --> 00:06:59.519
+rapport à un opus, donc restez, je vous conseille sur sonnet actuellement. Alors autre optimisation,
+
+70
+00:06:59.519 --> 00:07:04.799
+on va désactiver le thinking mode, donc le mode de réflexion, c'est une option qui est très gourmande
+
+71
+00:07:04.799 --> 00:07:09.399
+en jetons, quand il est activé cloud en fait va réfléchir à voix haute avant de coder, ça va
+
+72
+00:07:09.399 --> 00:07:16.320
+consommer du quota de jetons, donc on va voir comment l'activer, comment le désactiver pardon.
+
+73
+00:07:17.040 --> 00:07:21.359
+Donc dans votre barre de recherche ici, au lieu de taper une commande, sur votre clavier vous
+
+74
+00:07:21.359 --> 00:07:30.119
+tapez alt, vous appuyez sur alt plus t, vous allez avoir ici donc toggle thinking mode,
+
+75
+00:07:30.119 --> 00:07:35.600
+et ici moi vous voyez que c'est activé, par défaut je crois que c'est activé, donc je vous conseille
+
+76
+00:07:35.600 --> 00:07:39.640
+de désactiver, pareil vous allez gagner de la consommation de tokens, donc c'est un petit
+
+77
+00:07:39.640 --> 00:07:43.079
+réflexe, une petite astuce que les gens ne connaissent pas forcément, mais sur le long
+
+78
+00:07:43.079 --> 00:07:47.399
+terme vous allez vraiment gagner une capacité de production en plus. Alors qu'est-ce qu'on a
+
+79
+00:07:47.399 --> 00:07:53.239
+d'autres comme paramètres à prédéfinir avant qui peut être intéressant, on a aussi, donc je
+
+80
+00:07:53.239 --> 00:08:01.279
+vais revenir dans slash config, on a output still, alors est-ce que je vais le retrouver ici, donc
+
+81
+00:08:01.279 --> 00:08:08.920
+là j'ai mis par défaut, alors là vous faites entrer,
+
+82
+00:08:15.040 --> 00:08:16.160
+ou alors je vais tout simplement,
+
+83
+00:08:23.000 --> 00:08:31.079
+et là vous allez utiliser votre pavé directionnel, donc les flèches en fait de votre clavier, on va
+
+84
+00:08:31.119 --> 00:08:41.599
+aller ici dans la fast mode, output still ici, vous faites ensuite entrer,
+
+85
+00:08:44.919 --> 00:08:51.960
+alors non, autant pour moi, donc on va juste recommencer, je vais ici supprimer mon terminal,
+
+86
+00:08:51.960 --> 00:08:59.000
+on va en rouvrir un, on va repartir ici, on va faire close, donc slash config, ok, donc là avec
+
+87
+00:08:59.000 --> 00:09:04.440
+le pavé directionnel, on arrive ici dans output still, et avec votre flèche vers la droite,
+
+88
+00:09:04.440 --> 00:09:09.960
+hop voilà, et là on va atterrir ensuite sur le panneau de configuration, ici du,
+
+89
+00:09:09.960 --> 00:09:17.320
+de, et bien ce paramètre. Donc à savoir pourquoi je vous emmène ici, par défaut Claude est plutôt
+
+90
+00:09:17.320 --> 00:09:22.880
+concis, il va coder, il va peu parler, nous c'est ce qui va nous intéresser. Il y a aussi un mode
+
+91
+00:09:22.919 --> 00:09:32.119
+explicatif, ici vous avez Claude qui va expliquer les choix, et les différentes choses qu'il va
+
+92
+00:09:32.119 --> 00:09:38.280
+modifier ou ajouter, il va vraiment tout détailler, et on a aussi un mode apprentissage, là je le
+
+93
+00:09:38.280 --> 00:09:42.640
+mentionne parce qu'en fait si vous débutez en programmation, moi ça a été mon cas il y a
+
+94
+00:09:42.640 --> 00:09:48.679
+quelques années aussi, j'aurais vraiment aimé avoir ce mode, Claude va faire des pauses et vous
+
+95
+00:09:48.679 --> 00:09:53.159
+demandez en fait d'écrire des petits bouts de code pour vous faire pratiquer, bien entendu si vous
+
+96
+00:09:53.159 --> 00:09:57.599
+avez faux il va corriger, ça va pas, il va pas faire planter tout votre code, et comme je sais
+
+97
+00:09:57.599 --> 00:10:02.880
+que beaucoup de personnes ici ne codent pas du tout, et bien n'hésitez pas ici à activer en fait
+
+98
+00:10:02.880 --> 00:10:07.559
+le mode learning, voilà c'était vraiment une petite parenthèse pour les personnes qui débutent,
+
+99
+00:10:07.559 --> 00:10:13.280
+ou qui n'ont pas forcément de notion en code, pour les autres personnes je vous conseille de
+
+100
+00:10:13.280 --> 00:10:21.280
+laisser ici sur le défaut mode. Et ensuite donc une dernière commande, alors là on peut faire
+
+101
+00:10:21.280 --> 00:10:28.679
+échappe pour sortir, on va faire slash init, et là ça va être entre guillemets notre règlement
+
+102
+00:10:28.679 --> 00:10:34.000
+d'intérieur, donc à chaque nouveau projet vous devez, et je vous conseille très fortement même
+
+103
+00:10:34.000 --> 00:10:40.400
+si beaucoup de personnes ne le font pas, donc vous allez utiliser ici cette commande, on va faire
+
+104
+00:10:40.400 --> 00:10:48.640
+entrer ici, l'idée c'est que Claude va scanner tout notre projet, et créer un fichier que l'on
+
+105
+00:10:48.640 --> 00:10:54.559
+va appeler, donc que Claude va appeler Claude.md, en fait c'est en quelque sorte un fichier règlement
+
+106
+00:10:54.559 --> 00:10:58.640
+intérieur de notre application, à chaque fois que vous allez parler à Claude, il va lire ce fichier
+
+107
+00:10:58.640 --> 00:11:05.039
+en silence derrière, pour se rappeler par exemple que nous sommes ici sur un projet en Next.js qu'il
+
+108
+00:11:05.039 --> 00:11:11.880
+doit utiliser Tailwind CSS etc, et ça va le rendre vraiment très précis, et justement il va
+
+109
+00:11:11.880 --> 00:11:16.679
+encore une fois réduire, ou en fait optimiser sa consommation de tokens.
+
+110
+00:11:22.559 --> 00:11:30.239
+Donc il arrive parfois que pendant qu'il scanne ici notre projet, Claude s'arrête et il va afficher
+
+111
+00:11:30.239 --> 00:11:34.440
+une alerte, donc il va vous demander l'autorisation d'exécuter une commande sur votre ordinateur,
+
+112
+00:11:34.559 --> 00:11:43.960
+par exemple ça va être du npm run build, npm test, vous allez voir vous allez soit autoriser,
+
+113
+00:11:43.960 --> 00:11:49.400
+toujours autoriser, ou refuser. Donc nous on va mettre toujours autoriser pour les commandes,
+
+114
+00:11:49.400 --> 00:12:00.119
+voilà donc là on a, donc il nous demande ici, ok, donc là on va mettre oui, toujours autoriser
+
+115
+00:12:00.119 --> 00:12:03.760
+pour le fichier claude.md, comme ça on n'est pas embêté à chaque fois.
+
+116
+00:12:12.599 --> 00:12:16.640
+Donc là on a le message de confirmation, le fichier claude.md a été mis à jour,
+
+117
+00:12:16.640 --> 00:12:22.599
+voici ce qui a été ajouté dans le fichier, donc commandes, les stacks, ok, donc toutes les
+
+118
+00:12:22.599 --> 00:12:28.919
+techs utilisées, ok, donc les différentes spécifications, vous voyez donc là le projet
+
+119
+00:12:28.919 --> 00:12:34.280
+est vierge, il a surtout mis les différentes spécifications et les technologies utilisées,
+
+120
+00:12:34.280 --> 00:12:41.119
+par exemple si vous avez un code couleur ou des choses comme un code on va dire de typographie
+
+121
+00:12:41.119 --> 00:12:47.799
+utilisée, pareil ça pourrait être mis dans le fichier claude.md. Donc nous voilà, notre projet
+
+122
+00:12:47.799 --> 00:12:55.320
+est très bien configuré, on va pouvoir maintenant rentrer dans la phase de modification en direct
+
+123
+00:12:55.320 --> 00:13:00.080
+du projet, donc je vous conseille toujours d'utiliser et de paramétrer dans un premier
+
+124
+00:13:00.080 --> 00:13:04.080
+temps, n'oubliez surtout pas cette phase de paramétrage justement pour l'optimisation
+
+125
+00:13:04.080 --> 00:13:09.640
+de vos tokens et pour avoir un projet qui sera ensuite le plus optimisé possible.
+

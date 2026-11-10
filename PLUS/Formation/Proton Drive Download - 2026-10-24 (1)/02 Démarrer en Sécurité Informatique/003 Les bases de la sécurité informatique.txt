@@ -1,0 +1,87 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 003 Les bases de la sécurité informatique.mp4
+# Généré le : 2026-10-26 16:26:37 via Faster-Whisper (base)
+# Durée audio : 04:55 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] La sécurité de l'information qui est intimement liée à la sécurité informatique de façon
+[00:04 -> 00:09] générale, repose sur 4 grands piliers, c'est à dire que pour définir quelque chose comme
+[00:09 -> 00:13] sécurisé, il faut nous appuyer sur ces principes et les faire vérifier.
+[00:13 -> 00:16] Pour l'exemple, on va se baser sur un email entre deux parties.
+[00:16 -> 00:19] Le premier pilier, c'est la confidenciélité.
+[00:19 -> 00:24] Un message est confidenciel, si et seulement si les émetteurs et des signateurs du mail sont
+[00:24 -> 00:26] les seuls à avoir accès aux messages.
+[00:26 -> 00:31] Pour que l' email soit donc confidantiel, il faut que son contenu soit chiffré durant son
+[00:31 -> 00:35] acheminement entre les maîtres et le destinataire, de façon en ce qui soit les seuls à
+[00:35 -> 00:36] pouvoir le lire.
+[00:36 -> 00:42] Pour chiffrer un message, on peut utiliser le principe de la cryptographie à clé public,
+[00:42 -> 00:46] qui consiste à générer une paire de clés, l'une pour chiffrer du contenu et l'autre
+[00:46 -> 00:48] pour déchiffrer ce même contenu.
+[00:48 -> 00:53] En fournisant la clé de chiffrement, dites public à une personne donnée, on lui permet
+[00:53 -> 00:59] de chiffrer son message, dont le déchiffrement est uniquement possible avec la clé privée
+[00:59 -> 01:00] correspondante.
+[01:00 -> 01:05] Le chiffrement peut être effectué par le protocol SNTPS qui vérifie d'ailleurs d'autres
+[01:05 -> 01:06] piliers que nous allons voir.
+[01:06 -> 01:09] On a ensuite l'authenticité.
+[01:09 -> 01:13] C'est si nous assurquons t'adresse bien à la bonne personne, imaginez que votre email
+[01:13 -> 01:18] soit envoyé à une organisation donnée, comment êtes-vous sûr qu'il s'agisse bien de l'organisation
+[01:18 -> 01:19] en question ?
+[01:19 -> 01:23] Même si les chiffrées du rang sont en cheminement, le message sera déchiffré au niveau
+[01:23 -> 01:27] du destinatère, et il faut donc s'assurer de son authenticité après-haut.
+[01:27 -> 01:33] On peut bien entendu se baster sur l'adresse email en elle-même, mais techniquement par
+[01:33 -> 01:37] l'an on vérifie que le server mail des deux entités soit bien authentique à l'aide
+[01:37 -> 01:38] de certificats.
+[01:38 -> 01:43] Les certificats vont signer la clé publique de l'entité en se basant sur une entité
+[01:43 -> 01:47] de confiance appelée une autorité de certification.
+[01:47 -> 01:52] On peut donc vérifier le certificat de notre correspondant avant de communiquer avec lui.
+[01:53 -> 01:57] Vient ensuite l'intégrité, imaginant que notre message est à présent confidentielle
+[01:57 -> 02:00] et qui vérifie l'identité de notre correspondant.
+[02:00 -> 02:04] Comment s'assurer que le message envoyé en lui-même n'a pas été modifié à l'agiver ?
+[02:04 -> 02:09] Habituellement l'intégrité se vérifie par le même procédé qui est la création d'une
+[02:09 -> 02:13] empreinte du message par ce que l'on appelle un H.
+[02:13 -> 02:18] Celui-ci est ajouté au message, et le destinatère peut donc recalculer le empreinte du message
+[02:18 -> 02:23] par le même procédé standard de façon à comparer l'empreinte reçue avec le message
+[02:23 -> 02:25] et avec celle qui a été généré.
+[02:25 -> 02:28] Si les emprunts correspondent, le message reçue est bien original.
+[02:28 -> 02:33] Le 4ème pilier est la disponibilité, qui doit assurer que l'information est disponible
+[02:33 -> 02:34] lorsqu'on en a besoin.
+[02:34 -> 02:39] Un système hors service pose problème pour la sécurité et la stabilité du système
+[02:39 -> 02:40] tout entier.
+[02:40 -> 02:45] La disponibilité notamment liée au stockage sécurisé des emails de façon à éviter toute
+[02:45 -> 02:48] modification ou suppression de ces derniers.
+[02:48 -> 02:54] Nous allons revoir ces 4 piliers dans un autre exemple qui est le fameux HTTPS.
+[02:54 -> 02:58] Lorsque vous naviguez sur un site web, comme Google, vous devriez aperçoire le petit
+[02:58 -> 03:01] cadennaver dans la barre d'adresse de votre navigateur.
+[03:01 -> 03:06] En cliquant sur le icon pour avoir plus d'informations, vous pouvez lire le certificat envoyé
+[03:06 -> 03:07] par le site web.
+[03:07 -> 03:11] Celui-ci est automatiquement vérifié par votre navigateur web pour s'assurer qu'il est valid.
+[03:11 -> 03:13] On vérifie donc l'authenticité.
+[03:14 -> 03:18] Vous pouvez vous assurer que le site visite et celui que vous voulez bien visiter.
+[03:18 -> 03:22] Le cadennaver montre également l'utilisation du protocole HTTPS dont l'une
+[03:22 -> 03:28] détache principale est de chiffrer les communications entre votre navigateur et le site distant.
+[03:28 -> 03:32] De cette façon, si vous en reviez vos mots de passe, ils seront chiffrés durant leur
+[03:32 -> 03:34] acheminement sur le réseau.
+[03:34 -> 03:36] On vérifie ainsi la confidentialité.
+[03:36 -> 03:42] On va lire par la même occasion l'intégrité car HTTPS crée une empreinte dédonée afin
+[03:42 -> 03:46] de vérifier que le mot de passe que vous avez par exemple envoyé soit bien se lire
+[03:46 -> 03:48] reçu sur le site et inversement.
+[03:48 -> 03:53] Vous pouvez apercevoir l'algorithme de H.A.J qui est celui permettant de créer l'empreinte
+[03:53 -> 03:56] dédonée pour vérifier l'intégrité de celle-ci.
+[03:56 -> 04:03] Nous arrivons aux piliers de la disponibilité qui lui pose problème avec HTTPS car ce
+[04:03 -> 04:07] dernier ne permet pas de vérifier en lui-celles la disponibilité.
+[04:07 -> 04:11] La sécurité d'information n'est pas toujours basée sur un seul protocole ou une seule
+[04:11 -> 04:16] technologie mais sur des couches successives de protocole ou technologie.
+[04:16 -> 04:21] La disponibilité pourrait être vérifiée au niveau de l'architecture server d'un site en
+[04:21 -> 04:25] mettant notamment en place des solutions de mitigations de trafic entre autres.
+[04:25 -> 04:30] A noter que d'autres piliers peuvent tout à fait s'ajouter à nos quatre piliers principaux
+[04:30 -> 04:34] comme la non-répudiation, consistant pour une entité donnée à ne pas pouvoir nier
+[04:34 -> 04:40] la réception d'une information et à une autre entité de ne pas pouvoir nier avoir envoyé
+[04:40 -> 04:41] l'information.
+[04:41 -> 04:45] Ceci est pratique pour les contrats établi en ligne entre deux entreprises par exemple
+[04:45 -> 04:48] et où il n'est pas possible de se rencontrer physiquement.
+[04:48 -> 04:51] Voilà pour nous plier de la sécurité de l'information.
+[04:51 -> 04:54] N'hésitez pas à laisser un commentaire à la vidéo si vous avez des questions.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+La sécurité de l'information qui est intimement liée à la sécurité informatique de façon générale, repose sur 4 grands piliers, c'est à dire que pour définir quelque chose comme sécurisé, il faut nous appuyer sur ces principes et les faire vérifier. Pour l'exemple, on va se baser sur un email entre deux parties. Le premier pilier, c'est la confidenciélité. Un message est confidenciel, si et seulement si les émetteurs et des signateurs du mail sont les seuls à avoir accès aux messages. Pour que l' email soit donc confidantiel, il faut que son contenu soit chiffré durant son acheminement entre les maîtres et le destinataire, de façon en ce qui soit les seuls à pouvoir le lire. Pour chiffrer un message, on peut utiliser le principe de la cryptographie à clé public, qui consiste à générer une paire de clés, l'une pour chiffrer du contenu et l'autre pour déchiffrer ce même contenu. En fournisant la clé de chiffrement, dites public à une personne donnée, on lui permet de chiffrer son message, dont le déchiffrement est uniquement possible avec la clé privée correspondante. Le chiffrement peut être effectué par le protocol SNTPS qui vérifie d'ailleurs d'autres piliers que nous allons voir. On a ensuite l'authenticité. C'est si nous assurquons t'adresse bien à la bonne personne, imaginez que votre email soit envoyé à une organisation donnée, comment êtes-vous sûr qu'il s'agisse bien de l'organisation en question ? Même si les chiffrées du rang sont en cheminement, le message sera déchiffré au niveau du destinatère, et il faut donc s'assurer de son authenticité après-haut. On peut bien entendu se baster sur l'adresse email en elle-même, mais techniquement par l'an on vérifie que le server mail des deux entités soit bien authentique à l'aide de certificats. Les certificats vont signer la clé publique de l'entité en se basant sur une entité de confiance appelée une autorité de certification. On peut donc vérifier le certificat de notre correspondant avant de communiquer avec lui. Vient ensuite l'intégrité, imaginant que notre message est à présent confidentielle et qui vérifie l'identité de notre correspondant. Comment s'assurer que le message envoyé en lui-même n'a pas été modifié à l'agiver ? Habituellement l'intégrité se vérifie par le même procédé qui est la création d'une empreinte du message par ce que l'on appelle un H. Celui-ci est ajouté au message, et le destinatère peut donc recalculer le empreinte du message par le même procédé standard de façon à comparer l'empreinte reçue avec le message et avec celle qui a été généré. Si les emprunts correspondent, le message reçue est bien original. Le 4ème pilier est la disponibilité, qui doit assurer que l'information est disponible lorsqu'on en a besoin. Un système hors service pose problème pour la sécurité et la stabilité du système tout entier. La disponibilité notamment liée au stockage sécurisé des emails de façon à éviter toute modification ou suppression de ces derniers. Nous allons revoir ces 4 piliers dans un autre exemple qui est le fameux HTTPS. Lorsque vous naviguez sur un site web, comme Google, vous devriez aperçoire le petit cadennaver dans la barre d'adresse de votre navigateur. En cliquant sur le icon pour avoir plus d'informations, vous pouvez lire le certificat envoyé par le site web. Celui-ci est automatiquement vérifié par votre navigateur web pour s'assurer qu'il est valid. On vérifie donc l'authenticité. Vous pouvez vous assurer que le site visite et celui que vous voulez bien visiter. Le cadennaver montre également l'utilisation du protocole HTTPS dont l'une détache principale est de chiffrer les communications entre votre navigateur et le site distant. De cette façon, si vous en reviez vos mots de passe, ils seront chiffrés durant leur acheminement sur le réseau. On vérifie ainsi la confidentialité. On va lire par la même occasion l'intégrité car HTTPS crée une empreinte dédonée afin de vérifier que le mot de passe que vous avez par exemple envoyé soit bien se lire reçu sur le site et inversement. Vous pouvez apercevoir l'algorithme de H.A.J qui est celui permettant de créer l'empreinte dédonée pour vérifier l'intégrité de celle-ci. Nous arrivons aux piliers de la disponibilité qui lui pose problème avec HTTPS car ce dernier ne permet pas de vérifier en lui-celles la disponibilité. La sécurité d'information n'est pas toujours basée sur un seul protocole ou une seule technologie mais sur des couches successives de protocole ou technologie. La disponibilité pourrait être vérifiée au niveau de l'architecture server d'un site en mettant notamment en place des solutions de mitigations de trafic entre autres. A noter que d'autres piliers peuvent tout à fait s'ajouter à nos quatre piliers principaux comme la non-répudiation, consistant pour une entité donnée à ne pas pouvoir nier la réception d'une information et à une autre entité de ne pas pouvoir nier avoir envoyé l'information. Ceci est pratique pour les contrats établi en ligne entre deux entreprises par exemple et où il n'est pas possible de se rencontrer physiquement. Voilà pour nous plier de la sécurité de l'information. N'hésitez pas à laisser un commentaire à la vidéo si vous avez des questions.

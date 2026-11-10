@@ -1,0 +1,732 @@
+1
+00:00:00,000 --> 00:00:07,000
+Dans cette vidéo, je vous propose de tester OneWeb avec le scanneur de sécurité WASP Zap dont on a
+
+2
+00:00:07,000 --> 00:00:12,000
+déjà parlé précédemment, pour voir s'il détecte bien les vulnérabilités qu'on a vues ou s'il en détecte
+
+3
+00:00:12,000 --> 00:00:15,000
+d'autres, et ainsi de conclure sur ses failles web.
+
+4
+00:00:15,000 --> 00:00:19,000
+On en profitera également pour faire un point sur la sécurité des serveurs Web.
+
+5
+00:00:19,000 --> 00:00:25,000
+On a d'une part la sécurité d'un site web, donc concrètement avec les failles Web, XSS par exemple.
+
+6
+00:00:25,000 --> 00:00:32,000
+Et on a la sécurité du côté du serveur web ou cette fois ci on va s'occuper des redirections, de HTTPS,
+
+7
+00:00:32,000 --> 00:00:34,000
+du listing ou non des répertoires, et cetera.
+
+8
+00:00:35,000 --> 00:00:37,000
+Alors on commence par lancer OWA.
+
+9
+00:00:38,000 --> 00:00:41,000
+Donc il est dans applications web.
+
+10
+00:00:41,000 --> 00:00:42,000
+Oh asp, zap!
+
+11
+00:00:48,000 --> 00:00:49,000
+Donc on ne va pas sauvegarder de session.
+
+12
+00:00:49,000 --> 00:00:51,000
+Pour l'instant on clique sur démarrer.
+
+13
+00:00:52,000 --> 00:00:54,000
+On entre notre adresse IP locale.
+
+14
+00:00:54,000 --> 00:00:56,000
+Moins de 0.1
+
+15
+00:00:58,000 --> 00:01:00,000
+et donc c'était dans le répertoire démo.
+
+16
+00:01:00,000 --> 00:01:04,000
+Et je clique sur attaquer et on va voir ce que ça nous donne.
+
+17
+00:01:12,000 --> 00:01:19,000
+Le scan, c'est terminé et on voit qu'il nous a bien détecté les failles XSS réfléchies et stockées,
+
+18
+00:01:19,000 --> 00:01:24,000
+donc réfléchies par exemple dans la page articles PHP.
+
+19
+00:01:24,000 --> 00:01:30,000
+On a également dû stocker par exemple qu'on avait vu dans les commentaires là ou on peut poster un commentaire
+
+20
+00:01:31,000 --> 00:01:36,000
+ou un pseudo avec un code javascript défini qui nous lancerait bien une alerte par exemple dans ce cas
+
+21
+00:01:36,000 --> 00:01:40,000
+ou on mettrait une alerte ou en tout cas on pourrait exécuter n'importe quel code sur la page.
+
+22
+00:01:40,000 --> 00:01:43,000
+Donc ça, on a bien détecté les deux failles XSS.
+
+23
+00:01:44,000 --> 00:01:46,000
+On a également l'injection SQL ici.
+
+24
+00:01:46,000 --> 00:01:51,000
+On l'avait fait dans la page administrateur là ou on se connectait et on pouvait du coup accéder à la
+
+25
+00:01:51,000 --> 00:01:54,000
+base de données et même récupérer les mots de passe de l'administrateur.
+
+26
+00:01:54,000 --> 00:01:56,000
+Donc c'est pareil, on l'a bien trouvé ici.
+
+27
+00:01:56,000 --> 00:02:00,000
+On a également la faille include avec la page galerie php.
+
+28
+00:02:00,000 --> 00:02:05,000
+Ici ou on avait pu inclure n'importe quelle autre page du serveur dont on a les droits.
+
+29
+00:02:06,000 --> 00:02:07,000
+Donc pareil, il a détecté.
+
+30
+00:02:08,000 --> 00:02:10,000
+On a également du débordement de tampon ici.
+
+31
+00:02:10,000 --> 00:02:16,000
+Donc c'est un peu lié à la même problématique ou cette fois ci on peut rentrer une grande valeur à la
+
+32
+00:02:16,000 --> 00:02:20,000
+place de la requête classique qui devrait être galleries.
+
+33
+00:02:21,000 --> 00:02:23,000
+Et cette fois ci ça fait planter le serveur.
+
+34
+00:02:23,000 --> 00:02:27,000
+On voit qu'il y a une erreur interne 500 qui pourrait signifier une erreur de débordement de tampon
+
+35
+00:02:28,000 --> 00:02:30,000
+pour expliquer peu le débordement de tampon.
+
+36
+00:02:30,000 --> 00:02:36,000
+Il faut savoir que dans les langages compilés, comme c'est bien, le système alloue une certaine quantité
+
+37
+00:02:36,000 --> 00:02:38,000
+de mémoire à une certaine variable.
+
+38
+00:02:38,000 --> 00:02:43,000
+Si maintenant la quantité allouée est plus petite que la taille de la variable, et bien la variable,
+
+39
+00:02:43,000 --> 00:02:48,000
+lorsqu'elle va être entrée dans cet espace alloué, elle va déborder.
+
+40
+00:02:48,000 --> 00:02:53,000
+C'est pour ça qu'on a le débordement de tampon et il peut écrire sur d'autres variables et ainsi présenter
+
+41
+00:02:53,000 --> 00:02:55,000
+une faille de sécurité.
+
+42
+00:02:56,000 --> 00:02:57,000
+On a une autre erreur qui est liée.
+
+43
+00:02:57,000 --> 00:03:02,000
+Donc c'est vrai que le format de chaine ou ici vous voyez que cette fois ci on a réussi à inclure des
+
+44
+00:03:02,000 --> 00:03:07,000
+symboles spéciaux et qu'on nous dit que le script a fermé la connexion sur un slash pour 100 s.
+
+45
+00:03:07,000 --> 00:03:12,000
+Donc là encore, on pourrait passer outre certaines mesures de sécurité en passant par des caractères
+
+46
+00:03:12,000 --> 00:03:14,000
+spéciaux et d'autres choses comme ça.
+
+47
+00:03:14,000 --> 00:03:20,000
+Ça serait éventuellement bien de les sécuriser aussi en filtrant ces caractères spéciaux, en les échappant
+
+48
+00:03:20,000 --> 00:03:25,000
+et en s'assurant que la taille de la variable reste suffisamment petite puisque effectivement on n'aura
+
+49
+00:03:25,000 --> 00:03:30,000
+pas besoin d'entrer des pages avec une énorme chaine de caractères puisqu'on veut juste galleries par
+
+50
+00:03:30,000 --> 00:03:31,000
+exemple.
+
+51
+00:03:32,000 --> 00:03:35,000
+Ici on a également le répertoire de navigation qui est visible.
+
+52
+00:03:35,000 --> 00:03:39,000
+Alors ça, c'est un autre problème dont on n'a pas parlé puisque comme dit, il est plutôt lié au serveur
+
+53
+00:03:39,000 --> 00:03:40,000
+web.
+
+54
+00:03:40,000 --> 00:03:45,000
+C'est que n'importe quel dossier, donc ici l'intro et quatre n'importe quel dossier qu'on pourrait
+
+55
+00:03:45,000 --> 00:03:46,000
+deviner tout simplement.
+
+56
+00:03:46,000 --> 00:03:51,000
+Eh bien, on peut les afficher directement dans l'URL, on peut les taper directement dans l'URL et
+
+57
+00:03:51,000 --> 00:03:53,000
+on peut afficher le contenu de ce répertoire.
+
+58
+00:03:54,000 --> 00:03:58,000
+Là encore, si on a un fichier sensible qui est placé ici, alors qu'on se dit qu'on ne fait pas de
+
+59
+00:03:58,000 --> 00:04:01,000
+lien vers ce fichier, donc qu'il n'y aura pas moyen de le trouver.
+
+60
+00:04:01,000 --> 00:04:08,000
+Et bien si puisqu'on peut lister le contenu de dossier ici à cette JS et donc afficher les scripts du
+
+61
+00:04:08,000 --> 00:04:11,000
+site, on va voir comment corriger cela.
+
+62
+00:04:11,000 --> 00:04:17,000
+Dans un instant, on a également le x frame option header qui n'est pas défini.
+
+63
+00:04:17,000 --> 00:04:20,000
+Cela permet de lutter contre le click jacking.
+
+64
+00:04:20,000 --> 00:04:26,000
+On en a parlé lors de l'ingénierie sociale ou une personne pourrait très bien insérer notre site dans
+
+65
+00:04:26,000 --> 00:04:26,000
+son site.
+
+66
+00:04:27,000 --> 00:04:32,000
+Et bien ici on va pouvoir donner une instruction X Frame option pour éviter que notre site puisse être
+
+67
+00:04:32,000 --> 00:04:34,000
+inclus dans un autre site.
+
+68
+00:04:34,000 --> 00:04:36,000
+Les autres erreurs sont un peu moins risquées.
+
+69
+00:04:36,000 --> 00:04:42,000
+On a par exemple le cookies avec le drapeau, le flag http only qui n'est pas défini.
+
+70
+00:04:42,000 --> 00:04:47,000
+Cela permet d'éviter qu'un cookie se retrouve utilisé à l'intérieur d'un script, par exemple avec une
+
+71
+00:04:47,000 --> 00:04:53,000
+faille XSS, ou on pourrait récupérer les fameux cookies de l'administrateur si les cookies sont protégés
+
+72
+00:04:53,000 --> 00:04:57,000
+par ce drapeau, et bien on ne peut que les récupérer par HTTP et ainsi pas par le script.
+
+73
+00:04:57,000 --> 00:05:01,000
+C'est une protection supplémentaire contre la faille XSS par exemple.
+
+74
+00:05:02,000 --> 00:05:05,000
+Donc on ne va pas parler de toutes les autres erreurs ici, comme on dit, c'est avec les vieilles versions
+
+75
+00:05:05,000 --> 00:05:11,000
+d'Internet Explorer ou on peut potentiellement interpréter et afficher du contenu dans un autre type
+
+76
+00:05:11,000 --> 00:05:12,000
+que celui déclaré.
+
+77
+00:05:13,000 --> 00:05:18,000
+On a également la protection XSS du navigateur Internet qu'on peut activer avec X XSS protection.
+
+78
+00:05:18,000 --> 00:05:19,000
+Donc ça c'est pareil.
+
+79
+00:05:19,000 --> 00:05:24,000
+C'est pour indiquer directement au navigateur de protéger l'internaute contre ce type de faille.
+
+80
+00:05:25,000 --> 00:05:27,000
+Et on a la saisie semi-automatique de mot de passe.
+
+81
+00:05:27,000 --> 00:05:32,000
+Ce n'est pas un gros gros problème, mais éventuellement, on pourra aussi le bloquer si jamais on a
+
+82
+00:05:32,000 --> 00:05:33,000
+vraiment besoin d'entrer.
+
+83
+00:05:33,000 --> 00:05:38,000
+Un mot de passe sécurisé et surtout d'entrer dans un tableau de bord très sécurisé ou les mots de passe
+
+84
+00:05:38,000 --> 00:05:41,000
+ne doivent absolument pas être stockés dans des navigateurs.
+
+85
+00:05:44,000 --> 00:05:46,000
+Alors je vous ai préparé ici un fichier.
+
+86
+00:05:46,000 --> 00:05:47,000
+Htaccess.
+
+87
+00:05:47,000 --> 00:05:48,000
+Le fichier point.
+
+88
+00:05:48,000 --> 00:05:51,000
+Htaccess et propre au serveur web apache.
+
+89
+00:05:51,000 --> 00:05:57,000
+Et il permet de définir quelques directives pour ce serveur Web afin de protéger par exemple notre site,
+
+90
+00:05:57,000 --> 00:06:00,000
+mais aussi de faire des redirections, de gérer tout ce qui est le cache.
+
+91
+00:06:01,000 --> 00:06:06,000
+On va ici s'attarder sur l'aspect sécurité uniquement ou justement, je vous ai préparé quelques directives,
+
+92
+00:06:06,000 --> 00:06:13,000
+par exemple l'anti click jacking dont on vient de parler ou on définit un header, donc un entête http
+
+93
+00:06:13,000 --> 00:06:14,000
+ou on dit xdm.
+
+94
+00:06:14,000 --> 00:06:16,000
+Hop chance et sam origine.
+
+95
+00:06:16,000 --> 00:06:21,000
+C'est à dire que notre site ne pourra plus être inclus dans un autre site puisque l'origine n'est pas
+
+96
+00:06:21,000 --> 00:06:21,000
+la même.
+
+97
+00:06:21,000 --> 00:06:28,000
+On a également ici Option All Index qui permet d'éviter l'affichage des répertoires dont on parlait
+
+98
+00:06:28,000 --> 00:06:29,000
+également.
+
+99
+00:06:30,000 --> 00:06:33,000
+Ici vous avez la sécurité elle même du fichier.
+
+100
+00:06:33,000 --> 00:06:37,000
+Htaccess, et vous avez également l'affichage public de la version du serveur.
+
+101
+00:06:37,000 --> 00:06:40,000
+Qu'on va éviter avec Server signature off.
+
+102
+00:06:40,000 --> 00:06:44,000
+Je vais vous montrer tout de suite comment ça fonctionne lorsqu'on voit la signature du serveur.
+
+103
+00:06:45,000 --> 00:06:48,000
+J'ai également placé un code pour passer le site en https.
+
+104
+00:06:48,000 --> 00:06:53,000
+J'ai mis six configuration appropriée puisque dans mon cas je n'ai pas de certificat autogénérés.
+
+105
+00:06:54,000 --> 00:07:01,000
+Je vous donnerai les liens pour le faire si vous avez envie de passer votre site en https et enfin un
+
+106
+00:07:01,000 --> 00:07:05,000
+petit code pour vous montrer que vous pouvez également bloquer d'éventuels scanneurs de vulnérabilités.
+
+107
+00:07:05,000 --> 00:07:12,000
+Ici, aucune étiquette referer comme en utilisant ce moteur de réécriture d'Apache pour lui dire que
+
+108
+00:07:12,000 --> 00:07:17,000
+si jamais une requête vient d'un scanneur de vulnérabilités, eh bien on lui empêche l'accès.
+
+109
+00:07:18,000 --> 00:07:23,000
+Me voici donc dans le site vulnérable et par exemple si je vais sur le dossier accès.
+
+110
+00:07:26,000 --> 00:07:28,000
+Eh bien vous voyez, c'est ça le listing de répertoires.
+
+111
+00:07:28,000 --> 00:07:32,000
+C'est qu'on peut voir tout ce qui s'affiche, tous les dossiers, toute l'architecture du site.
+
+112
+00:07:32,000 --> 00:07:35,000
+S'il n'y a pas de fichier index php ou index html.
+
+113
+00:07:36,000 --> 00:07:40,000
+Le problème, c'est que le pirate pourra très bien fouiller dans ses dossiers et trouver toutes sortes
+
+114
+00:07:40,000 --> 00:07:41,000
+de fichiers sur notre site.
+
+115
+00:07:42,000 --> 00:07:45,000
+Ici, vous avez également l'affichage de la signature du serveur.
+
+116
+00:07:45,000 --> 00:07:52,000
+Un pirate, là encore peut se servir de cette version d'Apache deux point 4.25 sur Debian et potentiellement
+
+117
+00:07:52,000 --> 00:07:54,000
+chercher des vulnérabilités concernant cette version.
+
+118
+00:07:54,000 --> 00:07:59,000
+Donc il est également important de ne pas afficher cette version et de ne pas afficher le listing des
+
+119
+00:07:59,000 --> 00:08:00,000
+répertoires.
+
+120
+00:08:01,000 --> 00:08:03,000
+Alors mettons en place notre fichier.
+
+121
+00:08:03,000 --> 00:08:04,000
+Htaccess.
+
+122
+00:08:04,000 --> 00:08:08,000
+Pour cela, on se rend d'abord dans le fichier UTC.
+
+123
+00:08:08,000 --> 00:08:10,000
+Apache2 slash apache2 conf.
+
+124
+00:08:10,000 --> 00:08:17,000
+C'est le fichier de configuration de Apache qui nous dit ici que pour le répertoire var www là ou se
+
+125
+00:08:17,000 --> 00:08:20,000
+trouvent d'autres sites, eh bien on autorise pas la réécriture.
+
+126
+00:08:20,000 --> 00:08:20,000
+Allow all right.
+
+127
+00:08:20,000 --> 00:08:23,000
+Non, cela nous dit que le fichier.
+
+128
+00:08:23,000 --> 00:08:27,000
+Htaccess Access ne sera pas pris en compte, mais seulement ce qu'on met ici directement dans le fichier
+
+129
+00:08:27,000 --> 00:08:29,000
+de configuration principale.
+
+130
+00:08:29,000 --> 00:08:30,000
+On voit être un peu plus souple.
+
+131
+00:08:30,000 --> 00:08:36,000
+On veut donc utiliser notre fichier HD Access et ici on va devoir autoriser la prise en compte du fichier.
+
+132
+00:08:36,000 --> 00:08:37,000
+Htaccess.
+
+133
+00:08:38,000 --> 00:08:44,000
+On va donc y placer all à la place de none et on sauvegarde pour que ceux ci soient pris en compte.
+
+134
+00:08:44,000 --> 00:08:47,000
+Eh bien on va devoir redémarrer Apache.
+
+135
+00:08:48,000 --> 00:08:56,000
+Donc service apache deux et huit starts ont fait entrer le fichier.
+
+136
+00:08:56,000 --> 00:08:58,000
+Htaccess est à présent pris en compte.
+
+137
+00:08:58,000 --> 00:09:02,000
+Alors je n'en ai pas parlé, mais il faut bien entendu l'inclure dans la racine du site.
+
+138
+00:09:03,000 --> 00:09:05,000
+Donc ici, je suis dans var www.
+
+139
+00:09:05,000 --> 00:09:06,000
+HTML.
+
+140
+00:09:06,000 --> 00:09:07,000
+Des mots.
+
+141
+00:09:08,000 --> 00:09:13,000
+Et comme vous pouvez le voir ici, je l'ai placé avec tous les autres dossiers et fichiers du site.
+
+142
+00:09:13,000 --> 00:09:15,000
+N'oubliez pas le point devant, c'est un point.
+
+143
+00:09:15,000 --> 00:09:17,000
+Htaccess de ces deux s.
+
+144
+00:09:17,000 --> 00:09:25,000
+Il vous faudra également avec Apache activer certains modules puisque par exemple on fait de la réécriture
+
+145
+00:09:25,000 --> 00:09:25,000
+ici.
+
+146
+00:09:25,000 --> 00:09:26,000
+Donc on a le Jolly Wright and J.
+
+147
+00:09:26,000 --> 00:09:29,000
+Donc il faut activer le module de réécriture.
+
+148
+00:09:29,000 --> 00:09:32,000
+On a également le module d'entête ici qu'on devra activer.
+
+149
+00:09:32,000 --> 00:09:39,000
+Alors pour ce faire, c'est simple, vous avez la commande a to n mod à deux n mod.
+
+150
+00:09:39,000 --> 00:09:44,000
+Et si vous avez Heather, alors c'est Heather avec un s.
+
+151
+00:09:44,000 --> 00:09:47,000
+Donc je l'ai déjà activé et vous avez.
+
+152
+00:09:49,000 --> 00:09:49,000
+Oui rights.
+
+153
+00:09:50,000 --> 00:09:55,000
+Une fois que vous les avez activé, vous pouvez encore une fois redémarrer Apache pour être sûr que
+
+154
+00:09:55,000 --> 00:09:56,000
+les modifications soient bien prises en compte.
+
+155
+00:09:57,000 --> 00:10:03,000
+Et à présent, si on actualise notre dossier à sept, vous voyez qu'on a forbidden qui s'affiche.
+
+156
+00:10:03,000 --> 00:10:08,000
+On a plus le droit de lire le contenu du répertoire et on a déjà mis une barrière de sécurité supplémentaire.
+
+157
+00:10:08,000 --> 00:10:12,000
+Les autres directives du fichier HR Access sont également prises en compte.
+
+158
+00:10:13,000 --> 00:10:17,000
+Par exemple, on ne pourra plus afficher cette page dans une autre page et on évitera le clic jacking.
+
+159
+00:10:17,000 --> 00:10:22,000
+La version du serveur web ne s'affiche plus et ici on a donc évité les redirections.
+
+160
+00:10:22,000 --> 00:10:26,000
+Alors je n'ai pas de quoi vous le montrer, mais bien entendu, vous pouvez tester de votre côté avec
+
+161
+00:10:26,000 --> 00:10:28,000
+un autre referer si vous avez l'envie.
+
+162
+00:10:28,000 --> 00:10:34,000
+Alors ici, je ne gratte que la surface de tout ce qui a à voir avec la sécurité Web et des serveurs
+
+163
+00:10:34,000 --> 00:10:34,000
+Web.
+
+164
+00:10:34,000 --> 00:10:39,000
+Il faut savoir qu'il y a beaucoup de documentation en ligne à jour et c'est pour ça que je préfère vous
+
+165
+00:10:39,000 --> 00:10:44,000
+diriger vers une documentation plutôt que de vous donner quelque chose qui ne sera pas stable dans le
+
+166
+00:10:44,000 --> 00:10:44,000
+temps.
+
+167
+00:10:44,000 --> 00:10:50,000
+Ici, par exemple, vous avez le lien sécurité type sur le site officiel Apache org qui vous indique
+
+168
+00:10:50,000 --> 00:10:53,000
+beaucoup plus de conseils pour la sécurité de la page.
+
+169
+00:10:53,000 --> 00:10:56,000
+Par exemple maintenir le serveur à jour.
+
+170
+00:10:56,000 --> 00:11:04,000
+A propos de cela, vous pouvez faire en ligne de commande Apache deux mois V pour obtenir la version.
+
+171
+00:11:04,000 --> 00:11:09,000
+Donc on l'avait déjà vu avant c'était la deux point 4.25 qui date ici du 21 douze 2016.
+
+172
+00:11:10,000 --> 00:11:15,000
+Vous pouvez toujours faire sudo apt get update.
+
+173
+00:11:16,000 --> 00:11:22,000
+Et sudo apt get upgrade apache pour mettre à jour concrètement ce serveur web.
+
+174
+00:11:24,000 --> 00:11:28,000
+Donc il dit On vous parle des déni de service qui sont aussi aussi un problème de sécurité dans le sens
+
+175
+00:11:28,000 --> 00:11:31,000
+ou on a notre serveur web qui peut être indisponible.
+
+176
+00:11:32,000 --> 00:11:37,000
+Donc, c'est sûr, c'est en plus un problème pour l'entreprise elle même puisque tous les services sont
+
+177
+00:11:37,000 --> 00:11:40,000
+mis à mal si on n'a plus de machine qui répond.
+
+178
+00:11:41,000 --> 00:11:46,000
+Vous avez donc les permissions ici, les inclusions, les scripts PGI si vous en avez, et cetera.
+
+179
+00:11:46,000 --> 00:11:48,000
+C'est un document que je vous encourage à lire.
+
+180
+00:11:48,000 --> 00:11:52,000
+Pareil pour celui sur la sécurité php ou là encore en français.
+
+181
+00:11:52,000 --> 00:11:57,000
+Vous avez beaucoup d'informations pour limiter les risques de sécurité et qui sont peut être plus adaptés
+
+182
+00:11:57,000 --> 00:12:02,000
+à votre cas puisqu'il n'est pas nécessaire d'appliquer tous les concepts de sécurité mais de bien comprendre
+
+183
+00:12:02,000 --> 00:12:07,000
+ce qu'il nous faut pour notre site web, pour notre serveur web et les mettre en place concrètement.
+

@@ -1,0 +1,104 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 15. Les Checkpoints.mp4
+# Généré le : 2026-10-26 16:10:20 via Faster-Whisper (base)
+# Durée audio : 05:18 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Alors dans cette vidéo nous allons voir ce qu'on appelle ici les checkpoints.
+[00:04 -> 00:08] Donc on peut appeler ça comme le contrôle z, de magique, donc load.
+[00:08 -> 00:14] Donc même si vous avez un bon plan, donc un bon plan qui a été généré par load,
+[00:14 -> 00:16] il se peut qu'il va casser quelque chose.
+[00:16 -> 00:21] L'idée c'est de trouver donc la commande pour pouvoir revenir en arrière sans utiliser
+[00:21 -> 00:24] des versions qui ont été enregistrées dans votre guide.
+[00:24 -> 00:28] Ça ça va mettre un peu plus de temps à charger et surtout tout le monde n'utilise
+[00:28 -> 00:34] pas forcément guide selon votre projet, la complexité et bien si vous en avez la nécessité.
+[00:34 -> 00:40] Normalement quand on code on utilise comme je disais guide surtout pour revenir en arrière
+[00:40 -> 00:44] on utilise la commande guide reset pour une petite erreur d'iae,
+[00:44 -> 00:48] par contre ça va être trop lourd et ça peut effacer votre travail.
+[00:48 -> 00:53] Donc ça c'est vraiment utilisé pour des taches un petit peu plus complexes,
+[00:53 -> 00:57] mais par contre ce qui existe dans cloud et ça c'est vraiment tout l'intéresse,
+[00:57 -> 01:01] c'est ce qu'on appelle letcheckpoint, c'est une fonctionnité intégrée à cloud
+[01:01 -> 01:05] qui va agir comme un filet de sécurité avant chaque modification.
+[01:05 -> 01:10] L'outil en fait va faire une petite copie de secours entre guillemets et si le résultat
+[01:10 -> 01:14] ne vous plaît pas vous pouvez annuler cette action précise très rapidement.
+[01:14 -> 01:16] Donc on va le voir tout de suite donc load.
+[01:16 -> 01:19] Alors là j'ai mis sauf garde juste avant l'erreur, ne pollue pas votre guide.
+[01:19 -> 01:25] Donc là sauf garde juste avant l'erreur c'est pas vous qui est vraiment une image à voir en tête.
+[01:25 -> 01:31] On ne pollue pas le guide pour ceux qui utilisent ici guide et guide hub et on va utiliser
+[01:31 -> 01:35] double échappe dans le terminal je peux préciser dans le terminal.
+[01:35 -> 01:39] Ce que ça fonctionne pas je crois dans le prompt classique.
+[01:39 -> 01:44] Donc on va revenir ici dans cloud je vais ouvrir un aperçu de mon application,
+[01:44 -> 01:46] je vais ouvrir mon terminal.
+[01:46 -> 01:50] Donc je vais utiliser ici hop, je vais monter un petit peu.
+[01:50 -> 01:53] L'idée c'est que ici je vais demander à modifier.
+[01:53 -> 02:02] Alors je vais ici, on va mettre slash clear pareil ici.
+[02:02 -> 02:04] Donc load ici dans mon terminal.
+[02:04 -> 02:08] On ne va pas ici faire de modif dans le prompt on va passer par le terminal.
+[02:08 -> 02:12] On est toujours dans le même dossier ici dans mon dossier de mon application bulk docs.
+[02:12 -> 02:19] Donc là c'est électionné bien votre dossier et on va lui demander tout simplement concernant
+[02:19 -> 02:23] ma zone en cadré.
+[02:24 -> 02:27] Là je lui mette en truc et il met.
+[02:27 -> 02:31] Alors je vais contrôler c ici.
+[02:31 -> 02:32] Ah c'est bon.
+[02:36 -> 02:38] Là il met ta on va lui mettre ici join.
+[02:39 -> 02:41] J'ai récrit juste ce que j'ai ici.
+[02:41 -> 02:41] Ah oui, ok.
+[02:43 -> 02:44] 2000 plus teams.
+[02:44 -> 02:52] Donc concernant ma zone en cadré, je souhaite que le bleu soit moins concé et plus pire.
+[02:53 -> 02:54] Simplement.
+[02:54 -> 02:55] On lui demander juste ça.
+[02:55 -> 03:01] Donc là il va nous faire juste une petite modification sur ma zone ici de contenu en fait.
+[03:01 -> 03:04] Donc là, une autre demande est-ce qu'on procide, ok.
+[03:04 -> 03:10] Et là, on va juste avoir une petite modification.
+[03:10 -> 03:17] C'est juste pour l'exemple ici du retour en arrière facile sans passer par des versions précédentes.
+[03:17 -> 03:19] Donc là on fait oui.
+[03:19 -> 03:19] Et voilà.
+[03:19 -> 03:22] Donc là, vous voyez ici c'est passer sur quelque chose de plus clair.
+[03:22 -> 03:23] Bon là, il n'a pas mis beaucoup de temps.
+[03:23 -> 03:25] Normalement, il n'a pas consommé beaucoup de tokens.
+[03:25 -> 03:28] Donc le badge ici, ok.
+[03:28 -> 03:29] Sur fond.
+[03:29 -> 03:30] Donc là on est bon.
+[03:30 -> 03:33] Donc la technique, c'est le double échappe.
+[03:33 -> 03:35] Donc soit vous avez ici la commande.
+[03:35 -> 03:36] Alors je ne sais pas si.
+[03:36 -> 03:40] Vous avez la commande dans votre terminal undo aussi qui est intéressante.
+[03:40 -> 03:44] Vous voyez ici, RESTORSE code end conversation to a previous spend.
+[03:44 -> 03:47] Vous pouvez utiliser ça et vous pouvez aussi utiliser la commande double échappe.
+[03:47 -> 03:48] Donc double échappe.
+[03:49 -> 03:54] Et en fait ici, RESTORSE code, c'est la même chose.
+[03:54 -> 03:56] Vous voyez ici et on va choisir justement.
+[03:56 -> 03:58] On va revenir en fait.
+[03:59 -> 04:01] Donc soit concernant ma page en cadrer,
+[04:01 -> 04:04] donc là on va revenir sur ce dernier code.
+[04:04 -> 04:09] Donc ce dernier prompt avant qu'il soit intégré à mon application,
+[04:09 -> 04:12] ou soit clire nocad.co.ch ngc.
+[04:12 -> 04:14] Ou soit currant, on reste currant.
+[04:14 -> 04:16] Donc on va cliquer ici.
+[04:16 -> 04:21] Et là on va l'immander de RESTORSE.
+[04:21 -> 04:25] Donc si je RESTORSE code, donc je vais cliquer sur RESTORSE.
+[04:25 -> 04:27] Et vous voyez ici, donc ça a été fait très rapidement.
+[04:27 -> 04:30] Voici, j'ai pu mon encadrer en bleu ciel.
+[04:30 -> 04:33] Il est de retour en bleu.
+[04:33 -> 04:35] C'était la petite aspuse.
+[04:35 -> 04:39] C'est soit double échappe ou soit slâche undo.
+[04:39 -> 04:41] Et si vous choisissez sur quel prompt,
+[04:41 -> 04:43] en fait vous souhaitez revenir en arrière.
+[04:43 -> 04:45] Voilà, ça c'est vraiment pour l'ascusse.
+[04:45 -> 04:47] Pour des choses, on va entre guillemets basiques
+[04:47 -> 04:50] qui ont été pas enregistrés dans un guide.
+[04:50 -> 04:53] Et surtout pour des gens qui n'ont pas de sauvegarde dans un guide.
+[04:53 -> 04:54] Ça, c'est à connaître.
+[04:54 -> 04:55] Parce que c'est pas forcément intuitif.
+[04:55 -> 04:58] Moi, les premières fois, je me demandais comment je revenais en arrière.
+[04:58 -> 05:00] En fait, j'ai crivé dans le chat,
+[05:00 -> 05:04] reviens en arrière ce mont, mais en fait, en écrivant dans le chat,
+[05:04 -> 05:05] il va consommer plus de toquaines.
+[05:05 -> 05:08] C'est une astuce qui vous permet encore une fois d'économiser
+[05:08 -> 05:11] vos toquaines sur le prône,
+[05:11 -> 05:13] parce qu'on sait bien qu'aujourd'hui, clôte-code,
+[05:13 -> 05:16] attendant, ça a quand même consommé pas mal de votre plan.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors dans cette vidéo nous allons voir ce qu'on appelle ici les checkpoints. Donc on peut appeler ça comme le contrôle z, de magique, donc load. Donc même si vous avez un bon plan, donc un bon plan qui a été généré par load, il se peut qu'il va casser quelque chose. L'idée c'est de trouver donc la commande pour pouvoir revenir en arrière sans utiliser des versions qui ont été enregistrées dans votre guide. Ça ça va mettre un peu plus de temps à charger et surtout tout le monde n'utilise pas forcément guide selon votre projet, la complexité et bien si vous en avez la nécessité. Normalement quand on code on utilise comme je disais guide surtout pour revenir en arrière on utilise la commande guide reset pour une petite erreur d'iae, par contre ça va être trop lourd et ça peut effacer votre travail. Donc ça c'est vraiment utilisé pour des taches un petit peu plus complexes, mais par contre ce qui existe dans cloud et ça c'est vraiment tout l'intéresse, c'est ce qu'on appelle letcheckpoint, c'est une fonctionnité intégrée à cloud qui va agir comme un filet de sécurité avant chaque modification. L'outil en fait va faire une petite copie de secours entre guillemets et si le résultat ne vous plaît pas vous pouvez annuler cette action précise très rapidement. Donc on va le voir tout de suite donc load. Alors là j'ai mis sauf garde juste avant l'erreur, ne pollue pas votre guide. Donc là sauf garde juste avant l'erreur c'est pas vous qui est vraiment une image à voir en tête. On ne pollue pas le guide pour ceux qui utilisent ici guide et guide hub et on va utiliser double échappe dans le terminal je peux préciser dans le terminal. Ce que ça fonctionne pas je crois dans le prompt classique. Donc on va revenir ici dans cloud je vais ouvrir un aperçu de mon application, je vais ouvrir mon terminal. Donc je vais utiliser ici hop, je vais monter un petit peu. L'idée c'est que ici je vais demander à modifier. Alors je vais ici, on va mettre slash clear pareil ici. Donc load ici dans mon terminal. On ne va pas ici faire de modif dans le prompt on va passer par le terminal. On est toujours dans le même dossier ici dans mon dossier de mon application bulk docs. Donc là c'est électionné bien votre dossier et on va lui demander tout simplement concernant ma zone en cadré. Là je lui mette en truc et il met. Alors je vais contrôler c ici. Ah c'est bon. Là il met ta on va lui mettre ici join. J'ai récrit juste ce que j'ai ici. Ah oui, ok. 2000 plus teams. Donc concernant ma zone en cadré, je souhaite que le bleu soit moins concé et plus pire. Simplement. On lui demander juste ça. Donc là il va nous faire juste une petite modification sur ma zone ici de contenu en fait. Donc là, une autre demande est-ce qu'on procide, ok. Et là, on va juste avoir une petite modification. C'est juste pour l'exemple ici du retour en arrière facile sans passer par des versions précédentes. Donc là on fait oui. Et voilà. Donc là, vous voyez ici c'est passer sur quelque chose de plus clair. Bon là, il n'a pas mis beaucoup de temps. Normalement, il n'a pas consommé beaucoup de tokens. Donc le badge ici, ok. Sur fond. Donc là on est bon. Donc la technique, c'est le double échappe. Donc soit vous avez ici la commande. Alors je ne sais pas si. Vous avez la commande dans votre terminal undo aussi qui est intéressante. Vous voyez ici, RESTORSE code end conversation to a previous spend. Vous pouvez utiliser ça et vous pouvez aussi utiliser la commande double échappe. Donc double échappe. Et en fait ici, RESTORSE code, c'est la même chose. Vous voyez ici et on va choisir justement. On va revenir en fait. Donc soit concernant ma page en cadrer, donc là on va revenir sur ce dernier code. Donc ce dernier prompt avant qu'il soit intégré à mon application, ou soit clire nocad.co.ch ngc. Ou soit currant, on reste currant. Donc on va cliquer ici. Et là on va l'immander de RESTORSE. Donc si je RESTORSE code, donc je vais cliquer sur RESTORSE. Et vous voyez ici, donc ça a été fait très rapidement. Voici, j'ai pu mon encadrer en bleu ciel. Il est de retour en bleu. C'était la petite aspuse. C'est soit double échappe ou soit slâche undo. Et si vous choisissez sur quel prompt, en fait vous souhaitez revenir en arrière. Voilà, ça c'est vraiment pour l'ascusse. Pour des choses, on va entre guillemets basiques qui ont été pas enregistrés dans un guide. Et surtout pour des gens qui n'ont pas de sauvegarde dans un guide. Ça, c'est à connaître. Parce que c'est pas forcément intuitif. Moi, les premières fois, je me demandais comment je revenais en arrière. En fait, j'ai crivé dans le chat, reviens en arrière ce mont, mais en fait, en écrivant dans le chat, il va consommer plus de toquaines. C'est une astuce qui vous permet encore une fois d'économiser vos toquaines sur le prône, parce qu'on sait bien qu'aujourd'hui, clôte-code, attendant, ça a quand même consommé pas mal de votre plan.

@@ -1,0 +1,608 @@
+1
+00:00:00,000 --> 00:00:01,000
+Dans cette vidéo.
+
+2
+00:00:01,000 --> 00:00:04,000
+Nous allons faire une introduction à la sécurité wifi.
+
+3
+00:00:05,000 --> 00:00:08,000
+Alors déjà qu'est ce que le fameux wifi est bien?
+
+4
+00:00:08,000 --> 00:00:16,000
+WiFi vient de Wireless Fidelity en anglais et c'est un ensemble de normes concernant les réseaux sans
+
+5
+00:00:16,000 --> 00:00:16,000
+fil.
+
+6
+00:00:16,000 --> 00:00:21,000
+Donc on dit par extension le réseau WiFi pour signifier le réseau sans fil.
+
+7
+00:00:21,000 --> 00:00:25,000
+Mais en fait le WiFi, c'est un nom global qui regroupe plusieurs normes.
+
+8
+00:00:25,000 --> 00:00:33,000
+Parmi ces normes, eh bien on A80211BGN ac, et cetera Au fur et à mesure que les années passent et
+
+9
+00:00:33,000 --> 00:00:38,000
+bien les normes s'enrichissent, les débits augmentent, notamment à travers les différentes normes.
+
+10
+00:00:38,000 --> 00:00:43,000
+La dernière norme permet d'étendre le rayon ou l'on peut détecter le réseau WiFi, et cetera.
+
+11
+00:00:46,000 --> 00:00:47,000
+Le WiFi a des problématiques.
+
+12
+00:00:47,000 --> 00:00:51,000
+Vous vous en doutez déjà, eh bien il y a déjà le signal.
+
+13
+00:00:51,000 --> 00:00:56,000
+Les interférences, par exemple, si vous avez beaucoup de matériel électrique, des fours, et cetera
+
+14
+00:00:56,000 --> 00:01:00,000
+entre votre box et les ordinateurs, et bien vous avez un signal un peu plus faible.
+
+15
+00:01:00,000 --> 00:01:03,000
+Donc là on sort du cadre de la sécurité, on parle des problématiques plus générales.
+
+16
+00:01:04,000 --> 00:01:08,000
+On a également peu de délimitation nette du réseau WiFi.
+
+17
+00:01:08,000 --> 00:01:13,000
+Cette fois ci, on commence à entrer dans l'insécurité puisque nos voisins et d'autres personnes autour
+
+18
+00:01:13,000 --> 00:01:18,000
+de la box, qui peuvent très bien être à l'extérieur de la maison, peuvent détecter le réseau WiFi
+
+19
+00:01:18,000 --> 00:01:19,000
+et ainsi s'y connecter.
+
+20
+00:01:19,000 --> 00:01:22,000
+Si elles ont le mot de passe WiFi, on voit tout de suite en parler en détail.
+
+21
+00:01:22,000 --> 00:01:27,000
+Mais évidemment, si ce mot de passe est facile à deviner, et bien la personne pourra se connecter
+
+22
+00:01:27,000 --> 00:01:29,000
+à notre point d'accès WiFi.
+
+23
+00:01:29,000 --> 00:01:35,000
+Il faut également savoir que la loi parle de négligence caractérisée pour définir le fait que vous êtes
+
+24
+00:01:35,000 --> 00:01:40,000
+responsable de votre propre réseau WiFi, de la propre sécurité de ce réseau et que si une autre personne
+
+25
+00:01:40,000 --> 00:01:46,000
+utilise votre réseau car elle l'aura piraté par exemple, et bien vous en êtes le responsable de ce
+
+26
+00:01:46,000 --> 00:01:48,000
+qu'elle peut faire ensuite avec votre connexion.
+
+27
+00:01:50,000 --> 00:01:53,000
+Alors la sécurité du mot de passe en question?
+
+28
+00:01:53,000 --> 00:01:59,000
+Et bien on parle souvent de la sécurité WEP, ou plutôt des faiblesses de WEP pour Wireless Equivalent
+
+29
+00:01:59,000 --> 00:02:00,000
+Privacy.
+
+30
+00:02:00,000 --> 00:02:05,000
+Le but de WEP était, comme son nom l'indique en anglais, de faire une vie privée, donc de protéger
+
+31
+00:02:05,000 --> 00:02:08,000
+les données, comme si c'était une connexion par câble wireless.
+
+32
+00:02:09,000 --> 00:02:11,000
+Le problème, c'est que ça ne l'est pas.
+
+33
+00:02:11,000 --> 00:02:15,000
+On a assez vite remarqué que WEP n'était pas une sécurité suffisante.
+
+34
+00:02:15,000 --> 00:02:20,000
+Il y a probablement encore beaucoup, en tout cas trop de périphériques qui utilisent la sécurité WEP,
+
+35
+00:02:20,000 --> 00:02:24,000
+le chiffrement WEP, mais ceux ci doivent absolument être évités et en avoir.
+
+36
+00:02:24,000 --> 00:02:25,000
+Pourquoi tout de suite après?
+
+37
+00:02:25,000 --> 00:02:26,000
+Avec un exemple.
+
+38
+00:02:28,000 --> 00:02:30,000
+Les problèmes de ce protocole WEP.
+
+39
+00:02:30,000 --> 00:02:33,000
+Bien, c'est que le chiffrement en lui même n'est pas très sécurisé.
+
+40
+00:02:34,000 --> 00:02:39,000
+Il est également possible de retrouver la clé, et cetera En fait, WEP utilise l'algorithme de chiffrement
+
+41
+00:02:39,000 --> 00:02:42,000
+RC4 ainsi qu'une somme de contrôle.
+
+42
+00:02:42,000 --> 00:02:47,000
+Donc je vais vous passer les détails dans cette vidéo pour assurer la confidentialité et l'intégrité
+
+43
+00:02:47,000 --> 00:02:48,000
+des échanges entre machines.
+
+44
+00:02:49,000 --> 00:02:54,000
+Le problème, c'est que cette clé est statique et partagée entre toutes les machines connectées à un
+
+45
+00:02:54,000 --> 00:02:55,000
+même modem.
+
+46
+00:02:55,000 --> 00:03:00,000
+Et c'est cette faiblesse là qu'on peut utiliser avec des programmes spécialisés pour retrouver facilement
+
+47
+00:03:00,000 --> 00:03:04,000
+cette clé WiFi, autrement dit cette clé de chiffrement W.
+
+48
+00:03:05,000 --> 00:03:12,000
+Alors voyons un exemple dans Kali, alors on serait tenté sous Kali de se connecter à notre réseau WiFi
+
+49
+00:03:12,000 --> 00:03:16,000
+et de passer par la fameuse suite r crack, zero dump, et cetera.
+
+50
+00:03:16,000 --> 00:03:19,000
+Tous les outils spécialisés dans le cracking de clé WEP.
+
+51
+00:03:19,000 --> 00:03:24,000
+Eh bien, il faut savoir que pour Kali, vous n n'avez pas de moyen simple et direct de vous connecter
+
+52
+00:03:24,000 --> 00:03:31,000
+au réseau ou WiFi sans insérer une clé USB WiFi dans votre ordinateur qui soit compatible avec votre
+
+53
+00:03:31,000 --> 00:03:36,000
+version de Kali et qui puisse vous permettre d'accéder à votre réseau WiFi à partir de votre machine
+
+54
+00:03:36,000 --> 00:03:36,000
+Kali.
+
+55
+00:03:37,000 --> 00:03:41,000
+Je n'ai pas de clé WiFi ici, je ne ferai donc pas la démonstration avec Air Crack.
+
+56
+00:03:41,000 --> 00:03:44,000
+De toute manière, il n'y aurait pas beaucoup d'utilité à le faire.
+
+57
+00:03:44,000 --> 00:03:50,000
+On le sait depuis des années que WEP est un chiffrement fragile et qu'il ne faut absolument plus l'utiliser.
+
+58
+00:03:50,000 --> 00:03:56,000
+On verra ici une petite démonstration quand même, mais avec un autre outil qui s'appelle WEP Labs.
+
+59
+00:03:57,000 --> 00:04:00,000
+Donc je suis ici sur un autre site officiel et WEP Labs.
+
+60
+00:04:00,000 --> 00:04:05,000
+En fait, comme ils nous le disent, c'est un outil pour nous enseigner comment WEP fonctionne, quelles
+
+61
+00:04:05,000 --> 00:04:11,000
+sont ses différentes vulnérabilités, ainsi que de voir un exemple de cassage de clé WEP sur liens de
+
+62
+00:04:11,000 --> 00:04:12,000
+téléchargement.
+
+63
+00:04:12,000 --> 00:04:14,000
+J'ai téléchargé ici le package Debian.
+
+64
+00:04:15,000 --> 00:04:17,000
+Je vous recommande d'en faire de même.
+
+65
+00:04:17,000 --> 00:04:18,000
+Je l'ai ensuite placé sur le bureau.
+
+66
+00:04:19,000 --> 00:04:22,000
+Donc c'est celui ci et j'ai lancé la commande
+
+67
+00:04:25,000 --> 00:04:30,000
+dpkg i ici dans le dossier bureau WEP Labs.
+
+68
+00:04:30,000 --> 00:04:34,000
+Donc vous faites ça, vous faites entrer, ça va installer WEP Labs sur notre machine.
+
+69
+00:04:34,000 --> 00:04:37,000
+Kali, je ne vais plus le refaire puisque je l'ai déjà installé.
+
+70
+00:04:37,000 --> 00:04:40,000
+Vous aurez ensuite accès à la commande man.
+
+71
+00:04:41,000 --> 00:04:45,000
+Ouaip Lab ou vous voyez les différents paramètres que vous pouvez saisir dans cet outil.
+
+72
+00:04:46,000 --> 00:04:52,000
+Par exemple, l'argument moins B qui est brute force et qui veut lancer une attaque par force brute
+
+73
+00:04:52,000 --> 00:04:54,000
+pour essayer de casser la clé wifi.
+
+74
+00:04:55,000 --> 00:05:05,000
+Alors voyons un exemple je tape web lab moins B et j'ai ensuite téléchargé deux fichiers.
+
+75
+00:05:06,000 --> 00:05:10,000
+PK donc des captures réseau qui ont été faites par WEP Labs eux mêmes.
+
+76
+00:05:10,000 --> 00:05:15,000
+Ça nous évite d'avoir à capturer le trafic sur notre propre réseau WiFi, surtout qu'on ne pouvait pas
+
+77
+00:05:15,000 --> 00:05:16,000
+directement le faire avec Kali.
+
+78
+00:05:17,000 --> 00:05:19,000
+On va donc utiliser des fichiers déjà tout faits.
+
+79
+00:05:22,000 --> 00:05:25,000
+Et ces fichiers se trouvent ici dans How to Use.
+
+80
+00:05:25,000 --> 00:05:27,000
+Vous avez les deux fichiers suivants.
+
+81
+00:05:27,000 --> 00:05:34,000
+Donc Clic droit et Save Link az pour l'enregistrer ensuite sur le bureau comme je l'ai fait.
+
+82
+00:05:36,000 --> 00:05:37,000
+Faisons donc un essai.
+
+83
+00:05:38,000 --> 00:05:42,000
+White Labs tiré 64 bit.
+
+84
+00:05:43,000 --> 00:05:43,000
+Ah ah ah!
+
+85
+00:05:45,000 --> 00:05:51,000
+Et vous voyez quand même pas une seconde, on a trouvé la clé WEP qui est ici 41 41 zéro zéro zéro zéro
+
+86
+00:05:51,000 --> 00:05:51,000
+zéro zéro.
+
+87
+00:05:52,000 --> 00:05:57,000
+Forcément la c'est évident à trouver, mais c'est juste pour vous montrer qu'une clé WEP peut être cassée
+
+88
+00:05:57,000 --> 00:06:00,000
+très très facilement et que forcément, il vous faudra donc passer à autre chose.
+
+89
+00:06:01,000 --> 00:06:07,000
+Donc juste pour terminer l'exemple, j'ai passé à l'autre fichier qui est AA et celui ci vous voyez
+
+90
+00:06:07,000 --> 00:06:08,000
+qu'il prend un petit peu plus de temps.
+
+91
+00:06:08,000 --> 00:06:12,000
+Donc on vous dit que vous pouvez appuyer sur la touche Entrée pour obtenir les statistiques.
+
+92
+00:06:12,000 --> 00:06:15,000
+Donc vous voyez la clé qui est en train d'être testée.
+
+93
+00:06:15,000 --> 00:06:22,000
+Et bien sûr, qui nous a à nouveau retrouvé la clé WEP qui est ici 61 61 61 zéro zéro zéro zéro?
+
+94
+00:06:24,000 --> 00:06:27,000
+Alors voyons donc comment on peut améliorer cette sécurité wifi.
+
+95
+00:06:28,000 --> 00:06:34,000
+Eh bien on a tout de suite WPF qui doit venir à l'esprit pour WiFi protected access.
+
+96
+00:06:34,000 --> 00:06:38,000
+W WPA a un meilleur chiffrement que WEP.
+
+97
+00:06:38,000 --> 00:06:40,000
+On parle du protocole TCPIP.
+
+98
+00:06:40,000 --> 00:06:46,000
+Alors simplement WP permet d'utiliser une clé par machine connectée à un réseau et non pas la même clé
+
+99
+00:06:46,000 --> 00:06:47,000
+pour tout le monde.
+
+100
+00:06:47,000 --> 00:06:50,000
+De plus la taille du vecteur d'initialisation.
+
+101
+00:06:50,000 --> 00:06:52,000
+Donc là c'est des notions de cryptographie.
+
+102
+00:06:52,000 --> 00:06:54,000
+Donc je ne vais pas entrer dans le détail dans cette vidéo.
+
+103
+00:06:54,000 --> 00:06:58,000
+Il faut savoir que la clé est doublée, le vecteur d'initialisation est doublé.
+
+104
+00:06:58,000 --> 00:07:00,000
+Ce sont des concepts un peu plus techniques, je l'admets.
+
+105
+00:07:00,000 --> 00:07:04,000
+Mais en somme, WP8 améliore grandement la sécurité WEP.
+
+106
+00:07:06,000 --> 00:07:12,000
+WPS supporte également le chiffrement avec S pour Advanced Encryption Standard, qui est un algorithme
+
+107
+00:07:12,000 --> 00:07:18,000
+de chiffrement symétrique très puissant et même approuvé par la NSA National Security Agency.
+
+108
+00:07:18,000 --> 00:07:22,000
+C'est donc un des protocoles les plus utilisés et considérés comme les plus sûrs.
+
+109
+00:07:24,000 --> 00:07:25,000
+Pas comment je l'ai dit avant.
+
+110
+00:07:25,000 --> 00:07:30,000
+Il supporte également des clés plus longues et on a même eu une amélioration de WP en lui même qui est
+
+111
+00:07:30,000 --> 00:07:30,000
+double.
+
+112
+00:07:30,000 --> 00:07:38,000
+WPA deux WP à deux offrent une sécurité et une mobilité plus efficace grâce à l'authentification du
+
+113
+00:07:38,000 --> 00:07:40,000
+client indépendamment du lieu ou il se trouve.
+
+114
+00:07:41,000 --> 00:07:46,000
+On a également une intégrité et une confidentialité garantie par un mécanisme de distribution dynamique
+
+115
+00:07:46,000 --> 00:07:47,000
+des clés.
+
+116
+00:07:47,000 --> 00:07:54,000
+En somme, WP à deux est largement recommandé par rapport à WP, mais également par rapport à WP à.
+
+117
+00:07:56,000 --> 00:08:01,000
+Alors je voulais également parler de la connexion à un point d'accès en introduisant la notion déjà
+
+118
+00:08:01,000 --> 00:08:04,000
+décidée pour services set identifier.
+
+119
+00:08:05,000 --> 00:08:07,000
+C'est en fait le nom de notre réseau.
+
+120
+00:08:07,000 --> 00:08:11,000
+On a besoin de celui ci pour se connecter à ce fameux point d'accès, par exemple à notre box.
+
+121
+00:08:12,000 --> 00:08:16,000
+Et on a également besoin du mot de passe WP à deux de préférence.
+
+122
+00:08:16,000 --> 00:08:21,000
+Mais il existe une alternative, une connexion plus simple avec ce qu'on appelle WPS.
+
+123
+00:08:21,000 --> 00:08:28,000
+Pour Wireless Protected Setup, le protocole WPS permet de simplifier la configuration de la sécurité
+
+124
+00:08:28,000 --> 00:08:29,000
+des réseaux sans fil.
+
+125
+00:08:29,000 --> 00:08:35,000
+Au lieu d'avoir à taper une grande clé WPS en faisant défaut trois fois et en essayant pour se connecter
+
+126
+00:08:35,000 --> 00:08:36,000
+enfin au réseau.
+
+127
+00:08:37,000 --> 00:08:40,000
+Et bien celui ci rend les choses beaucoup plus faciles à utiliser.
+
+128
+00:08:40,000 --> 00:08:41,000
+Alors il y a plusieurs méthodes.
+
+129
+00:08:41,000 --> 00:08:43,000
+On va parler des deux principales.
+
+130
+00:08:43,000 --> 00:08:47,000
+La première, c'est la méthode de Pine ou il y a par exemple un numéro sur l'écran du périphérique à
+
+131
+00:08:47,000 --> 00:08:51,000
+connecter, qu'il suffit ensuite de renseigner sur le point d'accès.
+
+132
+00:08:52,000 --> 00:08:57,000
+On a également la méthode avec le bouton poussoir ou l'utilisateur presse simplement un bouton sur sa
+
+133
+00:08:57,000 --> 00:09:03,000
+box et en fait de même sur son périphérique pour établir directement la connexion en WPF.
+
+134
+00:09:03,000 --> 00:09:06,000
+De la même façon ou on aurait entré notre mot de passe WP?
+
+135
+00:09:07,000 --> 00:09:10,000
+Alors je vais faire une parenthèse importante par rapport à WPS.
+
+136
+00:09:10,000 --> 00:09:16,000
+On dit souvent en sécurité informatique que ce qui est facile à utiliser est moins sécurisé et à l'inverse,
+
+137
+00:09:16,000 --> 00:09:19,000
+ce qui est difficile à utiliser est plus sécurisé.
+
+138
+00:09:20,000 --> 00:09:22,000
+Et bien c'est le cas aussi pour WPS.
+
+139
+00:09:22,000 --> 00:09:28,000
+On pourrait très bien imaginer que le pirate essaye de cracké le code pine qui s'affiche sur la box
+
+140
+00:09:28,000 --> 00:09:29,000
+au lieu de craquer la clé WPS.
+
+141
+00:09:30,000 --> 00:09:35,000
+Ce code PIN étant plus facile à utiliser et donc à craquer, eh bien il y aurait des chances supplémentaires
+
+142
+00:09:35,000 --> 00:09:38,000
+pour le pirate de pouvoir entrer dans notre réseau WiFi.
+
+143
+00:09:39,000 --> 00:09:45,000
+Donc il n'y a pas de recommandation sûre par rapport à WPS, c'est plus facile à utiliser, mais inversement,
+
+144
+00:09:45,000 --> 00:09:47,000
+ça peut poser plus de problèmes.
+
+145
+00:09:47,000 --> 00:09:50,000
+Niveau sécurité, le sujet est donc assez vaste.
+
+146
+00:09:50,000 --> 00:09:55,000
+On ne va pas en rentrer dans tous les détails ici surtout, comme dit qu'on est un peu bloqué par rapport
+
+147
+00:09:55,000 --> 00:09:55,000
+à Kali.
+
+148
+00:09:55,000 --> 00:10:01,000
+Mais il faut bien évidemment garder au chaud son mot de passe WP à le régénérer éventuellement au bout
+
+149
+00:10:01,000 --> 00:10:06,000
+d'un certain temps, si on se rend compte qu'il a pu être dérobé, que ce soit via un sniffer réseau
+
+150
+00:10:06,000 --> 00:10:11,000
+ou via un logiciel comme Air Crack, ou simplement via une personne qui se serait connecté sur notre
+
+151
+00:10:11,000 --> 00:10:15,000
+ordinateur, sur notre box et qui aurait pu lire ce mot de passe w l'uppa.
+
+152
+00:10:15,000 --> 00:10:18,000
+Donc si c'est un mot de passe à protéger comme tout autre mot de passe.
+

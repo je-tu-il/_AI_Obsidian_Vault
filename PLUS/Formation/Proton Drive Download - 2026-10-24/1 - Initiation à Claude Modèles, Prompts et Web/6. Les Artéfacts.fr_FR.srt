@@ -1,0 +1,258 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.480
+Alors mon premier prompt simple, la compétence la plus rentable, formuler une demande claire
+
+2
+00:00:06.480 --> 00:00:11.439
+pour obtenir une réponse utile. On va le voir qu'une fois que vous allez vraiment maîtriser
+
+3
+00:00:11.439 --> 00:00:16.639
+la notion ici de prompt engineering, donc c'est vraiment la maîtrise de création d'un prompt
+
+4
+00:00:16.639 --> 00:00:23.079
+efficace, vous allez gagner du temps et aussi vous allez moins consommer de crédit. Déjà c'est quoi
+
+5
+00:00:23.079 --> 00:00:29.159
+un prompt ? Un prompt c'est l'instruction que vous donnez à Claude et à un langage conversationnel
+
+6
+00:00:30.159 --> 00:00:35.360
+d'une intelligence artificielle de manière un peu plus générale. La règle d'or c'est que
+
+7
+00:00:35.360 --> 00:00:40.119
+Claude ne définit pas vos intentions, plus votre demande est précise et contextualisée,
+
+8
+00:00:40.119 --> 00:00:46.880
+là le mot retenez le bien, on a la notion de contexte dans ce mot, on va voir après dans
+
+9
+00:00:46.880 --> 00:00:51.959
+Claude, plus la réponse sera utile. Une demande floue donne une réponse floue, voilà c'est tout
+
+10
+00:00:51.959 --> 00:00:57.159
+ce qu'il faut avoir en tête. Trop vague, parle moi du marketing, vous allez avoir une réponse
+
+11
+00:00:57.159 --> 00:01:01.919
+générique. Mieux, donne moi cinq idées de post-linkedin pour un coach sportif, là on a
+
+12
+00:01:01.919 --> 00:01:09.319
+quelque chose de précis, et ensuite encore plus précis, donne moi cinq idées pour un coach sportif
+
+13
+00:01:09.319 --> 00:01:15.440
+à Rennes qui cible les plus de 50 ans avec un ton motivant, et là c'est vraiment sur mesure. C'est
+
+14
+00:01:15.440 --> 00:01:21.319
+vraiment ça dans l'idée, après c'est possible que vous souhaitez avoir justement une réponse
+
+15
+00:01:21.400 --> 00:01:29.879
+générique et vague, donc en fait là vous envoyez juste quelques mots. L'anatomie d'un bon prompt,
+
+16
+00:01:29.879 --> 00:01:35.599
+le rôle, le contexte, la tâche, le format. Retenez bien ça, c'est une partie théorique
+
+17
+00:01:35.599 --> 00:01:41.080
+super important, vous allez gagner énormément de temps, consommer moins de tokens à l'avenir
+
+18
+00:01:41.080 --> 00:01:47.839
+en retenant ici ces quatre lettres. Alors je ne sais pas comment les retenir de manière mnémotechnique,
+
+19
+00:01:47.839 --> 00:01:59.519
+c'est pas simple, RCTF, bon, retenez rôle, contexte, tâche et format.
+
+20
+00:02:02.519 --> 00:02:09.360
+Le rôle, comme son nom l'indique, il doit être Claude. Comment définir ici donc notre agent,
+
+21
+00:02:09.360 --> 00:02:14.960
+ici notre intelligence artificielle, en termes de rôle ? Donc je l'ai mis ici par exemple,
+
+22
+00:02:14.960 --> 00:02:19.880
+tu es un expert comptable, agis comme un rédacteur web, voilà des exemples. On cadre ici l'expertise
+
+23
+00:02:19.880 --> 00:02:25.399
+et le point de vue. Le contexte, donc en fait quelle est la situation ? C'est pour qui ? Pour
+
+24
+00:02:25.399 --> 00:02:30.160
+quel but ? Pour quoi faire ? La tâche, donc qu'est-ce qu'il doit faire concrètement ? Notre
+
+25
+00:02:30.160 --> 00:02:35.240
+intelligence artificielle, donc là on utilise des verbes précis, on lui demande de rédiger,
+
+26
+00:02:35.240 --> 00:02:42.520
+de comparer, de synthétiser, de traduire, etc, de coder aussi. Et sous quelle forme ? Ça c'est
+
+27
+00:02:42.520 --> 00:02:48.679
+super important aussi, on oublie souvent la forme, c'est-à-dire ne dépasse pas par exemple 500
+
+28
+00:02:48.679 --> 00:02:53.199
+lignes de code pour me faire ça. Bon bien entendu parfois c'est pas possible, mais on peut lui
+
+29
+00:02:53.199 --> 00:02:57.720
+demander. Donne-moi cette réponse dans un ton, écris-moi ce mail dans un ton très formel car
+
+30
+00:02:57.720 --> 00:03:06.839
+je dois répondre par exemple à mon directeur. Donc le gabarit à copier c'est ça. Tu es ici
+
+31
+00:03:06.880 --> 00:03:15.039
+responsable informatique, donc rôle par exemple. Contexte, donc là la situation, on a des problèmes
+
+32
+00:03:15.039 --> 00:03:21.080
+de sécurité par exemple de données dans notre entreprise. Rédige, analyse ici par exemple un
+
+33
+00:03:21.080 --> 00:03:29.119
+mail destiné à toute mon équipe sur ce sujet, donc sur les problèmes de sécurité de data. Et sous
+
+34
+00:03:29.119 --> 00:03:36.399
+forme ici un ton on va dire strict parce que voilà c'est un problème très sérieux et strict et
+
+35
+00:03:36.440 --> 00:03:44.440
+formel. Et ne dépasse pas par exemple 300 mots ou 10 lignes de texte, va au plus court à l'essentiel.
+
+36
+00:03:44.440 --> 00:03:52.119
+Voilà un petit peu l'idée. Alors ici qu'est-ce que j'ai mis ? Le même besoin de prompt. Alors
+
+37
+00:03:52.119 --> 00:03:58.600
+j'ai fait un avant-après avec un prompt faible, écrit un texte pour avoir un exemple, écrit un
+
+38
+00:03:58.600 --> 00:04:04.279
+texte pour vendre mes gâteaux et ici avec le prompt solide. J'ai respecté ici le contexte, le rôle,
+
+39
+00:04:04.440 --> 00:04:16.959
+l'attache et le format. Vous les retrouvez ici. Le format, le rôle, le contexte et donc
+
+40
+00:04:16.959 --> 00:04:28.040
+ma tâche ici de rédaction avec le mot rédige. Donc les quatre erreurs ici qui gâchent une réponse,
+
+41
+00:04:28.040 --> 00:04:32.880
+et bien ici vous allez retrouver tout demandé d'un coup. Alors là c'est la principale erreur
+
+42
+00:04:33.000 --> 00:04:37.519
+que j'ai vu par beaucoup de novices dans l'utilisation de chat. En fait les personnes
+
+43
+00:04:37.519 --> 00:04:42.160
+pensent bien utiliser un outil conversationnel d'intelligence artificielle mais c'est faux. En
+
+44
+00:04:42.160 --> 00:04:47.119
+fait ils demandent, ce que j'ai vu souvent, ils demandent à l'IA de faire cinq tâches d'un coup.
+
+45
+00:04:47.119 --> 00:04:53.239
+Par exemple dans du code, il faut avoir bien structuré ses demandes. L'idée c'est de créer
+
+46
+00:04:53.239 --> 00:04:58.679
+un plan avec justement le mode plan de code, de cloud code, pour avoir déjà des tâches
+
+47
+00:04:58.799 --> 00:05:03.880
+prédisposées. Donc on les envoie ensuite une par une. Sinon tout va être brouillon. Rester vague
+
+48
+00:05:03.880 --> 00:05:08.399
+pareil c'est un problème classique et ne pas itérer. Donc la première réponse est un brouillon. Là
+
+49
+00:05:08.399 --> 00:05:12.959
+c'est peut-être moins vrai, surtout quand on a des grosses réponses réitérées, ça peut être très
+
+50
+00:05:12.959 --> 00:05:18.679
+lourd. Pour des choses génériques ça peut être intéressant. Quatrième erreur, abandonner après
+
+51
+00:05:18.679 --> 00:05:24.119
+une réponse moyenne. Bon un bon résultat se construit en 2-3 allers-retours, sauf si vraiment
+
+52
+00:05:24.119 --> 00:05:29.640
+vous avez un prompt très structuré avec en fait une demande complexe. Évitez de faire des
+
+53
+00:05:29.640 --> 00:05:40.079
+allers-retours. Mise en pratique, écrivez trois prompts du flou au précis et regardez les
+
+54
+00:05:40.079 --> 00:05:47.480
+différences. Donc ici l'idée, choisir une tâche de votre quotidien. Par exemple là je vous ai
+
+55
+00:05:47.480 --> 00:05:53.200
+donné l'idée de rédaction d'un mail avec un responsable informatique. Écrivez-la d'abord en
+
+56
+00:05:53.279 --> 00:06:01.279
+une phrase vague. L'idée c'est que par exemple je pourrais mettre ici, j'ai un problème de sécurité
+
+57
+00:06:01.279 --> 00:06:08.920
+de données dans l'entreprise, rédige-moi un mail pour mon équipe. Et là vous voyez que c'est assez
+
+58
+00:06:08.920 --> 00:06:16.279
+vague, on n'a pas défini le rôle, la situation est très vague. Bon la rédaction et le rédigement
+
+59
+00:06:16.279 --> 00:06:21.760
+un mail ça va, mais voilà on n'a pas déterminé ni de format, ni de longueur, ni de don, etc. Donc
+
+60
+00:06:21.839 --> 00:06:28.320
+gardez cette structure et regardez de votre côté ce que ça donne. Là pareil, je passe rapidement,
+
+61
+00:06:28.320 --> 00:06:31.359
+c'est pas un cas concret qui est forcément intéressant, c'est surtout intéressant de
+
+62
+00:06:31.359 --> 00:06:38.640
+votre côté de retenir rôle, donc rôle, contexte, ici tâche et format.
+
+63
+00:06:38.640 --> 00:06:45.320
+Alors qu'est-ce que j'ai fait ici ? Ah oui je suis passé directement,
+
+64
+00:06:45.320 --> 00:06:48.799
+hop on va passer ensuite code et artefacts.
+

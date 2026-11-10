@@ -1,0 +1,91 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 008 Les failles de redirection.mp4
+# Généré le : 2026-10-26 17:08:12 via Faster-Whisper (base)
+# Durée audio : 04:19 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:03] Dans cette vidéo, nous allons parler des failles de redirection.
+[00:03 -> 00:07] Alors, qu'est-ce que sont les failles de redirection ?
+[00:07 -> 00:13] Eh bien, c'est un site légitime qui fait des redirections vers d'autres sites sinonélertissements.
+[00:13 -> 00:17] Alors, c'est un petit peu compliqué à comprendre en un exemple.
+[00:17 -> 00:24] Disons qu'on a un blog, donc on appellerait mon blog.fr et qui fait un lien vers un autre blog qui s'appelle
+[00:24 -> 00:29] autre blog.fr. C'est le comportement standard du web et des blogs,
+[00:29 -> 00:33] pour être bien lire un article qui nous parle d'un sondage, par exemple.
+[00:33 -> 00:37] Et ce sondage nous amène sur un autre site, autre blog.fr.
+[00:37 -> 00:40] On clique dessus, on arrive sur autre blog.
+[00:40 -> 00:45] Très bien, le comportement standard s'in fonctionne, on clique sur un lien, on arrive sur un autre site.
+[00:45 -> 00:50] La différence entre le lien et redirection, c'est que, justement, si on a une redirection,
+[00:50 -> 00:56] on aurait pu tourner un lien du type mon blog.fr, celaache quelque chose, autre blog.fr.
+[00:56 -> 01:00] Donc, on clique sur mon blog, on est censé être sur mon blog,
+[01:00 -> 01:04] mais la redirection est automatique, ils vont pas sur un autre site.
+[01:04 -> 01:08] Donc, la petite différence, c'est que, dans le premier cas avec le lien,
+[01:08 -> 01:11] on sait qu'on clique sur un autre site.
+[01:11 -> 01:16] Dans le deuxième cas, c'est le site qui nous redirige vers autre chose.
+[01:16 -> 01:19] Donc, on clique sur mon blog, on peut en s'être sur toujours sur mon blog,
+[01:19 -> 01:22] alors qu'on est redirigé vers un autre.
+[01:22 -> 01:25] On va voir pourquoi ça pose problème un peu plus tard.
+[01:25 -> 01:28] En fait, c'est une faille qui est encore trop sous-estimée,
+[01:28 -> 01:31] puisque, justement, elle est pas encore très bien comprise,
+[01:31 -> 01:33] on se dit que faire des redirections sympa, elle est tout à fait normal,
+[01:33 -> 01:38] et, en fin de compte, c'est normal à cela après qu'il faut que tout le même se méfier.
+[01:38 -> 01:44] Car ce problème de redirection permet de se faire passer pour un site légitime,
+[01:44 -> 01:49] en vue, par exemple, de faire des attaques par Fishing.
+[01:49 -> 01:51] Alors, on est un exemple de failles des redirections,
+[01:51 -> 01:55] où on aurait donc le code PHP suant sur un site
+[01:55 -> 02:01] qui nous dit que l'URL, qu'on souhaite, vers laquelle on souhaite rediriger,
+[02:01 -> 02:03] eh bien, on aurait récupéré des paramètres dans l'URL,
+[02:03 -> 02:07] donc avec dollar, underscore, gett, URL,
+[02:07 -> 02:11] et on redirige directement vers cette URL.
+[02:11 -> 02:15] Ce qui signifie, par exemple, en dessous, vous avez un site bien veillant,
+[02:15 -> 02:19] le FishingExemple.php, au Rélecode qu'on voit au-dessus,
+[02:19 -> 02:24] et si on place n'importe quel site après URL égale,
+[02:24 -> 02:26] et bien, le site nous redirige vers celui-ci.
+[02:26 -> 02:29] Peu importe que ça m'alveillant, peu importe lequel,
+[02:29 -> 02:30] il n'y a aucune vérification qui est faite,
+[02:30 -> 02:36] on redirige systématiquement vers le site qui est donné en paramètres.
+[02:36 -> 02:37] Le problème se pose, par exemple,
+[02:37 -> 02:42] si maintenant on reçoit un email tentative de Fishing
+[02:42 -> 02:45] ou admettons lié ce problème cette faille dans Facebook,
+[02:45 -> 02:49] on aurait acheté p, www.facebook.com,
+[02:49 -> 02:53] slash quelque chose, URL avec un autre site.
+[02:53 -> 02:55] Lorsqu'on passe à souguer dessus,
+[02:55 -> 02:58] si on ne fait pas attention ou si l'analygateur coupe automatiquement
+[02:58 -> 03:00] l'URL parce qu'elle est trop longue,
+[03:00 -> 03:03] on voit Facebook.com, on se dit qu'on est sur le site officiel.
+[03:03 -> 03:06] Des concliques, on se fait rediriger vers l'autre site,
+[03:06 -> 03:07] malveillant,
+[03:07 -> 03:08] si ce site la ressemble à Facebook,
+[03:08 -> 03:10] on croire toujours sur Facebook,
+[03:10 -> 03:12] alors qu'on est sur l'autre site.
+[03:12 -> 03:15] C'est là que se pose le problème de cette faille.
+[03:15 -> 03:18] Alors, commençons prévenir,
+[03:18 -> 03:20] observez l'URL en entier,
+[03:20 -> 03:21] comment on vient de le dire,
+[03:21 -> 03:24] souvent elle est coupée, souvent elle est exprès,
+[03:24 -> 03:27] très longue pour qu'elle sorte du cadre,
+[03:27 -> 03:28] du champ dans l'analygateur,
+[03:28 -> 03:34] donc il faut bien s'assurer qu'on reste sur le site original,
+[03:34 -> 03:37] après toute redirection.
+[03:37 -> 03:40] On peut également mettre en place des mécanismes de sécurité et de prévention.
+[03:40 -> 03:43] Donc ça y a un exemple tout de suite avec Facebook,
+[03:43 -> 03:45] puisque j'en parle,
+[03:45 -> 03:46] ici si on clique sur un lien,
+[03:46 -> 03:48] donc en l'étend sur Facebook,
+[03:48 -> 03:50] et qu'on est rediriger vers un autre site,
+[03:50 -> 03:53] et bien Facebook marche un message du type,
+[03:53 -> 03:54] vous êtes en train de quitter Facebook,
+[03:54 -> 03:56] vous avez suivi un lien sur Facebook,
+[03:56 -> 03:58] qui vous veut dirige vers notre site,
+[03:58 -> 04:00] avec le nom du site,
+[04:00 -> 04:04] et on propose la l'utilisateur de retourner sur Facebook,
+[04:04 -> 04:05] ou de suivre le lien,
+[04:05 -> 04:06] on lui disant bien,
+[04:06 -> 04:08] le cas il s'agit.
+[04:08 -> 04:12] Donc c'est un moyen de prévenir ce type de faille,
+[04:12 -> 04:14] ce n'est pas une des plus grosses failles de sécurité,
+[04:14 -> 04:16] mais elle peut poser problème,
+[04:16 -> 04:19] notamment dans le cadre des attaques par Amazonnage.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, nous allons parler des failles de redirection. Alors, qu'est-ce que sont les failles de redirection ? Eh bien, c'est un site légitime qui fait des redirections vers d'autres sites sinonélertissements. Alors, c'est un petit peu compliqué à comprendre en un exemple. Disons qu'on a un blog, donc on appellerait mon blog.fr et qui fait un lien vers un autre blog qui s'appelle autre blog.fr. C'est le comportement standard du web et des blogs, pour être bien lire un article qui nous parle d'un sondage, par exemple. Et ce sondage nous amène sur un autre site, autre blog.fr. On clique dessus, on arrive sur autre blog. Très bien, le comportement standard s'in fonctionne, on clique sur un lien, on arrive sur un autre site. La différence entre le lien et redirection, c'est que, justement, si on a une redirection, on aurait pu tourner un lien du type mon blog.fr, celaache quelque chose, autre blog.fr. Donc, on clique sur mon blog, on est censé être sur mon blog, mais la redirection est automatique, ils vont pas sur un autre site. Donc, la petite différence, c'est que, dans le premier cas avec le lien, on sait qu'on clique sur un autre site. Dans le deuxième cas, c'est le site qui nous redirige vers autre chose. Donc, on clique sur mon blog, on peut en s'être sur toujours sur mon blog, alors qu'on est redirigé vers un autre. On va voir pourquoi ça pose problème un peu plus tard. En fait, c'est une faille qui est encore trop sous-estimée, puisque, justement, elle est pas encore très bien comprise, on se dit que faire des redirections sympa, elle est tout à fait normal, et, en fin de compte, c'est normal à cela après qu'il faut que tout le même se méfier. Car ce problème de redirection permet de se faire passer pour un site légitime, en vue, par exemple, de faire des attaques par Fishing. Alors, on est un exemple de failles des redirections, où on aurait donc le code PHP suant sur un site qui nous dit que l'URL, qu'on souhaite, vers laquelle on souhaite rediriger, eh bien, on aurait récupéré des paramètres dans l'URL, donc avec dollar, underscore, gett, URL, et on redirige directement vers cette URL. Ce qui signifie, par exemple, en dessous, vous avez un site bien veillant, le FishingExemple.php, au Rélecode qu'on voit au-dessus, et si on place n'importe quel site après URL égale, et bien, le site nous redirige vers celui-ci. Peu importe que ça m'alveillant, peu importe lequel, il n'y a aucune vérification qui est faite, on redirige systématiquement vers le site qui est donné en paramètres. Le problème se pose, par exemple, si maintenant on reçoit un email tentative de Fishing ou admettons lié ce problème cette faille dans Facebook, on aurait acheté p, www.facebook.com, slash quelque chose, URL avec un autre site. Lorsqu'on passe à souguer dessus, si on ne fait pas attention ou si l'analygateur coupe automatiquement l'URL parce qu'elle est trop longue, on voit Facebook.com, on se dit qu'on est sur le site officiel. Des concliques, on se fait rediriger vers l'autre site, malveillant, si ce site la ressemble à Facebook, on croire toujours sur Facebook, alors qu'on est sur l'autre site. C'est là que se pose le problème de cette faille. Alors, commençons prévenir, observez l'URL en entier, comment on vient de le dire, souvent elle est coupée, souvent elle est exprès, très longue pour qu'elle sorte du cadre, du champ dans l'analygateur, donc il faut bien s'assurer qu'on reste sur le site original, après toute redirection. On peut également mettre en place des mécanismes de sécurité et de prévention. Donc ça y a un exemple tout de suite avec Facebook, puisque j'en parle, ici si on clique sur un lien, donc en l'étend sur Facebook, et qu'on est rediriger vers un autre site, et bien Facebook marche un message du type, vous êtes en train de quitter Facebook, vous avez suivi un lien sur Facebook, qui vous veut dirige vers notre site, avec le nom du site, et on propose la l'utilisateur de retourner sur Facebook, ou de suivre le lien, on lui disant bien, le cas il s'agit. Donc c'est un moyen de prévenir ce type de faille, ce n'est pas une des plus grosses failles de sécurité, mais elle peut poser problème, notamment dans le cadre des attaques par Amazonnage.

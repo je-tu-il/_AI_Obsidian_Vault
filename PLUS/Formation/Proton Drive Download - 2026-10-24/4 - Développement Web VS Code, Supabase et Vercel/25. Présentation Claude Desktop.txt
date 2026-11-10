@@ -1,0 +1,59 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 25. Présentation Claude Desktop.mp4
+# Généré le : 2026-10-26 16:16:21 via Faster-Whisper (base)
+# Durée audio : 03:56 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Alors, on va s'intéresser maintenant à Claude code.
+[00:04 -> 00:10] Donc tout d'abord, je vais utiliser un logiciel, donc il va devoir être installé de votre
+[00:10 -> 00:13] côté aussi qui est nécessaire au bon fonctionnement de Claude.
+[00:13 -> 00:16] Donc, à savoir ici, Visual Studio Code.
+[00:16 -> 00:21] Donc, pour faire simple, pour les personnes qui sont totalement novices dans ce domaine, en
+[00:21 -> 00:26] fait, c'est un éditeur de texte conçu pour écrire du code.
+[00:26 -> 00:29] En fait, c'est en quelque sorte notre bureau de travail virtuel.
+[00:29 -> 00:34] Donc, ici, dans Visual Studio Code, donc c'est un outil développé par Microsoft.
+[00:34 -> 00:41] Nous allons utiliser plus particulièrement pour sa fonctionnité que l'on appelle donc
+[00:41 -> 00:42] le terminal.
+[00:42 -> 00:44] Ça va être une petite fenêtre.
+[00:44 -> 00:50] Donc, on va pouvoir ouvrir ou on va taper des commandes textuelles pour discuter directement
+[00:50 -> 00:54] avec notre ordinateur sans passer en fait par des clics ou des menus habituels.
+[00:54 -> 00:58] Donc, je vous laisse ici télécharger dans un promettant Visual Studio Code.
+[00:58 -> 01:02] Vous pouvez taper sur Google tout simplement VS Code ou Visual Studio Code.
+[01:02 -> 01:04] Ça va fonctionner comme ça.
+[01:04 -> 01:10] On va avoir ensuite besoin en plus de Claude, en plus de Visual Studio Code.
+[01:10 -> 01:13] Ici, Node.GS pour notre application.
+[01:13 -> 01:17] Alors, ici, une fois que vous avez installé votre éditeur Visual Studio,
+[01:17 -> 01:21] on a besoin de deux technologies en plus.
+[01:21 -> 01:25] Donc, on va utiliser Node.GS, qui est ici un environnement d'exécution.
+[01:26 -> 01:30] Tout simplement, je voulais s'imaginer un moteur qui permet à votre ordinateur
+[01:30 -> 01:33] donc comprendre et de faire tourner du code JavaScript tout seul,
+[01:33 -> 01:38] sans avoir besoin d'ouvrir un avicateur web comme Chrome ou Safari.
+[01:38 -> 01:42] Et bien, du coup, c'est ici toute l'utilité ici de Node.GS.
+[01:42 -> 01:49] On va utiliser ensuite une bibliothèque qui est disponible avec je Node.GS.
+[01:49 -> 01:56] Donc, ça s'appelle NPM pour Node Package Manager ou Gestionnaire de Paquet Node en français.
+[01:56 -> 02:01] En fait, c'est avec une bibliothèque en ligne, une sorte d'application d'App Store,
+[02:01 -> 02:04] en fait, sur votre téléphone pour les développeurs.
+[02:04 -> 02:09] Ça va nous permettre ici de télécharger et d'installer facilement des outils créés par d'autres.
+[02:09 -> 02:13] Et c'est vraiment, c'est justement grâce à lui que nous allons pouvoir utiliser,
+[02:13 -> 02:17] donc on va pouvoir utiliser ça dans Claude Code.
+[02:17 -> 02:24] Donc, pour les deux éléments ici, il vous faut rentrer suffis.
+[02:24 -> 02:30] Donc, de vous rentrer ici sur Node.GS.org et de télécharger la dernière version.
+[02:30 -> 02:36] Donc, l'installation de Node.GS va inclure automatiquement justement ce Gestionnaire de Paquet Node.
+[02:36 -> 02:44] Et une fois que vous avez installé, donc c'est deux outils,
+[02:44 -> 02:49] on va pouvoir installer aussi Claude, donc version Claude sur desktop,
+[02:49 -> 02:52] donc sur ordinateur pour avoir accès justement à Claude Code.
+[02:52 -> 02:59] Donc, pour se faire, vous allez vous rentrer ici dans votre barre de recherche
+[02:59 -> 03:03] et on va taper ici Claude Code Desktop.
+[03:03 -> 03:08] Alors, on va prendre télécharger Claude, normalement on va tomber sur le bon lien.
+[03:08 -> 03:13] Et ici, vous allez pouvoir télécharger pour Windows Claude justement
+[03:13 -> 03:19] et on va avoir accès à Claude Code, et Claude Code ici qui sont des modes avancés pour Claude.
+[03:19 -> 03:26] Donc, je vous laisse ici télécharger, donc ici Claude Desktop, Visual Studio Code et Node.GS.
+[03:26 -> 03:34] Et on va pouvoir ensuite travailler et se retrouver directement dans l'application ordinateur de Claude.
+[03:34 -> 03:37] Donc, ce qu'il faut comprendre, c'est que tout au long de cette formation sur Claude Code,
+[03:37 -> 03:41] on va ouvrir le terminal directement à l'intérieur de Visual Studio Code.
+[03:41 -> 03:47] Et pour cela, donc il va nous suffire de cliquer en fait sur l'onglet Terminal en haut de notre écran,
+[03:47 -> 03:54] nouveau terminal et si ici qu'on va utiliser ensuite pour créer notre application.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors, on va s'intéresser maintenant à Claude code. Donc tout d'abord, je vais utiliser un logiciel, donc il va devoir être installé de votre côté aussi qui est nécessaire au bon fonctionnement de Claude. Donc, à savoir ici, Visual Studio Code. Donc, pour faire simple, pour les personnes qui sont totalement novices dans ce domaine, en fait, c'est un éditeur de texte conçu pour écrire du code. En fait, c'est en quelque sorte notre bureau de travail virtuel. Donc, ici, dans Visual Studio Code, donc c'est un outil développé par Microsoft. Nous allons utiliser plus particulièrement pour sa fonctionnité que l'on appelle donc le terminal. Ça va être une petite fenêtre. Donc, on va pouvoir ouvrir ou on va taper des commandes textuelles pour discuter directement avec notre ordinateur sans passer en fait par des clics ou des menus habituels. Donc, je vous laisse ici télécharger dans un promettant Visual Studio Code. Vous pouvez taper sur Google tout simplement VS Code ou Visual Studio Code. Ça va fonctionner comme ça. On va avoir ensuite besoin en plus de Claude, en plus de Visual Studio Code. Ici, Node.GS pour notre application. Alors, ici, une fois que vous avez installé votre éditeur Visual Studio, on a besoin de deux technologies en plus. Donc, on va utiliser Node.GS, qui est ici un environnement d'exécution. Tout simplement, je voulais s'imaginer un moteur qui permet à votre ordinateur donc comprendre et de faire tourner du code JavaScript tout seul, sans avoir besoin d'ouvrir un avicateur web comme Chrome ou Safari. Et bien, du coup, c'est ici toute l'utilité ici de Node.GS. On va utiliser ensuite une bibliothèque qui est disponible avec je Node.GS. Donc, ça s'appelle NPM pour Node Package Manager ou Gestionnaire de Paquet Node en français. En fait, c'est avec une bibliothèque en ligne, une sorte d'application d'App Store, en fait, sur votre téléphone pour les développeurs. Ça va nous permettre ici de télécharger et d'installer facilement des outils créés par d'autres. Et c'est vraiment, c'est justement grâce à lui que nous allons pouvoir utiliser, donc on va pouvoir utiliser ça dans Claude Code. Donc, pour les deux éléments ici, il vous faut rentrer suffis. Donc, de vous rentrer ici sur Node.GS.org et de télécharger la dernière version. Donc, l'installation de Node.GS va inclure automatiquement justement ce Gestionnaire de Paquet Node. Et une fois que vous avez installé, donc c'est deux outils, on va pouvoir installer aussi Claude, donc version Claude sur desktop, donc sur ordinateur pour avoir accès justement à Claude Code. Donc, pour se faire, vous allez vous rentrer ici dans votre barre de recherche et on va taper ici Claude Code Desktop. Alors, on va prendre télécharger Claude, normalement on va tomber sur le bon lien. Et ici, vous allez pouvoir télécharger pour Windows Claude justement et on va avoir accès à Claude Code, et Claude Code ici qui sont des modes avancés pour Claude. Donc, je vous laisse ici télécharger, donc ici Claude Desktop, Visual Studio Code et Node.GS. Et on va pouvoir ensuite travailler et se retrouver directement dans l'application ordinateur de Claude. Donc, ce qu'il faut comprendre, c'est que tout au long de cette formation sur Claude Code, on va ouvrir le terminal directement à l'intérieur de Visual Studio Code. Et pour cela, donc il va nous suffire de cliquer en fait sur l'onglet Terminal en haut de notre écran, nouveau terminal et si ici qu'on va utiliser ensuite pour créer notre application.

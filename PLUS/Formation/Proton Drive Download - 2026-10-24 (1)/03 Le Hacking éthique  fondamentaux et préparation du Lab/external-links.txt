@@ -1,0 +1,69 @@
+
+001 https-www.virtualbox.org-wiki-Downloads
+https://www.virtualbox.org/wiki/Downloads
+
+001 Lien-vers-la-documentation-officielle-et-jour-pour-installer-Virtualbox-sous-Windows-Mac-et-Linux-en-anglais-
+https://www.virtualbox.org/manual/ch02.html#idm856
+
+001 Manuel-dutilisateur-pour-Virtualbox-en-Fran-ais
+http://download.virtualbox.org/virtualbox/UserManual_fr_FR.pdf
+
+002 R-solution-de-soucis-voir-les-sujets-d-j-cr-s-https-forums.kali.org-
+https://forums.kali.org/
+
+002 Forum-Kali-Fran-ais-https-www.kali-linux.fr-forum-index.php
+https://www.kali-linux.fr/forum/index.php
+
+002 R-solution-de-soucis-BIS-https-www.udemy.com-hacking-ethique-le-cours-complet-learn-v4-announcements-ids-890830
+https://www.udemy.com/hacking-ethique-le-cours-complet/learn/v4/announcements?ids=890830
+
+002 Ce-que-doit-contenir-votre-fichier-etc-apt-sources.list-apr-s-installation
+https://docs.kali.org/faq/kali-sources-list-faq
+
+002 Fichier.OVA-T-l-charger
+https://www.kali.org/get-kali/#kali-virtual-machines
+
+003 https-www.offensive-security.com-kali-linux-vm-vmware-virtualbox-image-download-
+https://www.offensive-security.com/kali-linux-vm-vmware-virtualbox-image-download/
+
+007 En-cas-de-souci-voici-le-forum-de-Kali-en-fran-ais-https-www.kali-linux.fr-forum-index.php
+https://www.kali-linux.fr/forum/index.php
+
+007 R-solution-des-soucis-avec-les-Additions-invit-
+https://www.udemy.com/hacking-ethique-le-cours-complet/learn/v4/questions/2503390
+
+010 Apprendre-Kali-Linux-https-openclassrooms.com-courses-reprenez-le-controle-a-l-aide-de-linux
+https://openclassrooms.com/courses/reprenez-le-controle-a-l-aide-de-linux
+
+010 Si-pas-de-ping-d-sactiver-pare-feu-et-tester-autre-mode-de-connexion-pont-ou-NAT-
+https://www.udemy.com/hacking-ethique-le-cours-complet/learn/v4/questions/2913892
+
+010 Les-commandes-de-base
+https://doc.ubuntu-fr.org/tutoriel/console_commandes_de_base
+
+010 Commandes-pour-pentesting-en-anglais-
+https://techincidents.com/important-penetration-testing-cheat-sheet/
+
+011 Commandes-de-base
+https://doc.ubuntu-fr.org/tutoriel/console_commandes_de_base
+
+011 Commandes-pentesting
+https://www.hackingloops.com/command-cheat-sheet-for-linux/
+
+014 https-sourceforge.net-projects-metasploitable-
+https://sourceforge.net/projects/metasploitable/
+
+014 Si-pas-de-ping-d-sactiver-le-pare-feu-et-ou-changer-mode-de-connexion-dans-virtualbox
+https://www.udemy.com/hacking-ethique-le-cours-complet/learn/v4/questions/2913892
+
+015 Noubliez-pas-de-d-sactiver-le-pare-feu-Windows-de-la-machine-virtuelle-et-de-mettre-le-mode-de-connexion-par-pont-dans-Virtualbox
+https://www.udemy.com/hacking-ethique-le-cours-complet/learn/v4/t/lecture/6503248/
+
+015 T-l-chargez-Win10-ICI-mdp-lbdh-
+https://cyberini.com/ressources-cours-hacking-ethique/MSW10.zip
+
+015 Si-erreur-mot-de-passe-utiliser-Winrar
+https://cyberini.com/ressources-cours-hacking-ethique/MSW10.zip
+
+015 Lien-alternatif-pour-Win10-non-recommand-
+https://www.microsoft.com/fr-fr/evalcenter/evaluate-windows-10-enterprise

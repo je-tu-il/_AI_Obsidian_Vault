@@ -1,0 +1,918 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 3. Préparer l'arc narratif.mp4
+# Date de génération : 2026-10-26 03:13:46
+# Durée audio : 30:56 | Langue détectée : fr (1.00)
+# Fichier source : D:\Formation\Copiwriting\3. Préparer l'arc narratif.mp4
+======================================================================
+
+[00:00 -> 00:04] Dans cette vidéo, on va parler de étape qui fait directement suite à la création de votre document de positionnement
+[00:04 -> 00:06] et c'est de préparer votre arctératif.
+[00:06 -> 00:11] Qu'est-ce que c'est un arctératif ? Un arctératif, c'est l'idée que quand vous faites un tunnel de vent,
+[00:11 -> 00:14] vous voulez amener votre client d'un point A à un point B.
+[00:14 -> 00:17] Le point A, c'est là où il est quand il vous découvre pour la première fois,
+[00:17 -> 00:19] c'est ce qui va accrocher son attention.
+[00:19 -> 00:24] Le point B, c'est le point où il vous connaît et il vous fait confiance.
+[00:24 -> 00:26] Donc le point A, on pourrait expliquer ça, je vous connais pas.
+[00:26 -> 00:29] Je ne vous crois pas, j'ai un problème et je ne sais pas comment le résoudre.
+[00:30 -> 00:36] Le point B, le point d'arriver au moment où la personne est prête à acheter votre produit,
+[00:36 -> 00:40] je vous connais, je vous fais confiance et je sais que vous avez la solution à mon problème.
+[00:40 -> 00:44] Ici, on voit différentes croyances, différentes informations,
+[00:44 -> 00:48] qui font modifier dans la tête du prospect et l'arctératif,
+[00:48 -> 00:52] c'est le cheminement que vous allez suivre pour communiquer les gens de changer toutes ces croyances.
+[00:52 -> 00:54] C'est souvent, ce nombre de croyances a changé,
+[00:54 -> 00:57] notamment l'écrans limitante par rapport à votre thématique.
+[00:57 -> 00:58] Si vous faites une recontextualisation,
+[00:58 -> 01:01] vous êtes en train de changer les éléments fondamentaux de la manière dont les gens
+[01:01 -> 01:03] personnellement leur problème,
+[01:03 -> 01:06] et bien sûr, il faut à la fois qu'on soit la confiance,
+[01:06 -> 01:07] il faut à la fois qu'on soit la crédibilité.
+[01:07 -> 01:10] Donc tous ces éléments-là doivent arriver dans un certain ordre
+[01:10 -> 01:14] et votre argnératif, c'est l'ordre dans lequel ces éléments vont procéder.
+[01:14 -> 01:18] Donc, quels sont les étapes pour changer ces croyances et ces attitudes?
+[01:18 -> 01:20] C'est ce qu'on appelle votre argnératif.
+[01:20 -> 01:24] L'anogene l'argnératif, bien sûr, vient d'une histoire, notamment par exemple,
+[01:24 -> 01:25] un film olie-wouillien.
+[01:25 -> 01:28] Si vous pensez, un film sans aucun argnératif,
+[01:28 -> 01:31] c'est un film expérimental, sans début, sans fin,
+[01:31 -> 01:33] où les scènes s'enchaînent, sans connitaitent,
+[01:33 -> 01:36] par exemple, de conséquences, des actions des personnages,
+[01:36 -> 01:38] il faut un truc, il faut un autre truc,
+[01:38 -> 01:39] il faut en marcher, il faut en la plage.
+[01:39 -> 01:41] Vous comprenez un pas ce qui se passe,
+[01:41 -> 01:43] et ces films-là existent, c'est un truc un peu expérimental.
+[01:43 -> 01:46] Mais c'est clair que quand ils se passent des choses dans un film,
+[01:46 -> 01:48] mais vous savez pas ce que veulent protagonistes,
+[01:48 -> 01:50] vous savez pas pourquoi on vous montre une certaine scène,
+[01:50 -> 01:53] vous savez pas pourquoi vous êtes en train de regarder ce film,
+[01:53 -> 01:55] c'est pas quelque chose qui va être très grand public,
+[01:55 -> 01:57] c'est quelque chose qui peut être difficile à suivre,
+[01:57 -> 02:00] c'est quelque chose qui ne rentre pas dans les schémas
+[02:00 -> 02:01] fondamentaux de l'esprit humain,
+[02:01 -> 02:04] qui va avoir une histoire avec un début, un protagoniste,
+[02:04 -> 02:06] qui a un désir, qui a un obstacle, qui a un allié,
+[02:06 -> 02:09] qui va résoudre les obstacles petit à petit,
+[02:09 -> 02:11] et qui va à la fin être changé.
+[02:11 -> 02:12] De la manière, si vous avez un tunnel de ventre,
+[02:12 -> 02:15] où vous êtes communs, collé, gens de différentes choses,
+[02:15 -> 02:17] mais vous avez ici un email par-ci, un argument par-là,
+[02:17 -> 02:19] et on ne comprend pas la structure générale,
+[02:19 -> 02:23] le pourquoi on ne comprend pas la suite des arguments
+[02:23 -> 02:25] et la logique dans ce que vous êtes en train de dire,
+[02:25 -> 02:27] on est perdu de la même manière que ton film expérimental,
+[02:27 -> 02:29] et on vous perdait la tension des gens,
+[02:29 -> 02:32] et vous n'allez pas être aussi impactant, vous ne vous aurez plus l'être.
+[02:32 -> 02:35] Donc, un tunnel de ventre, il faut le voir comme une expérience
+[02:35 -> 02:36] qui se déroule sur le temps.
+[02:36 -> 02:38] Entraînement, la personne va rentrer son email
+[02:38 -> 02:40] pour la première fois, les emails de relance,
+[02:40 -> 02:42] la page de ventre, l'accès aux produits.
+[02:42 -> 02:44] Donc, il faut organiser tous ces éléments
+[02:44 -> 02:46] avec une progression logique et émotionnelle.
+[02:46 -> 02:49] Donc la partie logique, c'est, je comprends ce que vous êtes en train de me dire,
+[02:49 -> 02:52] et je comprends pourquoi est-ce qu'un élément amène un autre?
+[02:52 -> 02:54] Donc, je comprends pourquoi vous commencez pas me parler du problème,
+[02:54 -> 02:58] ensuite des sources du problème, ensuite de comment résoudre ces problèmes,
+[02:58 -> 02:59] maintenant qu'on comprend les vrais sources.
+[02:59 -> 03:02] Il y a une progression logique là-dedans.
+[03:02 -> 03:04] De la manière de la progression émotionnelle,
+[03:04 -> 03:06] c'est commencer à la parpâler à la personne,
+[03:06 -> 03:08] généralement, de son problème, de ses ambitions,
+[03:08 -> 03:11] commencer par ce qu'il intéresse au point A,
+[03:11 -> 03:14] et peut-être après progresser dans des émotions plus complexes,
+[03:14 -> 03:17] comme la confiance, comme jouer sur la crédibilité,
+[03:17 -> 03:20] comme jouer sur la peur de l'inaction, ce genre de choses.
+[03:20 -> 03:24] Il y a une progression logique dans les émotions de votre naile de vendre.
+[03:24 -> 03:27] Si vous n'avez pas cette progression à la fois logique et à la fois émotionnelle,
+[03:27 -> 03:28] on a cette sensation d'être perdu,
+[03:28 -> 03:30] on a ce que vous dites, et un peu décousu,
+[03:30 -> 03:32] et vous partez dans tous les sens,
+[03:32 -> 03:35] et que, croirement, où vous êtes en train de nous amener,
+[03:35 -> 03:41] et on se sent pas exactement clair sur le message à final qu'on est censé retenir.
+[03:41 -> 03:45] Donc l'arcanatif, c'est quelque chose que vous allez écrire après
+[03:45 -> 03:46] la rédaction du document de positionnement,
+[03:46 -> 03:50] et avant de commencer à écrire le plan de votre page, et le voiser mail.
+[03:50 -> 03:53] Puisque le plan de la rédaction de la page et de la raison des émails
+[03:53 -> 03:56] va généralement baser sur le travail que vous avez fait lors de l'arcanatif.
+[03:56 -> 04:00] Donc l'idée, c'est de pas vous perdre dans les détails directement de chaque mail
+[04:00 -> 04:01] qu'elle est le titre de l'image,
+[04:01 -> 04:03] l'arcanatif devrait y répondre.
+[04:03 -> 04:06] Donc si vous posez la question de quelle est le titre de votre page,
+[04:06 -> 04:08] vous demandez où est-ce que commence mon arcanatif?
+[04:08 -> 04:11] Est-ce que mon arcanatif commence par une douleur particulière,
+[04:11 -> 04:12] par un problème particulier,
+[04:12 -> 04:15] par une anecdote particulière, par un storytelling,
+[04:15 -> 04:19] une fois que vous comprenez comment fonctionne votre arcanatif
+[04:19 -> 04:21] et quel est le point à votre arcanatif?
+[04:21 -> 04:24] Et c'est comment ce que vous allez accrocher la tension de la personne.
+[04:24 -> 04:27] Vous avez la réponse de quelle titre est-ce que vous allez utiliser sur votre page?
+[04:27 -> 04:30] L'in-magnère, si vous demandez dans quel ordre envoyez vos émails,
+[04:30 -> 04:32] et bien il y a un ordre qui va être,
+[04:32 -> 04:34] et ce sontement dictés par votre arcanatif.
+[04:34 -> 04:36] À la fois sur le plan logique et sur le plan émotionnel.
+[04:36 -> 04:37] Et bien sûr, comme on l'avait dit,
+[04:37 -> 04:41] tout à l'heure au niveau du travail sur le message,
+[04:41 -> 04:44] l'arcanatif va vous servir non seulement pour le tunnel de ventre,
+[04:44 -> 04:46] mais aussi pour votre contenu, les appels à l'action,
+[04:46 -> 04:49] les formulaires, les intervues, le networking, etc.
+[04:49 -> 04:53] Parce que l'arcanatif, c'est une succession d'arguments logiques et émotionnels
+[04:53 -> 04:55] qui peuvent se promettre différentes manières.
+[04:55 -> 04:57] Vous pouvez exprimer la succession d'arguments dans une séquence simel,
+[04:57 -> 05:00] dans une page de ventre, dans une vidéo,
+[05:00 -> 05:01] ou même dans une rencontre à écargée,
+[05:01 -> 05:04] quelqu'un où vous parle à l'oral et vous expliquez ce que vous faites.
+[05:04 -> 05:06] Donc, non, la question que vous vous êtes sans doute en train de vous poser,
+[05:06 -> 05:07] c'est comment est ce que vous faites, c'est un arcanatif?
+[05:07 -> 05:09] Comment est ce que vous allez structurer vos idées?
+[05:09 -> 05:11] Et dans cette vidéo, on va vous proposer une structure,
+[05:11 -> 05:12] qui est pas une structure absolue,
+[05:12 -> 05:15] qu'est une structure qui est utile pour démarrer,
+[05:15 -> 05:17] à réfléchir à votre arcanatif.
+[05:17 -> 05:19] Donc, j'ai avec ma polle,
+[05:19 -> 05:21] puisque tu as fait plein d'automations de ventes avec tes clients en coaching.
+[05:21 -> 05:24] Donc, c'était aussi l'idée de tester différents modèles
+[05:24 -> 05:26] et de cette trôche quelque chose qui s'applique tant pas mal de cas
+[05:26 -> 05:29] et qui aide les gens à démarrer la réflexion.
+[05:29 -> 05:32] Oui, et comme je l'ai expliqué rapidement dans la vidéo précédente,
+[05:32 -> 05:34] ce qui m'a permis d'arriver à cet étap intermédiaire
+[05:34 -> 05:35] entre j'ai fait de la recherche,
+[05:35 -> 05:37] et je rendais directement la création du final,
+[05:37 -> 05:40] c'était de moi de voir comprendre leur propre situation,
+[05:40 -> 05:43] le contexte, le marché, le problème, etc.
+[05:43 -> 05:46] Et c'est ça qui m'a permis de commencer quand je leur posais des questions,
+[05:46 -> 05:49] à ne pas vouloir créer une séquence mail ou une page de ventes,
+[05:49 -> 05:52] mais à vouloir avoir l'arc de leur réflexion,
+[05:52 -> 05:54] pour pouvoir ensuite décliner ça dans le reste.
+[05:54 -> 05:57] Donc, au final, Aida s'arrête la base de tout arcanaratif.
+[05:57 -> 05:58] La manière dont là on va le faire,
+[05:58 -> 06:01] c'est que on va donner des points un peu plus précis
+[06:01 -> 06:04] pour aider les gens à partir dans Aida.
+[06:04 -> 06:07] Donc, bien sûr, le point de départ, c'est toujours d'accrocher l'attention
+[06:07 -> 06:09] et le point d'arriver, c'est de faire une action.
+[06:09 -> 06:12] Sauf qu'ici, on va rajouter un peu plus de détails
+[06:12 -> 06:15] donc comment on a Aida qui, pour les gens qui ne sont pas encore
+[06:15 -> 06:18] devenue intuitif du copywriting et qui ont pas encore fait ça assez,
+[06:18 -> 06:21] et parfois, ça peut être un peu intimidant de se dire
+[06:21 -> 06:24] donc qu'elle va être la partie pour attirer l'attention,
+[06:24 -> 06:25] développer l'intérêt et le désir,
+[06:25 -> 06:26] ça vient pas forcément naturellement,
+[06:26 -> 06:33] donc là, on va avoir un peu plus de détails pour se poursucer sur un peu plus fluide.
+[06:33 -> 06:37] Donc, maintenant, c'est la structure qu'on va vous donner ici,
+[06:37 -> 06:41] c'est la structure qu'on a appelée arcanaratif simple, mais efficace.
+[06:41 -> 06:44] En gros, c'est pas des tout une structure qu'il faut prendre et copy coller.
+[06:44 -> 06:46] Vous avez du le voir, copywriting manual,
+[06:46 -> 06:48] l'objectif de la formation, c'est pas de vous donner des templates
+[06:48 -> 06:52] que vous allez récupérer et placer vos petits éléments comme en texte à trou.
+[06:52 -> 06:55] C'est de vous apprendre vraiment de développer l'intuition
+[06:55 -> 06:59] et la compétence du copywriting pour que vous adaptiez ça à votre marché
+[06:59 -> 07:00] et à ce que vous êtes en train de décider de faire.
+[07:00 -> 07:02] Donc ici, l'objectif, c'est pas de copy coller,
+[07:02 -> 07:06] mais en 4 d'où ça va vous permettre de voir des étapes
+[07:06 -> 07:09] un peu plus précises que simplement Aida.
+[07:09 -> 07:10] Comme j'expliquais après avoir des plusieursquels
+[07:10 -> 07:14] en créer leur tunnel, ça m'a fait aboutir un peu naturellement
+[07:14 -> 07:16] à cette structure parce que moi, j'avais besoin de comprendre
+[07:16 -> 07:20] tous les éléments du système pour pouvoir les aider à faire le tunnel
+[07:20 -> 07:21] et c'est beaucoup plus simple à remplir
+[07:21 -> 07:23] quand on n'a pas encore développé,
+[07:23 -> 07:26] ce que tu disais la compréhension un peu plus intuitive de ce qu'aida.
+[07:26 -> 07:29] Et en fait, cette structure d'arcanaratif,
+[07:29 -> 07:33] si on l'a fait passer avant la création du tunnel de la page de ventes et des emails,
+[07:33 -> 07:36] c'est que cette structure, en fait, elle va être similaire
+[07:36 -> 07:38] entre la page de ventes et les emails,
+[07:38 -> 07:40] mais entre la page de ventes et les emails,
+[07:40 -> 07:43] on va attaquer chaque idée, chaque point de l'arcanaratif
+[07:43 -> 07:45] avec des angles un peu différents.
+[07:45 -> 07:46] Donc si ça, qu'on va voir en détail, dans ce module.
+[07:46 -> 07:50] Donc comme d'habitude, on va commencer par une accroche
+[07:50 -> 07:52] pour accrocher l'attention de la personne
+[07:52 -> 07:56] et là, en général, on va se concentrer sur le problème de la personne
+[07:56 -> 07:57] ou ses rêves.
+[07:57 -> 08:00] Donc là, la question à se poser, c'est qu'est ce qui va vraiment accrocher
+[08:00 -> 08:03] l'attention de la personne qui vous a découvert très récemment
+[08:03 -> 08:05] et qui est en train de rentrer dans votre tunnel?
+[08:05 -> 08:07] Comment est-ce que vous allez accrocher son attention?
+[08:07 -> 08:10] Donc là, il y a différentes manières d'y réfléchir.
+[08:10 -> 08:13] On peut aller, principalement, sur des émotions,
+[08:13 -> 08:15] sur des arguments logiques, sur des arguments d'identité.
+[08:15 -> 08:18] Donc là, je voudrais faire une vidéo qui est plutôt
+[08:18 -> 08:19] dans la formation coopérétie de manière,
+[08:19 -> 08:21] on voit ces différentes niveaux de valeur.
+[08:21 -> 08:23] Donc en fonction de la compréhension, vous avez de votre avatar,
+[08:23 -> 08:26] vous allez aller chercher les angles qui vont plus lui parler
+[08:26 -> 08:27] et plus le captiver.
+[08:27 -> 08:30] Pour un exemple là-dessus, l'angle que tu vêtises à l'origine
+[08:30 -> 08:34] pour accrocher l'attention peut vraiment varier selon les domaines,
+[08:34 -> 08:36] notamment le niveau de sophistication de la personne
+[08:36 -> 08:37] avec qui tu parles.
+[08:37 -> 08:39] On par exemple, si on prend un domaine qui est projet
+[08:39 -> 08:42] marqueting manière, si vous parlez
+[08:42 -> 08:44] à quelqu'un qui n'a absolument pas sophistiqué,
+[08:44 -> 08:45] on va prendre d'ailleurs un domaine qui est légèrement différent.
+[08:45 -> 08:50] Imaginez que vous vendiez une formation sur la bourse, etc.
+[08:50 -> 08:52] Vous parlez de personnes qui n'a absolument pas sophistiqué
+[08:52 -> 08:53] qui n'y connaît rien.
+[08:53 -> 08:56] Ce que vous allez faire, c'est comment traiter la bourse
+[08:56 -> 09:00] et devenir riche et donc vous allez vendre le rêve potentiellement.
+[09:00 -> 09:01] Maintenant, vous vous parlez à un investisseur qui est un peu
+[09:01 -> 09:03] sophistiqué, quelqu'un qui est un peu pointu,
+[09:03 -> 09:06] vous allez parler d'une stratégie complexe de trading
+[09:06 -> 09:09] sur les options de l'or, des monnaies étrangères, etc.
+[09:09 -> 09:11] Et tout d'un coup, vous allez lui parler de quelque chose
+[09:11 -> 09:13] de beaucoup plus pointu et même vous pouvez attaquer
+[09:13 -> 09:16] presque votre page avec soit un élément de recontextualisation.
+[09:16 -> 09:19] Donc de dire en réalité, c'est stratégique que vous êtes en train
+[09:19 -> 09:21] de faire un risque caché, par exemple,
+[09:21 -> 09:23] ou un élément de mécanisation, qui est de dire,
+[09:23 -> 09:25] voilà pourquoi cette nouvelle stratégie fonctionne.
+[09:25 -> 09:29] Et quand vous comprenez cette avatar via votre document de questionnement,
+[09:29 -> 09:32] vous avez donc ici l'accroche de votre acte narrative.
+[09:32 -> 09:35] Il y a une grande différence entre faire une promesse particulière
+[09:35 -> 09:37] ou attaquer sur un problème particulier,
+[09:37 -> 09:40] une douleur particulière ou attaquer sur un élément de mécanisation
+[09:40 -> 09:41] de recontextualisation.
+[09:41 -> 09:44] La question c'est, qu'est-ce qui va accrocher la tension des gens?
+[09:44 -> 09:47] Et ça, une fois que vous avez décidé que la meilleure manière
+[09:47 -> 09:49] d'accrocher la tension des gens, c'est en faisant la promesse
+[09:49 -> 09:51] ou c'est en faisant la mécanisation.
+[09:51 -> 09:53] Vous allez pouvoir l'utiliser sur votre page de capture,
+[09:53 -> 09:55] mais aussi sur votre page de vente dans vos emails.
+[09:55 -> 09:58] Donc c'est là où vous vous dites que cette idée,
+[09:58 -> 10:02] la d'arc narrative, peut se décliner sous plein de formats différents.
+[10:02 -> 10:05] D'autres questions que vous pouvez vous poser pour réfléchir
+[10:05 -> 10:06] à ce qui va être le plus fort sur la crosse,
+[10:06 -> 10:10] c'est d'aller parler des rêves de la personne ou de ses blocages,
+[10:10 -> 10:13] ou même de changer sa perception du monde,
+[10:13 -> 10:14] changer sa perception du monde,
+[10:14 -> 10:16] c'est les détruits de contextualisation.
+[10:16 -> 10:17] On dirait que ça a un peu le pattern interrupt,
+[10:17 -> 10:20] le fait d'avoir une idée reçue et de la changer.
+[10:20 -> 10:22] Si ça, vous avez remarqué dans votre recherche
+[10:22 -> 10:23] qu'il y a vraiment une grosse croyance à groupe blocage,
+[10:23 -> 10:26] il ne va pas être intéressant d'essayer de faire quelque chose
+[10:26 -> 10:28] qui va être très fort dès le début de votre tunnel,
+[10:28 -> 10:29] pour accrocher l'attention.
+[10:29 -> 10:32] Ou sinon, vous pouvez directement parler aussi de votre méthode
+[10:32 -> 10:34] ou de la solution.
+[10:34 -> 10:36] Donc ça, ce sont des questions que vous avez pour répondre,
+[10:36 -> 10:38] qu'une fois que vous allez vraiment comprendre votre marché,
+[10:38 -> 10:41] et avoir identifié quel est l'élément qui va aller récupérer
+[10:41 -> 10:43] la attention dès le début.
+[10:43 -> 10:45] Et aussi, c'est un peu la ce qu'on a dit précédemment,
+[10:45 -> 10:49] quel est le point émotionnel le plus fort de votre prospect,
+[10:49 -> 10:52] quel est le problème le plus fort dans sa situation.
+[10:52 -> 10:53] Si vous allez lui parler de ça,
+[10:53 -> 10:55] ça va forcément accrocher son attention.
+[10:55 -> 10:57] Maintenant, passons à la seconde section,
+[10:57 -> 10:59] qui est la section intérée.
+[10:59 -> 11:02] Donc, en général, ici ce qu'on va faire,
+[11:02 -> 11:04] c'est commencer par parler du problème.
+[11:04 -> 11:07] Ça peut être amené encore une fois de différentes façons,
+[11:07 -> 11:10] mais un bon début, c'est d'aller parler du problème de la personne
+[11:10 -> 11:12] parce qu'en général, quand on ne parle de nos problèmes,
+[11:12 -> 11:13] des choses qu'on essaie de régler dans notre vie,
+[11:13 -> 11:14] on va vouloir en savoir plus.
+[11:14 -> 11:17] Ensuite, si c'est en italique,
+[11:17 -> 11:19] c'est que ce n'est pas forcément nécessaire
+[11:19 -> 11:20] dans votre arque narratif.
+[11:20 -> 11:22] En revanche, par exemple, le point précédent problème,
+[11:22 -> 11:24] il va forcément falloir que vous parlez
+[11:24 -> 11:26] dans votre tunnel du vent du problème de la personne.
+[11:26 -> 11:28] En revanche, allez parler des conséquences
+[11:28 -> 11:30] qu'on pourrait appeler un peu à gravez.
+[11:30 -> 11:32] On ne s'en a plus ça plutôt dans le copier Rating Mania.
+[11:32 -> 11:34] Ce n'est pas forcément nécessaire d'aller crer le problème.
+[11:34 -> 11:37] Ça dépend encore une fois de votre marché.
+[11:37 -> 11:41] Ensuite, ici, on peut arriver par la fausse bonne solution
+[11:41 -> 11:43] ou des solutions déjà essayées.
+[11:43 -> 11:46] Ça, ça peut être lié aux croyances
+[11:46 -> 11:48] qui a dans votre marché,
+[11:48 -> 11:49] aux choses qui l'a déjà essayées.
+[11:49 -> 11:52] Encore une fois, c'est en italique parce que ça va pas
+[11:52 -> 11:53] forcément s'appliquer à tous les marchés,
+[11:53 -> 11:54] à tous les produits.
+[11:54 -> 11:56] Donc, là, si vous, vous avez identifié
+[11:56 -> 11:58] que il y a des croyances vraiment très fortes
+[11:58 -> 12:00] dans votre marché ou des solutions qui sont utilisées,
+[12:00 -> 12:01] mais qui ne sont pas les bonnes,
+[12:01 -> 12:05] c'est là où il va falloir arriver par les deux ça.
+[12:05 -> 12:07] Ensuite, ça, c'est un élément qui est vraiment important
+[12:07 -> 12:09] et qui, du coup, doit être nécessaire dans votre page
+[12:09 -> 12:12] et d'aller parler des sources du problème.
+[12:12 -> 12:14] Donc, c'est là où j'ai remarqué avec mes clients
+[12:14 -> 12:16] que il y avait souvent pas mal de travail à faire
+[12:16 -> 12:19] sur en fait, identifier quelle est le problème
+[12:19 -> 12:20] et quels sont les sources du problème.
+[12:20 -> 12:22] Et appreciez quelques avanettes, les conséquences.
+[12:22 -> 12:24] Mais elle est identifiée les sources.
+[12:24 -> 12:25] C'est vraiment ce qui va permettre
+[12:25 -> 12:27] dans ce comptant de mécaniser fortement,
+[12:27 -> 12:28] mais aussi comme c'est mentionné là,
+[12:28 -> 12:31] de pouvoir recontextualiser et de pouvoir montrer
+[12:31 -> 12:34] un peu le vrai problème.
+[12:34 -> 12:36] Et quand ce travail n'est bien fait,
+[12:36 -> 12:38] c'est ça qui va faire cet effet un peu de aha
+[12:38 -> 12:40] chez le lecteur.
+[12:40 -> 12:42] C'est qu'il va apprendre petit à petit les différences élément
+[12:42 -> 12:44] quand il va traverser votre tunnel de ventre
+[12:44 -> 12:46] et quand il voulait montrer les sources de son problème
+[12:46 -> 12:48] qu'il n'avait pas forcément identifié avant,
+[12:48 -> 12:50] ça va vous permettre après dans un second temps
+[12:50 -> 12:51] d'expliquer votre solution
+[12:51 -> 12:53] avec beaucoup plus de logique
+[12:53 -> 12:54] ou toutes les sources du problème
+[12:54 -> 12:57] pour pouvoir être réglés grâce aux différentes solutions.
+[12:57 -> 13:01] Et ensuite, on va rentrer dans la section solution,
+[13:01 -> 13:03] où on va dire maintenant,
+[13:03 -> 13:04] je vous explique votre problème.
+[13:04 -> 13:06] Je vous explique les conséquences de ce problème.
+[13:06 -> 13:08] Je vous explique aussi peut-être les choses
+[13:08 -> 13:09] que vous avez essayé.
+[13:09 -> 13:11] Et surtout, je vous explique d'où vient ce problème.
+[13:11 -> 13:13] Donc maintenant, je vais pouvoir vous expliquer
+[13:13 -> 13:15] la solution à ce problème
+[13:15 -> 13:16] et dans un premier temps, ce qui est intéressant de faire,
+[13:16 -> 13:19] c'est de expliquer la solution en théorie.
+[13:19 -> 13:21] Ça veut dire les grandes lignes,
+[13:21 -> 13:23] la grande philosophie de la solution
+[13:23 -> 13:25] qui va pouvoir être retenue assez facilement
+[13:25 -> 13:28] mais qui ne va pas trop dans les détails
+[13:28 -> 13:29] et ensuite logiquement,
+[13:29 -> 13:31] on va aller expliquer pourquoi
+[13:31 -> 13:32] est-ce que cette solution marche
+[13:32 -> 13:34] et c'est là qu'on va pouvoir mécaniser.
+[13:34 -> 13:36] Et à ce stade-là,
+[13:36 -> 13:37] ça peut par exemple être intéressant
+[13:37 -> 13:39] dans l'art narratif d'avoir une métaphore.
+[13:39 -> 13:40] Parfois, vous avez une métaphore
+[13:40 -> 13:41] ou une comparaison qui explique bien
+[13:41 -> 13:44] ce que vous êtes en train de proposer.
+[13:44 -> 13:47] Par exemple, dans le cas de la séduction,
+[13:47 -> 13:50] j'utilisais une métaphore qui était...
+[13:50 -> 13:53] Qu'est-ce que vous faites si une personne a une phobie des serpents?
+[13:53 -> 13:55] Il y a une thérapie,
+[13:55 -> 13:58] qui s'appelle la thérapie par l'exposition,
+[13:58 -> 13:59] qui va faire, on ne commence pas
+[13:59 -> 14:01] à lui montrer une image d'inservants
+[14:01 -> 14:02] et puis ensuite, on va lui montrer
+[14:02 -> 14:04] un serpent qui est dans un bocal
+[14:04 -> 14:05] et on va lui dire, tu vas toucher
+[14:05 -> 14:06] le bocal avec un doigt
+[14:06 -> 14:08] et ensuite, on va sortir le serpents du bocal
+[14:08 -> 14:09] et évaltenir
+[14:09 -> 14:10] et, sur ce nombre d'expositions,
+[14:10 -> 14:12] n'est pas possible comme ça de résoudre une phobie.
+[14:12 -> 14:14] Évidemment, ici, l'exemple du serpents
+[14:14 -> 14:16] c'est à une épaison des phobiques des serpents
+[14:16 -> 14:17] on s'en fout,
+[14:17 -> 14:19] pour c'est une personne qui est agroaphobique
+[14:19 -> 14:20] pas sortir de chez lui
+[14:20 -> 14:22] parce que dès qu'il y a une fulle autour de lui, panique.
+[14:22 -> 14:24] C'est comme ça que vous allez pouvoir l'habituer
+[14:24 -> 14:26] à avoir de plus en plus de gens autour de lui
+[14:26 -> 14:28] par les gens qui sont extrêmement claustrophobes, etc.
+[14:28 -> 14:30] Et donc, en utilisant cette métaphore
+[14:30 -> 14:34] à la fois, j'ai une marque de crédibilité sur ma méthodologie
+[14:34 -> 14:35] et je vous dis,
+[14:35 -> 14:36] grâce à cette métaphore
+[14:36 -> 14:38] qui a été prouvé par les psychologues
+[14:38 -> 14:40] on va pouvoir travailler sur votre peur
+[14:40 -> 14:41] de parler à une femme qui vous intéresse.
+[14:41 -> 14:44] Et cette élément-là est tellement fort
+[14:44 -> 14:46] parce qu'on a cette source de crédibilité
+[14:46 -> 14:48] et aussi parce que c'est une promesse
+[14:48 -> 14:50] qui radicalement différente de celle
+[14:50 -> 14:52] qui est faite par tous mes concurrents à l'époque.
+[14:52 -> 14:53] C'est une approche qui s'est depuis éprendu,
+[14:53 -> 14:55] mais à l'époque, tout le monde vous disait
+[14:55 -> 14:56] voilà, les meilleurs phrases d'approche,
+[14:56 -> 14:57] allez les faire.
+[14:57 -> 15:00] Et en fait, les gens avaient 1000 phrases d'approche
+[15:00 -> 15:00] et tous les e-books,
+[15:00 -> 15:02] c'était les 50 techniques d'approche
+[15:02 -> 15:04] mais les gens qui achtaient ces formations
+[15:04 -> 15:05] n'en faisaient rien
+[15:05 -> 15:06] parce qu'ils avaient peur.
+[15:06 -> 15:08] Et donc en ayant ce problème-là
+[15:08 -> 15:10] qui était recutulé de la source du problème
+[15:10 -> 15:11] dans mon arcanératif,
+[15:11 -> 15:13] bien sûr, je pouvais me différencier
+[15:13 -> 15:14] et j'avais cette métaphore
+[15:14 -> 15:15] qui était tellement forte
+[15:15 -> 15:16] que je pouvais l'utiliser à chaque fois.
+[15:16 -> 15:17] Donc dans votre arcanératif,
+[15:17 -> 15:19] vous pouvez avoir notamment au niveau de la solution
+[15:19 -> 15:20] en théorie de la mécanisation,
+[15:20 -> 15:22] une comparaison avec quelque chose,
+[15:22 -> 15:24] un bateau qui fuit,
+[15:24 -> 15:26] il y avait une comparaison qui était marrant
+[15:26 -> 15:27] qui était proposée par l'esley,
+[15:27 -> 15:28] du coup, en parentalité,
+[15:28 -> 15:31] c'était la plupart des méthodes,
+[15:31 -> 15:32] c'est quand votre enfant,
+[15:32 -> 15:34] c'est comme une casserole avec de l'eau qui boule,
+[15:34 -> 15:35] la plupart des méthodes,
+[15:35 -> 15:36] c'est juste mettre un couvercle dessus,
+[15:36 -> 15:37] la parentalité positive,
+[15:37 -> 15:38] c'est couple gas.
+[15:38 -> 15:40] Et là, t'as une métaphore qui est intéressante
+[15:40 -> 15:43] parce qu'elle est vraiment évoquatrice
+[15:43 -> 15:45] et elle compare,
+[15:45 -> 15:47] elle compare la source du problème
+[15:47 -> 15:48] avec votre solution
+[15:48 -> 15:50] d'une manière qui va être mémorable.
+[15:50 -> 15:52] Et quand on parle ici de théorie,
+[15:52 -> 15:53] la métaphore, la comparaison,
+[15:53 -> 15:55] peut être une excellente manière
+[15:55 -> 15:56] de faire passer cette idée-là
+[15:56 -> 15:57] avec quelque chose
+[15:57 -> 15:59] que les gens vont comprendre intuitivement.
+[15:59 -> 16:02] Et pour finir sur ce point,
+[16:02 -> 16:03] ce qui peut vraiment être fort
+[16:03 -> 16:04] dans l'arcanératif
+[16:04 -> 16:05] que t'as appartie mentionné là,
+[16:05 -> 16:07] c'est qu'on a fait un bon travail
+[16:07 -> 16:08] sur le sérieux de file problème
+[16:08 -> 16:09] mais surtout les sources du problème
+[16:09 -> 16:10] quand on arrive et qu'on est cru de
+[16:10 -> 16:12] pourquoi cette solution fonctionne
+[16:12 -> 16:14] c'est intéressant de pouvoir revenir
+[16:14 -> 16:15] à ces mêmes sources
+[16:15 -> 16:16] et de montrer en fait
+[16:16 -> 16:18] comment cette solution-là va régler
+[16:18 -> 16:20] le problème à la source.
+[16:20 -> 16:21] Et donc si on a réussi à identifier
+[16:21 -> 16:22] que les sources du problème
+[16:22 -> 16:23] sont un autre niveau
+[16:23 -> 16:24] que la personne pensée
+[16:24 -> 16:25] et comment de que la solution va régler
+[16:25 -> 16:26] ces sources-là
+[16:26 -> 16:27] et qu'on a remarqué que sur le marché,
+[16:27 -> 16:29] cette approche-là n'était pas amenée.
+[16:29 -> 16:30] Ça va avoir un effet très fort
+[16:30 -> 16:32] sur la personne qui vit
+[16:32 -> 16:33] et c'est là toute la force
+[16:33 -> 16:35] de vraiment travailler cette arcanérative.
+[16:35 -> 16:37] C'est que si vous avez bien fait votre travail,
+[16:37 -> 16:38] la personne petite à petit
+[16:38 -> 16:39] en dégouant votre tunnel,
+[16:39 -> 16:40] votre mail, votre page de ventes,
+[16:40 -> 16:42] elle va, si c'est bien fait,
+[16:42 -> 16:43] à assimiler tous ces nouveaux concepts,
+[16:43 -> 16:45] avoir un nouveau modèle mentaine
+[16:45 -> 16:46] et quand ensuite,
+[16:46 -> 16:47] vous lui apportez une solution
+[16:47 -> 16:50] avec de nouvelles manières de voir la solution
+[16:50 -> 16:51] et qu'elle avait bien reçu les sources
+[16:51 -> 16:52] et que dans sa dette,
+[16:52 -> 16:53] ça fait du sens que c'est logique
+[16:53 -> 16:55] et que ça le semble pouvoir l'aider,
+[16:55 -> 16:56] ça va avoir un impact très fort.
+[16:56 -> 16:57] Et finalement,
+[16:57 -> 17:00] la partie pour terminer cette section d'intérêt
+[17:00 -> 17:01] ça va être d'expliquer
+[17:01 -> 17:02] les étapes à suivre
+[17:02 -> 17:04] plus précisément et plus concrètement.
+[17:04 -> 17:05] Donc quand on donne la solution,
+[17:05 -> 17:06] on va expliquer
+[17:06 -> 17:08] la solution peut-être,
+[17:08 -> 17:09] ça va dépendre des marchés
+[17:09 -> 17:11] mais avec l'explication un peu scientifique,
+[17:11 -> 17:12] comment on va faire, par exemple, sur un régime,
+[17:12 -> 17:13] sur un régime,
+[17:13 -> 17:14] il va fonctionner comme ça,
+[17:14 -> 17:15] parce que dans votre corps,
+[17:15 -> 17:16] ça va avoir tel et tel impact
+[17:16 -> 17:17] quand on va aller dans la section
+[17:17 -> 17:18] les étapes à suivre,
+[17:18 -> 17:19] là on va dire concrètement
+[17:19 -> 17:20] à la personne,
+[17:20 -> 17:21] à quoi ça va ressembler,
+[17:21 -> 17:22] qu'est-ce qu'elle va devoir faire
+[17:22 -> 17:23] et ça, vous pouvez aller
+[17:23 -> 17:25] vraiment assez en profondeur
+[17:25 -> 17:25] dans les étapes,
+[17:25 -> 17:27] à vous de voir ce qui fonctionne,
+[17:27 -> 17:29] mais plus vous allez montrer concrètement
+[17:29 -> 17:30] à la personne,
+[17:30 -> 17:31] ce qu'elle va devoir faire,
+[17:31 -> 17:32] et quelle processus
+[17:32 -> 17:34] elle va suivre grâce à votre produit,
+[17:34 -> 17:36] plus le résultat va être concré
+[17:36 -> 17:37] et va venir concrétiser
+[17:37 -> 17:38] l'ensemble de cet art
+[17:38 -> 17:40] qu'on vient de développer.
+[17:40 -> 17:43] Et ensuite, on passe dans la section des Ir,
+[17:43 -> 17:44] et c'est là où le désir,
+[17:44 -> 17:45] on va faire, on a eu,
+[17:45 -> 17:46] toutes ces sections d'intérêt,
+[17:46 -> 17:47] il y a quelque chose qui s'est construit
+[17:47 -> 17:48] dans la personne, elle veut,
+[17:48 -> 17:48] en savoir plus,
+[17:48 -> 17:49] elle veut passer à l'action,
+[17:49 -> 17:50] elle veut régler son problème,
+[17:50 -> 17:52] et là on arrive avec notre solution
+[17:52 -> 17:54] et on va présenter,
+[17:54 -> 17:56] si c'est un info produit,
+[17:56 -> 17:57] le programme,
+[17:57 -> 17:59] on peut ensuite amener
+[17:59 -> 18:00] tout ce qui va être
+[18:00 -> 18:01] l'expertise,
+[18:01 -> 18:02] la crédibilité,
+[18:02 -> 18:03] la preuve sociale,
+[18:03 -> 18:04] et ensuite,
+[18:04 -> 18:05] dans la partie qui va être
+[18:05 -> 18:06] plus vers la fin,
+[18:06 -> 18:07] on peut amener des éléments,
+[18:07 -> 18:08] là qu'on va appeler, par exemple,
+[18:08 -> 18:09] la visualisation
+[18:09 -> 18:10] du succès.
+[18:10 -> 18:11] Donc c'est là où on va vraiment
+[18:11 -> 18:13] mettre en avant les rêves,
+[18:13 -> 18:14] les résultats et les promesses.
+[18:14 -> 18:15] Ça, ça peut être fait de
+[18:15 -> 18:16] plusieurs façons différentes,
+[18:16 -> 18:18] ça peut être mis
+[18:18 -> 18:19] juste avant de faire le premier
+[18:19 -> 18:20] à belle action,
+[18:20 -> 18:20] juste après.
+[18:20 -> 18:21] Pour l'instant, en s'enfliche,
+[18:21 -> 18:22] on est vraiment dans l'arc narrative.
+[18:22 -> 18:22] Donc,
+[18:22 -> 18:23] une fois que la personne,
+[18:23 -> 18:24] elle a découvert votre programme,
+[18:24 -> 18:25] qu'est-ce que vous allez lui dire
+[18:25 -> 18:26] concrètement?
+[18:26 -> 18:28] Maintenant, il faut passer à l'action,
+[18:28 -> 18:28] pourquoi en fait,
+[18:28 -> 18:30] quels sont les rêves,
+[18:30 -> 18:31] les résultats,
+[18:31 -> 18:31] les ambitions,
+[18:31 -> 18:33] les promesses que vous allez faire
+[18:33 -> 18:34] pour que cette personne,
+[18:34 -> 18:35] juste elle passe,
+[18:35 -> 18:36] elle est le déclic de se dire,
+[18:36 -> 18:37] ok, maintenant,
+[18:38 -> 18:40] la dernière partie de la structure,
+[18:40 -> 18:42] c'est ce qu'on peut appeler
+[18:42 -> 18:43] le coût de l'inaction,
+[18:43 -> 18:44] c'est de mettre un peu
+[18:44 -> 18:46] une forme d'urgence
+[18:46 -> 18:47] dans votre arc narrative
+[18:47 -> 18:48] pour dire aux gens,
+[18:48 -> 18:49] voilà, il faut agir maintenant,
+[18:49 -> 18:51] et ne plus attendre,
+[18:51 -> 18:52] pourquoi est-ce que c'est important
+[18:52 -> 18:53] d'agir maintenant?
+[18:53 -> 18:55] Donc, à deux approches différentes
+[18:55 -> 18:56] de cette question-là,
+[18:56 -> 18:58] il y a la question urgence,
+[18:58 -> 18:59] un plus classique,
+[18:59 -> 19:00] de ça va se fermer bientôt,
+[19:00 -> 19:01] mais aussi la question
+[19:01 -> 19:02] qui porte plus sur la spécdo.
+[19:02 -> 19:03] Visualisation, c'est-à-dire,
+[19:03 -> 19:04] à quoi est-ce que votre vie
+[19:04 -> 19:05] va ressembler
+[19:05 -> 19:06] dans un an,
+[19:06 -> 19:07] dans 5 ans, dans 10 ans,
+[19:07 -> 19:08] si vous ne prenez pas
+[19:08 -> 19:09] action sur ce problème.
+[19:09 -> 19:11] Et ça, ça rend dans la
+[19:11 -> 19:12] section action,
+[19:12 -> 19:14] parce que c'est vraiment un élément
+[19:14 -> 19:15] qui va éguiller la personne
+[19:15 -> 19:16] à ce décider.
+[19:16 -> 19:17] Et donc, c'est pareil ici,
+[19:17 -> 19:19] si vous avez une vision claire de
+[19:19 -> 19:21] ce que votre prospect imagine,
+[19:21 -> 19:23] comme étant les conséquences,
+[19:23 -> 19:24] à moyen terme,
+[19:24 -> 19:25] de ne pas être de ce problème,
+[19:25 -> 19:27] vous pouvez les présenter ici,
+[19:27 -> 19:28] de manière visuelle,
+[19:28 -> 19:29] et avoir un élément important
+[19:29 -> 19:30] d'autre arc narrative,
+[19:30 -> 19:32] qui est le coût de l'inaction
+[19:32 -> 19:33] visualisé,
+[19:33 -> 19:34] les conséquences de ne rien faire
+[19:34 -> 19:35] sur un horizon de temps,
+[19:35 -> 19:37] ça peut être un an,
+[19:37 -> 19:38] ça peut être 5 ans,
+[19:38 -> 19:39] ça peut être même plus longtemps.
+[19:39 -> 19:42] Mais ça va être
+[19:42 -> 19:45] une des dernières élément
+[19:45 -> 19:46] émotionnels que vous allez avoir
+[19:46 -> 19:47] sur votre page.
+[19:47 -> 19:48] Et voyez ici que,
+[19:48 -> 19:50] enclencher la page
+[19:50 -> 19:51] par le coût de l'inaction
+[19:51 -> 19:52] de nos requins sens,
+[19:52 -> 19:53] là où c'est très fort
+[19:53 -> 19:54] de le finir dans la section action.
+[19:54 -> 19:55] Donc là, on voit
+[19:55 -> 19:57] l'enchaînement logique et émotionnelle
+[19:57 -> 19:58] de l'arcanarative.
+[19:58 -> 20:00] Et pour donner un autre exemple
+[20:00 -> 20:01] sur ça, je pense qu'on
+[20:01 -> 20:02] voit après,
+[20:02 -> 20:03] mais quelque chose que je donne,
+[20:03 -> 20:04] je donne à le client
+[20:04 -> 20:05] qui est une petite structure à ce
+[20:05 -> 20:06] exemple, c'est de
+[20:06 -> 20:07] demander à la personne,
+[20:07 -> 20:08] où est-ce que vous étiez il y a un an,
+[20:08 -> 20:09] et en général,
+[20:09 -> 20:10] dans la plupart des marchés,
+[20:10 -> 20:11] bah, des gens avaient déjà
+[20:11 -> 20:12] ce problème et
+[20:12 -> 20:13] voulait le résoudre.
+[20:13 -> 20:14] Mais au final, ça fait
+[20:14 -> 20:15] déjà un an.
+[20:15 -> 20:16] Ils l'ont pas résolu et de leur dire,
+[20:16 -> 20:17] bon, maintenant, où
+[20:17 -> 20:18] un serait vous dans un an
+[20:18 -> 20:19] et de leur expliquer pourquoi
+[20:19 -> 20:20] est-ce qu'il va gérer aujourd'hui.
+[20:20 -> 20:22] Et la dernière partie pour clore un peu
+[20:22 -> 20:24] la section qu'on voit dans toutes les pages
+[20:24 -> 20:25] de ventes ou dans les séquences emailes,
+[20:25 -> 20:27] c'est d'avoir une section question
+[20:27 -> 20:28] réponse,
+[20:28 -> 20:30] qui va principalement se concentrer
+[20:30 -> 20:31] sur aller
+[20:31 -> 20:33] répondre et lever les objections
+[20:33 -> 20:35] que d'avoir
+[20:35 -> 20:36] votre prospect.
+[20:36 -> 20:37] Donc un des grosses avantages
+[20:37 -> 20:38] de cette section-là,
+[20:38 -> 20:39] c'est de pouvoir
+[20:39 -> 20:40] rentrer dans beaucoup plus de détails
+[20:40 -> 20:41] qui sont beaucoup plus spécifiques.
+[20:41 -> 20:42] Donc,
+[20:42 -> 20:43] idéalement,
+[20:43 -> 20:44] les objections devront être répondus au
+[20:44 -> 20:45] ferme dur de la page, au moment où
+[20:45 -> 20:46] elles vont être soulevées.
+[20:46 -> 20:47] C'est une objection qui rentre pas
+[20:47 -> 20:48] des samants dans votre page
+[20:48 -> 20:49] ou qui sont trop spécifiques.
+[20:49 -> 20:50] Par exemple,
+[20:50 -> 20:51] vous allez avoir des langues qui vont vous dire
+[20:51 -> 20:52] la tienne, est-ce que je peux avoir
+[20:52 -> 20:53] accès au programme
+[20:53 -> 20:54] d'entroi à moi,
+[20:54 -> 20:56] parce que là, tu ne le mange pas le temps.
+[20:56 -> 20:57] Et il faut que vous,
+[20:57 -> 20:58] disiez que quelque part, marquez sur votre page
+[20:58 -> 21:00] que une fois que vous entrez dans le programme,
+[21:00 -> 21:01] vous avez accès à vie, par exemple,
+[21:01 -> 21:02] si c'est le cas.
+[21:02 -> 21:03] Et donc, vous pouvez acheter aujourd'hui
+[21:03 -> 21:04] et vous en servir plus tard,
+[21:04 -> 21:05] il n'y a aucun problème.
+[21:05 -> 21:06] Donc, rassurez les gens
+[21:06 -> 21:07] sur une objection qui est très pragmatique,
+[21:07 -> 21:08] qui est très simple.
+[21:08 -> 21:09] Ça n'entre pas forcément
+[21:09 -> 21:12] dans le reste de la page,
+[21:12 -> 21:13] mais ici,
+[21:13 -> 21:14] dans la section question-épouse,
+[21:14 -> 21:15] elle va le rentager de
+[21:15 -> 21:16] avoir cette ce format,
+[21:16 -> 21:17] question et réponse.
+[21:17 -> 21:18] Donc, les gens peuvent lire l'ensemble
+[21:18 -> 21:19] des questions,
+[21:19 -> 21:20] et uniquement, elle est liée à la réponse
+[21:20 -> 21:21] sur les choses qui les intéressent.
+[21:21 -> 21:22] Donc, vous allez pouvoir ici
+[21:22 -> 21:24] répondre à beaucoup plus de objections,
+[21:24 -> 21:25] et encore une fois,
+[21:25 -> 21:26] vous allez pouvoir vous servir
+[21:26 -> 21:28] notamment des croyances
+[21:28 -> 21:30] que vous avez noté dans votre document de positionnement
+[21:30 -> 21:31] pour informer ça.
+[21:31 -> 21:32] Et ce que ça marche,
+[21:32 -> 21:33] même si j'ai des enfants,
+[21:33 -> 21:34] même si j'ai une famille,
+[21:34 -> 21:37] même si j'ai un travail à plein temps, etc.
+[21:37 -> 21:39] Et ce qui est bien dans cette section,
+[21:39 -> 21:40] c'est que, comme là,
+[21:40 -> 21:41] tu l'as mentionné,
+[21:41 -> 21:42] il va y avoir beaucoup de croyances.
+[21:42 -> 21:44] Et pour certaines personnes,
+[21:44 -> 21:45] quand ils vont faire leur client,
+[21:45 -> 21:47] ils vont essayer de t'accler toutes ces croyances
+[21:47 -> 21:48] dans la page,
+[21:48 -> 21:49] sauf que souvent,
+[21:49 -> 21:50] ça rende la chose mal à droite,
+[21:50 -> 21:51] lourd,
+[21:51 -> 21:52] d'être haut d'information,
+[21:52 -> 21:53] il faut se concentrer sur les croyances
+[21:53 -> 21:55] les principales les plus importantes.
+[21:55 -> 21:56] En revanche, dans la section objection,
+[21:56 -> 21:57] c'est là où on va pouvoir
+[21:57 -> 21:59] aller prendre toutes ces idées
+[21:59 -> 22:00] qui sont importantes,
+[22:00 -> 22:01] les questions qu'ils faisaient répondre,
+[22:01 -> 22:02] et qu'on n'a pas pu répondre avant.
+[22:02 -> 22:04] Et l'autre chose aussi qui est intéressant,
+[22:04 -> 22:06] c'est que, des certaines objections qui peuvent être fortes,
+[22:06 -> 22:07] notamment par exemple,
+[22:07 -> 22:09] pourquoi est-ce que je devrais payer pour cette formation,
+[22:09 -> 22:10] pourquoi est-ce que ces chers, etc.
+[22:10 -> 22:11] En général,
+[22:11 -> 22:13] certaines personnes vont essayer de répondre à ça
+[22:13 -> 22:14] un directement dans la page
+[22:14 -> 22:16] et quelque chose qui peut être fait,
+[22:16 -> 22:18] c'est en fait de répondre juste très clairement à cette question
+[22:18 -> 22:19] dans les objections.
+[22:19 -> 22:21] Et une question, une réponse, c'est clair.
+[22:21 -> 22:23] Et il n'y a pas besoin d'essayer de faire des choses un peu
+[22:23 -> 22:25] à un direct ou à un peu mal à droite.
+[22:25 -> 22:26] Là, il y a des questions.
+[22:26 -> 22:28] C'est comme si quelqu'un vous l'avait posé des directions
+[22:28 -> 22:29] par exemple, vous y répondez,
+[22:29 -> 22:30] et c'est fait.
+[22:30 -> 22:31] Donc, maintenant, on va reprendre
+[22:31 -> 22:32] l'ensemble de l'arcanarative,
+[22:32 -> 22:33] ce qu'on va voir,
+[22:33 -> 22:34] un exemple à chaque fois,
+[22:34 -> 22:37] pour illustrer un peu tout ce qu'on veut dire.
+[22:37 -> 22:39] Donc, un exemple, donc là, on va parler
+[22:39 -> 22:41] dans l'amniche du coup de la perte de poids des régimes.
+[22:41 -> 22:43] Un exemple d'accroche, dans ce milieu-là,
+[22:43 -> 22:44] pour être,
+[22:44 -> 22:46] pourquoi les régimes ne marchent pas?
+[22:46 -> 22:48] En fait, on rentre dans la section intérée.
+[22:48 -> 22:50] Donc là, le problème qu'on va souligner,
+[22:50 -> 22:52] c'est à ne pas réussir à perte de poids,
+[22:53 -> 22:55] qu'il y a de le problème qu'on a identifié dans notre audience.
+[22:55 -> 22:57] Les conséquences qu'on peut aller creuser plus ou moins fortement,
+[22:57 -> 22:59] ça pourrait être, par exemple,
+[22:59 -> 23:00] la perte de confiance en soi,
+[23:00 -> 23:02] et les problèmes de santé.
+[23:02 -> 23:04] Encore une fois, on va fonctionner votre marché
+[23:04 -> 23:05] de ce que vous avez repéré.
+[23:05 -> 23:08] Peut-être que les conséquences que les gens vont le plus mentionner
+[23:08 -> 23:09] ou qui vont sembler être les plus fortes
+[23:09 -> 23:10] vont être différents de celles-ci.
+[23:10 -> 23:12] C'est à vous de voir quels sont les points
+[23:12 -> 23:14] à un peu émotionnels du coup les plus fort
+[23:14 -> 23:16] parce que à l'expliquer un peu plus en profondeur,
+[23:16 -> 23:17] les conséquences,
+[23:17 -> 23:19] c'est vraiment pour rendre le problème plus important.
+[23:19 -> 23:20] Ensuite, une fausse bonne solution
+[23:20 -> 23:23] pourrait être le fait d'aller faire des régimes drastiques,
+[23:23 -> 23:26] donc il va être la solution la plus répandue sur le marché.
+[23:26 -> 23:27] Vous voulez perdre du poids,
+[23:27 -> 23:29] faites ce régime qui va être intensif.
+[23:29 -> 23:31] Là, vous pouvez vous positionner sur le contre-pier
+[23:31 -> 23:33] et dire que c'est une fausse bonne solution.
+[23:33 -> 23:35] Ensuite, pour expliquer les sources du problème,
+[23:35 -> 23:38] pour dire qu'en fait la source du problème de ne pas récire à part de poids,
+[23:38 -> 23:41] c'est parce que les régimes ne tiennent pas sur le long terme
+[23:41 -> 23:43] et qu'ils entraînent plus de rechutes qu'autre chose.
+[23:43 -> 23:45] Ça encore une fois, c'est à mentionner,
+[23:45 -> 23:47] si vous avez identifié que le vrai point de blocage
+[23:47 -> 23:48] la vraie fausse bonne solution sur votre marché
+[23:48 -> 23:51] c'est que les régimes drastiques ne fonctionnent pas.
+[23:51 -> 23:53] Ensuite, on va commencer à parler de la solution.
+[23:53 -> 23:55] Donc là, on pourrait donner la solution théorique,
+[23:55 -> 23:57] par exemple, les trois piliers de la méthode
+[23:57 -> 23:58] et là, le nombre de votre méthode.
+[23:58 -> 24:00] Donc là, c'est vraiment la théorie, les grandes lignes,
+[24:00 -> 24:03] les grands concepts qui vont expliquer à la personne
+[24:03 -> 24:05] comment est-ce qu'elle va pouvoir régler son problème.
+[24:05 -> 24:07] Comme l'exemple, ce serait la numéro un de plier,
+[24:07 -> 24:08] pratique sportif réguaire, numéro deux,
+[24:08 -> 24:10] jeune interlure dans quotidien, numéro trois,
+[24:10 -> 24:11] pas de rastique sur le gratuit,
+[24:11 -> 24:13] donc ça pourrait être les trois piliers de votre méthode.
+[24:13 -> 24:15] Ensuite, on va expliquer pourquoi ça marche.
+[24:15 -> 24:17] Donc là, on peut avoir des explications scientifiques,
+[24:17 -> 24:19] des mécanismes, par rapport aux jeunes intermits
+[24:19 -> 24:21] temps, couplés avec un peu de sport,
+[24:21 -> 24:23] de montrer pourquoi en fait, avec des chiffres,
+[24:23 -> 24:25] les réductions, les restrictions drastiques ne fonctionnent pas.
+[24:25 -> 24:27] On peut expliquer les régimes plus restrictions.
+[24:27 -> 24:29] Ça a amène telles résultats,
+[24:29 -> 24:31] jeune intermits temps plus sport, ça m'entend à une résultat.
+[24:31 -> 24:34] Voilà pourquoi les trois piliers vont régler votre problème.
+[24:34 -> 24:36] Et ensuite, on va donner à la personne
+[24:36 -> 24:39] les états concrètes qu'elle va suivre pour régler son problème
+[24:39 -> 24:41] mais en fait, qu'on va suivre lors du...
+[24:41 -> 24:42] dans le produit.
+[24:42 -> 24:44] Par exemple, la première étape pourrait de clarifier
+[24:44 -> 24:46] la situation les objectifs, de définir son pense-partif,
+[24:46 -> 24:49] de définir la période de jeunes et de le plan alimentaire,
+[24:49 -> 24:51] etc.
+[24:51 -> 24:54] Jusqu'à voir un plan qui répond concrètes-moi à la solution
+[24:54 -> 24:57] qu'on a expliqué précédemment et qui vient logiquement
+[24:57 -> 25:00] après toute l'explication qu'on a fait sur le problème des sources, etc.
+[25:00 -> 25:05] Et ensuite, on rentre dans la section désir et on va présenter le programme.
+[25:05 -> 25:07] Donc là, les modules avec les listes tapus,
+[25:07 -> 25:10] ce module 1, vous allez faire ci, module 2, on va vers ça.
+[25:10 -> 25:13] Ensuite, peut venir la partie sur votre expertise, crédibilité
+[25:13 -> 25:15] et tout ce qui est preuve social.
+[25:15 -> 25:18] Donc là, en général, une section qu'on peut voir, c'est par exemple
+[25:18 -> 25:22] qui est votre prof, qui est le formateur et c'est là où on va entrer le concept
+[25:22 -> 25:25] de un peu store et télique, de store et télique du super héros.
+[25:25 -> 25:28] Et ce qui est important avec ça et que j'en marquais que pas mal de mes clients
+[25:28 -> 25:30] ne voyaient pas ça comme ça, c'est...
+[25:30 -> 25:32] Ils avaient cette structure de store et télique ou alors,
+[25:32 -> 25:34] ils parlaient juste de même et de leur parcours,
+[25:34 -> 25:38] un peu comme on ferait sur un CV ou, voilà, à le point un peu, entregamer sa vie.
+[25:38 -> 25:41] Là, ce qui est important de faire, c'est que comme votre arque narrative
+[25:41 -> 25:44] sur la situation de votre prospect et de votre marché est très clair,
+[25:44 -> 25:48] il faut en fait que votre store et télique fasse parallèle avec ça.
+[25:48 -> 25:52] Sans sous l'histoire du super héros, c'est toujours une situation initiale,
+[25:52 -> 25:56] les solutions qui ont été essayées, le fond du goût, le manque, c'est des très difficiles,
+[25:56 -> 26:01] la découverte, la nouvelle méthode et du coup un des clics et ensuite les nouveaux résultats
+[26:01 -> 26:03] et pourquoi aujourd'hui je vous aide.
+[26:03 -> 26:05] Donc en fait, ça c'est une structure de store et télique assez classique
+[26:05 -> 26:07] et vous pouvez aller voir les différentes structures qui existent.
+[26:07 -> 26:10] Ce qu'il faut faire ici, c'est faire un parallèle avec tout ce que vous venez d'expliquer.
+[26:10 -> 26:13] Donc, de montrer comment peut-être vous avez essayé une des solutions
+[26:13 -> 26:16] que là vous avez montré qui a été pas la bonne, de voir toutes les choses qui ont été faits,
+[26:16 -> 26:19] le moment émotionnel au fond du goût, le conséquence,
+[26:19 -> 26:22] elle était vraiment au plus profond, ça vous c'était le plus difficile et ensuite le déclic,
+[26:22 -> 26:23] la nouvelle méthode.
+[26:23 -> 26:27] Ça, ça peut être fait plus ou moins clairement, mais en gros c'est une manière d'expliquer pourquoi maintenant
+[26:27 -> 26:32] vous avez changé votre vie, vous êtes à un autre niveau et vous êtes capable
+[26:32 -> 26:35] maintenant d'aider la personne à régler sa situation.
+[26:35 -> 26:39] C'est une structure assez classique et ensuite tous les éléments de crédibilité.
+[26:39 -> 26:42] Donc là, ça va être peut-être des chiffres si vous avez des chiffres à donner sur les résultats
+[26:42 -> 26:46] que vous arrivent à voir, les résultats, les témoignages, etc.
+[26:46 -> 26:50] Ensuite, on parlait sur une la section visualisation du succès, par exemple les rêves,
+[26:50 -> 26:54] donc là c'est faire visualiser la situation du foie que la méthode est suivie.
+[26:54 -> 26:59] Donc les résultats concrèrent que la personne ne va pouvoir avoir et surtout la partie sur en fait,
+[26:59 -> 27:02] faire visualiser les émotions et les sensations que la personne ne va avoir.
+[27:02 -> 27:05] Donc en fait, ce que le prospect souhaite ressentir et ce qu'il souhaite éviter.
+[27:05 -> 27:10] Donc là vraiment de mettre en avant ça et là toute la recherche va vous permettre de comprendre comment
+[27:10 -> 27:13] est-ce que la recherche en amont ou que vous avez fait dans la partie précédente,
+[27:13 -> 27:17] comment est-ce que le prospect voit sa situation et du coup comment est-ce que vous allez lui expliquer
+[27:17 -> 27:21] que une fois qu'il aura suivi votre programme et mis en application les conseils,
+[27:21 -> 27:23] il va être dans cette situation.
+[27:23 -> 27:27] Et finalement, la partie action, du coup là vous pouvez avoir une section sur le coup de l'inaction
+[27:27 -> 27:29] pour créer une forme d'urgence.
+[27:29 -> 27:32] Donc là, c'est d'expliquer pourquoi il faut agir aujourd'hui et ce que je disais précédemment,
+[27:32 -> 27:34] c'est une structure qui peut fonctionner.
+[27:34 -> 27:37] C'est leur demander où est-il vous, il y a un an, ce que vous avez déjà ce problème,
+[27:37 -> 27:43] parce que vous étiez déjà bloqués dans un cycle infernal de des régimes et de la part de poids et de d'être bloqués
+[27:43 -> 27:48] et vous seriez vous dans un an et en gros de faire comprendre la personne que si elle n'agit pas maintenant
+[27:48 -> 27:53] et qu'elle ne commence pas à changer les choses, elle sera au même point dans un an.
+[27:53 -> 27:59] Et finalement pour en te dire la question, dans la section question réponse et là vous allez t'accler les objections.
+[27:59 -> 28:01] Donc ça c'était pour la structure de l'arcnatatif.
+[28:01 -> 28:06] Donc avant de passer à l'étape suivante qui sera le début de la rédaction avec la préparation de votre plan,
+[28:06 -> 28:10] vous allez préparer votre agnatatif. Vous pouvez utiliser les étapes que vous êtes donné là
+[28:10 -> 28:13] et remplir les étapes avec les éléments qui vous semblent pertinent.
+[28:13 -> 28:17] Et une fois que vous avez fait cette agnatatif, une manière efficace de l'TC,
+[28:17 -> 28:20] c'est essayer de l'expliquer de tête à quelqu'un.
+[28:20 -> 28:23] Parce que si vous faites ça, vous allez remarquer deux choses.
+[28:23 -> 28:25] D'abord que les questions, les objections, les incompréhensions,
+[28:25 -> 28:29] donc ça c'est typiquement est-ce qu'il y a des trous dans votre logique de votre argumentaire?
+[28:29 -> 28:32] Est-ce qu'il y a des choses qui manquent, c'est des choses qui sont pas claires,
+[28:32 -> 28:35] est-ce que il y a des soldes logiques, est-ce que ce qui ne semble pas est justifié?
+[28:35 -> 28:39] Et est-ce que cette progression semble logique et mémorable?
+[28:39 -> 28:42] Donc y est, c'est que si vous êtes capable d'avoir un arc narratif
+[28:42 -> 28:46] que vous êtes capable de vous souvenir, que vous êtes capable de retransmettre à l'oral,
+[28:46 -> 28:50] et que votre ami est capable de retenir, vous savez que c'est quelque chose qui est logique
+[28:50 -> 28:56] et impactant que chaque étape, suit sur la suivante et qu'on se souvient de ce qui a été dit.
+[28:56 -> 28:59] Un petit peu comme un film, aussi un film à une histoire incohérente,
+[28:59 -> 29:02] du film et vous êtes parement carréable de raconter ce qui s'est passé,
+[29:02 -> 29:05] parce que c'est plein de trucs mais vous n'êtes pas exactement sûr de commencer à s'enchaîner.
+[29:05 -> 29:11] Enversement, un film qui a une structure bien conçu avec des étapes qui ont une conséquence sur la censure,
+[29:11 -> 29:14] vous êtes capable beaucoup facilement de retrouver le film de l'histoire.
+[29:14 -> 29:17] Et c'est un petit peu la même réflexion que vous allez avoir sur votre arc narratif.
+[29:17 -> 29:19] Y a-t-il des éléments qui sont ennuyeux, qui sont inutiles?
+[29:19 -> 29:23] Si vous retirez cet élément, est-ce que l'arc narratif fonctionne toujours la manière que un film,
+[29:23 -> 29:27] chaque scène devrait être nécessaire pour construire l'arc final du film?
+[29:27 -> 29:31] Si la scène de votre film, votre héros va faire un truc grandum dans un supermarché,
+[29:31 -> 29:35] qui n'a aucun impact sur l'histoire, qui nous dit rien,
+[29:35 -> 29:38] sur le personnage principal et qui n'a fait pas avancer l'histoire,
+[29:38 -> 29:42] cette scène devrait être retirée pour dynamiser le tout et peut-être remplacer par quelque chose
+[29:42 -> 29:44] qui rentre mieux dans la structure logique.
+[29:44 -> 29:47] Donc de la même manière, votre arc narratif parfois il est temps temps d'avoir
+[29:47 -> 29:50] un apparté d'avoir une digression sur quelque chose et on vous demande vraiment
+[29:50 -> 29:53] ce que cet élément-là est nécessaire et utile à ce moment-là.
+[29:53 -> 29:56] Vous pouvez le retirer et quand vous retirez un élément qui n'est pas nécessaire,
+[29:56 -> 30:02] vous allez toujours fortifier la progression générale, logique et émotionnelle du reste de l'arc narratif.
+[30:02 -> 30:06] Et donc bien sûr votre ami est-il capable de répéter les grandes links de votre arc narratif
+[30:06 -> 30:12] si les capables, c'est un excellent signe que vous avez un argument qui est logique et intuitif.
+[30:12 -> 30:16] Et cette étape, en fait, quand je travaille avec mes clients, elle se faisait automatiquement
+[30:16 -> 30:19] parce que je leur posais constamment des questions pour bien comprendre
+[30:19 -> 30:22] et c'était vraiment facile au final pour moi qu'elle ne pouvait pas le voir exterieur,
+[30:22 -> 30:26] c'est vraiment les temps mais là tu me parles de telles solutions et de telles
+[30:26 -> 30:29] manière de régler les problèmes. En revanche avant tu vas parler de ça dans les sources,
+[30:29 -> 30:32] je comprends pas trop le lien en fait, ça n'a pas directement de sens et juste par des petites questions
+[30:32 -> 30:36] comme ça, ça me suffisait à l'effier à réagir, voir les choses différemment et clarifier les choses.
+[30:36 -> 30:39] Par exemple quand il y avait des éléments super flû, je le demandais donc là
+[30:39 -> 30:44] par rapport à notre arc commentaire comment est-ce que cet élément vient appuyer le coeur de ton argument
+[30:44 -> 30:46] et souvent se rendez compte qu'en fait c'était pas le cas,
+[30:46 -> 30:49] je suis pas une idée qu'ils avaient qui semblait lié, donc on pouvait enlever ça
+[30:49 -> 30:53] et se rendre compte qu'en fait ça a clarifié les choses et c'est vraiment le point de vue extérieur
+[30:53 -> 30:56] qui va vous aider à voir est-ce que toutes les choses ont du sens.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, on va parler de étape qui fait directement suite à la création de votre document de positionnement et c'est de préparer votre arctératif. Qu'est-ce que c'est un arctératif ? Un arctératif, c'est l'idée que quand vous faites un tunnel de vent, vous voulez amener votre client d'un point A à un point B. Le point A, c'est là où il est quand il vous découvre pour la première fois, c'est ce qui va accrocher son attention. Le point B, c'est le point où il vous connaît et il vous fait confiance. Donc le point A, on pourrait expliquer ça, je vous connais pas. Je ne vous crois pas, j'ai un problème et je ne sais pas comment le résoudre. Le point B, le point d'arriver au moment où la personne est prête à acheter votre produit, je vous connais, je vous fais confiance et je sais que vous avez la solution à mon problème. Ici, on voit différentes croyances, différentes informations, qui font modifier dans la tête du prospect et l'arctératif, c'est le cheminement que vous allez suivre pour communiquer les gens de changer toutes ces croyances. C'est souvent, ce nombre de croyances a changé, notamment l'écrans limitante par rapport à votre thématique. Si vous faites une recontextualisation, vous êtes en train de changer les éléments fondamentaux de la manière dont les gens personnellement leur problème, et bien sûr, il faut à la fois qu'on soit la confiance, il faut à la fois qu'on soit la crédibilité. Donc tous ces éléments-là doivent arriver dans un certain ordre et votre argnératif, c'est l'ordre dans lequel ces éléments vont procéder. Donc, quels sont les étapes pour changer ces croyances et ces attitudes? C'est ce qu'on appelle votre argnératif. L'anogene l'argnératif, bien sûr, vient d'une histoire, notamment par exemple, un film olie-wouillien. Si vous pensez, un film sans aucun argnératif, c'est un film expérimental, sans début, sans fin, où les scènes s'enchaînent, sans connitaitent, par exemple, de conséquences, des actions des personnages, il faut un truc, il faut un autre truc, il faut en marcher, il faut en la plage. Vous comprenez un pas ce qui se passe, et ces films-là existent, c'est un truc un peu expérimental. Mais c'est clair que quand ils se passent des choses dans un film, mais vous savez pas ce que veulent protagonistes, vous savez pas pourquoi on vous montre une certaine scène, vous savez pas pourquoi vous êtes en train de regarder ce film, c'est pas quelque chose qui va être très grand public, c'est quelque chose qui peut être difficile à suivre, c'est quelque chose qui ne rentre pas dans les schémas fondamentaux de l'esprit humain, qui va avoir une histoire avec un début, un protagoniste, qui a un désir, qui a un obstacle, qui a un allié, qui va résoudre les obstacles petit à petit, et qui va à la fin être changé. De la manière, si vous avez un tunnel de ventre, où vous êtes communs, collé, gens de différentes choses, mais vous avez ici un email par-ci, un argument par-là, et on ne comprend pas la structure générale, le pourquoi on ne comprend pas la suite des arguments et la logique dans ce que vous êtes en train de dire, on est perdu de la même manière que ton film expérimental, et on vous perdait la tension des gens, et vous n'allez pas être aussi impactant, vous ne vous aurez plus l'être. Donc, un tunnel de ventre, il faut le voir comme une expérience qui se déroule sur le temps. Entraînement, la personne va rentrer son email pour la première fois, les emails de relance, la page de ventre, l'accès aux produits. Donc, il faut organiser tous ces éléments avec une progression logique et émotionnelle. Donc la partie logique, c'est, je comprends ce que vous êtes en train de me dire, et je comprends pourquoi est-ce qu'un élément amène un autre? Donc, je comprends pourquoi vous commencez pas me parler du problème, ensuite des sources du problème, ensuite de comment résoudre ces problèmes, maintenant qu'on comprend les vrais sources. Il y a une progression logique là-dedans. De la manière de la progression émotionnelle, c'est commencer à la parpâler à la personne, généralement, de son problème, de ses ambitions, commencer par ce qu'il intéresse au point A, et peut-être après progresser dans des émotions plus complexes, comme la confiance, comme jouer sur la crédibilité, comme jouer sur la peur de l'inaction, ce genre de choses. Il y a une progression logique dans les émotions de votre naile de vendre. Si vous n'avez pas cette progression à la fois logique et à la fois émotionnelle, on a cette sensation d'être perdu, on a ce que vous dites, et un peu décousu, et vous partez dans tous les sens, et que, croirement, où vous êtes en train de nous amener, et on se sent pas exactement clair sur le message à final qu'on est censé retenir. Donc l'arcanatif, c'est quelque chose que vous allez écrire après la rédaction du document de positionnement, et avant de commencer à écrire le plan de votre page, et le voiser mail. Puisque le plan de la rédaction de la page et de la raison des émails va généralement baser sur le travail que vous avez fait lors de l'arcanatif. Donc l'idée, c'est de pas vous perdre dans les détails directement de chaque mail qu'elle est le titre de l'image, l'arcanatif devrait y répondre. Donc si vous posez la question de quelle est le titre de votre page, vous demandez où est-ce que commence mon arcanatif? Est-ce que mon arcanatif commence par une douleur particulière, par un problème particulier, par une anecdote particulière, par un storytelling, une fois que vous comprenez comment fonctionne votre arcanatif et quel est le point à votre arcanatif? Et c'est comment ce que vous allez accrocher la tension de la personne. Vous avez la réponse de quelle titre est-ce que vous allez utiliser sur votre page? L'in-magnère, si vous demandez dans quel ordre envoyez vos émails, et bien il y a un ordre qui va être, et ce sontement dictés par votre arcanatif. À la fois sur le plan logique et sur le plan émotionnel. Et bien sûr, comme on l'avait dit, tout à l'heure au niveau du travail sur le message, l'arcanatif va vous servir non seulement pour le tunnel de ventre, mais aussi pour votre contenu, les appels à l'action, les formulaires, les intervues, le networking, etc. Parce que l'arcanatif, c'est une succession d'arguments logiques et émotionnels qui peuvent se promettre différentes manières. Vous pouvez exprimer la succession d'arguments dans une séquence simel, dans une page de ventre, dans une vidéo, ou même dans une rencontre à écargée, quelqu'un où vous parle à l'oral et vous expliquez ce que vous faites. Donc, non, la question que vous vous êtes sans doute en train de vous poser, c'est comment est ce que vous faites, c'est un arcanatif? Comment est ce que vous allez structurer vos idées? Et dans cette vidéo, on va vous proposer une structure, qui est pas une structure absolue, qu'est une structure qui est utile pour démarrer, à réfléchir à votre arcanatif. Donc, j'ai avec ma polle, puisque tu as fait plein d'automations de ventes avec tes clients en coaching. Donc, c'était aussi l'idée de tester différents modèles et de cette trôche quelque chose qui s'applique tant pas mal de cas et qui aide les gens à démarrer la réflexion. Oui, et comme je l'ai expliqué rapidement dans la vidéo précédente, ce qui m'a permis d'arriver à cet étap intermédiaire entre j'ai fait de la recherche, et je rendais directement la création du final, c'était de moi de voir comprendre leur propre situation, le contexte, le marché, le problème, etc. Et c'est ça qui m'a permis de commencer quand je leur posais des questions, à ne pas vouloir créer une séquence mail ou une page de ventes, mais à vouloir avoir l'arc de leur réflexion, pour pouvoir ensuite décliner ça dans le reste. Donc, au final, Aida s'arrête la base de tout arcanaratif. La manière dont là on va le faire, c'est que on va donner des points un peu plus précis pour aider les gens à partir dans Aida. Donc, bien sûr, le point de départ, c'est toujours d'accrocher l'attention et le point d'arriver, c'est de faire une action. Sauf qu'ici, on va rajouter un peu plus de détails donc comment on a Aida qui, pour les gens qui ne sont pas encore devenue intuitif du copywriting et qui ont pas encore fait ça assez, et parfois, ça peut être un peu intimidant de se dire donc qu'elle va être la partie pour attirer l'attention, développer l'intérêt et le désir, ça vient pas forcément naturellement, donc là, on va avoir un peu plus de détails pour se poursucer sur un peu plus fluide. Donc, maintenant, c'est la structure qu'on va vous donner ici, c'est la structure qu'on a appelée arcanaratif simple, mais efficace. En gros, c'est pas des tout une structure qu'il faut prendre et copy coller. Vous avez du le voir, copywriting manual, l'objectif de la formation, c'est pas de vous donner des templates que vous allez récupérer et placer vos petits éléments comme en texte à trou. C'est de vous apprendre vraiment de développer l'intuition et la compétence du copywriting pour que vous adaptiez ça à votre marché et à ce que vous êtes en train de décider de faire. Donc ici, l'objectif, c'est pas de copy coller, mais en 4 d'où ça va vous permettre de voir des étapes un peu plus précises que simplement Aida. Comme j'expliquais après avoir des plusieursquels en créer leur tunnel, ça m'a fait aboutir un peu naturellement à cette structure parce que moi, j'avais besoin de comprendre tous les éléments du système pour pouvoir les aider à faire le tunnel et c'est beaucoup plus simple à remplir quand on n'a pas encore développé, ce que tu disais la compréhension un peu plus intuitive de ce qu'aida. Et en fait, cette structure d'arcanaratif, si on l'a fait passer avant la création du tunnel de la page de ventes et des emails, c'est que cette structure, en fait, elle va être similaire entre la page de ventes et les emails, mais entre la page de ventes et les emails, on va attaquer chaque idée, chaque point de l'arcanaratif avec des angles un peu différents. Donc si ça, qu'on va voir en détail, dans ce module. Donc comme d'habitude, on va commencer par une accroche pour accrocher l'attention de la personne et là, en général, on va se concentrer sur le problème de la personne ou ses rêves. Donc là, la question à se poser, c'est qu'est ce qui va vraiment accrocher l'attention de la personne qui vous a découvert très récemment et qui est en train de rentrer dans votre tunnel? Comment est-ce que vous allez accrocher son attention? Donc là, il y a différentes manières d'y réfléchir. On peut aller, principalement, sur des émotions, sur des arguments logiques, sur des arguments d'identité. Donc là, je voudrais faire une vidéo qui est plutôt dans la formation coopérétie de manière, on voit ces différentes niveaux de valeur. Donc en fonction de la compréhension, vous avez de votre avatar, vous allez aller chercher les angles qui vont plus lui parler et plus le captiver. Pour un exemple là-dessus, l'angle que tu vêtises à l'origine pour accrocher l'attention peut vraiment varier selon les domaines, notamment le niveau de sophistication de la personne avec qui tu parles. On par exemple, si on prend un domaine qui est projet marqueting manière, si vous parlez à quelqu'un qui n'a absolument pas sophistiqué, on va prendre d'ailleurs un domaine qui est légèrement différent. Imaginez que vous vendiez une formation sur la bourse, etc. Vous parlez de personnes qui n'a absolument pas sophistiqué qui n'y connaît rien. Ce que vous allez faire, c'est comment traiter la bourse et devenir riche et donc vous allez vendre le rêve potentiellement. Maintenant, vous vous parlez à un investisseur qui est un peu sophistiqué, quelqu'un qui est un peu pointu, vous allez parler d'une stratégie complexe de trading sur les options de l'or, des monnaies étrangères, etc. Et tout d'un coup, vous allez lui parler de quelque chose de beaucoup plus pointu et même vous pouvez attaquer presque votre page avec soit un élément de recontextualisation. Donc de dire en réalité, c'est stratégique que vous êtes en train de faire un risque caché, par exemple, ou un élément de mécanisation, qui est de dire, voilà pourquoi cette nouvelle stratégie fonctionne. Et quand vous comprenez cette avatar via votre document de questionnement, vous avez donc ici l'accroche de votre acte narrative. Il y a une grande différence entre faire une promesse particulière ou attaquer sur un problème particulier, une douleur particulière ou attaquer sur un élément de mécanisation de recontextualisation. La question c'est, qu'est-ce qui va accrocher la tension des gens? Et ça, une fois que vous avez décidé que la meilleure manière d'accrocher la tension des gens, c'est en faisant la promesse ou c'est en faisant la mécanisation. Vous allez pouvoir l'utiliser sur votre page de capture, mais aussi sur votre page de vente dans vos emails. Donc c'est là où vous vous dites que cette idée, la d'arc narrative, peut se décliner sous plein de formats différents. D'autres questions que vous pouvez vous poser pour réfléchir à ce qui va être le plus fort sur la crosse, c'est d'aller parler des rêves de la personne ou de ses blocages, ou même de changer sa perception du monde, changer sa perception du monde, c'est les détruits de contextualisation. On dirait que ça a un peu le pattern interrupt, le fait d'avoir une idée reçue et de la changer. Si ça, vous avez remarqué dans votre recherche qu'il y a vraiment une grosse croyance à groupe blocage, il ne va pas être intéressant d'essayer de faire quelque chose qui va être très fort dès le début de votre tunnel, pour accrocher l'attention. Ou sinon, vous pouvez directement parler aussi de votre méthode ou de la solution. Donc ça, ce sont des questions que vous avez pour répondre, qu'une fois que vous allez vraiment comprendre votre marché, et avoir identifié quel est l'élément qui va aller récupérer la attention dès le début. Et aussi, c'est un peu la ce qu'on a dit précédemment, quel est le point émotionnel le plus fort de votre prospect, quel est le problème le plus fort dans sa situation. Si vous allez lui parler de ça, ça va forcément accrocher son attention. Maintenant, passons à la seconde section, qui est la section intérée. Donc, en général, ici ce qu'on va faire, c'est commencer par parler du problème. Ça peut être amené encore une fois de différentes façons, mais un bon début, c'est d'aller parler du problème de la personne parce qu'en général, quand on ne parle de nos problèmes, des choses qu'on essaie de régler dans notre vie, on va vouloir en savoir plus. Ensuite, si c'est en italique, c'est que ce n'est pas forcément nécessaire dans votre arque narratif. En revanche, par exemple, le point précédent problème, il va forcément falloir que vous parlez dans votre tunnel du vent du problème de la personne. En revanche, allez parler des conséquences qu'on pourrait appeler un peu à gravez. On ne s'en a plus ça plutôt dans le copier Rating Mania. Ce n'est pas forcément nécessaire d'aller crer le problème. Ça dépend encore une fois de votre marché. Ensuite, ici, on peut arriver par la fausse bonne solution ou des solutions déjà essayées. Ça, ça peut être lié aux croyances qui a dans votre marché, aux choses qui l'a déjà essayées. Encore une fois, c'est en italique parce que ça va pas forcément s'appliquer à tous les marchés, à tous les produits. Donc, là, si vous, vous avez identifié que il y a des croyances vraiment très fortes dans votre marché ou des solutions qui sont utilisées, mais qui ne sont pas les bonnes, c'est là où il va falloir arriver par les deux ça. Ensuite, ça, c'est un élément qui est vraiment important et qui, du coup, doit être nécessaire dans votre page et d'aller parler des sources du problème. Donc, c'est là où j'ai remarqué avec mes clients que il y avait souvent pas mal de travail à faire sur en fait, identifier quelle est le problème et quels sont les sources du problème. Et appreciez quelques avanettes, les conséquences. Mais elle est identifiée les sources. C'est vraiment ce qui va permettre dans ce comptant de mécaniser fortement, mais aussi comme c'est mentionné là, de pouvoir recontextualiser et de pouvoir montrer un peu le vrai problème. Et quand ce travail n'est bien fait, c'est ça qui va faire cet effet un peu de aha chez le lecteur. C'est qu'il va apprendre petit à petit les différences élément quand il va traverser votre tunnel de ventre et quand il voulait montrer les sources de son problème qu'il n'avait pas forcément identifié avant, ça va vous permettre après dans un second temps d'expliquer votre solution avec beaucoup plus de logique ou toutes les sources du problème pour pouvoir être réglés grâce aux différentes solutions. Et ensuite, on va rentrer dans la section solution, où on va dire maintenant, je vous explique votre problème. Je vous explique les conséquences de ce problème. Je vous explique aussi peut-être les choses que vous avez essayé. Et surtout, je vous explique d'où vient ce problème. Donc maintenant, je vais pouvoir vous expliquer la solution à ce problème et dans un premier temps, ce qui est intéressant de faire, c'est de expliquer la solution en théorie. Ça veut dire les grandes lignes, la grande philosophie de la solution qui va pouvoir être retenue assez facilement mais qui ne va pas trop dans les détails et ensuite logiquement, on va aller expliquer pourquoi est-ce que cette solution marche et c'est là qu'on va pouvoir mécaniser. Et à ce stade-là, ça peut par exemple être intéressant dans l'art narratif d'avoir une métaphore. Parfois, vous avez une métaphore ou une comparaison qui explique bien ce que vous êtes en train de proposer. Par exemple, dans le cas de la séduction, j'utilisais une métaphore qui était... Qu'est-ce que vous faites si une personne a une phobie des serpents? Il y a une thérapie, qui s'appelle la thérapie par l'exposition, qui va faire, on ne commence pas à lui montrer une image d'inservants et puis ensuite, on va lui montrer un serpent qui est dans un bocal et on va lui dire, tu vas toucher le bocal avec un doigt et ensuite, on va sortir le serpents du bocal et évaltenir et, sur ce nombre d'expositions, n'est pas possible comme ça de résoudre une phobie. Évidemment, ici, l'exemple du serpents c'est à une épaison des phobiques des serpents on s'en fout, pour c'est une personne qui est agroaphobique pas sortir de chez lui parce que dès qu'il y a une fulle autour de lui, panique. C'est comme ça que vous allez pouvoir l'habituer à avoir de plus en plus de gens autour de lui par les gens qui sont extrêmement claustrophobes, etc. Et donc, en utilisant cette métaphore à la fois, j'ai une marque de crédibilité sur ma méthodologie et je vous dis, grâce à cette métaphore qui a été prouvé par les psychologues on va pouvoir travailler sur votre peur de parler à une femme qui vous intéresse. Et cette élément-là est tellement fort parce qu'on a cette source de crédibilité et aussi parce que c'est une promesse qui radicalement différente de celle qui est faite par tous mes concurrents à l'époque. C'est une approche qui s'est depuis éprendu, mais à l'époque, tout le monde vous disait voilà, les meilleurs phrases d'approche, allez les faire. Et en fait, les gens avaient 1000 phrases d'approche et tous les e-books, c'était les 50 techniques d'approche mais les gens qui achtaient ces formations n'en faisaient rien parce qu'ils avaient peur. Et donc en ayant ce problème-là qui était recutulé de la source du problème dans mon arcanératif, bien sûr, je pouvais me différencier et j'avais cette métaphore qui était tellement forte que je pouvais l'utiliser à chaque fois. Donc dans votre arcanératif, vous pouvez avoir notamment au niveau de la solution en théorie de la mécanisation, une comparaison avec quelque chose, un bateau qui fuit, il y avait une comparaison qui était marrant qui était proposée par l'esley, du coup, en parentalité, c'était la plupart des méthodes, c'est quand votre enfant, c'est comme une casserole avec de l'eau qui boule, la plupart des méthodes, c'est juste mettre un couvercle dessus, la parentalité positive, c'est couple gas. Et là, t'as une métaphore qui est intéressante parce qu'elle est vraiment évoquatrice et elle compare, elle compare la source du problème avec votre solution d'une manière qui va être mémorable. Et quand on parle ici de théorie, la métaphore, la comparaison, peut être une excellente manière de faire passer cette idée-là avec quelque chose que les gens vont comprendre intuitivement. Et pour finir sur ce point, ce qui peut vraiment être fort dans l'arcanératif que t'as appartie mentionné là, c'est qu'on a fait un bon travail sur le sérieux de file problème mais surtout les sources du problème quand on arrive et qu'on est cru de pourquoi cette solution fonctionne c'est intéressant de pouvoir revenir à ces mêmes sources et de montrer en fait comment cette solution-là va régler le problème à la source. Et donc si on a réussi à identifier que les sources du problème sont un autre niveau que la personne pensée et comment de que la solution va régler ces sources-là et qu'on a remarqué que sur le marché, cette approche-là n'était pas amenée. Ça va avoir un effet très fort sur la personne qui vit et c'est là toute la force de vraiment travailler cette arcanérative. C'est que si vous avez bien fait votre travail, la personne petite à petit en dégouant votre tunnel, votre mail, votre page de ventes, elle va, si c'est bien fait, à assimiler tous ces nouveaux concepts, avoir un nouveau modèle mentaine et quand ensuite, vous lui apportez une solution avec de nouvelles manières de voir la solution et qu'elle avait bien reçu les sources et que dans sa dette, ça fait du sens que c'est logique et que ça le semble pouvoir l'aider, ça va avoir un impact très fort. Et finalement, la partie pour terminer cette section d'intérêt ça va être d'expliquer les étapes à suivre plus précisément et plus concrètement. Donc quand on donne la solution, on va expliquer la solution peut-être, ça va dépendre des marchés mais avec l'explication un peu scientifique, comment on va faire, par exemple, sur un régime, sur un régime, il va fonctionner comme ça, parce que dans votre corps, ça va avoir tel et tel impact quand on va aller dans la section les étapes à suivre, là on va dire concrètement à la personne, à quoi ça va ressembler, qu'est-ce qu'elle va devoir faire et ça, vous pouvez aller vraiment assez en profondeur dans les étapes, à vous de voir ce qui fonctionne, mais plus vous allez montrer concrètement à la personne, ce qu'elle va devoir faire, et quelle processus elle va suivre grâce à votre produit, plus le résultat va être concré et va venir concrétiser l'ensemble de cet art qu'on vient de développer. Et ensuite, on passe dans la section des Ir, et c'est là où le désir, on va faire, on a eu, toutes ces sections d'intérêt, il y a quelque chose qui s'est construit dans la personne, elle veut, en savoir plus, elle veut passer à l'action, elle veut régler son problème, et là on arrive avec notre solution et on va présenter, si c'est un info produit, le programme, on peut ensuite amener tout ce qui va être l'expertise, la crédibilité, la preuve sociale, et ensuite, dans la partie qui va être plus vers la fin, on peut amener des éléments, là qu'on va appeler, par exemple, la visualisation du succès. Donc c'est là où on va vraiment mettre en avant les rêves, les résultats et les promesses. Ça, ça peut être fait de plusieurs façons différentes, ça peut être mis juste avant de faire le premier à belle action, juste après. Pour l'instant, en s'enfliche, on est vraiment dans l'arc narrative. Donc, une fois que la personne, elle a découvert votre programme, qu'est-ce que vous allez lui dire concrètement? Maintenant, il faut passer à l'action, pourquoi en fait, quels sont les rêves, les résultats, les ambitions, les promesses que vous allez faire pour que cette personne, juste elle passe, elle est le déclic de se dire, ok, maintenant, la dernière partie de la structure, c'est ce qu'on peut appeler le coût de l'inaction, c'est de mettre un peu une forme d'urgence dans votre arc narrative pour dire aux gens, voilà, il faut agir maintenant, et ne plus attendre, pourquoi est-ce que c'est important d'agir maintenant? Donc, à deux approches différentes de cette question-là, il y a la question urgence, un plus classique, de ça va se fermer bientôt, mais aussi la question qui porte plus sur la spécdo. Visualisation, c'est-à-dire, à quoi est-ce que votre vie va ressembler dans un an, dans 5 ans, dans 10 ans, si vous ne prenez pas action sur ce problème. Et ça, ça rend dans la section action, parce que c'est vraiment un élément qui va éguiller la personne à ce décider. Et donc, c'est pareil ici, si vous avez une vision claire de ce que votre prospect imagine, comme étant les conséquences, à moyen terme, de ne pas être de ce problème, vous pouvez les présenter ici, de manière visuelle, et avoir un élément important d'autre arc narrative, qui est le coût de l'inaction visualisé, les conséquences de ne rien faire sur un horizon de temps, ça peut être un an, ça peut être 5 ans, ça peut être même plus longtemps. Mais ça va être une des dernières élément émotionnels que vous allez avoir sur votre page. Et voyez ici que, enclencher la page par le coût de l'inaction de nos requins sens, là où c'est très fort de le finir dans la section action. Donc là, on voit l'enchaînement logique et émotionnelle de l'arcanarative. Et pour donner un autre exemple sur ça, je pense qu'on voit après, mais quelque chose que je donne, je donne à le client qui est une petite structure à ce exemple, c'est de demander à la personne, où est-ce que vous étiez il y a un an, et en général, dans la plupart des marchés, bah, des gens avaient déjà ce problème et voulait le résoudre. Mais au final, ça fait déjà un an. Ils l'ont pas résolu et de leur dire, bon, maintenant, où un serait vous dans un an et de leur expliquer pourquoi est-ce qu'il va gérer aujourd'hui. Et la dernière partie pour clore un peu la section qu'on voit dans toutes les pages de ventes ou dans les séquences emailes, c'est d'avoir une section question réponse, qui va principalement se concentrer sur aller répondre et lever les objections que d'avoir votre prospect. Donc un des grosses avantages de cette section-là, c'est de pouvoir rentrer dans beaucoup plus de détails qui sont beaucoup plus spécifiques. Donc, idéalement, les objections devront être répondus au ferme dur de la page, au moment où elles vont être soulevées. C'est une objection qui rentre pas des samants dans votre page ou qui sont trop spécifiques. Par exemple, vous allez avoir des langues qui vont vous dire la tienne, est-ce que je peux avoir accès au programme d'entroi à moi, parce que là, tu ne le mange pas le temps. Et il faut que vous, disiez que quelque part, marquez sur votre page que une fois que vous entrez dans le programme, vous avez accès à vie, par exemple, si c'est le cas. Et donc, vous pouvez acheter aujourd'hui et vous en servir plus tard, il n'y a aucun problème. Donc, rassurez les gens sur une objection qui est très pragmatique, qui est très simple. Ça n'entre pas forcément dans le reste de la page, mais ici, dans la section question-épouse, elle va le rentager de avoir cette ce format, question et réponse. Donc, les gens peuvent lire l'ensemble des questions, et uniquement, elle est liée à la réponse sur les choses qui les intéressent. Donc, vous allez pouvoir ici répondre à beaucoup plus de objections, et encore une fois, vous allez pouvoir vous servir notamment des croyances que vous avez noté dans votre document de positionnement pour informer ça. Et ce que ça marche, même si j'ai des enfants, même si j'ai une famille, même si j'ai un travail à plein temps, etc. Et ce qui est bien dans cette section, c'est que, comme là, tu l'as mentionné, il va y avoir beaucoup de croyances. Et pour certaines personnes, quand ils vont faire leur client, ils vont essayer de t'accler toutes ces croyances dans la page, sauf que souvent, ça rende la chose mal à droite, lourd, d'être haut d'information, il faut se concentrer sur les croyances les principales les plus importantes. En revanche, dans la section objection, c'est là où on va pouvoir aller prendre toutes ces idées qui sont importantes, les questions qu'ils faisaient répondre, et qu'on n'a pas pu répondre avant. Et l'autre chose aussi qui est intéressant, c'est que, des certaines objections qui peuvent être fortes, notamment par exemple, pourquoi est-ce que je devrais payer pour cette formation, pourquoi est-ce que ces chers, etc. En général, certaines personnes vont essayer de répondre à ça un directement dans la page et quelque chose qui peut être fait, c'est en fait de répondre juste très clairement à cette question dans les objections. Et une question, une réponse, c'est clair. Et il n'y a pas besoin d'essayer de faire des choses un peu à un direct ou à un peu mal à droite. Là, il y a des questions. C'est comme si quelqu'un vous l'avait posé des directions par exemple, vous y répondez, et c'est fait. Donc, maintenant, on va reprendre l'ensemble de l'arcanarative, ce qu'on va voir, un exemple à chaque fois, pour illustrer un peu tout ce qu'on veut dire. Donc, un exemple, donc là, on va parler dans l'amniche du coup de la perte de poids des régimes. Un exemple d'accroche, dans ce milieu-là, pour être, pourquoi les régimes ne marchent pas? En fait, on rentre dans la section intérée. Donc là, le problème qu'on va souligner, c'est à ne pas réussir à perte de poids, qu'il y a de le problème qu'on a identifié dans notre audience. Les conséquences qu'on peut aller creuser plus ou moins fortement, ça pourrait être, par exemple, la perte de confiance en soi, et les problèmes de santé. Encore une fois, on va fonctionner votre marché de ce que vous avez repéré. Peut-être que les conséquences que les gens vont le plus mentionner ou qui vont sembler être les plus fortes vont être différents de celles-ci. C'est à vous de voir quels sont les points à un peu émotionnels du coup les plus fort parce que à l'expliquer un peu plus en profondeur, les conséquences, c'est vraiment pour rendre le problème plus important. Ensuite, une fausse bonne solution pourrait être le fait d'aller faire des régimes drastiques, donc il va être la solution la plus répandue sur le marché. Vous voulez perdre du poids, faites ce régime qui va être intensif. Là, vous pouvez vous positionner sur le contre-pier et dire que c'est une fausse bonne solution. Ensuite, pour expliquer les sources du problème, pour dire qu'en fait la source du problème de ne pas récire à part de poids, c'est parce que les régimes ne tiennent pas sur le long terme et qu'ils entraînent plus de rechutes qu'autre chose. Ça encore une fois, c'est à mentionner, si vous avez identifié que le vrai point de blocage la vraie fausse bonne solution sur votre marché c'est que les régimes drastiques ne fonctionnent pas. Ensuite, on va commencer à parler de la solution. Donc là, on pourrait donner la solution théorique, par exemple, les trois piliers de la méthode et là, le nombre de votre méthode. Donc là, c'est vraiment la théorie, les grandes lignes, les grands concepts qui vont expliquer à la personne comment est-ce qu'elle va pouvoir régler son problème. Comme l'exemple, ce serait la numéro un de plier, pratique sportif réguaire, numéro deux, jeune interlure dans quotidien, numéro trois, pas de rastique sur le gratuit, donc ça pourrait être les trois piliers de votre méthode. Ensuite, on va expliquer pourquoi ça marche. Donc là, on peut avoir des explications scientifiques, des mécanismes, par rapport aux jeunes intermits temps, couplés avec un peu de sport, de montrer pourquoi en fait, avec des chiffres, les réductions, les restrictions drastiques ne fonctionnent pas. On peut expliquer les régimes plus restrictions. Ça a amène telles résultats, jeune intermits temps plus sport, ça m'entend à une résultat. Voilà pourquoi les trois piliers vont régler votre problème. Et ensuite, on va donner à la personne les états concrètes qu'elle va suivre pour régler son problème mais en fait, qu'on va suivre lors du... dans le produit. Par exemple, la première étape pourrait de clarifier la situation les objectifs, de définir son pense-partif, de définir la période de jeunes et de le plan alimentaire, etc. Jusqu'à voir un plan qui répond concrètes-moi à la solution qu'on a expliqué précédemment et qui vient logiquement après toute l'explication qu'on a fait sur le problème des sources, etc. Et ensuite, on rentre dans la section désir et on va présenter le programme. Donc là, les modules avec les listes tapus, ce module 1, vous allez faire ci, module 2, on va vers ça. Ensuite, peut venir la partie sur votre expertise, crédibilité et tout ce qui est preuve social. Donc là, en général, une section qu'on peut voir, c'est par exemple qui est votre prof, qui est le formateur et c'est là où on va entrer le concept de un peu store et télique, de store et télique du super héros. Et ce qui est important avec ça et que j'en marquais que pas mal de mes clients ne voyaient pas ça comme ça, c'est... Ils avaient cette structure de store et télique ou alors, ils parlaient juste de même et de leur parcours, un peu comme on ferait sur un CV ou, voilà, à le point un peu, entregamer sa vie. Là, ce qui est important de faire, c'est que comme votre arque narrative sur la situation de votre prospect et de votre marché est très clair, il faut en fait que votre store et télique fasse parallèle avec ça. Sans sous l'histoire du super héros, c'est toujours une situation initiale, les solutions qui ont été essayées, le fond du goût, le manque, c'est des très difficiles, la découverte, la nouvelle méthode et du coup un des clics et ensuite les nouveaux résultats et pourquoi aujourd'hui je vous aide. Donc en fait, ça c'est une structure de store et télique assez classique et vous pouvez aller voir les différentes structures qui existent. Ce qu'il faut faire ici, c'est faire un parallèle avec tout ce que vous venez d'expliquer. Donc, de montrer comment peut-être vous avez essayé une des solutions que là vous avez montré qui a été pas la bonne, de voir toutes les choses qui ont été faits, le moment émotionnel au fond du goût, le conséquence, elle était vraiment au plus profond, ça vous c'était le plus difficile et ensuite le déclic, la nouvelle méthode. Ça, ça peut être fait plus ou moins clairement, mais en gros c'est une manière d'expliquer pourquoi maintenant vous avez changé votre vie, vous êtes à un autre niveau et vous êtes capable maintenant d'aider la personne à régler sa situation. C'est une structure assez classique et ensuite tous les éléments de crédibilité. Donc là, ça va être peut-être des chiffres si vous avez des chiffres à donner sur les résultats que vous arrivent à voir, les résultats, les témoignages, etc. Ensuite, on parlait sur une la section visualisation du succès, par exemple les rêves, donc là c'est faire visualiser la situation du foie que la méthode est suivie. Donc les résultats concrèrent que la personne ne va pouvoir avoir et surtout la partie sur en fait, faire visualiser les émotions et les sensations que la personne ne va avoir. Donc en fait, ce que le prospect souhaite ressentir et ce qu'il souhaite éviter. Donc là vraiment de mettre en avant ça et là toute la recherche va vous permettre de comprendre comment est-ce que la recherche en amont ou que vous avez fait dans la partie précédente, comment est-ce que le prospect voit sa situation et du coup comment est-ce que vous allez lui expliquer que une fois qu'il aura suivi votre programme et mis en application les conseils, il va être dans cette situation. Et finalement, la partie action, du coup là vous pouvez avoir une section sur le coup de l'inaction pour créer une forme d'urgence. Donc là, c'est d'expliquer pourquoi il faut agir aujourd'hui et ce que je disais précédemment, c'est une structure qui peut fonctionner. C'est leur demander où est-il vous, il y a un an, ce que vous avez déjà ce problème, parce que vous étiez déjà bloqués dans un cycle infernal de des régimes et de la part de poids et de d'être bloqués et vous seriez vous dans un an et en gros de faire comprendre la personne que si elle n'agit pas maintenant et qu'elle ne commence pas à changer les choses, elle sera au même point dans un an. Et finalement pour en te dire la question, dans la section question réponse et là vous allez t'accler les objections. Donc ça c'était pour la structure de l'arcnatatif. Donc avant de passer à l'étape suivante qui sera le début de la rédaction avec la préparation de votre plan, vous allez préparer votre agnatatif. Vous pouvez utiliser les étapes que vous êtes donné là et remplir les étapes avec les éléments qui vous semblent pertinent. Et une fois que vous avez fait cette agnatatif, une manière efficace de l'TC, c'est essayer de l'expliquer de tête à quelqu'un. Parce que si vous faites ça, vous allez remarquer deux choses. D'abord que les questions, les objections, les incompréhensions, donc ça c'est typiquement est-ce qu'il y a des trous dans votre logique de votre argumentaire? Est-ce qu'il y a des choses qui manquent, c'est des choses qui sont pas claires, est-ce que il y a des soldes logiques, est-ce que ce qui ne semble pas est justifié? Et est-ce que cette progression semble logique et mémorable? Donc y est, c'est que si vous êtes capable d'avoir un arc narratif que vous êtes capable de vous souvenir, que vous êtes capable de retransmettre à l'oral, et que votre ami est capable de retenir, vous savez que c'est quelque chose qui est logique et impactant que chaque étape, suit sur la suivante et qu'on se souvient de ce qui a été dit. Un petit peu comme un film, aussi un film à une histoire incohérente, du film et vous êtes parement carréable de raconter ce qui s'est passé, parce que c'est plein de trucs mais vous n'êtes pas exactement sûr de commencer à s'enchaîner. Enversement, un film qui a une structure bien conçu avec des étapes qui ont une conséquence sur la censure, vous êtes capable beaucoup facilement de retrouver le film de l'histoire. Et c'est un petit peu la même réflexion que vous allez avoir sur votre arc narratif. Y a-t-il des éléments qui sont ennuyeux, qui sont inutiles? Si vous retirez cet élément, est-ce que l'arc narratif fonctionne toujours la manière que un film, chaque scène devrait être nécessaire pour construire l'arc final du film? Si la scène de votre film, votre héros va faire un truc grandum dans un supermarché, qui n'a aucun impact sur l'histoire, qui nous dit rien, sur le personnage principal et qui n'a fait pas avancer l'histoire, cette scène devrait être retirée pour dynamiser le tout et peut-être remplacer par quelque chose qui rentre mieux dans la structure logique. Donc de la même manière, votre arc narratif parfois il est temps temps d'avoir un apparté d'avoir une digression sur quelque chose et on vous demande vraiment ce que cet élément-là est nécessaire et utile à ce moment-là. Vous pouvez le retirer et quand vous retirez un élément qui n'est pas nécessaire, vous allez toujours fortifier la progression générale, logique et émotionnelle du reste de l'arc narratif. Et donc bien sûr votre ami est-il capable de répéter les grandes links de votre arc narratif si les capables, c'est un excellent signe que vous avez un argument qui est logique et intuitif. Et cette étape, en fait, quand je travaille avec mes clients, elle se faisait automatiquement parce que je leur posais constamment des questions pour bien comprendre et c'était vraiment facile au final pour moi qu'elle ne pouvait pas le voir exterieur, c'est vraiment les temps mais là tu me parles de telles solutions et de telles manière de régler les problèmes. En revanche avant tu vas parler de ça dans les sources, je comprends pas trop le lien en fait, ça n'a pas directement de sens et juste par des petites questions comme ça, ça me suffisait à l'effier à réagir, voir les choses différemment et clarifier les choses. Par exemple quand il y avait des éléments super flû, je le demandais donc là par rapport à notre arc commentaire comment est-ce que cet élément vient appuyer le coeur de ton argument et souvent se rendez compte qu'en fait c'était pas le cas, je suis pas une idée qu'ils avaient qui semblait lié, donc on pouvait enlever ça et se rendre compte qu'en fait ça a clarifié les choses et c'est vraiment le point de vue extérieur qui va vous aider à voir est-ce que toutes les choses ont du sens.

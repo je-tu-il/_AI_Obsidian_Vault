@@ -1,0 +1,412 @@
+1
+00:00:00,000 --> 00:00:04,000
+Un hacker retire plus de 20 000 € en piratant un distributeur de billets.
+
+2
+00:00:04,000 --> 00:00:08,000
+Un hacker pirate les comptes de Maître Games dans la ligue et la Crim.
+
+3
+00:00:08,000 --> 00:00:13,000
+Un hacker a volé les informations de connexion de 50 millions de comptes Facebook.
+
+4
+00:00:13,000 --> 00:00:18,000
+Je vous passe la longue liste de publications dans les médias au sujet des hackers, mais j'aimerais
+
+5
+00:00:18,000 --> 00:00:22,000
+qu'on fasse vraiment le point sur les définitions avant de continuer.
+
+6
+00:00:22,000 --> 00:00:23,000
+Promis, ça ne sera pas long.
+
+7
+00:00:23,000 --> 00:00:26,000
+Le mot hacker est employé dans des définitions différentes.
+
+8
+00:00:26,000 --> 00:00:29,000
+Vous le savez peut être déjà, mais en fait, d'ou vient ce mot?
+
+9
+00:00:29,000 --> 00:00:34,000
+Et bien il vient du verbe anglais to hack, qui signifie découper quelque chose avec un outil, par
+
+10
+00:00:34,000 --> 00:00:37,000
+exemple découper de la végétation ou de la viande.
+
+11
+00:00:37,000 --> 00:00:42,000
+Si on fait l'analogie avec l'informatique, on peut découper des informations, c'est à dire des programmes,
+
+12
+00:00:42,000 --> 00:00:45,000
+des systèmes ou même des méthodologies en blocs logiques.
+
+13
+00:00:45,000 --> 00:00:51,000
+Une fois que l'on a découpé nos informations et qu'on les a étudiées, on peut les ré assembler et former
+
+14
+00:00:51,000 --> 00:00:53,000
+quelque chose de nouveau, de meilleur.
+
+15
+00:00:53,000 --> 00:00:58,000
+Pour cela, on peut retirer ce qui est inutile, modifier l'ordre de ré assemblage ou encore changer
+
+16
+00:00:58,000 --> 00:00:59,000
+les morceaux eux mêmes.
+
+17
+00:00:59,000 --> 00:01:02,000
+On peut donc au final détourner quelque chose de son but premier.
+
+18
+00:01:03,000 --> 00:01:08,000
+Si l'on passe à la sécurité informatique, on peut en fait détourner la protection d'un système et le
+
+19
+00:01:08,000 --> 00:01:14,000
+fait de détourner la protection d'un système nous permet d'entrer dans celui ci et ainsi de le pirater.
+
+20
+00:01:14,000 --> 00:01:16,000
+On arrive à la question du choix.
+
+21
+00:01:16,000 --> 00:01:20,000
+Soit on est malveillant et on profite pour voler des informations ou supprimer des données.
+
+22
+00:01:21,000 --> 00:01:27,000
+Soit on est bienveillant et on contribue à améliorer la sécurité du système en connaissant ses faiblesses.
+
+23
+00:01:28,000 --> 00:01:31,000
+Le terme hacker est un terme devenu marketing.
+
+24
+00:01:31,000 --> 00:01:36,000
+Il suscite une certaine curiosité, parfois une peur, tant il est associé au terme pirate informatique.
+
+25
+00:01:37,000 --> 00:01:41,000
+Bien qu'ayant depuis des années tenté de faire comprendre les différentes définitions et surtout les
+
+26
+00:01:41,000 --> 00:01:46,000
+vraies définitions, les communautés de hacking éthique ont justement été contraintes d'ajouter le mot
+
+27
+00:01:46,000 --> 00:01:49,000
+éthique pour préciser le but bienveillant de leur démarche.
+
+28
+00:01:50,000 --> 00:01:55,000
+Le hacker éthique connaît les mêmes méthodes et les mêmes outils que les pirates informatiques, mais
+
+29
+00:01:55,000 --> 00:01:58,000
+il s'en sert pour comprendre les stratégies malveillantes et s'en défendre.
+
+30
+00:01:58,000 --> 00:02:03,000
+Cela passe notamment par des tests d'intrusion en se mettant dans la peau de l'attaquant pour vérifier
+
+31
+00:02:03,000 --> 00:02:07,000
+la sécurité de son propre système ou de celui d'une entité coopérante.
+
+32
+00:02:08,000 --> 00:02:12,000
+Nous avons parlé de l'origine du terme avec le verbe to hack qui signifie découper quelque chose.
+
+33
+00:02:13,000 --> 00:02:18,000
+Et ainsi, le hacker n'est pas forcément lié à la sécurité informatique, même si c'est l'emploi le
+
+34
+00:02:18,000 --> 00:02:19,000
+plus populaire.
+
+35
+00:02:19,000 --> 00:02:24,000
+Un hacker peut également être un programmeur qui aura construit un hack, c'est à dire un bout de code
+
+36
+00:02:24,000 --> 00:02:28,000
+qui permet de créer ou de corriger quelque chose, alors qu'à la base ce n'était pas prévu.
+
+37
+00:02:29,000 --> 00:02:34,000
+Enfin, un hacker est aussi quelqu'un qui aura utilisé une tasse pour maximiser l'espace utilisé dans
+
+38
+00:02:34,000 --> 00:02:41,000
+un micro-onde et ainsi chauffer deux bol de céréales en même temps et en économisant temps et énergie.
+
+39
+00:02:41,000 --> 00:02:46,000
+Un hacker, si l'on fait abstraction de tout but qu'il cherche à atteindre, est un bricoleur, un bidouilleur.
+
+40
+00:02:47,000 --> 00:02:52,000
+Et forcément, pour être un bidouilleur, il faut connaître le fonctionnement des outils qu'on utilise
+
+41
+00:02:52,000 --> 00:02:55,000
+donc du système réseau ou programme que l'on a sous la main.
+
+42
+00:02:55,000 --> 00:03:00,000
+Le hacker informatique est donc passionné par ce domaine et va bidouiller pour construire quelque chose
+
+43
+00:03:00,000 --> 00:03:02,000
+de différent, d'utile, de meilleur.
+
+44
+00:03:03,000 --> 00:03:08,000
+Nous avons donc vu ce qu'est un hacker dans ses multiples définitions et nous allons plus particulièrement
+
+45
+00:03:08,000 --> 00:03:11,000
+nous intéresser aux grands types de hacker en sécurité informatique.
+
+46
+00:03:12,000 --> 00:03:16,000
+Il y a beaucoup de types différents qui sont d'ailleurs assez subjectifs.
+
+47
+00:03:16,000 --> 00:03:21,000
+On ne va donc pas allonger la vidéo avec une liste complète, mais on a trois types principaux, le
+
+48
+00:03:21,000 --> 00:03:26,000
+tout ressemblant à un bon vieux film de cowboy ou l'on a le bon, le méchant et les personnages secondaires.
+
+49
+00:03:27,000 --> 00:03:32,000
+Le héros de notre histoire, c'est le hacker au chapeau blanc, aussi appelé le hacker éthique, qui
+
+50
+00:03:32,000 --> 00:03:33,000
+est bienveillant.
+
+51
+00:03:33,000 --> 00:03:39,000
+Vous l'aurez deviné, il agit dans la légalité parfaite et cherche à se protéger ou à protéger d'autres
+
+52
+00:03:39,000 --> 00:03:39,000
+personnes.
+
+53
+00:03:40,000 --> 00:03:42,000
+C'est celui ci qu'on cherchera à devenir à travers ce cours.
+
+54
+00:03:43,000 --> 00:03:49,000
+À l'inverse du hacker au chapeau blanc, on a le hacker au chapeau noir que l'on devrait appeler le
+
+55
+00:03:49,000 --> 00:03:51,000
+pirate informatique ou encore le cracker.
+
+56
+00:03:51,000 --> 00:03:53,000
+C'est surtout utilisé en anglais.
+
+57
+00:03:53,000 --> 00:03:59,000
+Ce dernier agit dans des buts personnels, principalement pour voler des données ou de l'argent et pour
+
+58
+00:03:59,000 --> 00:04:00,000
+nuire à autrui.
+
+59
+00:04:01,000 --> 00:04:05,000
+On a un troisième type, assez populaire, qui est le hacker au chapeau gris, dont les intentions,
+
+60
+00:04:05,000 --> 00:04:07,000
+comme vous vous en doutez, sont un peu plus mitigées.
+
+61
+00:04:08,000 --> 00:04:12,000
+Il va par exemple pirater un site web s'il estime qu'il fait du tort à autrui.
+
+62
+00:04:12,000 --> 00:04:16,000
+Il cherche donc à rétablir une sorte de justice ou sa propre justice.
+
+63
+00:04:16,000 --> 00:04:20,000
+Mais du point de vue de la loi, ces actions ne sont pas plus légales, même si l'on peut juger certaines
+
+64
+00:04:20,000 --> 00:04:22,000
+actions moralement correctes.
+
+65
+00:04:22,000 --> 00:04:27,000
+L'autre façon d'agir pour un chapeau gris est de rechercher des failles dans des sites ou systèmes sans
+
+66
+00:04:27,000 --> 00:04:31,000
+autorisation, puis d'alerter les responsables pour leur signaler le problème.
+
+67
+00:04:32,000 --> 00:04:37,000
+Là encore, l'intention est louable, mais ce n'est pas légal car il n'a pas obtenu d'autorisation au
+
+68
+00:04:37,000 --> 00:04:38,000
+préalable.
+
+69
+00:04:38,000 --> 00:04:41,000
+Et c'est justement à ce niveau que ça pose problème.
+
+70
+00:04:41,000 --> 00:04:45,000
+Le hacker éthique, lui, va demander une autorisation avant toute démarche.
+
+71
+00:04:47,000 --> 00:04:52,000
+On a un sous type de hackers au chapeau gris que l'on appelle les hacktivistes avec un H.
+
+72
+00:04:53,000 --> 00:04:58,000
+Ils agissent souvent dans un but politique pour défendre une cause ou manifester contre quelque chose.
+
+73
+00:04:58,000 --> 00:05:03,000
+Ils vont donc mettre hors ligne des sites web ou lancer diverses cyberattaques pour se faire entendre.
+
+74
+00:05:04,000 --> 00:05:11,000
+Enfin, et il y a assez incommodant d'en parler, il existe un autre type de pirate informatique.
+
+75
+00:05:11,000 --> 00:05:16,000
+Il s'agit littéralement des gamins qui utilisent les scripts, les scripts qui disent en anglais, qui
+
+76
+00:05:16,000 --> 00:05:21,000
+sont des individus souvent jeunes et peu expérimentés, qui vont télécharger des programmes tout faits
+
+77
+00:05:21,000 --> 00:05:26,000
+et vont les utiliser sans prendre leurs responsabilités ni même en sachant les risques encourus.
+
+78
+00:05:27,000 --> 00:05:32,000
+Lorsqu'ils pirate auront des personnes ou des systèmes, les programmes ne leur sont même pas destinés.
+
+79
+00:05:32,000 --> 00:05:36,000
+Mais ces personnes sont motivées par un gain personnel et bien que rejetées par les communautés de hacking
+
+80
+00:05:36,000 --> 00:05:41,000
+éthique, elles sont souvent celles à l'origine des petits piratages entre particuliers.
+
+81
+00:05:41,000 --> 00:05:46,000
+Petit, entre guillemets, elles sont également les cibles elles mêmes d'autres pirates, étant donné
+
+82
+00:05:46,000 --> 00:05:47,000
+leur manque de connaissances sur le sujet.
+
+83
+00:05:48,000 --> 00:05:51,000
+Elles lisent un tutoriel, télécharge un programme et appliquent sans connaissance de cause.
+
+84
+00:05:52,000 --> 00:05:54,000
+Et bien sûr, sans prendre de responsabilités.
+
+85
+00:05:54,000 --> 00:05:59,000
+On a un autre type qui était populaire au début du hacking, dans les années 1970.
+
+86
+00:05:59,000 --> 00:06:00,000
+Qui sont les traqueurs?
+
+87
+00:06:01,000 --> 00:06:03,000
+De la contraction entre faune et freak.
+
+88
+00:06:03,000 --> 00:06:05,000
+Téléphone est marginal en français.
+
+89
+00:06:05,000 --> 00:06:11,000
+Ce sont des personnes qui pirater les lignes téléphoniques de façon à téléphoner sans payer ou de façon
+
+90
+00:06:11,000 --> 00:06:13,000
+à accéder à des fonctionnalités en temps normal bloqué.
+
+91
+00:06:14,000 --> 00:06:18,000
+Vous remarquez que j'emploie moi même le mot hacker pour définir tous ces termes.
+
+92
+00:06:18,000 --> 00:06:22,000
+Je ne devrais pas le faire, mais ceux ci sont tellement utilisés que je me suis permis de le faire
+
+93
+00:06:22,000 --> 00:06:23,000
+aussi.
+
+94
+00:06:23,000 --> 00:06:27,000
+Je vous passe également, comme je le disais au début de la vidéo, les autres types de hacker comme
+
+95
+00:06:27,000 --> 00:06:33,000
+le spy hacker qui serait un employé d'une entreprise payée par une autre entreprise pour espionner des
+
+96
+00:06:33,000 --> 00:06:36,000
+données, pour apporter des informations confidentielles.
+
+97
+00:06:36,000 --> 00:06:41,000
+Et on parle également de South Side Hacker, le hacker qui se suicide littéralement, c'est celui qui
+
+98
+00:06:41,000 --> 00:06:43,000
+s'en moque totalement des conséquences.
+
+99
+00:06:43,000 --> 00:06:47,000
+Il va faire un gros piratage quitte à prendre de la prison, mais il aura fait la une des journaux ou
+
+100
+00:06:47,000 --> 00:06:49,000
+il aura atteint son objectif.
+
+101
+00:06:50,000 --> 00:06:54,000
+Voilà, je pense que vous avez à présent bien cerner les définitions, du moins les définitions principales
+
+102
+00:06:54,000 --> 00:06:57,000
+hacker au chapeau blanc, hacker au chapeau noir.
+
+103
+00:06:57,000 --> 00:06:59,000
+Et je ne vous embête donc plus avec.
+

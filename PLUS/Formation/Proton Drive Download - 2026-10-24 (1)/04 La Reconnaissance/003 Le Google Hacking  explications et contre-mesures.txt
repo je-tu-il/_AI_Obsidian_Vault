@@ -1,0 +1,231 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 003 Le Google Hacking  explications et contre-mesures.mp4
+# Généré le : 2026-10-26 16:44:29 via Faster-Whisper (base)
+# Durée audio : 11:39 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Alors non, nous n'allons pas voir dans cette vidéo comment apprendre à utiliser Google.
+[00:04 -> 00:09] Quoi que nous allons voir comment utiliser Google de façon beaucoup plus précise
+[00:09 -> 00:17] dans le cadre du hacking éthique pour trouver des informations spécifiques sur une cible donnée.
+[00:17 -> 00:23] En effet, Google en tant que tel, nous ne montrez pas ici qu'il propose des fonctionnalités avancées.
+[00:23 -> 00:26] Et nous allons voir comment cela fonctionne dans cette vidéo.
+[00:26 -> 00:32] En commençant par introduire le fait que Google propose des termes de recherche spécifiques,
+[00:32 -> 00:37] permettant par exemple de retirer des mots clés de la recherche,
+[00:37 -> 00:43] de rechercher des expressions dans des urluniquement, dans des corps de page, etc.
+[00:43 -> 00:48] Un exemple classique, c'est si j'entre les double guillemets comme ceci
+[00:48 -> 00:50] et qu'un intérieur, je mets une expression.
+[00:50 -> 00:53] Par exemple, le blog du hacker.
+[00:53 -> 01:02] Là Google me fournie un résultat qui est finalement assez similaire à celui qu'on aurait si on avait tapé le blog du hacker en tant que tel.
+[01:02 -> 01:06] Mais si maintenant je cherche un mot très spécifique
+[01:06 -> 01:10] et que je veux uniquement ce mot là exactement comment je l'écris,
+[01:10 -> 01:14] je pourrais faire ce type de recherche.
+[01:14 -> 01:16] On va voir un exemple plus complet tout de suite.
+[01:16 -> 01:22] Je peux également faire tirer et attacher au tirer un mot une expression que je souhaite retirer.
+[01:22 -> 01:24] Je ne veux donc pas d'information là-dessus.
+[01:24 -> 01:27] Donc si je reprend le blog du hacker par exemple ici,
+[01:27 -> 01:30] alors est-ce que j'avais un résultat, par exemple ici,
+[01:30 -> 01:32] j'avais des résultats de Facebook, Instagram, etc.
+[01:32 -> 01:39] Je veux dire tirer Facebook, tirer Instagram, tirer X,
+[01:39 -> 01:42] et également faisons tirer YouTube.
+[01:42 -> 01:44] Si je refais la recherche et qu'il y a regarder,
+[01:44 -> 01:47] j'ai littéralement filtré mes résultats
+[01:47 -> 01:50] ou directement, on ne voit plus ici les réseaux sociaux,
+[01:50 -> 01:55] j'ai réussi à préciser ma recherche.
+[01:55 -> 01:59] Alors, on va voir des exemples de tous ces différents mots-clés dans un instant.
+[01:59 -> 02:02] Ce que je voulais vous montrer à présent par rapport à la sécurité,
+[02:02 -> 02:04] c'est que l'on peut faire des recherches comme ceci.
+[02:04 -> 02:06] Cite 2 points.
+[02:06 -> 02:08] Donc là, on précise carrément dans Google,
+[02:08 -> 02:12] on lui dit, je veux le site seulement le blog du hacker.fr.
+[02:12 -> 02:16] On met un espace et on dit in title sous entendu en français.
+[02:16 -> 02:20] Dans le titre, 2 points index of.
+[02:20 -> 02:22] Je veux donc seulement le site le blog du hacker.
+[02:22 -> 02:24] Et là, où il y a dans le titre index of.
+[02:24 -> 02:28] Regardez le premier résultat qui s'affiche et qui ne se serait pas affiché
+[02:28 -> 02:30] en faisant une recherche simple le blog du hacker,
+[02:30 -> 02:32] même si j'avais fait mon tirer Facebook, etc.
+[02:32 -> 02:37] L'agir une page soit disant interdite qui s'affiche.
+[02:37 -> 02:41] Et lorsque je clique dessus, je tombe sur un affichage,
+[02:41 -> 02:44] des dossiers, des sous dossiers et des fichiers
+[02:44 -> 02:47] qui se trouvent dans mon dossier interdit.
+[02:47 -> 02:50] Car oui, du côté du web master,
+[02:50 -> 02:52] de là où on héberge le site web,
+[02:52 -> 02:54] ceci est un dossier.
+[02:54 -> 02:57] Et c'est un dossier qui n'est pas des faux,
+[02:57 -> 03:00] pas forcément toujours sécurisé,
+[03:00 -> 03:04] au sens où l'affichage est autorisé de tout ce qu'il y a dans ce dossier.
+[03:04 -> 03:08] Et donc on pourrait très bien imaginer que l'accès n'est pas supposé
+[03:08 -> 03:11] être autorisé parce qu'il est inconnue au public,
+[03:11 -> 03:15] au sens où, si je n'avais pas mis un seul lien vers interdit,
+[03:15 -> 03:19] il n'y aurait pas en théorie de façon de trouver ce dossier.
+[03:19 -> 03:22] Seulement c'est là qu'en train de jouer la recherche Google,
+[03:22 -> 03:25] parce que celle-ci on ne peut pas m'étendre chercher des index of,
+[03:25 -> 03:28] qui s'affiche automatiquement comme ce site dans le titre,
+[03:28 -> 03:33] lorsque justement des dossiers sont répertourillés sur un site.
+[03:33 -> 03:38] Et bien là, j'arrive à trouver les documents sans aucune référence
+[03:38 -> 03:41] encore une fois par rapport à un site web,
+[03:41 -> 03:44] ou sans jamais de mes avoir publiés ou que ce soit.
+[03:44 -> 03:47] Et à ce sujet, il y a un blogueur Bluetooth
+[03:47 -> 03:51] qui a été condamné quelques années en faisant ce type de recherche Google,
+[03:51 -> 03:54] en fin de compte, et en trouvant des données de santé sensible,
+[03:54 -> 03:57] qui l'a téléchargé, il a indiqué qu'il avait fait ceci,
+[03:57 -> 04:00] et il a été donc condamné par rapport à ça.
+[04:00 -> 04:02] Ceci pour dire, remarque importante,
+[04:02 -> 04:06] que vous avez le droit de faire des recherches comme ceci sur Google,
+[04:06 -> 04:08] ceci sur Google, c'est pas le souci,
+[04:08 -> 04:13] mais évidemment sans avoir eu l'autogisation explicite d'accéder ensuite
+[04:13 -> 04:15] aux dossiers de les sauvegarder, etc.
+[04:15 -> 04:18] Et bien là, il peut y avoir des problèmes légaux.
+[04:18 -> 04:20] Donc vraiment, faites attention avec ce que vous faites,
+[04:20 -> 04:23] si ce n'est pas encore une fois autorisé.
+[04:23 -> 04:25] Donc là, c'est vraiment pour l'exemple ici,
+[04:25 -> 04:29] que cette page-là est bien normalement le webmaster devrait faire attention
+[04:29 -> 04:32] et ne devrait pas afficher ce type de contenu.
+[04:32 -> 04:35] Ceci est en dit, Jean-Margis va présenter à la fameuse partie de Google,
+[04:35 -> 04:37] qui est Advanced Search.
+[04:37 -> 04:39] Regardez, je suis bien sur Google.fr,
+[04:39 -> 04:41] et j'ai un nouveau formulaire,
+[04:41 -> 04:43] beaucoup plus précis que ceux qui ont connaît tous,
+[04:43 -> 04:46] qui me permet ici de chercher des expressions spécifiques
+[04:46 -> 04:49] de filtrer les choses et bien d'autres.
+[04:49 -> 04:52] On nous montre par exemple ici, c'est ce que je vous ai montré,
+[04:52 -> 04:56] l'expression exacte, il nous dit, entre guillemets, terriers.
+[04:56 -> 04:57] Donc ici, on pourrait taper terriers,
+[04:57 -> 04:59] ça aurait fait la recherche là également.
+[04:59 -> 05:01] J'ai voulu montrer un autre exemple tout de suite.
+[05:01 -> 05:03] Ici, on avait le tirer.
+[05:03 -> 05:06] Vous voyez que si on veut retirer une phrase par exemple,
+[05:06 -> 05:08] bien la même entre guillemets,
+[05:08 -> 05:11] parce que sinon, par défaut, c'est un seul mot qui est retiré.
+[05:11 -> 05:13] Un seul mot, tirer le mot,
+[05:13 -> 05:17] deux mots ou plus tirés guillemets et l'expression entre.
+[05:17 -> 05:20] On peut aussi chercher des nombreux compris entre X et Y.
+[05:20 -> 05:24] Ici, on vous dit par exemple quelque chose qui a entre 10 et 35 kilos,
+[05:24 -> 05:26] et je peux aller encore plus loin.
+[05:26 -> 05:27] Ici, je peux chercher par langue.
+[05:27 -> 05:30] Je peux donc le dire que je veux uniquement dire résultat en anglais,
+[05:30 -> 05:33] en billet l'oruse peu importe, je peux à nouveau cibler.
+[05:33 -> 05:35] Là, je peux chercher un site précis.
+[05:35 -> 05:36] C'est là où j'avais fait l'exemple,
+[05:36 -> 05:38] où j'ai mis le blog du accueur.fr,
+[05:38 -> 05:41] si je fais recherche avancée pour faire un exemple,
+[05:41 -> 05:43] il m'aimait site de point.
+[05:43 -> 05:45] Donc ça, en fait, ce page-là,
+[05:45 -> 05:50] parmi littéralement, de voir les différents thermes de recherche
+[05:50 -> 05:54] qu'il est possible d'entrer en les entrant dans le formulaire ici.
+[05:54 -> 05:57] Donc c'est pas obligatoire d'utiliser ce site une fois qu'on connaît les différents thermes.
+[05:57 -> 05:59] Et là, vous avez de nouveau.
+[05:59 -> 06:02] Je peux chercher le terme là où il apparaît dans le titre de la page,
+[06:02 -> 06:04] le texte, dans l'URL, pourquoi pas.
+[06:04 -> 06:08] Là, je peux dire par exemple, je veux le site le blog du accueur.fr.
+[06:08 -> 06:10] Je le dis dans l'URL de la page.
+[06:10 -> 06:13] Je veux chercher un terme précis par exemple,
+[06:13 -> 06:16] des stonvpn, aucun démo suivant.
+[06:16 -> 06:18] Je peux dire que je veux retirer,
+[06:18 -> 06:20] je ne vais pas faire l'exemple jusqu'au bout.
+[06:20 -> 06:22] On va déjà voir ce que ça donne comme ceci.
+[06:22 -> 06:24] Ça y est, vous pense que je suis déjà un robot.
+[06:24 -> 06:25] Je vais activer le capcha.
+[06:25 -> 06:27] Et là, regardez, il a mis au linux RL.
+[06:27 -> 06:29] Bon, j'ai ici les serrnes espaces.
+[06:29 -> 06:30] C'est pas bien grave.
+[06:30 -> 06:34] Il me dit que dans l'URL là, par exemple,
+[06:34 -> 06:37] il y a VPN en FSC, l'URL mit sur les VPN,
+[06:37 -> 06:39] ici top 5 VPN, etc.
+[06:39 -> 06:43] Et donc tous ces résultats sont seulement le site le blog du accueur
+[06:43 -> 06:46] puisque c'est celui que j'ai demandé et sont seulement aussi
+[06:46 -> 06:48] ceux dont l'URL contient VPN.
+[06:48 -> 06:50] Et là, livra-moi de rajouter tirer.
+[06:50 -> 06:52] Qu'est-ce que je pourrais enverd ici par exemple,
+[06:52 -> 06:56] mit, je dis en lève-moi le mot climite et voyez que le lien disparait.
+[06:56 -> 06:59] Et c'est que c'est que ça a été littéralement filtré, mais résultat.
+[06:59 -> 07:03] Alors, juste si je retourne sur la partie ici,
+[07:03 -> 07:06] je vous donne le lien quand ça vous pouvez faire vos propres tests,
+[07:06 -> 07:08] il y a vraiment beaucoup de choses qu'on peut chercher comme ceci.
+[07:08 -> 07:10] Et pour aller encore un petit peu plus loin,
+[07:10 -> 07:13] je vais introduire du côté Aking Ethic,
+[07:13 -> 07:16] le Google Aking Database.
+[07:16 -> 07:18] Qu'est-ce que c'est que ce site-là?
+[07:18 -> 07:20] Et bien, c'est tout simplement un endroit qui réperterie
+[07:20 -> 07:23] tous ces différents dorks Google,
+[07:23 -> 07:25] qui n'est pas l'ici d'HDRK,
+[07:25 -> 07:28] car on voit que ce sont des termes si vous voulez de recherche,
+[07:28 -> 07:32] mais précisément l'ensemble là, on l'appelle également,
+[07:32 -> 07:34] point de vue Aking, un dork.
+[07:34 -> 07:38] C'est-à-dire une termes de recherche spécifique,
+[07:38 -> 07:40] qui lui permet de trouver des informations très spécifiques.
+[07:40 -> 07:44] Vous voyez que les personnes ont tiré partie du Intel, par exemple ici.
+[07:44 -> 07:48] Il a mis entre guillemets pour rechercher précisément dans le titre,
+[07:48 -> 07:52] un soit-gurt-t-rp-hp et il nous dit ensuite ce que c'est.
+[07:52 -> 07:56] Alors on peut cliquer dessus, d'ailleurs, pour avoir l'information sur l'auteur,
+[07:56 -> 07:59] la date de publication, la description, finalement, de ce dork.
+[07:59 -> 08:03] Là, bon, ici on ne peut être pas trop aidé.
+[08:03 -> 08:06] Je vais essayer de le chercher sur Google pour voir ce que ça donne,
+[08:06 -> 08:10] Intel, ici il trouve des choses effectivement avec GitHub.
+[08:10 -> 08:12] Là, par amance, c'est un site qui est réciblé.
+[08:12 -> 08:17] Vous voyez que l'affichage-là n'est pas supposé être normal au sens où,
+[08:17 -> 08:21] c'est probablement le webmaster qui a oublié quelque chose
+[08:21 -> 08:24] et elle des informations qui fuite ici.
+[08:24 -> 08:27] Donc si je fais un clic pour voir ce dont il s'agit,
+[08:27 -> 08:30] bien regardez, je retrouve mon index of et ici apparemment,
+[08:30 -> 08:32] j'ai des documents sensibles.
+[08:32 -> 08:35] Encore une fois, je ne vais pas cliquer dessus, je ne vais pas aller plus loin,
+[08:35 -> 08:38] puisque je n'ai pas l'autoguisation ici et je vous encourage à faire de même
+[08:38 -> 08:40] si vous essayez ces différentes choses.
+[08:40 -> 08:44] Je reviens rapidement ici, la voyez regarder un exemple typique,
+[08:44 -> 08:45] PHP fatal error.
+[08:45 -> 08:49] Qu'est-ce qui m'empêche de mettre entre guillemets votre mode passe et deux points,
+[08:49 -> 08:52] où il y a une erreur, deux points.
+[08:52 -> 08:56] Je vais normalement, en toute logique, trouver tous les sites qui affichent une erreur
+[08:56 -> 08:58] ou tous les sites qui affichent un mode passe.
+[08:58 -> 09:03] Et il y a ajoutes extension, donc l'extension du fichier log.
+[09:03 -> 09:06] Par exemple, un fichier point log ou un fichier point aïste.
+[09:06 -> 09:08] Alors on va aussi aller dans celle-ci.
+[09:08 -> 09:13] Par aïe, je vais faire une recherche oui comme cela à recherche Google.
+[09:13 -> 09:15] Et qu'est-ce qu'on a ici un PHP error,
+[09:15 -> 09:17] où on voit presque littéralement dans Google.
+[09:17 -> 09:21] Le code en question, la ligne en question qui a eu une erreur,
+[09:21 -> 09:24] là on retrouve un autre, une erreur avec ceci, là aussi, là aussi.
+[09:24 -> 09:29] Vous voyez qu'il y a énormément de sites qui ont des erreurs en ce moment-même
+[09:29 -> 09:33] et connaît portes qui dans le monde peut trouver et peut exploiter.
+[09:33 -> 09:37] C'est là le problème de notre fameuse recherche avancée sur Google.
+[09:37 -> 09:40] Et c'est là le problème, comme on l'a dit ici, du répertoire,
+[09:40 -> 09:43] qui est affiché publiquement sans le savoir.
+[09:43 -> 09:46] Donc ça c'est un point extrêmement grave finalement,
+[09:46 -> 09:51] qui fait partie d'état de la reconnaissance et qu'il nous faut nous absolument coagiger.
+[09:51 -> 09:53] On peut d'une part essayer sur notre propre site,
+[09:53 -> 09:55] si il y a des choses qui fuient comme ceci,
+[09:55 -> 09:59] ou en tout cas essayer de se rendre sur le serveur en question,
+[09:59 -> 10:02] que l'on maîtrise et de coagiger tout ceci.
+[10:02 -> 10:05] On va voir ça dans l'une des vidéos suivantes.
+[10:05 -> 10:09] En tout cas, j'espère que ça vous a permis ici de bien voir concrètement en pratique
+[10:09 -> 10:11] comment tout cela fonctionne.
+[10:11 -> 10:14] Un dernier point sur l'image inversée puisqu'on parle de Google,
+[10:14 -> 10:20] Google permet effectivement d'entrer également sur image avec un S.google.fr.
+[10:20 -> 10:24] Des images et de trouver des sites des pages web,
+[10:24 -> 10:29] peu importe qui sont liés à cette image, surtout où les sites en question
+[10:29 -> 10:31] qui ont partagé cette image.
+[10:31 -> 10:35] Essayons par exemple d'importer un certain logo qui vous dit peut-être quelque chose
+[10:35 -> 10:38] et regarder ce que donne l'image inversée de Google.
+[10:38 -> 10:42] Il va trouver un lien vers un YouTube, le blog du hacker à priori,
+[10:42 -> 10:46] et d'autres choses où Google vous voyez qu'il y a détecté,
+[10:46 -> 10:48] sans doute avec l'intelligence artificielle,
+[10:48 -> 10:50] un certain cowboy avec un chapeau.
+[10:50 -> 10:53] On retrouve ici beaucoup de résultats similaires et en tout premier,
+[10:53 -> 10:55] on retrouve le logo du site.
+[10:55 -> 10:58] Par exemple, le plus pertinent du monde ici,
+[10:58 -> 11:03] mais pour vous montrer que à partir d'une image Google c aussi aujourd'hui repéré
+[11:03 -> 11:07] directement des liens des sites qui sont liés à cette image.
+[11:07 -> 11:10] On peut littéralement rechercher une partie de l'image,
+[11:10 -> 11:14] si je le souhaite, par exemple, laisser plutôt sur le visage ici pour voir ce que ça donne.
+[11:14 -> 11:17] Et vous voyez qu'il a récupéré cette fois-ci des visages et j'ai toujours
+[11:17 -> 11:22] le blog en question qui s'affiche, en tout cas avec des liens liés,
+[11:22 -> 11:24] dans les premiers résultats.
+[11:24 -> 11:27] Voilà donc pour toute cette introduction par rapport au Google à King,
+[11:27 -> 11:32] qui est finalement une des meilleures armes des pirates lors de la phase de la reconnaissance,
+[11:32 -> 11:36] et donc encore une fois une princip qui nous doit nous faire tilt,
+[11:36 -> 11:39] et on contre le calendioire se protéger.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors non, nous n'allons pas voir dans cette vidéo comment apprendre à utiliser Google. Quoi que nous allons voir comment utiliser Google de façon beaucoup plus précise dans le cadre du hacking éthique pour trouver des informations spécifiques sur une cible donnée. En effet, Google en tant que tel, nous ne montrez pas ici qu'il propose des fonctionnalités avancées. Et nous allons voir comment cela fonctionne dans cette vidéo. En commençant par introduire le fait que Google propose des termes de recherche spécifiques, permettant par exemple de retirer des mots clés de la recherche, de rechercher des expressions dans des urluniquement, dans des corps de page, etc. Un exemple classique, c'est si j'entre les double guillemets comme ceci et qu'un intérieur, je mets une expression. Par exemple, le blog du hacker. Là Google me fournie un résultat qui est finalement assez similaire à celui qu'on aurait si on avait tapé le blog du hacker en tant que tel. Mais si maintenant je cherche un mot très spécifique et que je veux uniquement ce mot là exactement comment je l'écris, je pourrais faire ce type de recherche. On va voir un exemple plus complet tout de suite. Je peux également faire tirer et attacher au tirer un mot une expression que je souhaite retirer. Je ne veux donc pas d'information là-dessus. Donc si je reprend le blog du hacker par exemple ici, alors est-ce que j'avais un résultat, par exemple ici, j'avais des résultats de Facebook, Instagram, etc. Je veux dire tirer Facebook, tirer Instagram, tirer X, et également faisons tirer YouTube. Si je refais la recherche et qu'il y a regarder, j'ai littéralement filtré mes résultats ou directement, on ne voit plus ici les réseaux sociaux, j'ai réussi à préciser ma recherche. Alors, on va voir des exemples de tous ces différents mots-clés dans un instant. Ce que je voulais vous montrer à présent par rapport à la sécurité, c'est que l'on peut faire des recherches comme ceci. Cite 2 points. Donc là, on précise carrément dans Google, on lui dit, je veux le site seulement le blog du hacker.fr. On met un espace et on dit in title sous entendu en français. Dans le titre, 2 points index of. Je veux donc seulement le site le blog du hacker. Et là, où il y a dans le titre index of. Regardez le premier résultat qui s'affiche et qui ne se serait pas affiché en faisant une recherche simple le blog du hacker, même si j'avais fait mon tirer Facebook, etc. L'agir une page soit disant interdite qui s'affiche. Et lorsque je clique dessus, je tombe sur un affichage, des dossiers, des sous dossiers et des fichiers qui se trouvent dans mon dossier interdit. Car oui, du côté du web master, de là où on héberge le site web, ceci est un dossier. Et c'est un dossier qui n'est pas des faux, pas forcément toujours sécurisé, au sens où l'affichage est autorisé de tout ce qu'il y a dans ce dossier. Et donc on pourrait très bien imaginer que l'accès n'est pas supposé être autorisé parce qu'il est inconnue au public, au sens où, si je n'avais pas mis un seul lien vers interdit, il n'y aurait pas en théorie de façon de trouver ce dossier. Seulement c'est là qu'en train de jouer la recherche Google, parce que celle-ci on ne peut pas m'étendre chercher des index of, qui s'affiche automatiquement comme ce site dans le titre, lorsque justement des dossiers sont répertourillés sur un site. Et bien là, j'arrive à trouver les documents sans aucune référence encore une fois par rapport à un site web, ou sans jamais de mes avoir publiés ou que ce soit. Et à ce sujet, il y a un blogueur Bluetooth qui a été condamné quelques années en faisant ce type de recherche Google, en fin de compte, et en trouvant des données de santé sensible, qui l'a téléchargé, il a indiqué qu'il avait fait ceci, et il a été donc condamné par rapport à ça. Ceci pour dire, remarque importante, que vous avez le droit de faire des recherches comme ceci sur Google, ceci sur Google, c'est pas le souci, mais évidemment sans avoir eu l'autogisation explicite d'accéder ensuite aux dossiers de les sauvegarder, etc. Et bien là, il peut y avoir des problèmes légaux. Donc vraiment, faites attention avec ce que vous faites, si ce n'est pas encore une fois autorisé. Donc là, c'est vraiment pour l'exemple ici, que cette page-là est bien normalement le webmaster devrait faire attention et ne devrait pas afficher ce type de contenu. Ceci est en dit, Jean-Margis va présenter à la fameuse partie de Google, qui est Advanced Search. Regardez, je suis bien sur Google.fr, et j'ai un nouveau formulaire, beaucoup plus précis que ceux qui ont connaît tous, qui me permet ici de chercher des expressions spécifiques de filtrer les choses et bien d'autres. On nous montre par exemple ici, c'est ce que je vous ai montré, l'expression exacte, il nous dit, entre guillemets, terriers. Donc ici, on pourrait taper terriers, ça aurait fait la recherche là également. J'ai voulu montrer un autre exemple tout de suite. Ici, on avait le tirer. Vous voyez que si on veut retirer une phrase par exemple, bien la même entre guillemets, parce que sinon, par défaut, c'est un seul mot qui est retiré. Un seul mot, tirer le mot, deux mots ou plus tirés guillemets et l'expression entre. On peut aussi chercher des nombreux compris entre X et Y. Ici, on vous dit par exemple quelque chose qui a entre 10 et 35 kilos, et je peux aller encore plus loin. Ici, je peux chercher par langue. Je peux donc le dire que je veux uniquement dire résultat en anglais, en billet l'oruse peu importe, je peux à nouveau cibler. Là, je peux chercher un site précis. C'est là où j'avais fait l'exemple, où j'ai mis le blog du accueur.fr, si je fais recherche avancée pour faire un exemple, il m'aimait site de point. Donc ça, en fait, ce page-là, parmi littéralement, de voir les différents thermes de recherche qu'il est possible d'entrer en les entrant dans le formulaire ici. Donc c'est pas obligatoire d'utiliser ce site une fois qu'on connaît les différents thermes. Et là, vous avez de nouveau. Je peux chercher le terme là où il apparaît dans le titre de la page, le texte, dans l'URL, pourquoi pas. Là, je peux dire par exemple, je veux le site le blog du accueur.fr. Je le dis dans l'URL de la page. Je veux chercher un terme précis par exemple, des stonvpn, aucun démo suivant. Je peux dire que je veux retirer, je ne vais pas faire l'exemple jusqu'au bout. On va déjà voir ce que ça donne comme ceci. Ça y est, vous pense que je suis déjà un robot. Je vais activer le capcha. Et là, regardez, il a mis au linux RL. Bon, j'ai ici les serrnes espaces. C'est pas bien grave. Il me dit que dans l'URL là, par exemple, il y a VPN en FSC, l'URL mit sur les VPN, ici top 5 VPN, etc. Et donc tous ces résultats sont seulement le site le blog du accueur puisque c'est celui que j'ai demandé et sont seulement aussi ceux dont l'URL contient VPN. Et là, livra-moi de rajouter tirer. Qu'est-ce que je pourrais enverd ici par exemple, mit, je dis en lève-moi le mot climite et voyez que le lien disparait. Et c'est que c'est que ça a été littéralement filtré, mais résultat. Alors, juste si je retourne sur la partie ici, je vous donne le lien quand ça vous pouvez faire vos propres tests, il y a vraiment beaucoup de choses qu'on peut chercher comme ceci. Et pour aller encore un petit peu plus loin, je vais introduire du côté Aking Ethic, le Google Aking Database. Qu'est-ce que c'est que ce site-là? Et bien, c'est tout simplement un endroit qui réperterie tous ces différents dorks Google, qui n'est pas l'ici d'HDRK, car on voit que ce sont des termes si vous voulez de recherche, mais précisément l'ensemble là, on l'appelle également, point de vue Aking, un dork. C'est-à-dire une termes de recherche spécifique, qui lui permet de trouver des informations très spécifiques. Vous voyez que les personnes ont tiré partie du Intel, par exemple ici. Il a mis entre guillemets pour rechercher précisément dans le titre, un soit-gurt-t-rp-hp et il nous dit ensuite ce que c'est. Alors on peut cliquer dessus, d'ailleurs, pour avoir l'information sur l'auteur, la date de publication, la description, finalement, de ce dork. Là, bon, ici on ne peut être pas trop aidé. Je vais essayer de le chercher sur Google pour voir ce que ça donne, Intel, ici il trouve des choses effectivement avec GitHub. Là, par amance, c'est un site qui est réciblé. Vous voyez que l'affichage-là n'est pas supposé être normal au sens où, c'est probablement le webmaster qui a oublié quelque chose et elle des informations qui fuite ici. Donc si je fais un clic pour voir ce dont il s'agit, bien regardez, je retrouve mon index of et ici apparemment, j'ai des documents sensibles. Encore une fois, je ne vais pas cliquer dessus, je ne vais pas aller plus loin, puisque je n'ai pas l'autoguisation ici et je vous encourage à faire de même si vous essayez ces différentes choses. Je reviens rapidement ici, la voyez regarder un exemple typique, PHP fatal error. Qu'est-ce qui m'empêche de mettre entre guillemets votre mode passe et deux points, où il y a une erreur, deux points. Je vais normalement, en toute logique, trouver tous les sites qui affichent une erreur ou tous les sites qui affichent un mode passe. Et il y a ajoutes extension, donc l'extension du fichier log. Par exemple, un fichier point log ou un fichier point aïste. Alors on va aussi aller dans celle-ci. Par aïe, je vais faire une recherche oui comme cela à recherche Google. Et qu'est-ce qu'on a ici un PHP error, où on voit presque littéralement dans Google. Le code en question, la ligne en question qui a eu une erreur, là on retrouve un autre, une erreur avec ceci, là aussi, là aussi. Vous voyez qu'il y a énormément de sites qui ont des erreurs en ce moment-même et connaît portes qui dans le monde peut trouver et peut exploiter. C'est là le problème de notre fameuse recherche avancée sur Google. Et c'est là le problème, comme on l'a dit ici, du répertoire, qui est affiché publiquement sans le savoir. Donc ça c'est un point extrêmement grave finalement, qui fait partie d'état de la reconnaissance et qu'il nous faut nous absolument coagiger. On peut d'une part essayer sur notre propre site, si il y a des choses qui fuient comme ceci, ou en tout cas essayer de se rendre sur le serveur en question, que l'on maîtrise et de coagiger tout ceci. On va voir ça dans l'une des vidéos suivantes. En tout cas, j'espère que ça vous a permis ici de bien voir concrètement en pratique comment tout cela fonctionne. Un dernier point sur l'image inversée puisqu'on parle de Google, Google permet effectivement d'entrer également sur image avec un S.google.fr. Des images et de trouver des sites des pages web, peu importe qui sont liés à cette image, surtout où les sites en question qui ont partagé cette image. Essayons par exemple d'importer un certain logo qui vous dit peut-être quelque chose et regarder ce que donne l'image inversée de Google. Il va trouver un lien vers un YouTube, le blog du hacker à priori, et d'autres choses où Google vous voyez qu'il y a détecté, sans doute avec l'intelligence artificielle, un certain cowboy avec un chapeau. On retrouve ici beaucoup de résultats similaires et en tout premier, on retrouve le logo du site. Par exemple, le plus pertinent du monde ici, mais pour vous montrer que à partir d'une image Google c aussi aujourd'hui repéré directement des liens des sites qui sont liés à cette image. On peut littéralement rechercher une partie de l'image, si je le souhaite, par exemple, laisser plutôt sur le visage ici pour voir ce que ça donne. Et vous voyez qu'il a récupéré cette fois-ci des visages et j'ai toujours le blog en question qui s'affiche, en tout cas avec des liens liés, dans les premiers résultats. Voilà donc pour toute cette introduction par rapport au Google à King, qui est finalement une des meilleures armes des pirates lors de la phase de la reconnaissance, et donc encore une fois une princip qui nous doit nous faire tilt, et on contre le calendioire se protéger.

@@ -1,0 +1,246 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.119
+Alors dans cette vidéo, on va maintenant donner un look professionnel à notre application,
+
+2
+00:00:07.119 --> 00:00:15.720
+donc à notre dashboard ici, avec ce qu'on appelle ShadCN interface. Je vais partager
+
+3
+00:00:15.720 --> 00:00:23.280
+juste la documentation du site ShadCN. On va retrouver les différents composants qui existent
+
+4
+00:00:23.280 --> 00:00:29.639
+et que nous allons pouvoir utiliser pour notre site. Vous allez retrouver dans la documentation
+
+5
+00:00:29.639 --> 00:00:37.520
+un petit peu toutes les commandes qui vont vous permettre d'ajouter ces différents objets et
+
+6
+00:00:37.520 --> 00:00:43.479
+composants dans votre application. Nous, on va installer directement depuis Visual Studio les
+
+7
+00:00:43.479 --> 00:00:50.599
+paramètres de ShadCN. Je vous laisse ici retourner dans votre projet dans Visual Studio Code. On va
+
+8
+00:00:50.599 --> 00:00:57.599
+cliquer sur le nouveau terminal ici, on va appeler Cloud et à partir de là, on va pouvoir installer
+
+9
+00:00:57.599 --> 00:01:08.800
+ShadCN. Déjà, petite partie pratique, à quoi sert ici ShadCN UI ? Je ne vais pas faire rentrer,
+
+10
+00:01:08.800 --> 00:01:17.319
+c'est juste pour vous expliquer rapidement. Il faut comprendre que sans cet outil, vous devriez
+
+11
+00:01:17.319 --> 00:01:27.879
+construire chaque bloc et chaque sous-bloc de votre application vous-même à partir de
+
+12
+00:01:27.879 --> 00:01:35.519
+code à la main. C'est ce qu'on fait quand on écrit tout son code CSS à la main. Alors qu'avec
+
+13
+00:01:35.519 --> 00:01:42.839
+ShadCN, c'est comme si vous aviez déjà par exemple un catalogue Ikea haut de gamme, vous téléchargez
+
+14
+00:01:42.879 --> 00:01:47.959
+la bibliothèque qui est déjà toute prête, toute créée, et vous allez piocher dans ces composants,
+
+15
+00:01:47.959 --> 00:01:53.319
+donc des boutons, des menus, des formulaires, et les copier dans votre projet. Pourquoi c'est
+
+16
+00:01:53.319 --> 00:01:59.839
+important avec Cloud Code ? Parce qu'en fait, vous allez obtenir des résultats avec Cloud très
+
+17
+00:01:59.839 --> 00:02:05.440
+impressionnants. Vous allez avoir des choses très qualitatives qui vous rappelleront des sites
+
+18
+00:02:05.480 --> 00:02:14.919
+vraiment des plus connus comme Notion, Airbnb, des sites comme ça. On va lui demander tout
+
+19
+00:02:14.919 --> 00:02:20.119
+simplement d'utiliser les composants, donc des composants par exemple de boutons pour créer des
+
+20
+00:02:20.119 --> 00:02:25.520
+formulaires, et Cloud va utiliser les outils que vous lui avez donnés à disposition, donc les
+
+21
+00:02:25.520 --> 00:02:32.839
+outils de ShadCN. Le résultat va être instantané, cohérent, moderne, et parfaitement en lien avec
+
+22
+00:02:33.000 --> 00:02:38.880
+ce qu'on va lui demander. On commence, on va déjà lancer ici l'installation, donc on va taper la
+
+23
+00:02:38.880 --> 00:02:49.839
+commande npx shadcn-ui arobase la test, donc là c'est pour la dernière version, init, donc on fait
+
+24
+00:02:49.839 --> 00:02:59.199
+entrer ici. Le terminal va vous poser quelques questions ici pour préparer le catalogue de
+
+25
+00:02:59.199 --> 00:03:07.279
+composants, donc on va rester alors ici, on va mettre oui pour tout, et il va vous poser des
+
+26
+00:03:07.279 --> 00:03:16.160
+questions sur tout ce qui est style aussi. Alors, you should use shadcn, ok, ok, donc on va mettre
+
+27
+00:03:16.160 --> 00:03:29.839
+yes. Apparemment, il va utiliser plutôt shadcn au lieu de shadcn-ui. Ok, donc pas de soucis,
+
+28
+00:03:29.839 --> 00:03:34.279
+c'est la même chose, c'est peut-être une version plus à jour. Là, il vous demande quel type de
+
+29
+00:03:34.279 --> 00:03:37.839
+librairie, donc nous on va rester sur radix ici.
+
+30
+00:03:49.000 --> 00:03:52.520
+Alors là, on va juste mettre ok, donc là il nous dit qu'il va nous poser des questions sur tout ce
+
+31
+00:03:52.520 --> 00:04:01.160
+qui est librairie, sur les styles, sur les couleurs de base. Alors, on va recommencer,
+
+32
+00:04:01.199 --> 00:04:03.559
+on va retaper, donc je vais reprendre ma commande,
+
+33
+00:04:03.559 --> 00:04:12.559
+on va revenir en bas ici, on va enlever,
+
+34
+00:04:20.679 --> 00:04:23.160
+on va relancer ici shadcn comme ça.
+
+35
+00:04:23.160 --> 00:04:31.839
+Je pense qu'il y a eu un petit souci, voilà. Là, on va pouvoir sélectionner la librairie.
+
+36
+00:04:31.839 --> 00:04:41.119
+Alors, il me dit qu'en fait il comprend pas mes touches de clavier. Ok, super,
+
+37
+00:04:41.119 --> 00:04:53.920
+bon je vais recommencer. Alors, on va appeler Claude, on va remettre ici ça, mais sans,
+
+38
+00:04:53.920 --> 00:05:03.559
+voilà, comme ça. Normalement, ça devrait être bon ici, ça m'est déjà arrivé en fait qu'il bug un
+
+39
+00:05:03.559 --> 00:05:08.920
+petit peu sur la lecture du clavier. Là, il met use, donc touche du clavier, mais en fait j'arrive
+
+40
+00:05:08.920 --> 00:05:18.559
+pas à descendre avec mon clavier. Alors, qu'est-ce qu'il me fait ? Donc on va le laisser,
+
+41
+00:05:18.559 --> 00:05:28.160
+peut-être qu'il va mettre par défaut, ok. Il est en train de créer les composants. Donc là,
+
+42
+00:05:28.160 --> 00:05:32.200
+ça a l'air d'être bon, donc c'est étonnant. Je sais pas si de votre côté vous allez avoir le
+
+43
+00:05:32.200 --> 00:05:40.000
+même souci. De toute façon, il est censé me poser des questions sur tout ce qui est style,
+
+44
+00:05:40.000 --> 00:05:47.079
+couleur, etc. Donc on va le laisser travailler comme ça, il y en a pas pour longtemps. En général,
+
+45
+00:05:47.079 --> 00:05:53.079
+ça prend quelques minutes. Là, on peut le voir en direct, les modifications en vert, c'est tous
+
+46
+00:05:53.079 --> 00:05:59.839
+les dossiers où il a ajouté en fait des lignes, et il a ajouté ici component. En fait, donc là,
+
+47
+00:05:59.839 --> 00:06:05.440
+je pense qu'il doit être vide. On va attendre avant de l'ouvrir. On a le bouton pour l'instant,
+
+48
+00:06:05.440 --> 00:06:13.200
+donc ok. Donc là, il nous dit qu'il est initialisé avec les presets Nova, donc component.json,
+
+49
+00:06:13.200 --> 00:06:20.519
+ok. Component UI pour le bouton de starter. Utility, you cannot add component with, ok.
+
+50
+00:06:20.519 --> 00:06:26.079
+Donc là, on est bon, je pense qu'il a terminé d'installer. On a aussi un fichier theme.css,
+
+51
+00:06:26.079 --> 00:06:33.880
+il a dû l'ajouter. Alors, où est-ce qu'il l'a mis ? Si je clique sur la petite barre de recherche,
+
+52
+00:06:33.880 --> 00:06:49.440
+si je mets theme, on va retrouver global CSS ici. Donc global CSS. Donc maintenant qu'on a
+
+53
+00:06:49.440 --> 00:06:56.720
+téléchargé ce qu'on a installé shad.cn, on va ensuite pouvoir modifier notre projet et justement
+
+54
+00:06:56.720 --> 00:07:02.160
+utiliser ces différents composants pour avoir quelque chose de moderne. Donc l'objectif dans
+
+55
+00:07:02.160 --> 00:07:07.679
+les prochaines vidéos, maintenant que nous avons notre projet très bien construit avec une base
+
+56
+00:07:07.679 --> 00:07:13.920
+de données, soupabase, et un catalogue de design, donc shad.cn ici, dans les prochaines vidéos, on va
+
+57
+00:07:13.920 --> 00:07:20.160
+passer à la génération, donc c'est-à-dire qu'on va créer le squelette de notre application en un
+
+58
+00:07:20.160 --> 00:07:26.160
+seul prompt, et on va aussi découvrir les MCP, donc les Modèles Context Protocols, qui sont des
+
+59
+00:07:26.160 --> 00:07:31.600
+technologies qui vont nous permettre de transformer Cloud. En fait, il va devenir un véritable
+
+60
+00:07:31.600 --> 00:07:36.119
+assistant capable d'utiliser des outils pour nous, pour nous aider justement à tester notre
+
+61
+00:07:36.119 --> 00:07:37.920
+application avec des fausses données.
+

@@ -1,0 +1,536 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 4. Séquence KLT.mp4
+# Date de génération : 2026-10-26 02:16:37
+# Durée audio : 22:50 | Langue détectée : fr (1.00)
+# Fichier source : D:\Formation\Copiwriting\4. Séquence KLT.mp4
+======================================================================
+
+[00:00 -> 00:04] Donc les personnes rejoignent l'un ou l'autre de ces deux optines.
+[00:04 -> 00:09] Ils ont du contenu gratuit, ils apprennent à se familiariser un peu avec ce que tu
+[00:09 -> 00:11] proposes, avec toi aussi, ta personnalité.
+[00:11 -> 00:15] Après, j'imagine que tu leur envoques un peu du contenu des emails réguliers.
+[00:15 -> 00:17] En gros du coup,
+[00:17 -> 00:19] le manusmetheur,
+[00:19 -> 00:21] la apparition des stades-héros, du coup,
+[00:21 -> 00:24] lance sur un premier email qui va être, je vais me présenter,
+[00:25 -> 00:27] un petit peu comme le premier email de Stan,
+[00:28 -> 00:29] qu'on voit dans l'apparenci.
+[00:29 -> 00:32] Enfin, je ne sais plus, on voit, moi, je vais te rasseter à le simec pour le lire,
+[00:32 -> 00:33] le relire tranquillement.
+[00:34 -> 00:35] Donc un petit peu comme ce petit email là.
+[00:35 -> 00:39] Et ensuite, on va juste avoir 7 jours où j'envoie du coup une vidéo par jour.
+[00:39 -> 00:41] Et après, ça en envoie sur la séquence qualité.
+[00:42 -> 00:42] Ouais, c'est cool.
+[00:42 -> 00:45] Voilà, donc je parle un petit peu de mes podcasts,
+[00:45 -> 00:47] je parle un petit peu du contenu qu'on fait sur YouTube.
+[00:48 -> 00:50] Et puis après, je sais qu'il y a deux ou trois problèmes de jetmanons,
+[00:50 -> 00:51] on y en a eu si il faut régler.
+[00:51 -> 00:53] Le premier, c'est le diplôme, c'est pas important.
+[00:53 -> 00:55] Parce que, du coup, les appelages qui vont dans une école pour avoir un diplôme,
+[00:56 -> 00:58] le problème, c'est que nous, dans notre domaine, le diplôme est parconnue.
+[00:58 -> 01:00] Le seul truc qui reconnaît, c'est le chorile.
+[01:01 -> 01:04] Je crois que de faire mon teur, je crois que c'est plus ses étoiles, mon teur ou pas,
+[01:04 -> 01:05] dans l'équipe.
+[01:05 -> 01:06] Avant, je faisais le montage, ouais.
+[01:06 -> 01:07] D'accord.
+[01:08 -> 01:10] Donc, tout le cas, du coup, toi, où votre menteur doit être très bien savoir que du coup,
+[01:10 -> 01:13] c'est pas le diplôme de l'école qui fait que tu sais faire du montage,
+[01:13 -> 01:15] mais c'est bien ta moindre des mots, ben, c'est un peu le même principe.
+[01:15 -> 01:16] Du coup, il y a ce qui est maire.
+[01:16 -> 01:18] Il n'y a pas besoin d'école pour faire du montage.
+[01:19 -> 01:21] Enfin, en tout cas, en tout cas, on est bien éco.
+[01:22 -> 01:24] On est au YouTube, au niveau tout ça, tu l'as apprends sur le tas,
+[01:24 -> 01:25] tu l'as apprends très rapidement.
+[01:26 -> 01:30] Là où tu vas avoir besoin d'une école peut-être, c'est si tu vas dans le cinéma,
+[01:30 -> 01:37] où tu dois suivre des process en lien, on dit, on digresse un peu,
+[01:37 -> 01:41] mais c'est si tu dois aller dans le cinéma où il y a des gros process avec toute une équipe,
+[01:41 -> 01:43] et où il faut comprendre ces process là.
+[01:44 -> 01:46] Mais sinon, il n'y a pas besoin d'école pour faire du montage.
+[01:47 -> 01:49] C'est vraiment remarque.
+[01:49 -> 01:50] Du coup, il y a des essais en fait,
+[01:51 -> 01:53] enfin, deuxième émimelle de la séquence qualité, ça recontre,
+[01:53 -> 01:55] tu réalise, ok, le diplôme est par un dispensable,
+[01:55 -> 01:56] ça n'a pas de diplôme tout à bien.
+[01:57 -> 02:02] Et ensuite, il y a un trois émimes, alors je vais te leur donner parce que je vous connais.
+[02:02 -> 02:03] Oui, si tu veux peut-être nous montrer ça, ça va bien.
+[02:03 -> 02:05] Bien sûr, je peux te montrer du coup, mon assez consommer,
+[02:05 -> 02:06] il s'est censé se s'en soucier.
+[02:07 -> 02:08] Ah, je te parle de fond.
+[02:08 -> 02:11] Réter le partage, tu dois pouvoir partager.
+[02:11 -> 02:12] Excellent.
+[02:12 -> 02:15] Du coup, ça c'est mon outil de séquence d'imméles.
+[02:15 -> 02:17] Alors, c'est vrai que ça, c'est un peu particulier.
+[02:17 -> 02:18] Tous nos outils nous s'intermentent.
+[02:19 -> 02:22] On n'a pas d'outil externe pour gérer les séquences imméles,
+[02:22 -> 02:25] pour gérer les pages de ventes, pour gérer les tracking, tout terres interne.
+[02:25 -> 02:28] Le seul truc qu'on a en externe, c'est le serveur qui envoie les émails pour nous.
+[02:28 -> 02:30] On utilise mailjet, mais c'est tout.
+[02:30 -> 02:31] Après, il reste tout terres en interne.
+[02:32 -> 02:34] Pourquoi ? Parce que avant, je suis pas mal d'outil externe,
+[02:34 -> 02:36] et le souci que j'avais, c'est que quand j'avais un problème,
+[02:36 -> 02:38] je ne savais pas si c'était mon outil externe.
+[02:39 -> 02:40] Et ça, ça me rendez fou.
+[02:40 -> 02:41] Et j'ai la chance d'être quelqu'un assez technique.
+[02:41 -> 02:43] Du coup, je fais une décision de l'embroquer.
+[02:43 -> 02:45] Donc on arrive à des outils externe.
+[02:45 -> 02:46] On prend que ce soit une outil interne.
+[02:46 -> 02:47] Et comme ça, si c'est un souci, c'est bien forcément toi.
+[02:48 -> 02:50] Du coup, ça va franchement changer la vie.
+[02:50 -> 02:51] On va pas mal de trucs.
+[02:51 -> 02:52] Je fais mon authorépender.
+[02:53 -> 02:53] Voilà.
+[02:53 -> 02:54] Tout à fait.
+[02:54 -> 02:58] Les écoles de design, de l'annuation 3D, ça me soulge.
+[02:58 -> 02:59] Je fais ma propre école.
+[03:00 -> 03:01] Tout à fait.
+[03:01 -> 03:03] Du coup, donc la séquence qualité.
+[03:05 -> 03:06] Donc ici, voilà, commence à marcher en gros.
+[03:07 -> 03:08] Voilà, un petit peu de gens qui ont entré les gens.
+[03:08 -> 03:10] Alors, c'est un petit peu spécial comme système,
+[03:10 -> 03:12] mais c'est parce que c'est un système qui est tiré du système
+[03:12 -> 03:14] de nos deux qui ont été utilisés en pipeline.
+[03:14 -> 03:16] Mais en gros, là, ça, c'est chaque, ça a vraiment chaque optique.
+[03:16 -> 03:18] Donc on a bien les gens qui arrivent des 7-0 ici.
+[03:18 -> 03:20] Par exemple, on a les gens qui arrivent sur une autre enrassion
+[03:20 -> 03:22] qui s'appelle le pipeline, qui a un 3ème optique,
+[03:22 -> 03:24] mais qui est pas sur le site parce que c'est projet en plus avancé.
+[03:24 -> 03:26] Donc c'est juste les gens qui regardent le groupe tutoriel.
+[03:26 -> 03:27] Ils tombent dessus, on va dire.
+[03:27 -> 03:29] Et après, t'as les abonnés classiques qui en fait correspondent
+[03:29 -> 03:30] à la sédiaire.
+[03:31 -> 03:33] Et qui correspondent par non de tutoriel classique.
+[03:33 -> 03:35] Quand on arrive sur les tutoriels du coup,
+[03:35 -> 03:37] comme je vais juste revenir à apprenant sur la page de ventre,
+[03:37 -> 03:39] enfin, à la page de prendre la sonde de site pour mettre en comprenne,
+[03:40 -> 03:44] ça correspond du coup à cette optique là ici, sur les 2,25.
+[03:44 -> 03:46] Et donc, il y a un par contre,
+[03:46 -> 03:50] au remain, je pense que ton système d'imailing,
+[03:50 -> 03:53] c'est pas forcément ce qu'il va nous intéresser,
+[03:53 -> 03:55] sauf si c'est important pour comprendre la suite,
+[03:55 -> 03:57] mais c'est tout ce pour un porteur d'imail.
+[03:57 -> 03:59] C'est tout ce pour un porteur d'imail, ce qui va à ou.
+[03:59 -> 04:02] Donc c'est juste pour dire, voilà, eux et eux vont pas m'emment le grand-fait.
+[04:02 -> 04:04] Parce que comme ils n'arrivent pas avec la même information,
+[04:04 -> 04:06] je veux être sûr qu'ils aient un contenu qui soit logique par rapport à ce qu'ils aient.
+[04:06 -> 04:07] Et c'est pour ça que...
+[04:07 -> 04:08] C'est pour ça que...
+[04:08 -> 04:12] Cela vont avoir du coup la sédiaire qui va être fait par rapport à la sédiaire,
+[04:12 -> 04:14] qui vont retrouver ça de jour.
+[04:14 -> 04:17] Et ensuite, comparer à eux,
+[04:17 -> 04:18] qui vont directement recevoir la séquence qualité.
+[04:18 -> 04:20] Donc en fait, si on prend en terme de timeline,
+[04:20 -> 04:21] il y a vraiment des collages.
+[04:21 -> 04:23] Quand on arrive depuis l'histoireur,
+[04:23 -> 04:25] on va directement avoir la séquence qualité.
+[04:25 -> 04:28] Alors que ceux qui arrivent par rapport aux sédiaireurs,
+[04:28 -> 04:30] ils vont avoir une semaine ou avoir le sédiaire,
+[04:30 -> 04:32] l'immére de présentation,
+[04:32 -> 04:35] et la séquence qualité va démarrer la semaine prochaine.
+[04:35 -> 04:37] Et la séquence qualité est pas exactement la même
+[04:37 -> 04:39] par rapport aux sédiaireurs que par rapport aux tutoriels.
+[04:39 -> 04:40] Ce qui est certain du coup,
+[04:40 -> 04:41] certainement, je dis que par exemple,
+[04:41 -> 04:44] on va essayer de dire que je n'ai pas répété dans la séquence immélle.
+[04:44 -> 04:46] Alors que ceux qui arrivent via les tutoriels,
+[04:46 -> 04:47] n'ont pas eu ces informations-là.
+[04:47 -> 04:48] Du coup, je répète ça.
+[04:48 -> 04:50] Notamment l'importance du chorile
+[04:50 -> 04:50] dans les sédiaireurs,
+[04:50 -> 04:51] aux gens parlent.
+[04:51 -> 04:54] Du coup, je suis moins dessus dans la séquence immélle,
+[04:54 -> 04:56] alors que ceux qui arrivent à l'histoire,
+[04:56 -> 04:57] ils connaissent pas cette importance-là.
+[04:57 -> 04:59] Du coup, j'appuie dessus à fond.
+[04:59 -> 05:00] Et du coup, pour la séquence immélle.
+[05:00 -> 05:02] Alors exactement ce que je raconte.
+[05:02 -> 05:04] Donc voilà un petit peu du mail déjà de présentation
+[05:04 -> 05:05] qu'on a.
+[05:05 -> 05:06] Ah !
+[05:06 -> 05:08] Donc voilà, donc en gros,
+[05:08 -> 05:09] je me présente,
+[05:09 -> 05:10] je dis qu'il suis et du coup,
+[05:10 -> 05:11] pour un truc,
+[05:11 -> 05:13] je vous explique du coup le studio que j'ai monté avant
+[05:13 -> 05:14] de faire l'information.
+[05:14 -> 05:18] Donc tout ce qui va être studio de création audiovisuelle
+[05:18 -> 05:20] pour les entreprises.
+[05:20 -> 05:21] Alors simplement pour montrer que du coup,
+[05:21 -> 05:23] je parle d'un truc que je connais à minimum,
+[05:23 -> 05:24] si je peux dire.
+[05:24 -> 05:26] Et ensuite du coup, je explique ce que j'ai expliqué en début
+[05:26 -> 05:27] de vidéo avec toi,
+[05:27 -> 05:29] c'est le fait que je cherche à quelqu'un,
+[05:29 -> 05:31] je ne vais pas trouver.
+[05:31 -> 05:34] Et du coup, j'ai dû créer une formation pour les gens qui travaillent.
+[05:34 -> 05:35] Oh ouais, en fait, je me suis dit,
+[05:35 -> 05:37] pourquoi pas faire une formation tout courgante,
+[05:37 -> 05:39] juste que la création qui bossait avec moi.
+[05:39 -> 05:41] Donc voilà, donc je vais expliquer en fait un petit peu cette histoire.
+[05:41 -> 05:43] Donc voilà, après du coup, j'explique
+[05:43 -> 05:46] trop mis problème, notamment par le beaucoup
+[05:46 -> 05:48] des compétences profondes.
+[05:48 -> 05:50] Il y a un petit peu ce modèle-là aussi,
+[05:50 -> 05:52] finalement, quand on fait de la 3D,
+[05:52 -> 05:53] il y a deux solutions pour avoir la 3D.
+[05:53 -> 05:55] Ou on l'apprend dans du presse bouton,
+[05:55 -> 05:56] on se fait un historien en copie,
+[05:56 -> 05:58] exactement où est-ce que le mec clique pour avoir le même résultat.
+[05:58 -> 06:01] Le même du coup, c'est que tu comprends pas exactement ce qui se passe.
+[06:01 -> 06:04] Parce que par exemple, si je clique et comment culpe ce transformant super,
+[06:04 -> 06:07] je dis OK, super, quand je clique sur le bouton,
+[06:07 -> 06:08] ça transforme mon cul en sphère.
+[06:08 -> 06:09] Mais tu comprends pas ce qui se passe,
+[06:09 -> 06:10] pourquoi ton cul devait ne se faire,
+[06:10 -> 06:11] en fait, tu comprends juste le bouton,
+[06:11 -> 06:13] quand on ne commence faire.
+[06:13 -> 06:15] Et ça, c'est un souci parce que sur des seuls plus complexes,
+[06:15 -> 06:17] c'est encore pas en train de faire parler à un personnage,
+[06:17 -> 06:18] je suis toujours une truc,
+[06:18 -> 06:19] il n'y a pas un bouton sourire.
+[06:19 -> 06:22] Il faut créer le système pour que ton personnage sourire.
+[06:22 -> 06:24] Donc si tu comprends pas la création du système,
+[06:24 -> 06:24] ça marche pas.
+[06:26 -> 06:27] Et compétente profonde.
+[06:27 -> 06:30] Donc là, je remets les banques là-dessus en disant voilà,
+[06:30 -> 06:35] tout le monde va prendre un luceux et un particulier avec un souhait en particulier.
+[06:35 -> 06:37] Mais en fait, ce qui faut bien comprendre, c'est que la croix d'épargne,
+[06:37 -> 06:39] c'est pareil partout, c'est juste une interface qui change.
+[06:39 -> 06:40] Les compétences sont tout en les mêmes,
+[06:40 -> 06:42] c'est à prendre à comprendre ces concepts-là, ça va aller.
+[06:42 -> 06:43] Et à pas en me juin un exemple,
+[06:43 -> 06:45] si tu comprends pas un peu le concept de vecteur,
+[06:45 -> 06:47] eh bien tout va bien se passer pour toi.
+[06:47 -> 06:50] Par contre, si tu sais pas ce que c'est un vecteur,
+[06:50 -> 06:52] alors il y a beaucoup de problèmes que tu vas avoir quand tu vas arriver
+[06:52 -> 06:53] sur les choses qui vont être un peu plus avancées
+[06:53 -> 06:55] que juste copier un historique.
+[06:55 -> 07:00] Donc, je donne quelques égdentes de compétences à voir profonde.
+[07:00 -> 07:02] Et après, j'explique que, et c'est ça qui est intéressant,
+[07:02 -> 07:04] j'explique que si tu as pas ces compétences profondes-là,
+[07:04 -> 07:06] tu peux quand même travailler dans le domaine.
+[07:06 -> 07:07] Et moi, je connais beaucoup d'artistes,
+[07:07 -> 07:08] d'ailleurs, qui ont ça.
+[07:08 -> 07:11] Mais le jour où le logiciel, par exemple, à la mode change,
+[07:11 -> 07:13] et c'est de la semaine parce que c'est en train de se passer,
+[07:13 -> 07:15] c'est genre là, du coup, se retrouver à la rue.
+[07:15 -> 07:18] Parce que du coup, il ne peuvent pas s'adapter à prendre une officielle,
+[07:18 -> 07:19] il peut s'adapter à prendre une nouvelle technique,
+[07:19 -> 07:22] il ne peut même pas s'adapter à changer de boîte tellement s'est compliqué.
+[07:22 -> 07:24] Et d'ailleurs, aujourd'hui, dans l'industrie,
+[07:24 -> 07:27] un des plus gros problèmes que les employeurs rencontrent,
+[07:27 -> 07:33] c'est le fait que les futures employées ne veulent pas s'adapter à un logiciel.
+[07:33 -> 07:35] Ils ont leur logiciel de base, qu'ils ont en train d'école et ils veulent pas changer.
+[07:35 -> 07:37] Et du coup, c'est un gros problème parce que l'industrie change tout le temps.
+[07:37 -> 07:39] Donc, ça, c'est un enfer.
+[07:39 -> 07:41] Et du coup, si tu as des bases sur cette industrie,
+[07:41 -> 07:43] en disant non, moi, je suis prêt à m'adapter,
+[07:43 -> 07:44] à me former, au fur et à mesure,
+[07:44 -> 07:46] et à apprendre le logiciel dont la société a besoin,
+[07:46 -> 07:48] et pas que moi, je connais.
+[07:48 -> 07:49] Du coup, évidemment, par rapport au dot,
+[07:49 -> 07:51] t'as un avant-tache qui est non évigable.
+[07:51 -> 07:53] Et même du coup, par rapport à ce système de compétence profonde,
+[07:53 -> 07:55] tu peux d'adapter plus beaucoup plus facilement,
+[07:55 -> 07:57] que quelqu'un qui est voké faire un logiciel.
+[07:57 -> 07:59] Mais je crois que Stann, notamment, dans la formation,
+[07:59 -> 08:04] fait pas mal le même genre de parler entre...
+[08:04 -> 08:07] Voilà, on cherche toujours le marketing de petits trucs qui brillent
+[08:07 -> 08:08] les disastus pour machin.
+[08:08 -> 08:11] Alors, en fait, il explique bien qu'il faut avoir des compétences profondes
+[08:11 -> 08:15] qui sont le copier Rikim, comprendre la psychologie de prospect, etc.
+[08:15 -> 08:17] Ben, c'est un bon même principe, mais accession.
+[08:17 -> 08:19] On contacte tuialise le problème, en fait.
+[08:19 -> 08:20] Tout à fait, ouais.
+[08:20 -> 08:21] Ok.
+[08:21 -> 08:22] Donc voilà, ça c'est premier email,
+[08:22 -> 08:24] présentation et recontre avec ses les questions du problème.
+[08:24 -> 08:27] J'ai deux questions, d'y moi, la première.
+[08:27 -> 08:29] J'ai vu marquer Unreal.
+[08:29 -> 08:31] Unreal Engine, ouais.
+[08:31 -> 08:33] Unreal Engine, c'est...
+[08:33 -> 08:36] C'est comment il s'appelle celui qui a fait Fortnite.
+[08:36 -> 08:40] Oui, tout à fait, tout à fait, c'est moteur de jeu qui a fait Fortnite, ouais, exactement.
+[08:40 -> 08:43] Ok, donc ça c'est juste une question personne.
+[08:43 -> 08:46] Et l'autre question, est-ce que tu peux essayer de passer un peu plus vite
+[08:46 -> 08:50] sur ces emails, juste nous donner qu'est-ce que t'as mis en termes de marketing ?
+[08:50 -> 08:51] J'crois, ça marche.
+[08:51 -> 08:52] Ouais, parce que sinon, on n'aura pas à zétre-temps pour tout faire.
+[08:52 -> 08:53] Ok, sans souci.
+[08:53 -> 08:55] Ben, du coup, deux émignails, là, je parle du chorile, donc,
+[08:55 -> 08:58] à un point très important, à comprendre en leur citoyen, qu'on ne connaît pas forcément.
+[08:58 -> 09:02] Donc voilà, je mets un point qui est essentiel à savoir
+[09:02 -> 09:04] pour que, moi, derrière, je puisse présenter ma page de ventre,
+[09:04 -> 09:07] puisque un des prínces par argument de ventre, ça va être ce chorile-là.
+[09:07 -> 09:08] Donc si ça, parce que c'est la pas par archère.
+[09:08 -> 09:12] Donc c'est la solution en théorie, un petit peu ?
+[09:12 -> 09:17] La solution, oui, c'est plus que la solution en théorie, sans chorile, je peux pas avoir de métier quoi.
+[09:17 -> 09:20] C'est la solution en pratique, la vidéo qui présente ce que tu sais faire,
+[09:20 -> 09:21] si t'as pas ça, c'est le manque.
+[09:21 -> 09:24] La solution en théorie, ce serait avoir les compétences profondes
+[09:24 -> 09:27] pour pouvoir faire un chorile et la solution pratique, c'est faire ton chorile.
+[09:27 -> 09:30] Donc voilà, on va dire que ça, c'est un petit peu le...
+[09:30 -> 09:32] Comment tu m'as réalisé tes composants de profondes, comment tu les montres ?
+[09:32 -> 09:33] Ben, du coup, bien le chorile-là.
+[09:33 -> 09:35] Donc ici, deuxième émignail de le chorile.
+[09:35 -> 09:38] Troisième émignail du coup, de quoi je parle des étonnements ici,
+[09:38 -> 09:41] je regarde ce qui sera un petit bouton que j'ai écrits, cela.
+[09:42 -> 09:44] Alors là, du coup, il y a la société que j'ai aussi sur la plupart des gens qui me suivaient.
+[09:44 -> 09:47] C'est qu'il y a beaucoup de gens en fait, ils ont grand des panneaux.
+[09:47 -> 09:50] Ils font de la 3D 3 jours, puis il s'arrête parce que c'est difficile, c'est long, etc.
+[09:50 -> 09:54] Du coup, là, je vais remer un point sur le fait que si tu ne bouge pas le cu,
+[09:54 -> 09:55] entre guillemets, cela ne va pas le faire quoi.
+[09:55 -> 09:57] Tu ne peux pas me devenir artistroider en 6 mois,
+[09:57 -> 09:59] c'est vraiment un travail qui a assez long sur soi,
+[09:59 -> 10:02] il faut travailler tous les jours, et ça se fait en 1 an, 1,2 ans.
+[10:02 -> 10:04] Donc là, je vous recontes avec ce réalisme, là, tu en disant,
+[10:04 -> 10:06] si tu ne bouge pas le cu, ce n'est pas la peine de continuer.
+[10:06 -> 10:09] Il faut se bouger, et c'est normal que tu vas galérer tout le monde passe par là.
+[10:09 -> 10:14] Aussi, je veux aussi enlever le mite dans ce timel que ça peut être facile.
+[10:14 -> 10:16] Ce que je vais expliquer, c'est que c'est pas facile,
+[10:16 -> 10:18] c'est vraiment une galère dans ce sens 3D.
+[10:18 -> 10:23] Tu vas faire des nukements, je vais prendre la tête sur un problème
+[10:23 -> 10:26] que tout le monde trouverait bizarre, une nuit, et c'est normal.
+[10:26 -> 10:28] Là, je vous recontes avec ce réalisme, il y a que c'est normal,
+[10:28 -> 10:30] parce qu'il y a beaucoup de gens qui vivent ça et qui se disent,
+[10:30 -> 10:33] mais du coup, en fait, c'est peut-être juste pas fait pour moi quoi.
+[10:33 -> 10:35] C'est juste que je ne comprends pas, et je ne vous passe pas ça à chose.
+[10:35 -> 10:38] Là, je veux vraiment montrer que non, c'est normal, on passe ça, il faut passer.
+[10:38 -> 10:40] Voilà un petit peu sur celui-là.
+[10:40 -> 10:44] Sur le 3ème du coup, ici, j'explique en fait qu'il y a un gros souci avec notre domaine,
+[10:44 -> 10:48] donc un autre redire, un autre idée ancré dans la tête de mon prospect,
+[10:48 -> 10:50] c'est qu'il pense que peut-être que la 3D, il fait un bon ordinateur.
+[10:50 -> 10:53] La peur de la gens, avant de faire la 3D, ils vont se dire,
+[10:53 -> 10:55] ok, j'ai un PC à 2005, là.
+[10:55 -> 10:59] Et là, du coup, je recontes avec ça en disant, on a fait jouer à cette parque,
+[10:59 -> 11:02] avec des ordis, aujourd'hui, qui peut être 20 euros, et c'est mégalien.
+[11:02 -> 11:07] Donc, il faut bien que tu comprennes que faire de l'image à la synthèse, oui, ça demande de la ressource,
+[11:07 -> 11:11] mais apprendre une main de synthèse, tu n'as pas besoin en fait de ressource, parce que du coup,
+[11:11 -> 11:13] tout ce que tu veux faire de façon la première année,
+[11:13 -> 11:15] la ressource, on n'aura même pas besoin, tu seras même pas là en fait.
+[11:15 -> 11:18] Donc, j'explique vraiment que il ne faut pas directement investir dans un PC,
+[11:18 -> 11:21] il faut mieux investir dans la connaissance, et surtout que le PC,
+[11:21 -> 11:23] je l'endra au fur et à mesure, une fois que tu seras bloqué, tu mets le trajet,
+[11:23 -> 11:24] tu sais que vous posons, etc.
+[11:24 -> 11:27] Mais les gens, ils se mettent souvent de bâir, en disant, ok, je ne la chaisait de jeu,
+[11:27 -> 11:29] je ne commence pas la 3D, tant que je ne vais pas te laisser,
+[11:29 -> 11:32] beaucoup, pareil, cette email recontent avec ce qui s'est dit,
+[11:32 -> 11:35] en disant, non, non, attention, ne fais pas un PC,
+[11:35 -> 11:37] il faut dire que ce problème là, c'est le plus gros,
+[11:37 -> 11:39] enfin, c'est la plus grosse objection de mon prospect,
+[11:39 -> 11:39] l'ordinaire.
+[11:39 -> 11:43] D'accord, c'est ce que j'allais dire, c'est-à-dire que tu es deux derniers emails,
+[11:43 -> 11:45] tu traites des grosses objections.
+[11:45 -> 11:45] Ouais, parce que...
+[11:45 -> 11:48] Première, c'est, ah, mais en fait, j'ai commencé mais c'est dur,
+[11:48 -> 11:51] la pola deuxième, c'est, ah oui, mais j'ai pas le bon matériel.
+[11:51 -> 11:53] Tout de fait, tout de fait, pourquoi ?
+[11:53 -> 11:55] C'est, ouais, vas-y.
+[11:55 -> 11:57] Et après, je te laisserai bien sûr continuer.
+[11:57 -> 11:59] Pourquoi ? Parce qu'en fait, pendant l'isséquence de vente,
+[11:59 -> 12:00] je me suis rendu compte que ça revenait souvent,
+[12:00 -> 12:02] et du coup, que mon prospect était pas éduqué.
+[12:02 -> 12:04] Du coup, maintenant, j'ai l'immé à un qualité,
+[12:04 -> 12:08] plus un email d'éducation mis sur un autre angle
+[12:08 -> 12:10] pour réexcuquer le même problème, tellement ça revient.
+[12:10 -> 12:11] Et encore maintenant, j'ai encore...
+[12:11 -> 12:14] Ça revient encore, on me le dit encore, dans les sondages,
+[12:14 -> 12:15] pourquoi j'en pachais ?
+[12:15 -> 12:17] Ah ben, j'ai pas assez bon PC, pas d'autre.
+[12:17 -> 12:20] Donc je sais que c'est un vrai qui est extrêmement difficile
+[12:20 -> 12:21] à faire ça la tête, donc on va dire que j'ai appuits dessus,
+[12:21 -> 12:23] vont en termes, donc voilà.
+[12:23 -> 12:24] Ouais, du dessert de ta qualité, en fait,
+[12:24 -> 12:27] pour vraiment préparer le terrain,
+[12:27 -> 12:29] au moment où tu vas faire ton lancement,
+[12:29 -> 12:32] les personnes ont déjà eu les réponses à leurs objections.
+[12:32 -> 12:35] Ouais, objection est un petit peu d'éducation aussi sur le fait que...
+[12:35 -> 12:37] C'est en fait...
+[12:37 -> 12:38] C'est vrai que du coup, on remarquait,
+[12:38 -> 12:40] on voit ça que c'est une objection,
+[12:40 -> 12:42] on ne j'ai pas acheté parce que je n'ai pas assez de puissance au mon PC.
+[12:42 -> 12:45] Mais pour mon prospect, ce même pas, il n'y a pas acheté.
+[12:45 -> 12:46] C'est il a arrêté que ça va 3D,
+[12:46 -> 12:47] parce qu'il pensait qu'il a...
+[12:47 -> 12:49] C'est même pas, il y a encore quelqu'un d'autre.
+[12:49 -> 12:50] C'est vraiment...
+[12:50 -> 12:52] Pour lui, c'est voilà, c'est un arénette,
+[12:53 -> 12:55] mais du coup, je fais son je passe cette puissance et ça arrive.
+[12:55 -> 12:57] Et j'abandonne dès que je voulais faire la traînée.
+[12:57 -> 12:59] Donc c'est pour moi, c'est une objection,
+[12:59 -> 13:00] mais pour le prospect, c'est encore pire.
+[13:00 -> 13:02] C'est cette objection, en fait,
+[13:02 -> 13:03] tu la traites pour le moment.
+[13:03 -> 13:05] Alors, ça va te servir pour t'avantes,
+[13:05 -> 13:06] mais c'est surtout que,
+[13:06 -> 13:08] si tu ne traites pas cette objection rapidement,
+[13:08 -> 13:12] la personne arrête complètement de lire, en fait, dès le début.
+[13:12 -> 13:14] Et peut-être même ce déabonne.
+[13:14 -> 13:16] Ah oui, donc ça c'est vraiment pour vrai, monsieur.
+[13:16 -> 13:18] Ouais, c'est important, l'effection.
+[13:18 -> 13:20] Quatreième du coup, c'est le diplôme,
+[13:20 -> 13:22] donc j'en ai paré de théleurs, donc je parlais dans dessus.
+[13:22 -> 13:23] Du coup, là, c'est juste pour encore dans la tête,
+[13:23 -> 13:26] les gens qui ne t'appellent pas de diplôme tout à bien, je vais pas mourir.
+[13:26 -> 13:28] Et enfin, là, je présente le podcast.
+[13:28 -> 13:29] Pourquoi je prends un peu de podcast?
+[13:29 -> 13:32] Parce que il y a très peu de gens qui écoutent une podcast.
+[13:32 -> 13:33] Alors, je ne vais pas le traquer exact.
+[13:33 -> 13:35] Il faut pas y avoir, je sais qu'il y ait une,
+[13:35 -> 13:37] mais il n'est quasi nésistant.
+[13:37 -> 13:39] J'ai peut-être 100 personnes, 200 personnes en tout.
+[13:39 -> 13:42] Alors, par contre, c'est 200 personnes, elles sont qualifiées,
+[13:42 -> 13:42] mais...
+[13:42 -> 13:43] Non, merci.
+[13:43 -> 13:46] J'allais dire, 100 personnes qui écoutent un podcast sur
+[13:46 -> 13:48] l'Umotion Design,
+[13:48 -> 13:50] c'est des personnes qui sont...
+[13:50 -> 13:52] Voilà, qui sont vraiment intéressées
+[13:52 -> 13:53] par l'Umotion Design.
+[13:53 -> 13:54] Et ça, c'est cool.
+[13:54 -> 13:55] Ça, c'est vraiment très cool.
+[13:55 -> 13:57] Et du coup, je en parle rapidement, du coup, on se met là,
+[13:57 -> 13:58] pour que l'on t'aille pour le podcast et pour qu'on te laissait
+[13:58 -> 13:59] quelques personnes.
+[13:59 -> 14:04] Et s'il y a bien un truc qui est pareil, c'est tout mes clients,
+[14:04 -> 14:06] c'est qu'ils ont écouté mon podcast à un moment avant de la...
+[14:06 -> 14:08] Donc, je sais que du coup, c'est un point important sur lequel
+[14:08 -> 14:10] d'ailleurs, on ne sait pas beaucoup tout à vend.
+[14:10 -> 14:12] Par court de vendre, c'est quelque chose à un...
+[14:12 -> 14:13] un técrit quoi.
+[14:13 -> 14:14] Ouais, voilà, tout à fait.
+[14:14 -> 14:16] Et du coup, c'est la séquence qualité,
+[14:16 -> 14:18] du coup, quand on arrive depuis le historiel,
+[14:18 -> 14:20] on a depuis cette erreur, on a d'abord du coup,
+[14:20 -> 14:21] les cette erreur qui arrive.
+[14:21 -> 14:23] Et après une séquence qualité, un petit peu modifiée,
+[14:23 -> 14:25] on voit qu'on est un peu sur le même principe.
+[14:25 -> 14:27] Donc, sauf que là, je parle du podcast avant,
+[14:27 -> 14:29] ouais, quelque chose qui ne sont pas dans mes morts.
+[14:29 -> 14:31] Mais c'est simplement pour de la cohérence par rapport à ce dont j'ai
+[14:31 -> 14:32] paré dans les vidéos.
+[14:32 -> 14:33] Après, les idées sont les mêmes, c'est juste qu'elles sont pas
+[14:33 -> 14:34] préventées dans mes morts.
+[14:34 -> 14:35] Voilà.
+[14:35 -> 14:36] D'accord, ok.
+[14:36 -> 14:37] Super.
+[14:37 -> 14:38] Comment tu gères ce qualité du coup ?
+[14:38 -> 14:40] C'est-à-dire que les personnes généralement les séquences
+[14:40 -> 14:41] elles sont sur cette jour.
+[14:41 -> 14:43] Et ensuite, ton qualité, il y a combien de temps ?
+[14:44 -> 14:45] Dans vos quelques fréquences.
+[14:45 -> 14:48] Alors du coup, là, on peut le voir, ici, je vais en montrer.
+[14:48 -> 14:52] Donc, on a, en gros, sa cage représentent un email par jour.
+[14:52 -> 14:55] Donc, si c'est là, c'est à certains de la semaine quand la personne s'inscrit.
+[14:55 -> 14:57] Donc, ça c'est lundi, imaginement.
+[14:57 -> 15:01] Donc, lundi, mardi, mardi, jeudi, padymail, vendredi,
+[15:01 -> 15:03] il y a un petit padymail, il y mange pas d'imail, pas d'imail.
+[15:03 -> 15:05] Donc, on a eu 8 emails, on est sur une semaine et demi,
+[15:05 -> 15:07] un peu moins, une semaine et un jour.
+[15:07 -> 15:09] Et sur la fin, on est sur un email tous les deux jours.
+[15:09 -> 15:11] Et là, au début, on a trois emails pour rattraper,
+[15:11 -> 15:14] en fait, ce que c'était dans les 7-0 en fait, à la place.
+[15:14 -> 15:19] Et c'est pour ça que dans les 7-0, du coup, ici, on a, on a pas d'imail au début, en fait.
+[15:19 -> 15:22] Parce qu'en fait, c'est des emails de 7-0 qui ont vraiment, c'est...
+[15:22 -> 15:24] C'est pour ça que un peu moins d'imail à la séquence des 7-0,
+[15:24 -> 15:26] parce que j'ai, j'ai, j'ai, j'ai, j'ai, j'ai,
+[15:26 -> 15:28] majet un peu le morceau dans les 7-0,
+[15:28 -> 15:31] et aussi du coup, les 7-0, il y a quand même le premier email des 7-0,
+[15:31 -> 15:33] c'est, je me, je me présente.
+[15:33 -> 15:35] Parce que du coup, à ça, au début, il ne veut pas, c'est que ça arrive,
+[15:35 -> 15:38] il faut absolument t'es, c'est d'extincer, il faut, il doit s'en retirer.
+[15:38 -> 15:40] Ah ouais, pour connecter.
+[15:40 -> 15:42] C'est le but de qualité.
+[15:42 -> 15:43] No like trust.
+[15:43 -> 15:48] Le but, c'est que, no, comme, comme, le rendons l'indique, connaître,
+[15:48 -> 15:51] apprécié et puis faire confiance.
+[15:51 -> 15:56] Il faut que les gens y connectent avec toi, avec la personne qui, qui, qui vend.
+[15:56 -> 16:00] Et si c'est une entreprise, il faut que, il faut que, c'est à ça que ça re-branding,
+[16:00 -> 16:06] c'est à personifier un peu, soit l'appel, la marque, soit l'équipe qui est derrière,
+[16:06 -> 16:09] mais en tout cas, que les gens connectent avec toi et qui fassent confiance.
+[16:09 -> 16:12] Parce que quand ils font confiance, une fois que tu vas lancer ton produit,
+[16:12 -> 16:14] c'est complètement différent.
+[16:14 -> 16:16] Ils vont des achete-pour un inconnu, ils achètent à,
+[16:16 -> 16:21] ah oui, Romain qui a fait, qui fait du motion design depuis telle date,
+[16:21 -> 16:25] il a même monté une boîte, en plus, il m'a parlé de ça et ça,
+[16:25 -> 16:29] j'ai trouvé ça super intéressant, enfin, tu vois, c'est, ça fait une grosse différence.
+[16:30 -> 16:35] Et encore, je trouve que tu as l'âte à séquence qualité, elle est, elle est assez courte.
+[16:35 -> 16:39] Et parce que nous, si tu veux chez Marketing Mania, on envoie une qualité toutes les semaines,
+[16:39 -> 16:41] pendant plusieurs mois.
+[16:41 -> 16:43] Une fois que les personnes sont rentrées dans la première séquence.
+[16:43 -> 16:47] Et on va leur redistribuer du contenu qui a été fait, on va l'en...
+[16:47 -> 16:50] Voilà, Stan, Stan parle un peu de lui, je crois au début,
+[16:50 -> 16:53] comme tu le fais et comme du coup on vient de l'expliquer.
+[16:53 -> 16:56] Mais après, c'est surtout faire du Nord-Terreur,
+[16:56 -> 17:03] c'est à dire envoyer du contenu vers si par là des bonnes ressources pour continuer à garder la relation aussi.
+[17:03 -> 17:04] D'accord pas que...
+[17:04 -> 17:11] Du coup par rapport à ça j'ai une question parce que moi du coup le contenu je l'envoie à mesure des envies si je puis dire
+[17:11 -> 17:16] parce que du coup je l'envoie aussi, je l'envoie aussi des images et on va dire spontanées à toute ma liste avec du contenu.
+[17:16 -> 17:22] Comment vous gerez ça c'est un jour où vous avez une qualité et le fait d'envoyer du contenu avec le liste.
+[17:22 -> 17:25] Est-ce que comment vous gerez le fait que ça puisse se super poser du coup ?
+[17:25 -> 17:30] Est-ce que tu fais ? Je suis pas sûr à 100% mais ce que tu peux faire en fait c'est...
+[17:30 -> 17:39] Quand tu as un nouveau contenu tu l'envoies à tout le monde et ensuite tu viens de rajouter à la suite ou pas à la suite forcément mais tu viens l'intégrer dans ta qualité.
+[17:39 -> 17:45] D'une manière ou d'une autre pour que les personnes qui n'étaient pas encore dans ta liste au moment où tu l'envoyais, puisqu'le recevoir à un moment.
+[17:45 -> 17:50] D'accord, donc il y a un décal à l'enfant que tu vois ce que sont les personnes qui vont me faire en processant.
+[17:50 -> 17:57] Oui, exactement. Après l'idée si tu veux c'est que Marketing Mania existe depuis 5 ans, 6 ans bientôt.
+[17:57 -> 18:03] Donc il y a beaucoup de contenus, la qualité on la revue en 2019 complètement.
+[18:03 -> 18:09] Donc voilà, c'est après c'est un arbitrage de quel contenu je vais mettre en avant, pourquoi, qu'est-ce qui va être le plus intéressant ?
+[18:09 -> 18:16] Le but c'est pas tout maintenant plus. Le but c'est de sélectionner les ressources ou les choses que tu veux parler qui seront les plus intéressants.
+[18:16 -> 18:25] Mais quand tu commences, bon toi tu commences pas mais quand tu n'as pas énormément de contenus, tu peux les rajouter à la suite, voire comment les intégrer.
+[18:25 -> 18:29] Ok ça marche, tu sais ce sera peut-être le cas où on vous coûte des grandiens un peu la qualité.
+[18:29 -> 18:34] On le fait que je l'ai mis en place, il y a un an, puis je vais plus tout fait quoi.
+[18:34 -> 18:35] Oui, c'est peut-être que...
+[18:35 -> 18:45] Oui, mais je t'aurai sûrement assez normal, sur si tu as quelqu'un qui est dédié au mailing dans la boîte, mais sinon tu l'as la meilleure jour de temps en temps.
+[18:45 -> 18:51] Du coup, la personne rejoins une de tes séquences à la cette qualité qui est dur généralement moins de 10 jours.
+[18:51 -> 18:58] Et après tu fais un lancement, tu envoies donc comme tu viens de le dire peut-être des contenus de manière spontanée.
+[18:58 -> 19:03] Voilà, un jour tu as envie de parler de quelque chose, tu viens de faire une vidéo, tu envoies une newsletter.
+[19:03 -> 19:08] Tout à fait, on est sur un email par semaine, des fois de 2 emails par semaine en fonction de mes envies,
+[19:08 -> 19:14] de mes oigins, si je suis heureux de quand tu fais un pas de email, enfin c'est très très, on va dire, allez à toi.
+[19:14 -> 19:18] Après, c'est souvent du contenu, c'est pas du contenu par email, c'est du contenu extérieur.
+[19:18 -> 19:25] Donc, ça va être un podcast, là en ce moment, je vais me strategier en place où je viens bien faire beaucoup de live pour parler à l'audience,
+[19:25 -> 19:29] notamment encore une fois dans cette idée d'avoir un peu de confiance et de savoir que je suis.
+[19:29 -> 19:37] Donc ça va être le lien des live, en disant là je suis en live telle date, ça va être si je fais vraiment une vidéo qui va être vraiment différente de la vie.
+[19:37 -> 19:41] C'est vraiment de la vie, qui va être plus importante pour moi parce que si je fais un tuto à la chèque fois, je vais en tout à l'aérement,
+[19:41 -> 19:45] je ressentais presque 2 ou 3 par semaine, donc je ne pouvais pas faire un email pour cette série d'influence.
+[19:45 -> 19:49] Par contre, du coup, là, c'est le voisin intéressant, du coup, je vais en voir la vidéo, c'est une vidéo vraiment spéciale.
+[19:49 -> 19:53] Donc voilà, ça peut comme ça que je process pour les emails.
+[19:53 -> 19:58] Au nettement, c'est assez découjus. Par exemple, il s'assoit qu'il y a un mot, je ne vois pas d'imails et il y a un mot d'après,
+[19:58 -> 20:05] je vois 2 emails par semaine. J'essaie de le faire le plus régulier possible, mais j'avoue que si il y a un mot, je suis sur un autre projet,
+[20:05 -> 20:09] je vais faire une nouvelle formation, j'imagine. Alors, ça c'est peu que je ne sais pas en face à une nouvelle formation,
+[20:09 -> 20:12] il y a beaucoup moins de emails, si partent de manière régulier.
+[20:12 -> 20:19] En tout cas, on voit que tu continues à envoyer du contenu, parce que tu nous as dit que tu faisais 2 lancements par an,
+[20:19 -> 20:25] actuellement, tu vas en augmenter, mais tu en fais quand même 2 par an. Ce qui fait que si la personne arrive au début,
+[20:25 -> 20:29] tu viens de me le faire ton lancement, la personne arrive après, elle doit attendre 6 mois.
+[20:29 -> 20:34] Si tu lui as envoyé aucun email et qu'après tu veux faire un lancement 6 mois après, c'est compliqué.
+[20:34 -> 20:41] Alors, il est tout à fait dans le milieu. Et d'ailleurs, au début, ce soci là, je l'ai eu au début du coup, au début 2020,
+[20:41 -> 20:47] j'ai eu ce soci là en fait de change de rendez-vous dans les cas qui étaient dans les simènes, mais ils étaient pas là en fait.
+[20:47 -> 20:52] Ils avaient oublié, ils étaient plus ou allés meils ou je sais pas, ils avaient ceci ou...
+[20:52 -> 20:58] Parce que en début 2020, j'avais beaucoup moins cette automative d'envoyer des emails réguliers.
+[20:58 -> 21:04] Au nettement, je voudrais être un email par moi même pas quoi. Et ça a été aussi du coup avec le copier à la cinéma,
+[21:04 -> 21:09] que j'ai vu qu'il y avait ce concept de confiance qui fait en mettre en place que je pense que j'avais perdu.
+[21:09 -> 21:15] En 2019, j'ai même pas assez de conséquentité. Après début 2020, je me suis dit, ok, c'est quand ce qu'elle est, c'est suffi.
+[21:15 -> 21:21] Et après, je me suis rendu compte que avec le premier lancement, il y avait beaucoup de gens qui étaient en fait des fantômes dans les simènes,
+[21:21 -> 21:24] parce que justement, je n'avais pas continué à garder cette situation avec eux.
+[21:25 -> 21:31] Super, je te propose qu'on passe à l'appage de moi ?
+[21:31 -> 21:32] Oui, sans souci.
+[21:32 -> 21:37] On va dire qu'en 2019, t'as fait un CA de 5 000 euros en vendant ces formations.
+[21:37 -> 21:40] Et depuis, t'as fait foi dix, comment évoluer ton trafic ?
+[21:40 -> 21:45] Il est rendu génére parce que, en gros, on est sur quelque chose qui est très...
+[21:45 -> 21:50] Tu vois, c'est donc en apciste, tu as le nombre de gens, on a rendu, tu as la date.
+[21:51 -> 21:59] Donc, du coup, on était à 495, on a réel 2019, et du coup, maintenant, on est à peu près à 6245 aujourd'hui, 13h0.
+[21:59 -> 22:02] Donc, on est sur quelque chose qui est assez linéaire.
+[22:02 -> 22:08] On peut être toute l'explosion ici parce que j'ai commencé à la pubister Facebook, mais finalement, c'est assez décoré,
+[22:08 -> 22:12] de mon contenu, de ce que j'ai fait. C'est simplement du coup le fait que j'ai commencé à la pub,
+[22:12 -> 22:15] mais du coup, c'est assez linéaire. C'est pas ça qui a fait exploser, on suffit d'affaire.
+[22:15 -> 22:18] Ce qui a fait exploser, c'était la manière dont...
+[22:18 -> 22:23] En fait, en fait, voilà, on en choisait une à deux vendre par l'insement, et puis après, on est fait d'ici quoi.
+[22:23 -> 22:25] Donc, on va évidemment ça change pour.
+[22:25 -> 22:27] Donc, on va...
+[22:27 -> 22:32] Donc, le frère qui est linéaire, après, je sais que l'or est dans la liste-mégre,
+[22:32 -> 22:37] je le beaucoup défend à garder ce train. C'est ton mentale constante et c'est glider de monter de plus en plus.
+[22:37 -> 22:42] Mais, en fait, le fait que mon chiffre d'affaires est monté, on ne vient pas de là-cours, on va dire que le système est...
+[22:42 -> 22:45] Mais, il me permet de garder un chiffre d'affaires en constance de mentation régulière,
+[22:45 -> 22:50] en fait, que je lui vois bien, c'est à dire, une fête que la prétentation de l'afforation a été bien différente.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Donc les personnes rejoignent l'un ou l'autre de ces deux optines. Ils ont du contenu gratuit, ils apprennent à se familiariser un peu avec ce que tu proposes, avec toi aussi, ta personnalité. Après, j'imagine que tu leur envoques un peu du contenu des emails réguliers. En gros du coup, le manusmetheur, la apparition des stades-héros, du coup, lance sur un premier email qui va être, je vais me présenter, un petit peu comme le premier email de Stan, qu'on voit dans l'apparenci. Enfin, je ne sais plus, on voit, moi, je vais te rasseter à le simec pour le lire, le relire tranquillement. Donc un petit peu comme ce petit email là. Et ensuite, on va juste avoir 7 jours où j'envoie du coup une vidéo par jour. Et après, ça en envoie sur la séquence qualité. Ouais, c'est cool. Voilà, donc je parle un petit peu de mes podcasts, je parle un petit peu du contenu qu'on fait sur YouTube. Et puis après, je sais qu'il y a deux ou trois problèmes de jetmanons, on y en a eu si il faut régler. Le premier, c'est le diplôme, c'est pas important. Parce que, du coup, les appelages qui vont dans une école pour avoir un diplôme, le problème, c'est que nous, dans notre domaine, le diplôme est parconnue. Le seul truc qui reconnaît, c'est le chorile. Je crois que de faire mon teur, je crois que c'est plus ses étoiles, mon teur ou pas, dans l'équipe. Avant, je faisais le montage, ouais. D'accord. Donc, tout le cas, du coup, toi, où votre menteur doit être très bien savoir que du coup, c'est pas le diplôme de l'école qui fait que tu sais faire du montage, mais c'est bien ta moindre des mots, ben, c'est un peu le même principe. Du coup, il y a ce qui est maire. Il n'y a pas besoin d'école pour faire du montage. Enfin, en tout cas, en tout cas, on est bien éco. On est au YouTube, au niveau tout ça, tu l'as apprends sur le tas, tu l'as apprends très rapidement. Là où tu vas avoir besoin d'une école peut-être, c'est si tu vas dans le cinéma, où tu dois suivre des process en lien, on dit, on digresse un peu, mais c'est si tu dois aller dans le cinéma où il y a des gros process avec toute une équipe, et où il faut comprendre ces process là. Mais sinon, il n'y a pas besoin d'école pour faire du montage. C'est vraiment remarque. Du coup, il y a des essais en fait, enfin, deuxième émimelle de la séquence qualité, ça recontre, tu réalise, ok, le diplôme est par un dispensable, ça n'a pas de diplôme tout à bien. Et ensuite, il y a un trois émimes, alors je vais te leur donner parce que je vous connais. Oui, si tu veux peut-être nous montrer ça, ça va bien. Bien sûr, je peux te montrer du coup, mon assez consommer, il s'est censé se s'en soucier. Ah, je te parle de fond. Réter le partage, tu dois pouvoir partager. Excellent. Du coup, ça c'est mon outil de séquence d'imméles. Alors, c'est vrai que ça, c'est un peu particulier. Tous nos outils nous s'intermentent. On n'a pas d'outil externe pour gérer les séquences imméles, pour gérer les pages de ventes, pour gérer les tracking, tout terres interne. Le seul truc qu'on a en externe, c'est le serveur qui envoie les émails pour nous. On utilise mailjet, mais c'est tout. Après, il reste tout terres en interne. Pourquoi ? Parce que avant, je suis pas mal d'outil externe, et le souci que j'avais, c'est que quand j'avais un problème, je ne savais pas si c'était mon outil externe. Et ça, ça me rendez fou. Et j'ai la chance d'être quelqu'un assez technique. Du coup, je fais une décision de l'embroquer. Donc on arrive à des outils externe. On prend que ce soit une outil interne. Et comme ça, si c'est un souci, c'est bien forcément toi. Du coup, ça va franchement changer la vie. On va pas mal de trucs. Je fais mon authorépender. Voilà. Tout à fait. Les écoles de design, de l'annuation 3D, ça me soulge. Je fais ma propre école. Tout à fait. Du coup, donc la séquence qualité. Donc ici, voilà, commence à marcher en gros. Voilà, un petit peu de gens qui ont entré les gens. Alors, c'est un petit peu spécial comme système, mais c'est parce que c'est un système qui est tiré du système de nos deux qui ont été utilisés en pipeline. Mais en gros, là, ça, c'est chaque, ça a vraiment chaque optique. Donc on a bien les gens qui arrivent des 7-0 ici. Par exemple, on a les gens qui arrivent sur une autre enrassion qui s'appelle le pipeline, qui a un 3ème optique, mais qui est pas sur le site parce que c'est projet en plus avancé. Donc c'est juste les gens qui regardent le groupe tutoriel. Ils tombent dessus, on va dire. Et après, t'as les abonnés classiques qui en fait correspondent à la sédiaire. Et qui correspondent par non de tutoriel classique. Quand on arrive sur les tutoriels du coup, comme je vais juste revenir à apprenant sur la page de ventre, enfin, à la page de prendre la sonde de site pour mettre en comprenne, ça correspond du coup à cette optique là ici, sur les 2,25. Et donc, il y a un par contre, au remain, je pense que ton système d'imailing, c'est pas forcément ce qu'il va nous intéresser, sauf si c'est important pour comprendre la suite, mais c'est tout ce pour un porteur d'imail. C'est tout ce pour un porteur d'imail, ce qui va à ou. Donc c'est juste pour dire, voilà, eux et eux vont pas m'emment le grand-fait. Parce que comme ils n'arrivent pas avec la même information, je veux être sûr qu'ils aient un contenu qui soit logique par rapport à ce qu'ils aient. Et c'est pour ça que... C'est pour ça que... Cela vont avoir du coup la sédiaire qui va être fait par rapport à la sédiaire, qui vont retrouver ça de jour. Et ensuite, comparer à eux, qui vont directement recevoir la séquence qualité. Donc en fait, si on prend en terme de timeline, il y a vraiment des collages. Quand on arrive depuis l'histoireur, on va directement avoir la séquence qualité. Alors que ceux qui arrivent par rapport aux sédiaireurs, ils vont avoir une semaine ou avoir le sédiaire, l'immére de présentation, et la séquence qualité va démarrer la semaine prochaine. Et la séquence qualité est pas exactement la même par rapport aux sédiaireurs que par rapport aux tutoriels. Ce qui est certain du coup, certainement, je dis que par exemple, on va essayer de dire que je n'ai pas répété dans la séquence immélle. Alors que ceux qui arrivent via les tutoriels, n'ont pas eu ces informations-là. Du coup, je répète ça. Notamment l'importance du chorile dans les sédiaireurs, aux gens parlent. Du coup, je suis moins dessus dans la séquence immélle, alors que ceux qui arrivent à l'histoire, ils connaissent pas cette importance-là. Du coup, j'appuie dessus à fond. Et du coup, pour la séquence immélle. Alors exactement ce que je raconte. Donc voilà un petit peu du mail déjà de présentation qu'on a. Ah ! Donc voilà, donc en gros, je me présente, je dis qu'il suis et du coup, pour un truc, je vous explique du coup le studio que j'ai monté avant de faire l'information. Donc tout ce qui va être studio de création audiovisuelle pour les entreprises. Alors simplement pour montrer que du coup, je parle d'un truc que je connais à minimum, si je peux dire. Et ensuite du coup, je explique ce que j'ai expliqué en début de vidéo avec toi, c'est le fait que je cherche à quelqu'un, je ne vais pas trouver. Et du coup, j'ai dû créer une formation pour les gens qui travaillent. Oh ouais, en fait, je me suis dit, pourquoi pas faire une formation tout courgante, juste que la création qui bossait avec moi. Donc voilà, donc je vais expliquer en fait un petit peu cette histoire. Donc voilà, après du coup, j'explique trop mis problème, notamment par le beaucoup des compétences profondes. Il y a un petit peu ce modèle-là aussi, finalement, quand on fait de la 3D, il y a deux solutions pour avoir la 3D. Ou on l'apprend dans du presse bouton, on se fait un historien en copie, exactement où est-ce que le mec clique pour avoir le même résultat. Le même du coup, c'est que tu comprends pas exactement ce qui se passe. Parce que par exemple, si je clique et comment culpe ce transformant super, je dis OK, super, quand je clique sur le bouton, ça transforme mon cul en sphère. Mais tu comprends pas ce qui se passe, pourquoi ton cul devait ne se faire, en fait, tu comprends juste le bouton, quand on ne commence faire. Et ça, c'est un souci parce que sur des seuls plus complexes, c'est encore pas en train de faire parler à un personnage, je suis toujours une truc, il n'y a pas un bouton sourire. Il faut créer le système pour que ton personnage sourire. Donc si tu comprends pas la création du système, ça marche pas. Et compétente profonde. Donc là, je remets les banques là-dessus en disant voilà, tout le monde va prendre un luceux et un particulier avec un souhait en particulier. Mais en fait, ce qui faut bien comprendre, c'est que la croix d'épargne, c'est pareil partout, c'est juste une interface qui change. Les compétences sont tout en les mêmes, c'est à prendre à comprendre ces concepts-là, ça va aller. Et à pas en me juin un exemple, si tu comprends pas un peu le concept de vecteur, eh bien tout va bien se passer pour toi. Par contre, si tu sais pas ce que c'est un vecteur, alors il y a beaucoup de problèmes que tu vas avoir quand tu vas arriver sur les choses qui vont être un peu plus avancées que juste copier un historique. Donc, je donne quelques égdentes de compétences à voir profonde. Et après, j'explique que, et c'est ça qui est intéressant, j'explique que si tu as pas ces compétences profondes-là, tu peux quand même travailler dans le domaine. Et moi, je connais beaucoup d'artistes, d'ailleurs, qui ont ça. Mais le jour où le logiciel, par exemple, à la mode change, et c'est de la semaine parce que c'est en train de se passer, c'est genre là, du coup, se retrouver à la rue. Parce que du coup, il ne peuvent pas s'adapter à prendre une officielle, il peut s'adapter à prendre une nouvelle technique, il ne peut même pas s'adapter à changer de boîte tellement s'est compliqué. Et d'ailleurs, aujourd'hui, dans l'industrie, un des plus gros problèmes que les employeurs rencontrent, c'est le fait que les futures employées ne veulent pas s'adapter à un logiciel. Ils ont leur logiciel de base, qu'ils ont en train d'école et ils veulent pas changer. Et du coup, c'est un gros problème parce que l'industrie change tout le temps. Donc, ça, c'est un enfer. Et du coup, si tu as des bases sur cette industrie, en disant non, moi, je suis prêt à m'adapter, à me former, au fur et à mesure, et à apprendre le logiciel dont la société a besoin, et pas que moi, je connais. Du coup, évidemment, par rapport au dot, t'as un avant-tache qui est non évigable. Et même du coup, par rapport à ce système de compétence profonde, tu peux d'adapter plus beaucoup plus facilement, que quelqu'un qui est voké faire un logiciel. Mais je crois que Stann, notamment, dans la formation, fait pas mal le même genre de parler entre... Voilà, on cherche toujours le marketing de petits trucs qui brillent les disastus pour machin. Alors, en fait, il explique bien qu'il faut avoir des compétences profondes qui sont le copier Rikim, comprendre la psychologie de prospect, etc. Ben, c'est un bon même principe, mais accession. On contacte tuialise le problème, en fait. Tout à fait, ouais. Ok. Donc voilà, ça c'est premier email, présentation et recontre avec ses les questions du problème. J'ai deux questions, d'y moi, la première. J'ai vu marquer Unreal. Unreal Engine, ouais. Unreal Engine, c'est... C'est comment il s'appelle celui qui a fait Fortnite. Oui, tout à fait, tout à fait, c'est moteur de jeu qui a fait Fortnite, ouais, exactement. Ok, donc ça c'est juste une question personne. Et l'autre question, est-ce que tu peux essayer de passer un peu plus vite sur ces emails, juste nous donner qu'est-ce que t'as mis en termes de marketing ? J'crois, ça marche. Ouais, parce que sinon, on n'aura pas à zétre-temps pour tout faire. Ok, sans souci. Ben, du coup, deux émignails, là, je parle du chorile, donc, à un point très important, à comprendre en leur citoyen, qu'on ne connaît pas forcément. Donc voilà, je mets un point qui est essentiel à savoir pour que, moi, derrière, je puisse présenter ma page de ventre, puisque un des prínces par argument de ventre, ça va être ce chorile-là. Donc si ça, parce que c'est la pas par archère. Donc c'est la solution en théorie, un petit peu ? La solution, oui, c'est plus que la solution en théorie, sans chorile, je peux pas avoir de métier quoi. C'est la solution en pratique, la vidéo qui présente ce que tu sais faire, si t'as pas ça, c'est le manque. La solution en théorie, ce serait avoir les compétences profondes pour pouvoir faire un chorile et la solution pratique, c'est faire ton chorile. Donc voilà, on va dire que ça, c'est un petit peu le... Comment tu m'as réalisé tes composants de profondes, comment tu les montres ? Ben, du coup, bien le chorile-là. Donc ici, deuxième émignail de le chorile. Troisième émignail du coup, de quoi je parle des étonnements ici, je regarde ce qui sera un petit bouton que j'ai écrits, cela. Alors là, du coup, il y a la société que j'ai aussi sur la plupart des gens qui me suivaient. C'est qu'il y a beaucoup de gens en fait, ils ont grand des panneaux. Ils font de la 3D 3 jours, puis il s'arrête parce que c'est difficile, c'est long, etc. Du coup, là, je vais remer un point sur le fait que si tu ne bouge pas le cu, entre guillemets, cela ne va pas le faire quoi. Tu ne peux pas me devenir artistroider en 6 mois, c'est vraiment un travail qui a assez long sur soi, il faut travailler tous les jours, et ça se fait en 1 an, 1,2 ans. Donc là, je vous recontes avec ce réalisme, là, tu en disant, si tu ne bouge pas le cu, ce n'est pas la peine de continuer. Il faut se bouger, et c'est normal que tu vas galérer tout le monde passe par là. Aussi, je veux aussi enlever le mite dans ce timel que ça peut être facile. Ce que je vais expliquer, c'est que c'est pas facile, c'est vraiment une galère dans ce sens 3D. Tu vas faire des nukements, je vais prendre la tête sur un problème que tout le monde trouverait bizarre, une nuit, et c'est normal. Là, je vous recontes avec ce réalisme, il y a que c'est normal, parce qu'il y a beaucoup de gens qui vivent ça et qui se disent, mais du coup, en fait, c'est peut-être juste pas fait pour moi quoi. C'est juste que je ne comprends pas, et je ne vous passe pas ça à chose. Là, je veux vraiment montrer que non, c'est normal, on passe ça, il faut passer. Voilà un petit peu sur celui-là. Sur le 3ème du coup, ici, j'explique en fait qu'il y a un gros souci avec notre domaine, donc un autre redire, un autre idée ancré dans la tête de mon prospect, c'est qu'il pense que peut-être que la 3D, il fait un bon ordinateur. La peur de la gens, avant de faire la 3D, ils vont se dire, ok, j'ai un PC à 2005, là. Et là, du coup, je recontes avec ça en disant, on a fait jouer à cette parque, avec des ordis, aujourd'hui, qui peut être 20 euros, et c'est mégalien. Donc, il faut bien que tu comprennes que faire de l'image à la synthèse, oui, ça demande de la ressource, mais apprendre une main de synthèse, tu n'as pas besoin en fait de ressource, parce que du coup, tout ce que tu veux faire de façon la première année, la ressource, on n'aura même pas besoin, tu seras même pas là en fait. Donc, j'explique vraiment que il ne faut pas directement investir dans un PC, il faut mieux investir dans la connaissance, et surtout que le PC, je l'endra au fur et à mesure, une fois que tu seras bloqué, tu mets le trajet, tu sais que vous posons, etc. Mais les gens, ils se mettent souvent de bâir, en disant, ok, je ne la chaisait de jeu, je ne commence pas la 3D, tant que je ne vais pas te laisser, beaucoup, pareil, cette email recontent avec ce qui s'est dit, en disant, non, non, attention, ne fais pas un PC, il faut dire que ce problème là, c'est le plus gros, enfin, c'est la plus grosse objection de mon prospect, l'ordinaire. D'accord, c'est ce que j'allais dire, c'est-à-dire que tu es deux derniers emails, tu traites des grosses objections. Ouais, parce que... Première, c'est, ah, mais en fait, j'ai commencé mais c'est dur, la pola deuxième, c'est, ah oui, mais j'ai pas le bon matériel. Tout de fait, tout de fait, pourquoi ? C'est, ouais, vas-y. Et après, je te laisserai bien sûr continuer. Pourquoi ? Parce qu'en fait, pendant l'isséquence de vente, je me suis rendu compte que ça revenait souvent, et du coup, que mon prospect était pas éduqué. Du coup, maintenant, j'ai l'immé à un qualité, plus un email d'éducation mis sur un autre angle pour réexcuquer le même problème, tellement ça revient. Et encore maintenant, j'ai encore... Ça revient encore, on me le dit encore, dans les sondages, pourquoi j'en pachais ? Ah ben, j'ai pas assez bon PC, pas d'autre. Donc je sais que c'est un vrai qui est extrêmement difficile à faire ça la tête, donc on va dire que j'ai appuits dessus, vont en termes, donc voilà. Ouais, du dessert de ta qualité, en fait, pour vraiment préparer le terrain, au moment où tu vas faire ton lancement, les personnes ont déjà eu les réponses à leurs objections. Ouais, objection est un petit peu d'éducation aussi sur le fait que... C'est en fait... C'est vrai que du coup, on remarquait, on voit ça que c'est une objection, on ne j'ai pas acheté parce que je n'ai pas assez de puissance au mon PC. Mais pour mon prospect, ce même pas, il n'y a pas acheté. C'est il a arrêté que ça va 3D, parce qu'il pensait qu'il a... C'est même pas, il y a encore quelqu'un d'autre. C'est vraiment... Pour lui, c'est voilà, c'est un arénette, mais du coup, je fais son je passe cette puissance et ça arrive. Et j'abandonne dès que je voulais faire la traînée. Donc c'est pour moi, c'est une objection, mais pour le prospect, c'est encore pire. C'est cette objection, en fait, tu la traites pour le moment. Alors, ça va te servir pour t'avantes, mais c'est surtout que, si tu ne traites pas cette objection rapidement, la personne arrête complètement de lire, en fait, dès le début. Et peut-être même ce déabonne. Ah oui, donc ça c'est vraiment pour vrai, monsieur. Ouais, c'est important, l'effection. Quatreième du coup, c'est le diplôme, donc j'en ai paré de théleurs, donc je parlais dans dessus. Du coup, là, c'est juste pour encore dans la tête, les gens qui ne t'appellent pas de diplôme tout à bien, je vais pas mourir. Et enfin, là, je présente le podcast. Pourquoi je prends un peu de podcast? Parce que il y a très peu de gens qui écoutent une podcast. Alors, je ne vais pas le traquer exact. Il faut pas y avoir, je sais qu'il y ait une, mais il n'est quasi nésistant. J'ai peut-être 100 personnes, 200 personnes en tout. Alors, par contre, c'est 200 personnes, elles sont qualifiées, mais... Non, merci. J'allais dire, 100 personnes qui écoutent un podcast sur l'Umotion Design, c'est des personnes qui sont... Voilà, qui sont vraiment intéressées par l'Umotion Design. Et ça, c'est cool. Ça, c'est vraiment très cool. Et du coup, je en parle rapidement, du coup, on se met là, pour que l'on t'aille pour le podcast et pour qu'on te laissait quelques personnes. Et s'il y a bien un truc qui est pareil, c'est tout mes clients, c'est qu'ils ont écouté mon podcast à un moment avant de la... Donc, je sais que du coup, c'est un point important sur lequel d'ailleurs, on ne sait pas beaucoup tout à vend. Par court de vendre, c'est quelque chose à un... un técrit quoi. Ouais, voilà, tout à fait. Et du coup, c'est la séquence qualité, du coup, quand on arrive depuis le historiel, on a depuis cette erreur, on a d'abord du coup, les cette erreur qui arrive. Et après une séquence qualité, un petit peu modifiée, on voit qu'on est un peu sur le même principe. Donc, sauf que là, je parle du podcast avant, ouais, quelque chose qui ne sont pas dans mes morts. Mais c'est simplement pour de la cohérence par rapport à ce dont j'ai paré dans les vidéos. Après, les idées sont les mêmes, c'est juste qu'elles sont pas préventées dans mes morts. Voilà. D'accord, ok. Super. Comment tu gères ce qualité du coup ? C'est-à-dire que les personnes généralement les séquences elles sont sur cette jour. Et ensuite, ton qualité, il y a combien de temps ? Dans vos quelques fréquences. Alors du coup, là, on peut le voir, ici, je vais en montrer. Donc, on a, en gros, sa cage représentent un email par jour. Donc, si c'est là, c'est à certains de la semaine quand la personne s'inscrit. Donc, ça c'est lundi, imaginement. Donc, lundi, mardi, mardi, jeudi, padymail, vendredi, il y a un petit padymail, il y mange pas d'imail, pas d'imail. Donc, on a eu 8 emails, on est sur une semaine et demi, un peu moins, une semaine et un jour. Et sur la fin, on est sur un email tous les deux jours. Et là, au début, on a trois emails pour rattraper, en fait, ce que c'était dans les 7-0 en fait, à la place. Et c'est pour ça que dans les 7-0, du coup, ici, on a, on a pas d'imail au début, en fait. Parce qu'en fait, c'est des emails de 7-0 qui ont vraiment, c'est... C'est pour ça que un peu moins d'imail à la séquence des 7-0, parce que j'ai, j'ai, j'ai, j'ai, j'ai, j'ai, majet un peu le morceau dans les 7-0, et aussi du coup, les 7-0, il y a quand même le premier email des 7-0, c'est, je me, je me présente. Parce que du coup, à ça, au début, il ne veut pas, c'est que ça arrive, il faut absolument t'es, c'est d'extincer, il faut, il doit s'en retirer. Ah ouais, pour connecter. C'est le but de qualité. No like trust. Le but, c'est que, no, comme, comme, le rendons l'indique, connaître, apprécié et puis faire confiance. Il faut que les gens y connectent avec toi, avec la personne qui, qui, qui vend. Et si c'est une entreprise, il faut que, il faut que, c'est à ça que ça re-branding, c'est à personifier un peu, soit l'appel, la marque, soit l'équipe qui est derrière, mais en tout cas, que les gens connectent avec toi et qui fassent confiance. Parce que quand ils font confiance, une fois que tu vas lancer ton produit, c'est complètement différent. Ils vont des achete-pour un inconnu, ils achètent à, ah oui, Romain qui a fait, qui fait du motion design depuis telle date, il a même monté une boîte, en plus, il m'a parlé de ça et ça, j'ai trouvé ça super intéressant, enfin, tu vois, c'est, ça fait une grosse différence. Et encore, je trouve que tu as l'âte à séquence qualité, elle est, elle est assez courte. Et parce que nous, si tu veux chez Marketing Mania, on envoie une qualité toutes les semaines, pendant plusieurs mois. Une fois que les personnes sont rentrées dans la première séquence. Et on va leur redistribuer du contenu qui a été fait, on va l'en... Voilà, Stan, Stan parle un peu de lui, je crois au début, comme tu le fais et comme du coup on vient de l'expliquer. Mais après, c'est surtout faire du Nord-Terreur, c'est à dire envoyer du contenu vers si par là des bonnes ressources pour continuer à garder la relation aussi. D'accord pas que... Du coup par rapport à ça j'ai une question parce que moi du coup le contenu je l'envoie à mesure des envies si je puis dire parce que du coup je l'envoie aussi, je l'envoie aussi des images et on va dire spontanées à toute ma liste avec du contenu. Comment vous gerez ça c'est un jour où vous avez une qualité et le fait d'envoyer du contenu avec le liste. Est-ce que comment vous gerez le fait que ça puisse se super poser du coup ? Est-ce que tu fais ? Je suis pas sûr à 100% mais ce que tu peux faire en fait c'est... Quand tu as un nouveau contenu tu l'envoies à tout le monde et ensuite tu viens de rajouter à la suite ou pas à la suite forcément mais tu viens l'intégrer dans ta qualité. D'une manière ou d'une autre pour que les personnes qui n'étaient pas encore dans ta liste au moment où tu l'envoyais, puisqu'le recevoir à un moment. D'accord, donc il y a un décal à l'enfant que tu vois ce que sont les personnes qui vont me faire en processant. Oui, exactement. Après l'idée si tu veux c'est que Marketing Mania existe depuis 5 ans, 6 ans bientôt. Donc il y a beaucoup de contenus, la qualité on la revue en 2019 complètement. Donc voilà, c'est après c'est un arbitrage de quel contenu je vais mettre en avant, pourquoi, qu'est-ce qui va être le plus intéressant ? Le but c'est pas tout maintenant plus. Le but c'est de sélectionner les ressources ou les choses que tu veux parler qui seront les plus intéressants. Mais quand tu commences, bon toi tu commences pas mais quand tu n'as pas énormément de contenus, tu peux les rajouter à la suite, voire comment les intégrer. Ok ça marche, tu sais ce sera peut-être le cas où on vous coûte des grandiens un peu la qualité. On le fait que je l'ai mis en place, il y a un an, puis je vais plus tout fait quoi. Oui, c'est peut-être que... Oui, mais je t'aurai sûrement assez normal, sur si tu as quelqu'un qui est dédié au mailing dans la boîte, mais sinon tu l'as la meilleure jour de temps en temps. Du coup, la personne rejoins une de tes séquences à la cette qualité qui est dur généralement moins de 10 jours. Et après tu fais un lancement, tu envoies donc comme tu viens de le dire peut-être des contenus de manière spontanée. Voilà, un jour tu as envie de parler de quelque chose, tu viens de faire une vidéo, tu envoies une newsletter. Tout à fait, on est sur un email par semaine, des fois de 2 emails par semaine en fonction de mes envies, de mes oigins, si je suis heureux de quand tu fais un pas de email, enfin c'est très très, on va dire, allez à toi. Après, c'est souvent du contenu, c'est pas du contenu par email, c'est du contenu extérieur. Donc, ça va être un podcast, là en ce moment, je vais me strategier en place où je viens bien faire beaucoup de live pour parler à l'audience, notamment encore une fois dans cette idée d'avoir un peu de confiance et de savoir que je suis. Donc ça va être le lien des live, en disant là je suis en live telle date, ça va être si je fais vraiment une vidéo qui va être vraiment différente de la vie. C'est vraiment de la vie, qui va être plus importante pour moi parce que si je fais un tuto à la chèque fois, je vais en tout à l'aérement, je ressentais presque 2 ou 3 par semaine, donc je ne pouvais pas faire un email pour cette série d'influence. Par contre, du coup, là, c'est le voisin intéressant, du coup, je vais en voir la vidéo, c'est une vidéo vraiment spéciale. Donc voilà, ça peut comme ça que je process pour les emails. Au nettement, c'est assez découjus. Par exemple, il s'assoit qu'il y a un mot, je ne vois pas d'imails et il y a un mot d'après, je vois 2 emails par semaine. J'essaie de le faire le plus régulier possible, mais j'avoue que si il y a un mot, je suis sur un autre projet, je vais faire une nouvelle formation, j'imagine. Alors, ça c'est peu que je ne sais pas en face à une nouvelle formation, il y a beaucoup moins de emails, si partent de manière régulier. En tout cas, on voit que tu continues à envoyer du contenu, parce que tu nous as dit que tu faisais 2 lancements par an, actuellement, tu vas en augmenter, mais tu en fais quand même 2 par an. Ce qui fait que si la personne arrive au début, tu viens de me le faire ton lancement, la personne arrive après, elle doit attendre 6 mois. Si tu lui as envoyé aucun email et qu'après tu veux faire un lancement 6 mois après, c'est compliqué. Alors, il est tout à fait dans le milieu. Et d'ailleurs, au début, ce soci là, je l'ai eu au début du coup, au début 2020, j'ai eu ce soci là en fait de change de rendez-vous dans les cas qui étaient dans les simènes, mais ils étaient pas là en fait. Ils avaient oublié, ils étaient plus ou allés meils ou je sais pas, ils avaient ceci ou... Parce que en début 2020, j'avais beaucoup moins cette automative d'envoyer des emails réguliers. Au nettement, je voudrais être un email par moi même pas quoi. Et ça a été aussi du coup avec le copier à la cinéma, que j'ai vu qu'il y avait ce concept de confiance qui fait en mettre en place que je pense que j'avais perdu. En 2019, j'ai même pas assez de conséquentité. Après début 2020, je me suis dit, ok, c'est quand ce qu'elle est, c'est suffi. Et après, je me suis rendu compte que avec le premier lancement, il y avait beaucoup de gens qui étaient en fait des fantômes dans les simènes, parce que justement, je n'avais pas continué à garder cette situation avec eux. Super, je te propose qu'on passe à l'appage de moi ? Oui, sans souci. On va dire qu'en 2019, t'as fait un CA de 5 000 euros en vendant ces formations. Et depuis, t'as fait foi dix, comment évoluer ton trafic ? Il est rendu génére parce que, en gros, on est sur quelque chose qui est très... Tu vois, c'est donc en apciste, tu as le nombre de gens, on a rendu, tu as la date. Donc, du coup, on était à 495, on a réel 2019, et du coup, maintenant, on est à peu près à 6245 aujourd'hui, 13h0. Donc, on est sur quelque chose qui est assez linéaire. On peut être toute l'explosion ici parce que j'ai commencé à la pubister Facebook, mais finalement, c'est assez décoré, de mon contenu, de ce que j'ai fait. C'est simplement du coup le fait que j'ai commencé à la pub, mais du coup, c'est assez linéaire. C'est pas ça qui a fait exploser, on suffit d'affaire. Ce qui a fait exploser, c'était la manière dont... En fait, en fait, voilà, on en choisait une à deux vendre par l'insement, et puis après, on est fait d'ici quoi. Donc, on va évidemment ça change pour. Donc, on va... Donc, le frère qui est linéaire, après, je sais que l'or est dans la liste-mégre, je le beaucoup défend à garder ce train. C'est ton mentale constante et c'est glider de monter de plus en plus. Mais, en fait, le fait que mon chiffre d'affaires est monté, on ne vient pas de là-cours, on va dire que le système est... Mais, il me permet de garder un chiffre d'affaires en constance de mentation régulière, en fait, que je lui vois bien, c'est à dire, une fête que la prétentation de l'afforation a été bien différente.

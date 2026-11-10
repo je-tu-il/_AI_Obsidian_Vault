@@ -1,0 +1,83 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 18. Le protocole MCP.mp4
+# Généré le : 2026-10-26 16:11:28 via Faster-Whisper (base)
+# Durée audio : 08:22 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:03] On passe maintenant à la notion des MCP.
+[00:03 -> 00:09] On va pouvoir la définir comme quelque chose qui s'apparente à une prise universelle ici.
+[00:09 -> 00:18] Alors en anglais MCP ça veut dire, je ne le mets pas à noter ici, modèle, texte,
+[00:18 -> 00:22] protocole, voilà normalement je ne vais pas faire faute.
+[00:22 -> 00:26] Alors le modèle ici c'est l'intelligence artificielle, donc c'est Claude.
+[00:26 -> 00:30] Le contexte, ça va être l'information dont elle a besoin pour travailler.
+[00:30 -> 00:35] Là on va repartir sur l'exemple du fichier Excel, donc une base de données, ça peut être des messages Slack,
+[00:35 -> 00:39] ça peut être n'importe quoi, protocole, ça va être le standard de communication.
+[00:39 -> 00:47] C'est pour ça qu'on dit la prise universelle, parce qu'en fait c'est le câble qui va relier les deux de manière sécurisée.
+[00:47 -> 00:51] Donc on va retrouver ici des fonctionnalités pour connecter l'IA à d'autres outils,
+[00:51 -> 00:58] lire une base de données et l'IA ensuite sort de votre dossier de code.
+[00:59 -> 01:06] Et que le petit schéma ici avec des formes toujours pareil, voilà, c'est vraiment histoire de dire qu'il y a une prise ici entre
+[01:06 -> 01:16] Claude et ici notre protocole, enfin ici entre notre fichier Excel pardon ici.
+[01:16 -> 01:26] Donc on part du principe que Claude code est très bon pour le texte, mais il ne sait pas lire forcément l'intérieur d'un fichier Excel,
+[01:26 -> 01:31] Excel, SX. Donc le MCP, ça va être une prise qu'on va brancher sur Claude pour lui donner,
+[01:31 -> 01:35] en quelque sorte, des nouveaux pouvoirs. On va connecter Claude à un outil,
+[01:35 -> 01:41] il s'est lié à des fichiers locaux, au lieu de copier coller vocologne Excel, pas en dans le chat,
+[01:41 -> 01:45] on va brancher Claude directement dans votre dossier, donc dans le monde dossier ici download,
+[01:45 -> 01:51] il y a va pouvoir ouvrir Excel tout seul pour pouvoir y répondre.
+[01:51 -> 02:01] On va retourner dans Claude, on va utiliser ici une petite... on va retourner ici, donc nouvelle session toujours,
+[02:01 -> 02:11] on va repartir ici, si je mets mon dossier, je vais ici...
+[02:11 -> 02:18] Je vais dire du copier, on va revoir ça pour le moment, là c'est juste histoire de
+[02:18 -> 02:27] utiliser la commande, voilà, et cette fois-ci je vais ajouter le dossier qui contient donc
+[02:27 -> 02:34] mon dossier, mon fichier Excel, pardon, donc je vais ouvrir mon terminal ici, alors ici je vais
+[02:34 -> 02:40] hop rejuiser, peu importe, on va appeler Claude dans mon terminal et on va utiliser cette fonction,
+[02:40 -> 02:44] alors est-ce que je peux... je ne sais pas la coller là, donc c'est pas grave, on va mettre ici
+[02:44 -> 02:58] Claude MCP Ad File System de tirer ici, c'est à ça, alors ici le symbole un petit peu bizarre,
+[02:58 -> 03:04] alors comment je fais ici, alors la petite vague, vous restez appuyer sur votre touche Alt,
+[03:04 -> 03:12] j'ai de votre clavier, et le petit numéro 2, il y a en tout de votre touche de clavier
+[03:12 -> 03:19] à zertier, et voilà, et là vous allez pouvoir mettre une petite vague ici, un oblique, et moi j'ai
+[03:19 -> 03:24] mon dossier, donc on va envoyer cette commande, alors cette commande c'est pour ajouter une compétence MCP Ad,
+[03:24 -> 03:31] vous ajoutez une compétence File System, ici c'est l'outil qui nous permet de fouiller dans des dossiers,
+[03:31 -> 03:35] en fait là je lui donne l'autorisation d'aller tout simplement dans mon dossier téléchargement,
+[03:36 -> 03:43] donc là il demande d'approuver, j'approuvissais, et il va effectuer une branche, une connexion
+[03:43 -> 03:50] justement avec notre dossier téléchargement, et donc en fait notre fichier Excel, donc on va pouvoir
+[03:50 -> 03:56] lui poser une petite question, donc là il nous a dit donne le file système MCP Server As Bin Ad, donc
+[03:56 -> 04:02] notre fichier local, donc là il reingue access tout, donc Claude a bien accès, on restera de Claude Code
+[04:03 -> 04:12] et on va pouvoir relancer Claude, donc là il nous l'a dit qu'on peut relancer Claude,
+[04:12 -> 04:18] parce que là je crois que si je lui envoie une commande ça n'a pas fonctionné, on va redémarrer Claude
+[04:18 -> 04:24] dans le doute, donc concrètement ce qu'il a fait, j'ai relancé mon Claude, j'ai relancé mon terminal
+[04:24 -> 04:29] ici avec Claude, il a fait ici en fait c'est que Claude a télécharger un petit programme en arrière
+[04:30 -> 04:37] et l'ajouter assez réglage, donc là on a bien relancé Claude, en fait c'est comme si on
+[04:37 -> 04:42] installait une nouvelle imprimante, parfois il faut redémarrer l'ordinateur pour que notre déateur
+[04:42 -> 04:49] reconnaisse notre imprimante, donc je relance Claude ici en apparence comme vous pouvez le voir
+[04:49 -> 04:55] rien à changer, mais derrière en fait dans les paramétraches Claude a une nouvelle compétence, il a le
+[04:55 -> 05:03] droit d'aller fouiller dans nos téléchargements dans mon dossier, Donne-Laud. Donc maintenant si je lui
+[05:03 -> 05:16] demande ici, alors je vais lui demander Claude, on utilise les outils pour lire mon fichier basse.
+[05:17 -> 05:30] Point xx dans mon dossier Donne-Laud et donne moi le nom des 3 premiers onglés,
+[05:30 -> 05:37] je vais pu se rentrer ici, donc là Claude, normalement si tout fonctionne bien il va pas nous dire,
+[05:37 -> 05:48] je ne peux pas le faire, j'ai pas les droits etc. Alors qu'est-ce qui nous dit, le MCPFile
+[05:48 -> 05:54] système est restreint au dossier du projet, je vais utiliser un scriptif, Piton, OK, alors effectivement
+[05:54 -> 05:59] parce que j'étais dans mon dossier Bulldox, je pense que c'est pour ça, donc voilà, donc là c'est bon,
+[05:59 -> 06:07] il a utilisé Piton, donc là je vais utiliser Bâche, Piton, OK, il porte, il a trouvé les 3 onglés et il
+[06:07 -> 06:15] a maintenant, il nous a donné les 3 premiers onglés de notre fichier sont peut-il 1835 et 13. Donc voilà,
+[06:15 -> 06:22] là on a appris justement à connecter ici notre Claude à d'autres outils, ça peut être plein d'autres
+[06:22 -> 06:28] choses, là on a utilisé dans le cas pour un fichier Excel et voilà ça peut être des bâts de données,
+[06:28 -> 06:35] ça peut être ici Slack, voilà il y a plein d'autres choses, moi par exemple ici, alors sur ce compte,
+[06:35 -> 06:42] sur Claude, qui je vais dans le petit plus ici, vous allez retrouver en fait vos connecteurs,
+[06:42 -> 06:49] vous allez retrouver ici, alors Power BI, Modeling MCP, ça c'est un, par exemple, c'est une extension,
+[06:49 -> 06:56] donc ça a MCP pour Power BI qui permet justement de lire directement des fichiers Power BI et qu'il puisse
+[06:56 -> 07:03] directement interagir et manipuler dedans, parce que là c'est tout l'intérêt, par exemple ici dans
+[07:03 -> 07:15] mon Claude je vais lui dire, ok ajoute un nouvel onglet avec en colonne A les chiffres, non je mets
+[07:15 -> 07:22] les lettres de l'alphabet, on va pouvoir le vérifier après mais justement il va modifier directement
+[07:22 -> 07:27] dans le fichier, là il a les droits et d'où l'intérêt aussi de cette connexion pour Power BI et qui
+[07:27 -> 07:33] existe aussi justement pour plein d'autres connecteurs, si je clique ici sur plus vous allez retrouver
+[07:33 -> 07:38] justement dedans je vous parlais ici avec Slack notamment, là vous allez retrouver tous les
+[07:38 -> 07:45] différents connecteurs qui existent aujourd'hui, dans Claude, à savoir que tous les jours on a d'autres
+[07:45 -> 07:53] outils qui viennent s'ajouter ici, donc nous si on reprend notre petit Claude ici, donc c'est fait et
+[07:53 -> 07:59] là il nous a ajouté, alors je pourrai ouvert mon fichier pour vérifier avec vous, même si j'ai aucun doute
+[08:00 -> 08:05] sur ce qui vient de nous faire, alors si je vous le partage ici à l'écran, hop, la petite base
+[08:05 -> 08:10] excellent, voilà, donc est-ce qui nous l'a mis à la fin, parce que j'ai beaucoup d'onglais,
+[08:10 -> 08:15] ça ne va pas rien, Alphabet, on retrouve l'Alphabet ici, il nous l'a mis en majestule, peut-en
+[08:15 -> 08:19] porte mais en tout cas il a réalisé ici la tâche qu'on lui a demandé,
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+On passe maintenant à la notion des MCP. On va pouvoir la définir comme quelque chose qui s'apparente à une prise universelle ici. Alors en anglais MCP ça veut dire, je ne le mets pas à noter ici, modèle, texte, protocole, voilà normalement je ne vais pas faire faute. Alors le modèle ici c'est l'intelligence artificielle, donc c'est Claude. Le contexte, ça va être l'information dont elle a besoin pour travailler. Là on va repartir sur l'exemple du fichier Excel, donc une base de données, ça peut être des messages Slack, ça peut être n'importe quoi, protocole, ça va être le standard de communication. C'est pour ça qu'on dit la prise universelle, parce qu'en fait c'est le câble qui va relier les deux de manière sécurisée. Donc on va retrouver ici des fonctionnalités pour connecter l'IA à d'autres outils, lire une base de données et l'IA ensuite sort de votre dossier de code. Et que le petit schéma ici avec des formes toujours pareil, voilà, c'est vraiment histoire de dire qu'il y a une prise ici entre Claude et ici notre protocole, enfin ici entre notre fichier Excel pardon ici. Donc on part du principe que Claude code est très bon pour le texte, mais il ne sait pas lire forcément l'intérieur d'un fichier Excel, Excel, SX. Donc le MCP, ça va être une prise qu'on va brancher sur Claude pour lui donner, en quelque sorte, des nouveaux pouvoirs. On va connecter Claude à un outil, il s'est lié à des fichiers locaux, au lieu de copier coller vocologne Excel, pas en dans le chat, on va brancher Claude directement dans votre dossier, donc dans le monde dossier ici download, il y a va pouvoir ouvrir Excel tout seul pour pouvoir y répondre. On va retourner dans Claude, on va utiliser ici une petite... on va retourner ici, donc nouvelle session toujours, on va repartir ici, si je mets mon dossier, je vais ici... Je vais dire du copier, on va revoir ça pour le moment, là c'est juste histoire de utiliser la commande, voilà, et cette fois-ci je vais ajouter le dossier qui contient donc mon dossier, mon fichier Excel, pardon, donc je vais ouvrir mon terminal ici, alors ici je vais hop rejuiser, peu importe, on va appeler Claude dans mon terminal et on va utiliser cette fonction, alors est-ce que je peux... je ne sais pas la coller là, donc c'est pas grave, on va mettre ici Claude MCP Ad File System de tirer ici, c'est à ça, alors ici le symbole un petit peu bizarre, alors comment je fais ici, alors la petite vague, vous restez appuyer sur votre touche Alt, j'ai de votre clavier, et le petit numéro 2, il y a en tout de votre touche de clavier à zertier, et voilà, et là vous allez pouvoir mettre une petite vague ici, un oblique, et moi j'ai mon dossier, donc on va envoyer cette commande, alors cette commande c'est pour ajouter une compétence MCP Ad, vous ajoutez une compétence File System, ici c'est l'outil qui nous permet de fouiller dans des dossiers, en fait là je lui donne l'autorisation d'aller tout simplement dans mon dossier téléchargement, donc là il demande d'approuver, j'approuvissais, et il va effectuer une branche, une connexion justement avec notre dossier téléchargement, et donc en fait notre fichier Excel, donc on va pouvoir lui poser une petite question, donc là il nous a dit donne le file système MCP Server As Bin Ad, donc notre fichier local, donc là il reingue access tout, donc Claude a bien accès, on restera de Claude Code et on va pouvoir relancer Claude, donc là il nous l'a dit qu'on peut relancer Claude, parce que là je crois que si je lui envoie une commande ça n'a pas fonctionné, on va redémarrer Claude dans le doute, donc concrètement ce qu'il a fait, j'ai relancé mon Claude, j'ai relancé mon terminal ici avec Claude, il a fait ici en fait c'est que Claude a télécharger un petit programme en arrière et l'ajouter assez réglage, donc là on a bien relancé Claude, en fait c'est comme si on installait une nouvelle imprimante, parfois il faut redémarrer l'ordinateur pour que notre déateur reconnaisse notre imprimante, donc je relance Claude ici en apparence comme vous pouvez le voir rien à changer, mais derrière en fait dans les paramétraches Claude a une nouvelle compétence, il a le droit d'aller fouiller dans nos téléchargements dans mon dossier, Donne-Laud. Donc maintenant si je lui demande ici, alors je vais lui demander Claude, on utilise les outils pour lire mon fichier basse. Point xx dans mon dossier Donne-Laud et donne moi le nom des 3 premiers onglés, je vais pu se rentrer ici, donc là Claude, normalement si tout fonctionne bien il va pas nous dire, je ne peux pas le faire, j'ai pas les droits etc. Alors qu'est-ce qui nous dit, le MCPFile système est restreint au dossier du projet, je vais utiliser un scriptif, Piton, OK, alors effectivement parce que j'étais dans mon dossier Bulldox, je pense que c'est pour ça, donc voilà, donc là c'est bon, il a utilisé Piton, donc là je vais utiliser Bâche, Piton, OK, il porte, il a trouvé les 3 onglés et il a maintenant, il nous a donné les 3 premiers onglés de notre fichier sont peut-il 1835 et 13. Donc voilà, là on a appris justement à connecter ici notre Claude à d'autres outils, ça peut être plein d'autres choses, là on a utilisé dans le cas pour un fichier Excel et voilà ça peut être des bâts de données, ça peut être ici Slack, voilà il y a plein d'autres choses, moi par exemple ici, alors sur ce compte, sur Claude, qui je vais dans le petit plus ici, vous allez retrouver en fait vos connecteurs, vous allez retrouver ici, alors Power BI, Modeling MCP, ça c'est un, par exemple, c'est une extension, donc ça a MCP pour Power BI qui permet justement de lire directement des fichiers Power BI et qu'il puisse directement interagir et manipuler dedans, parce que là c'est tout l'intérêt, par exemple ici dans mon Claude je vais lui dire, ok ajoute un nouvel onglet avec en colonne A les chiffres, non je mets les lettres de l'alphabet, on va pouvoir le vérifier après mais justement il va modifier directement dans le fichier, là il a les droits et d'où l'intérêt aussi de cette connexion pour Power BI et qui existe aussi justement pour plein d'autres connecteurs, si je clique ici sur plus vous allez retrouver justement dedans je vous parlais ici avec Slack notamment, là vous allez retrouver tous les différents connecteurs qui existent aujourd'hui, dans Claude, à savoir que tous les jours on a d'autres outils qui viennent s'ajouter ici, donc nous si on reprend notre petit Claude ici, donc c'est fait et là il nous a ajouté, alors je pourrai ouvert mon fichier pour vérifier avec vous, même si j'ai aucun doute sur ce qui vient de nous faire, alors si je vous le partage ici à l'écran, hop, la petite base excellent, voilà, donc est-ce qui nous l'a mis à la fin, parce que j'ai beaucoup d'onglais, ça ne va pas rien, Alphabet, on retrouve l'Alphabet ici, il nous l'a mis en majestule, peut-en porte mais en tout cas il a réalisé ici la tâche qu'on lui a demandé,

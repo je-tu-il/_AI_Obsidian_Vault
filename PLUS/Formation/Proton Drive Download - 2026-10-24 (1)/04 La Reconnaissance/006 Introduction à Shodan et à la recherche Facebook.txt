@@ -1,0 +1,143 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 006 Introduction à Shodan et à la recherche Facebook.mp4
+# Généré le : 2026-10-26 16:45:14 via Faster-Whisper (base)
+# Durée audio : 10:24 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] faisons suite à la vidéo sur le Google Aking, on va présenter d'autres moteurs de recherche
+[00:04 -> 00:10] et en tout cas d'autres façons de rechercher des informations lors de l'étape de la reconnaissance.
+[00:10 -> 00:16] Pour cela, j'introduis le fameux Chaudhane, aussi appelé le moteur de recherche des accueurs,
+[00:16 -> 00:23] au sens où il permet de trouver des informations qui sont plutôt liées à tous les objets connectés
+[00:23 -> 00:28] et qui me permet de les filtrer, de les organiser, de les exporter. Bref, on a vraiment tout une interface
+[00:28 -> 00:34] à notre disposition, même si on pourrait éventuellement trouver des choses avec d'autres moteurs de recherche,
+[00:34 -> 00:39] celui-ci est vraiment vu comme une complémentarguité à Google. Tout d'abord, vous pouvez vous rendre
+[00:39 -> 00:46] en fait dans le menu Explore ici de Chaudhane. Là, je sais sur la page de la queue, si je clique sur Explore,
+[00:46 -> 00:50] ou aie qu'il me donne des grandes catégories. Par exemple, les systèmes de contrôle industrielle,
+[00:50 -> 00:54] les bases de données, les infrastructures réseaux ou même les jeux vidéo.
+[00:54 -> 01:00] Par exemple, si je clique sur jeux vidéo, il a déjà reconnu et catégorisé plusieurs jeux vidéo.
+[01:00 -> 01:07] Par exemple, Minecraft, je peux cliquer sur Explore Minecraft. Il y a pas beaucoup de liens avec ici le hacking éthique.
+[01:08 -> 01:13] Je vais juste me connecter pour pouvoir y accéder.
+[01:14 -> 01:21] Il faudra effectivement créer un compte sur Chaudhane gratuitement pour accéder à la plupart des données par la suite.
+[01:22 -> 01:27] Là, vous voyez que je suis donc dans la partie recherche de Chaudhane, où il a entré,
+[01:27 -> 01:32] comme un Google hacking, ici, une recherche spécifique de produits de points Minecraft.
+[01:32 -> 01:38] Et il nous montre ici par défaut une carte des pays en géolocalisant les adressipés.
+[01:38 -> 01:43] Ici, on retrouve les différents pays. On retrouve les ports réduisés, par 25 000, etc.
+[01:43 -> 01:47] Les organisations, donc les fournisseurs d'accès notamment, les versions qui sont utilisées.
+[01:47 -> 01:52] Et là, on a tous les résultats avec les adressipés et de nouveaux les différentes informations,
+[01:52 -> 01:55] où je peux ensuite encore cliquer dessus pour étudier l'autre en question.
+[01:55 -> 01:59] Donc, l'adresse IP, qu'est-ce qu'il y a comme des détails par rapport à ça ?
+[01:59 -> 02:03] Quels sont les ports rouvers ? On avait parlé de ça par rapport à l'énimération au scanning réseau.
+[02:03 -> 02:08] Là, c'est pareil, ensuite je peux trouver et de nouveaux creusés par rapport à ces différents ports.
+[02:08 -> 02:12] Donc, si je reviens rapidement, ça c'était juste pour vous montrer comment ça fonctionne.
+[02:13 -> 02:19] Je peux ici chercher, faire une recherche, par exemple, en tapant IP, webcam,
+[02:19 -> 02:23] ou je crois IP, webcam, server, webcam, peu importe.
+[02:23 -> 02:28] Et je trouve des résultats par rapport à des webcam potentiellement connectés.
+[02:28 -> 02:33] Je fais cet exemple là tout simplement parce que c'est celui qui a fait la réputation
+[02:33 -> 02:38] et qui a fait connaître Chaudin au sens où il récupère toutes les webcam qui sont connectés.
+[02:38 -> 02:42] L'idée ici, c'est pas de faire le pirate et de récupérer toutes les webcam du monde,
+[02:42 -> 02:50] mais c'est plutôt de savoir que une entreprise donnée pourrait avoir une caméra ou un objet connecté à son système
+[02:50 -> 02:55] pour surveiller quelque chose par exemple et que des pirates pourraient tirer partie
+[02:55 -> 03:00] pour justement se connecter, voir ce qu'il se passe et ainsi à nouveau gagner des informations.
+[03:00 -> 03:05] Alors ici, on a des honeypots, ça c'est plutôt des pièges, en fin de compte, à pirate,
+[03:05 -> 03:09] pour les attirer justement et pour les signaler ou pour les noter.
+[03:09 -> 03:15] Donc ici, Chaudin ne la repérer donc on va peut-être pas cliquer sur un honeypot.
+[03:15 -> 03:20] On va pouvoir peut-être faire directement un filtre, je vais taper quand tu es FR pour trouver
+[03:20 -> 03:24] tout ce qui est en relation avec la France, la récipée française.
+[03:24 -> 03:29] Là, vous voyez que j'ai déjà trouvé autre chose, il me dit par exemple par contre qu'il y a une autorisation requise.
+[03:29 -> 03:34] Mais celui-ci vous voyez qu'il y en a un récipé ici, il me dit 200 ok, c'est accessible.
+[03:34 -> 03:39] Il me dit que c'est un honeypot de nouveau, mais j'ai appris au guille la possibilité de voir là-haut.
+[03:39 -> 03:42] Alors, je vais vraiment essayer de trouver un exemple juste par principe.
+[03:42 -> 03:49] Voilà, ici vous voyez par exemple, là bon, c'est pas l'exemple plus pertinent.
+[03:49 -> 03:54] Mais à priori, une personne film son intérieur, on voit s'achembre, son lit derrière,
+[03:54 -> 03:59] et on voit à priori une cage avec des animaux qu'elle surveille, donc en ligne.
+[03:59 -> 04:02] De façon totalement légitime, elle soit sûrement s'assurer que tout se passe bien.
+[04:02 -> 04:08] Le problème c'est que tout internet a accès à cette webcam sans potentiellement même qu'elle le sache.
+[04:08 -> 04:11] Et ça, ça retombe sur l'exemple que je disais de l'entreprise,
+[04:11 -> 04:17] qui pourrait ainsi nous donner accès ou donner accès à un pirate à travers le web sans savoir.
+[04:17 -> 04:21] Donc lorsqu'on clique, ensuite dessus, on a la page complète par rapport à ça,
+[04:21 -> 04:26] où on retrouve le par ouvert, les informations, les technologies qui sont utilisées,
+[04:26 -> 04:31] la capture des crans avec potentiellement la possibilité pour nous-mêmes d'accéder,
+[04:31 -> 04:37] évidemment, au dit à la dit webcam, ce qui pose un problème de confidentialité à niveau.
+[04:37 -> 04:39] Et bien sûr, j'ai pas avé jusqu'au bout pour l'exemple.
+[04:39 -> 04:44] En tout cas, vous voyez que de ça, notamment que Chaudin n'a été popularisé, comme je le disais,
+[04:44 -> 04:48] on a ici d'autres plutôt statistiques, etc. qui sont disponibles.
+[04:48 -> 04:54] Et je vous vois également le GitHub Chaudin Featers, qui reprend, en fait, les filtres Chaudin,
+[04:54 -> 04:58] je vous en ai montré un instant, quand tu es de point FR, c'est comme un club ou go la king,
+[04:58 -> 04:59] où on peut spécifier des choses.
+[04:59 -> 05:02] Par exemple, j'ai cité, donc je pourrais taper tout simplement,
+[05:02 -> 05:06] cité Strasbourg pour voir tout ce qu'il y est, avec la ville de Strasbourg.
+[05:07 -> 05:13] Oui, que j'ai un million de résultats et je dis donc ce site là, par exemple, qui est ébergé à Strasbourg,
+[05:13 -> 05:15] celui-ci également.
+[05:15 -> 05:22] Il y a toujours des informations ici en noir, des tags où on a en fait des informations sur ce qu'il s'agit.
+[05:22 -> 05:28] Je peux filtrer par les systèmes d'exploitation, je peux filtrer par les produits à niveau comme il les appelle, etc.
+[05:28 -> 05:35] Donc littéralement, je peux orienter ma recherche, je peux filtrer ma recherche, je peux la spécialiser également,
+[05:35 -> 05:37] et vous voyez que je peux chercher par adresser paix.
+[05:37 -> 05:42] On est exactement dans l'exemple de l'entreprise qui pourrait être ciblée par son adresser paix,
+[05:42 -> 05:46] l'épaure également, les produits en fonction de ce qu'il y a reconnu, version,
+[05:46 -> 05:52] les filtres achetés paix par rapport aux sites web, de l'entreprise par exemple, sont titres d'effet très scelles.
+[05:52 -> 05:55] Bref, vous voyez qu'il y a beaucoup de choses faisables.
+[05:55 -> 06:00] Je ne vais pas m'étendre sur Chaudin, en tout cas essayer de vous renseigner là-dessus,
+[06:00 -> 06:08] regarder un petit peu comment ça fonctionne, les filtres, etc., et puis vous pourrez les utiliser dans votre boîte à outils, finalement, du acaurétique.
+[06:08 -> 06:11] Je passe au deuxième exemple, Tin-Aye.
+[06:11 -> 06:15] Encore peu populaire, il y a quelques années, il est devenu aujourd'hui plus en plus connue,
+[06:15 -> 06:18] c'est en fait un moteur de recherche d'image inversée.
+[06:18 -> 06:23] J'ai parlé avant de Google la recherche d'image inversée,
+[06:23 -> 06:30] et bien il existe Tin-Aye comme alternative un peu plus disons surcrédible, fonctionnelle,
+[06:30 -> 06:36] qui ne va pas chercher spécialement à étudier l'image et à essayer de comprendre ce qu'il y a dedans.
+[06:36 -> 06:42] Ils vont plutôt comparer l'image qu'on lui fournit, en l'occurrence ici, j'ai fournit cette image de cette femme,
+[06:42 -> 06:45] et lorsque je l'ai entrée ici, lorsque j'ai l'immise en ligne,
+[06:45 -> 06:50] et bien Tin-Aye me donne tous les sites qui parlent de la personne en question.
+[06:50 -> 06:53] Imaginons que ce soit, je ne sais pas à l'employer, une entreprise visée,
+[06:53 -> 06:56] ou en tout cas une personne qui aurait un lien avec,
+[06:56 -> 07:00] et bien en faisant ceci, je trouve les sites qui parlent de cette photo,
+[07:00 -> 07:03] en tout cas sur les cas l'étaient hébergés cette photo.
+[07:03 -> 07:07] Je peux ici dire que je souhaite l'image la plus vieille, Holl Dust,
+[07:07 -> 07:12] comme ça il me tri par datte, et il me dit notamment qu'elle a été trouvée apparemment
+[07:12 -> 07:17] le 8 juin 2020.
+[07:17 -> 07:22] Et je peux accéder à la photo, en tout cas je peux me rendre sur le site en question qu'il est berger,
+[07:22 -> 07:28] et là vous la retrouvez tout simplement ici, et je peux me rendre sur le profil qui l'a mis en ligne,
+[07:28 -> 07:30] par rapport à ces sites, ça s'appelle Pétig,
+[07:30 -> 07:35] et regardez, je retrouve le nom, le prénom, de la femme en question, je retrouve sonage,
+[07:35 -> 07:39] je retrouve sa localisation, et je vois qu'elle était bien inscrite en 2020.
+[07:39 -> 07:44] Je retrouve donc plus de photos, plus d'informations sur cette personne,
+[07:44 -> 07:48] et littéralement ceci pour être fait, là c'est exprès un exemple,
+[07:48 -> 07:54] disons l'égal et qui lui explique sa beille, un site d'image publique,
+[07:54 -> 08:00] mais par principe, vous voyez qu'on peut retrouver des informations à partir d'une image
+[08:00 -> 08:02] comme on l'avait vu déjà un peu précédemment.
+[08:02 -> 08:05] Et enfin je parle tout de même de Facebook,
+[08:05 -> 08:11] alors Facebook se trouve qu'il change assez souvent assez rapidement,
+[08:11 -> 08:14] notamment suite toutes les problématiques avec les données personnelles,
+[08:14 -> 08:16] donc vous avez évidemment entendu parler à l'époque,
+[08:16 -> 08:20] on pouvait littéralement faire aussi des filtres de recherche sur Facebook,
+[08:20 -> 08:24] en disant les personnes qui aiment telle ou telle chose,
+[08:24 -> 08:26] et qui habitent à ceci et cela.
+[08:26 -> 08:32] Aujourd'hui, les gens font beaucoup plus attention et Facebook a retiré tout simplement cette fonctionnalité.
+[08:32 -> 08:36] Ceci est en dit, on a toujours la possibilité d'aller dans le lien Search People
+[08:36 -> 08:41] par défaut, sans avoir à créer d'application de développeurs ni quoi que ce soit.
+[08:41 -> 08:43] On peut chercher par exemple, à ottmail.fr,
+[08:43 -> 08:47] ça veut dire des adresse emails que des personnes pourraient avoir dans leur profil.
+[08:47 -> 08:52] On peut filtrer par personne, ville, formation, emploi, photo, etc.
+[08:52 -> 08:57] On a le Marketplace Facebook également qui peut faire fuiter finalement des informations.
+[08:57 -> 09:01] Et il note que je vous ai donné avec ça, alors je ne sais pas si on a un exemple ici.
+[09:01 -> 09:06] Souvent on a eu une espèce de mode sur Facebook où les personnes raccourcissaient leur nombre de familles,
+[09:06 -> 09:08] elle mettait par exemple que les consonnent.
+[09:08 -> 09:11] Mais ce qu'il faut savoir, c'est que n'importe quel profil comme celui-ci,
+[09:11 -> 09:15] ont en fait un nom de compte qui est facilement changeable
+[09:15 -> 09:21] et également une nuirelle de profils Facebook qui parfois elle contient le nom et prénom en entier.
+[09:21 -> 09:26] Et donc les personnes sur Facebook ne savent pas forcément toutes
+[09:26 -> 09:33] que les informations qu'elles ont publiées sont plus ou moins accessives par rapport à leur volonté initial.
+[09:33 -> 09:36] Donc là, je voulais faire cette remarque importante par rapport à ça,
+[09:36 -> 09:41] sans compter que évidemment les comptes qui sont publiques ou que ce soit volontaire ou non
+[09:41 -> 09:46] peuvent fournir énormément d'informations à un juré thique ou un pirate
+[09:46 -> 09:48] pour toujours plus trouver d'informations.
+[09:48 -> 09:55] Sur par exemple, le décollaborateur d'entreprise, sur éventuellement le chef d'entreprise en question
+[09:55 -> 10:01] et tous ces points de contact humains finalement permettent au pirate ce fameux contact.
+[10:01 -> 10:06] Et en faisant un contact, il peut sympathiser avec la victime entre guillemets,
+[10:06 -> 10:08] récupérer des informations sur celle-ci.
+[10:08 -> 10:12] Donc vraiment, c'est évident ce que je dis là, mais comme quoi,
+[10:12 -> 10:16] tout fait sens sur dans la phase de la reconnaissance et toutes les réseaux sociaux,
+[10:16 -> 10:23] tous les sites où lire une activité récupérable et puis à ça, les pirates vont sans servir.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+faisons suite à la vidéo sur le Google Aking, on va présenter d'autres moteurs de recherche et en tout cas d'autres façons de rechercher des informations lors de l'étape de la reconnaissance. Pour cela, j'introduis le fameux Chaudhane, aussi appelé le moteur de recherche des accueurs, au sens où il permet de trouver des informations qui sont plutôt liées à tous les objets connectés et qui me permet de les filtrer, de les organiser, de les exporter. Bref, on a vraiment tout une interface à notre disposition, même si on pourrait éventuellement trouver des choses avec d'autres moteurs de recherche, celui-ci est vraiment vu comme une complémentarguité à Google. Tout d'abord, vous pouvez vous rendre en fait dans le menu Explore ici de Chaudhane. Là, je sais sur la page de la queue, si je clique sur Explore, ou aie qu'il me donne des grandes catégories. Par exemple, les systèmes de contrôle industrielle, les bases de données, les infrastructures réseaux ou même les jeux vidéo. Par exemple, si je clique sur jeux vidéo, il a déjà reconnu et catégorisé plusieurs jeux vidéo. Par exemple, Minecraft, je peux cliquer sur Explore Minecraft. Il y a pas beaucoup de liens avec ici le hacking éthique. Je vais juste me connecter pour pouvoir y accéder. Il faudra effectivement créer un compte sur Chaudhane gratuitement pour accéder à la plupart des données par la suite. Là, vous voyez que je suis donc dans la partie recherche de Chaudhane, où il a entré, comme un Google hacking, ici, une recherche spécifique de produits de points Minecraft. Et il nous montre ici par défaut une carte des pays en géolocalisant les adressipés. Ici, on retrouve les différents pays. On retrouve les ports réduisés, par 25 000, etc. Les organisations, donc les fournisseurs d'accès notamment, les versions qui sont utilisées. Et là, on a tous les résultats avec les adressipés et de nouveaux les différentes informations, où je peux ensuite encore cliquer dessus pour étudier l'autre en question. Donc, l'adresse IP, qu'est-ce qu'il y a comme des détails par rapport à ça ? Quels sont les ports rouvers ? On avait parlé de ça par rapport à l'énimération au scanning réseau. Là, c'est pareil, ensuite je peux trouver et de nouveaux creusés par rapport à ces différents ports. Donc, si je reviens rapidement, ça c'était juste pour vous montrer comment ça fonctionne. Je peux ici chercher, faire une recherche, par exemple, en tapant IP, webcam, ou je crois IP, webcam, server, webcam, peu importe. Et je trouve des résultats par rapport à des webcam potentiellement connectés. Je fais cet exemple là tout simplement parce que c'est celui qui a fait la réputation et qui a fait connaître Chaudin au sens où il récupère toutes les webcam qui sont connectés. L'idée ici, c'est pas de faire le pirate et de récupérer toutes les webcam du monde, mais c'est plutôt de savoir que une entreprise donnée pourrait avoir une caméra ou un objet connecté à son système pour surveiller quelque chose par exemple et que des pirates pourraient tirer partie pour justement se connecter, voir ce qu'il se passe et ainsi à nouveau gagner des informations. Alors ici, on a des honeypots, ça c'est plutôt des pièges, en fin de compte, à pirate, pour les attirer justement et pour les signaler ou pour les noter. Donc ici, Chaudin ne la repérer donc on va peut-être pas cliquer sur un honeypot. On va pouvoir peut-être faire directement un filtre, je vais taper quand tu es FR pour trouver tout ce qui est en relation avec la France, la récipée française. Là, vous voyez que j'ai déjà trouvé autre chose, il me dit par exemple par contre qu'il y a une autorisation requise. Mais celui-ci vous voyez qu'il y en a un récipé ici, il me dit 200 ok, c'est accessible. Il me dit que c'est un honeypot de nouveau, mais j'ai appris au guille la possibilité de voir là-haut. Alors, je vais vraiment essayer de trouver un exemple juste par principe. Voilà, ici vous voyez par exemple, là bon, c'est pas l'exemple plus pertinent. Mais à priori, une personne film son intérieur, on voit s'achembre, son lit derrière, et on voit à priori une cage avec des animaux qu'elle surveille, donc en ligne. De façon totalement légitime, elle soit sûrement s'assurer que tout se passe bien. Le problème c'est que tout internet a accès à cette webcam sans potentiellement même qu'elle le sache. Et ça, ça retombe sur l'exemple que je disais de l'entreprise, qui pourrait ainsi nous donner accès ou donner accès à un pirate à travers le web sans savoir. Donc lorsqu'on clique, ensuite dessus, on a la page complète par rapport à ça, où on retrouve le par ouvert, les informations, les technologies qui sont utilisées, la capture des crans avec potentiellement la possibilité pour nous-mêmes d'accéder, évidemment, au dit à la dit webcam, ce qui pose un problème de confidentialité à niveau. Et bien sûr, j'ai pas avé jusqu'au bout pour l'exemple. En tout cas, vous voyez que de ça, notamment que Chaudin n'a été popularisé, comme je le disais, on a ici d'autres plutôt statistiques, etc. qui sont disponibles. Et je vous vois également le GitHub Chaudin Featers, qui reprend, en fait, les filtres Chaudin, je vous en ai montré un instant, quand tu es de point FR, c'est comme un club ou go la king, où on peut spécifier des choses. Par exemple, j'ai cité, donc je pourrais taper tout simplement, cité Strasbourg pour voir tout ce qu'il y est, avec la ville de Strasbourg. Oui, que j'ai un million de résultats et je dis donc ce site là, par exemple, qui est ébergé à Strasbourg, celui-ci également. Il y a toujours des informations ici en noir, des tags où on a en fait des informations sur ce qu'il s'agit. Je peux filtrer par les systèmes d'exploitation, je peux filtrer par les produits à niveau comme il les appelle, etc. Donc littéralement, je peux orienter ma recherche, je peux filtrer ma recherche, je peux la spécialiser également, et vous voyez que je peux chercher par adresser paix. On est exactement dans l'exemple de l'entreprise qui pourrait être ciblée par son adresser paix, l'épaure également, les produits en fonction de ce qu'il y a reconnu, version, les filtres achetés paix par rapport aux sites web, de l'entreprise par exemple, sont titres d'effet très scelles. Bref, vous voyez qu'il y a beaucoup de choses faisables. Je ne vais pas m'étendre sur Chaudin, en tout cas essayer de vous renseigner là-dessus, regarder un petit peu comment ça fonctionne, les filtres, etc., et puis vous pourrez les utiliser dans votre boîte à outils, finalement, du acaurétique. Je passe au deuxième exemple, Tin-Aye. Encore peu populaire, il y a quelques années, il est devenu aujourd'hui plus en plus connue, c'est en fait un moteur de recherche d'image inversée. J'ai parlé avant de Google la recherche d'image inversée, et bien il existe Tin-Aye comme alternative un peu plus disons surcrédible, fonctionnelle, qui ne va pas chercher spécialement à étudier l'image et à essayer de comprendre ce qu'il y a dedans. Ils vont plutôt comparer l'image qu'on lui fournit, en l'occurrence ici, j'ai fournit cette image de cette femme, et lorsque je l'ai entrée ici, lorsque j'ai l'immise en ligne, et bien Tin-Aye me donne tous les sites qui parlent de la personne en question. Imaginons que ce soit, je ne sais pas à l'employer, une entreprise visée, ou en tout cas une personne qui aurait un lien avec, et bien en faisant ceci, je trouve les sites qui parlent de cette photo, en tout cas sur les cas l'étaient hébergés cette photo. Je peux ici dire que je souhaite l'image la plus vieille, Holl Dust, comme ça il me tri par datte, et il me dit notamment qu'elle a été trouvée apparemment le 8 juin 2020. Et je peux accéder à la photo, en tout cas je peux me rendre sur le site en question qu'il est berger, et là vous la retrouvez tout simplement ici, et je peux me rendre sur le profil qui l'a mis en ligne, par rapport à ces sites, ça s'appelle Pétig, et regardez, je retrouve le nom, le prénom, de la femme en question, je retrouve sonage, je retrouve sa localisation, et je vois qu'elle était bien inscrite en 2020. Je retrouve donc plus de photos, plus d'informations sur cette personne, et littéralement ceci pour être fait, là c'est exprès un exemple, disons l'égal et qui lui explique sa beille, un site d'image publique, mais par principe, vous voyez qu'on peut retrouver des informations à partir d'une image comme on l'avait vu déjà un peu précédemment. Et enfin je parle tout de même de Facebook, alors Facebook se trouve qu'il change assez souvent assez rapidement, notamment suite toutes les problématiques avec les données personnelles, donc vous avez évidemment entendu parler à l'époque, on pouvait littéralement faire aussi des filtres de recherche sur Facebook, en disant les personnes qui aiment telle ou telle chose, et qui habitent à ceci et cela. Aujourd'hui, les gens font beaucoup plus attention et Facebook a retiré tout simplement cette fonctionnalité. Ceci est en dit, on a toujours la possibilité d'aller dans le lien Search People par défaut, sans avoir à créer d'application de développeurs ni quoi que ce soit. On peut chercher par exemple, à ottmail.fr, ça veut dire des adresse emails que des personnes pourraient avoir dans leur profil. On peut filtrer par personne, ville, formation, emploi, photo, etc. On a le Marketplace Facebook également qui peut faire fuiter finalement des informations. Et il note que je vous ai donné avec ça, alors je ne sais pas si on a un exemple ici. Souvent on a eu une espèce de mode sur Facebook où les personnes raccourcissaient leur nombre de familles, elle mettait par exemple que les consonnent. Mais ce qu'il faut savoir, c'est que n'importe quel profil comme celui-ci, ont en fait un nom de compte qui est facilement changeable et également une nuirelle de profils Facebook qui parfois elle contient le nom et prénom en entier. Et donc les personnes sur Facebook ne savent pas forcément toutes que les informations qu'elles ont publiées sont plus ou moins accessives par rapport à leur volonté initial. Donc là, je voulais faire cette remarque importante par rapport à ça, sans compter que évidemment les comptes qui sont publiques ou que ce soit volontaire ou non peuvent fournir énormément d'informations à un juré thique ou un pirate pour toujours plus trouver d'informations. Sur par exemple, le décollaborateur d'entreprise, sur éventuellement le chef d'entreprise en question et tous ces points de contact humains finalement permettent au pirate ce fameux contact. Et en faisant un contact, il peut sympathiser avec la victime entre guillemets, récupérer des informations sur celle-ci. Donc vraiment, c'est évident ce que je dis là, mais comme quoi, tout fait sens sur dans la phase de la reconnaissance et toutes les réseaux sociaux, tous les sites où lire une activité récupérable et puis à ça, les pirates vont sans servir.

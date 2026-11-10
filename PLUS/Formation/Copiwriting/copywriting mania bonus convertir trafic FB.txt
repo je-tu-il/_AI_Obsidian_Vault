@@ -1,0 +1,615 @@
+# TRANSCRIPTION AUDIO/VIDÉO : copywriting mania bonus convertir trafic FB.mp4
+# Date de génération : 2026-10-26 01:22:35
+# Durée audio : 30:18 | Langue détectée : fr (1.00)
+# Fichier source : D:\Formation\Copiwriting\copywriting mania bonus convertir trafic FB.mp4
+======================================================================
+
+[00:00 -> 00:05] Dans ce bonus, on va parler de comment convertir le trafic Facebook en particulier
+[00:05 -> 00:07] le trafic qui vient de la pub Facebook.
+[00:07 -> 00:13] La raison pour laquelle on fait cette vidéo aujourd'hui, c'est principal pour parler de
+[00:13 -> 00:19] tout ce qui est plus Facebook, c'est pour parler des particularités du trafic qui
+[00:19 -> 00:20] vient de Facebook.
+[00:20 -> 00:25] Et c'est évidemment les partenilités qui vont se traduire avant tout au départ de votre
+[00:25 -> 00:30] relation. Donc quelqu'un qui vous tirait de la pub Facebook va être différent de quelqu'un
+[00:30 -> 00:35] qui vient de votre site, par exemple, ou quelqu'un qui vient de AdWords. C'est un autre
+[00:35 -> 00:40] exemple. Et ça c'est le contexte. On verra un petit peu ensemble, quels sont les
+[00:40 -> 00:45] différences qui sont assez subtiles entre les deux puisque dans une 90% des cas, ce que
+[00:45 -> 00:48] vous allez faire avec un prospect qui vient d'un endroit ou d'un autre, il est même.
+[00:48 -> 00:52] Mais au départ, il y a un petit élément de relation et un petit élément de construction.
+[00:52 -> 00:57] Vous pouvez vous parler de réfléchir de façon spécifique selon la source de trafic.
+[00:57 -> 01:02] Et en particulier, si vous allez investir pas mal de budget dans la pub Facebook et quand
+[01:02 -> 01:05] je dis pas mal de budget, je pense au-delà de 1 000 euros par mois.
+[01:05 -> 01:12] Vous pouvez vous parler de réfléchir à une entrée de votre tunnel qui soit spécifique à
+[01:12 -> 01:16] la pub Facebook qui t'a derrière, on voyait tout le monde sur les mêmes séquences, mais
+[01:16 -> 01:20] vous allez avoir une entrée de tunnel qui peut être spécifique selon ce contexte-là.
+[01:21 -> 01:27] On parlera du coup de la stratégie de conversion en entrée de tunnel qui est adaptée pour la pub Facebook.
+[01:27 -> 01:34] Et on verra finalement aussi les chiffres et les mesures qui sont importants à suivre comment
+[01:34 -> 01:39] optimiser les choses quand vous êtes sur Facebook. Donc là, je partira du principe que vous faites
+[01:39 -> 01:44] de la pub Facebook. Vous envez les gens sur votre site et puis après, vous avez une séquence de
+[01:44 -> 01:50] ventes par email, donc ce bonus est à utiliser vraiment un conjonction avec le bonus sur les
+[01:50 -> 01:58] séquences email qui lui aussi traite un cas un peu plus particulier. Donc avant de commencer,
+[01:58 -> 02:03] c'est important de vous dire que ce bonus-là ne va pas vous parler de comment mettre en place
+[02:03 -> 02:07] du pub Facebook ou comment optimiser vos pub Facebook, auquel sont les stratégies de pub Facebook.
+[02:07 -> 02:12] On est au sein de la formation sur le copyrighting. Pour tout ce qui est pub Facebook, je vous renvoie sur
+[02:12 -> 02:20] mon guide de la pub Facebook qui est une formation qui fait un peu plus de deux heures qui est complètement
+[02:20 -> 02:25] gratuite que vous pouvez télécharger à l'adresse guide fb.com et qui vous t'abandonnera tout ce que vous
+[02:25 -> 02:30] avez besoin de savoir sur la création et l'optimisation de campagne. Puisque c'est important de comprendre que
+[02:30 -> 02:39] la rentabilité de vos tunnels via la pub Facebook vont en large partie dépendre de votre copyrighting,
+[02:39 -> 02:44] mais vont aussi au large partie dépendre de votre segmentation et de la performance de vos campagnes.
+[02:44 -> 02:48] Donc si vos campagnes sont très mal mises en place, votre tunnel ne pourra pas les sauver.
+[02:48 -> 02:53] Il vise vers ça. Vous devez avoir les deux éléments qui sont performants pour survivre sur Facebook.
+[02:53 -> 02:59] Donc commençons par parler du contexte. Première élément de contexte c'est le contexte client, c'est
+[02:59 -> 03:03] le contexte de votre visiteur. Comme on l'a vu dans cette formation sur le copyrighting, on est tout le
+[03:03 -> 03:08] temps en train d'essayer de se mettre dans les chaussures du prospect et du client. Et en
+[03:08 -> 03:15] le cas on se le test que j'utilise pour parler du contexte client, c'est le test des toilettes.
+[03:15 -> 03:23] Donc c'est l'idée d'imaginer que la personne qui découvre votre pub et sur les toilettes en train de
+[03:23 -> 03:30] scroller dans son Facebook. L'alternative si vous êtes sur du tournateur de bureau, c'est le test
+[03:30 -> 03:35] du sandwich. Imaginez que la personne est en train de prendre sa pause déjeuner, en train de manger
+[03:35 -> 03:44] un sandwich et en train de scroller, de façon un peu distrait sur son ennateur. Ça c'est vraiment l'élément
+[03:44 -> 03:48] de basque que vous devez avoir dans votre esprit quand vous allez essayer de convertir une trafic Facebook.
+[03:48 -> 03:53] Parce que beaucoup de gens vont écrire des pages ou vont écrire des tunnels de ventes ou encore des pubs
+[03:53 -> 04:00] ou des pages de capture qui sont pensés comme si votre prospect allait vous donner son attention
+[04:00 -> 04:06] totalement et complètement dès le départ. Il faut comprendre que c'est peut-être le cas si vous êtes
+[04:06 -> 04:11] sur du adhôre, du z, du trafic sur votre site ou en est sur du référencement où les gens ont tapé un
+[04:11 -> 04:16] moclé et le recherche votre thématique. Sur du Facebook vous allez être dans une situation où les gens ne sont pas
+[04:16 -> 04:21] en train d' rechercher votre thématique et sont activesment en train de scroller sur leur flu Facebook,
+[04:21 -> 04:26] en train de regarder les photos de leur cuisine et en train de regarder des mêmes marrons et en train de regarder
+[04:26 -> 04:32] des photos de chat. Donc il faut penser et la façon dont vous allez accrocher leur attention va être
+[04:32 -> 04:37] différente et t'en donner le contexte. Et c'est vraiment, j'aime bien le test d'étoile parce que c'est assez
+[04:37 -> 04:45] visuel pour le meilleur ou pour le pire, mais ça vous permet de comprendre que vous ne pouvez pas vous attendre
+[04:45 -> 04:50] que les gens portent attention à ce que vous racontez. Il va falloir que vous ayez une accroche
+[04:50 -> 04:57] particulièrement forte pour les amener dans votre univers. Donc la première chose, la première distinction,
+[04:57 -> 05:02] c'est l'intention. Donc sur Facebook il n'y a pas d'intention qui est définie vers une autre
+[05:02 -> 05:11] médium comme AdWords ou le référencement. Ça vous oblige à renforcer votre accroche, votre offre,
+[05:11 -> 05:15] voilà pour accrocher et l'attention des gens très rapidement. L'autre élément c'est les éléments du
+[05:15 -> 05:21] mobile parce que aujourd'hui la majorité du trafic Facebook existe sur mobile. Alors vous pouvez bien sûr
+[05:21 -> 05:27] choisir votre placement et une paple à ses surmobile si vous le souhaitez, parfois c'est vraiment pertinent. Dans tous les cas,
+[05:27 -> 05:34] c'est évidemment une erreur de ne pas avoir une learning page qui est responsable donc il s'adapte
+[05:34 -> 05:40] aux différentes tailles d'écran. Ça c'est un peu la base, je pense qu'on va pas revenir dessus maintenant.
+[05:40 -> 05:44] L'autre élément qui est plus subtile, c'est les formulaire, c'est à dire que
+[05:44 -> 05:51] informulaire est exponentiellement plus difficile à remplir sur mobile que sur ordinateur de bureau. Et
+[05:51 -> 05:55] par ça je veux dire que si vous demandez uniquement l'adresse et mes légérans sauvards, si vous le
+[05:55 -> 06:01] demandez plus le prénom, c'est déjà plus compliqué à remplir ce mobile. Si votre formulaire a plus
+[06:01 -> 06:06] que deux champs sur mobile, ça va être qu'il y a d'astrefique à remplir. Donc l'impact de la
+[06:06 -> 06:12] complexité de vos formulaire va être largement plus ressenti sur le trafic mobile que sur le trafic ordinateur
+[06:12 -> 06:17] de bureau. C'est quelque chose à prendre en compte quand vous allez faire une page de capture. On partuille
+[06:17 -> 06:22] beaucoup de jours de demandes le prénom, demandez-vous si c'est vraiment pertinent de demander le prénom. Est-ce que le prénom
+[06:22 -> 06:28] vous rapporte, évidemment, de gens en plus, vis-à-vis des gens qui vont se décorager en cours de
+[06:28 -> 06:35] formulaire parce que vous allez perdre un pourcentage des gens sur ce champ du prénom. L'autre question, c'est de
+[06:35 -> 06:41] savoir s'il faut pousser directement un achat et s'il faut envoyer les gens directement sur une page de
+[06:41 -> 06:46] vente après avoir cliqué sur la pub, ou est-ce qu'il faut commencer par les envoyer sur une page de capture. Et ça on en
+[06:46 -> 06:51] parleura tout à l'heure. Sachant encore une fois que pour acheter en général il faut remplir un
+[06:51 -> 06:57] formulaire et donc sur mobile les gens seront peut-être moins au clan à acheter, à rentrer leur code de cartes
+[06:57 -> 07:04] bleus, etc. Donc c'est un élément en prenant en compte. Deuxièmélemment important en termes de contexte, c'est le contexte
+[07:04 -> 07:15] de concurrentiel. C'est à dire que votre espace de pub sur Facebook est très limité. Donc il va falloir que vous réfléchissez, est-ce que mon
+[07:15 -> 07:21] prospect a été exposé à des concurrents et en quoi est-ce que je me démarque de mes concurrents là-dessus. Donc c'est encore une fois on
+[07:21 -> 07:28] revient sur ce qu'on a fait tout le temps, la formation en termes de positionnement, de propagation de valeur et en termes de
+[07:28 -> 07:35] différenciation, mais il suffit pas sur Facebook de faire une promesse, que les gens ont dérévu 50 fois parce que pourquoi est-ce que
+[07:35 -> 07:36] Pourquoi est-ce que les gens vont cliquer sur votre promesse ?
+[07:36 -> 07:47] C'est que un taux de clique de base sur une pupe Facebook, c'est 2%, 2% sur une pub dans le newsfeed
+[07:47 -> 07:49] sur l'ordinateur de bureau, c'est un bon taux de clique.
+[07:49 -> 07:51] Donc le taux de clique de base est assez faible.
+[07:51 -> 07:55] Comment est-ce que vous allez convaincre les gens de cliquer sur votre pub plus d'aucune autre
+[07:55 -> 07:57] si vous racontez la même chose que tous les autres ?
+[07:57 -> 08:02] Et surtout, comme vous avez très peu de place, il y a un équilébrage à faire là-dessus.
+[08:03 -> 08:09] La vautage de la pub Facebook, c'est que dans vos pubs, même, vous allez pouvoir tester plein de titres et plein d'accroches différentes
+[08:09 -> 08:13] pour pas très cher et ensuite vous allez pouvoir utiliser ça pour informer le reste de votre tunnel.
+[08:15 -> 08:19] Donc, créer une infry-restive qui est créée quelque chose au départ, qui va pouvoir accrocher très réveillement
+[08:19 -> 08:20] la tension des gens.
+[08:20 -> 08:25] Sachant encore une fois que sur votre site, vous êtes tout seul et vous avez la place de personnes
+[08:25 -> 08:29] et les gens sur votre pub Facebook, vous avez très peu de place et vous avez beaucoup de gens qui vont
+[08:29 -> 08:31] en concurrence pour la tension.
+[08:31 -> 08:37] Le traitement, c'est que vous pouvez faire une offert sur une niche très précise.
+[08:37 -> 08:42] Donc, par exemple, moi, dans mon domaine, quand je faisais beaucoup de pub Facebook pour promouvoir mes services
+[08:42 -> 08:46] de pub Facebook, et bien, il ne faisait jamais de pub du type,
+[08:46 -> 08:52] créé de la pub Facebook, faisais comment faire de la pub Facebook si vous êtes à l'institut de formation.
+[08:52 -> 08:55] Comment faire de la pub Facebook si vous êtes un cabinet d'avocat ?
+[08:55 -> 08:57] Comment faire de la pub Facebook si vous êtes infléuriste ?
+[08:57 -> 09:00] Comment faire de la pub Facebook si vous êtes un dentiste, etc.
+[09:02 -> 09:04] J'ai pas fait tous ces exorbes, mais vous voyez l'idée.
+[09:04 -> 09:08] L'idée c'est que sur Facebook, vous avez ces options de ciblage, tirés en partie pour avoir une niche plus précise,
+[09:08 -> 09:10] pour avoir une oeuvre qui est plus forte.
+[09:10 -> 09:18] L'autre élément, qui est important, c'est les coûts, autant sur votre site si vous travaillez avec du trafic organique,
+[09:18 -> 09:23] vous pouvez vous permettre d'être un peu mou, du genoux, dans vos tunnels de ventes,
+[09:23 -> 09:26] autant sur Facebook si votre tunnel de ventes est médioque.
+[09:26 -> 09:31] Il faut vous demander pourquoi ce que votre concurrent ne va pas venir sur en chérière
+[09:31 -> 09:35] parce qu'il pourra dépenser plus d'argent parce qu'il y a une plus d'arrows sur son tunnel
+[09:35 -> 09:38] et pour assez rapidement vous écraser.
+[09:38 -> 09:42] Et pour maintenir vos coûts à un niveau qui soit raisonnable,
+[09:42 -> 09:46] il est important de penser à votre offre de façon affiliter les touristes.
+[09:46 -> 09:49] Et moi, c'est quelque chose sur le gage de me super mal mort du lédois
+[09:49 -> 09:52] quand j'ai commencé à faire des pub Facebook dans le domaine de la séduction.
+[09:52 -> 09:55] Parce que le domaine de la séduction, c'est quelque chose qui intéresse tout le monde.
+[09:55 -> 09:58] Donc, on s'ible évidemment les hommes, c'est libataires,
+[09:58 -> 10:03] qui ont entre 20 et 35 ans.
+[10:03 -> 10:08] Tous les hommes, c'est libataires entre 20 et 135 ans, sont intéressés par la séduction.
+[10:08 -> 10:10] Si ce n'est que d'un point de vue de la curiosité et en se disant,
+[10:10 -> 10:13] tiens, je vais peut-être pouvoir chopper quelques techniques.
+[10:13 -> 10:22] En revanche, 98% de ces hommes-là ne vont jamais jamais acheter une formation de séduction.
+[10:22 -> 10:25] Et seulement 2% vont être qualifiés pour acheter.
+[10:25 -> 10:29] C'est les % qui ont soit un problème très égueux, soit très précis,
+[10:29 -> 10:32] soit qui sont intensesment intéressés par le développement personnel.
+[10:32 -> 10:34] Mais voilà, il y a une grande majorité de gens qui vont être intéressés,
+[10:34 -> 10:37] qui vont cliquer sur les pubs, qui vont s'abonner à une liste email.
+[10:37 -> 10:42] Il y a une toute petite fraction de ceci qui vont finir par aller acheter.
+[10:42 -> 10:45] Et ça pose un gros problème en termes de maintien des coûts
+[10:45 -> 10:50] parce que vous allez vous trouver à avoir un coup par prospect qui va être correct,
+[10:50 -> 10:52] mais la qualité de vos prospects va être très faible.
+[10:52 -> 10:55] La question est en comment est-ce que vous pouvez mettre en place
+[10:55 -> 10:58] votre offert en entreté de tunnel pour filtrer les touristes ?
+[10:58 -> 11:01] Et ça, vraiment, je vais te faire insister dessus parce que dans ma site,
+[11:01 -> 11:05] c'est pas si mis en avant que ça y a juste une 1 point, 1 bullet point ici,
+[11:05 -> 11:08] mais c'est vraiment peut-être l'élément le plus important
+[11:08 -> 11:12] qui peut plomber votre campagne depuis Facebook et d'un point de vue du copywriting.
+[11:12 -> 11:13] Il faut vraiment penser à ça,
+[11:13 -> 11:16] parce que c'est pas une problématique que vous avez encore une fois
+[11:16 -> 11:18] sur votre site ou sur du référasement organique.
+[11:18 -> 11:21] Vous cherchez juste à maximiser le taux d'obtien.
+[11:21 -> 11:25] Ici, vous cherchez uniquement à filtrer les gens qui vont être probable d'acheter.
+[11:25 -> 11:28] Donc pour vous donner un exemple de la façon dont on peut résoudre ce problème en séduction,
+[11:28 -> 11:32] c'est au lieu de faire une offre plus générale qui va intéresser beaucoup de monde,
+[11:32 -> 11:34] faire une offre plus précise, qui va intéresser moins de monde,
+[11:34 -> 11:38] mais qui est conçu pour discriminer.
+[11:38 -> 11:43] Donc par exemple, si mon offre d'origine,
+[11:43 -> 11:48] c'était trouver les 10 meilleures sujets de conversation
+[11:48 -> 11:51] pour parler à une femme qui vous intéresse, par exemple.
+[11:51 -> 11:54] C'est un peu tout le monde, c'est un peu...
+[11:54 -> 11:59] C'est général, c'est ce type d'appel à l'action à un très forte autre conversion.
+[11:59 -> 12:00] Pour le même, c'est qu'on aura beaucoup de touristes.
+[12:00 -> 12:05] Comment s'églouter ça? On peut dire, vous êtes extrêmement timide.
+[12:05 -> 12:07] Voilà comment sortir de votre coquille.
+[12:07 -> 12:10] Et là, uniquement, les gens qui se qualifient comme extrêmement timide,
+[12:10 -> 12:12] donc on suppose que les gens qui se qualifient comme extrêmement timide
+[12:12 -> 12:15] ont beaucoup de mal avec les femmes et sont plus prêts à payer.
+[12:15 -> 12:23] Autre exemple, on peut filtrer les gens qui sont déjà dans le domaine de la séduction.
+[12:23 -> 12:25] On invocat en du vocabulaire, par exemple,
+[12:25 -> 12:31] typique du type indicateur d'intérêt opener qui sont un peu du jargon.
+[12:31 -> 12:35] Le jargon va permettre de filtrer tous les gens qui ne sont pas vraiment dans le domaine
+[12:35 -> 12:39] et qui ne vont pas cliquer dessus parce que pour eux, ça ne aura pas grand intérêt
+[12:39 -> 12:42] et filtré uniquement les gens qui sont plus qualifiés.
+[12:42 -> 12:44] Ça, c'est un petit peu risqué comme méthode,
+[12:44 -> 12:45] mais dans certains cas, ça peut fonctionner.
+[12:45 -> 12:48] Un autre exemple, dans la pub Facebook, c'est que bien souvent,
+[12:48 -> 12:51] je mettais dans mes pubs, votre entreprise
+[12:51 -> 12:54] et génère au moins 5 000 repas de matchs sur la version internet.
+[12:54 -> 12:57] Voilà comment vous pouvez le booster de 20% avec le retard-gating.
+[12:57 -> 13:01] Tout d'un coup, la plupart des gens qui vont voir la pub ne génèrent pas 5 000 repas
+[13:01 -> 13:05] sur internet, donc vont être directement éliminés.
+[13:05 -> 13:08] Mais le pourcentage qui va cliquer dessus, même si le pourcentage est plus faible,
+[13:08 -> 13:09] ça va tropiquement les gens qualifiés.
+[13:09 -> 13:12] Donc du coup, je fais créer un tunnel de ventes avec uniquement les prospects
+[13:12 -> 13:16] qui sont les plus qualifiés vis-à-vis de ce que je les vendre derrière.
+[13:16 -> 13:18] L'autre élément, je les mousserai rapidement tout à l'heure,
+[13:18 -> 13:22] mais je vais revenir dessus parce que c'est important.
+[13:22 -> 13:26] Beaucoup gens vont vous vendre des formations en vous expliquant
+[13:26 -> 13:30] la pub Facebook, ils font une campagne, mettre un tunnel de ventes,
+[13:30 -> 13:31] et boom vous avez de l'argent.
+[13:31 -> 13:34] La vérité, c'est que pour être rentable sur un tunnel de ventes
+[13:34 -> 13:37] vis-à-vis du trafic froie sur la pub Facebook,
+[13:37 -> 13:40] vous allez avoir besoin de notre tunnel qui va être très performant.
+[13:40 -> 13:43] Ça c'est la vérité, beaucoup de gens vont vous aussi sursemplifier les choses.
+[13:43 -> 13:46] Aux beaucoup de gens sont des bêtes de marketing
+[13:46 -> 13:48] et qui ont des équipants tiers qui font des split-testing
+[13:48 -> 13:52] et qui ont dépensé 30 000 euros à optimiser l'artugnel.
+[13:52 -> 13:55] Et après, ils vont mettre comme mon tunnel fait de l'argent, etc.
+[13:55 -> 13:56] Alors que derrière, ils ne vont pas tout le travailler
+[13:56 -> 13:59] et tout l'optimisation qui rentre derrière.
+[13:59 -> 14:03] C'est important pour moi de vous mettre des attentes qui se réalisent là-dessus.
+[14:03 -> 14:05] Votue tunnel, à besoin d'être très performant
+[14:05 -> 14:09] pour être rentable en plus Facebook, les coûts, ne sont plus qu'ils étaient.
+[14:09 -> 14:12] Il y a peut-être cinq ans, il y a peut-être trois ans,
+[14:12 -> 14:15] deux, trois ans, vous pouvez vous permettre d'être un peu nul.
+[14:15 -> 14:17] Aujourd'hui, c'est de moins en moins le cas.
+[14:17 -> 14:18] Aujourd'hui, vous allez besoin d'avoir un tunnel qui est performant.
+[14:18 -> 14:19] Alors, c'est accessible.
+[14:19 -> 14:21] Parfois, si vous avez fait l'information
+[14:21 -> 14:23] et si vous comprenez les différents éléments,
+[14:23 -> 14:26] mais bien souvent, au tunnel, il ne va pas être performant comme ça,
+[14:26 -> 14:29] sortir de nul pas.
+[14:29 -> 14:31] Bien souvent, ils veulent leur tester votre tunnel,
+[14:31 -> 14:32] tester cette différence de accroche, etc.
+[14:32 -> 14:34] Et là-dessus, si vous avez pas de site,
+[14:34 -> 14:35] si vous avez pas de trafic,
+[14:35 -> 14:37] ça peut être un peu dur de tester le tunnel.
+[14:37 -> 14:38] Vous pouvez le tester avec la pub Facebook,
+[14:38 -> 14:40] mais dans ce cas-là, il va falloir cramer l'argent.
+[14:40 -> 14:44] Vous vous allez avoir 1500, 2000, 3000 euros de perte
+[14:44 -> 14:46] avant d'avoir un tunnel qui commence à être optimisé.
+[14:46 -> 14:47] Si vous avez les stommats pour prendre ces pertes
+[14:47 -> 14:50] avant d'optimiser votre tunnel, c'est bien.
+[14:50 -> 14:52] Si vous n'avez pas, c'est bien de pouvoir commencer
+[14:52 -> 14:53] par du retardgating,
+[14:53 -> 14:55] où vous allez être très facilement rentable
+[14:55 -> 14:57] sur du retardgating, même si sur des petits volumes.
+[14:57 -> 14:59] Donc, ça c'est bien pour tester un tunnel,
+[14:59 -> 15:00] pour commencer à optimiser,
+[15:00 -> 15:01] pour commencer à trouver qu'elles sont les meilleurs
+[15:01 -> 15:03] positionnements, etc.
+[15:03 -> 15:06] Évidemment, si vous avez du trafic sur votre site,
+[15:06 -> 15:07] ou si vous avez déjà ainsi,
+[15:07 -> 15:09] ou des listes périodes,
+[15:09 -> 15:12] ça vous permet aussi d'affiner un tunnel avant de commencer
+[15:12 -> 15:17] à rentrer sur le combat au corps à corps,
+[15:17 -> 15:19] et qui est la pub Facebook.
+[15:19 -> 15:20] Tout ça, c'est des notions
+[15:20 -> 15:22] dont on revient en profondeur de ma formation
+[15:22 -> 15:23] sur la pub Facebook en particulier.
+[15:23 -> 15:25] Comment commencer sur des audiences de retardgating
+[15:25 -> 15:26] et les élargir plus tard,
+[15:26 -> 15:28] et avec des audience similaires, etc.
+[15:28 -> 15:29] Donc, je ne vais pas revenir dessus maintenant.
+[15:29 -> 15:32] Mais, voilà, c'est important pour moi de revenir là-dessus,
+[15:32 -> 15:34] parce que je pense qu'il y a beaucoup de mauvaises informations
+[15:34 -> 15:35] dans ce domaine.
+[15:35 -> 15:39] On fait croire que vendre c'est plus facile que ça annelez,
+[15:39 -> 15:40] surtout sur deux trafices qui est froides
+[15:40 -> 15:43] et qui ne vous connaît pas.
+[15:43 -> 15:46] L'autre élément, c'est que si vous voulez avoir un tunnel
+[15:46 -> 15:49] qui génère plus d'argent que le coup par prospect,
+[15:49 -> 15:51] bien souvent avoir un simple produit,
+[15:51 -> 15:53] surtout si c'est un produit pas très cher,
+[15:53 -> 15:54] ça ne va pas suffire.
+[15:54 -> 15:56] Donc, il faut avoir une stratégie
+[15:56 -> 15:57] ce qu'on appelle le back end.
+[15:57 -> 15:59] Donc, une fois que les gens ont acheté,
+[15:59 -> 16:01] qu'est-ce que vous pouvez leur vendre?
+[16:01 -> 16:03] Est-ce que vous pouvez leur vendre des produits en affiliation?
+[16:03 -> 16:04] Est-ce que vous pouvez leur vendre d'autres produits
+[16:04 -> 16:05] dans votre gamme?
+[16:05 -> 16:08] Est-ce que vous pouvez leur vendre un autre produit plus cher?
+[16:08 -> 16:09] Donc, ça, c'est upselling,
+[16:09 -> 16:10] c'est vendre un produit plus cher,
+[16:10 -> 16:12] cross-selling, c'est vendre un autre produit dans une autre gamme.
+[16:12 -> 16:14] Donc, ça, c'est qu'on faisait beaucoup en séduction.
+[16:14 -> 16:16] Vous aviez une gamme de produits sur la drague,
+[16:16 -> 16:19] et une fois que les gars ont fait les produits sur la drague,
+[16:19 -> 16:21] et pas maintenant, ils ont un produit sur le couple,
+[16:21 -> 16:22] parce qu'au-ci, il y a perçu que,
+[16:22 -> 16:24] quand nous produits sur la drague marchaient bien,
+[16:24 -> 16:26] ben, les gens devenaient performants,
+[16:26 -> 16:29] et on avait marre d'acheter des produits sur la drague,
+[16:29 -> 16:31] finalement, ils avaient atteint leur objectif,
+[16:31 -> 16:32] ils étaient en couple, etc.
+[16:32 -> 16:33] Donc, ce qu'on leur vendait des produits,
+[16:33 -> 16:35] soit sur le sexe, soit sur le couple,
+[16:35 -> 16:37] soit sur les dynamiques sociales, etc., etc.
+[16:37 -> 16:39] Donc, vous avez un système de cross-sell
+[16:39 -> 16:43] ou au lieu que votre client se vait 150 euros,
+[16:43 -> 16:46] et bien, il en vaut 500 sur la vie du client.
+[16:47 -> 16:49] Donc, ça c'est...
+[16:49 -> 16:51] un pack de cochons qui est vraiment dans le scope
+[16:51 -> 16:54] de cette vidéo-là, mais c'est quelque chose
+[16:54 -> 16:55] de ce qu'il faudrait réfléchir.
+[16:55 -> 16:59] Le game, je sais pas si c'est très bien,
+[16:59 -> 17:01] vous avez anglais six, mais le jeu,
+[17:01 -> 17:04] quand vous jouez sur la pub Facebook,
+[17:04 -> 17:07] ça va vraiment être de voir votre couple à prospects
+[17:07 -> 17:09] et voir votre revenu par prospects,
+[17:09 -> 17:11] et de tout faire pour augmenter le revenu par prospects.
+[17:11 -> 17:12] Parce que parfois, le couple à prospects,
+[17:12 -> 17:14] vous allez pas pouvoir le descendre
+[17:14 -> 17:16] si vous voulez garder les touristes à l'extérieur.
+[17:16 -> 17:18] Donc, comment est-ce que vous pouvez faire monter
+[17:18 -> 17:20] votre revenu par prospects en leur vendant plus de choses,
+[17:20 -> 17:21] des choses plus chères, etc.,
+[17:21 -> 17:23] ça a bien souvent, ça va pouvoir faire la différence
+[17:23 -> 17:26] entre un tunnel qui est rentable et un tunnel qui n'est pas rentable.
+[17:26 -> 17:30] C'est pas quelque chose qui est directement lié à cette vidéo-là,
+[17:30 -> 17:33] donc je vais passer un petit peu là-dessus.
+[17:33 -> 17:36] Maintenant, pas long, stratégique.
+[17:36 -> 17:38] Première chose, l'accroche.
+[17:38 -> 17:42] Caractyl, c'est une bonne accroche, c'est d'apporter un bénéfice
+[17:42 -> 17:43] qu'elle soit précise, unique,
+[17:43 -> 17:45] et qu'elle sélectionne à les prospects,
+[17:45 -> 17:47] les plus motivés et les plus qualifiés.
+[17:47 -> 17:48] Donc, ça, c'est un peu évident,
+[17:48 -> 17:49] si vous avez fait l'information,
+[17:49 -> 17:51] et vis-à-vis de ce que je dis tout à l'heure sur les touristes.
+[17:51 -> 17:54] C'est important de tester les accroches,
+[17:54 -> 17:56] dans le sens où, sur la pub Facebook,
+[17:56 -> 17:58] vous allez très facilement pouvoir tester
+[17:58 -> 18:00] différentes pubs avec des images et des titres différents,
+[18:00 -> 18:03] éventuellement les envoyés sur des pages différentes.
+[18:03 -> 18:04] Mais vraiment, d'une approche à l'autre,
+[18:04 -> 18:06] vous allez avoir des impacts très différentes,
+[18:06 -> 18:08] donc, ce que vous offrez, la proposition,
+[18:08 -> 18:11] l'angle, que vous allez prendre,
+[18:11 -> 18:14] vous allez trouver plein d'idées de bénéfices
+[18:14 -> 18:17] que vous pouvez donner et de façon de vous différencier.
+[18:17 -> 18:19] Ça peut avoir le coup de tous cet est-à-dire,
+[18:19 -> 18:21] parce que celui-ci ne va pas toujours être celui
+[18:21 -> 18:22] que vous imaginez.
+[18:22 -> 18:25] Maintenant, parlons des méthodes de conversion
+[18:25 -> 18:27] et suite à l'intunier le plus Facebook.
+[18:27 -> 18:28] Vous avez trois options.
+[18:28 -> 18:30] Première chose, c'est de faire de la vente directe.
+[18:30 -> 18:32] Vous avez une pub Facebook,
+[18:32 -> 18:33] vous envoyez directement sur une page de vente.
+[18:33 -> 18:39] Ça, ça fonctionnera si votre produit est assez simple,
+[18:39 -> 18:42] ou alors, si votre vente est assez bas prix.
+[18:42 -> 18:45] Une option plus populaire,
+[18:45 -> 18:47] c'est de envoyer les gens sur une page de capture,
+[18:47 -> 18:48] capturer leur email,
+[18:48 -> 18:51] et ensuite, les envoyer directement sur une page de vente.
+[18:51 -> 18:53] Donc, vous gardez votre chance de faire l'avantage en jour 1,
+[18:53 -> 18:56] mais vous avez aussi une porteté de faire l'avantage
+[18:56 -> 18:58] sur la séquence et sur le long terme.
+[18:58 -> 18:59] Ça, ça a deux avantages.
+[18:59 -> 19:02] Premièrement, si les gens ne sont pas prêts à acheter maintenant
+[19:02 -> 19:04] parce qu'ils sont au toilette, avec leurs téléphones,
+[19:04 -> 19:07] encore une fois, pensez aux tests et des toilettes,
+[19:07 -> 19:09] ça vous donne une chance de capture leur email
+[19:09 -> 19:11] et puis de faire l'avantage plus tard sur la séquence.
+[19:11 -> 19:13] Autre élément, si les gens n'achètent pas,
+[19:13 -> 19:14] vous pouvez avoir une séquence
+[19:14 -> 19:15] ou vous pouvez leur vendre autre chose.
+[19:15 -> 19:17] Donc, vous construisez votre liste email,
+[19:17 -> 19:20] les gens qui n'achètent pas, ne sont pas perdues.
+[19:21 -> 19:25] Et l'autre option, c'est de avoir une page de capture
+[19:25 -> 19:27] qui en voit sur une séquence et plus tard, vous allez vendre.
+[19:27 -> 19:29] Donc, là, au lieu d'avoir l'avantage,
+[19:29 -> 19:32] directement, en jour 1, vous allez à l'avantage plus tard,
+[19:32 -> 19:33] après une semaine ou après deux semaines,
+[19:33 -> 19:34] ou après trois semaines, etc.
+[19:35 -> 19:37] Ça va être principalement utile.
+[19:37 -> 19:40] Si votre produit est trop cher, trop complexe de main,
+[19:40 -> 19:42] trop de confiance et trop de compréhension
+[19:42 -> 19:43] de mécanisation, de condenations,
+[19:43 -> 19:45] etc., tous les éléments dont on a parlé
+[19:45 -> 19:46] tout au long de cette formation,
+[19:46 -> 19:47] si tous ces éléments a mettent en place,
+[19:47 -> 19:49] ils sont très complexes très longs,
+[19:49 -> 19:50] nous vous attendez pas, on va y aller les gens
+[19:50 -> 19:52] sur une page de vendre de 5 000 mots en un jour 1,
+[19:52 -> 19:53] il y a les gens en achètent directement.
+[19:53 -> 19:55] Ça va être bon de du temps de construire cette relation,
+[19:55 -> 19:57] de construire ses contextes, de construire cet univers,
+[19:57 -> 20:00] dans lequel votre produit devient indispensable.
+[20:00 -> 20:02] Donc, les trois éléments pour choisir la méthode de conversion,
+[20:02 -> 20:06] c'est ce que j'appelle les trois c, c'est-à-dire le coup.
+[20:06 -> 20:07] Donc, là, c'est assez grossi
+[20:07 -> 20:09] parce que ça ne plicra pas à tous les marchés,
+[20:09 -> 20:10] mais pour vous donner une fourchette,
+[20:10 -> 20:12] si votre produit coûte moins de 50 euros,
+[20:12 -> 20:14] vous pouvez probablement le vendre directement
+[20:14 -> 20:16] sur une page de vendre sans en capture.
+[20:16 -> 20:18] Si votre produit coûte entre 50 et 200 euros,
+[20:18 -> 20:20] vous pouvez probablement le vendre en jour 1,
+[20:20 -> 20:22] mais je vous conseille quand même d'avoir capture
+[20:22 -> 20:24] et l'imail avant et de faire des relances.
+[20:24 -> 20:27] Et si votre produit coûte plus de 200 euros,
+[20:27 -> 20:29] il y a probablement plus de contextualisation en mettre en place,
+[20:29 -> 20:33] de branding à faire, d'éléments à mettre en place,
+[20:33 -> 20:34] de confiance à gagner, etc.
+[20:34 -> 20:36] Et dans ce cas-là, ça peut avoir le coup d'avoir une séquence
+[20:36 -> 20:42] email qui va mettre en place tous ces éléments avant de faire l'avantage,
+[20:42 -> 20:43] soit au bout d'une semaine,
+[20:43 -> 20:46] soit au bout de 10 jours, au bout de deux semaines, etc.
+[20:46 -> 20:48] Autrement, la confiance,
+[20:50 -> 20:54] donc là-dessus, on a vu ça dans le bonus sur les séquences de vente,
+[20:54 -> 20:56] c'est ce qu'on appelle connaître apprécié et faire confiance,
+[20:56 -> 20:58] qui sont les trois éléments que vous avez besoin de mettre en place
+[20:58 -> 20:59] dans une séquence de vente.
+[21:00 -> 21:03] Différent types de produits vont avoir différents besoins
+[21:03 -> 21:04] en termes de confiance.
+[21:04 -> 21:09] Si vous vendez des chaises sur un site de e-commerce,
+[21:09 -> 21:10] vous n'avez pas besoin que les gens vous fassent
+[21:10 -> 21:12] vraiment confiance pour vendre les chaises.
+[21:12 -> 21:14] Si vous vendez du coaching,
+[21:15 -> 21:17] vous avez besoin que les gens vous fassent très confiance
+[21:17 -> 21:21] si vous espériez qu'ils achètent votre service de coaching.
+[21:21 -> 21:24] Donc, on est sur un spectacle,
+[21:24 -> 21:30] disons, entre un produit qui est purement matériel et dessiné et concrét,
+[21:30 -> 21:34] et un produit qui est plus émotionnel,
+[21:34 -> 21:38] plus subjectif et plus personnel et plus relationnel entre les deux personnes.
+[21:38 -> 21:43] Donc, selon l'endroit où c'est si tu es votre produit sur cette
+[21:44 -> 21:47] spectacle, sur ce spectacle, sur cette balance,
+[21:47 -> 21:51] vous allez avoir besoin de mettre plus ou moins de confiance
+[21:51 -> 21:53] et plus ou moins de si bien, entrement ou fête d'avantage,
+[21:53 -> 21:56] et le moment où vous avez enclenché la relation.
+[21:57 -> 21:59] Complexité, ça, j'ai mentionné de t'a l'heure,
+[21:59 -> 22:01] c'est-à-dire est-ce que votre produit est compliqué à expliquer,
+[22:01 -> 22:04] est-ce que la solution est complexe à expliquer,
+[22:04 -> 22:05] ou est-ce que c'est quelque chose d'évident ?
+[22:05 -> 22:09] Donc, si vous vendez des chaises-settes,
+[22:09 -> 22:13] on peut comprendre en 30 secondes le concept de vos chaises-settes
+[22:13 -> 22:15] et ce qu'elle vend, et éventuellement, si vous êtes trouvée
+[22:15 -> 22:17] une façon de différencer des chaises-settes,
+[22:17 -> 22:19] ce qui est pas mal, ce qui est rendu différent.
+[22:19 -> 22:24] Si vous vendez une formation du coaching, un outil logiciel, etc,
+[22:24 -> 22:26] souvent, ça va prendre plus de temps de mettre en place le besoin,
+[22:26 -> 22:28] le désir, etc. Donc, là, encore une fois,
+[22:28 -> 22:32] c'est un jugement entre les trois options.
+[22:32 -> 22:35] Finalement, on voyons l'optimisation,
+[22:35 -> 22:36] donc en termes d'analyse, en termes de suivi,
+[22:36 -> 22:38] en termes de mesure, en termes d'optimisation,
+[22:38 -> 22:40] comment ce que vous faites pour optimiser nos seuls mots,
+[22:40 -> 22:42] votre camping de pub,
+[22:42 -> 22:43] et là-dessus, je vous revois encore une fois
+[22:43 -> 22:45] vers le guide de la pub Facebook,
+[22:45 -> 22:46] à transguide.com,
+[22:46 -> 22:49] mais aussi votre tunnel qui se trouve derrière,
+[22:49 -> 22:51] et voici les chiffres qui peuvent falloir suivre.
+[22:51 -> 22:54] Les erreurs classiques, c'est de tout calculer par moyenne.
+[22:54 -> 22:56] C'est de dire, j'ai dépensé 1 000 euros sur ma campagne,
+[22:56 -> 22:58] que ça m'a rapporté 850 euros,
+[22:58 -> 23:00] à main, ce super rentable.
+[23:00 -> 23:02] Une fois que vous avez dit ça,
+[23:02 -> 23:03] pas grand-chose en faire.
+[23:03 -> 23:05] Soit vous êtes trop tâpes, ce que vous êtes parentable,
+[23:05 -> 23:07] mais comme vous avez tout calculé par moyenne,
+[23:07 -> 23:08] il n'y a rien à en apprendre, il n'y a pas d'optimisation
+[23:08 -> 23:10] que vous pouvez faire.
+[23:10 -> 23:13] La solution, c'est de tout segmenter,
+[23:13 -> 23:14] et de calculer la valeur par lead,
+[23:14 -> 23:16] c'est-à-dire par prospect,
+[23:16 -> 23:17] par segment, par tunnel,
+[23:17 -> 23:18] et de segmenter les choses,
+[23:18 -> 23:21] et de voir si vous avez des segments qui sont rentables,
+[23:21 -> 23:22] et des segments qui sont moins rentables.
+[23:22 -> 23:24] Donc, en souvent, si vous avez une campagne
+[23:24 -> 23:28] qui est perdante ou qui est pré-évaine,
+[23:28 -> 23:30] qui rapporte autant d'argent qu'il en a dépensé,
+[23:30 -> 23:32] si vous segmentez cette campagne passible par pub,
+[23:32 -> 23:35] par même heure de la journée, etc.
+[23:35 -> 23:38] Vous découverez qu'il y a des segments qui sont rentables,
+[23:38 -> 23:39] et qui sont perdants.
+[23:39 -> 23:42] Au final, vous trouvez la moyenne les patrons informatifs.
+[23:42 -> 23:44] Mais si vous pouvez éliminer les segments perdants,
+[23:44 -> 23:46] garder uniquement les segments rentables,
+[23:46 -> 23:50] de coup, vous transformez une campagne perdante ou bre-évaine
+[23:50 -> 23:53] en une campagne gagnante.
+[23:53 -> 23:54] Et ça, c'est un peu la même chose sur votre tunnel,
+[23:54 -> 23:59] c'est-à-dire que les prospects que vous allez générer
+[23:59 -> 24:03] sur différentes sources font être plus ou moins performants
+[24:03 -> 24:03] sur le tunnel.
+[24:03 -> 24:06] Donc, si vous calculer uniquement la moyenne sur l'ensemble du tunnel,
+[24:06 -> 24:09] c'est pas très informatif en termes de ce que vous pouvez faire
+[24:09 -> 24:13] comme action concrète pour progresser, pour améliorer vos résultats.
+[24:13 -> 24:15] Une autre erreur qui est fréquente de suivre les mauvaises mesures.
+[24:15 -> 24:18] Votre coup par clique en particulier, on s'en fout.
+[24:18 -> 24:23] Votre coup par lid n'est pas une mesure cruciale dans la mesure où,
+[24:23 -> 24:25] parfois, vous aurez besoin de faire monter votre coup par lid
+[24:25 -> 24:28] pour augmenter la qualité du prospect.
+[24:28 -> 24:32] Donc, le coup par lid n'a pas forcément un impact direct sur la rentabilité.
+[24:32 -> 24:33] Si vous trouvez une nouvelle source de prospect,
+[24:33 -> 24:37] vous pouvez acheter les lides à 1 euro la lead au lieu de 5,
+[24:37 -> 24:41] mais que celle-ci convertisse 10 fois moins, vous allez perdu au change.
+[24:41 -> 24:45] Donc, vraiment, les mesures à suivre, vous les dontons sur la slide suivante,
+[24:45 -> 24:47] mais beaucoup de gens suivent les mauvaises mesures où se ventent
+[24:47 -> 24:49] de leur coup par clique ou de leur coup par prospect, etc.
+[24:49 -> 24:51] ou de leur toute convaissance sur la page de capture,
+[24:51 -> 24:53] ce qui n'est pas forcément la mesure pertinente
+[24:53 -> 24:58] si vous avez une vision globale sur un tunnel de verte.
+[24:58 -> 25:01] Autre élément, c'est de travail sur des échantillons non significatifs.
+[25:01 -> 25:03] Donc, au moins de personnes, mettez 50 euros sur la pub Facebook
+[25:03 -> 25:06] et se disent, ok, ça a marché ou ça a pas marché.
+[25:06 -> 25:09] Ouéumement, si vous êtes en dessous de 1 000 euros sur une campagne,
+[25:09 -> 25:11] vous pouvez avoir des rues de la significative,
+[25:11 -> 25:17] mais vous avez intérêt à comprendre comment mesurer une campagne
+[25:17 -> 25:18] et comment évaluer des split tests.
+[25:18 -> 25:20] Ça, j'en parle dans ma formation sur la pub Facebook,
+[25:20 -> 25:23] donc je ne vais pas m'éteiler là-dessus.
+[25:23 -> 25:27] Mais, le beaucoup de gens prennent des mauvaises décisions
+[25:27 -> 25:30] parce qu'ils ne le comprennent pas comme les chiffres fonctionnent
+[25:30 -> 25:32] et comme les échantillons significatifs fonctionnent.
+[25:32 -> 25:35] Et là, c'est une grosse erreur
+[25:35 -> 25:37] qui peut vous induire en erreur.
+[25:37 -> 25:41] L'autre élément, c'est de s'attendre à faire des profits fantastiques
+[25:41 -> 25:43] dès le départ, alors que, comme je l'ai dit,
+[25:43 -> 25:44] il y a beaucoup de concurrents.
+[25:44 -> 25:45] Vous concurrez aux sons prêts à investir,
+[25:45 -> 25:48] son prêt à être agressif l'attue.
+[25:48 -> 25:51] Si vous vous azandez à faire des profits rapides et faciles,
+[25:51 -> 25:56] c'est pas forcément le meilleur, le meilleur canal à choisir.
+[25:56 -> 26:00] Voilà, encore une fois, attendons de rentrébité immédiatement facile.
+[26:00 -> 26:01] Donc, les chiffres à suivre.
+[26:01 -> 26:03] Donc, ici, je vous défais la petite équation.
+[26:03 -> 26:05] Donc, pour ceux d'entre vous qui détestent les maths,
+[26:07 -> 26:09] il va falloir rester avec moi,
+[26:09 -> 26:11] et essentiellement, le but ici, c'est de comprendre
+[26:11 -> 26:13] comment fonctionne l'équipe sur un tunnel.
+[26:13 -> 26:17] Donc, le idée de base, si on réfléchit en termes de prospect,
+[26:17 -> 26:20] le coup par l'île doit être inférieur ou égal
+[26:20 -> 26:24] à votre chiffre d'affaires par prospect sur 90 jours.
+[26:24 -> 26:25] Pourquoi 90 jours?
+[26:25 -> 26:31] Parce que dans la théorie, on pourrait prendre un coup sur la vie du prospect,
+[26:31 -> 26:34] donc, sur l'ensemble de la durée, que le prospect restera avec vous.
+[26:34 -> 26:36] Dans la pratique, moi, j'aime pas trop faire ça
+[26:36 -> 26:38] parce qu', d'abord, il y a une heure de certitude sur le long terme.
+[26:38 -> 26:42] L'autre élément, c'est que, bien tout simplement, on a perversément le cache
+[26:42 -> 26:47] d'attendre deux ans que le valeur par Prosper revienne.
+[26:47 -> 26:50] Donc, moi, j'utilise la valeur de 90 jours en général,
+[26:50 -> 26:52] puisqu'on peut se permettre d'investir sur les 90 jours.
+[26:52 -> 26:54] Et au bout de 90 jours, on a récupéré notre mise.
+[26:54 -> 26:59] Mais, c'est à tout dépend de votre situation financière.
+[26:59 -> 27:00] Mougez-les ce chiffre là.
+[27:00 -> 27:04] Si vous avez levé 5 millions et chez un capital risque,
+[27:04 -> 27:06] ça explique pas forcément à vous.
+[27:06 -> 27:13] Notre côté, si vous êtes à deux jours d'être à la rue,
+[27:13 -> 27:14] d'être de plus voir d'argent,
+[27:14 -> 27:16] en ce cas-là, vous pouvez modifier la durée.
+[27:16 -> 27:18] Mais bon, dans l'hypothèse que je prends,
+[27:18 -> 27:20] vous dépensez pour acquérir un Prosper.
+[27:20 -> 27:23] Et ce qui est un Prosper, vous apportez sur 90 jours.
+[27:24 -> 27:26] Ici, on développe l'équation.
+[27:26 -> 27:31] Donc, le coup par Prosper dépend de votre coup par clique
+[27:31 -> 27:33] et de votre totte capure.
+[27:33 -> 27:35] Donc, plus votre coup par clique
+[27:35 -> 27:39] et élevé plus votre coup par Prosper est élevé
+[27:39 -> 27:41] et inversement pour le totte capure.
+[27:41 -> 27:44] De l'autre côté, plus votre...
+[27:46 -> 27:48] d'autres versions est élevé
+[27:48 -> 27:50] et plus votre panier moyen est élevé
+[27:50 -> 27:52] et plus votre nombre de commandes moyennes est élevé
+[27:52 -> 27:56] plus votre CA à 90 jours va être fort.
+[27:56 -> 28:00] Donc ici, on a affigé devant nous les différentes leviers
+[28:00 -> 28:04] qu'on a pour optimiser intunels depuis Facebook.
+[28:04 -> 28:08] Vous pouvez diminuer votre coup par lid
+[28:08 -> 28:15] soit en augmentant le totte capure sur votre page de capture,
+[28:15 -> 28:17] soit en travaillant sur votre coup par clique.
+[28:17 -> 28:19] Donc, si vous a augmenté votre totte clique sur la pub,
+[28:19 -> 28:20] on a eu une meilleure image,
+[28:20 -> 28:22] vous pouvez souvent diminuer votre coup par clique
+[28:22 -> 28:25] et ça peut diminuer votre coup par lid sans pès de qualité.
+[28:25 -> 28:28] Et parfois, si on teste en différents segments,
+[28:28 -> 28:29] différentes images, etc,
+[28:29 -> 28:30] vous pouvez diminuer le coup par lid.
+[28:30 -> 28:36] Vous pouvez arriver à un niveau où vous allez être orientable.
+[28:36 -> 28:39] De l'autre côté, si vous augmentez le totte capure sur votre tunnel,
+[28:39 -> 28:41] avec de la segmentation,
+[28:41 -> 28:43] on verra ça dans le bonus sur les séquences simelles
+[28:43 -> 28:44] avec du bon copyrighting,
+[28:44 -> 28:46] avec des bonnes pages de ventes,
+[28:46 -> 28:48] avec des séquences d'urance, etc.
+[28:48 -> 28:50] Vous allez pouvoir faire augmenter votre totte capure sur le tunnel
+[28:50 -> 28:51] et de l'autre côté,
+[28:51 -> 28:53] quelque chose de qui les gens penseraient vraiment
+[28:53 -> 28:55] c'est de augmenter le panier moyen.
+[28:55 -> 28:56] Donc, même si votre coup par lid
+[28:56 -> 28:59] et votre totte conversion reste égo,
+[28:59 -> 29:01] si vous pouvez augmenter le prix de votre produit,
+[29:01 -> 29:04] si vous pouvez ajouter une version première votre produit,
+[29:04 -> 29:07] si vous pouvez augmenter le volume d'achat,
+[29:07 -> 29:09] si vous pouvez rajouter des obs,
+[29:09 -> 29:10] c'est à l'écrosse, etc.
+[29:10 -> 29:12] Et pouvoir avoir de plus à la même personne,
+[29:12 -> 29:14] donc, vous pouvez rendre votre tunnel rentable,
+[29:15 -> 29:17] même si rien changeait d'autre.
+[29:17 -> 29:18] Donc, c'est vraiment les trois leviers que vous avez
+[29:18 -> 29:20] quand vous êtes sur Internet, le Facebook,
+[29:20 -> 29:22] pour le rendre plus rentable.
+[29:23 -> 29:25] Sachant que le nombre de commandes
+[29:25 -> 29:27] revient au panier moyen,
+[29:27 -> 29:30] des commandes qui sont les deux éléments.
+[29:30 -> 29:31] Un autre élément qui est intéressant,
+[29:31 -> 29:32] c'est l'affiliation.
+[29:32 -> 29:34] C'est-à-dire que si vous avez un tunnel de ventes
+[29:34 -> 29:37] qui est presque à l'équilibre ou qui est rentable,
+[29:37 -> 29:38] est-ce que derrière,
+[29:38 -> 29:40] vous pouvez rajouter des emails de ventes
+[29:40 -> 29:43] qui font la promotion d'un produit en affiliation?
+[29:43 -> 29:44] T'ajors que les gens qui ont déjà acheté votre produit
+[29:44 -> 29:45] ou ont déjà acheté,
+[29:45 -> 29:48] les gens qui ne vont pas l'acheter, ne la achètront pas.
+[29:48 -> 29:50] Si derrière, vous vous rendez des produits en affiliation,
+[29:50 -> 29:53] peut-être que vous pouvez récupérer 20, 30, 50 % en plus
+[29:53 -> 29:54] de valeur par procès.
+[29:54 -> 29:57] Et peut-être que cette méthode-là
+[29:57 -> 29:59] peut prendre un tunnel qui est déperdant
+[29:59 -> 30:00] et le rendant rentable,
+[30:00 -> 30:02] en un tunnel qui était légèrement rentable
+[30:02 -> 30:03] et le rendre très rentable.
+[30:03 -> 30:04] Les jeux ont qu'elles n'importe pas forcément,
+[30:04 -> 30:07] mais qui font partie du mindset de copywriting.
+[30:07 -> 30:09] Qu'est-ce que les gens qui achètent chez vous
+[30:09 -> 30:11] achètent chez d'autres?
+[30:11 -> 30:12] Est-ce que vous pouvez tout assembler?
+[30:12 -> 30:15] Est-ce que vous pouvez tirer avantage maximale
+[30:15 -> 30:17] de cette liste que vous êtes en train de construire
+[30:17 -> 30:18] avec la pub Facebook?
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans ce bonus, on va parler de comment convertir le trafic Facebook en particulier le trafic qui vient de la pub Facebook. La raison pour laquelle on fait cette vidéo aujourd'hui, c'est principal pour parler de tout ce qui est plus Facebook, c'est pour parler des particularités du trafic qui vient de Facebook. Et c'est évidemment les partenilités qui vont se traduire avant tout au départ de votre relation. Donc quelqu'un qui vous tirait de la pub Facebook va être différent de quelqu'un qui vient de votre site, par exemple, ou quelqu'un qui vient de AdWords. C'est un autre exemple. Et ça c'est le contexte. On verra un petit peu ensemble, quels sont les différences qui sont assez subtiles entre les deux puisque dans une 90% des cas, ce que vous allez faire avec un prospect qui vient d'un endroit ou d'un autre, il est même. Mais au départ, il y a un petit élément de relation et un petit élément de construction. Vous pouvez vous parler de réfléchir de façon spécifique selon la source de trafic. Et en particulier, si vous allez investir pas mal de budget dans la pub Facebook et quand je dis pas mal de budget, je pense au-delà de 1 000 euros par mois. Vous pouvez vous parler de réfléchir à une entrée de votre tunnel qui soit spécifique à la pub Facebook qui t'a derrière, on voyait tout le monde sur les mêmes séquences, mais vous allez avoir une entrée de tunnel qui peut être spécifique selon ce contexte-là. On parlera du coup de la stratégie de conversion en entrée de tunnel qui est adaptée pour la pub Facebook. Et on verra finalement aussi les chiffres et les mesures qui sont importants à suivre comment optimiser les choses quand vous êtes sur Facebook. Donc là, je partira du principe que vous faites de la pub Facebook. Vous envez les gens sur votre site et puis après, vous avez une séquence de ventes par email, donc ce bonus est à utiliser vraiment un conjonction avec le bonus sur les séquences email qui lui aussi traite un cas un peu plus particulier. Donc avant de commencer, c'est important de vous dire que ce bonus-là ne va pas vous parler de comment mettre en place du pub Facebook ou comment optimiser vos pub Facebook, auquel sont les stratégies de pub Facebook. On est au sein de la formation sur le copyrighting. Pour tout ce qui est pub Facebook, je vous renvoie sur mon guide de la pub Facebook qui est une formation qui fait un peu plus de deux heures qui est complètement gratuite que vous pouvez télécharger à l'adresse guide fb.com et qui vous t'abandonnera tout ce que vous avez besoin de savoir sur la création et l'optimisation de campagne. Puisque c'est important de comprendre que la rentabilité de vos tunnels via la pub Facebook vont en large partie dépendre de votre copyrighting, mais vont aussi au large partie dépendre de votre segmentation et de la performance de vos campagnes. Donc si vos campagnes sont très mal mises en place, votre tunnel ne pourra pas les sauver. Il vise vers ça. Vous devez avoir les deux éléments qui sont performants pour survivre sur Facebook. Donc commençons par parler du contexte. Première élément de contexte c'est le contexte client, c'est le contexte de votre visiteur. Comme on l'a vu dans cette formation sur le copyrighting, on est tout le temps en train d'essayer de se mettre dans les chaussures du prospect et du client. Et en le cas on se le test que j'utilise pour parler du contexte client, c'est le test des toilettes. Donc c'est l'idée d'imaginer que la personne qui découvre votre pub et sur les toilettes en train de scroller dans son Facebook. L'alternative si vous êtes sur du tournateur de bureau, c'est le test du sandwich. Imaginez que la personne est en train de prendre sa pause déjeuner, en train de manger un sandwich et en train de scroller, de façon un peu distrait sur son ennateur. Ça c'est vraiment l'élément de basque que vous devez avoir dans votre esprit quand vous allez essayer de convertir une trafic Facebook. Parce que beaucoup de gens vont écrire des pages ou vont écrire des tunnels de ventes ou encore des pubs ou des pages de capture qui sont pensés comme si votre prospect allait vous donner son attention totalement et complètement dès le départ. Il faut comprendre que c'est peut-être le cas si vous êtes sur du adhôre, du z, du trafic sur votre site ou en est sur du référencement où les gens ont tapé un moclé et le recherche votre thématique. Sur du Facebook vous allez être dans une situation où les gens ne sont pas en train d' rechercher votre thématique et sont activesment en train de scroller sur leur flu Facebook, en train de regarder les photos de leur cuisine et en train de regarder des mêmes marrons et en train de regarder des photos de chat. Donc il faut penser et la façon dont vous allez accrocher leur attention va être différente et t'en donner le contexte. Et c'est vraiment, j'aime bien le test d'étoile parce que c'est assez visuel pour le meilleur ou pour le pire, mais ça vous permet de comprendre que vous ne pouvez pas vous attendre que les gens portent attention à ce que vous racontez. Il va falloir que vous ayez une accroche particulièrement forte pour les amener dans votre univers. Donc la première chose, la première distinction, c'est l'intention. Donc sur Facebook il n'y a pas d'intention qui est définie vers une autre médium comme AdWords ou le référencement. Ça vous oblige à renforcer votre accroche, votre offre, voilà pour accrocher et l'attention des gens très rapidement. L'autre élément c'est les éléments du mobile parce que aujourd'hui la majorité du trafic Facebook existe sur mobile. Alors vous pouvez bien sûr choisir votre placement et une paple à ses surmobile si vous le souhaitez, parfois c'est vraiment pertinent. Dans tous les cas, c'est évidemment une erreur de ne pas avoir une learning page qui est responsable donc il s'adapte aux différentes tailles d'écran. Ça c'est un peu la base, je pense qu'on va pas revenir dessus maintenant. L'autre élément qui est plus subtile, c'est les formulaire, c'est à dire que informulaire est exponentiellement plus difficile à remplir sur mobile que sur ordinateur de bureau. Et par ça je veux dire que si vous demandez uniquement l'adresse et mes légérans sauvards, si vous le demandez plus le prénom, c'est déjà plus compliqué à remplir ce mobile. Si votre formulaire a plus que deux champs sur mobile, ça va être qu'il y a d'astrefique à remplir. Donc l'impact de la complexité de vos formulaire va être largement plus ressenti sur le trafic mobile que sur le trafic ordinateur de bureau. C'est quelque chose à prendre en compte quand vous allez faire une page de capture. On partuille beaucoup de jours de demandes le prénom, demandez-vous si c'est vraiment pertinent de demander le prénom. Est-ce que le prénom vous rapporte, évidemment, de gens en plus, vis-à-vis des gens qui vont se décorager en cours de formulaire parce que vous allez perdre un pourcentage des gens sur ce champ du prénom. L'autre question, c'est de savoir s'il faut pousser directement un achat et s'il faut envoyer les gens directement sur une page de vente après avoir cliqué sur la pub, ou est-ce qu'il faut commencer par les envoyer sur une page de capture. Et ça on en parleura tout à l'heure. Sachant encore une fois que pour acheter en général il faut remplir un formulaire et donc sur mobile les gens seront peut-être moins au clan à acheter, à rentrer leur code de cartes bleus, etc. Donc c'est un élément en prenant en compte. Deuxièmélemment important en termes de contexte, c'est le contexte de concurrentiel. C'est à dire que votre espace de pub sur Facebook est très limité. Donc il va falloir que vous réfléchissez, est-ce que mon prospect a été exposé à des concurrents et en quoi est-ce que je me démarque de mes concurrents là-dessus. Donc c'est encore une fois on revient sur ce qu'on a fait tout le temps, la formation en termes de positionnement, de propagation de valeur et en termes de différenciation, mais il suffit pas sur Facebook de faire une promesse, que les gens ont dérévu 50 fois parce que pourquoi est-ce que Pourquoi est-ce que les gens vont cliquer sur votre promesse ? C'est que un taux de clique de base sur une pupe Facebook, c'est 2%, 2% sur une pub dans le newsfeed sur l'ordinateur de bureau, c'est un bon taux de clique. Donc le taux de clique de base est assez faible. Comment est-ce que vous allez convaincre les gens de cliquer sur votre pub plus d'aucune autre si vous racontez la même chose que tous les autres ? Et surtout, comme vous avez très peu de place, il y a un équilébrage à faire là-dessus. La vautage de la pub Facebook, c'est que dans vos pubs, même, vous allez pouvoir tester plein de titres et plein d'accroches différentes pour pas très cher et ensuite vous allez pouvoir utiliser ça pour informer le reste de votre tunnel. Donc, créer une infry-restive qui est créée quelque chose au départ, qui va pouvoir accrocher très réveillement la tension des gens. Sachant encore une fois que sur votre site, vous êtes tout seul et vous avez la place de personnes et les gens sur votre pub Facebook, vous avez très peu de place et vous avez beaucoup de gens qui vont en concurrence pour la tension. Le traitement, c'est que vous pouvez faire une offert sur une niche très précise. Donc, par exemple, moi, dans mon domaine, quand je faisais beaucoup de pub Facebook pour promouvoir mes services de pub Facebook, et bien, il ne faisait jamais de pub du type, créé de la pub Facebook, faisais comment faire de la pub Facebook si vous êtes à l'institut de formation. Comment faire de la pub Facebook si vous êtes un cabinet d'avocat ? Comment faire de la pub Facebook si vous êtes infléuriste ? Comment faire de la pub Facebook si vous êtes un dentiste, etc. J'ai pas fait tous ces exorbes, mais vous voyez l'idée. L'idée c'est que sur Facebook, vous avez ces options de ciblage, tirés en partie pour avoir une niche plus précise, pour avoir une oeuvre qui est plus forte. L'autre élément, qui est important, c'est les coûts, autant sur votre site si vous travaillez avec du trafic organique, vous pouvez vous permettre d'être un peu mou, du genoux, dans vos tunnels de ventes, autant sur Facebook si votre tunnel de ventes est médioque. Il faut vous demander pourquoi ce que votre concurrent ne va pas venir sur en chérière parce qu'il pourra dépenser plus d'argent parce qu'il y a une plus d'arrows sur son tunnel et pour assez rapidement vous écraser. Et pour maintenir vos coûts à un niveau qui soit raisonnable, il est important de penser à votre offre de façon affiliter les touristes. Et moi, c'est quelque chose sur le gage de me super mal mort du lédois quand j'ai commencé à faire des pub Facebook dans le domaine de la séduction. Parce que le domaine de la séduction, c'est quelque chose qui intéresse tout le monde. Donc, on s'ible évidemment les hommes, c'est libataires, qui ont entre 20 et 35 ans. Tous les hommes, c'est libataires entre 20 et 135 ans, sont intéressés par la séduction. Si ce n'est que d'un point de vue de la curiosité et en se disant, tiens, je vais peut-être pouvoir chopper quelques techniques. En revanche, 98% de ces hommes-là ne vont jamais jamais acheter une formation de séduction. Et seulement 2% vont être qualifiés pour acheter. C'est les % qui ont soit un problème très égueux, soit très précis, soit qui sont intensesment intéressés par le développement personnel. Mais voilà, il y a une grande majorité de gens qui vont être intéressés, qui vont cliquer sur les pubs, qui vont s'abonner à une liste email. Il y a une toute petite fraction de ceci qui vont finir par aller acheter. Et ça pose un gros problème en termes de maintien des coûts parce que vous allez vous trouver à avoir un coup par prospect qui va être correct, mais la qualité de vos prospects va être très faible. La question est en comment est-ce que vous pouvez mettre en place votre offert en entreté de tunnel pour filtrer les touristes ? Et ça, vraiment, je vais te faire insister dessus parce que dans ma site, c'est pas si mis en avant que ça y a juste une 1 point, 1 bullet point ici, mais c'est vraiment peut-être l'élément le plus important qui peut plomber votre campagne depuis Facebook et d'un point de vue du copywriting. Il faut vraiment penser à ça, parce que c'est pas une problématique que vous avez encore une fois sur votre site ou sur du référasement organique. Vous cherchez juste à maximiser le taux d'obtien. Ici, vous cherchez uniquement à filtrer les gens qui vont être probable d'acheter. Donc pour vous donner un exemple de la façon dont on peut résoudre ce problème en séduction, c'est au lieu de faire une offre plus générale qui va intéresser beaucoup de monde, faire une offre plus précise, qui va intéresser moins de monde, mais qui est conçu pour discriminer. Donc par exemple, si mon offre d'origine, c'était trouver les 10 meilleures sujets de conversation pour parler à une femme qui vous intéresse, par exemple. C'est un peu tout le monde, c'est un peu... C'est général, c'est ce type d'appel à l'action à un très forte autre conversion. Pour le même, c'est qu'on aura beaucoup de touristes. Comment s'églouter ça? On peut dire, vous êtes extrêmement timide. Voilà comment sortir de votre coquille. Et là, uniquement, les gens qui se qualifient comme extrêmement timide, donc on suppose que les gens qui se qualifient comme extrêmement timide ont beaucoup de mal avec les femmes et sont plus prêts à payer. Autre exemple, on peut filtrer les gens qui sont déjà dans le domaine de la séduction. On invocat en du vocabulaire, par exemple, typique du type indicateur d'intérêt opener qui sont un peu du jargon. Le jargon va permettre de filtrer tous les gens qui ne sont pas vraiment dans le domaine et qui ne vont pas cliquer dessus parce que pour eux, ça ne aura pas grand intérêt et filtré uniquement les gens qui sont plus qualifiés. Ça, c'est un petit peu risqué comme méthode, mais dans certains cas, ça peut fonctionner. Un autre exemple, dans la pub Facebook, c'est que bien souvent, je mettais dans mes pubs, votre entreprise et génère au moins 5 000 repas de matchs sur la version internet. Voilà comment vous pouvez le booster de 20% avec le retard-gating. Tout d'un coup, la plupart des gens qui vont voir la pub ne génèrent pas 5 000 repas sur internet, donc vont être directement éliminés. Mais le pourcentage qui va cliquer dessus, même si le pourcentage est plus faible, ça va tropiquement les gens qualifiés. Donc du coup, je fais créer un tunnel de ventes avec uniquement les prospects qui sont les plus qualifiés vis-à-vis de ce que je les vendre derrière. L'autre élément, je les mousserai rapidement tout à l'heure, mais je vais revenir dessus parce que c'est important. Beaucoup gens vont vous vendre des formations en vous expliquant la pub Facebook, ils font une campagne, mettre un tunnel de ventes, et boom vous avez de l'argent. La vérité, c'est que pour être rentable sur un tunnel de ventes vis-à-vis du trafic froie sur la pub Facebook, vous allez avoir besoin de notre tunnel qui va être très performant. Ça c'est la vérité, beaucoup de gens vont vous aussi sursemplifier les choses. Aux beaucoup de gens sont des bêtes de marketing et qui ont des équipants tiers qui font des split-testing et qui ont dépensé 30 000 euros à optimiser l'artugnel. Et après, ils vont mettre comme mon tunnel fait de l'argent, etc. Alors que derrière, ils ne vont pas tout le travailler et tout l'optimisation qui rentre derrière. C'est important pour moi de vous mettre des attentes qui se réalisent là-dessus. Votue tunnel, à besoin d'être très performant pour être rentable en plus Facebook, les coûts, ne sont plus qu'ils étaient. Il y a peut-être cinq ans, il y a peut-être trois ans, deux, trois ans, vous pouvez vous permettre d'être un peu nul. Aujourd'hui, c'est de moins en moins le cas. Aujourd'hui, vous allez besoin d'avoir un tunnel qui est performant. Alors, c'est accessible. Parfois, si vous avez fait l'information et si vous comprenez les différents éléments, mais bien souvent, au tunnel, il ne va pas être performant comme ça, sortir de nul pas. Bien souvent, ils veulent leur tester votre tunnel, tester cette différence de accroche, etc. Et là-dessus, si vous avez pas de site, si vous avez pas de trafic, ça peut être un peu dur de tester le tunnel. Vous pouvez le tester avec la pub Facebook, mais dans ce cas-là, il va falloir cramer l'argent. Vous vous allez avoir 1500, 2000, 3000 euros de perte avant d'avoir un tunnel qui commence à être optimisé. Si vous avez les stommats pour prendre ces pertes avant d'optimiser votre tunnel, c'est bien. Si vous n'avez pas, c'est bien de pouvoir commencer par du retardgating, où vous allez être très facilement rentable sur du retardgating, même si sur des petits volumes. Donc, ça c'est bien pour tester un tunnel, pour commencer à optimiser, pour commencer à trouver qu'elles sont les meilleurs positionnements, etc. Évidemment, si vous avez du trafic sur votre site, ou si vous avez déjà ainsi, ou des listes périodes, ça vous permet aussi d'affiner un tunnel avant de commencer à rentrer sur le combat au corps à corps, et qui est la pub Facebook. Tout ça, c'est des notions dont on revient en profondeur de ma formation sur la pub Facebook en particulier. Comment commencer sur des audiences de retardgating et les élargir plus tard, et avec des audience similaires, etc. Donc, je ne vais pas revenir dessus maintenant. Mais, voilà, c'est important pour moi de revenir là-dessus, parce que je pense qu'il y a beaucoup de mauvaises informations dans ce domaine. On fait croire que vendre c'est plus facile que ça annelez, surtout sur deux trafices qui est froides et qui ne vous connaît pas. L'autre élément, c'est que si vous voulez avoir un tunnel qui génère plus d'argent que le coup par prospect, bien souvent avoir un simple produit, surtout si c'est un produit pas très cher, ça ne va pas suffire. Donc, il faut avoir une stratégie ce qu'on appelle le back end. Donc, une fois que les gens ont acheté, qu'est-ce que vous pouvez leur vendre? Est-ce que vous pouvez leur vendre des produits en affiliation? Est-ce que vous pouvez leur vendre d'autres produits dans votre gamme? Est-ce que vous pouvez leur vendre un autre produit plus cher? Donc, ça, c'est upselling, c'est vendre un produit plus cher, cross-selling, c'est vendre un autre produit dans une autre gamme. Donc, ça, c'est qu'on faisait beaucoup en séduction. Vous aviez une gamme de produits sur la drague, et une fois que les gars ont fait les produits sur la drague, et pas maintenant, ils ont un produit sur le couple, parce qu'au-ci, il y a perçu que, quand nous produits sur la drague marchaient bien, ben, les gens devenaient performants, et on avait marre d'acheter des produits sur la drague, finalement, ils avaient atteint leur objectif, ils étaient en couple, etc. Donc, ce qu'on leur vendait des produits, soit sur le sexe, soit sur le couple, soit sur les dynamiques sociales, etc., etc. Donc, vous avez un système de cross-sell ou au lieu que votre client se vait 150 euros, et bien, il en vaut 500 sur la vie du client. Donc, ça c'est... un pack de cochons qui est vraiment dans le scope de cette vidéo-là, mais c'est quelque chose de ce qu'il faudrait réfléchir. Le game, je sais pas si c'est très bien, vous avez anglais six, mais le jeu, quand vous jouez sur la pub Facebook, ça va vraiment être de voir votre couple à prospects et voir votre revenu par prospects, et de tout faire pour augmenter le revenu par prospects. Parce que parfois, le couple à prospects, vous allez pas pouvoir le descendre si vous voulez garder les touristes à l'extérieur. Donc, comment est-ce que vous pouvez faire monter votre revenu par prospects en leur vendant plus de choses, des choses plus chères, etc., ça a bien souvent, ça va pouvoir faire la différence entre un tunnel qui est rentable et un tunnel qui n'est pas rentable. C'est pas quelque chose qui est directement lié à cette vidéo-là, donc je vais passer un petit peu là-dessus. Maintenant, pas long, stratégique. Première chose, l'accroche. Caractyl, c'est une bonne accroche, c'est d'apporter un bénéfice qu'elle soit précise, unique, et qu'elle sélectionne à les prospects, les plus motivés et les plus qualifiés. Donc, ça, c'est un peu évident, si vous avez fait l'information, et vis-à-vis de ce que je dis tout à l'heure sur les touristes. C'est important de tester les accroches, dans le sens où, sur la pub Facebook, vous allez très facilement pouvoir tester différentes pubs avec des images et des titres différents, éventuellement les envoyés sur des pages différentes. Mais vraiment, d'une approche à l'autre, vous allez avoir des impacts très différentes, donc, ce que vous offrez, la proposition, l'angle, que vous allez prendre, vous allez trouver plein d'idées de bénéfices que vous pouvez donner et de façon de vous différencier. Ça peut avoir le coup de tous cet est-à-dire, parce que celui-ci ne va pas toujours être celui que vous imaginez. Maintenant, parlons des méthodes de conversion et suite à l'intunier le plus Facebook. Vous avez trois options. Première chose, c'est de faire de la vente directe. Vous avez une pub Facebook, vous envoyez directement sur une page de vente. Ça, ça fonctionnera si votre produit est assez simple, ou alors, si votre vente est assez bas prix. Une option plus populaire, c'est de envoyer les gens sur une page de capture, capturer leur email, et ensuite, les envoyer directement sur une page de vente. Donc, vous gardez votre chance de faire l'avantage en jour 1, mais vous avez aussi une porteté de faire l'avantage sur la séquence et sur le long terme. Ça, ça a deux avantages. Premièrement, si les gens ne sont pas prêts à acheter maintenant parce qu'ils sont au toilette, avec leurs téléphones, encore une fois, pensez aux tests et des toilettes, ça vous donne une chance de capture leur email et puis de faire l'avantage plus tard sur la séquence. Autre élément, si les gens n'achètent pas, vous pouvez avoir une séquence ou vous pouvez leur vendre autre chose. Donc, vous construisez votre liste email, les gens qui n'achètent pas, ne sont pas perdues. Et l'autre option, c'est de avoir une page de capture qui en voit sur une séquence et plus tard, vous allez vendre. Donc, là, au lieu d'avoir l'avantage, directement, en jour 1, vous allez à l'avantage plus tard, après une semaine ou après deux semaines, ou après trois semaines, etc. Ça va être principalement utile. Si votre produit est trop cher, trop complexe de main, trop de confiance et trop de compréhension de mécanisation, de condenations, etc., tous les éléments dont on a parlé tout au long de cette formation, si tous ces éléments a mettent en place, ils sont très complexes très longs, nous vous attendez pas, on va y aller les gens sur une page de vendre de 5 000 mots en un jour 1, il y a les gens en achètent directement. Ça va être bon de du temps de construire cette relation, de construire ses contextes, de construire cet univers, dans lequel votre produit devient indispensable. Donc, les trois éléments pour choisir la méthode de conversion, c'est ce que j'appelle les trois c, c'est-à-dire le coup. Donc, là, c'est assez grossi parce que ça ne plicra pas à tous les marchés, mais pour vous donner une fourchette, si votre produit coûte moins de 50 euros, vous pouvez probablement le vendre directement sur une page de vendre sans en capture. Si votre produit coûte entre 50 et 200 euros, vous pouvez probablement le vendre en jour 1, mais je vous conseille quand même d'avoir capture et l'imail avant et de faire des relances. Et si votre produit coûte plus de 200 euros, il y a probablement plus de contextualisation en mettre en place, de branding à faire, d'éléments à mettre en place, de confiance à gagner, etc. Et dans ce cas-là, ça peut avoir le coup d'avoir une séquence email qui va mettre en place tous ces éléments avant de faire l'avantage, soit au bout d'une semaine, soit au bout de 10 jours, au bout de deux semaines, etc. Autrement, la confiance, donc là-dessus, on a vu ça dans le bonus sur les séquences de vente, c'est ce qu'on appelle connaître apprécié et faire confiance, qui sont les trois éléments que vous avez besoin de mettre en place dans une séquence de vente. Différent types de produits vont avoir différents besoins en termes de confiance. Si vous vendez des chaises sur un site de e-commerce, vous n'avez pas besoin que les gens vous fassent vraiment confiance pour vendre les chaises. Si vous vendez du coaching, vous avez besoin que les gens vous fassent très confiance si vous espériez qu'ils achètent votre service de coaching. Donc, on est sur un spectacle, disons, entre un produit qui est purement matériel et dessiné et concrét, et un produit qui est plus émotionnel, plus subjectif et plus personnel et plus relationnel entre les deux personnes. Donc, selon l'endroit où c'est si tu es votre produit sur cette spectacle, sur ce spectacle, sur cette balance, vous allez avoir besoin de mettre plus ou moins de confiance et plus ou moins de si bien, entrement ou fête d'avantage, et le moment où vous avez enclenché la relation. Complexité, ça, j'ai mentionné de t'a l'heure, c'est-à-dire est-ce que votre produit est compliqué à expliquer, est-ce que la solution est complexe à expliquer, ou est-ce que c'est quelque chose d'évident ? Donc, si vous vendez des chaises-settes, on peut comprendre en 30 secondes le concept de vos chaises-settes et ce qu'elle vend, et éventuellement, si vous êtes trouvée une façon de différencer des chaises-settes, ce qui est pas mal, ce qui est rendu différent. Si vous vendez une formation du coaching, un outil logiciel, etc, souvent, ça va prendre plus de temps de mettre en place le besoin, le désir, etc. Donc, là, encore une fois, c'est un jugement entre les trois options. Finalement, on voyons l'optimisation, donc en termes d'analyse, en termes de suivi, en termes de mesure, en termes d'optimisation, comment ce que vous faites pour optimiser nos seuls mots, votre camping de pub, et là-dessus, je vous revois encore une fois vers le guide de la pub Facebook, à transguide.com, mais aussi votre tunnel qui se trouve derrière, et voici les chiffres qui peuvent falloir suivre. Les erreurs classiques, c'est de tout calculer par moyenne. C'est de dire, j'ai dépensé 1 000 euros sur ma campagne, que ça m'a rapporté 850 euros, à main, ce super rentable. Une fois que vous avez dit ça, pas grand-chose en faire. Soit vous êtes trop tâpes, ce que vous êtes parentable, mais comme vous avez tout calculé par moyenne, il n'y a rien à en apprendre, il n'y a pas d'optimisation que vous pouvez faire. La solution, c'est de tout segmenter, et de calculer la valeur par lead, c'est-à-dire par prospect, par segment, par tunnel, et de segmenter les choses, et de voir si vous avez des segments qui sont rentables, et des segments qui sont moins rentables. Donc, en souvent, si vous avez une campagne qui est perdante ou qui est pré-évaine, qui rapporte autant d'argent qu'il en a dépensé, si vous segmentez cette campagne passible par pub, par même heure de la journée, etc. Vous découverez qu'il y a des segments qui sont rentables, et qui sont perdants. Au final, vous trouvez la moyenne les patrons informatifs. Mais si vous pouvez éliminer les segments perdants, garder uniquement les segments rentables, de coup, vous transformez une campagne perdante ou bre-évaine en une campagne gagnante. Et ça, c'est un peu la même chose sur votre tunnel, c'est-à-dire que les prospects que vous allez générer sur différentes sources font être plus ou moins performants sur le tunnel. Donc, si vous calculer uniquement la moyenne sur l'ensemble du tunnel, c'est pas très informatif en termes de ce que vous pouvez faire comme action concrète pour progresser, pour améliorer vos résultats. Une autre erreur qui est fréquente de suivre les mauvaises mesures. Votre coup par clique en particulier, on s'en fout. Votre coup par lid n'est pas une mesure cruciale dans la mesure où, parfois, vous aurez besoin de faire monter votre coup par lid pour augmenter la qualité du prospect. Donc, le coup par lid n'a pas forcément un impact direct sur la rentabilité. Si vous trouvez une nouvelle source de prospect, vous pouvez acheter les lides à 1 euro la lead au lieu de 5, mais que celle-ci convertisse 10 fois moins, vous allez perdu au change. Donc, vraiment, les mesures à suivre, vous les dontons sur la slide suivante, mais beaucoup de gens suivent les mauvaises mesures où se ventent de leur coup par clique ou de leur coup par prospect, etc. ou de leur toute convaissance sur la page de capture, ce qui n'est pas forcément la mesure pertinente si vous avez une vision globale sur un tunnel de verte. Autre élément, c'est de travail sur des échantillons non significatifs. Donc, au moins de personnes, mettez 50 euros sur la pub Facebook et se disent, ok, ça a marché ou ça a pas marché. Ouéumement, si vous êtes en dessous de 1 000 euros sur une campagne, vous pouvez avoir des rues de la significative, mais vous avez intérêt à comprendre comment mesurer une campagne et comment évaluer des split tests. Ça, j'en parle dans ma formation sur la pub Facebook, donc je ne vais pas m'éteiler là-dessus. Mais, le beaucoup de gens prennent des mauvaises décisions parce qu'ils ne le comprennent pas comme les chiffres fonctionnent et comme les échantillons significatifs fonctionnent. Et là, c'est une grosse erreur qui peut vous induire en erreur. L'autre élément, c'est de s'attendre à faire des profits fantastiques dès le départ, alors que, comme je l'ai dit, il y a beaucoup de concurrents. Vous concurrez aux sons prêts à investir, son prêt à être agressif l'attue. Si vous vous azandez à faire des profits rapides et faciles, c'est pas forcément le meilleur, le meilleur canal à choisir. Voilà, encore une fois, attendons de rentrébité immédiatement facile. Donc, les chiffres à suivre. Donc, ici, je vous défais la petite équation. Donc, pour ceux d'entre vous qui détestent les maths, il va falloir rester avec moi, et essentiellement, le but ici, c'est de comprendre comment fonctionne l'équipe sur un tunnel. Donc, le idée de base, si on réfléchit en termes de prospect, le coup par l'île doit être inférieur ou égal à votre chiffre d'affaires par prospect sur 90 jours. Pourquoi 90 jours? Parce que dans la théorie, on pourrait prendre un coup sur la vie du prospect, donc, sur l'ensemble de la durée, que le prospect restera avec vous. Dans la pratique, moi, j'aime pas trop faire ça parce qu', d'abord, il y a une heure de certitude sur le long terme. L'autre élément, c'est que, bien tout simplement, on a perversément le cache d'attendre deux ans que le valeur par Prosper revienne. Donc, moi, j'utilise la valeur de 90 jours en général, puisqu'on peut se permettre d'investir sur les 90 jours. Et au bout de 90 jours, on a récupéré notre mise. Mais, c'est à tout dépend de votre situation financière. Mougez-les ce chiffre là. Si vous avez levé 5 millions et chez un capital risque, ça explique pas forcément à vous. Notre côté, si vous êtes à deux jours d'être à la rue, d'être de plus voir d'argent, en ce cas-là, vous pouvez modifier la durée. Mais bon, dans l'hypothèse que je prends, vous dépensez pour acquérir un Prosper. Et ce qui est un Prosper, vous apportez sur 90 jours. Ici, on développe l'équation. Donc, le coup par Prosper dépend de votre coup par clique et de votre totte capure. Donc, plus votre coup par clique et élevé plus votre coup par Prosper est élevé et inversement pour le totte capure. De l'autre côté, plus votre... d'autres versions est élevé et plus votre panier moyen est élevé et plus votre nombre de commandes moyennes est élevé plus votre CA à 90 jours va être fort. Donc ici, on a affigé devant nous les différentes leviers qu'on a pour optimiser intunels depuis Facebook. Vous pouvez diminuer votre coup par lid soit en augmentant le totte capure sur votre page de capture, soit en travaillant sur votre coup par clique. Donc, si vous a augmenté votre totte clique sur la pub, on a eu une meilleure image, vous pouvez souvent diminuer votre coup par clique et ça peut diminuer votre coup par lid sans pès de qualité. Et parfois, si on teste en différents segments, différentes images, etc, vous pouvez diminuer le coup par lid. Vous pouvez arriver à un niveau où vous allez être orientable. De l'autre côté, si vous augmentez le totte capure sur votre tunnel, avec de la segmentation, on verra ça dans le bonus sur les séquences simelles avec du bon copyrighting, avec des bonnes pages de ventes, avec des séquences d'urance, etc. Vous allez pouvoir faire augmenter votre totte capure sur le tunnel et de l'autre côté, quelque chose de qui les gens penseraient vraiment c'est de augmenter le panier moyen. Donc, même si votre coup par lid et votre totte conversion reste égo, si vous pouvez augmenter le prix de votre produit, si vous pouvez ajouter une version première votre produit, si vous pouvez augmenter le volume d'achat, si vous pouvez rajouter des obs, c'est à l'écrosse, etc. Et pouvoir avoir de plus à la même personne, donc, vous pouvez rendre votre tunnel rentable, même si rien changeait d'autre. Donc, c'est vraiment les trois leviers que vous avez quand vous êtes sur Internet, le Facebook, pour le rendre plus rentable. Sachant que le nombre de commandes revient au panier moyen, des commandes qui sont les deux éléments. Un autre élément qui est intéressant, c'est l'affiliation. C'est-à-dire que si vous avez un tunnel de ventes qui est presque à l'équilibre ou qui est rentable, est-ce que derrière, vous pouvez rajouter des emails de ventes qui font la promotion d'un produit en affiliation? T'ajors que les gens qui ont déjà acheté votre produit ou ont déjà acheté, les gens qui ne vont pas l'acheter, ne la achètront pas. Si derrière, vous vous rendez des produits en affiliation, peut-être que vous pouvez récupérer 20, 30, 50 % en plus de valeur par procès. Et peut-être que cette méthode-là peut prendre un tunnel qui est déperdant et le rendant rentable, en un tunnel qui était légèrement rentable et le rendre très rentable. Les jeux ont qu'elles n'importe pas forcément, mais qui font partie du mindset de copywriting. Qu'est-ce que les gens qui achètent chez vous achètent chez d'autres? Est-ce que vous pouvez tout assembler? Est-ce que vous pouvez tirer avantage maximale de cette liste que vous êtes en train de construire avec la pub Facebook?

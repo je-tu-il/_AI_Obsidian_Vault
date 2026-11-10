@@ -1,0 +1,560 @@
+1
+00:00:00,000 --> 00:00:04,000
+Avant de continuer, je voulais vous montrer une technique un peu inédite qui va vous permettre de piéger
+
+2
+00:00:04,000 --> 00:00:09,000
+vos systèmes pour tenter de piéger des pirates, des éventuelles personnes qui entrerait dans votre
+
+3
+00:00:09,000 --> 00:00:14,000
+système sans votre autorisation, et cela afin de vous permettre de les identifier.
+
+4
+00:00:14,000 --> 00:00:18,000
+Alors pas forcément de les identifier de façon physique avec leur adresse, et cetera.
+
+5
+00:00:18,000 --> 00:00:23,000
+Leur identité, mais au moins identifier qu'il y a eu une intrusion et potentiellement utiliser l'adresse
+
+6
+00:00:23,000 --> 00:00:29,000
+IP de la personne à l'origine de cette action afin de par exemple déposer plainte puisque la police
+
+7
+00:00:29,000 --> 00:00:30,000
+aura forcément besoin d'une adresse IP.
+
+8
+00:00:31,000 --> 00:00:36,000
+Mais avant de continuer, je voulais vous montrer ce rapide article de Help Net Security qui montre
+
+9
+00:00:36,000 --> 00:00:42,000
+en fait un résumé d'un rapport de l'entreprise de sécurité FireEye qui nous dit que la durée médiane
+
+10
+00:00:42,000 --> 00:00:49,000
+entre le moment ou se produit une intrusion et le moment ou aller identifier et d'environ 57 jours,
+
+11
+00:00:49,000 --> 00:00:53,000
+du moins en 2017 et en 2018, était de 50 jours.
+
+12
+00:00:53,000 --> 00:00:54,000
+Ça a un peu diminué.
+
+13
+00:00:54,000 --> 00:01:00,000
+Vous voyez d'ailleurs en bas un tableau qui vous montre, en fonction des années, le nombre de détections
+
+14
+00:01:00,000 --> 00:01:02,000
+internes, externes ou tous inclus.
+
+15
+00:01:02,000 --> 00:01:07,000
+Et vous voyez que la durée médiane de détection a tendance à baisser avec les années.
+
+16
+00:01:07,000 --> 00:01:10,000
+Mais quand même, ici on est à 78 ou 50 jours.
+
+17
+00:01:10,000 --> 00:01:17,000
+C'est 2 à 3 mois tout de même pour détecter une intrusion, alors que forcément, lorsque l'intrusion
+
+18
+00:01:17,000 --> 00:01:19,000
+a eu lieu en elle même, c'est déjà souvent trop tard.
+
+19
+00:01:19,000 --> 00:01:23,000
+A la limite, de toute façon, c'est toujours mieux de repérer l'intrusion au plus vite.
+
+20
+00:01:23,000 --> 00:01:29,000
+Mais vous voyez qu'il y a un problème de détection d'intrusion et cela en vaut de même pour les particuliers.
+
+21
+00:01:29,000 --> 00:01:33,000
+On n'a pas vraiment de statistiques, mais on peut très bien imaginer, surtout avec tous les logiciels
+
+22
+00:01:33,000 --> 00:01:37,000
+espions qui existent, que bien des particuliers sont piratés et ne le savent même pas.
+
+23
+00:01:37,000 --> 00:01:42,000
+Et alors, par rapport à la détection du piratage, là aussi, on peut se demander au bout de combien
+
+24
+00:01:42,000 --> 00:01:45,000
+de temps le particulier peut détecter ce piratage.
+
+25
+00:01:45,000 --> 00:01:46,000
+Bien assez parlé.
+
+26
+00:01:46,000 --> 00:01:51,000
+Je vais vous montrer tout de suite comment faire en fait cette technologie et ce qu'on appelle la déception
+
+27
+00:01:51,000 --> 00:01:57,000
+ou déception en anglais qui va nous permettre de cacher des liens dans nos systèmes, par exemple sur
+
+28
+00:01:57,000 --> 00:02:02,000
+votre ordinateur, sur votre compte Facebook, dans des documents Word, dans des dossiers, dans des
+
+29
+00:02:02,000 --> 00:02:04,000
+emails, sur votre smartphone ou tablette également.
+
+30
+00:02:04,000 --> 00:02:06,000
+Vous pouvez en fait les cacher un peu partout.
+
+31
+00:02:06,000 --> 00:02:08,000
+C'est vraiment très souple, très facile d'utilisation.
+
+32
+00:02:09,000 --> 00:02:16,000
+Et la personne qui va cliquer sur le lien sur ledit élément va en fait à son insu, générer une notification
+
+33
+00:02:16,000 --> 00:02:20,000
+qui vous indiquera l'action en question et l'adresse IP associée.
+
+34
+00:02:20,000 --> 00:02:23,000
+Je suis pour cela sur le site IP logger org.
+
+35
+00:02:23,000 --> 00:02:24,000
+Alors on va faire l'exemple ici.
+
+36
+00:02:24,000 --> 00:02:27,000
+J'ai le site Indeed que je vais copier.
+
+37
+00:02:27,000 --> 00:02:33,000
+Le site Indeed sera le site de destination finale vers lequel on redirigera la personne qui a cliqué.
+
+38
+00:02:33,000 --> 00:02:38,000
+Mais avant d'être redirigé sur ce site, eh bien le service IP logué enregistrera ces informations.
+
+39
+00:02:39,000 --> 00:02:41,000
+On entre donc l'adresse ici.
+
+40
+00:02:41,000 --> 00:02:46,000
+On appuie sur Shorten et vous voyez qu'on entre dans un petit tableau de bord avec un lien spécifique
+
+41
+00:02:46,000 --> 00:02:48,000
+qui nous est donné ici en vert.
+
+42
+00:02:48,000 --> 00:02:52,000
+Petite note l'interface est susceptible de changer dans le futur, mais elle devrait pas énormément
+
+43
+00:02:52,000 --> 00:02:53,000
+changer.
+
+44
+00:02:53,000 --> 00:02:58,000
+Ou de toute manière ici aussi éditer le lien si jamais vous avez besoin de le faire après coup.
+
+45
+00:02:58,000 --> 00:03:00,000
+Et alors on va faire un exemple.
+
+46
+00:03:00,000 --> 00:03:02,000
+Je vais donc ouvrir directement ce lien vers un nouvel onglet.
+
+47
+00:03:03,000 --> 00:03:06,000
+Et vous voyez que comme prévu, on arrive sur Indeed fr.
+
+48
+00:03:06,000 --> 00:03:09,000
+Pas de souci, tout est bon, c'est totalement transparent.
+
+49
+00:03:10,000 --> 00:03:14,000
+Mais si je retourne dans mon tableau de bord, et plus précisément dans l'onglet Logo IP, eh bien vous
+
+50
+00:03:14,000 --> 00:03:20,000
+voyez qu'on a un individu ici en France avec Windows et Firefox qui a cliqué sur le lien, en l'occurrence
+
+51
+00:03:20,000 --> 00:03:25,000
+moi même avec la date exacte, avec l'heure même et les secondes et l'adresse IP en question.
+
+52
+00:03:26,000 --> 00:03:27,000
+Voilà comment ça fonctionne.
+
+53
+00:03:27,000 --> 00:03:28,000
+C'est un site très facile.
+
+54
+00:03:28,000 --> 00:03:32,000
+Vous avez dit comme vous avez pu le voir, je pouvais donc cacher mon lien qui est ici.
+
+55
+00:03:32,000 --> 00:03:34,000
+Je pouvais utiliser un autre raccourci.
+
+56
+00:03:34,000 --> 00:03:35,000
+Erreur d'URL.
+
+57
+00:03:35,000 --> 00:03:39,000
+Ensuite, par exemple bit ly ou je ne sais pas, il y a beaucoup de raccourci Search qui existent et
+
+58
+00:03:39,000 --> 00:03:44,000
+du coup les personnes qui cliquent sur ce lien feront générer automatiquement une notification dans
+
+59
+00:03:44,000 --> 00:03:49,000
+mon tableau de bord et je pourrais y accéder via mon propre lien ici en bas du tableau.
+
+60
+00:03:49,000 --> 00:03:51,000
+Je vous donne en ressources additionnelles cette vidéo.
+
+61
+00:03:51,000 --> 00:03:54,000
+Quelques exemples d'endroits ou placer vos pièges.
+
+62
+00:03:54,000 --> 00:03:56,000
+Bien sûr, libre à vous de les placer ou vous voulez.
+
+63
+00:03:56,000 --> 00:04:01,000
+Par exemple, comme je le disais avant dans votre compte Facebook en mode privé, c'est à dire que seule
+
+64
+00:04:01,000 --> 00:04:05,000
+une personne connectée à votre compte peut voir le lien et donc cliquer dessus.
+
+65
+00:04:05,000 --> 00:04:10,000
+Vous avez les email, vous avez des complices éventuellement qui peuvent vous assister pour faire des
+
+66
+00:04:10,000 --> 00:04:14,000
+partages de liens, etc Vous pouvez les mettre dans les documents, voir dans les documents PDF.
+
+67
+00:04:14,000 --> 00:04:16,000
+Bref, c'est à vous de voir.
+
+68
+00:04:16,000 --> 00:04:18,000
+Et une alternative à IP.
+
+69
+00:04:18,000 --> 00:04:20,000
+Loguer, c'est grub Hi-Fi Link.
+
+70
+00:04:20,000 --> 00:04:24,000
+Je vous en donne plusieurs parce que les sites des fois risquent de ne plus être disponibles ou risquent
+
+71
+00:04:24,000 --> 00:04:27,000
+de changer un petit peu comme ça, vous aurez tout de suite tout ce qu'il faut.
+
+72
+00:04:27,000 --> 00:04:31,000
+Je vais reprendre mon lien indeed et je vais cliquer sur Create URL.
+
+73
+00:04:31,000 --> 00:04:36,000
+Et vous voyez ici, je vais en reparler dans quelques secondes, vous devez cliquer sur I Agree que
+
+74
+00:04:36,000 --> 00:04:41,000
+vous êtes d'accord avec les conditions d'utilisation et remplir ce magnifique captcha.
+
+75
+00:04:41,000 --> 00:04:47,000
+Si je me trompe pas, ce sont des bus et vous voyez qu'on arrive à nouveau sur ce fameux tableau de
+
+76
+00:04:47,000 --> 00:04:47,000
+bord?
+
+77
+00:04:47,000 --> 00:04:53,000
+Ou vous avez de nouveau votre lien personnalisé qui est ici et avec vos codes ensuite que vous pouvez
+
+78
+00:04:53,000 --> 00:04:57,000
+utiliser ici pour voir les adresses IP qui ont cliquer sur le lien.
+
+79
+00:04:57,000 --> 00:04:59,000
+Alors je lui ai également activé le Smart Logger.
+
+80
+00:04:59,000 --> 00:05:04,000
+Qui est censé récupérer de façon un peu plus avancée quelques détails sur les personnes qui cliquent.
+
+81
+00:05:04,000 --> 00:05:05,000
+Et on va faire du mot pareil.
+
+82
+00:05:05,000 --> 00:05:09,000
+On va ouvrir ce lien dans un nouvel onglet et vous voyez que c'est pour cela aussi que je vous montre
+
+83
+00:05:10,000 --> 00:05:16,000
+peu des alternatives parce que Jobs IFA va automatiquement mettre le site en peu en pause et va dire
+
+84
+00:05:16,000 --> 00:05:17,000
+attention, il y a une redirection.
+
+85
+00:05:17,000 --> 00:05:19,000
+Vous devez cliquer sur I agree.
+
+86
+00:05:19,000 --> 00:05:26,000
+J'accepte et continuer en acceptant donc nos politiques de vie privée et conditions d'utilisation.
+
+87
+00:05:26,000 --> 00:05:31,000
+Ce qui fait que forcément l'utilisateur qui va cliquer ne va pas forcément toujours cliquer là dessus.
+
+88
+00:05:31,000 --> 00:05:38,000
+Mais s'il clic et bien on est redirigé sur Indeed comme on l'avait vu avant avec IP logué et un nouveau
+
+89
+00:05:38,000 --> 00:05:38,000
+aussi.
+
+90
+00:05:38,000 --> 00:05:39,000
+J'ai rafraîchi la page.
+
+91
+00:05:40,000 --> 00:05:47,000
+Je retourne sur mon tableau de bord avec à nouveau l'adresse IP ici de la personne qui a cliqué et la
+
+92
+00:05:47,000 --> 00:05:47,000
+date.
+
+93
+00:05:48,000 --> 00:05:52,000
+Et ensuite je vais vous montrer un autre site qui s'appelle Web Rise Oliver nl et qui lui aussi permet
+
+94
+00:05:52,000 --> 00:05:54,000
+de faire la même chose.
+
+95
+00:05:54,000 --> 00:05:58,000
+Mais vous voyez que dès que vous actualiser la page, en fait, vous avez déjà un lien préconçu.
+
+96
+00:05:58,000 --> 00:06:00,000
+Et là, vous avez pensez que c'est YouTube?
+
+97
+00:06:00,000 --> 00:06:03,000
+Mais je vais un petit peu zoomer sur l'écran et vous allez voir qu'en fait, ce n'est pas YouTube du
+
+98
+00:06:03,000 --> 00:06:04,000
+tout.
+
+99
+00:06:04,000 --> 00:06:07,000
+C'est un haut Unicode avec un point dessus qui fait bien sûr croire de loin.
+
+100
+00:06:07,000 --> 00:06:12,000
+Si on ne voit pas trop bien ou si on a un petit écran, on ne voit pas que le lien n'en est en fait
+
+101
+00:06:12,000 --> 00:06:12,000
+pas.
+
+102
+00:06:12,000 --> 00:06:18,000
+YouTube, c'est une sorte d'usurpation du nom de domaine et vous pouvez cliquer sur générique pour générer
+
+103
+00:06:18,000 --> 00:06:20,000
+les identifiants ici, qui sont différents.
+
+104
+00:06:20,000 --> 00:06:25,000
+Comme vous pouvez le voir, vous avez à nouveau ici votre URL personnalisée pour pouvoir voir qui clique
+
+105
+00:06:25,000 --> 00:06:28,000
+sur le lien et vous pouvez donc fournir par exemple State URL.
+
+106
+00:06:28,000 --> 00:06:29,000
+Alors je vais de nouveau l'ouvrir.
+
+107
+00:06:29,000 --> 00:06:30,000
+Un nouvel onglet.
+
+108
+00:06:31,000 --> 00:06:31,000
+Vous voyez?
+
+109
+00:06:32,000 --> 00:06:33,000
+Dans l'onglet je ne sais pas si vous avez vu.
+
+110
+00:06:33,000 --> 00:06:37,000
+Il y a un petit XN qui s'affiche si il y voit des caractères unicode qui nous fait comprendre qu'effectivement
+
+111
+00:06:37,000 --> 00:06:43,000
+il ne s'agit pas de YouTube, mais le site redirige sur YouTube avec le même identifiant, ce qui fait
+
+112
+00:06:43,000 --> 00:06:44,000
+qu'on se retrouve bien sur YouTube.
+
+113
+00:06:44,000 --> 00:06:49,000
+J'espère que vous me suivez et on a une vidéo non disponible puisque l'identifiant a été créé à la volée.
+
+114
+00:06:49,000 --> 00:06:52,000
+Donc vous voyez que c'est vraiment très très discret et très très sournois.
+
+115
+00:06:53,000 --> 00:07:00,000
+Et bien sûr, si je vais à présent sur mon URL de log ici, eh bien on voit un niveau une personne qui
+
+116
+00:07:00,000 --> 00:07:06,000
+a cliqué avec l'adresse IP, le nombre de clics, la date et l'agent utilisateur, c'est à dire la petite
+
+117
+00:07:06,000 --> 00:07:09,000
+chaîne de caractères qui explique quel navigateur était utilisé.
+
+118
+00:07:10,000 --> 00:07:12,000
+Voilà donc dans les grandes lignes comment ça fonctionne.
+
+119
+00:07:12,000 --> 00:07:15,000
+C'est rien de très très nouveau, mais c'est très souple.
+
+120
+00:07:15,000 --> 00:07:20,000
+C'est facile à utiliser, à mettre un petit peu partout sur votre système, comme je l'ai expliqué précédemment.
+
+121
+00:07:20,000 --> 00:07:25,000
+A cela près qu'il me faut faire à présent une note importante, c'est que les différents services je
+
+122
+00:07:25,000 --> 00:07:30,000
+crois IP Logger et gravis fail par exemple, mettent de plus en plus des avertissements puisqu'il y
+
+123
+00:07:30,000 --> 00:07:35,000
+a, comme vous le savez déjà, beaucoup de problèmes autour des données personnelles, et cela depuis
+
+124
+00:07:35,000 --> 00:07:36,000
+plusieurs années.
+
+125
+00:07:36,000 --> 00:07:41,000
+Il y a donc de plus en plus de lois des règlements européens qui voient le jour pour mieux protéger
+
+126
+00:07:41,000 --> 00:07:42,000
+les données personnelles des internautes.
+
+127
+00:07:42,000 --> 00:07:48,000
+Ce qui fait que normalement, vous n'êtes pas autorisé à récupérer les adresses IP des internautes sans
+
+128
+00:07:48,000 --> 00:07:53,000
+avoir mis d'abord un avertissement que vous récupérez justement ce type de données personnelles.
+
+129
+00:07:54,000 --> 00:07:57,000
+Maintenant je ne suis pas avocat, donc je ne me permettrais pas de donner des conseils très précis
+
+130
+00:07:57,000 --> 00:07:58,000
+à ce sujet.
+
+131
+00:07:58,000 --> 00:08:04,000
+Mais c'est vrai qu'à partir du moment ou une personne doit concrètement accéder à votre compte pour
+
+132
+00:08:04,000 --> 00:08:09,000
+pouvoir générer cette alerte, pour que vous récupérerez ensuite son adresse IP, on va dire que la
+
+133
+00:08:09,000 --> 00:08:15,000
+faute a déjà été commise de sa part et on peut comprendre cela comme une sorte de légitime défense numérique.
+
+134
+00:08:15,000 --> 00:08:19,000
+Encore une fois, je ne peux que vous proposer de faire cela à vos risques et périls.
+
+135
+00:08:19,000 --> 00:08:23,000
+Mais je ne pense sincèrement pas qu'on viendra vous embêter parce que vous avez récupéré une adresse
+
+136
+00:08:23,000 --> 00:08:26,000
+IP d'un pirate en toute légitimité.
+
+137
+00:08:26,000 --> 00:08:28,000
+Je vous place en ressources additionnelles à cette vidéo.
+
+138
+00:08:29,000 --> 00:08:32,000
+D'autres idées, d'autres exemples de pièges à placer sur vos systèmes?
+
+139
+00:08:32,000 --> 00:08:35,000
+N'hésitez pas à être un petit peu créatif, on peut en parler si vous le souhaitez.
+
+140
+00:08:35,000 --> 00:08:39,000
+Et voilà donc pour notre petite introduction à la technologie déception.
+

@@ -1,0 +1,296 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 012 Initiation à la programmation C sous Kali.mp4
+# Généré le : 2026-10-26 16:39:49 via Faster-Whisper (base)
+# Durée audio : 16:59 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:05] Dans cette vidéo, familiarisation ou sujet de Caliginux, nous allons parler d'un domaine
+[00:05 -> 00:08] qui tient à cœur à beaucoup d'étudiants, c'est la programmation.
+[00:08 -> 00:12] Alors cette vidéo n'est pas nécessaire pour suivre le reste du cours.
+[00:12 -> 00:17] Je vais à donner un tant que bonus pour permettre à ceux qui souhaitent se familiariser avec
+[00:17 -> 00:22] la programmation, d'en savoir plus sur le langage C et le langage Python.
+[00:22 -> 00:26] Pour rappel, le hacking est sensiblement lié à la programmation.
+[00:27 -> 00:32] La plupart des hackers connaissent au moins un ou plusieurs langages de programmation
+[00:32 -> 00:37] et un versement de nombreux programmer connaissent certains points du hacking éthique
+[00:37 -> 00:39] car ils ont besoin dans leur quotidien.
+[00:39 -> 00:44] Comme vous pouvez le voir, sur mon bureau, j'ai créé un dossier que j'ai appelé programmation
+[00:44 -> 00:51] dans lequel j'ai placé et je vais placer quelques fiches sources pour vous montrer de façon très classique,
+[00:51 -> 00:55] très standard, comment faire de simples programmes en C et en Python.
+[00:56 -> 01:01] Je ne vous ferai évidemment pas un cours complet de langage C ou un cours complet de langage Python.
+[01:01 -> 01:04] Cela prendrait un ou plusieurs cours à part entière.
+[01:04 -> 01:09] L'idée c'est vraiment de vous montrer comment faire un petit programme classique.
+[01:09 -> 01:14] On commence donc par se rendre dans le dossier programmation chez moi,
+[01:14 -> 01:19] donc dans desktop qui représente le bureau et dans le dossier programmation.
+[01:19 -> 01:23] Très bien, on va commencer par créer un premier fichier source.
+[01:23 -> 01:25] Rappelez-vous la commande touch.
+[01:25 -> 01:34] On va la plé hello world.c, l'effiché source du langage C, termine par point C, c'est logique.
+[01:34 -> 01:40] Cela nous permettra d'avoir la coloration satexique dans nos éditeurs de textes.
+[01:40 -> 01:44] J'appuie sur entrée et je ne voudrais plus directement faire un an hello world.c, ça aurait été pareil,
+[01:44 -> 01:47] on l'aurait créé directement sans la command touch.
+[01:47 -> 01:52] Là, c'est juste pour vous montrer un petit peu comment ça fonctionne et le fichier est bien sûr vide.
+[01:52 -> 01:56] On va commencer par taper nos premières lines de code et pour cela on va commencer
+[01:56 -> 02:03] parce qu'on appelle les directives de pré-procéssaires qui commencent par le caractère d'yaze.
+[02:03 -> 02:05] C'est vide include pour inclure.
+[02:05 -> 02:15] Ensuite on est en espace STDlib.h et tu es une deuxième ligne.
+[02:15 -> 02:18] On fait pareil, mais avec STD IO.h.
+[02:18 -> 02:22] Et vous voyez la syntaxe que je utilise avec des chevrons,
+[02:22 -> 02:25] le point h ici afin que je oublie pas et les diases.
+[02:25 -> 02:30] Et vous voyez que justement, on a nos reconnaits la syntaxe pour cela qu'on a utilisé le fichier point C
+[02:30 -> 02:34] et cela nous aide beaucoup dans notre rédaction de code.
+[02:34 -> 02:41] Ces deux directives permettent de dire aux compilateurs qui vont ensuite compiler notre programme source
+[02:41 -> 02:43] en fichier executable,
+[02:43 -> 02:48] de dire d'inclure la bibliothèque standard STD,
+[02:49 -> 02:52] le library en anglais pour bibliothèque, du langage C,
+[02:52 -> 02:56] c'est un fichier point h, c'est-à-dire un fichier header à non-tête.
+[02:56 -> 03:02] Et ici on a un standard IO, c'est pour input, output, les fonctions d'entrée et de sortie.
+[03:02 -> 03:08] Ces deux lines seront en fait transformées en une série de codes de fonctions qui sont déjà prévues,
+[03:08 -> 03:12] qui sont déjà écrites pour langage C et qui ne permettront pas d'utiliser.
+[03:12 -> 03:15] Ensuite, c'est même fonction dans notre code.
+[03:15 -> 03:21] C'est donc très pratique et la plupart des programmes inclus des bibliothèques et on inclut même beaucoup.
+[03:21 -> 03:24] Ensuite, on va dans le cœur de notre programme C
+[03:24 -> 03:32] et tout programme C commence par une fonction qui s'appelle Main pour principale en anglais.
+[03:32 -> 03:36] Je mets deux parenthèses car une fonction s'écrit avec des parenthèses.
+[03:36 -> 03:41] Si on n'a rien à dire, c'est qu'elle n'accepte aucun paramètre, aucun argument,
+[03:41 -> 03:45] mais on peut bien sûr en ajouter, alors on va voir un peu après comment faire.
+[03:45 -> 03:52] Et ensuite on met le caractère d'ouverture de fonction et le caractère de fermeture.
+[03:52 -> 03:55] À l'intérieur de ces deux caractères, on a le corps de la fonction
+[03:55 -> 04:00] et ici on va pouvoir écrire le code qui est à l'intérieur de cette fonction Main.
+[04:00 -> 04:04] On n'a pas totalement fait correctement ce qu'il faut pour l'instant,
+[04:04 -> 04:08] car on l'engage C, il faut qu'une fonction retourne quelque chose,
+[04:08 -> 04:11] même si on ne retourne rien, il faut qu'on dise qu'on retourne à rien.
+[04:11 -> 04:15] On peut donc dire void pour void, c'est-à-dire qu'on ne retourne rien,
+[04:15 -> 04:21] mais par principe dans le langage C, la fonction Main doit retourner à nantier intégueur,
+[04:21 -> 04:28] donc INT et quand vous le devinez, on met le type de retour à défonction au début de celle-ci.
+[04:28 -> 04:38] Donc ici vous voyez, ceci dira au langage aux compilateurs que la fonction Main retourne à nantier.
+[04:38 -> 04:41] Il faut donc que dans cette fonction, qu'on retourne à nantier.
+[04:41 -> 04:43] Et devinez quoi ?
+[04:43 -> 04:50] Ici j'ai fait table, j'ai instructions, ensuite, retourne à return en anglais et on retourne à nantier.
+[04:50 -> 04:53] Par défaut on retourne 0 pour dire, c'est-on tout est ok.
+[04:53 -> 04:58] Si on retourne 1, ça signifie pour les programmer en tout cas
+[04:58 -> 05:03] qu'il y a eu un problème, on pourrait donc faire ici un code donné,
+[05:03 -> 05:07] et puis attention, si il y a eu ça, et bien on retourne 1, on retourne à porte quoi,
+[05:07 -> 05:10] si il n'y a eu aucun problème, on retourne 0.
+[05:10 -> 05:13] Ce code est valid et ne fait absolument rien, il dit,
+[05:13 -> 05:17] ok on commence à se progras bien on retourne que c'est bon.
+[05:17 -> 05:20] Ça fonctionne, bien sûr, ce n'est pas trop utile.
+[05:20 -> 05:23] On va donc au-dessus de celui-tant, je vais faire un peu de place avec entrée,
+[05:23 -> 05:29] je refais table et ici on va utiliser la fonction Print F.
+[05:29 -> 05:32] Et rappelez-vous, je fais comme avec Main, en fait,
+[05:32 -> 05:34] je peux appeler des fonctions dans des fonctions sans problème,
+[05:34 -> 05:38] et vous avez aussi vu que j'ai un point vieilligule qui termine chaque instruction.
+[05:38 -> 05:41] Ça c'est pareil, c'est pour la syntaxe du langage C.
+[05:41 -> 05:44] Il faut justement que ça soit fait, ne vous inquiétez pas à vouloblier
+[05:44 -> 05:47] probablement des milliers des fois durant votre carrière si jamais vous le souhaitez
+[05:47 -> 05:52] programmer en langage C, mais le compliateur vous le dirait et vous dire attention,
+[05:52 -> 05:55] je n'ai pas compris ce que c'est à cette ligne, il manque quelque chose,
+[05:55 -> 05:58] c'est donc le point vieilligule qu'il faut mettre à la fin.
+[05:58 -> 06:02] La fonction Print F et justement, ici de ces bibliothèques sans d'art,
+[06:02 -> 06:08] et plus particulièrement de STD IO, qui nous permet d'afficher un message à l'écran.
+[06:08 -> 06:11] On va afficher un message avec les caractères guillemets,
+[06:11 -> 06:16] c'est aussi un standard du langage et même des langages de programmation de manière générale.
+[06:16 -> 06:21] Et on va lui dire Hello World, ou bonjour tout le monde, peu importe.
+[06:21 -> 06:26] On a l'habitude d'apprendre un langage par cette fameuse fonction Hello World.
+[06:26 -> 06:33] Et de ce fait, le programme devrait être suffisamment utile pour nous dire au moins bonjour,
+[06:33 -> 06:35] et il devrait fonctionner ainsi.
+[06:35 -> 06:39] On va juste rajouter un petit caractère spécial avec Backslash
+[06:39 -> 06:45] que je fais en appuyant sur touch Alt Graph 8 et je mets N pour New Line.
+[06:45 -> 06:48] Ceci ne sera pas en fait tapé comme vous le voyez à l'écran,
+[06:48 -> 06:52] il sera interprété par cette fonction Print F par le langage, c'est en ligne même,
+[06:52 -> 06:55] et il ne fera une nouvelle ligne. C'est quand si un appuy est sur Entrée.
+[06:55 -> 06:59] On aurait pu faire par exemple ceci, mais vous voyez que la syntaxe n'est plus valid,
+[06:59 -> 07:03] la touche entrée ici ne correspond pas à ce qu'on afficherait à l'écran.
+[07:03 -> 07:07] Pour afficher touch Entrée, on met un Backslash N.
+[07:07 -> 07:11] Très bien, on appuie sur contrôle O pour enregistrer ce fichier,
+[07:11 -> 07:15] puis entrer, puis contrôle X et notre fichier Hello World pour un C contient désormais
+[07:15 -> 07:17] notre premier code source.
+[07:17 -> 07:21] Il nous reste à le compilier avant de l'exécuter pour cela en a le compilateur standard
+[07:21 -> 07:26] qui est livré avec Calu, qui s'appelle Cali, et qui s'appelle GCC.
+[07:26 -> 07:30] On lui donne comme un bument tiré Warning All pour nous donner tout les avertissements
+[07:30 -> 07:33] éventuellement en plus des erreurs.
+[07:33 -> 07:36] Si il y en a, tirer A pour créer un fichier objet,
+[07:36 -> 07:39] c'est-à-dire un fichier qui sera ensuite exécutable.
+[07:39 -> 07:43] On va vous l'appeler par exemple Hello World.
+[07:43 -> 07:47] Et ensuite, on lui donne le fichier Source, qui est Hello World.c,
+[07:47 -> 07:49] le fichier convient juste de créer.
+[07:49 -> 07:55] On appuie sur Entrée, et vous voyez que rien ne se passe, c'est bon signe.
+[07:55 -> 07:58] La compilation c'est a priori effectuer avec succès
+[07:59 -> 08:01] pour lancer notre programme Hello World.
+[08:01 -> 08:05] On peut appeler sur point, rappelez-vous le point C, le dossier courant
+[08:05 -> 08:09] puisque le fichier qu'on a créé ici, il s'appelle Hello World.
+[08:09 -> 08:13] On aurait pu l'appeler point exé comme sous Windows ou point Porte,
+[08:13 -> 08:16] et on va appeler sur Slash, c'est clairement pour faire bien référence à ce dossier.
+[08:16 -> 08:22] On va taper Hello World, et là on va pouvoir exécuter ce programme.
+[08:22 -> 08:25] Mais vous allez voir que si j'appuie sur Entrée, il me dit permission non accordée.
+[08:26 -> 08:30] Ça c'est assez spécifique à Linux, c'est parce qu'on a créé un fichier certes,
+[08:30 -> 08:31] mais on n'a pas droit de l'exécuter.
+[08:31 -> 08:35] Il faut dire expétitement, ce fichier là c'est un fichier exécutable
+[08:35 -> 08:38] que l'on peut lancer à travers le terminal.
+[08:38 -> 08:41] Pour comprendre quelle permission sont actuellement donnés à ce fichier,
+[08:41 -> 08:46] on va faire un LS et on va donner l'album en tirer A-L
+[08:46 -> 08:49] pour tout listé et de façon précise.
+[08:49 -> 08:51] Je suis pour rappel dans ce dossier programme-mation,
+[08:51 -> 08:52] que vous ne redonnez pas exactement.
+[08:52 -> 08:55] Jose que moi on va en parler après de ces fichiers.
+[08:55 -> 09:01] Vous voyez notre fichier LWD qui est ici et dont les droits se situent là,
+[09:01 -> 09:04] ainsi que l'utilisateur qui détient ce fichier, c'est root,
+[09:04 -> 09:06] puisque c'est moi qui l'ai créé en tant que route.
+[09:06 -> 09:10] Le groupe c'est également root et ici, ce sont donc ces familles droits,
+[09:10 -> 09:13] dès ces points d'aractori, c'est un dossier.
+[09:13 -> 09:18] Vous voyez une dossier point dont on parle déjà dans la vidéo précédente et dans celle-ci.
+[09:18 -> 09:22] Le dossier par an, point point, qui sont donc avec des D.
+[09:22 -> 09:26] Et notre fichier LWD nous dit qu'il n'a pas l'attribu de ce fichier,
+[09:26 -> 09:31] bien sûr, parce que c'est un fichier, il est l'attribu read en lecture.
+[09:31 -> 09:35] On peut donc en tant que utilisateur route lire ce fichier.
+[09:35 -> 09:39] On a write, on peut donc l'écrir avec l'utilisateur route toujours.
+[09:39 -> 09:43] On n'a pas ici de X, le X est exécuté.
+[09:43 -> 09:45] Et justement c'est ça qui nous faut,
+[09:45 -> 09:50] on l'occurrence, l'utilisateur route n'a pas le droit d'exécuter ce fichier.
+[09:50 -> 09:56] Et ensuite vous voyez que ça serait pète, on a ici de niveau RWX, RWX.
+[09:56 -> 10:00] Ça c'est pour le groupe, en l'occurrence de groupe, c'est de la même, ça ne change pas rien.
+[10:00 -> 10:04] Et ça c'est pour les autres utilisateurs.
+[10:04 -> 10:07] Ici je suis route, si maintenant un utilisateur, Michel ou Kali ou peu importe,
+[10:07 -> 10:11] et aussi sur système, et bien le système passera à cette partie-là.
+[10:11 -> 10:15] Et je le dirai, non, vous, vous n'avez que le droit de lire le fichier.
+[10:15 -> 10:19] On ne vous a pas donné l'autorisation de l'écrir, ça serait le deuxième ici, le W.
+[10:19 -> 10:23] Et on ne vous a pas donné l'autorisation de l'exécuter, non plus.
+[10:23 -> 10:28] Donc là, il faut bien comprendre cela, c'est vraiment le standard et l'une des bases de Linux.
+[10:28 -> 10:36] Il faut bien séparer cette partie-là des RWX, donc d'essai répertoire pour rappel.
+[10:36 -> 10:40] RWX d'abord pour l'utilisateur qui détient fichier ses routes.
+[10:40 -> 10:46] RWX en suite, celui du milieu, c'est pour le groupe et ça c'est pour les autres utilisateurs.
+[10:46 -> 10:51] Et puis, ça tombe bien, on a une commande qui s'appelle CH-mod pour change mode,
+[10:51 -> 10:55] et qui n'est pas justement d'ajouter ou de retirer des droits.
+[10:55 -> 11:01] On va donc lui dire, eu pour l'utilisateur, c'est à dire qu'on va faire référence à ses valeurs-là,
+[11:01 -> 11:07] et on lui dit plus on ajoute X pour exécuter, si c'est celui qu'on voit ici,
+[11:07 -> 11:10] et on lui donne le fichier en question qui est LOW.
+[11:10 -> 11:14] On a pu s'en rentrer, si je remonte et je refais ma commande LS,
+[11:14 -> 11:18] vous voyez qu'il a changé de couleur, cette couleur montre que le fichier est exécutable,
+[11:18 -> 11:23] et le X on a rajouté ici, c'est celui qu'on n'avait pas avant ici.
+[11:23 -> 11:26] Pour continuer mon exemple, je reprends juste CH-mod,
+[11:26 -> 11:29] et ici on peut en fait faire G pour groupe, dans ce cas-là,
+[11:29 -> 11:34] vous allez voir que ça va nous ajouter le X ici,
+[11:34 -> 11:37] et on a aussi un A, tout simplement pour OLL,
+[11:37 -> 11:42] c'est-à-dire qu'en ce cas-là, on autobise tout le monde à exécuter ce fichier,
+[11:42 -> 11:44] vous voyez qu'on a rajouté le X ici aussi.
+[11:44 -> 11:46] Si on veut rajouter le W par exemple ici,
+[11:46 -> 11:52] on peut reprendre notre commande et mettre un plus W.
+[11:52 -> 11:56] On peut, si je clique ici sur Entrée, ça se rassura surtout avec OLL,
+[11:56 -> 11:59] si je veux juste le mettre pour le groupe, je mets G,
+[11:59 -> 12:02] ou si je veux juste le mettre pour les autres, je mets O pour OLL.
+[12:02 -> 12:07] Et regardez, si je rajoute pour les autres,
+[12:07 -> 12:09] le W c'est bien ajouté ici.
+[12:09 -> 12:12] Bref, je vais donc garder ce fichier comme ceci,
+[12:12 -> 12:14] tant qu'il est exécutable,
+[12:14 -> 12:16] et après-en, je fais point slash,
+[12:16 -> 12:18] et le W est la tabulation.
+[12:18 -> 12:23] Functionne l'ençon notre Programme C et voyons ce que ça nous donne.
+[12:23 -> 12:26] Et puis vous voyez que notre programme nous a bien renvoyé,
+[12:26 -> 12:30] et le W est s'éterrété, nous a redonner l'accès à notre terminal.
+[12:30 -> 12:33] Votre premier programme C a été lancé avec succès,
+[12:33 -> 12:35] et la fonction C,
+[12:35 -> 12:38] bel est bien exécutée, la fonction print-f,
+[12:38 -> 12:40] et elle donc a fiché notre message.
+[12:40 -> 12:43] Voilà donc un programme classique très basique en C,
+[12:43 -> 12:46] mais qui vous permet de voir un petit peu comment tout cela fonctionne,
+[12:46 -> 12:49] et il vous restera à présent, entre guillemets,
+[12:49 -> 12:50] à écrire du code,
+[12:50 -> 12:53] notamment le code du programme des vôtres choix.
+[12:53 -> 12:57] Et pour parler de programmes, je vous ai jouant en ressources additionnelles à cette vidéo,
+[12:57 -> 12:58] divers code source,
+[12:58 -> 13:01] notamment celui d'un programme C,
+[13:01 -> 13:03] je vais faire aller dans la na not,
+[13:03 -> 13:05] l'osant, je point C,
+[13:05 -> 13:07] et je vous ai fournis ce programme,
+[13:07 -> 13:09] qui vous montre un petit peu d'autres fonctions,
+[13:09 -> 13:11] un petit peu d'autres structures,
+[13:11 -> 13:14] et spécificité du langage C pour un petit peu apprendre.
+[13:14 -> 13:18] Par là, pratique tout simplement en observant du code déjà créé.
+[13:18 -> 13:20] Alors ici, c'est un petit peu moche de mon terminal,
+[13:20 -> 13:26] on va grandir un petit peu tout cela,
+[13:26 -> 13:29] je vais mettre le maître en pleine écran pour qu'on y voit vraiment clair.
+[13:29 -> 13:31] Voilà donc le programme en question,
+[13:31 -> 13:34] vous voyez que j'ai toujours la directive de pré-processeur au-dessus,
+[13:34 -> 13:37] ma fonction Main qui renvoie Int,
+[13:37 -> 13:39] et ici j'ai déclaré des variables,
+[13:39 -> 13:43] on peut les déclarer là aussi avec un type avant celle-ci,
+[13:43 -> 13:46] en l'occurrence mon variable I et le type entier,
+[13:46 -> 13:50] j'ai mis à virgule pour déclarer une seconde variable toujours de type entier qui est G,
+[13:50 -> 13:52] une autre variable que j'ai appelée Ligne,
+[13:52 -> 13:54] une autre variable que j'ai appelée Espace,
+[13:54 -> 13:57] et donc j'ai initialisé sa valeur A1.
+[13:57 -> 14:00] Ensuite avec PrintF, je lui dis,
+[14:00 -> 14:01] voyons entrer le nombre de lignes,
+[14:01 -> 14:03] faisant la moitié du losanges,
+[14:03 -> 14:05] j'utilise la fonction scanF,
+[14:05 -> 14:08] qui est un petit peu similaire à PrintF,
+[14:08 -> 14:10] on entra avec poursendais un nombre,
+[14:10 -> 14:14] et on le met avec l'espéruluette dans la variable ligne.
+[14:14 -> 14:19] En somme, l'utilateur va taper quelque chose dans l'interminale, par exemple 3,
+[14:19 -> 14:24] et la variable ligne contiendra la valeur 3 grâce à cette fonction scanF.
+[14:24 -> 14:28] Ensuite avec PrintF, j'affiche l'osange avec le fameux caractère ici,
+[14:28 -> 14:31] spécial pour faire une nouvelle ligne,
+[14:31 -> 14:34] on a pu y s'en rentrer en quelque sorte.
+[14:34 -> 14:36] Je dis que Espace est égal à lignes moisiens,
+[14:36 -> 14:38] et ici on utilise une boucle fort,
+[14:38 -> 14:42] où on initialise la variable G à 1,
+[14:42 -> 14:46] on dit que tant que G est inférieur ou égal aux nombres de lignes,
+[14:46 -> 14:50] et à chaque tour de boucle, on incremente la valeur G.
+[14:50 -> 14:53] En somme, tant que G sera inférieur à la ligne,
+[14:53 -> 14:55] cette fonction va boucler,
+[14:55 -> 14:55] alors elle se termine ici,
+[14:55 -> 14:58] vous voyez que c'est la même chose un petit peu qu'à les fonctions,
+[14:58 -> 15:00] tout ce bloc de code va se répéter,
+[15:00 -> 15:03] et à chaque répétition, on incremente G
+[15:03 -> 15:06] jusqu'à ce que cette condition soit remplie,
+[15:06 -> 15:09] c'est à dire jusqu'à ce que G atteigne le nombre de lignes.
+[15:09 -> 15:12] Et là on fait pareil avec un autre boucle fort qui est ici,
+[15:12 -> 15:15] qui n'a plus les caractères de fin ici,
+[15:15 -> 15:17] parce qu'on a juste une seule ligne derrière,
+[15:17 -> 15:19] ça c'est vraiment très spécifique,
+[15:19 -> 15:21] mais on va afficher ici des espaces,
+[15:21 -> 15:24] tant qu'il y a des espaces affichées,
+[15:24 -> 15:26] on diminue le nombre d'espaces à chaque ligne,
+[15:26 -> 15:28] ça c'est pour la fichage correcte du losant,
+[15:28 -> 15:30] je vais vous montrer dans un instant comment faire.
+[15:30 -> 15:32] C'est pas grave, si vous ne comprenez pas tout à fait,
+[15:32 -> 15:33] maintenant tout de suite ce code,
+[15:33 -> 15:36] vous verrez qu'on fure la mesure que vous programmerez,
+[15:36 -> 15:37] vous le comprendrez assez bien,
+[15:37 -> 15:39] et je vous encourage à le modifier,
+[15:39 -> 15:40] essayer de faire quelque chose avec
+[15:40 -> 15:43] pour bien comprendre comment tout cela fonctionne.
+[15:43 -> 15:44] Donc, il y a autre boucle fort ici,
+[15:44 -> 15:49] on a encore une autre boucle fort pour faire la deuxième partie du losant,
+[15:49 -> 15:51] et vous voyez qu'à la fin, on retourne 0,
+[15:51 -> 15:57] on est ici à la fin de la fonction main qui était ici.
+[15:57 -> 15:59] Je vais donc, alors je ne vais pas forcément le sauvergler,
+[15:59 -> 16:01] on peut sauvergler,
+[16:01 -> 16:05] je vais donc le compiler avec GCC tirer W,
+[16:05 -> 16:08] O, tirer O, le change,
+[16:08 -> 16:10] point, je vais l'appeler de losant,
+[16:10 -> 16:11] et donc je vais donner le losant,
+[16:12 -> 16:13] point C,
+[16:13 -> 16:14] et on va le lancer, on va refaire pareil,
+[16:14 -> 16:17] CH mode, maintenant je viens plus 8,
+[16:17 -> 16:19] U plus X,
+[16:19 -> 16:20] losanges,
+[16:20 -> 16:22] et puis on le lance.
+[16:22 -> 16:23] On nous dit, voyons entrer le nom de ligne,
+[16:23 -> 16:25] faisant la moitié du losange,
+[16:25 -> 16:27] soit il y en fait, on metton 30,
+[16:27 -> 16:29] et on a pu se rentrer,
+[16:29 -> 16:33] et vous voyez que on a créé notre losange dans le terminal,
+[16:33 -> 16:35] grâce à ces boucles forts,
+[16:35 -> 16:36] vous voyez qu'ici on crée en fait des espaces,
+[16:36 -> 16:38] qu'on réduit au fur et à mesure,
+[16:38 -> 16:40] et les étoiles qu'on augmente,
+[16:40 -> 16:41] on fure à mesure,
+[16:41 -> 16:42] et ici on fait l'inverse,
+[16:42 -> 16:46] pour afficher ce fameux losanges.
+[16:46 -> 16:48] Je vous donne tous les codes sources en réseau traditionnel,
+[16:48 -> 16:50] à cette vidéo, n'hésitez pas à pratiquer,
+[16:50 -> 16:52] n'hésitez pas à utiliser des codes sources que vous trouvez sur internet,
+[16:52 -> 16:57] il y en a vraiment beaucoup pour apprendre pour pratiquer en langage C.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Dans cette vidéo, familiarisation ou sujet de Caliginux, nous allons parler d'un domaine qui tient à cœur à beaucoup d'étudiants, c'est la programmation. Alors cette vidéo n'est pas nécessaire pour suivre le reste du cours. Je vais à donner un tant que bonus pour permettre à ceux qui souhaitent se familiariser avec la programmation, d'en savoir plus sur le langage C et le langage Python. Pour rappel, le hacking est sensiblement lié à la programmation. La plupart des hackers connaissent au moins un ou plusieurs langages de programmation et un versement de nombreux programmer connaissent certains points du hacking éthique car ils ont besoin dans leur quotidien. Comme vous pouvez le voir, sur mon bureau, j'ai créé un dossier que j'ai appelé programmation dans lequel j'ai placé et je vais placer quelques fiches sources pour vous montrer de façon très classique, très standard, comment faire de simples programmes en C et en Python. Je ne vous ferai évidemment pas un cours complet de langage C ou un cours complet de langage Python. Cela prendrait un ou plusieurs cours à part entière. L'idée c'est vraiment de vous montrer comment faire un petit programme classique. On commence donc par se rendre dans le dossier programmation chez moi, donc dans desktop qui représente le bureau et dans le dossier programmation. Très bien, on va commencer par créer un premier fichier source. Rappelez-vous la commande touch. On va la plé hello world.c, l'effiché source du langage C, termine par point C, c'est logique. Cela nous permettra d'avoir la coloration satexique dans nos éditeurs de textes. J'appuie sur entrée et je ne voudrais plus directement faire un an hello world.c, ça aurait été pareil, on l'aurait créé directement sans la command touch. Là, c'est juste pour vous montrer un petit peu comment ça fonctionne et le fichier est bien sûr vide. On va commencer par taper nos premières lines de code et pour cela on va commencer parce qu'on appelle les directives de pré-procéssaires qui commencent par le caractère d'yaze. C'est vide include pour inclure. Ensuite on est en espace STDlib.h et tu es une deuxième ligne. On fait pareil, mais avec STD IO.h. Et vous voyez la syntaxe que je utilise avec des chevrons, le point h ici afin que je oublie pas et les diases. Et vous voyez que justement, on a nos reconnaits la syntaxe pour cela qu'on a utilisé le fichier point C et cela nous aide beaucoup dans notre rédaction de code. Ces deux directives permettent de dire aux compilateurs qui vont ensuite compiler notre programme source en fichier executable, de dire d'inclure la bibliothèque standard STD, le library en anglais pour bibliothèque, du langage C, c'est un fichier point h, c'est-à-dire un fichier header à non-tête. Et ici on a un standard IO, c'est pour input, output, les fonctions d'entrée et de sortie. Ces deux lines seront en fait transformées en une série de codes de fonctions qui sont déjà prévues, qui sont déjà écrites pour langage C et qui ne permettront pas d'utiliser. Ensuite, c'est même fonction dans notre code. C'est donc très pratique et la plupart des programmes inclus des bibliothèques et on inclut même beaucoup. Ensuite, on va dans le cœur de notre programme C et tout programme C commence par une fonction qui s'appelle Main pour principale en anglais. Je mets deux parenthèses car une fonction s'écrit avec des parenthèses. Si on n'a rien à dire, c'est qu'elle n'accepte aucun paramètre, aucun argument, mais on peut bien sûr en ajouter, alors on va voir un peu après comment faire. Et ensuite on met le caractère d'ouverture de fonction et le caractère de fermeture. À l'intérieur de ces deux caractères, on a le corps de la fonction et ici on va pouvoir écrire le code qui est à l'intérieur de cette fonction Main. On n'a pas totalement fait correctement ce qu'il faut pour l'instant, car on l'engage C, il faut qu'une fonction retourne quelque chose, même si on ne retourne rien, il faut qu'on dise qu'on retourne à rien. On peut donc dire void pour void, c'est-à-dire qu'on ne retourne rien, mais par principe dans le langage C, la fonction Main doit retourner à nantier intégueur, donc INT et quand vous le devinez, on met le type de retour à défonction au début de celle-ci. Donc ici vous voyez, ceci dira au langage aux compilateurs que la fonction Main retourne à nantier. Il faut donc que dans cette fonction, qu'on retourne à nantier. Et devinez quoi ? Ici j'ai fait table, j'ai instructions, ensuite, retourne à return en anglais et on retourne à nantier. Par défaut on retourne 0 pour dire, c'est-on tout est ok. Si on retourne 1, ça signifie pour les programmer en tout cas qu'il y a eu un problème, on pourrait donc faire ici un code donné, et puis attention, si il y a eu ça, et bien on retourne 1, on retourne à porte quoi, si il n'y a eu aucun problème, on retourne 0. Ce code est valid et ne fait absolument rien, il dit, ok on commence à se progras bien on retourne que c'est bon. Ça fonctionne, bien sûr, ce n'est pas trop utile. On va donc au-dessus de celui-tant, je vais faire un peu de place avec entrée, je refais table et ici on va utiliser la fonction Print F. Et rappelez-vous, je fais comme avec Main, en fait, je peux appeler des fonctions dans des fonctions sans problème, et vous avez aussi vu que j'ai un point vieilligule qui termine chaque instruction. Ça c'est pareil, c'est pour la syntaxe du langage C. Il faut justement que ça soit fait, ne vous inquiétez pas à vouloblier probablement des milliers des fois durant votre carrière si jamais vous le souhaitez programmer en langage C, mais le compliateur vous le dirait et vous dire attention, je n'ai pas compris ce que c'est à cette ligne, il manque quelque chose, c'est donc le point vieilligule qu'il faut mettre à la fin. La fonction Print F et justement, ici de ces bibliothèques sans d'art, et plus particulièrement de STD IO, qui nous permet d'afficher un message à l'écran. On va afficher un message avec les caractères guillemets, c'est aussi un standard du langage et même des langages de programmation de manière générale. Et on va lui dire Hello World, ou bonjour tout le monde, peu importe. On a l'habitude d'apprendre un langage par cette fameuse fonction Hello World. Et de ce fait, le programme devrait être suffisamment utile pour nous dire au moins bonjour, et il devrait fonctionner ainsi. On va juste rajouter un petit caractère spécial avec Backslash que je fais en appuyant sur touch Alt Graph 8 et je mets N pour New Line. Ceci ne sera pas en fait tapé comme vous le voyez à l'écran, il sera interprété par cette fonction Print F par le langage, c'est en ligne même, et il ne fera une nouvelle ligne. C'est quand si un appuy est sur Entrée. On aurait pu faire par exemple ceci, mais vous voyez que la syntaxe n'est plus valid, la touche entrée ici ne correspond pas à ce qu'on afficherait à l'écran. Pour afficher touch Entrée, on met un Backslash N. Très bien, on appuie sur contrôle O pour enregistrer ce fichier, puis entrer, puis contrôle X et notre fichier Hello World pour un C contient désormais notre premier code source. Il nous reste à le compilier avant de l'exécuter pour cela en a le compilateur standard qui est livré avec Calu, qui s'appelle Cali, et qui s'appelle GCC. On lui donne comme un bument tiré Warning All pour nous donner tout les avertissements éventuellement en plus des erreurs. Si il y en a, tirer A pour créer un fichier objet, c'est-à-dire un fichier qui sera ensuite exécutable. On va vous l'appeler par exemple Hello World. Et ensuite, on lui donne le fichier Source, qui est Hello World.c, le fichier convient juste de créer. On appuie sur Entrée, et vous voyez que rien ne se passe, c'est bon signe. La compilation c'est a priori effectuer avec succès pour lancer notre programme Hello World. On peut appeler sur point, rappelez-vous le point C, le dossier courant puisque le fichier qu'on a créé ici, il s'appelle Hello World. On aurait pu l'appeler point exé comme sous Windows ou point Porte, et on va appeler sur Slash, c'est clairement pour faire bien référence à ce dossier. On va taper Hello World, et là on va pouvoir exécuter ce programme. Mais vous allez voir que si j'appuie sur Entrée, il me dit permission non accordée. Ça c'est assez spécifique à Linux, c'est parce qu'on a créé un fichier certes, mais on n'a pas droit de l'exécuter. Il faut dire expétitement, ce fichier là c'est un fichier exécutable que l'on peut lancer à travers le terminal. Pour comprendre quelle permission sont actuellement donnés à ce fichier, on va faire un LS et on va donner l'album en tirer A-L pour tout listé et de façon précise. Je suis pour rappel dans ce dossier programme-mation, que vous ne redonnez pas exactement. Jose que moi on va en parler après de ces fichiers. Vous voyez notre fichier LWD qui est ici et dont les droits se situent là, ainsi que l'utilisateur qui détient ce fichier, c'est root, puisque c'est moi qui l'ai créé en tant que route. Le groupe c'est également root et ici, ce sont donc ces familles droits, dès ces points d'aractori, c'est un dossier. Vous voyez une dossier point dont on parle déjà dans la vidéo précédente et dans celle-ci. Le dossier par an, point point, qui sont donc avec des D. Et notre fichier LWD nous dit qu'il n'a pas l'attribu de ce fichier, bien sûr, parce que c'est un fichier, il est l'attribu read en lecture. On peut donc en tant que utilisateur route lire ce fichier. On a write, on peut donc l'écrir avec l'utilisateur route toujours. On n'a pas ici de X, le X est exécuté. Et justement c'est ça qui nous faut, on l'occurrence, l'utilisateur route n'a pas le droit d'exécuter ce fichier. Et ensuite vous voyez que ça serait pète, on a ici de niveau RWX, RWX. Ça c'est pour le groupe, en l'occurrence de groupe, c'est de la même, ça ne change pas rien. Et ça c'est pour les autres utilisateurs. Ici je suis route, si maintenant un utilisateur, Michel ou Kali ou peu importe, et aussi sur système, et bien le système passera à cette partie-là. Et je le dirai, non, vous, vous n'avez que le droit de lire le fichier. On ne vous a pas donné l'autorisation de l'écrir, ça serait le deuxième ici, le W. Et on ne vous a pas donné l'autorisation de l'exécuter, non plus. Donc là, il faut bien comprendre cela, c'est vraiment le standard et l'une des bases de Linux. Il faut bien séparer cette partie-là des RWX, donc d'essai répertoire pour rappel. RWX d'abord pour l'utilisateur qui détient fichier ses routes. RWX en suite, celui du milieu, c'est pour le groupe et ça c'est pour les autres utilisateurs. Et puis, ça tombe bien, on a une commande qui s'appelle CH-mod pour change mode, et qui n'est pas justement d'ajouter ou de retirer des droits. On va donc lui dire, eu pour l'utilisateur, c'est à dire qu'on va faire référence à ses valeurs-là, et on lui dit plus on ajoute X pour exécuter, si c'est celui qu'on voit ici, et on lui donne le fichier en question qui est LOW. On a pu s'en rentrer, si je remonte et je refais ma commande LS, vous voyez qu'il a changé de couleur, cette couleur montre que le fichier est exécutable, et le X on a rajouté ici, c'est celui qu'on n'avait pas avant ici. Pour continuer mon exemple, je reprends juste CH-mod, et ici on peut en fait faire G pour groupe, dans ce cas-là, vous allez voir que ça va nous ajouter le X ici, et on a aussi un A, tout simplement pour OLL, c'est-à-dire qu'en ce cas-là, on autobise tout le monde à exécuter ce fichier, vous voyez qu'on a rajouté le X ici aussi. Si on veut rajouter le W par exemple ici, on peut reprendre notre commande et mettre un plus W. On peut, si je clique ici sur Entrée, ça se rassura surtout avec OLL, si je veux juste le mettre pour le groupe, je mets G, ou si je veux juste le mettre pour les autres, je mets O pour OLL. Et regardez, si je rajoute pour les autres, le W c'est bien ajouté ici. Bref, je vais donc garder ce fichier comme ceci, tant qu'il est exécutable, et après-en, je fais point slash, et le W est la tabulation. Functionne l'ençon notre Programme C et voyons ce que ça nous donne. Et puis vous voyez que notre programme nous a bien renvoyé, et le W est s'éterrété, nous a redonner l'accès à notre terminal. Votre premier programme C a été lancé avec succès, et la fonction C, bel est bien exécutée, la fonction print-f, et elle donc a fiché notre message. Voilà donc un programme classique très basique en C, mais qui vous permet de voir un petit peu comment tout cela fonctionne, et il vous restera à présent, entre guillemets, à écrire du code, notamment le code du programme des vôtres choix. Et pour parler de programmes, je vous ai jouant en ressources additionnelles à cette vidéo, divers code source, notamment celui d'un programme C, je vais faire aller dans la na not, l'osant, je point C, et je vous ai fournis ce programme, qui vous montre un petit peu d'autres fonctions, un petit peu d'autres structures, et spécificité du langage C pour un petit peu apprendre. Par là, pratique tout simplement en observant du code déjà créé. Alors ici, c'est un petit peu moche de mon terminal, on va grandir un petit peu tout cela, je vais mettre le maître en pleine écran pour qu'on y voit vraiment clair. Voilà donc le programme en question, vous voyez que j'ai toujours la directive de pré-processeur au-dessus, ma fonction Main qui renvoie Int, et ici j'ai déclaré des variables, on peut les déclarer là aussi avec un type avant celle-ci, en l'occurrence mon variable I et le type entier, j'ai mis à virgule pour déclarer une seconde variable toujours de type entier qui est G, une autre variable que j'ai appelée Ligne, une autre variable que j'ai appelée Espace, et donc j'ai initialisé sa valeur A1. Ensuite avec PrintF, je lui dis, voyons entrer le nombre de lignes, faisant la moitié du losanges, j'utilise la fonction scanF, qui est un petit peu similaire à PrintF, on entra avec poursendais un nombre, et on le met avec l'espéruluette dans la variable ligne. En somme, l'utilateur va taper quelque chose dans l'interminale, par exemple 3, et la variable ligne contiendra la valeur 3 grâce à cette fonction scanF. Ensuite avec PrintF, j'affiche l'osange avec le fameux caractère ici, spécial pour faire une nouvelle ligne, on a pu y s'en rentrer en quelque sorte. Je dis que Espace est égal à lignes moisiens, et ici on utilise une boucle fort, où on initialise la variable G à 1, on dit que tant que G est inférieur ou égal aux nombres de lignes, et à chaque tour de boucle, on incremente la valeur G. En somme, tant que G sera inférieur à la ligne, cette fonction va boucler, alors elle se termine ici, vous voyez que c'est la même chose un petit peu qu'à les fonctions, tout ce bloc de code va se répéter, et à chaque répétition, on incremente G jusqu'à ce que cette condition soit remplie, c'est à dire jusqu'à ce que G atteigne le nombre de lignes. Et là on fait pareil avec un autre boucle fort qui est ici, qui n'a plus les caractères de fin ici, parce qu'on a juste une seule ligne derrière, ça c'est vraiment très spécifique, mais on va afficher ici des espaces, tant qu'il y a des espaces affichées, on diminue le nombre d'espaces à chaque ligne, ça c'est pour la fichage correcte du losant, je vais vous montrer dans un instant comment faire. C'est pas grave, si vous ne comprenez pas tout à fait, maintenant tout de suite ce code, vous verrez qu'on fure la mesure que vous programmerez, vous le comprendrez assez bien, et je vous encourage à le modifier, essayer de faire quelque chose avec pour bien comprendre comment tout cela fonctionne. Donc, il y a autre boucle fort ici, on a encore une autre boucle fort pour faire la deuxième partie du losant, et vous voyez qu'à la fin, on retourne 0, on est ici à la fin de la fonction main qui était ici. Je vais donc, alors je ne vais pas forcément le sauvergler, on peut sauvergler, je vais donc le compiler avec GCC tirer W, O, tirer O, le change, point, je vais l'appeler de losant, et donc je vais donner le losant, point C, et on va le lancer, on va refaire pareil, CH mode, maintenant je viens plus 8, U plus X, losanges, et puis on le lance. On nous dit, voyons entrer le nom de ligne, faisant la moitié du losange, soit il y en fait, on metton 30, et on a pu se rentrer, et vous voyez que on a créé notre losange dans le terminal, grâce à ces boucles forts, vous voyez qu'ici on crée en fait des espaces, qu'on réduit au fur et à mesure, et les étoiles qu'on augmente, on fure à mesure, et ici on fait l'inverse, pour afficher ce fameux losanges. Je vous donne tous les codes sources en réseau traditionnel, à cette vidéo, n'hésitez pas à pratiquer, n'hésitez pas à utiliser des codes sources que vous trouvez sur internet, il y en a vraiment beaucoup pour apprendre pour pratiquer en langage C.

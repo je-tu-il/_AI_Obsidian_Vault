@@ -1,0 +1,664 @@
+1
+00:00:00,000 --> 00:00:05,000
+Alors il arrive que votre fenêtre de collines ne se redimensionne pas en même temps que votre fenêtre
+
+2
+00:00:05,000 --> 00:00:06,000
+de VirtualBox.
+
+3
+00:00:06,000 --> 00:00:09,000
+Ce qui fait que ce n'est pas très pratique, c'est même tout moche.
+
+4
+00:00:09,000 --> 00:00:13,000
+Donc on va voir comment on peut améliorer cette résolution si jamais cela se produit chez vous.
+
+5
+00:00:13,000 --> 00:00:18,000
+Pour ce faire, on va commencer par cliquer dans le menu ici de Callie tout en haut à gauche et on tape
+
+6
+00:00:18,000 --> 00:00:20,000
+soit affichage, soit display.
+
+7
+00:00:20,000 --> 00:00:25,000
+Si vous avez encore l'interface en anglais et vous devriez avoir une fenêtre comme celle ci avec justement
+
+8
+00:00:25,000 --> 00:00:28,000
+la résolution d'écran par défaut 800 fois 600.
+
+9
+00:00:29,000 --> 00:00:33,000
+Ici vous pouvez changer par exemple mettre la 1204 20 vingts fois 768.
+
+10
+00:00:33,000 --> 00:00:37,000
+Vous appuyez sur Appliquer et conserver cette configuration.
+
+11
+00:00:37,000 --> 00:00:39,000
+Vous voyez qu'on y voit déjà un petit peu plus clair.
+
+12
+00:00:39,000 --> 00:00:43,000
+En fait, on peut faire ceci avec d'autres résolutions, mais le problème c'est que si vous avez par
+
+13
+00:00:43,000 --> 00:00:46,000
+exemple ceci, ça, ça passe encore.
+
+14
+00:00:46,000 --> 00:00:51,000
+Mais si vous avez une résolution un peu plus grande, vous risquez de dépasser de votre écran d'ordinateur
+
+15
+00:00:51,000 --> 00:00:56,000
+en fait, et vous aurez une barre de défilement qui sera très moche et qui fera défiler toute l'interface
+
+16
+00:00:56,000 --> 00:00:57,000
+de Kali.
+
+17
+00:00:57,000 --> 00:01:00,000
+Alors c'est bien, ça fonctionne, mais c'est vraiment les et ça serait.
+
+18
+00:01:00,000 --> 00:01:06,000
+L'idéal serait qu'on soit vraiment à la même échelle que la fenêtre de VirtualBox et donc de votre écran
+
+19
+00:01:06,000 --> 00:01:07,000
+d'ordinateur.
+
+20
+00:01:07,000 --> 00:01:09,000
+Donc ça c'est juste pour corriger le problème temporairement.
+
+21
+00:01:09,000 --> 00:01:12,000
+On va par exemple ici chez moi, je vais laisser ça.
+
+22
+00:01:12,000 --> 00:01:18,000
+Mettez la résolution qu'il vous faut et comme ça, on va déjà pouvoir continuer à faire nos réglages.
+
+23
+00:01:18,000 --> 00:01:26,000
+Ce défaut d'affichage vient souvent d'un problème de mise à jour de synchronisation entre les le programme
+
+24
+00:01:26,000 --> 00:01:32,000
+de VirtualBox qui permet de faire ceci et les la version du système du noyau de Kali Linux.
+
+25
+00:01:32,000 --> 00:01:36,000
+Alors ce qu'on va faire, on va de nouveau dans cette petite icône de Kali.
+
+26
+00:01:36,000 --> 00:01:40,000
+On tape Firefox usr pour aller dans le navigateur.
+
+27
+00:01:40,000 --> 00:01:44,000
+Alors ici je ne préfère pas vous donner le lien parce qu'il risque de changer ce que vous pouvez faire.
+
+28
+00:01:44,000 --> 00:01:45,000
+Simplement c'est Kali.
+
+29
+00:01:46,000 --> 00:01:47,000
+Source list.
+
+30
+00:01:47,000 --> 00:01:50,000
+Quelque chose comme ceci sur Google et vous tomberez sur un lien.
+
+31
+00:01:50,000 --> 00:01:54,000
+Normalement Kali Network Repository avec le UTC a péter.
+
+32
+00:01:54,000 --> 00:01:55,000
+Source list.
+
+33
+00:01:55,000 --> 00:01:58,000
+Et là vous y voyez, on vous donne la ligne.
+
+34
+00:01:58,000 --> 00:01:58,000
+Deb ici.
+
+35
+00:01:58,000 --> 00:02:01,000
+Qui doit normalement se trouver dans le fichier UTC.
+
+36
+00:02:01,000 --> 00:02:02,000
+A péter.
+
+37
+00:02:02,000 --> 00:02:02,000
+Source list.
+
+38
+00:02:03,000 --> 00:02:05,000
+Donc on va juste vérifier ça pour être sûr.
+
+39
+00:02:05,000 --> 00:02:09,000
+Avant de commencer, j'ouvre donc un terminal avec la petite icone en haut avec contrôle.
+
+40
+00:02:09,000 --> 00:02:09,000
+Plus plus.
+
+41
+00:02:09,000 --> 00:02:11,000
+J'augmente un petit peu la taille.
+
+42
+00:02:11,000 --> 00:02:12,000
+Je tape nano.
+
+43
+00:02:12,000 --> 00:02:17,000
+Enfin je vais taper sudo nano et je vais taper ce UTC à PT.
+
+44
+00:02:17,000 --> 00:02:19,000
+Source list.
+
+45
+00:02:19,000 --> 00:02:20,000
+Je fais entrer le mot de passe.
+
+46
+00:02:20,000 --> 00:02:21,000
+C'est comme d'habitude.
+
+47
+00:02:21,000 --> 00:02:22,000
+Kali.
+
+48
+00:02:22,000 --> 00:02:25,000
+Et là vous y voyez, alors il peut y avoir d'autres choses.
+
+49
+00:02:25,000 --> 00:02:28,000
+C'est pas bien grave, j'ai juste un petit peu agrandi mon terminal.
+
+50
+00:02:29,000 --> 00:02:30,000
+Et vous vous y voyez là?
+
+51
+00:02:30,000 --> 00:02:31,000
+La ligne deb.
+
+52
+00:02:31,000 --> 00:02:31,000
+Norman.
+
+53
+00:02:31,000 --> 00:02:34,000
+Elle est colorée comme ceci qui correspond à celle là.
+
+54
+00:02:34,000 --> 00:02:39,000
+Alors c'est pas grave, si vous avez le contribute et le nom free qui sont inversés, il faut qu'il
+
+55
+00:02:39,000 --> 00:02:39,000
+y ait.
+
+56
+00:02:39,000 --> 00:02:41,000
+En somme c'est différent.
+
+57
+00:02:41,000 --> 00:02:43,000
+Ces différents paramètres et différents d'instruction.
+
+58
+00:02:44,000 --> 00:02:45,000
+Si ça c'est bien dedans, c'est parfait.
+
+59
+00:02:45,000 --> 00:02:50,000
+Soit vous pouvez faire contrôles aux entrées, soit vous faites directement Control X pour quitter sans
+
+60
+00:02:50,000 --> 00:02:51,000
+sauvegarder.
+
+61
+00:02:51,000 --> 00:02:52,000
+Ça c'est donc fait.
+
+62
+00:02:53,000 --> 00:02:59,000
+L'étape suivante sudo a pété update pour justement bien mettre à jour tous ces ces dépôts et s'assurer
+
+63
+00:03:00,000 --> 00:03:02,000
+qu'on soit bien partis sur ce qu'il nous faut.
+
+64
+00:03:02,000 --> 00:03:04,000
+Donc vous aurez quelque chose comme ceci.
+
+65
+00:03:04,000 --> 00:03:06,000
+Donc ça peut être beaucoup plus long mais ce n'est pas bien grave.
+
+66
+00:03:06,000 --> 00:03:09,000
+Et ensuite on va installer ce qu'on appelle les headers.
+
+67
+00:03:09,000 --> 00:03:15,000
+Pour ce faire on tape sudo app t install et là on va taper linux.
+
+68
+00:03:16,000 --> 00:03:17,000
+Tirer.
+
+69
+00:03:18,000 --> 00:03:19,000
+Headers avec un s.
+
+70
+00:03:19,000 --> 00:03:21,000
+Et là on va faire un truc un peu spécifique.
+
+71
+00:03:21,000 --> 00:03:23,000
+On va faire dollars entre parenthèses.
+
+72
+00:03:24,000 --> 00:03:24,000
+Young-Jin.
+
+73
+00:03:24,000 --> 00:03:25,000
+Tiret?
+
+74
+00:03:25,000 --> 00:03:31,000
+R Ça, ça ne permet pas d'exécuter une commande dans notre commande pour avoir ce qu'il nous faut ici.
+
+75
+00:03:31,000 --> 00:03:33,000
+Parce qu'il y a plein de either.
+
+76
+00:03:33,000 --> 00:03:35,000
+Différents et donc que la commande yuna mime r.
+
+77
+00:03:35,000 --> 00:03:38,000
+On va directement pouvoir récupérer ce qu'il nous faut en fait.
+
+78
+00:03:38,000 --> 00:03:41,000
+Rapidement si je fais Fichier Nouvel onglet et si je tape Yuna une tiré.
+
+79
+00:03:41,000 --> 00:03:44,000
+R Vous voyez, c'est en fait ceci qu'il nous faut.
+
+80
+00:03:44,000 --> 00:03:47,000
+Alors au lieu alors vous pouvez très bien faire comme ceci, copier coller, et cetera.
+
+81
+00:03:47,000 --> 00:03:51,000
+Mais en exécutant cette commande là on aura headers tirés et il y en aura tout ceci ensuite.
+
+82
+00:03:52,000 --> 00:03:54,000
+Voilà pour les explications, je referme l'onglet.
+
+83
+00:03:54,000 --> 00:03:56,000
+On fait donc ceci on fait grand taux.
+
+84
+00:03:56,000 --> 00:03:58,000
+Oui, on veut bien installer ce qu'il nous faut.
+
+85
+00:03:59,000 --> 00:04:04,000
+Vous voyez qu'ici justement, ce défaut de mise à jour qui pouvait être la source de ce problème d'affichage.
+
+86
+00:04:05,000 --> 00:04:09,000
+Alors si jamais chez vous ça n'a pas fonctionné aussi bien que chez moi par exemple, si en faisant
+
+87
+00:04:09,000 --> 00:04:12,000
+cela il vous dit qu'il y a un problème, il n'arrive pas à localiser et cetera.
+
+88
+00:04:12,000 --> 00:04:14,000
+Vous pouvez faire sudo a péter.
+
+89
+00:04:14,000 --> 00:04:15,000
+List.
+
+90
+00:04:16,000 --> 00:04:23,000
+Alors on a tapé linux, tiré headers et on mis le caractère joker étoile pour trouver ce qu'il a dans
+
+91
+00:04:23,000 --> 00:04:24,000
+son système.
+
+92
+00:04:24,000 --> 00:04:25,000
+Ce dont on va avoir besoin.
+
+93
+00:04:25,000 --> 00:04:30,000
+Vous voyez qu'ici la 5.10 par exemple chez moi, ça c'est exactement le UNAM que j'ai mis avant dans
+
+94
+00:04:30,000 --> 00:04:31,000
+l'autre onglet.
+
+95
+00:04:31,000 --> 00:04:33,000
+Donc faites bien ce Hunnam, tirez r.
+
+96
+00:04:34,000 --> 00:04:39,000
+Vous voyez que ce qu'il y a ici, vous devez avoir la même chose qui est disponible dans les Linux HD.
+
+97
+00:04:39,000 --> 00:04:46,000
+Si vous votre Yuna, il n'est pas ici, eh bien vous allez d'abord taper sudo a péter install et là
+
+98
+00:04:46,000 --> 00:04:48,000
+vous allez taper linux cette fois ci.
+
+99
+00:04:48,000 --> 00:04:49,000
+Tiré image.
+
+100
+00:04:49,000 --> 00:04:54,000
+Et là, vous avez tapé non pas votre Yuna Kim, mais le HD qui vous est proposé de même type.
+
+101
+00:04:54,000 --> 00:04:59,000
+Peut être juste la version suivante et donc faire cette étape préalable pour avoir ensuite les headers
+
+102
+00:04:59,000 --> 00:05:00,000
+ici.
+
+103
+00:05:00,000 --> 00:05:02,000
+Et pour revenir à l'étape précédente que je vous avais montré.
+
+104
+00:05:03,000 --> 00:05:04,000
+Voilà donc pour les explications pour ça.
+
+105
+00:05:05,000 --> 00:05:09,000
+A noter que vous aurez peut être besoin de redémarrer également la machine entre temps.
+
+106
+00:05:09,000 --> 00:05:12,000
+Donc faites un reboot tout simplement si besoin.
+
+107
+00:05:13,000 --> 00:05:13,000
+Bien.
+
+108
+00:05:13,000 --> 00:05:18,000
+Donc pour l'instant on va refermer ceci sans le mettre comme ça.
+
+109
+00:05:18,000 --> 00:05:20,000
+Et on va à présent dans le menu VirtualBox.
+
+110
+00:05:20,000 --> 00:05:22,000
+On va aller sur périphérique.
+
+111
+00:05:22,000 --> 00:05:24,000
+Insérer l'image cd des additions.
+
+112
+00:05:24,000 --> 00:05:25,000
+Inviter.
+
+113
+00:05:27,000 --> 00:05:30,000
+Lorsque vous cliquez dessus, vous devriez avoir un cd comme ça qui s'affiche.
+
+114
+00:05:30,000 --> 00:05:34,000
+On peut faire un double clic dessus et là on va copier avec.
+
+115
+00:05:34,000 --> 00:05:36,000
+Contrôle A on va tout copier.
+
+116
+00:05:37,000 --> 00:05:38,000
+Controle a clic droit copier.
+
+117
+00:05:38,000 --> 00:05:41,000
+Et par exemple dans le bureau on va créer un dossier.
+
+118
+00:05:42,000 --> 00:05:44,000
+Je vais l'appeler VB comme VirtualBox.
+
+119
+00:05:44,000 --> 00:05:46,000
+Ça, ça ne change pas grand chose.
+
+120
+00:05:46,000 --> 00:05:50,000
+On va dedans et on fait control v pour tout copier a intérieur.
+
+121
+00:05:50,000 --> 00:05:51,000
+Ça je le referme.
+
+122
+00:05:52,000 --> 00:05:54,000
+On retourne dans notre terminal.
+
+123
+00:05:54,000 --> 00:05:55,000
+On fait cette fois ci.
+
+124
+00:05:55,000 --> 00:05:56,000
+Cd.
+
+125
+00:05:56,000 --> 00:05:59,000
+Alors normalement ce devrait juste taper desktop au bureau puis votre dossier.
+
+126
+00:06:00,000 --> 00:06:04,000
+Chez moi c vb on fait ls pour être sûr qu'on est bien dedans avec notre vibe.
+
+127
+00:06:04,000 --> 00:06:05,000
+V box linux et cetera.
+
+128
+00:06:06,000 --> 00:06:07,000
+Là on va faire la commande CH.
+
+129
+00:06:07,000 --> 00:06:12,000
+Mode plus X pour donner les droits d'exécution à notre fichier v.
+
+130
+00:06:12,000 --> 00:06:13,000
+Box linux a dit chance.
+
+131
+00:06:14,000 --> 00:06:15,000
+Run, c'est bien celui ci.
+
+132
+00:06:15,000 --> 00:06:17,000
+Prenez donc bien le bon.
+
+133
+00:06:17,000 --> 00:06:24,000
+On fait ceci, ça retourne, c'est parfait et là on fait splash et on lance en fait sur ce programme.
+
+134
+00:06:24,000 --> 00:06:27,000
+V box linux addition pw run.
+
+135
+00:06:27,000 --> 00:06:29,000
+Il nous dit qu'il faut être administrateur.
+
+136
+00:06:29,000 --> 00:06:30,000
+C'est pas un soucis.
+
+137
+00:06:30,000 --> 00:06:31,000
+On tape donc sudo.
+
+138
+00:06:31,000 --> 00:06:33,000
+Je vais faire comme ca avec deux points d'exclamation.
+
+139
+00:06:33,000 --> 00:06:38,000
+Ça me dit de reprendre la commande ancienne et de mettre sudo devant un petit raccourci pratique.
+
+140
+00:06:38,000 --> 00:06:39,000
+Est ce qu'on veut continuer?
+
+141
+00:06:39,000 --> 00:06:40,000
+Yes!
+
+142
+00:06:43,000 --> 00:06:46,000
+Et on laisse l'installation se terminer.
+
+143
+00:06:46,000 --> 00:06:47,000
+Voilà.
+
+144
+00:06:47,000 --> 00:06:51,000
+Donc il dit peut être qu'il y avait quelques erreurs, des problèmes de choses.
+
+145
+00:06:51,000 --> 00:06:53,000
+A priori, normalement, ça ne change pas grand chose.
+
+146
+00:06:53,000 --> 00:06:55,000
+Mais bon, on va voir.
+
+147
+00:06:55,000 --> 00:06:58,000
+Je vais du coup refermer ceci et là on va devoir redémarrer.
+
+148
+00:06:59,000 --> 00:07:03,000
+Donc je retape la commande reboot pour redémarrer tout le système et croiser les doigts pour espérer
+
+149
+00:07:03,000 --> 00:07:04,000
+que ça fonctionne.
+
+150
+00:07:05,000 --> 00:07:09,000
+Alors bon début, ça fait un peu peur quand on voit que le menu est toujours petit.
+
+151
+00:07:09,000 --> 00:07:14,000
+Mais lorsque vous tapez Cali, Cali ou plutôt Kaku à Leak à Cali, eh bien.
+
+152
+00:07:17,000 --> 00:07:21,000
+Donc ça ici, on va faire conserver les anciens noms.
+
+153
+00:07:24,000 --> 00:07:26,000
+Dans écran, on est bel et bien dans taille d'écran automatique.
+
+154
+00:07:26,000 --> 00:07:31,000
+Donc on va diminuer la taille puis l'agrandir à un niveau pour effectuer le changement et regarder.
+
+155
+00:07:31,000 --> 00:07:32,000
+Cette fois ci, on est bon.
+
+156
+00:07:33,000 --> 00:07:39,000
+La taille de Callie suit bel et bien la fenêtre de VirtualBox et dans ce cas là c'est bon, on a réussi
+
+157
+00:07:39,000 --> 00:07:40,000
+à tout installer comme il le faut.
+
+158
+00:07:40,000 --> 00:07:43,000
+On peut supprimer notre dossier VB à présent et ici s'entend.
+
+159
+00:07:43,000 --> 00:07:45,000
+Pour faire un clic droit éjecter.
+
+160
+00:07:45,000 --> 00:07:46,000
+Je crois qu'on ne peut pas.
+
+161
+00:07:46,000 --> 00:07:48,000
+Je ne sais plus comment faire, mais bon, c'est pas bien grave.
+
+162
+00:07:48,000 --> 00:07:51,000
+De toute manière, vous voyez que ça a bel et bien fonctionné.
+
+163
+00:07:51,000 --> 00:07:56,000
+Si jamais vous avez des soucis bien, n'hésitez pas à poser votre question ou à expliquer justement
+
+164
+00:07:56,000 --> 00:07:57,000
+ce qui s'affiche.
+
+165
+00:07:57,000 --> 00:07:59,000
+Peut être qu'il y a une erreur un peu plus spécifique qui s'est produite.
+
+166
+00:07:59,000 --> 00:08:02,000
+Mais dans les grandes lignes, ça devrait fonctionner très bien de cette manière.
+

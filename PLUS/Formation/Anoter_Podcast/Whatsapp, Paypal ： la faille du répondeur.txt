@@ -1,0 +1,260 @@
+# TRANSCRIPTION AUDIO/VIDÉO : Whatsapp, Paypal ： la faille du répondeur.mp3
+# Date de génération : 2026-10-26 00:10:17
+# Durée audio : 12:46 | Langue détectée : fr (1.00)
+# Fichier source : D:\Formation\Anoter_Podcast\Whatsapp, Paypal ： la faille du répondeur.mp3
+======================================================================
+
+[00:00 -> 00:03] Bonjour à tous, oui on n'est pas dans le même décor, vous l'avez sûrement marqué,
+[00:03 -> 00:08] c'était un fond vert depuis déjà bien longtemps, le fond, toujours le même, ça commence à me souler un petit peu,
+[00:08 -> 00:12] j'ai envie d'un autre angle de caméra, j'ai envie de mardi voir ce fond qui n'est plus chez moi depuis des années,
+[00:12 -> 00:16] on verra comment ça se passe dans les prochaines vidéos, pour le moins j'ai envie de tourner une vidéo à la cool donc je suis au bureau,
+[00:16 -> 00:20] voilà, vous savez tout et surtout en ce moment j'ai envie de tourner des trucs tranquilles et simples un peu à côté.
+[00:20 -> 00:23] Aujourd'hui on va parler de répondeur téléphonique, c'est une technologie qui est vieille comme le monde,
+[00:23 -> 00:28] mais qui n'est pas aussi sécurisée qu'on le pense. En tout cas jusqu'à il y a quelques années, je sais pas qu'elle
+[00:30 -> 00:32] vous racontait, et bien c'était du pain meni pour les hackers.
+[00:32 -> 00:42] Alors je vous préviens aussi c'est essentiellement le travail de Martin Vigo, un expérience écurité qui a fait une conférence à ce sujet,
+[00:42 -> 00:46] et qui a créé un soft qui s'appelle voeysmelcracker que je vais vous présenter aujourd'hui.
+[00:46 -> 00:51] On repose essentiellement sur les conférences qui l'a donné au chaos computer club, à l'acte fcon et aussi aux articles qui l'a publiés,
+[00:51 -> 00:56] mais je vais être très honnête, on n'apporte pas énormément de choses si ce n'est de la vulgarisation de ce que c'est,
+[00:56 -> 01:01] mais je ne l'ai vraiment pas vu expliquer en français ailleurs, et je trouve que c'est trop intéressant pour qu'on passe à côté.
+[01:01 -> 01:06] Comme ça, vous savez tout. Martin Vigo arrive à prendre possession du répondeur et à craquer de nombre comptes,
+[01:06 -> 01:12] comme par exemple Facebook, WhatsApp, PayPal, LinkedIn, bref, tout ce qui va demander à un numéro de téléphone à un moment.
+[01:12 -> 01:16] Je vais me permettre un petit disclaimer pour tout soit bien clair, tout ce qu'on présente ici date de 2018,
+[01:16 -> 01:21] donc potentiellement c'est plus à jour, c'est très dépendant des pays et des opérateurs,
+[01:21 -> 01:26] donc je ne me suis pas amusé à tester tout ça, mais considérons que ça ne marche globalement plus,
+[01:26 -> 01:29] même si il est possible que ça marche encore. Dans le doute faits de gaffe,
+[01:29 -> 01:34] et Martin Vigo n'est pas bête, il n'a pas donné le soft en intégralité, il y a juste une version d'émos,
+[01:34 -> 01:38] qui n'est pas très efficace, il ne permet pas grand chose, mais il a testé et prouvé que ça marchait.
+[01:38 -> 01:42] Tout d'abord, revenons en base, comment fonctionne un répondeur ?
+[01:42 -> 01:46] Alors très simplement, il s'agit d'une boîte vocale sur laquelle les gens tombent si vous ne répondez pas à temps,
+[01:46 -> 01:49] ou si votre téléphone n'est pas connecté au réseau.
+[01:49 -> 01:53] À ce moment-là, la personne qui essaie de vous joindre aura la possibilité de laisser un message.
+[01:53 -> 01:58] Et de votre côté, pour écouter les messages, il vous suffira d'appeler un numéro spécifique à votre opérateur.
+[01:58 -> 02:00] Alors où il y a des messages révisuelles maintenant, on ne va pas s'en occuper,
+[02:00 -> 02:05] on va rester sur la vie et technologie qui est celle qui va nous intéresser pour le pirateage tout simplement.
+[02:05 -> 02:08] En appelant votre service de message, vous obtenez d'autres options, comme par exemple,
+[02:08 -> 02:10] celle de faire un message personnalisé.
+[02:10 -> 02:18] Comme par exemple, si j'en parle, c'est qu'il y a un intérêt, petit easing,
+[02:18 -> 02:21] cette fonctionnalité va être utile pour plus tard.
+[02:21 -> 02:22] Mais d'abord, on va en finir avec le répondeur,
+[02:22 -> 02:28] vous vous allez pouvoir, et même devoir, créer un code pin qui vous sera utile pour accéder à votre épondeur à distance.
+[02:28 -> 02:30] Lorsque vous appelez votre service de message revocal,
+[02:30 -> 02:33] vous n'avez pas besoin d'entrer votre numéro de téléphone,
+[02:33 -> 02:35] tout simplement parce que votre opérateur le comprend,
+[02:35 -> 02:38] et donc vous fournie vos messages, vos codes, ainsi que les options.
+[02:38 -> 02:40] Et là ce qui va nous intéresser, c'est pas les numéros classiques de répondeur,
+[02:40 -> 02:45] mais plutôt les numéros qui sont destinés à l'appel depuis l'étranger ou depuis un autre téléphone.
+[02:45 -> 02:49] En fait, c'est des numéros sur lesquels vous allez devoir rentrer le numéro du répondeur,
+[02:49 -> 02:52] vous allez vouloir consulter, et ça change un petit peu tout forcément,
+[02:52 -> 02:55] puisque vous pouvez appeler de n'importe quel numéro et consulter n'importe quel message,
+[02:55 -> 02:57] pour peu que vous connaissiez le code pin.
+[02:57 -> 03:00] Ou alors potentiellement un code pin par défaut définit par l'opérateur.
+[03:00 -> 03:04] Dans le cadre des recherches de Martin, il a fait beaucoup de recherches sur les codes pin par défaut,
+[03:04 -> 03:08] notamment ceux des américains, et c'est en général les quatre derniers numéros du téléphone.
+[03:08 -> 03:11] Ou alors chez Aiti and T, c'est 6 fois le chiffre 1.
+[03:11 -> 03:11] Pas mal aussi.
+[03:11 -> 03:14] La deuxième possibilité, et vous me voyez peut-être venir,
+[03:14 -> 03:17] si il s'agit d'un code à quel chiffre, il n'y a que 10 000 possibilités.
+[03:17 -> 03:20] Donc ça peut et ça va être clairement brute force.
+[03:20 -> 03:22] On va tester toutes les possibilités.
+[03:22 -> 03:23] Alors évidemment quand on commence à passer à 5 chiffres,
+[03:23 -> 03:26] ça devient un peu plus compliqué de brute force, mais on va partir de 4 chiffres.
+[03:26 -> 03:28] Et troisième possibilité qu'on va d'ailleurs incorporer,
+[03:28 -> 03:32] et finalement au brute force, c'est qu'on va se reposer sur les codes pinnés plus utilisés.
+[03:32 -> 03:34] Il y a des stats qui ont été fournies, Martin les a,
+[03:34 -> 03:38] et il y a des listes de codes pinnés très récurrents, évidemment, attestés en premier.
+[03:38 -> 03:44] Pour exemple, par exemple, en tant que 22% de la chance de faire le code pin,
+[03:44 -> 03:48] bon, ça nous fait pas mal de possibilités pour trouver le code pin d'une message revocal,
+[03:48 -> 03:48] assez facilement.
+[03:48 -> 03:52] Pour le brute force, on a en général 3 essais à chaque appel,
+[03:52 -> 03:54] c'est-à-dire que vous allez entrer une première fois un code,
+[03:54 -> 03:55] il va vous dire non, une deuxième fois un code non,
+[03:55 -> 03:58] troisième fois un code, ensuite, la pelle va se couper.
+[03:58 -> 04:01] Le soft de Martin va donc pouvoir tester 3 codes à chaque fois,
+[04:01 -> 04:02] ce qui est franchement pas dalle.
+[04:02 -> 04:06] Et pour ça, il va utiliser Twilio, un service voilà téléphonique en ligne,
+[04:06 -> 04:07] qui permet d'automatiser tout ce travail,
+[04:07 -> 04:11] mais qui permet notamment de passer des dizaines voire des centaines d'appels en simultané.
+[04:11 -> 04:14] Et comme ici, on appelle un service de l'opérateur,
+[04:14 -> 04:16] et qu'on utilise différents numéros, c'est très important,
+[04:16 -> 04:19] parce que le même numéro va être griller sinon bon à un moment,
+[04:19 -> 04:20] et bien, ça ne bouche un pas.
+[04:20 -> 04:22] Il n'y a pas de problème, tous les appels passent correctement.
+[04:22 -> 04:26] Attention, à l'époque, il existait bien déjà des protections contre le brute force,
+[04:26 -> 04:28] mais le fait d'avoir des dizaines voire des centaines de numéros différents
+[04:28 -> 04:30] est des vrais mons à ce que ça ne soit pas bloqué.
+[04:30 -> 04:32] Même si on tabasse le même numéro en simultané,
+[04:32 -> 04:35] l'opérateur n'arrivait pas à faire la part des choses pour bloquer tout ça.
+[04:35 -> 04:37] Son soft de l'opérateur donc d'entrer le numéro de la victime,
+[04:37 -> 04:39] le numéro de l'opérateur qu'il faut appeler,
+[04:39 -> 04:43] de quel opérateur il s'agit pour savoir un peu à quoi ressemble le script téléphonique,
+[04:43 -> 04:47] pour chaque service de message, il sait donc les timings auquel il va falloir rentrer le code,
+[04:47 -> 04:48] et si vous faites trois codes pinais rené,
+[04:48 -> 04:52] l'adurée de l'appel n'est pas la même que si vous faites un bon code pina.
+[04:52 -> 04:54] L'appel ne va pas se couper, et donc il n'y a même pas besoin d'écouter,
+[04:54 -> 04:57] il faut juste se rendre compte de est-ce que l'appel continue ou pas.
+[04:57 -> 04:59] Là, vous saurez donc si vous avez le bon code pour le répondre ou pas.
+[04:59 -> 05:01] Les coûts de son service sont vraiment pas élevés,
+[05:01 -> 05:05] en tout cas à l'époque, il suffisait de 40 dollars pour tester les 10 000 possibilités de code.
+[05:05 -> 05:09] Ce qui, pour pirater une cible 100,550 de compte, est complètement dérisoire.
+[05:09 -> 05:10] Sachant qu'avec les codes par défaut,
+[05:10 -> 05:13] et l'école les plus utilisée, il y a des chances qu'on tombe dessus bien avant.
+[05:13 -> 05:16] Là, vous allez me dire, c'est super, on a piraté un répondeur,
+[05:16 -> 05:17] mais à quoi ça sert concrètement ?
+[05:17 -> 05:19] Comment on pirate un peu pas avec ça ?
+[05:19 -> 05:23] Et bien tout simplement parce que vous pouvez réinitialiser des mots de passe en ligne à l'aide du 2EFA téléphonique.
+[05:23 -> 05:26] Mode passe oublié, numéro de téléphone,
+[05:26 -> 05:30] et au lieu de recevoir un SMS, vous allez pouvoir déclencher un appel téléphonique.
+[05:30 -> 05:32] Sauf que qu'est-ce qui se passe si personne ne répond à cet appel ?
+[05:32 -> 05:34] Eh bien, il tombe sur la message riche,
+[05:34 -> 05:35] et il est donc enregistré.
+[05:35 -> 05:38] La salle commence à devenir intéressant, et c'est pas fini.
+[05:38 -> 05:42] Il va donc falloir s'assurer que l'appel que vous allez déclencher tombe bien sur le répondeur l'avictime.
+[05:42 -> 05:44] Et comme on le dise au début, il y a deux possibilités pour que ça arrive,
+[05:44 -> 05:46] si la personne ne décroche pas à l'appel,
+[05:46 -> 05:48] ou alors, s'il téléphonne n'est pas connecté au réseau.
+[05:48 -> 05:50] Et encore une fois, il y a plusieurs méthodes pour savoir comment appeler.
+[05:50 -> 05:53] Dans sa conférence, Martin en donne quelques unes, évidemment,
+[05:53 -> 05:56] premièrement il y a Lossind, c'est-à-dire les sources publiques,
+[05:56 -> 05:59] voilà, qu'est-ce que la personne va dire sur internet, par exemple sur son voyage,
+[05:59 -> 06:01] est-ce qu'elle est dans l'avion actuellement ?
+[06:01 -> 06:03] Est-ce qu'elle est au cinéma ? Est-ce qu'elle dort ?
+[06:03 -> 06:06] Toutes ces possibilités-là qui font qu'on sait qu'elle ne répondra pas au téléphone,
+[06:06 -> 06:08] ou que son téléphone est coupé.
+[06:08 -> 06:10] On peut aussi passer par une base de données qui s'appelle le HLR,
+[06:10 -> 06:12] le Home Location Register.
+[06:12 -> 06:15] Alors je ne connais pas vraiment, mais c'est une base de données relative aux opérateurs mobiles,
+[06:15 -> 06:18] voilà, qui est vraiment centrale dans le fonctionnement du réseau mobile,
+[06:18 -> 06:21] qui permet notamment de localiser potentiellement un numéro,
+[06:21 -> 06:23] et de savoir si il est connecté au réseau, et si oui, depuis quand,
+[06:23 -> 06:27] la dernière fois qu'on l'a vu, il y a des services en ligne qui permettent d'utiliser le HLR,
+[06:27 -> 06:30] justement, pour savoir par exemple qu'on fait une campagne de marketing,
+[06:30 -> 06:34] si vos numéros ne sont pas perrimés et si ça vous le coupe d'envoyer des SMS par exemple,
+[06:34 -> 06:37] à ces numéros, je ne me connais pas plus, mais ça peut être très utile dans ce cas-là.
+[06:37 -> 06:40] Ou encore les SMS class 0, qui sont des SMS un peu différents,
+[06:40 -> 06:44] puisqu'ils n'affichent pas d'expéditeur et qui apparaissent comme une sorte d'alerte sur votre mobile.
+[06:44 -> 06:49] On peut les envoyer en mode Silent, c'est-à-dire qu'ils ne sont même pas affichés sur le téléphone de la victime,
+[06:49 -> 06:52] et vous pouvez recevoir un SMS d'accusé de réception, si jamais il a bien été reçu.
+[06:52 -> 06:55] Ce qui fait qu'évidemment, si vous ne recevez pas de réponse,
+[06:55 -> 06:57] c'est peut-être le moment de l'orcer une attaque.
+[06:57 -> 07:00] Et pour le coup, je ne mettrise pas cette technique, je ne sais pas à quel point elle est valable encore aujourd'hui,
+[07:00 -> 07:02] en tout cas à l'époque, c'était quelque chose qui se faisait.
+[07:02 -> 07:05] Bon, ça s'assile vraiment, on en invite savoir si la personne n'est déconnectée ou pas,
+[07:05 -> 07:08] il y a d'autres méthodes un peu moins nobles à utiliser,
+[07:08 -> 07:11] comme par exemple le call-flooding, qui va être de bourreiner d'appels la personne,
+[07:11 -> 07:16] histoire que l'appel du service de récupération de notre passe tombe forcément en messagerie.
+[07:16 -> 07:20] Ça a un peu efficace, une méthode de bulle 2x0, voilà, moi de temps en temps, j'aime bien.
+[07:20 -> 07:25] Bref, voici une petite démo du soft de Martin qui va chopper un code de récupération sur WhatsApp.
+[07:25 -> 07:30] Et voici une autre cracle de voici pour vous, on va comprendre ce qui est à la fois.
+[07:30 -> 07:33] Si vous ne vous plaignez pas dans la minute, il donne une option à la call,
+[07:33 -> 07:35] et c'est exactement ce que je peux faire.
+[07:35 -> 07:38] Donc maintenant, voici une autre, c'est de la call-flooding,
+[07:38 -> 07:40] qui est encore en mode airplay,
+[07:40 -> 07:43] parce qu'on a un mode trip, ou un mode plan.
+[07:43 -> 07:46] Et donc je suis utilisé une autre cracle de voici avec une message d'option
+[07:46 -> 07:50] pour automatiquement retuer la meilleure message que vous pouvez voir.
+[07:50 -> 07:53] La dernière option est la paix, parce que je suis profonde.
+[07:53 -> 07:57] Donc c'est une message de la cour-flooding de la message de la message de New-S,
+[07:57 -> 08:00] qui est vraiment la cour-flooding de la cour-flooding.
+[08:00 -> 08:02] C'est intéressant pour le voici de la cour-flooding.
+[08:02 -> 08:05] On va voir une cour-flooding de la cour-flooding de la cour-flooding de New-S,
+[08:05 -> 08:09] et on va voir une cour-flooding de New-S,
+[08:09 -> 08:13] et c'est simple, on va voir une autre, qui est à la personnalité de WhatsApp.
+[08:13 -> 08:14] Merci.
+[08:14 -> 08:17] Voilà, c'est tout le système que ça.
+[08:17 -> 08:20] À partir de la Martin, on peut écrire des messages au nom de la personne.
+[08:20 -> 08:22] Il ne peut pas accéder à l'historique des messages, mais par exemple,
+[08:22 -> 08:25] si il est dans un groupe et quelqu'un écrit, il va recevoir les nouveaux messages.
+[08:25 -> 08:27] Je voulais évidemment imaginer les possibilités que ça donne.
+[08:27 -> 08:30] Alors, si vous avez bien suivi jusqu'à là, vous avez peut-être deux questions.
+[08:30 -> 08:31] Laissez-moi y répondre.
+[08:31 -> 08:34] La première, c'est que quand Martin appelle un service de message-ry,
+[08:34 -> 08:37] avec son soft, il va devoir rentrer le numéro de la victime,
+[08:37 -> 08:40] et le code pin, en tout cas les trois codes pin qui va devoir tester.
+[08:40 -> 08:44] Sauf que là, on est sur un serveur de message-ry mobile, avec un service en ligne,
+[08:44 -> 08:47] on n'a pas de clavier à proprement parler, alors comment est-ce qu'il fait,
+[08:47 -> 08:49] pour écrire sur le service de message-ry.
+[08:49 -> 08:50] Et bien tout d'abord, c'est une très bonne question.
+[08:50 -> 08:52] Je suis ravie de voir que vous suivez.
+[08:52 -> 08:55] Vous le savez sûrement si vous avez déjà eu un téléphone entre les mains,
+[08:55 -> 08:57] mais quand vous avez sur une touche du clavier, pendant un appel,
+[08:57 -> 08:59] vous allez entendre un bipe qui ressemble à ça.
+[08:59 -> 09:03] Sauf que ce bipe-là, il est pas là pour faire joli,
+[09:03 -> 09:06] il est pas là pour faire comprendre que vous avez bien puissé sur un numéro.
+[09:06 -> 09:09] Non, ce bipe-là, c'est littéralement le numéro que vous venez d'envoyer.
+[09:09 -> 09:14] C'est son là, on appelle ça des DTMF tones, ou code DTMF en français.
+[09:14 -> 09:17] Chaque touche à un son différent, et c'est ce qui permet de faire l'interface entre vous,
+[09:17 -> 09:21] qui a pu sur un bouton, et le service de message-ry, qui va te faire comprendre quelque chose.
+[09:21 -> 09:24] Comme on est sur un truc vocal, il va le faire par le « vous comprenez donc sur mon idée »,
+[09:24 -> 09:28] il y a juste un envoyer ces sons-là, voilà, un assemblage de sons
+[09:28 -> 09:31] qui va faire le numéro de téléphone ou le code pina testé, pour que ça passe sur le répondeur.
+[09:31 -> 09:34] Je vous jure, c'est un sujet que j'adore, ça me fascine.
+[09:34 -> 09:37] Ok, deuxième question que vous posez peut-être, au tout début de la vidéo,
+[09:37 -> 09:41] j'ai dit que modifier le message d'accueil du répondeur serait peut-être utile.
+[09:41 -> 09:43] Mais dans ce cas-là, à quoi ça sert ?
+[09:43 -> 09:45] Eh bien, c'est sûrement le meilleur truc de toute cette vidéo.
+[09:45 -> 09:49] Parce que maintenant qu'on a appris à envoyer des sons à travers le téléphone,
+[09:49 -> 09:51] on se rend compte qu'on peut envoyer des DTMF tones.
+[09:51 -> 09:56] Et bien, qu'est-ce qu'ils nous empêchent de les mettre sur notre message d'accueil du répondeur ?
+[09:56 -> 09:57] Elle me dit à quoi ça sert ?
+[09:57 -> 10:01] Et bien, certains sites comme Pépal vont vous demander d'entrer un numéro à quatre chiffres
+[10:01 -> 10:04] quand vous allez recevoir la pelle pour prouver que vous êtes bien la personne qui possède le code.
+[10:04 -> 10:08] Il suffira ainsi de mettre ces quatre sons directement dans votre message.
+[10:08 -> 10:09] Et de laisser Pépal vous appeler.
+[10:09 -> 10:12] Il va donc écouter le répondeur qui donne le con dans question.
+[10:12 -> 10:13] Let's compromise Pépal.
+[10:15 -> 10:19] Donc, je vais commencer le passable pour l'account.
+[10:19 -> 10:24] Et je vais vous présenter avec un code temporaire, 6353.
+[10:24 -> 10:27] Et maintenant, le tour va utiliser la pelle,
+[10:27 -> 10:28] pour le système voire de la voie,
+[10:28 -> 10:31] interrer avec elle, change la message de greeting,
+[10:31 -> 10:33] récorder des DTMF tones,
+[10:33 -> 10:35] pour l'account de 6353,
+[10:35 -> 10:39] et puis, il va pouvoir fuller le code.
+[10:39 -> 10:40] Et en 321,
+[10:40 -> 10:44] on va aussi comprimer Pépal's account.
+[10:44 -> 10:47] Et nous allons, on nous permet de faire le passable.
+[10:47 -> 10:49] Merci.
+[10:49 -> 10:54] Alors, c'est dans ces recommandations de ne pas laisser au service de message R,
+[10:54 -> 10:56] la possibilité de mettre des DTMF tones.
+[10:56 -> 10:59] Je ne sais pas si ça va changer si on peut toujours les mettre ou pas.
+[10:59 -> 11:04] En tous les cas, je trouve que cette maîtrise du répondeur est incroyable.
+[11:04 -> 11:05] Pour ça, fascinant.
+[11:05 -> 11:09] Alors, on a fait le tour un petit peu des grossites WhatsApp, Facebook, etc.
+[11:09 -> 11:11] À l'époque où Martin a fait sa conférence,
+[11:11 -> 11:15] il avait trouvé un autre truc qui est un service aux US qui s'appelle Location Smart.
+[11:15 -> 11:18] On va passer assez vite dessus, mais c'est un service.
+[11:18 -> 11:20] Vous y avez une des mots d'ailleurs en ligne,
+[11:20 -> 11:22] et vous pouvez juste mettre le numéro de quelqu'un,
+[11:22 -> 11:23] le vôtre en l'occurrence pour tester.
+[11:23 -> 11:26] Et en fait, si vous dites yes quand vous appele,
+[11:26 -> 11:27] ou vous appuyez sur 1,
+[11:27 -> 11:30] le site va considérer que vous allez donner votre accord pour être localisé.
+[11:30 -> 11:33] Et ça, pendant 30 jours, est accessible à partir du site.
+[11:33 -> 11:35] C'est incroyable.
+[11:35 -> 11:36] Alors, avec tout ce qu'on vient de se dire,
+[11:36 -> 11:38] ça paraît le service le plus dangereux qui existe.
+[11:38 -> 11:42] Bon évidemment, il y a beaucoup de chances pour que tout ceci ait un peu évolué en 5 ans,
+[11:42 -> 11:43] et en plus selon les différents pays.
+[11:43 -> 11:47] Mais je trouve la méthodologie et la réflexion absolument incroyable.
+[11:47 -> 11:50] Bien sûr, on n'allait pas pirater le répandeur de qui que ce soit.
+[11:50 -> 11:51] On n'allait pas essayer non plus.
+[11:51 -> 11:54] Ce sont les softs, ne sont pas dispos, mais même les méthodes n'essaient pas de les faire.
+[11:54 -> 11:58] Je ne vous apporterai rien en prison, ça ne servirait rien de m'envoyer des DM.
+[11:58 -> 12:01] La sécurité téléphonique, c'est un puissant fond, honnêtement.
+[12:01 -> 12:02] On peut parler du sims-soi-ping de loin,
+[12:02 -> 12:04] qui permet de voler la carte-ime de quelqu'un d'autre.
+[12:04 -> 12:07] Et le numéro, donc forcément derrière,
+[12:07 -> 12:10] c'est des méthodes qui sont utilisées depuis des années.
+[12:10 -> 12:11] Faites attention.
+[12:11 -> 12:14] Utilisez pas le 2FA avec un téléphone si possible mais plutôt avec des applications.
+[12:14 -> 12:16] D'ici là, j'espère que cette vidéo vous aura plu.
+[12:16 -> 12:18] N'hésitez pas à aller voir évidemment en description,
+[12:18 -> 12:21] toutes les ressources de Martin Vigo, si vous voulez, en savoir plus.
+[12:21 -> 12:22] Et puis nous, on se dit à très vite.
+[12:22 -> 12:23] Bisous, salut !
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Bonjour à tous, oui on n'est pas dans le même décor, vous l'avez sûrement marqué, c'était un fond vert depuis déjà bien longtemps, le fond, toujours le même, ça commence à me souler un petit peu, j'ai envie d'un autre angle de caméra, j'ai envie de mardi voir ce fond qui n'est plus chez moi depuis des années, on verra comment ça se passe dans les prochaines vidéos, pour le moins j'ai envie de tourner une vidéo à la cool donc je suis au bureau, voilà, vous savez tout et surtout en ce moment j'ai envie de tourner des trucs tranquilles et simples un peu à côté. Aujourd'hui on va parler de répondeur téléphonique, c'est une technologie qui est vieille comme le monde, mais qui n'est pas aussi sécurisée qu'on le pense. En tout cas jusqu'à il y a quelques années, je sais pas qu'elle vous racontait, et bien c'était du pain meni pour les hackers. Alors je vous préviens aussi c'est essentiellement le travail de Martin Vigo, un expérience écurité qui a fait une conférence à ce sujet, et qui a créé un soft qui s'appelle voeysmelcracker que je vais vous présenter aujourd'hui. On repose essentiellement sur les conférences qui l'a donné au chaos computer club, à l'acte fcon et aussi aux articles qui l'a publiés, mais je vais être très honnête, on n'apporte pas énormément de choses si ce n'est de la vulgarisation de ce que c'est, mais je ne l'ai vraiment pas vu expliquer en français ailleurs, et je trouve que c'est trop intéressant pour qu'on passe à côté. Comme ça, vous savez tout. Martin Vigo arrive à prendre possession du répondeur et à craquer de nombre comptes, comme par exemple Facebook, WhatsApp, PayPal, LinkedIn, bref, tout ce qui va demander à un numéro de téléphone à un moment. Je vais me permettre un petit disclaimer pour tout soit bien clair, tout ce qu'on présente ici date de 2018, donc potentiellement c'est plus à jour, c'est très dépendant des pays et des opérateurs, donc je ne me suis pas amusé à tester tout ça, mais considérons que ça ne marche globalement plus, même si il est possible que ça marche encore. Dans le doute faits de gaffe, et Martin Vigo n'est pas bête, il n'a pas donné le soft en intégralité, il y a juste une version d'émos, qui n'est pas très efficace, il ne permet pas grand chose, mais il a testé et prouvé que ça marchait. Tout d'abord, revenons en base, comment fonctionne un répondeur ? Alors très simplement, il s'agit d'une boîte vocale sur laquelle les gens tombent si vous ne répondez pas à temps, ou si votre téléphone n'est pas connecté au réseau. À ce moment-là, la personne qui essaie de vous joindre aura la possibilité de laisser un message. Et de votre côté, pour écouter les messages, il vous suffira d'appeler un numéro spécifique à votre opérateur. Alors où il y a des messages révisuelles maintenant, on ne va pas s'en occuper, on va rester sur la vie et technologie qui est celle qui va nous intéresser pour le pirateage tout simplement. En appelant votre service de message, vous obtenez d'autres options, comme par exemple, celle de faire un message personnalisé. Comme par exemple, si j'en parle, c'est qu'il y a un intérêt, petit easing, cette fonctionnalité va être utile pour plus tard. Mais d'abord, on va en finir avec le répondeur, vous vous allez pouvoir, et même devoir, créer un code pin qui vous sera utile pour accéder à votre épondeur à distance. Lorsque vous appelez votre service de message revocal, vous n'avez pas besoin d'entrer votre numéro de téléphone, tout simplement parce que votre opérateur le comprend, et donc vous fournie vos messages, vos codes, ainsi que les options. Et là ce qui va nous intéresser, c'est pas les numéros classiques de répondeur, mais plutôt les numéros qui sont destinés à l'appel depuis l'étranger ou depuis un autre téléphone. En fait, c'est des numéros sur lesquels vous allez devoir rentrer le numéro du répondeur, vous allez vouloir consulter, et ça change un petit peu tout forcément, puisque vous pouvez appeler de n'importe quel numéro et consulter n'importe quel message, pour peu que vous connaissiez le code pin. Ou alors potentiellement un code pin par défaut définit par l'opérateur. Dans le cadre des recherches de Martin, il a fait beaucoup de recherches sur les codes pin par défaut, notamment ceux des américains, et c'est en général les quatre derniers numéros du téléphone. Ou alors chez Aiti and T, c'est 6 fois le chiffre 1. Pas mal aussi. La deuxième possibilité, et vous me voyez peut-être venir, si il s'agit d'un code à quel chiffre, il n'y a que 10 000 possibilités. Donc ça peut et ça va être clairement brute force. On va tester toutes les possibilités. Alors évidemment quand on commence à passer à 5 chiffres, ça devient un peu plus compliqué de brute force, mais on va partir de 4 chiffres. Et troisième possibilité qu'on va d'ailleurs incorporer, et finalement au brute force, c'est qu'on va se reposer sur les codes pinnés plus utilisés. Il y a des stats qui ont été fournies, Martin les a, et il y a des listes de codes pinnés très récurrents, évidemment, attestés en premier. Pour exemple, par exemple, en tant que 22% de la chance de faire le code pin, bon, ça nous fait pas mal de possibilités pour trouver le code pin d'une message revocal, assez facilement. Pour le brute force, on a en général 3 essais à chaque appel, c'est-à-dire que vous allez entrer une première fois un code, il va vous dire non, une deuxième fois un code non, troisième fois un code, ensuite, la pelle va se couper. Le soft de Martin va donc pouvoir tester 3 codes à chaque fois, ce qui est franchement pas dalle. Et pour ça, il va utiliser Twilio, un service voilà téléphonique en ligne, qui permet d'automatiser tout ce travail, mais qui permet notamment de passer des dizaines voire des centaines d'appels en simultané. Et comme ici, on appelle un service de l'opérateur, et qu'on utilise différents numéros, c'est très important, parce que le même numéro va être griller sinon bon à un moment, et bien, ça ne bouche un pas. Il n'y a pas de problème, tous les appels passent correctement. Attention, à l'époque, il existait bien déjà des protections contre le brute force, mais le fait d'avoir des dizaines voire des centaines de numéros différents est des vrais mons à ce que ça ne soit pas bloqué. Même si on tabasse le même numéro en simultané, l'opérateur n'arrivait pas à faire la part des choses pour bloquer tout ça. Son soft de l'opérateur donc d'entrer le numéro de la victime, le numéro de l'opérateur qu'il faut appeler, de quel opérateur il s'agit pour savoir un peu à quoi ressemble le script téléphonique, pour chaque service de message, il sait donc les timings auquel il va falloir rentrer le code, et si vous faites trois codes pinais rené, l'adurée de l'appel n'est pas la même que si vous faites un bon code pina. L'appel ne va pas se couper, et donc il n'y a même pas besoin d'écouter, il faut juste se rendre compte de est-ce que l'appel continue ou pas. Là, vous saurez donc si vous avez le bon code pour le répondre ou pas. Les coûts de son service sont vraiment pas élevés, en tout cas à l'époque, il suffisait de 40 dollars pour tester les 10 000 possibilités de code. Ce qui, pour pirater une cible 100,550 de compte, est complètement dérisoire. Sachant qu'avec les codes par défaut, et l'école les plus utilisée, il y a des chances qu'on tombe dessus bien avant. Là, vous allez me dire, c'est super, on a piraté un répondeur, mais à quoi ça sert concrètement ? Comment on pirate un peu pas avec ça ? Et bien tout simplement parce que vous pouvez réinitialiser des mots de passe en ligne à l'aide du 2EFA téléphonique. Mode passe oublié, numéro de téléphone, et au lieu de recevoir un SMS, vous allez pouvoir déclencher un appel téléphonique. Sauf que qu'est-ce qui se passe si personne ne répond à cet appel ? Eh bien, il tombe sur la message riche, et il est donc enregistré. La salle commence à devenir intéressant, et c'est pas fini. Il va donc falloir s'assurer que l'appel que vous allez déclencher tombe bien sur le répondeur l'avictime. Et comme on le dise au début, il y a deux possibilités pour que ça arrive, si la personne ne décroche pas à l'appel, ou alors, s'il téléphonne n'est pas connecté au réseau. Et encore une fois, il y a plusieurs méthodes pour savoir comment appeler. Dans sa conférence, Martin en donne quelques unes, évidemment, premièrement il y a Lossind, c'est-à-dire les sources publiques, voilà, qu'est-ce que la personne va dire sur internet, par exemple sur son voyage, est-ce qu'elle est dans l'avion actuellement ? Est-ce qu'elle est au cinéma ? Est-ce qu'elle dort ? Toutes ces possibilités-là qui font qu'on sait qu'elle ne répondra pas au téléphone, ou que son téléphone est coupé. On peut aussi passer par une base de données qui s'appelle le HLR, le Home Location Register. Alors je ne connais pas vraiment, mais c'est une base de données relative aux opérateurs mobiles, voilà, qui est vraiment centrale dans le fonctionnement du réseau mobile, qui permet notamment de localiser potentiellement un numéro, et de savoir si il est connecté au réseau, et si oui, depuis quand, la dernière fois qu'on l'a vu, il y a des services en ligne qui permettent d'utiliser le HLR, justement, pour savoir par exemple qu'on fait une campagne de marketing, si vos numéros ne sont pas perrimés et si ça vous le coupe d'envoyer des SMS par exemple, à ces numéros, je ne me connais pas plus, mais ça peut être très utile dans ce cas-là. Ou encore les SMS class 0, qui sont des SMS un peu différents, puisqu'ils n'affichent pas d'expéditeur et qui apparaissent comme une sorte d'alerte sur votre mobile. On peut les envoyer en mode Silent, c'est-à-dire qu'ils ne sont même pas affichés sur le téléphone de la victime, et vous pouvez recevoir un SMS d'accusé de réception, si jamais il a bien été reçu. Ce qui fait qu'évidemment, si vous ne recevez pas de réponse, c'est peut-être le moment de l'orcer une attaque. Et pour le coup, je ne mettrise pas cette technique, je ne sais pas à quel point elle est valable encore aujourd'hui, en tout cas à l'époque, c'était quelque chose qui se faisait. Bon, ça s'assile vraiment, on en invite savoir si la personne n'est déconnectée ou pas, il y a d'autres méthodes un peu moins nobles à utiliser, comme par exemple le call-flooding, qui va être de bourreiner d'appels la personne, histoire que l'appel du service de récupération de notre passe tombe forcément en messagerie. Ça a un peu efficace, une méthode de bulle 2x0, voilà, moi de temps en temps, j'aime bien. Bref, voici une petite démo du soft de Martin qui va chopper un code de récupération sur WhatsApp. Et voici une autre cracle de voici pour vous, on va comprendre ce qui est à la fois. Si vous ne vous plaignez pas dans la minute, il donne une option à la call, et c'est exactement ce que je peux faire. Donc maintenant, voici une autre, c'est de la call-flooding, qui est encore en mode airplay, parce qu'on a un mode trip, ou un mode plan. Et donc je suis utilisé une autre cracle de voici avec une message d'option pour automatiquement retuer la meilleure message que vous pouvez voir. La dernière option est la paix, parce que je suis profonde. Donc c'est une message de la cour-flooding de la message de la message de New-S, qui est vraiment la cour-flooding de la cour-flooding. C'est intéressant pour le voici de la cour-flooding. On va voir une cour-flooding de la cour-flooding de la cour-flooding de New-S, et on va voir une cour-flooding de New-S, et c'est simple, on va voir une autre, qui est à la personnalité de WhatsApp. Merci. Voilà, c'est tout le système que ça. À partir de la Martin, on peut écrire des messages au nom de la personne. Il ne peut pas accéder à l'historique des messages, mais par exemple, si il est dans un groupe et quelqu'un écrit, il va recevoir les nouveaux messages. Je voulais évidemment imaginer les possibilités que ça donne. Alors, si vous avez bien suivi jusqu'à là, vous avez peut-être deux questions. Laissez-moi y répondre. La première, c'est que quand Martin appelle un service de message-ry, avec son soft, il va devoir rentrer le numéro de la victime, et le code pin, en tout cas les trois codes pin qui va devoir tester. Sauf que là, on est sur un serveur de message-ry mobile, avec un service en ligne, on n'a pas de clavier à proprement parler, alors comment est-ce qu'il fait, pour écrire sur le service de message-ry. Et bien tout d'abord, c'est une très bonne question. Je suis ravie de voir que vous suivez. Vous le savez sûrement si vous avez déjà eu un téléphone entre les mains, mais quand vous avez sur une touche du clavier, pendant un appel, vous allez entendre un bipe qui ressemble à ça. Sauf que ce bipe-là, il est pas là pour faire joli, il est pas là pour faire comprendre que vous avez bien puissé sur un numéro. Non, ce bipe-là, c'est littéralement le numéro que vous venez d'envoyer. C'est son là, on appelle ça des DTMF tones, ou code DTMF en français. Chaque touche à un son différent, et c'est ce qui permet de faire l'interface entre vous, qui a pu sur un bouton, et le service de message-ry, qui va te faire comprendre quelque chose. Comme on est sur un truc vocal, il va le faire par le « vous comprenez donc sur mon idée », il y a juste un envoyer ces sons-là, voilà, un assemblage de sons qui va faire le numéro de téléphone ou le code pina testé, pour que ça passe sur le répondeur. Je vous jure, c'est un sujet que j'adore, ça me fascine. Ok, deuxième question que vous posez peut-être, au tout début de la vidéo, j'ai dit que modifier le message d'accueil du répondeur serait peut-être utile. Mais dans ce cas-là, à quoi ça sert ? Eh bien, c'est sûrement le meilleur truc de toute cette vidéo. Parce que maintenant qu'on a appris à envoyer des sons à travers le téléphone, on se rend compte qu'on peut envoyer des DTMF tones. Et bien, qu'est-ce qu'ils nous empêchent de les mettre sur notre message d'accueil du répondeur ? Elle me dit à quoi ça sert ? Et bien, certains sites comme Pépal vont vous demander d'entrer un numéro à quatre chiffres quand vous allez recevoir la pelle pour prouver que vous êtes bien la personne qui possède le code. Il suffira ainsi de mettre ces quatre sons directement dans votre message. Et de laisser Pépal vous appeler. Il va donc écouter le répondeur qui donne le con dans question. Let's compromise Pépal. Donc, je vais commencer le passable pour l'account. Et je vais vous présenter avec un code temporaire, 6353. Et maintenant, le tour va utiliser la pelle, pour le système voire de la voie, interrer avec elle, change la message de greeting, récorder des DTMF tones, pour l'account de 6353, et puis, il va pouvoir fuller le code. Et en 321, on va aussi comprimer Pépal's account. Et nous allons, on nous permet de faire le passable. Merci. Alors, c'est dans ces recommandations de ne pas laisser au service de message R, la possibilité de mettre des DTMF tones. Je ne sais pas si ça va changer si on peut toujours les mettre ou pas. En tous les cas, je trouve que cette maîtrise du répondeur est incroyable. Pour ça, fascinant. Alors, on a fait le tour un petit peu des grossites WhatsApp, Facebook, etc. À l'époque où Martin a fait sa conférence, il avait trouvé un autre truc qui est un service aux US qui s'appelle Location Smart. On va passer assez vite dessus, mais c'est un service. Vous y avez une des mots d'ailleurs en ligne, et vous pouvez juste mettre le numéro de quelqu'un, le vôtre en l'occurrence pour tester. Et en fait, si vous dites yes quand vous appele, ou vous appuyez sur 1, le site va considérer que vous allez donner votre accord pour être localisé. Et ça, pendant 30 jours, est accessible à partir du site. C'est incroyable. Alors, avec tout ce qu'on vient de se dire, ça paraît le service le plus dangereux qui existe. Bon évidemment, il y a beaucoup de chances pour que tout ceci ait un peu évolué en 5 ans, et en plus selon les différents pays. Mais je trouve la méthodologie et la réflexion absolument incroyable. Bien sûr, on n'allait pas pirater le répandeur de qui que ce soit. On n'allait pas essayer non plus. Ce sont les softs, ne sont pas dispos, mais même les méthodes n'essaient pas de les faire. Je ne vous apporterai rien en prison, ça ne servirait rien de m'envoyer des DM. La sécurité téléphonique, c'est un puissant fond, honnêtement. On peut parler du sims-soi-ping de loin, qui permet de voler la carte-ime de quelqu'un d'autre. Et le numéro, donc forcément derrière, c'est des méthodes qui sont utilisées depuis des années. Faites attention. Utilisez pas le 2FA avec un téléphone si possible mais plutôt avec des applications. D'ici là, j'espère que cette vidéo vous aura plu. N'hésitez pas à aller voir évidemment en description, toutes les ressources de Martin Vigo, si vous voulez, en savoir plus. Et puis nous, on se dit à très vite. Bisous, salut !

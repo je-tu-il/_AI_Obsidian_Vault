@@ -1,0 +1,568 @@
+1
+00:00:00,000 --> 00:00:01,000
+Pour introduire ce qui va suivre.
+
+2
+00:00:01,000 --> 00:00:09,000
+Nous allons parler du top dix aux ASP et sachez, chers amis, que cette vidéo va être importante non
+
+3
+00:00:09,000 --> 00:00:14,000
+seulement pour la suite du cours, mais également pour votre apprentissage de la cyber sécurité de manière
+
+4
+00:00:14,000 --> 00:00:15,000
+générale.
+
+5
+00:00:16,000 --> 00:00:17,000
+Alors WASP, kesako?
+
+6
+00:00:18,000 --> 00:00:22,000
+Eh bien, ça vient de Open Web Application Security Project.
+
+7
+00:00:23,000 --> 00:00:31,000
+Ça vient d'une association à but non lucratif américaine qui donne des solutions pour sécuriser notamment
+
+8
+00:00:31,000 --> 00:00:32,000
+les applications Web.
+
+9
+00:00:32,000 --> 00:00:32,000
+Ça ne fait pas.
+
+10
+00:00:32,000 --> 00:00:36,000
+C'est un des projets de cette association.
+
+11
+00:00:36,000 --> 00:00:41,000
+Il y a d'autres projets Top Ten par exemple, sur les applications mobiles également.
+
+12
+00:00:41,000 --> 00:00:46,000
+Mais on parle ici de Top Ten, du Top Ten Project pour les applications Web, puisqu'on va s'intéresser
+
+13
+00:00:46,000 --> 00:00:48,000
+dans cette section aux failles Web.
+
+14
+00:00:50,000 --> 00:00:51,000
+Alors ce fameux Top ten Project?
+
+15
+00:00:51,000 --> 00:00:53,000
+Eh bien, qu'est ce que c'est?
+
+16
+00:00:53,000 --> 00:00:59,000
+C'est une liste des dix risques de sécurité Web les plus populaires.
+
+17
+00:01:00,000 --> 00:01:01,000
+WASP.
+
+18
+00:01:01,000 --> 00:01:04,000
+Top Ten est également une une des références dans le domaine.
+
+19
+00:01:04,000 --> 00:01:06,000
+C'est pour cela que je vous dis que la vidéo est importante.
+
+20
+00:01:07,000 --> 00:01:12,000
+On l'utilise souvent par exemple dans les tests d'intrusion au niveau des applications Web.
+
+21
+00:01:13,000 --> 00:01:16,000
+Le voici, ce top ten en question.
+
+22
+00:01:16,000 --> 00:01:19,000
+Il est ici en version 2021.
+
+23
+00:01:19,000 --> 00:01:23,000
+J'avais fait cette vidéo avec le Top Ten de 2013 de 2017.
+
+24
+00:01:24,000 --> 00:01:29,000
+Il est mis à jour environ tous les trois ou quatre ans et même si maintenant il ne change plus trop,
+
+25
+00:01:29,000 --> 00:01:31,000
+j'ai encore fait une dernière mise à jour à ce sujet.
+
+26
+00:01:31,000 --> 00:01:37,000
+Il faut savoir que ces différents critères peuvent potentiellement changer d'ordre dans le classement.
+
+27
+00:01:37,000 --> 00:01:44,000
+Et parfois, ce que OS peut fait, c'est qu'ils fusionnent deux catégories dans une seule.
+
+28
+00:01:44,000 --> 00:01:51,000
+Par exemple, la catégorie trois injection comprend désormais la faille XSS qui a été une catégorie
+
+29
+00:01:51,000 --> 00:01:52,000
+à part.
+
+30
+00:01:52,000 --> 00:01:53,000
+Je vous passe les détails pour l'instant.
+
+31
+00:01:53,000 --> 00:01:58,000
+On va parler de de chacun de ces critères en détail à présent pour que vous.
+
+32
+00:02:01,000 --> 00:02:06,000
+Alors, la première faiblesse, et donc la plus importante en termes d'occurrences, c'est le contrôle
+
+33
+00:02:06,000 --> 00:02:07,000
+d'accès défaillant.
+
+34
+00:02:08,000 --> 00:02:14,000
+Et dans celle ci, on note notamment la violation du principe de moindre privilège ou de refus par défaut.
+
+35
+00:02:15,000 --> 00:02:17,000
+Dans ce principe de moindre privilège.
+
+36
+00:02:17,000 --> 00:02:23,000
+Eh bien, on demande à ce que l'accès ne doit être accordé que pour des capacités, des rôles ou des
+
+37
+00:02:23,000 --> 00:02:25,000
+utilisateurs particuliers.
+
+38
+00:02:26,000 --> 00:02:31,000
+Alors que si on a un défaut justement, on a par exemple je ne sais pas, une fonctionnalité qui est
+
+39
+00:02:31,000 --> 00:02:35,000
+accessible par défaut à tout le monde, y compris les personnes non connectées au site.
+
+40
+00:02:36,000 --> 00:02:41,000
+Toujours dans ce critère, il y a aussi les contournements de contrôle d'accès, en modifiant par exemple
+
+41
+00:02:41,000 --> 00:02:46,000
+une URL ou une page HTML, ou même en modifiant des requêtes API.
+
+42
+00:02:46,000 --> 00:02:52,000
+L'exemple typique qui me vient à l'esprit, c'est par exemple si vous tapez dans un site donné slash.
+
+43
+00:02:52,000 --> 00:02:52,000
+Merci.
+
+44
+00:02:53,000 --> 00:02:57,000
+PHP ou merci tout court et que vous tombez sur la page de remerciement.
+
+45
+00:02:57,000 --> 00:02:59,000
+Vous avez contourné tout le processus d'achat.
+
+46
+00:03:00,000 --> 00:03:05,000
+Il y a encore les références directes d'objets non sécurisés, c'est à dire la possibilité d'autoriser
+
+47
+00:03:05,000 --> 00:03:11,000
+l'affichage ou la modification du compte de quelqu'un d'autre, par exemple en changeant votre identifiant
+
+48
+00:03:11,000 --> 00:03:14,000
+de compte par identifiant du compte d'un autre utilisateur.
+
+49
+00:03:14,000 --> 00:03:18,000
+Bref, il y a beaucoup de choses comme ça qui font partie de ce premier critère et qui est donc désormais
+
+50
+00:03:18,000 --> 00:03:20,000
+celui en tête de ce classement.
+
+51
+00:03:20,000 --> 00:03:25,000
+Ensuite, en deuxième place, il y a les défaillances cryptographiques.
+
+52
+00:03:25,000 --> 00:03:30,000
+Il s'agit de tous les oublis ou défauts d'utilisation de méthodes de chiffrement efficaces.
+
+53
+00:03:30,000 --> 00:03:36,000
+Par exemple, on utilise HTTP et non pas https pour faire transiter des données sensibles.
+
+54
+00:03:36,000 --> 00:03:42,000
+D'ailleurs, le RGPP, le règlement général sur la protection des données et donc les lois de manière
+
+55
+00:03:42,000 --> 00:03:46,000
+générale sur la protection des données personnelles s'appliquent à ces points car elles demandent aux
+
+56
+00:03:46,000 --> 00:03:52,000
+entreprises européennes ou qui traitent des données d'internautes européens de faire justement l'effort
+
+57
+00:03:52,000 --> 00:03:55,000
+requis pour protéger les données de leurs utilisateurs.
+
+58
+00:03:56,000 --> 00:03:59,000
+Le fait de trouver ce point en deuxième position du classement n'est donc pas un bon signe.
+
+59
+00:04:00,000 --> 00:04:04,000
+Il y a aussi toutes les faiblesses dans le chiffrement des mots de passe, avec par exemple des algorithmes
+
+60
+00:04:04,000 --> 00:04:07,000
+de chiffrement ou de hachage obsolètes.
+
+61
+00:04:07,000 --> 00:04:10,000
+On en a un peu parlé avec John the Ripper notamment.
+
+62
+00:04:11,000 --> 00:04:15,000
+En troisième place, on a tous les problèmes d'injection.
+
+63
+00:04:15,000 --> 00:04:20,000
+C'est une grosse catégorie et c'est celle qui était régulièrement en tête du classement du top dix de
+
+64
+00:04:20,000 --> 00:04:21,000
+2013 et de 2017.
+
+65
+00:04:22,000 --> 00:04:27,000
+On y trouve la fameuse injection SQL que l'on va voir ensuite dans le cours, mais aussi la faille XSS
+
+66
+00:04:27,000 --> 00:04:30,000
+qui a dorénavant rejoint cette partie d'injection.
+
+67
+00:04:30,000 --> 00:04:35,000
+Comme je le disais précédemment, il faut savoir que le classement évolue lentement au fil des ans pour
+
+68
+00:04:35,000 --> 00:04:40,000
+la petite parenthèse et ce sont donc des compactage qui se passent, comme je vous l'ai dit juste après,
+
+69
+00:04:40,000 --> 00:04:41,000
+juste avant.
+
+70
+00:04:41,000 --> 00:04:43,000
+Et voilà pourquoi XSS se trouve là dedans.
+
+71
+00:04:44,000 --> 00:04:47,000
+En quatrième, on a la conception non sécurisée.
+
+72
+00:04:48,000 --> 00:04:51,000
+Aujourd'hui, on parle de plus en plus de sécurité par design.
+
+73
+00:04:51,000 --> 00:04:59,000
+Sous entendu qu'on construit un système en pensant à la sécurité par défaut et même parfois avant tout.
+
+74
+00:04:59,000 --> 00:05:04,000
+Rappelez vous des concepts, des modèles de Zero confiance ou de la défense en profondeur dont nous
+
+75
+00:05:04,000 --> 00:05:06,000
+avions parlé au début du cours.
+
+76
+00:05:06,000 --> 00:05:10,000
+C'est le même principe ou il faut mettre de la sécurité à tous les niveaux.
+
+77
+00:05:10,000 --> 00:05:15,000
+C'est quelque chose qui reflète bien la faiblesse humaine ou l'on crée des usines à gaz.
+
+78
+00:05:15,000 --> 00:05:19,000
+On utilise beaucoup de composants ici et là, d'autres développeurs.
+
+79
+00:05:19,000 --> 00:05:23,000
+Il y a d'ailleurs aussi d'autres développeurs qui peuvent participer à un même projet avec des compétences
+
+80
+00:05:23,000 --> 00:05:23,000
+différentes.
+
+81
+00:05:24,000 --> 00:05:28,000
+Et puis finalement, tout cela devient difficile à mettre à jour, peut présenter des vulnérabilités,
+
+82
+00:05:28,000 --> 00:05:28,000
+et cetera.
+
+83
+00:05:29,000 --> 00:05:33,000
+En cinquième place, on a les mauvaises configurations de sécurité.
+
+84
+00:05:33,000 --> 00:05:37,000
+Ce point là aussi, il est régulièrement dans le classement depuis des années.
+
+85
+00:05:37,000 --> 00:05:43,000
+On y compte toutes les fonctionnalités non nécessaires qui sont activées ou qui sont installées par
+
+86
+00:05:43,000 --> 00:05:43,000
+défaut.
+
+87
+00:05:43,000 --> 00:05:49,000
+Par exemple, on l'a vu précédemment toujours avec n maps ou l'on aurait des ports qui sont ouverts
+
+88
+00:05:49,000 --> 00:05:52,000
+pour rien, des services qui tournent en permanence mais qui ne sont pas utilisés.
+
+89
+00:05:53,000 --> 00:05:58,000
+Et tout cela de façon plus générale des pages, des comptes, des privilèges, bref toutes les choses
+
+90
+00:05:58,000 --> 00:06:03,000
+qui trainent en fin de compte un peu par défaut et qui peuvent présenter des problèmes.
+
+91
+00:06:04,000 --> 00:06:10,000
+On a également les comptes par défaut et les mots de passe par défaut qui peuvent être utilisés pour
+
+92
+00:06:10,000 --> 00:06:12,000
+entrer par exemple dans un site, dans une page d'administration.
+
+93
+00:06:13,000 --> 00:06:18,000
+On a les soucis de gestion d'erreur qui, elles, peuvent dévoiler tous les détails du serveur ou des
+
+94
+00:06:18,000 --> 00:06:20,000
+versions des applications utilisées.
+
+95
+00:06:20,000 --> 00:06:22,000
+Ça aussi, on n'y pense pas souvent.
+
+96
+00:06:22,000 --> 00:06:26,000
+On se dit bon, on va afficher un bon gros message d'erreur à l'internaute pour l'aider, mais là,
+
+97
+00:06:26,000 --> 00:06:28,000
+on peut dévoiler des détails sensibles.
+
+98
+00:06:29,000 --> 00:06:31,000
+On a aussi les oublis de mise à jour, tout simplement.
+
+99
+00:06:32,000 --> 00:06:36,000
+En sixième place, on a les composants vulnérables et obsolètes.
+
+100
+00:06:36,000 --> 00:06:42,000
+Là, ce sont généralement des soucis de mise à jour ou l'on a par exemple des bibliothèques de codes
+
+101
+00:06:42,000 --> 00:06:47,000
+que l'on utilise, qui ne sont pas mises à jour et qui, en fin de compte, permettent de créer des
+
+102
+00:06:47,000 --> 00:06:49,000
+trous de sécurité dans nos applications.
+
+103
+00:06:49,000 --> 00:06:55,000
+En septième place, on a l'identification et l'authentification de mauvaise qualité.
+
+104
+00:06:55,000 --> 00:06:58,000
+Ça, on peut y penser de façon naïvement.
+
+105
+00:06:58,000 --> 00:07:02,000
+Lorsqu'on parle de sécurité web, on se dit bon, il y a un problème d'identification, d'authentification
+
+106
+00:07:02,000 --> 00:07:04,000
+pour accéder à une page.
+
+107
+00:07:04,000 --> 00:07:10,000
+Et ce qu'on entend par ce critère, c'est par exemple le fait qu'un outil automatisé puisse tester des
+
+108
+00:07:10,000 --> 00:07:17,000
+mots de passe sans aucun captcha qui permettrait de de temporiser, de bloquer ces outils automatiques.
+
+109
+00:07:17,000 --> 00:07:21,000
+Donc tout ce qui est brute force en fin de compte fait partie de cette catégorie.
+
+110
+00:07:22,000 --> 00:07:28,000
+De même que les mots de passe qui ne sont pas correctement chiffrés ou qui sont trop faiblement chiffrés,
+
+111
+00:07:28,000 --> 00:07:34,000
+et tous les problèmes de gestion de session également, qui peuvent permettre de se connecter à un compte
+
+112
+00:07:34,000 --> 00:07:37,000
+sans avoir besoin de connaître le mot de passe d'une personne.
+
+113
+00:07:37,000 --> 00:07:43,000
+En huitième position, on a le manque d'intégrité des données et du logiciel.
+
+114
+00:07:43,000 --> 00:07:53,000
+Ici, on souhaite en fait faire en sorte que tout le processus de codage de configuration soit bien
+
+115
+00:07:53,000 --> 00:07:59,000
+mis en place pour minimiser les risques de se retrouver avec un code malveillant ou une configuration
+
+116
+00:07:59,000 --> 00:08:00,000
+qui pourrait poser des problèmes.
+
+117
+00:08:01,000 --> 00:08:07,000
+On a aussi tout ce qui est vérification d'intégrité, de signature digitale, et cetera En avant dernière
+
+118
+00:08:07,000 --> 00:08:12,000
+position, on a la carence des systèmes de contrôle et de journalisation.
+
+119
+00:08:12,000 --> 00:08:17,000
+Encore un point important qui a vu le jour dans ce classement il n'y a pas si longtemps et qui montre
+
+120
+00:08:17,000 --> 00:08:25,000
+qu'en fait on a un souci de logging d'enregistrement d'activité puisque si un pirate réussit à entrer
+
+121
+00:08:25,000 --> 00:08:31,000
+dans un système et qu'on n'a aucune idée de comment ça s'est passé, on a aucune façon de retracer son
+
+122
+00:08:31,000 --> 00:08:31,000
+activité.
+
+123
+00:08:31,000 --> 00:08:36,000
+Et bien on a un niveau, un problème et paf, c'est pas seulement dans le cadre d'un piratage dans le
+
+124
+00:08:36,000 --> 00:08:37,000
+cadre d'un problème divers.
+
+125
+00:08:37,000 --> 00:08:42,000
+Si on n'arrive pas à retourner en quelque sorte dans le passé pour récupérer des détails sur ce qui
+
+126
+00:08:42,000 --> 00:08:46,000
+s'est passé, on a un problème et c'est donc ce point là qui parle de cela.
+
+127
+00:08:46,000 --> 00:08:49,000
+Et enfin, on a la falsification de requêtes.
+
+128
+00:08:49,000 --> 00:08:53,000
+Côté serveur, on l'appelle aussi SSL RF.
+
+129
+00:08:53,000 --> 00:08:59,000
+Et ça, ça arrive quand, par exemple, une application web essaye d'accéder à une ressource distante,
+
+130
+00:08:59,000 --> 00:09:03,000
+mais qu'elle ne valide pas l'URL qui est donnée par l'internaute.
+
+131
+00:09:04,000 --> 00:09:09,000
+Par exemple, on pourrait imaginer qu'elle accède à un fichier donné, mais que l'internaute change
+
+132
+00:09:09,000 --> 00:09:17,000
+le lien du fichier et demande à renvoyer un fichier sensible du serveur sur lequel est hébergée l'application.
+
+133
+00:09:17,000 --> 00:09:21,000
+Donc on a des soucis par rapport à ça, des soucis d'exposition en fin de compte, de données sensibles,
+
+134
+00:09:21,000 --> 00:09:23,000
+de fichiers sensibles.
+
+135
+00:09:23,000 --> 00:09:26,000
+Et vous allez voir qu'on va également en parler plus tard dans ce cours.
+
+136
+00:09:26,000 --> 00:09:27,000
+Donc voilà pour ce top ten.
+
+137
+00:09:27,000 --> 00:09:32,000
+Oh asp, encore une fois je vais peut être part faire une mise à jour pour chaque fois qu'il y a un
+
+138
+00:09:32,000 --> 00:09:33,000
+changement, sauf s'il est vraiment important.
+
+139
+00:09:34,000 --> 00:09:36,000
+Mais ici, vous voyez en tout cas que.
+
+140
+00:09:37,000 --> 00:09:41,000
+C'est comme ça le paysage des applications Web, de la sécurité des applications Web.
+
+141
+00:09:41,000 --> 00:09:46,000
+Si vous souhaitez évoluer plus tard dans ce domaine, vous devriez connaître en détail ces différents
+
+142
+00:09:46,000 --> 00:09:52,000
+points et on va à présent en voir la plupart directement en vidéo et en pratique.
+

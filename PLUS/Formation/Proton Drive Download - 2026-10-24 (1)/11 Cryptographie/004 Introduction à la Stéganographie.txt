@@ -1,0 +1,120 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 004 Introduction à la Stéganographie.mp4
+# Généré le : 2026-10-26 17:24:04 via Faster-Whisper (base)
+# Durée audio : 08:15 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:04] Je vous propose au présent de voir par la pratique ce qu'est la Stéganographie.
+[00:04 -> 00:10] Alors, Stéganographie en fait c'est l'art de cacher quelque chose dans un viché dans un document
+[00:10 -> 00:13] au lieu de le chiffrer au lieu de tout le monde.
+[00:13 -> 00:17] Donc, un différence notable tout de même c'est que le fiché est normalement visible, c'est
+[00:17 -> 00:21] juste qu'on n'arrive pas à le voir parce qu'il est caché tandis que si on l'avait
+[00:21 -> 00:26] chiffré il ne serait pas visible quoi qu'il arrive sans mot de passe ou sans déchiffrement.
+[00:27 -> 00:30] On va donc cacher un message dans divers fichés.
+[00:30 -> 00:34] Alors, il y a plusieurs types de fichés dans les cas on peut cacher des informations.
+[00:34 -> 00:38] Par exemple des vidéos, des fichés audio, des images ça c'est peut-être le plus populaire
+[00:38 -> 00:40] et même des documents divers.
+[00:40 -> 00:45] Il existe plusieurs outils spécialisés pour cela.
+[00:45 -> 00:49] On nous trappe par exemple MP3 Stégo pour cacher des données dans des fichés MP3.
+[00:49 -> 00:54] On a Estools pour cacher des images Bitmap dans des sons également au vase.
+[00:55 -> 00:58] Et on a OpenPuff qui permet de faire un petit peu tout de cacher des données dans des
+[00:58 -> 01:02] fichés PDF, dans des images, dans des sons etc.
+[01:02 -> 01:08] Alors faisons un exemple rapide avec l'invite de commandes Windows sans d'utiliser doutils
+[01:08 -> 01:10] mais simplement avec une seule commande.
+[01:10 -> 01:15] Je suis ici sous mon machine Windows et j'ai une image d'un petit chien.
+[01:15 -> 01:21] J'ai également infiché ce crée pointéxté qui contient un message secret.
+[01:23 -> 01:26] Je vous vois donc l'invite de commandes cmd.exe.
+[01:26 -> 01:30] Je me rend ici dans le dossier bureau puisque mes deux fichés sont dans le bureau et je
+[01:30 -> 01:39] t'appel à commande si on te coupe il s'lache B, petit chien.mb.
+[01:39 -> 01:50] Plus, secret pointéxté et le fiché résultat est on va dire cacher.mb.
+[01:50 -> 01:55] On fait entrer on voit qu'on a infiché copier et sur le bureau on a notre fiché cacher qui
+[01:55 -> 01:56] t'apparu.
+[01:56 -> 02:01] Donc il est toujours dans notre petit chien et notre fiché secret pointéxté a été
+[02:01 -> 02:03] caché à l'intérieur de cette image.
+[02:03 -> 02:08] Alors comment le découvrir ensuite ? Et bien au lieu de lire l'image avec notre lecteur
+[02:08 -> 02:13] d'image comment l'a fait j'ai t'apprésents, on va faire un clic droit, ouvrir avec et
+[02:13 -> 02:14] bloc note.
+[02:14 -> 02:22] A priori cela ne représente rien, on a BMP, on sait que cette image beatmap, il y a l'ont
+[02:22 -> 02:26] besoin de la clube bloc note, seulement si on se rend tout à la fin on retrouve notre
+[02:26 -> 02:27] message secret.
+[02:27 -> 02:32] Si vous soulignez de la vidéo par rapport au chaud de 3, on a fait un programme bindé, donc
+[02:32 -> 02:37] lié, on a justement fait un peu près la même chose ou on avait un programme qui était concaténé
+[02:37 -> 02:40] à la fin de notre et ensuite on ouvrait les deux programmes.
+[02:40 -> 02:44] Ici c'est le même principe, on a une image et on a concaté une inchaine de caractère
+[02:44 -> 02:49] à la fin, le programme lié l'image correctement puisque les données sont valident ceci lignore,
+[02:49 -> 02:53] mais si on l'ouvre avec un autre fichier, on retrouve le message qu'on a caché.
+[02:53 -> 03:02] Par exemple on présente du fait de cacher un message dans une image, mais cette fois-ci
+[03:02 -> 03:05] plus à la suite d'une image vraiment, dans une image même.
+[03:05 -> 03:11] En fait une image est représentée par des pixels et un pixel est représenté par trois couleurs
+[03:11 -> 03:13] rouge, ver et bleu.
+[03:13 -> 03:21] Le pixel est représenté par 8 bits, donc des 0 et des 1 par groupe de 8 et le changement
+[03:21 -> 03:23] d'un seul bit ne change presque rien à l'image.
+[03:23 -> 03:25] Je vais donner un exemple.
+[03:25 -> 03:31] Ici vous avez le nombre de 129 qui en binaires, donc avec le Wii bit donne l'expression
+[03:31 -> 03:34] suivante et vous avez 228 qui donne l'expression suivante.
+[03:34 -> 03:39] Vous voyez que la différence c'est tout à la fin, le bit de poids faible qui a été changé
+[03:39 -> 03:42] de 0 à 1 pour passer à 229.
+[03:42 -> 03:47] Voici maintenant de rectangue de couleur, normalement c'est les mêmes couleurs, on ne voit pas
+[03:47 -> 03:52] de différence, on n'y va même aucune différence, pourtant le carré à gauche a les couleurs
+[03:52 -> 03:59] RBB de 129, 128, 85 et celui de droite a 228, 128, 85.
+[03:59 -> 04:04] Le tout petit changement de la couleur rouge ici n'est pas visible à l'aignu, pourtant en
+[04:04 -> 04:06] binaires on a 1 à la place d'un zéro.
+[04:06 -> 04:11] Et si on fait cela pour tous les pixels d'un image, eh bien on arrive à créer une expression
+[04:11 -> 04:14] on va dire avec des zéro et des 1 qui ont été changés.
+[04:14 -> 04:18] Pourquoi on arrive à changer ce bit de poids faible, c'est un changement de couleur
+[04:18 -> 04:22] de l'image, parce que ce bit de poids faible, il faut imaginer comme si c'était un grand nombre.
+[04:22 -> 04:27] C'est comme si on avait 11 millions, si vous ajoutez un 1 ici tout devant, c'est comme
+[04:27 -> 04:32] si vous passez à 21 millions, entre 11 millions et 21 millions, il y a une grosse différence.
+[04:32 -> 04:36] Par contre, si vous changez un 1 ici, c'est comme si vous changez un euro sur le mec
+[04:36 -> 04:41] des zéro, il n'y a pas une grande différence entre 11 millions 1 et 11 millions 2.
+[04:41 -> 04:45] Et bah c'est exactement la même chose ici, si on change le bit de poids faible, donc tout à droite,
+[04:45 -> 04:47] il n'y a presque aucun changement à l'image.
+[04:47 -> 04:51] Et grâce à ça, sur tous les pixels de l'image, on peut représenter une chaîne de caractère
+[04:51 -> 04:55] en zéro et donc cacher un message.
+[04:55 -> 05:00] Faisons un exemple avec cette méthode en utilisant le bouti Stold.
+[05:00 -> 05:06] De retour, se marmâchez une Windows, j'ai ici téléchargé le fichier StackTools depuis
+[05:06 -> 05:09] le site officiel cs.vu.nl.
+[05:09 -> 05:13] Donc vous avez lui un ici, une fois téléchargé, je l'ai mis ici sur mon bureau dans le
+[05:13 -> 05:18] Tosti St.Gano et on va lancer le outil qui se présente ainsi.
+[05:18 -> 05:23] On va reprendre notre image de PetitChin, alors je suis supprimé celle d'avant.
+[05:23 -> 05:30] On fait un glisser des posées directement, vous voyez qu'il est ouvert dans le programme et
+[05:30 -> 05:31] notre fichier se crée.
+[05:31 -> 05:35] On va également le faire glisser des posées sur notre image.
+[05:35 -> 05:38] On nous demande ici d'entrer un mode passe, donc on va en entrer.
+[05:40 -> 05:48] On va les confirmer, on clique sur OK et voici notre image avec le fichier caché.
+[05:48 -> 05:54] On fait un cliedroit, se regarder en tant que, on va spécifier l'expression parce que je
+[05:54 -> 05:56] suis pas sûr qu'il la prenne en compte.
+[05:56 -> 06:00] Donc ça s'appelera cette fois-ci hidden, on se regarde.
+[06:00 -> 06:04] Voilà, sur le bureau, on est dans notre image qui est toujours la même.
+[06:04 -> 06:10] Si cette fois-ci on l'ouvre avec le blognotes qu'on a fait auparavant, on se rend à la
+[06:10 -> 06:11] fin.
+[06:11 -> 06:15] Vous voyez qu'il n'y a plus de messages qui est juste concaténés, mais il est bien
+[06:15 -> 06:19] intégré directement à l'image et il est impossible de le trouver comme ça à l'aignée.
+[06:19 -> 06:27] Pour le retrouver, vous réassérez l'image dans le message, il a été caché sur ce programme.
+[06:27 -> 06:36] Vous faites un cliedroit et puis Louisville, vous rentrez nouveau le mode passe, vous le
+[06:36 -> 06:40] cliquez sur OK et vous voyez ici qu'il nous a retrouvé le fichier secret point a exter.
+[06:40 -> 06:46] On peut double-cliquer dessus, mais on peut faire un cliedroit sauvegardé par un point.
+[06:46 -> 06:52] Par exemple, on a de nouveau l'extension, txt, juste par la plie de secret puisque j'ai
+[06:52 -> 06:55] déjà un fichier secret, je vais l'appeler ici, non, seul créer 2.
+[06:55 -> 07:04] On se regarde et voici notre fichier où il a bien retrouvé notre message caché à travers
+[07:04 -> 07:05] cette image.
+[07:05 -> 07:09] C'est tout dit, peut-être utilisée pour cacher également des fichiers audio, donc en format
+[07:09 -> 07:14] WAV et vous avez bien sûr l'aide ici si jamais vous avez besoin de plus d'informations.
+[07:14 -> 07:20] Alors comment détecter concrètement cette stéganographie ?
+[07:21 -> 07:25] L'idée c'est déjà de comparer avec une image originale à condition de la retrouver.
+[07:25 -> 07:30] On peut également rechercher ce qu'on appelle des artefacts, par exemple les images qui sont
+[07:30 -> 07:34] un petit peu cassées qui ne sont pas correctes à certains d'endroits, ou qui est simplement
+[07:34 -> 07:35] flou.
+[07:35 -> 07:40] Et bien sûr tout cela repose notamment sur des outils spécialisés puisque ce n'est pas
+[07:40 -> 07:45] non plus si facile de détecter la stéganographie, mais vous avez par exemple l'outil stégosuite
+[07:45 -> 07:46] qui permet de faire cela très bien.
+[07:47 -> 07:52] Je vous ai dit 6 000 liens vers le site officiel, c'est un outil qui permet comme il
+[07:52 -> 07:57] le dise de trouver rapidement et facilement des messages cachés dans des fichiers divers
+[07:57 -> 08:02] et qui pourrait potentiellement être utilisés lors des investigations juridiques.
+[08:02 -> 08:07] Ici vous allez voyer vous pouvez se qu'un indifier audio, image, gif etc.
+[08:07 -> 08:11] Et encore plus alors je l'ai pas téléchargé ici, il est payant mais bien entendu si vous
+[08:11 -> 08:15] voulez le tester de votre côté, vous pouvez le faire.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Je vous propose au présent de voir par la pratique ce qu'est la Stéganographie. Alors, Stéganographie en fait c'est l'art de cacher quelque chose dans un viché dans un document au lieu de le chiffrer au lieu de tout le monde. Donc, un différence notable tout de même c'est que le fiché est normalement visible, c'est juste qu'on n'arrive pas à le voir parce qu'il est caché tandis que si on l'avait chiffré il ne serait pas visible quoi qu'il arrive sans mot de passe ou sans déchiffrement. On va donc cacher un message dans divers fichés. Alors, il y a plusieurs types de fichés dans les cas on peut cacher des informations. Par exemple des vidéos, des fichés audio, des images ça c'est peut-être le plus populaire et même des documents divers. Il existe plusieurs outils spécialisés pour cela. On nous trappe par exemple MP3 Stégo pour cacher des données dans des fichés MP3. On a Estools pour cacher des images Bitmap dans des sons également au vase. Et on a OpenPuff qui permet de faire un petit peu tout de cacher des données dans des fichés PDF, dans des images, dans des sons etc. Alors faisons un exemple rapide avec l'invite de commandes Windows sans d'utiliser doutils mais simplement avec une seule commande. Je suis ici sous mon machine Windows et j'ai une image d'un petit chien. J'ai également infiché ce crée pointéxté qui contient un message secret. Je vous vois donc l'invite de commandes cmd.exe. Je me rend ici dans le dossier bureau puisque mes deux fichés sont dans le bureau et je t'appel à commande si on te coupe il s'lache B, petit chien.mb. Plus, secret pointéxté et le fiché résultat est on va dire cacher.mb. On fait entrer on voit qu'on a infiché copier et sur le bureau on a notre fiché cacher qui t'apparu. Donc il est toujours dans notre petit chien et notre fiché secret pointéxté a été caché à l'intérieur de cette image. Alors comment le découvrir ensuite ? Et bien au lieu de lire l'image avec notre lecteur d'image comment l'a fait j'ai t'apprésents, on va faire un clic droit, ouvrir avec et bloc note. A priori cela ne représente rien, on a BMP, on sait que cette image beatmap, il y a l'ont besoin de la clube bloc note, seulement si on se rend tout à la fin on retrouve notre message secret. Si vous soulignez de la vidéo par rapport au chaud de 3, on a fait un programme bindé, donc lié, on a justement fait un peu près la même chose ou on avait un programme qui était concaténé à la fin de notre et ensuite on ouvrait les deux programmes. Ici c'est le même principe, on a une image et on a concaté une inchaine de caractère à la fin, le programme lié l'image correctement puisque les données sont valident ceci lignore, mais si on l'ouvre avec un autre fichier, on retrouve le message qu'on a caché. Par exemple on présente du fait de cacher un message dans une image, mais cette fois-ci plus à la suite d'une image vraiment, dans une image même. En fait une image est représentée par des pixels et un pixel est représenté par trois couleurs rouge, ver et bleu. Le pixel est représenté par 8 bits, donc des 0 et des 1 par groupe de 8 et le changement d'un seul bit ne change presque rien à l'image. Je vais donner un exemple. Ici vous avez le nombre de 129 qui en binaires, donc avec le Wii bit donne l'expression suivante et vous avez 228 qui donne l'expression suivante. Vous voyez que la différence c'est tout à la fin, le bit de poids faible qui a été changé de 0 à 1 pour passer à 229. Voici maintenant de rectangue de couleur, normalement c'est les mêmes couleurs, on ne voit pas de différence, on n'y va même aucune différence, pourtant le carré à gauche a les couleurs RBB de 129, 128, 85 et celui de droite a 228, 128, 85. Le tout petit changement de la couleur rouge ici n'est pas visible à l'aignu, pourtant en binaires on a 1 à la place d'un zéro. Et si on fait cela pour tous les pixels d'un image, eh bien on arrive à créer une expression on va dire avec des zéro et des 1 qui ont été changés. Pourquoi on arrive à changer ce bit de poids faible, c'est un changement de couleur de l'image, parce que ce bit de poids faible, il faut imaginer comme si c'était un grand nombre. C'est comme si on avait 11 millions, si vous ajoutez un 1 ici tout devant, c'est comme si vous passez à 21 millions, entre 11 millions et 21 millions, il y a une grosse différence. Par contre, si vous changez un 1 ici, c'est comme si vous changez un euro sur le mec des zéro, il n'y a pas une grande différence entre 11 millions 1 et 11 millions 2. Et bah c'est exactement la même chose ici, si on change le bit de poids faible, donc tout à droite, il n'y a presque aucun changement à l'image. Et grâce à ça, sur tous les pixels de l'image, on peut représenter une chaîne de caractère en zéro et donc cacher un message. Faisons un exemple avec cette méthode en utilisant le bouti Stold. De retour, se marmâchez une Windows, j'ai ici téléchargé le fichier StackTools depuis le site officiel cs.vu.nl. Donc vous avez lui un ici, une fois téléchargé, je l'ai mis ici sur mon bureau dans le Tosti St.Gano et on va lancer le outil qui se présente ainsi. On va reprendre notre image de PetitChin, alors je suis supprimé celle d'avant. On fait un glisser des posées directement, vous voyez qu'il est ouvert dans le programme et notre fichier se crée. On va également le faire glisser des posées sur notre image. On nous demande ici d'entrer un mode passe, donc on va en entrer. On va les confirmer, on clique sur OK et voici notre image avec le fichier caché. On fait un cliedroit, se regarder en tant que, on va spécifier l'expression parce que je suis pas sûr qu'il la prenne en compte. Donc ça s'appelera cette fois-ci hidden, on se regarde. Voilà, sur le bureau, on est dans notre image qui est toujours la même. Si cette fois-ci on l'ouvre avec le blognotes qu'on a fait auparavant, on se rend à la fin. Vous voyez qu'il n'y a plus de messages qui est juste concaténés, mais il est bien intégré directement à l'image et il est impossible de le trouver comme ça à l'aignée. Pour le retrouver, vous réassérez l'image dans le message, il a été caché sur ce programme. Vous faites un cliedroit et puis Louisville, vous rentrez nouveau le mode passe, vous le cliquez sur OK et vous voyez ici qu'il nous a retrouvé le fichier secret point a exter. On peut double-cliquer dessus, mais on peut faire un cliedroit sauvegardé par un point. Par exemple, on a de nouveau l'extension, txt, juste par la plie de secret puisque j'ai déjà un fichier secret, je vais l'appeler ici, non, seul créer 2. On se regarde et voici notre fichier où il a bien retrouvé notre message caché à travers cette image. C'est tout dit, peut-être utilisée pour cacher également des fichiers audio, donc en format WAV et vous avez bien sûr l'aide ici si jamais vous avez besoin de plus d'informations. Alors comment détecter concrètement cette stéganographie ? L'idée c'est déjà de comparer avec une image originale à condition de la retrouver. On peut également rechercher ce qu'on appelle des artefacts, par exemple les images qui sont un petit peu cassées qui ne sont pas correctes à certains d'endroits, ou qui est simplement flou. Et bien sûr tout cela repose notamment sur des outils spécialisés puisque ce n'est pas non plus si facile de détecter la stéganographie, mais vous avez par exemple l'outil stégosuite qui permet de faire cela très bien. Je vous ai dit 6 000 liens vers le site officiel, c'est un outil qui permet comme il le dise de trouver rapidement et facilement des messages cachés dans des fichiers divers et qui pourrait potentiellement être utilisés lors des investigations juridiques. Ici vous allez voyer vous pouvez se qu'un indifier audio, image, gif etc. Et encore plus alors je l'ai pas téléchargé ici, il est payant mais bien entendu si vous voulez le tester de votre côté, vous pouvez le faire.

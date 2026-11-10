@@ -1,0 +1,302 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.880
+Alors dans cette vidéo, maintenant que nous avons installé Cloud Code, donc ici la Cloud
+
+2
+00:00:06.880 --> 00:00:13.560
+version desktop pour notre machine, nous allons utiliser maintenant Windows PowerShell. Alors là
+
+3
+00:00:13.560 --> 00:00:18.959
+c'est sur la version Windows, on va utiliser le terminal Windows PowerShell pour installer et
+
+4
+00:00:18.959 --> 00:00:25.520
+configurer Cloud aussi. Là vous allez me demander pourquoi s'embêter à installer Cloud dans notre
+
+5
+00:00:25.520 --> 00:00:32.759
+terminal alors qu'on ne peut utiliser ici notre application Cloud desktop pour lui donner aussi
+
+6
+00:00:32.759 --> 00:00:38.159
+accès à nos dossiers et créer des applications avec Cloud Code. Donc l'application de bureau
+
+7
+00:00:38.159 --> 00:00:43.840
+peut effectivement lire et modifier vos fichiers comme nous allons le voir. Vous allez voir ici
+
+8
+00:00:43.840 --> 00:00:50.479
+que nous pouvons donner accès en fait à des dossiers ou des fichiers en particulier directement
+
+9
+00:00:50.479 --> 00:00:57.080
+depuis l'application desktop, donc ordinateur ici de Cloud Code, et aussi depuis la version donc
+
+10
+00:00:57.080 --> 00:01:03.240
+ici depuis Windows PowerShell. La différence majeure c'est qu'avec le terminal de PowerShell,
+
+11
+00:01:03.240 --> 00:01:09.120
+pour un développeur c'est vraiment la différence entre un assistant qui vous donne des plans et un
+
+12
+00:01:09.120 --> 00:01:13.720
+assistant qui va construire la maison avec vous. Avec Cloud Code vous allez pouvoir, comme je
+
+13
+00:01:13.720 --> 00:01:19.360
+vous l'ai dit, modifier un fichier mais il ne va pas pouvoir entre guillemets le tester. S'il fait
+
+14
+00:01:19.360 --> 00:01:23.319
+une erreur c'est à vous de lancer le code, de voir si c'est sa plante, de copier le message
+
+15
+00:01:23.319 --> 00:01:31.480
+d'erreur et de lui envoyer. Avec ici Cloud Code, donc dans le terminal, il ne va pas faire que
+
+16
+00:01:31.480 --> 00:01:36.720
+lire et écrire, il va aussi lancer des commandes. Donc en fait il va pouvoir taper lui-même les
+
+17
+00:01:36.720 --> 00:01:42.120
+commandes pour tester votre projet, lire les messages d'erreur tout seul s'il y en a, corriger
+
+18
+00:01:42.120 --> 00:01:49.239
+ses propres bugs, relancer des tests. Voilà c'est vraiment un gain de temps absolu et surtout cela
+
+19
+00:01:49.239 --> 00:01:58.360
+vous évite de passer en fait sans arrêt d'une fenêtre à l'autre. Je vous laisse ici pour les
+
+20
+00:01:58.360 --> 00:02:05.879
+utilisateurs Windows. Dans Windows, lancez ici dans votre barre de recherche, vous tapez PowerShell
+
+21
+00:02:05.879 --> 00:02:14.160
+et vous pouvez lancer ici le terminal PowerShell. C'est la version moderne de l'ancien de ce qu'on
+
+22
+00:02:14.160 --> 00:02:19.600
+appelait avant l'invite de commande sur Windows. Donc pour installer Cloud Code ici dans le
+
+23
+00:02:19.600 --> 00:02:26.960
+terminal PowerShell, c'est très simple. On va utiliser ici une commande qui est disponible
+
+24
+00:02:26.960 --> 00:02:35.600
+directement sur la documentation. Dans la documentation code.cloud.com, vous allez
+
+25
+00:02:35.600 --> 00:02:49.440
+taper ici irmhttps://cloud.ai.install.ps1. Ici vous allez mettre une petite barre verticale,
+
+26
+00:02:49.440 --> 00:02:57.600
+donc ça vous allez retrouver en fait l'instruction directement sur code.cloud.com et à la fin
+
+27
+00:02:57.960 --> 00:03:09.240
+iex. Vous allez pouvoir ici appuyer ensuite sur entrer et vous allez avoir ici un message qui
+
+28
+00:03:09.240 --> 00:03:14.720
+dit que Cloud Code est en train d'installer sa dernière version. Moi j'ai déjà Cloud Code donc
+
+29
+00:03:14.720 --> 00:03:19.919
+je ne sais pas comment il va gérer ça mais normalement il me dit que du coup ça existe
+
+30
+00:03:19.919 --> 00:03:26.559
+déjà apparemment. Peu importe, en tous les cas vous vous renseignez ici cette instruction et vous
+
+31
+00:03:26.559 --> 00:03:30.039
+allez avoir maintenant l'installation ensuite avec un petit message d'installation complète.
+
+32
+00:03:30.039 --> 00:03:37.479
+Et maintenant donc attention, pour pouvoir lancer Cloud depuis le terminal ici Windows
+
+33
+00:03:37.479 --> 00:03:42.800
+PowerShell, il y a une petite manipulation. Donc soyez ici attentifs. Si vous lisez en fait les
+
+34
+00:03:42.800 --> 00:03:47.679
+notes qui s'affichent à la fin de l'installation ici, vous allez voir un message vous demandant
+
+35
+00:03:47.679 --> 00:03:53.720
+d'ajouter un dossier spécifique à vos variables d'environnement face. Donc qu'est ce que c'est ?
+
+36
+00:03:53.720 --> 00:03:58.759
+En fait c'est le carnet d'adresses de Windows. Si vous tapez ici le mot, alors je vais taper
+
+37
+00:03:58.759 --> 00:04:06.520
+Cloud maintenant, vous allez avoir ici un message d'erreur. Et c'est normal en fait, donc ici un
+
+38
+00:04:06.520 --> 00:04:11.479
+message en rouge, car il ne sait pas dans quel dossier chercher ce nouveau programme. Nous devons
+
+39
+00:04:11.479 --> 00:04:16.679
+donc lui donner l'adresse et pour ajouter cette adresse donc étape par étape, dans le texte de
+
+40
+00:04:16.679 --> 00:04:22.079
+votre fenêtre ici PowerShell, vous allez repérer et copier l'adresse du répertoire qui vous est
+
+41
+00:04:22.079 --> 00:04:27.000
+indiqué à la fin de l'installation, donc à la fin de l'installation ici du message dans
+
+42
+00:04:27.000 --> 00:04:36.480
+PowerShell. On va pouvoir le sélectionner. Alors moi j'ai ma localisation ici. Vous allez
+
+43
+00:04:36.480 --> 00:04:40.040
+retrouver en fait l'instruction ici. Donc là vous avez la note de version, la dernière version,
+
+44
+00:04:40.040 --> 00:04:45.679
+la localisation et ensuite il vous demande de lancer donc Cloud tout simplement avec une commande
+
+45
+00:04:45.799 --> 00:04:55.200
+help si vous souhaitez avoir un petit peu d'aide au départ. Pour ma part, pour ici prendre
+
+46
+00:04:55.200 --> 00:05:05.160
+l'emplacement de Cloud, ça va s'arrêter ici en fait. Après le dernier anti-slash, je vais appuyer
+
+47
+00:05:05.160 --> 00:05:14.880
+sur entrer. Donc là on a un petit message d'erreur, c'est normal. Donc on doit copier ce code dans les
+
+48
+00:05:14.880 --> 00:05:20.200
+propriétés du système avant de rentrer directement dans PowerShell. Donc je vais vous montrer ici la
+
+49
+00:05:20.200 --> 00:05:28.519
+manipulation. Donc vous allez ouvrir ici la petite fenêtre propriétés système. Donc pour ce faire,
+
+50
+00:05:28.519 --> 00:05:35.040
+vous tapez dans votre barre de recherche système et une fois que vous êtes sur votre page de
+
+51
+00:05:35.040 --> 00:05:39.040
+système, en fait vous avez un petit bouton paramètres systèmes paramètres avancés du
+
+52
+00:05:39.040 --> 00:05:45.000
+système. Et en cliquant dessus, ça va ouvrir cette petite fenêtre de propriétés et bien système.
+
+53
+00:05:45.000 --> 00:05:56.519
+A partir de là, alors je vais juste reprendre derrière. Donc on va reprendre ici la localisation.
+
+54
+00:05:56.519 --> 00:06:03.559
+Donc on va aller dans les propriétés et on va cliquer ici sur variable d'environnement. Donc ça
+
+55
+00:06:03.600 --> 00:06:11.040
+va nous ouvrir ici une nouvelle fenêtre. Et à partir de là, on va cliquer tout simplement ici
+
+56
+00:06:11.040 --> 00:06:19.200
+sur passe. On va avoir encore une nouvelle fenêtre ici qui va s'ouvrir. Et à partir de là, nous allons
+
+57
+00:06:19.200 --> 00:06:25.760
+pouvoir renseigner en fait la ligne. Voilà comme ceci, sans le dernier anti-slash ici. On va pouvoir
+
+58
+00:06:25.760 --> 00:06:33.480
+cliquer sur ok. Donc on termine ici. Et normalement à partir de là, nous avons Windows qui est à la
+
+59
+00:06:33.480 --> 00:06:39.679
+bonne adresse dans son carnet. Donc dans son carnet ici. Donc le terminal a besoin ici d'être
+
+60
+00:06:39.679 --> 00:06:45.640
+redémarré pour s'en rendre compte. Donc on va fermer ici Windows PowerShell tout simplement.
+
+61
+00:06:45.640 --> 00:06:58.720
+Et on va le rouvrir. Voilà comme ceci. Et on va simplement maintenant taper load. Et là donc il
+
+62
+00:06:58.720 --> 00:07:04.040
+nous demande l'autorisation pour accéder au dossier. Donc moi je clique sur oui. Et nous
+
+63
+00:07:04.040 --> 00:07:11.320
+voilà maintenant dans Cloud depuis notre terminal ici PowerShell. Donc on en a terminé maintenant
+
+64
+00:07:11.320 --> 00:07:15.799
+avec les installations techniques. Dans la prochaine leçon, nous allons enfin passer à la partie
+
+65
+00:07:15.799 --> 00:07:23.160
+pratique. On va générer notre projet de A à Z. Et on va commencer justement à discuter ici avec
+
+66
+00:07:23.200 --> 00:07:29.760
+CloudCode pour construire notre application. Donc on se retrouve tout de suite. Alors à partir de
+
+67
+00:07:29.760 --> 00:07:35.320
+cette vidéo, nous allons voir ensemble la puissance justement de CloudCode pour créer
+
+68
+00:07:35.320 --> 00:07:42.399
+notre application de A à Z. Donc nous allons poser les fondations de notre application. J'ai devant
+
+69
+00:07:42.399 --> 00:07:50.000
+moi ici notre terminal PowerShell. J'ai ouvert ici PowerShell en appelant tout simplement la
+
+70
+00:07:50.000 --> 00:08:00.920
+commande Cloud. Donc je vous laisse ici appeler Cloud pour avoir ici ce terminal ouvert. Et on va
+
+71
+00:08:00.920 --> 00:08:05.559
+avoir maintenant besoin d'ouvrir aussi Visual Studio Code. Donc je vous ai fait installer
+
+72
+00:08:05.559 --> 00:08:12.239
+auparavant. Je vous laisse l'ouvrir aussi. Et donc maintenant que nous avons aussi Visual Studio
+
+73
+00:08:12.239 --> 00:08:16.920
+Code d'ouvert, nous allons pouvoir donner l'ordre ici à notre ordinateur de créer la structure de
+
+74
+00:08:16.920 --> 00:08:22.119
+notre projet. Donc là vous allez me demander pourquoi ne pas demander à CloudCode de le
+
+75
+00:08:22.119 --> 00:08:25.640
+faire directement sans passer par Visual Studio Code.
+

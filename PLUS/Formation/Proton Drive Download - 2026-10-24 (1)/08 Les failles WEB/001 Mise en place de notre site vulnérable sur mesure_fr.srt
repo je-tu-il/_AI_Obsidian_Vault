@@ -1,0 +1,760 @@
+1
+00:00:00,000 --> 00:00:05,000
+Dans cette nouvelle section, nous allons faire pas mal de pratiques et pour cela, nous allons commencer
+
+2
+00:00:05,000 --> 00:00:12,000
+par installer un site web volontairement vulnérable et spécialement conçu pour ce cours afin de tester
+
+3
+00:00:12,000 --> 00:00:15,000
+les différentes failles web que nous allons voir par la suite.
+
+4
+00:00:15,000 --> 00:00:19,000
+Là, vous allez me dire mais pourquoi est ce qu'on installe un site vulnérable sur une machine Kali
+
+5
+00:00:19,000 --> 00:00:20,000
+qui est supposée être attaquante?
+
+6
+00:00:21,000 --> 00:00:26,000
+C'est purement dans le but de nous faciliter la tâche parce qu'en temps normal, on devrait l'installer
+
+7
+00:00:26,000 --> 00:00:29,000
+sur méta portable pour vraiment garder les choses bien séparées.
+
+8
+00:00:29,000 --> 00:00:31,000
+Mais c'est très fastidieux.
+
+9
+00:00:31,000 --> 00:00:33,000
+Sur le méta portable, on n'a pas d'interface.
+
+10
+00:00:33,000 --> 00:00:38,000
+Et puis là, ça me permet vraiment d'être beaucoup plus fluide et beaucoup plus efficace dans les explications
+
+11
+00:00:38,000 --> 00:00:42,000
+et de vous apprendre comment ça fonctionne, tout en pouvant ensuite tout à fait le mettre en place.
+
+12
+00:00:42,000 --> 00:00:46,000
+Se mettre sous la table de la même manière et même si vous voulez sur la machine Windows dix.
+
+13
+00:00:46,000 --> 00:00:47,000
+Vulnérable.
+
+14
+00:00:47,000 --> 00:00:49,000
+Je referme donc la parenthèse ici.
+
+15
+00:00:49,000 --> 00:00:50,000
+On va le faire sur Kali exceptionnellement.
+
+16
+00:00:51,000 --> 00:00:54,000
+Vous devriez donc avoir un fichier site vulnérable.
+
+17
+00:00:54,000 --> 00:01:00,000
+ZIP en ressources additionnelles à cette vidéo que vous devriez ensuite ouvrir de la façon suivante
+
+18
+00:01:00,000 --> 00:01:04,000
+et on va commencer par cliquer sur extraire pour l'extraire.
+
+19
+00:01:04,000 --> 00:01:06,000
+Par exemple sur le bureau desktop.
+
+20
+00:01:06,000 --> 00:01:11,000
+Ici, si vous ne trouvez pas, vous pouvez vous rendre dans l'arborescence ou en cliquant directement
+
+21
+00:01:11,000 --> 00:01:12,000
+ici sur les icônes.
+
+22
+00:01:12,000 --> 00:01:14,000
+Faites ensuite Extraire puis quitter.
+
+23
+00:01:15,000 --> 00:01:18,000
+Vous voyez que les fichiers sont directement extraits ici sur le bureau.
+
+24
+00:01:18,000 --> 00:01:21,000
+On va ensuite les placer à la racine du site web.
+
+25
+00:01:21,000 --> 00:01:27,000
+Par défaut, Kali est livré par un serveur Web qui s'appelle Apache et qui contient déjà un dossier
+
+26
+00:01:27,000 --> 00:01:28,000
+pré préenregistré.
+
+27
+00:01:28,000 --> 00:01:31,000
+Si vous voulez, on peut ici aller dans ouvrir le dossier.
+
+28
+00:01:31,000 --> 00:01:33,000
+On peut se rendre dans système de fichiers.
+
+29
+00:01:33,000 --> 00:01:37,000
+On peut aller dans slash var slash ww html.
+
+30
+00:01:37,000 --> 00:01:42,000
+Et là, vous voyez qu'on se trouve dans cette fameuse racine du site qui est déjà créé par défaut.
+
+31
+00:01:42,000 --> 00:01:44,000
+Pour nous, ça, c'est vraiment un standard du web.
+
+32
+00:01:44,000 --> 00:01:48,000
+La plupart des sites web ont une architecture comme ceux ci sous Linux.
+
+33
+00:01:48,000 --> 00:01:51,000
+Vous voyez d'ailleurs le fichier index html par défaut.
+
+34
+00:01:52,000 --> 00:01:56,000
+Eh bien ça, ça tombe très bien parce que nous, on va utiliser cette architecture, cette arborescence
+
+35
+00:01:56,000 --> 00:01:59,000
+pour y placer notre site volontairement vulnérable.
+
+36
+00:01:59,000 --> 00:02:02,000
+Alors là, vous allez me dire la façon la plus simple, ça serait de faire un glisser déposer dessus.
+
+37
+00:02:02,000 --> 00:02:07,000
+Le problème, c'est que dans les nouvelles versions de Cali, on n'a plus les droits d'administrateur
+
+38
+00:02:07,000 --> 00:02:10,000
+par défaut et donc il va falloir avoir ces droits avant de commencer.
+
+39
+00:02:11,000 --> 00:02:16,000
+Et pour faire cela, eh bien je vais justement profiter d'utiliser le terminal avec donc les lignes
+
+40
+00:02:16,000 --> 00:02:19,000
+de commande pour pouvoir un petit peu pratiquer de ce côté.
+
+41
+00:02:19,000 --> 00:02:21,000
+Alors je vais mettre ceci comme ça à côté.
+
+42
+00:02:21,000 --> 00:02:23,000
+Et ce qu'on va commencer par faire.
+
+43
+00:02:23,000 --> 00:02:26,000
+On va taper sudo pour justement obtenir les droits d'administrateur.
+
+44
+00:02:26,000 --> 00:02:29,000
+Et on va le dire, on va aller taper la commande MK.
+
+45
+00:02:29,000 --> 00:02:31,000
+Dire Make directory.
+
+46
+00:02:31,000 --> 00:02:34,000
+On veut faire un répertoire et là on va devoir le dire.
+
+47
+00:02:34,000 --> 00:02:35,000
+Ou est ce qu'on veut le faire?
+
+48
+00:02:35,000 --> 00:02:38,000
+Donc on va dire c'est Hvar, c'est ce qu'on avait vu avant.
+
+49
+00:02:38,000 --> 00:02:44,000
+WW on peut faire tab pour auto complétion html et on va créer un dossier qu'on va appeler démo.
+
+50
+00:02:44,000 --> 00:02:46,000
+Alors pourquoi je l'appelle démo?
+
+51
+00:02:46,000 --> 00:02:47,000
+Donc là déjà je vais donner.
+
+52
+00:02:47,000 --> 00:02:49,000
+Je ne vois pas ce qu'a dit pourquoi je l'appelle démo.
+
+53
+00:02:49,000 --> 00:02:54,000
+C'est simplement pour des raisons historiques et j'ai envie de dire parce que le cours a été fait sur
+
+54
+00:02:54,000 --> 00:02:59,000
+plusieurs années et au début j'avais fait un dossier démo pour justement mettre le site vulnérable dans
+
+55
+00:02:59,000 --> 00:03:05,000
+un seul dossier avec tous nos fichiers, en les séparant de ce qu'il y aurait éventuellement déjà ou
+
+56
+00:03:05,000 --> 00:03:06,000
+ensuite à la racine du site.
+
+57
+00:03:07,000 --> 00:03:09,000
+Donc voilà pourquoi on fait un dossier démo très bien.
+
+58
+00:03:09,000 --> 00:03:11,000
+Le dossier est donc fait.
+
+59
+00:03:11,000 --> 00:03:14,000
+On va à présent pouvoir déplacer tous ces fichiers dans notre dossier démo.
+
+60
+00:03:15,000 --> 00:03:18,000
+On tape donc sudo mv pour move.
+
+61
+00:03:18,000 --> 00:03:23,000
+On veut déplacer ces différents éléments alors qu'avant de faire ça on va peut être faire comme ceci.
+
+62
+00:03:23,000 --> 00:03:26,000
+On va faire cd, desktop ou bureau ou peu importe.
+
+63
+00:03:26,000 --> 00:03:30,000
+Là ou vous avez placé ces fichiers, vous pouvez voir si vous êtes dans le bon dossier, alors j'ai
+
+64
+00:03:30,000 --> 00:03:31,000
+la commande ls.
+
+65
+00:03:31,000 --> 00:03:38,000
+Vous voyez, on liste bel et bien ces fichiers là et donc on va faire sudo mv et là on va on va les
+
+66
+00:03:38,000 --> 00:03:42,000
+donner un par un admin et spaces, on a A7, on a image.
+
+67
+00:03:42,000 --> 00:03:46,000
+Sur ces trois dossiers, on a ensuite articles le fichier eide txt.
+
+68
+00:03:46,000 --> 00:03:47,000
+On en a pas besoin.
+
+69
+00:03:47,000 --> 00:03:48,000
+J'ai voulu montrer dans un instant.
+
+70
+00:03:48,000 --> 00:03:49,000
+On a ensuite des mots.
+
+71
+00:03:49,000 --> 00:03:53,000
+Celui là, on peut aussi le mettre galerie et index.
+
+72
+00:03:53,000 --> 00:03:57,000
+Donc si je ne me trompe pas, on a le compte et le dernier espace on va mettre le dossier de destination
+
+73
+00:03:57,000 --> 00:04:01,000
+qui est pour appelle notre html demo.
+
+74
+00:04:02,000 --> 00:04:06,000
+Je tape entrée et puis vous voyez qu'ils ont tous été transportés dans le bon dossier.
+
+75
+00:04:07,000 --> 00:04:11,000
+C'est là que j'ouvre le fichier ED que je vous fournis pour tous.
+
+76
+00:04:11,000 --> 00:04:16,000
+Tout simplement avoir les commandes sous la main et pour éviter de devoir tout taper tout en ayant vraiment
+
+77
+00:04:16,000 --> 00:04:17,000
+l'aide sous les yeux.
+
+78
+00:04:17,000 --> 00:04:24,000
+Ce qu'on va commencer par faire, c'est donner les bons droits et les bons propriétaires à ces divers
+
+79
+00:04:24,000 --> 00:04:30,000
+fichiers parce que le site risque de ne pas fonctionner par défaut en fonction des droits des fichiers.
+
+80
+00:04:30,000 --> 00:04:32,000
+Rappelez vous ces fameux droits administrateur.
+
+81
+00:04:32,000 --> 00:04:34,000
+On peut le faire en fait cette fois ci.
+
+82
+00:04:34,000 --> 00:04:41,000
+Cd slash var ww html pour nous rendre même démo d'ailleurs pour nous rendre dans le dossier en question.
+
+83
+00:04:41,000 --> 00:04:44,000
+Donc si je refais ls, je suis bel et bien ici.
+
+84
+00:04:45,000 --> 00:04:52,000
+Si je fais ls espaces tirés à l et bien je peux voir les droits qui sont ici et les propriétaires de
+
+85
+00:04:52,000 --> 00:04:53,000
+tous mes fichiers.
+
+86
+00:04:53,000 --> 00:04:55,000
+Vous voyez que le propriétaire par défaut c'est Khali.
+
+87
+00:04:56,000 --> 00:05:00,000
+Du groupe Kali et les droits sont ici avec des RW, XR et cetera.
+
+88
+00:05:00,000 --> 00:05:02,000
+Le dey veut dire que c'est un dossier tout simplement.
+
+89
+00:05:02,000 --> 00:05:03,000
+Vous voyez, c'est les fichiers en bleu.
+
+90
+00:05:04,000 --> 00:05:10,000
+Le R, c'est les droits de lecture rw, les droits d'écriture X, les droits d'exécution.
+
+91
+00:05:11,000 --> 00:05:12,000
+Et vous avez en fait trois groupes comme ceux ci.
+
+92
+00:05:12,000 --> 00:05:17,000
+Vous en avez un là, vous en avez un là avec ici les droits d'écriture qui manquent, il y a un tiret
+
+93
+00:05:17,000 --> 00:05:20,000
+et ici il y a que droits d'écriture qui manque.
+
+94
+00:05:20,000 --> 00:05:24,000
+Ça, ça veut dire les droits de l'utilisateur, donc de Kali ici.
+
+95
+00:05:24,000 --> 00:05:30,000
+Ensuite les droits du groupe qui est aussi un groupe appelé Kali et enfin les autres.
+
+96
+00:05:31,000 --> 00:05:36,000
+Donc en théorie, ici, les autres pourront seulement lire le fichier mais ne pourront pas écrire ou
+
+97
+00:05:36,000 --> 00:05:38,000
+ne pourront pas les exécuter.
+
+98
+00:05:38,000 --> 00:05:43,000
+Ça c'est pas un gros souci, mais on va changer quand même le groupe parce que par défaut, le serveur
+
+99
+00:05:43,000 --> 00:05:50,000
+web installé sous Kali a un utilisateur particulier et un groupe particulier qui s'appelle WW Tiret
+
+100
+00:05:50,000 --> 00:05:50,000
+data.
+
+101
+00:05:50,000 --> 00:05:53,000
+Alors ce qu'on va commencer par faire, c'est justement qu'on va taper ses commandes.
+
+102
+00:05:53,000 --> 00:05:56,000
+A cela près qu'on ne va pas oublier de mettre sudo devant.
+
+103
+00:05:56,000 --> 00:05:58,000
+Ensuite je vais la coller coller la sélection.
+
+104
+00:05:58,000 --> 00:06:02,000
+Voila ch chmod r tirets R755.
+
+105
+00:06:02,000 --> 00:06:06,000
+Ça va nous permettre de mettre tout le dossier des mots de façon récursive.
+
+106
+00:06:06,000 --> 00:06:09,000
+R Avec des droits sept, cinq, cinq.
+
+107
+00:06:09,000 --> 00:06:13,000
+Donc on va changer ces différents paramètres en mettant des liens.
+
+108
+00:06:13,000 --> 00:06:20,000
+Si je remonte ici, on ajoute en fait les droits d'exécution à tout le groupe et à tous les autres.
+
+109
+00:06:21,000 --> 00:06:22,000
+Ça ne va pas forcément changer grand chose.
+
+110
+00:06:23,000 --> 00:06:25,000
+Tout dépend en fait de ce qu'on souhaite faire.
+
+111
+00:06:25,000 --> 00:06:27,000
+Mais comme dit, c'est un standard des sites web.
+
+112
+00:06:27,000 --> 00:06:30,000
+Donc je préfère vous montrer comme ça toutes les commandes que l'on pourrait taper.
+
+113
+00:06:31,000 --> 00:06:35,000
+La deuxième commande c'est shown ch home qui change.
+
+114
+00:06:35,000 --> 00:06:40,000
+Omer, on va refaire sudo devant coller la sélection et on tape en entrée.
+
+115
+00:06:40,000 --> 00:06:41,000
+Si je refais ls tirer a l?
+
+116
+00:06:41,000 --> 00:06:47,000
+Vous voyez que cette fois ci j'ai changé le propriétaire de façon récursive et j'ai dit que je veux
+
+117
+00:06:48,000 --> 00:06:50,000
+l'utilisateur w w tirer.
+
+118
+00:06:50,000 --> 00:06:51,000
+Data et également le même groupe.
+
+119
+00:06:52,000 --> 00:06:56,000
+Voilà donc les modifications faites et du coup, cela s'appliquera par rapport à ça.
+
+120
+00:06:56,000 --> 00:06:59,000
+C'est à dire que notre serveur web pourra lire, écrire, exécuter.
+
+121
+00:06:59,000 --> 00:07:04,000
+Et puis son groupe également pourra lire et exécuter, tandis que les autres pourront faire la même
+
+122
+00:07:04,000 --> 00:07:04,000
+chose.
+
+123
+00:07:04,000 --> 00:07:09,000
+Comme ça, le site devrait fonctionner de façon stable, propre et simple.
+
+124
+00:07:09,000 --> 00:07:11,000
+Contrôlable pour nettoyer tout ça.
+
+125
+00:07:11,000 --> 00:07:15,000
+Et on va à présent lancer le service apache2 si jamais il n'est pas déjà lancé.
+
+126
+00:07:15,000 --> 00:07:16,000
+On refait sudo.
+
+127
+00:07:16,000 --> 00:07:21,000
+Service Apache deux et on dit start.
+
+128
+00:07:22,000 --> 00:07:23,000
+Si rien ne se passe, c'est que c'est bon.
+
+129
+00:07:23,000 --> 00:07:25,000
+Il est à présent lancé.
+
+130
+00:07:25,000 --> 00:07:27,000
+On va également lancer service.
+
+131
+00:07:27,000 --> 00:07:29,000
+Pardon, j'ai déjà oublié sudo.
+
+132
+00:07:29,000 --> 00:07:33,000
+Service MySQL start.
+
+133
+00:07:33,000 --> 00:07:35,000
+Alors je n'ai pas parlé de MySQL pour l'instant.
+
+134
+00:07:35,000 --> 00:07:36,000
+Voilà, il est lancé.
+
+135
+00:07:36,000 --> 00:07:37,000
+C'est déjà une bonne chose.
+
+136
+00:07:37,000 --> 00:07:43,000
+C'est parce qu'on a ici un fichier démo bdd sql que je vais par exemple pouvoir mettre ici.
+
+137
+00:07:43,000 --> 00:07:49,000
+Et vous voyez que c'est en fait une série d'instructions SQL qui va nous permettre de créer la base
+
+138
+00:07:49,000 --> 00:07:52,000
+de données du site web avec déjà des articles, des commentaires.
+
+139
+00:07:52,000 --> 00:07:53,000
+Préremplie.
+
+140
+00:07:53,000 --> 00:07:54,000
+Ce fichier là.
+
+141
+00:07:54,000 --> 00:07:59,000
+On va donc devoir l'importer dans MySQL pour le mettre en place.
+
+142
+00:07:59,000 --> 00:08:01,000
+Notre site vulnérable pour cela.
+
+143
+00:08:01,000 --> 00:08:04,000
+Eh bien, on arrive ici sur la création de la base de données.
+
+144
+00:08:05,000 --> 00:08:07,000
+On va donc commencer par se rendre dans MySQL.
+
+145
+00:08:07,000 --> 00:08:11,000
+On va faire sudo mysql entrer.
+
+146
+00:08:11,000 --> 00:08:15,000
+Et vous voyez qu'on arrive dans l'interface MySQL qui s'appelle également MariaDB.
+
+147
+00:08:15,000 --> 00:08:17,000
+Là, on va pouvoir créer notre base de données.
+
+148
+00:08:18,000 --> 00:08:20,000
+On va donc copier ceci en fait.
+
+149
+00:08:20,000 --> 00:08:21,000
+Create database.
+
+150
+00:08:21,000 --> 00:08:24,000
+Donc on crée une base de données qu'on appelle des mots BDD.
+
+151
+00:08:24,000 --> 00:08:27,000
+Gardez bien le même nom parce que ça va nous servir pour la suite.
+
+152
+00:08:28,000 --> 00:08:30,000
+On fait entrer et il nous dit OK, parfait.
+
+153
+00:08:30,000 --> 00:08:35,000
+On lui dit ensuite qu'on utilise cette nouvelle base de données avec EWS.
+
+154
+00:08:35,000 --> 00:08:38,000
+Il nous dit OK, ça a été changé pour son système.
+
+155
+00:08:38,000 --> 00:08:41,000
+Il a bien pris en compte qu'on va parler maintenant à cette base de données.
+
+156
+00:08:42,000 --> 00:08:43,000
+Là, je vous ai mis si besoin.
+
+157
+00:08:43,000 --> 00:08:47,000
+S'il y a des erreurs, vous pouvez utiliser ces commandes pour annuler les changements, et cetera.
+
+158
+00:08:47,000 --> 00:08:49,000
+Et là j'ai ou par contre je vais aussi vous le mettre.
+
+159
+00:08:50,000 --> 00:08:53,000
+On va à présent importer notre fichier qui se trouve donc ici.
+
+160
+00:08:53,000 --> 00:08:56,000
+On va l'importer directement dans notre base qu'on vient de créer.
+
+161
+00:08:56,000 --> 00:08:57,000
+On a pour cela source.
+
+162
+00:08:57,000 --> 00:09:01,000
+On prend le fichier source et on lui redonne son chemin.
+
+163
+00:09:01,000 --> 00:09:04,000
+Qui était vars ww html.
+
+164
+00:09:04,000 --> 00:09:09,000
+Démo et ensuite il s'appelait démo bdd, pw sql.
+
+165
+00:09:09,000 --> 00:09:10,000
+Et on n'oublie pas le point virgule.
+
+166
+00:09:10,000 --> 00:09:12,000
+À la fin on fait entrer.
+
+167
+00:09:12,000 --> 00:09:15,000
+Vous voyez qu'il nous dit ok, ok, ok, ça a été, ça a été pris en compte.
+
+168
+00:09:15,000 --> 00:09:17,000
+Si c'est comme ça, eh bien c'est parfait.
+
+169
+00:09:17,000 --> 00:09:18,000
+C'est que normalement, tout est bon.
+
+170
+00:09:29,000 --> 00:09:33,000
+On a pecci, il nous dit Bah c'est bon, au revoir, contrôle L.
+
+171
+00:09:33,000 --> 00:09:35,000
+On est à présent presque bon.
+
+172
+00:09:35,000 --> 00:09:38,000
+On n'a plus qu'à vérifier que le site fonctionne.
+
+173
+00:09:38,000 --> 00:09:42,000
+Je vous ai également dit ici que si jamais il y a un souci après le mot de passe est bien le mot de
+
+174
+00:09:42,000 --> 00:09:43,000
+passe que j'ai mis par défaut, c'est celui ci.
+
+175
+00:09:44,000 --> 00:09:46,000
+Pour l'instant, on va déjà vérifier si ça fonctionne.
+
+176
+00:09:46,000 --> 00:09:50,000
+On va dans Firefox, on va aller sur 127.
+
+177
+00:09:50,000 --> 00:09:54,000
+Pardon 127.0 point 0.1.
+
+178
+00:09:54,000 --> 00:10:00,000
+Encore un standard du web, ça veut dire on va sur notre site hébergé localement et là on arrive sur
+
+179
+00:10:00,000 --> 00:10:01,000
+la page apache2.
+
+180
+00:10:01,000 --> 00:10:03,000
+C'est très bien, mais c'est pas vraiment ce qu'on voulait.
+
+181
+00:10:04,000 --> 00:10:07,000
+Parce que regardez bien, on est arrivé ici sur ce fichier.
+
+182
+00:10:07,000 --> 00:10:08,000
+Index html.
+
+183
+00:10:08,000 --> 00:10:12,000
+Si je le met ici bien regardé, c'est exactement le même ici.
+
+184
+00:10:13,000 --> 00:10:14,000
+Alors du coup, qu'est ce qu'on va faire?
+
+185
+00:10:14,000 --> 00:10:19,000
+On va tout simplement se rendre dans le dossier des mots en faisant comme si, comme ceux ci, des mots.
+
+186
+00:10:19,000 --> 00:10:25,000
+Et nous voilà sur le site vulnérable qui est a priori installé avec succès car on a aucune erreur et
+
+187
+00:10:25,000 --> 00:10:27,000
+on arrive à voir tout correctement.
+
+188
+00:10:27,000 --> 00:10:30,000
+Si vous êtes arrivés là, c'est parfait, c'est que ça fonctionne.
+
+189
+00:10:30,000 --> 00:10:35,000
+Si jamais vous avez des erreurs, des soucis ou bien mettez un commentaire sous la vidéo et puis je
+
+190
+00:10:35,000 --> 00:10:37,000
+viendrai vous aider avec plaisir.
+

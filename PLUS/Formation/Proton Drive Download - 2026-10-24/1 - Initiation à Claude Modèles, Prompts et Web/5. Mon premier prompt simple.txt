@@ -1,0 +1,112 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 5. Mon premier prompt simple.mp4
+# Généré le : 2026-10-26 16:05:42 via Faster-Whisper (base)
+# Durée audio : 10:16 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:06] Alors petit tour d'interface, on va retrouver quoi ? On va retrouver.
+[00:06 -> 00:11] Ce que je vais faire, ça peut être intéressant, c'est que je le vais le mettre directement aussi ici.
+[00:11 -> 00:14] Hop, regardez ouverte.
+[00:14 -> 00:20] Seulement ça, je vais réduire ma fenêtre et je vais... Alors là ça va super.
+[00:20 -> 00:22] Posez, c'est pas une bonne idée.
+[00:22 -> 00:25] C'est une bonne idée.
+[00:25 -> 00:29] Parfait, on la...
+[00:30 -> 00:32] Sauf si c'est trop petit, je vais voir.
+[00:32 -> 00:35] L'habitude de mettre les deux, mais bon, là je le masse temporairement.
+[00:35 -> 00:39] On retrouve les zones de l'écran, la zone de conversation classique.
+[00:39 -> 00:45] Donc la zone de conversation classique, eh bien, c'est là où vous allez entrer votre prompt.
+[00:45 -> 00:47] Voilà, simplement, écrez un message.
+[00:47 -> 00:53] Vous ouvrez, alors, Claude Aïe, vous a terrissé sur la zone classique.
+[00:53 -> 00:56] Donc sur l'interface, vous voyez en fait, c'est très simple quand on arrive dessus.
+[00:56 -> 01:00] On a juste ici une demande comme une barre de recherche.
+[01:00 -> 01:05] Claude ici, une demande de taper quelque chose.
+[01:05 -> 01:09] Le sélecteur de mode, juste en dessous, on l'a vu ou juste au-dessus de la saisie.
+[01:09 -> 01:10] Ça dépend.
+[01:10 -> 01:11] C'est juste en dessous.
+[01:11 -> 01:14] Vous choisissez votre modèle et vous le changez quand vous voulez.
+[01:14 -> 01:20] En plus du modèle, quelque chose dont je n'ai pas parlé parce que ce n'est pas quelque chose que je change souvent.
+[01:20 -> 01:22] C'est ici les fours.
+[01:22 -> 01:25] Donc les fours, moi je laisse tout le temps par des fois en élevé.
+[01:25 -> 01:27] Bon, après, vous pouvez mettre ce que vous voulez ici.
+[01:27 -> 01:29] Donc, en toute façon, la définition est là.
+[01:29 -> 01:33] Un éforc plus élevé signifie des réponses plus approfondies et ça va consommer plus.
+[01:33 -> 01:36] Moi, j'évite extra-max qui consomme énormément.
+[01:36 -> 01:39] Bon, si vous avez pas de limite du jet air, vous pouvez y aller.
+[01:39 -> 01:47] Historique à gauche, vous retrouvez tout l'historique de votre conversation et tout ce qui est trop bon ici.
+[01:47 -> 01:53] Déposez un fichier, on va le voir après pour notamment notre fichier CSV pour que Claude a lise et travaille dessus.
+[01:53 -> 01:56] Bon, c'est très simple.
+[01:56 -> 02:02] Ici, vous avez le petit plus et vous avez la petite trombone ajoutée des fichiers ou des photos.
+[02:02 -> 02:10] Toutes sortes de fichiers, toutes sortes de photos, un fichier JSON, un fichier CSV, un fichier Excel, un fichier PDF, un fichier Word, un fichier...
+[02:10 -> 02:15] Je ne sais pas tous les extensions qui existent, il y en a des centaines et même des photos ici.
+[02:15 -> 02:18] Et vous intégrez directement.
+[02:18 -> 02:20] Donc pareil, on va le voir ensuite.
+[02:21 -> 02:29] Les fonctions qui change tout, alors dans la présentation, donc on aura quelque chose d'éducie,
+[02:29 -> 02:37] notamment pour les artefacts, pour tout ce qui est stylé ici, avec notamment Claude, le fichier Claude MD pour régler le ton,
+[02:37 -> 02:40] en fait, des réponses que nous souhaitons avoir.
+[02:40 -> 02:47] Donc ce qu'il faut voir en tête, c'est que tout simplement au-delà du chat classique, on retrouve des artefacts.
+[02:47 -> 02:59] Hop, je reprends mon Claude ici, qui sont disponibles à gauche ici, petit bouton artefact et on va le retrouver ici juste après.
+[02:59 -> 03:09] Donc ce qu'on a d'autres ici, globalement, en fait, ce sont des choses qui existent aussi dans les autres outils d'un t-jeun certifitiel.
+[03:09 -> 03:17] Tout ce qui est recherche web, projet, hichier, style, historique, ce sont des choses qui existent dans les autres outils, ce sont des options classiques.
+[03:17 -> 03:23] La notion d'artéfact n'est pas forcément disponible dans tous les outils ou alors elle est disponible mais sous un autre nom.
+[03:23 -> 03:33] Donc ça, à voir selon l'outil, je n'ai pas forcément tous les noms selon l'outil et dans l'outil, globalement, comment ça se présente ici.
+[03:33 -> 03:38] Hop, on mette. Là, je n'ai pas besoin de forcément de tout mon écran pour vous présenter, en fait, vous avez juste à gauche ici.
+[03:38 -> 03:44] Une nouvelle discussion pour arriver sur l'interface classique. Vous retrouvez votre historique ici de toutes vos prôtes.
+[03:44 -> 03:49] Les projets ici, projet, en fait, il faut voir ça comme un dossier sur votre ordinateur tout simplement.
+[03:49 -> 03:57] Imaginez un dossier que vous crée sur votre ordinateur, vous y mettez des fichiers, des fichiers n'importe quoi dedans et en fait, voilà, faut le voir comme ça.
+[03:57 -> 04:02] On permet de regrouper des conversations dans un projet artéfact, on va le voir juste après.
+[04:02 -> 04:13] Personnaliser ici, ça va vous permettre notamment de donner des compétences à votre à vos agents, donc à votre vos agents donc qui vont utiliser Claude.
+[04:13 -> 04:22] Ici, la partie CUD, donc qui utilise la partie CLODCODE. Donc je l'ouvre.
+[04:22 -> 04:34] Alors, on a bien aujourd'hui une version disponible sur Vian Navigateur. Je vous déconseille pour ma part, en tout cas, pour l'expérience d'utiliser toujours Claude CUD via l'application.
+[04:34 -> 04:46] Pour plusieurs raisons, notamment parce qu'on va lui donner accès à des dossiers, on va lui demander d'écrire des choses dans des fichiers qui est directement en lien sur notre ordinateur.
+[04:46 -> 05:04] Voilà, donc je préfère moi utiliser directement l'application que d'utiliser le mode CLOD. Ici, on est, vous voyez ici, tout simplement, je clique dessus ou Claude s'exécute et en fait, en local, et bien, c'est bien indiqué, télécharger bureau uniquement.
+[05:04 -> 05:13] Et non, ce sera en cloud ici par défaut. Donc peu d'enterrer, je ne sais pas peut-être des personnes si vont préférer travailler ici via le cloud, c'est possible.
+[05:13 -> 05:20] Pour ma part, je trouve que c'est quand même plus intéressant. On va le voir après de travailler directement via l'application ordinateur. C'est super comme ça.
+[05:20 -> 05:29] Est-ce qu'on a d'autres ici? Claude CUD, et Claude Design, pareil, je vais avoir donc deux sessions dédiées à ces deux fonctionnalités pour pouvoir travailler directement dessus.
+[05:29 -> 05:36] Et globalement, on a fait un petit peu le tour de l'outil. Ici, on a obtenu un des applications et extensions.
+[05:36 -> 05:41] Il vous permet d'ajouter tout ce qui est compétence, tout simplement à votre outil.
+[05:41 -> 05:47] Et notamment, intégrer ici VisualCode, ça on va le faire aussi. On va intégrer aussi d'autres outils.
+[05:47 -> 05:56] Application mobile, ça on va pas le faire pour une bonne raison. C'est que je n'ai pas forcément d'application pour filmer mon téléphone portable, mais c'est tout simple.
+[05:56 -> 06:03] Je vous le dis en deux mots, vous téléchargez une application, comme si vous téléchargez une application classique et vous connectez à votre compte et vous le roler.
+[06:03 -> 06:09] Il n'y a rien de faire de plus et vous retrouvez votre discussion.
+[06:09 -> 06:21] L'avantage par contre, je le dis ici parce qu'on ne va pas le faire. L'avantage d'utiliser la version mobile, c'est notamment pour Claude CUD, vous allez pouvoir, et ça c'est génial.
+[06:21 -> 06:35] Laissez votre ordinateur allumé avec Claude CUD d'allumer, demandez des instructions depuis votre téléphone et il va tourner sur votre ordinateur et faire les modifications directement dans les fichiers, par exemple d'une application que vous avez sur votre ordinateur.
+[06:35 -> 06:39] Ça c'est très puissant.
+[06:39 -> 06:50] Je pense qu'on a fait ici le tour un peu de l'interface. Qu'est-ce que j'ai mis ici sinon, confidentialité à régler dès le départ, donc des choses ici plus de bon sens.
+[06:50 -> 07:00] Là, je l'ai mis pour un usage notamment soumis à tout ce qui est énorme, RGPD, européenne, strict, pour ceux qui travaillent dans la santé, banque, etc.
+[07:00 -> 07:09] Attention, si vous mettez vos données, parce qu'on sait pas trop en fait dans les conditions d'utilisation d'entropique, et ce qu'ils en font après.
+[07:09 -> 07:14] Attention, si vous mettez des données privées de certaines personnes dans l'outil.
+[07:14 -> 07:25] En cas de doute, ne mettez pas la donnée, je le remets ici. Dans le détail, petit paramètre, si vous souhaitez régler ici, je l'ai mis.
+[07:25 -> 07:30] Donc un réglage, j'ai terminé si vous échange, pour servir à améliorer les modèles de Claude.
+[07:30 -> 07:38] Voilà, directement, vous pouvez le faire. Paramètre ici, alors je reviens, hop, paramètre, confidentialité.
+[07:38 -> 07:44] Vous avez ici contribué à améliorer nos modèles, dire. Autoriser l'utilisation de vos conversations et sessions de programmation.
+[07:44 -> 07:46] Voilà, ça c'est selon vous.
+[07:46 -> 07:53] Si vous ne souhaitez pas que d'entropique utilise ensuite vos données pour s'automéliorer, vous le décochez.
+[07:53 -> 07:58] A beaucoup de personnes ne savent pas ces options, c'est vraiment paramétré à configurer dès le départ.
+[07:58 -> 08:03] Ici, vous avez des appartés, surtout ce qui est comment nous utilisons vos données, comment nous protégeons nos données.
+[08:03 -> 08:06] Bon, un peu de blabla ici, parce qu'on ne sait pas trop encore.
+[08:06 -> 08:11] Ça reste assez vague, tout ça. On ne sait pas trop comment ils s'en servent concrètement.
+[08:11 -> 08:18] Est-ce qu'on ne leur donne pas justement de la mine d'or au niveau de nez, quoi, tout simplement.
+[08:18 -> 08:22] Donc je l'ai mis ici, éviter de coller des données sensibles, bien entendu.
+[08:22 -> 08:28] Pour les équipes plantimes, les off-tim, les entreprises garantissent que le conversation ne serve pas à entraîner les modèles.
+[08:28 -> 08:36] Voilà. Le premier projet, alors on peut le faire directement.
+[08:37 -> 08:44] L'idée d'un projet, voilà, c'est vraiment de transformer ici, Claude, en assistant des données à un sujet bien particulier.
+[08:44 -> 08:49] La démarche là, nouveau projet, on renomme, par exemple, communication d'entreprises.
+[08:49 -> 08:56] On lui donne les consignes et ensuite, on ouvre une conversation dans ce projet, on teste, et normalement.
+[08:56 -> 09:03] Normalement, ou c'est sûr, Claude va appliquer nos consignes sans que nous nous répétons.
+[09:03 -> 09:07] Alors, je vais reprendre ici mon petit prompt.
+[09:07 -> 09:15] Alors, projet UP, donc ici à gauche, vous cliquez sur projet, vous cliquez sur nouveau projet, sur quoi travaillez-nous.
+[09:15 -> 09:21] Là, j'ai mis quoi, j'ai mis communication, je ne me souviens plus de mon entreprise.
+[09:21 -> 09:30] Là, je colle mon petit prompt, vous mettez ce que vous voulez, on vous pouvez tester ce que vous voulez, créer un projet.
+[09:30 -> 09:36] Et à partir de là, tout ce que nous allons lui demander, il a gardé en tête et bien les instructions de départ.
+[09:36 -> 09:40] Voilà, vous voyez ici, tu es mon asistante communication, répond toujours en français.
+[09:40 -> 09:45] Et là, en fait, vous allez pouvoir retrouver directement le fil de vos discussions dédiées à ce projet,
+[09:45 -> 09:48] et bien, dans le projet que vous avez créé.
+[09:48 -> 09:59] Donc, ça, c'est utile lorsque vous souhaitez notamment travailler de manière, on va dire, organisé.
+[09:59 -> 10:02] Imaginons, vous avez différents projets en cours en entreprise.
+[10:02 -> 10:04] Là, vous ne souhaitez pas mélanger toutes les discussions.
+[10:04 -> 10:08] Vous voulez agrouper bien dans un seul endroit avec des instructions de départ bien précises.
+[10:08 -> 10:15] Et c'est comme ça que je vous conseille justement d'utiliser dans un premier temps tout ce qui est projet.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors petit tour d'interface, on va retrouver quoi ? On va retrouver. Ce que je vais faire, ça peut être intéressant, c'est que je le vais le mettre directement aussi ici. Hop, regardez ouverte. Seulement ça, je vais réduire ma fenêtre et je vais... Alors là ça va super. Posez, c'est pas une bonne idée. C'est une bonne idée. Parfait, on la... Sauf si c'est trop petit, je vais voir. L'habitude de mettre les deux, mais bon, là je le masse temporairement. On retrouve les zones de l'écran, la zone de conversation classique. Donc la zone de conversation classique, eh bien, c'est là où vous allez entrer votre prompt. Voilà, simplement, écrez un message. Vous ouvrez, alors, Claude Aïe, vous a terrissé sur la zone classique. Donc sur l'interface, vous voyez en fait, c'est très simple quand on arrive dessus. On a juste ici une demande comme une barre de recherche. Claude ici, une demande de taper quelque chose. Le sélecteur de mode, juste en dessous, on l'a vu ou juste au-dessus de la saisie. Ça dépend. C'est juste en dessous. Vous choisissez votre modèle et vous le changez quand vous voulez. En plus du modèle, quelque chose dont je n'ai pas parlé parce que ce n'est pas quelque chose que je change souvent. C'est ici les fours. Donc les fours, moi je laisse tout le temps par des fois en élevé. Bon, après, vous pouvez mettre ce que vous voulez ici. Donc, en toute façon, la définition est là. Un éforc plus élevé signifie des réponses plus approfondies et ça va consommer plus. Moi, j'évite extra-max qui consomme énormément. Bon, si vous avez pas de limite du jet air, vous pouvez y aller. Historique à gauche, vous retrouvez tout l'historique de votre conversation et tout ce qui est trop bon ici. Déposez un fichier, on va le voir après pour notamment notre fichier CSV pour que Claude a lise et travaille dessus. Bon, c'est très simple. Ici, vous avez le petit plus et vous avez la petite trombone ajoutée des fichiers ou des photos. Toutes sortes de fichiers, toutes sortes de photos, un fichier JSON, un fichier CSV, un fichier Excel, un fichier PDF, un fichier Word, un fichier... Je ne sais pas tous les extensions qui existent, il y en a des centaines et même des photos ici. Et vous intégrez directement. Donc pareil, on va le voir ensuite. Les fonctions qui change tout, alors dans la présentation, donc on aura quelque chose d'éducie, notamment pour les artefacts, pour tout ce qui est stylé ici, avec notamment Claude, le fichier Claude MD pour régler le ton, en fait, des réponses que nous souhaitons avoir. Donc ce qu'il faut voir en tête, c'est que tout simplement au-delà du chat classique, on retrouve des artefacts. Hop, je reprends mon Claude ici, qui sont disponibles à gauche ici, petit bouton artefact et on va le retrouver ici juste après. Donc ce qu'on a d'autres ici, globalement, en fait, ce sont des choses qui existent aussi dans les autres outils d'un t-jeun certifitiel. Tout ce qui est recherche web, projet, hichier, style, historique, ce sont des choses qui existent dans les autres outils, ce sont des options classiques. La notion d'artéfact n'est pas forcément disponible dans tous les outils ou alors elle est disponible mais sous un autre nom. Donc ça, à voir selon l'outil, je n'ai pas forcément tous les noms selon l'outil et dans l'outil, globalement, comment ça se présente ici. Hop, on mette. Là, je n'ai pas besoin de forcément de tout mon écran pour vous présenter, en fait, vous avez juste à gauche ici. Une nouvelle discussion pour arriver sur l'interface classique. Vous retrouvez votre historique ici de toutes vos prôtes. Les projets ici, projet, en fait, il faut voir ça comme un dossier sur votre ordinateur tout simplement. Imaginez un dossier que vous crée sur votre ordinateur, vous y mettez des fichiers, des fichiers n'importe quoi dedans et en fait, voilà, faut le voir comme ça. On permet de regrouper des conversations dans un projet artéfact, on va le voir juste après. Personnaliser ici, ça va vous permettre notamment de donner des compétences à votre à vos agents, donc à votre vos agents donc qui vont utiliser Claude. Ici, la partie CUD, donc qui utilise la partie CLODCODE. Donc je l'ouvre. Alors, on a bien aujourd'hui une version disponible sur Vian Navigateur. Je vous déconseille pour ma part, en tout cas, pour l'expérience d'utiliser toujours Claude CUD via l'application. Pour plusieurs raisons, notamment parce qu'on va lui donner accès à des dossiers, on va lui demander d'écrire des choses dans des fichiers qui est directement en lien sur notre ordinateur. Voilà, donc je préfère moi utiliser directement l'application que d'utiliser le mode CLOD. Ici, on est, vous voyez ici, tout simplement, je clique dessus ou Claude s'exécute et en fait, en local, et bien, c'est bien indiqué, télécharger bureau uniquement. Et non, ce sera en cloud ici par défaut. Donc peu d'enterrer, je ne sais pas peut-être des personnes si vont préférer travailler ici via le cloud, c'est possible. Pour ma part, je trouve que c'est quand même plus intéressant. On va le voir après de travailler directement via l'application ordinateur. C'est super comme ça. Est-ce qu'on a d'autres ici? Claude CUD, et Claude Design, pareil, je vais avoir donc deux sessions dédiées à ces deux fonctionnalités pour pouvoir travailler directement dessus. Et globalement, on a fait un petit peu le tour de l'outil. Ici, on a obtenu un des applications et extensions. Il vous permet d'ajouter tout ce qui est compétence, tout simplement à votre outil. Et notamment, intégrer ici VisualCode, ça on va le faire aussi. On va intégrer aussi d'autres outils. Application mobile, ça on va pas le faire pour une bonne raison. C'est que je n'ai pas forcément d'application pour filmer mon téléphone portable, mais c'est tout simple. Je vous le dis en deux mots, vous téléchargez une application, comme si vous téléchargez une application classique et vous connectez à votre compte et vous le roler. Il n'y a rien de faire de plus et vous retrouvez votre discussion. L'avantage par contre, je le dis ici parce qu'on ne va pas le faire. L'avantage d'utiliser la version mobile, c'est notamment pour Claude CUD, vous allez pouvoir, et ça c'est génial. Laissez votre ordinateur allumé avec Claude CUD d'allumer, demandez des instructions depuis votre téléphone et il va tourner sur votre ordinateur et faire les modifications directement dans les fichiers, par exemple d'une application que vous avez sur votre ordinateur. Ça c'est très puissant. Je pense qu'on a fait ici le tour un peu de l'interface. Qu'est-ce que j'ai mis ici sinon, confidentialité à régler dès le départ, donc des choses ici plus de bon sens. Là, je l'ai mis pour un usage notamment soumis à tout ce qui est énorme, RGPD, européenne, strict, pour ceux qui travaillent dans la santé, banque, etc. Attention, si vous mettez vos données, parce qu'on sait pas trop en fait dans les conditions d'utilisation d'entropique, et ce qu'ils en font après. Attention, si vous mettez des données privées de certaines personnes dans l'outil. En cas de doute, ne mettez pas la donnée, je le remets ici. Dans le détail, petit paramètre, si vous souhaitez régler ici, je l'ai mis. Donc un réglage, j'ai terminé si vous échange, pour servir à améliorer les modèles de Claude. Voilà, directement, vous pouvez le faire. Paramètre ici, alors je reviens, hop, paramètre, confidentialité. Vous avez ici contribué à améliorer nos modèles, dire. Autoriser l'utilisation de vos conversations et sessions de programmation. Voilà, ça c'est selon vous. Si vous ne souhaitez pas que d'entropique utilise ensuite vos données pour s'automéliorer, vous le décochez. A beaucoup de personnes ne savent pas ces options, c'est vraiment paramétré à configurer dès le départ. Ici, vous avez des appartés, surtout ce qui est comment nous utilisons vos données, comment nous protégeons nos données. Bon, un peu de blabla ici, parce qu'on ne sait pas trop encore. Ça reste assez vague, tout ça. On ne sait pas trop comment ils s'en servent concrètement. Est-ce qu'on ne leur donne pas justement de la mine d'or au niveau de nez, quoi, tout simplement. Donc je l'ai mis ici, éviter de coller des données sensibles, bien entendu. Pour les équipes plantimes, les off-tim, les entreprises garantissent que le conversation ne serve pas à entraîner les modèles. Voilà. Le premier projet, alors on peut le faire directement. L'idée d'un projet, voilà, c'est vraiment de transformer ici, Claude, en assistant des données à un sujet bien particulier. La démarche là, nouveau projet, on renomme, par exemple, communication d'entreprises. On lui donne les consignes et ensuite, on ouvre une conversation dans ce projet, on teste, et normalement. Normalement, ou c'est sûr, Claude va appliquer nos consignes sans que nous nous répétons. Alors, je vais reprendre ici mon petit prompt. Alors, projet UP, donc ici à gauche, vous cliquez sur projet, vous cliquez sur nouveau projet, sur quoi travaillez-nous. Là, j'ai mis quoi, j'ai mis communication, je ne me souviens plus de mon entreprise. Là, je colle mon petit prompt, vous mettez ce que vous voulez, on vous pouvez tester ce que vous voulez, créer un projet. Et à partir de là, tout ce que nous allons lui demander, il a gardé en tête et bien les instructions de départ. Voilà, vous voyez ici, tu es mon asistante communication, répond toujours en français. Et là, en fait, vous allez pouvoir retrouver directement le fil de vos discussions dédiées à ce projet, et bien, dans le projet que vous avez créé. Donc, ça, c'est utile lorsque vous souhaitez notamment travailler de manière, on va dire, organisé. Imaginons, vous avez différents projets en cours en entreprise. Là, vous ne souhaitez pas mélanger toutes les discussions. Vous voulez agrouper bien dans un seul endroit avec des instructions de départ bien précises. Et c'est comme ça que je vous conseille justement d'utiliser dans un premier temps tout ce qui est projet.

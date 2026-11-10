@@ -1,0 +1,18 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 10. Accès à Claude Desktop pour Claude Code.mp4
+# Généré le : 2026-10-26 16:08:33 via Faster-Whisper (base)
+# Durée audio : 01:12 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:08] On va pouvoir installer aussi Claude, donc version Claude sur desktop, donc sur ordinateur pour avoir accès à Claude code.
+[00:08 -> 00:18] Donc pour se faire, vous allez vous rendre ici dans votre barre de recherche et on va taper ici Claude Desktop.
+[00:19 -> 00:28] On va prendre télécharger Claude, normalement on va tomber sur le bon lien et ici vous allez pouvoir télécharger pour Windows Claude justement.
+[00:28 -> 00:35] Et on va avoir accès à Claude Côte-Côte-Côte-Côte ici qui sont des modes avancés pour Claude.
+[00:35 -> 00:42] Donc je vous laisse ici télécharger ici Claude Desktop, Visual Studio Code et Node Gs.
+[00:42 -> 00:48] Et on va pouvoir ensuite travailler et se retrouver directement dans l'application ordinateur de Claude.
+[00:48 -> 00:56] Donc ce qu'il faut comprendre c'est que tout au long de cette formation sur Claude Côte, on va ouvrir le terminal directement à l'intérieur de Visual Studio Côte.
+[00:56 -> 01:09] Et pour cela, donc il va nous suffire de cliquer en fait sur l'onglet terminal en haut de notre écran, nouveau terminal et c'est ici qu'on va utiliser pour donc créer notre application.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+On va pouvoir installer aussi Claude, donc version Claude sur desktop, donc sur ordinateur pour avoir accès à Claude code. Donc pour se faire, vous allez vous rendre ici dans votre barre de recherche et on va taper ici Claude Desktop. On va prendre télécharger Claude, normalement on va tomber sur le bon lien et ici vous allez pouvoir télécharger pour Windows Claude justement. Et on va avoir accès à Claude Côte-Côte-Côte-Côte ici qui sont des modes avancés pour Claude. Donc je vous laisse ici télécharger ici Claude Desktop, Visual Studio Code et Node Gs. Et on va pouvoir ensuite travailler et se retrouver directement dans l'application ordinateur de Claude. Donc ce qu'il faut comprendre c'est que tout au long de cette formation sur Claude Côte, on va ouvrir le terminal directement à l'intérieur de Visual Studio Côte. Et pour cela, donc il va nous suffire de cliquer en fait sur l'onglet terminal en haut de notre écran, nouveau terminal et c'est ici qu'on va utiliser pour donc créer notre application.

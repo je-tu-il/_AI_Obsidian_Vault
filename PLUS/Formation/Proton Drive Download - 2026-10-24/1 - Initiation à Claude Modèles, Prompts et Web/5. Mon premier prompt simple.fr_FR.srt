@@ -1,0 +1,434 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.320
+Alors petit tour d'interface, on va retrouver quoi ? On va retrouver ce que je vais faire,
+
+2
+00:00:07.320 --> 00:00:12.000
+ça peut être intéressant, c'est que je vais le mettre directement aussi ici, hop,
+
+3
+00:00:12.000 --> 00:00:20.200
+je vais garder ouvert seulement ça, je vais réduire ma fenêtre et je vais, alors là ça
+
+4
+00:00:20.200 --> 00:00:25.319
+va super poser, non c'est pas une bonne idée, je suis à droite, je vais le mettre ici à droite,
+
+5
+00:00:25.319 --> 00:00:33.479
+non voilà à droite, parfait, on l'a, sauf si c'est trop petit, je vais voir, pas l'habitude de
+
+6
+00:00:33.479 --> 00:00:37.479
+mettre les deux mais bon, là je le masque temporairement, on retrouve les zones de
+
+7
+00:00:37.479 --> 00:00:42.439
+l'écran, la zone de conversation classique, donc la zone de conversation classique, et bien c'est
+
+8
+00:00:42.439 --> 00:00:49.560
+là où vous allez entrer votre prompt, voilà, simplement écrire un message, vous ouvrez alors
+
+9
+00:00:49.560 --> 00:00:54.959
+cloud AI, vous atterrissez sur la zone classique, donc sur l'interface vous voyez en fait c'est
+
+10
+00:00:54.959 --> 00:01:00.240
+très simple quand on arrive dessus, on a juste ici une demande comme une barre de recherche,
+
+11
+00:01:00.240 --> 00:01:06.680
+cloud ici qui nous demande de taper quelque chose, le sélecteur de mode juste en dessous,
+
+12
+00:01:06.680 --> 00:01:10.080
+on l'a vu, ou juste au dessus de la saisie, ça dépend, je crois que c'est juste en dessous,
+
+13
+00:01:10.080 --> 00:01:16.160
+vous choisissez votre modèle et vous le changez quand vous voulez, en plus du modèle, quelque
+
+14
+00:01:16.160 --> 00:01:21.440
+chose dont je n'ai pas parlé parce que c'est pas quelque chose que je change souvent, c'est ici,
+
+15
+00:01:21.440 --> 00:01:26.360
+l'effort, donc l'effort, moi je laisse tout le temps par défaut en élevé, bon après vous
+
+16
+00:01:26.360 --> 00:01:30.080
+pouvez mettre ce que vous voulez ici, de toute façon la définition est là, un effort plus élevé
+
+17
+00:01:30.080 --> 00:01:35.760
+signifie des réponses plus approfondies et ça va consommer plus, moi j'évite extra et max qui
+
+18
+00:01:35.760 --> 00:01:39.319
+consomment énormément, bon si vous n'avez pas de limites budgétaires, vous pouvez y aller.
+
+19
+00:01:39.319 --> 00:01:45.760
+Historique à gauche, vous retrouvez tout l'historique de vos conversations et tout ce
+
+20
+00:01:45.760 --> 00:01:51.040
+qui est trombone ici, hop, déposer un fichier, on va le voir après pour notamment notre fichier
+
+21
+00:01:51.120 --> 00:01:58.120
+csv pour que Claude lise et travaille dessus, en fait c'est très simple, ici vous avez le petit
+
+22
+00:01:58.120 --> 00:02:03.959
+plus et vous avez la petite trombone, ajouter des fichiers ou des photos, toutes sortes de fichiers,
+
+23
+00:02:03.959 --> 00:02:08.320
+toutes sortes de photos, un fichier json, un fichier csv, un fichier excel, un fichier pdf,
+
+24
+00:02:08.320 --> 00:02:12.919
+un fichier word, un fichier, bon je sais pas toutes les extensions qui existent, il y en a
+
+25
+00:02:12.919 --> 00:02:19.320
+des centaines, et même des photos ici et vous intégrer directement, donc pareil on va le voir
+
+26
+00:02:19.399 --> 00:02:29.160
+ensuite. Les fonctions qui changent tout, alors dans la présentation on aura quelque chose dédié
+
+27
+00:02:29.160 --> 00:02:34.119
+ici notamment pour les artefacts, pour tout ce qui est style ici avec notamment le fichier
+
+28
+00:02:34.119 --> 00:02:41.119
+claude md pour régler le ton des réponses que nous souhaitons avoir, donc ce qu'il faut avoir
+
+29
+00:02:41.119 --> 00:02:47.000
+en tête c'est que tout simplement au delà du chat classique on retrouve des artefacts,
+
+30
+00:02:47.720 --> 00:02:54.080
+les artefacts, hop je reprends mon claude ici, ils sont disponibles à gauche ici,
+
+31
+00:02:54.080 --> 00:02:59.240
+petit bouton artefacts et on va le retrouver ici juste après.
+
+32
+00:03:02.320 --> 00:03:07.880
+Donc ce qu'on a d'autre ici, globalement en fait ce sont des choses qui existent aussi dans les
+
+33
+00:03:07.880 --> 00:03:12.880
+autres outils d'intelligence artificielle, tout ce qui est recherche web, projet, fichiers, style,
+
+34
+00:03:12.880 --> 00:03:16.639
+historique, ça ce sont des choses qui existent dans les autres outils, ce sont des options
+
+35
+00:03:16.639 --> 00:03:20.199
+classiques. La notion d'artefact n'est pas forcément disponible dans tous les outils,
+
+36
+00:03:20.199 --> 00:03:25.720
+ou alors elle est disponible mais sous un autre nom, donc ça à voir selon l'outil,
+
+37
+00:03:25.720 --> 00:03:31.559
+j'ai pas forcément tous les noms selon l'outil, et dans l'outil globalement comment ça se présente
+
+38
+00:03:31.559 --> 00:03:37.839
+ici, là j'ai pas besoin forcément de tout mon écran pour vous présenter, en fait vous avez
+
+39
+00:03:37.839 --> 00:03:41.160
+juste à gauche ici, nouvelle discussion pour arriver sur l'interface classique,
+
+40
+00:03:41.160 --> 00:03:45.520
+vous retrouvez votre historique ici, de toutes vos promptes, les projets ici,
+
+41
+00:03:45.520 --> 00:03:50.360
+projet en fait il faut voir ça comme un dossier sur votre ordinateur tout simplement, imaginez
+
+42
+00:03:50.360 --> 00:03:55.360
+un dossier que vous créez sur votre ordinateur, vous y mettez des fichiers, des fichiers n'importe
+
+43
+00:03:55.360 --> 00:03:58.880
+quoi dedans, et en fait voilà faut le voir comme ça, ça vous permet de regrouper des
+
+44
+00:03:58.880 --> 00:04:04.160
+conversations dans un projet, artefact on va le voir juste après, personnaliser ici,
+
+45
+00:04:04.160 --> 00:04:09.839
+donc ça va vous permettre notamment de donner des compétences à vos agents,
+
+46
+00:04:09.839 --> 00:04:18.200
+donc à vos agents qui vont utiliser cloud, ici la partie code, donc qui utilise la partie
+
+47
+00:04:18.200 --> 00:04:26.559
+cloud code, donc je l'ouvre, alors on a bien aujourd'hui une version disponible sur via
+
+48
+00:04:26.559 --> 00:04:31.320
+navigateur, je vous déconseille pour ma part, en tout cas par expérience j'utilise toujours
+
+49
+00:04:31.440 --> 00:04:38.040
+cloud code via l'application, pour plusieurs raisons notamment parce qu'on va lui donner
+
+50
+00:04:38.040 --> 00:04:42.160
+accès à des dossiers, on va lui demander d'écrire des choses dans des fichiers qui
+
+51
+00:04:42.160 --> 00:04:50.480
+est directement en lien sur notre ordinateur, donc je préfère utiliser directement l'application
+
+52
+00:04:50.480 --> 00:04:56.640
+que d'utiliser en fait le mode cloud, ici on est, vous voyez ici, tout simplement je
+
+53
+00:04:56.640 --> 00:05:02.600
+clique dessus, ou cloud s'exécute, et en fait en local et bien c'est bien indiqué télécharger
+
+54
+00:05:02.600 --> 00:05:09.559
+bureau uniquement, sinon ce sera en cloud ici par défaut, donc peu d'intérêt, peut-être que des
+
+55
+00:05:09.559 --> 00:05:13.399
+personnes vont préférer travailler ici via le cloud, c'est possible, c'est possible, c'est
+
+56
+00:05:13.399 --> 00:05:16.720
+possible, pour ma part je trouve que c'est quand même plus intéressant, on va le voir après,
+
+57
+00:05:16.720 --> 00:05:20.720
+de travailler directement via l'application ordinateur, c'est super comme ça, qu'est ce
+
+58
+00:05:20.720 --> 00:05:25.239
+qu'on a d'autre ici, cloud co-work et cloud design, pareil je vais avoir donc deux sessions
+
+59
+00:05:25.239 --> 00:05:30.519
+dédiées à ces deux fonctionnalités pour pouvoir travailler directement dessus, et globalement on a
+
+60
+00:05:30.519 --> 00:05:36.239
+fait un petit peu le tour de l'outil, ici on a obtenir des applications et extensions qui
+
+61
+00:05:36.239 --> 00:05:41.000
+vous permettent en fait d'ajouter tout ce qui est compétences tout simplement à votre
+
+62
+00:05:41.000 --> 00:05:46.359
+outil, notamment intégrer ici visual code, ça on va le faire aussi, on va intégrer aussi d'autres
+
+63
+00:05:46.359 --> 00:05:52.160
+outils, application mobile ça on va pas le faire pour une bonne raison, c'est que je n'ai pas
+
+64
+00:05:52.160 --> 00:05:56.320
+forcément d'application moi pour filmer mon téléphone portable, mais c'est tout simple en
+
+65
+00:05:56.320 --> 00:06:00.359
+fait, là je vous le dis en deux mots, vous téléchargez une application comme si vous téléchargez
+
+66
+00:06:00.359 --> 00:06:04.399
+une application classique et vous connectez à votre compte et vous le reliez, voilà il n'y a
+
+67
+00:06:04.399 --> 00:06:08.720
+rien de faire, il n'y a rien besoin de faire de plus et vous retrouvez votre historique de discussion
+
+68
+00:06:08.720 --> 00:06:16.839
+etc. L'avantage par contre, je le dis ici parce qu'on va pas le faire, l'avantage d'utiliser la
+
+69
+00:06:16.839 --> 00:06:21.880
+version mobile c'est notamment pour cloud code, vous allez pouvoir, et ça c'est génial, laisser
+
+70
+00:06:22.079 --> 00:06:27.399
+votre ordinateur allumé avec cloud code d'allumer, demander des instructions depuis votre téléphone
+
+71
+00:06:27.399 --> 00:06:32.480
+et en fait il va tourner sur votre ordinateur et faire les modifications directement dans les
+
+72
+00:06:32.480 --> 00:06:36.640
+fichiers, par exemple d'une application que vous avez sur votre ordinateur, donc ça c'est très puissant.
+
+73
+00:06:38.760 --> 00:06:43.760
+Je pense qu'on a fait ici le tour un petit peu de l'interface, qu'est-ce que j'ai mis ici sinon
+
+74
+00:06:43.760 --> 00:06:49.880
+confidentialité à régler dès le départ, donc des choses ici plus de bon sens en fait,
+
+75
+00:06:49.880 --> 00:06:57.160
+là je l'ai mis pour un usage notamment soumis à tout ce qui est normes rgpd européenne strict,
+
+76
+00:06:57.160 --> 00:07:03.239
+pour ceux qui travaillent dans la santé, banque etc, attention si vous mettez vos données,
+
+77
+00:07:03.239 --> 00:07:07.959
+parce qu'on sait pas trop en fait dans les conditions d'utilisation d'entropique,
+
+78
+00:07:07.959 --> 00:07:13.000
+qu'est-ce qu'ils en font après, donc attention si vous mettez des données privées de certaines
+
+79
+00:07:13.000 --> 00:07:17.640
+personnes dans l'outil, voilà, en cas de doute ne mettez pas la donnée, je le remets ici.
+
+80
+00:07:20.200 --> 00:07:27.079
+Dans le détail, petit paramètre si vous souhaitez régler, ici je l'ai mis, donc un réglage détermine
+
+81
+00:07:27.079 --> 00:07:32.640
+si vos échanges peuvent servir à améliorer les modèles de cloud, voilà, directement vous pouvez
+
+82
+00:07:32.640 --> 00:07:39.959
+le faire, paramètre ici, alors je reviens, paramètre confidentialité, vous avez ici contribuer à
+
+83
+00:07:39.959 --> 00:07:43.920
+améliorer nos modèles d'IA, autoriser l'utilisation de vos compensations et cessions de programmation,
+
+84
+00:07:44.920 --> 00:07:51.519
+ça c'est selon vous, si vous ne souhaitez pas qu'entropique utilise ensuite vos données pour
+
+85
+00:07:51.519 --> 00:07:55.920
+s'auto-améliorer, vous le décochez, beaucoup de personnes ne savent pas cette option, c'est
+
+86
+00:07:55.920 --> 00:07:59.880
+vraiment à paramétrer, à configurer dès le départ, ici vous avez des apartés sur tout ce qui est
+
+87
+00:07:59.880 --> 00:08:03.799
+comment nous utilisons vos données, comment nous protégeons nos données, voilà, bon un peu de
+
+88
+00:08:03.799 --> 00:08:08.559
+blabla ici parce qu'on sait pas trop encore, ça reste assez vague tout ça, on sait pas trop
+
+89
+00:08:08.559 --> 00:08:16.920
+comment ils s'en servent concrètement, est-ce qu'on leur donne pas justement de la mine d'or au
+
+90
+00:08:16.920 --> 00:08:22.440
+niveau données quoi tout simplement. Donc je l'ai mis ici, éviter de coller des données sensibles
+
+91
+00:08:22.440 --> 00:08:25.839
+bien entendu, pour les équipes plan team, les off team et entreprises garantissent que les
+
+92
+00:08:25.839 --> 00:08:34.640
+compensations ne servent pas à entraîner les modèles, voilà. Le premier projet, alors on peut
+
+93
+00:08:34.679 --> 00:08:41.679
+le faire directement, l'idée d'un projet, voilà, c'est vraiment de transformer ici Claude en
+
+94
+00:08:41.679 --> 00:08:47.840
+assistant dédié à un sujet bien particulier. La démarche est là, nouveau projet, on renomme par
+
+95
+00:08:47.840 --> 00:08:53.159
+exemple communication d'entreprise, on lui donne les consignes et ensuite on ouvre une compensation
+
+96
+00:08:53.159 --> 00:08:59.559
+dans ce projet, on teste et normalement, bon normalement ou c'est sûr, Claude va appliquer
+
+97
+00:08:59.559 --> 00:09:05.000
+nos consignes sans que nous nous répétons. Alors je vais reprendre ici mon petit prompt,
+
+98
+00:09:05.000 --> 00:09:13.760
+alors projet, donc ici à gauche vous cliquez sur projet, vous cliquez sur nouveau projet,
+
+99
+00:09:13.760 --> 00:09:20.520
+sur quoi travaillons-nous, là j'ai mis quoi, j'ai mis communication, je me souviens plus de mon
+
+100
+00:09:20.520 --> 00:09:28.760
+entreprise. Là je colle mon petit prompt, vous mettez ce que vous voulez, vous pouvez tester ce
+
+101
+00:09:28.760 --> 00:09:33.960
+que vous voulez, créer un projet, et à partir de là, tout ce que nous allons lui demander, il a
+
+102
+00:09:33.960 --> 00:09:39.239
+gardé en tête les instructions de départ. Voilà, vous voyez ici, tu es mon assistant de communication,
+
+103
+00:09:39.239 --> 00:09:43.799
+répond toujours en français, et là en fait vous allez pouvoir retrouver directement le fil de
+
+104
+00:09:43.799 --> 00:09:54.280
+vos discussions dédiées à ce projet dans le projet que vous avez créé. Donc ça c'est utile lorsque
+
+105
+00:09:54.280 --> 00:10:00.479
+vous souhaitez notamment travailler de manière, on va dire, organisée. Imaginons que vous avez
+
+106
+00:10:00.479 --> 00:10:04.719
+différents projets en cours en entreprise, là vous ne souhaitez pas mélanger toutes les discussions,
+
+107
+00:10:04.719 --> 00:10:08.479
+vous les regroupez bien dans un seul endroit, avec des instructions de départ bien précises,
+
+108
+00:10:08.479 --> 00:10:14.919
+et c'est comme ça que je vous conseille justement d'utiliser dans un premier temps tout ce qui est projet.
+

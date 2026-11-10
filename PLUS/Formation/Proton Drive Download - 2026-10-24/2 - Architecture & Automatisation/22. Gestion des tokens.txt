@@ -1,0 +1,89 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 22. Gestion des tokens.mp4
+# Généré le : 2026-10-26 16:13:08 via Faster-Whisper (base)
+# Durée audio : 06:00 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:06] Alors dans cette vidéo, on va voir ensemble comment paramétrer votre Claude pour avoir des
+[00:06 -> 00:10] responss les plus fiable et les plus personalisés selon votre profil.
+[00:10 -> 00:17] Donc je vais vous montrer la petite astuce dans les paramètres de Claude.
+[00:17 -> 00:20] Donc on va cliquer ici sur votre profil.
+[00:20 -> 00:22] On va cliquer ici sur paramètres.
+[00:22 -> 00:30] Et là, vous allez avoir des petits paramètres que la plupart des personnes ne remplissent
+[00:30 -> 00:35] pas alors qu'il pourrait totalement optimiser justement les réponses données par Claude.
+[00:35 -> 00:38] Ici, c'est quelle est la meilleure description de votre travail ?
+[00:38 -> 00:42] Donc vous allez pouvoir sélectionner ici une description et ici quel préférence personnelle
+[00:42 -> 00:45] Claude doit-il prendre en compte dans ces réponses ?
+[00:45 -> 00:50] Donc par exemple, vous pouvez le stipuler que vous êtes tel ou tel profil que vous travaillez
+[00:50 -> 00:55] sur tel sujet et que vous voulez une manière de répondre propre à ces sujets.
+[00:55 -> 01:00] Donc ça, ce sont vraiment deux cases ici qui sont importantes à remplir pour avoir justement
+[01:01 -> 01:03] un profil personalisé.
+[01:03 -> 01:12] Je vais vous présenter aussi quelques paramètres liés aux capacités pardon, donc liés ici
+[01:12 -> 01:14] à la capacité à générer des réponses.
+[01:14 -> 01:16] Donc vous allez vous rendre ici dans capacité.
+[01:16 -> 01:23] Et le problème, c'est que récemment, en fait, Claude nous a proposé des options qui sur
+[01:23 -> 01:29] le papier en l'air génial, comme par exemple, recherchés dans les anciens chats ou générés
+[01:29 -> 01:31] de la mémoire depuis l'historique.
+[01:32 -> 01:41] Sauf que attention, ces options sont très consommatrices de token et pour ceux qui sont
+[01:41 -> 01:45] sur un plan pro, vous allez avoir vos tokens qui vont être consommés très rapidement.
+[01:45 -> 01:48] Donc l'astuce ici est de désactiver certaines options.
+[01:48 -> 01:53] Donc vous allez vous rendre ici dans mémoire et on va voir, on a différentes options
+[01:53 -> 01:56] ici qu'on va pouvoir désactiver.
+[01:57 -> 02:02] La première ici, c'est celle-ci, rechercher et référencier les conversations autorisées
+[02:02 -> 02:05] clodes à rechercher des détails pertinents dans la conversation passée.
+[02:05 -> 02:08] Alors là, il y a entendu, c'est à vous de voir si vous souhaitez qu'il aille chercher
+[02:08 -> 02:13] dans d'autres conversations, ou si vous avez vraiment vos conversations, vos sujets qui
+[02:13 -> 02:15] sont bien définis dans chaque une des conversations.
+[02:15 -> 02:20] Moi, je vous conseille ici de désactiver parce que sinon il va vraiment consommer énormément
+[02:20 -> 02:24] de token, idées mises ici, générer la mémoire à partir de l'historique des conversations.
+[02:25 -> 02:29] Donc là, pareil, je vous conseille de désactiver, sauf si vraiment, voilà, vous
+[02:29 -> 02:35] avez pas forcément de limites sur la consommation de token de votre plan pro.
+[02:35 -> 02:37] Là, vous pouvez y aller, mais moi, en tout cas, je vous conseille.
+[02:37 -> 02:41] Vous allez voir, vous allez gagner énormément ici de consommation de token.
+[02:41 -> 02:48] Et justement, en parlant de consommation de token, il y a quelque chose.
+[02:48 -> 02:52] Donc vous pouvez retrouver ici dans utilisation la consommation actuelle.
+[02:52 -> 02:55] Vous allez retrouver donc votre consommation sur l'assession.
+[02:55 -> 03:00] Donc sur les cinq dernières heures passées, ici, la consommation est de madère et ici,
+[03:00 -> 03:01] l'usage supplémentaire.
+[03:01 -> 03:06] Donc mon conseil ici, c'est de faire attention aux mots d'utiliser, donc pour générer vos
+[03:06 -> 03:07] réponses.
+[03:07 -> 03:11] Par exemple, si je vais dans de nouvelles conversations, vous avez donc sonnettes et opus.
+[03:11 -> 03:17] Donc vous allez vous dire si vous avez un plan pro, je vais utiliser le modèle le plus puissant,
+[03:17 -> 03:18] donc le modèle opus.
+[03:18 -> 03:23] Donc on va cliquer ici sur opus, sauf qu'en fait, opus aujourd'hui consomme une quantité
+[03:23 -> 03:28] vraiment très très importante de token, bien plus supérieure à sonnette pour le même
+[03:28 -> 03:29] pronte.
+[03:29 -> 03:31] Vous pouvez faire le test, si vous voulez.
+[03:31 -> 03:35] Vous envoyez le même pronte à opus et dans une autre conversation à sonnette, vous allez
+[03:35 -> 03:37] vous rendre compte tout de suite de la différence.
+[03:37 -> 03:42] Et en fait, on est de l'ordre de deux à quatre fois plus de consommation pour opus.
+[03:42 -> 03:49] Donc sur de l'usage intensif, le mode sonnet est amplement suffisant et vous permet de garder
+[03:49 -> 03:55] un contrôle un peu plus supérieure pour la gestion de vautocaine et justement ce mode
+[03:55 -> 03:59] vous permet aussi tout aussi bien de gérer tout ce qui est code, analyse complexe, analyse
+[03:59 -> 04:00] de données, etc.
+[04:00 -> 04:07] Et sinon, pour tout ce qui est tâche basique, le modèle IQ est largement suffisant pour
+[04:07 -> 04:12] tout ce qui est tâche très rapide, pas forcément du texte, ni de l'analyse de données,
+[04:12 -> 04:16] mais pour des recherches simples, c'est déjà sympa.
+[04:17 -> 04:22] Pour des recherches très complexes, si vraiment sonnet ne fonctionne pas, là vous pouvez
+[04:22 -> 04:27] mettre au plus, mais sinon je vous conseille de rester sur le plus optimisé actuel pour
+[04:27 -> 04:30] les versions payantes à savoir ici sonnette.
+[04:30 -> 04:36] Et justement pour terminer sur les gestions des tokens, y'a peut-être un paramètre, je
+[04:36 -> 04:42] vais retourner dans le paramètre ici, capacité, ici, accès aux outils, attention, ne
+[04:42 -> 04:49] pas au outil déjà chargé, c'est un piège, en fait ça va saturer la mémoire, donc
+[04:49 -> 04:56] cette option va brûler des limites de session, j'ai déjà utilisé, mais attention à ce
+[04:56 -> 05:05] mode, dans les visuels ici, pareil les artefacts classiques consomment normalement, mais par
+[05:05 -> 05:11] contre les artefacts populisés parrient, ici attention, parce qu'en fait ça permet à
+[05:11 -> 05:15] clôt de créer des mini-applications qui refont appel à l'IA en arablement pendant
+[05:15 -> 05:16] que l'utilise.
+[05:16 -> 05:22] C'est bien pour développer, mais pareil c'est un gauf à consommation de token, donc ça
+[05:22 -> 05:29] visualisation intégrée, ça peut être intéressant, donc ça vous pouvez le garder et pour tout
+[05:29 -> 05:32] ce qui est code ici, execution de code et création de fichiers, donc clôt d'ici peut
+[05:32 -> 05:37] exécuter du code et créer des modifiés d'ocuments, des feuilles de calculs, des présentations
+[05:37 -> 05:44] d'épédèves, ça pareil, vous pouvez le laisser cocher et autoriser la sortie de réseau
+[05:44 -> 05:51] aussi, donc ça si vous installez des paquets, je dis bibliothèque, ça c'est, vous pouvez
+[05:51 -> 05:55] laisser cocher aussi, globalement on n'est pas trop mal, c'est surtout les deux options
+[05:55 -> 05:58] là qui sont que je vous conseille de désactiver.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors dans cette vidéo, on va voir ensemble comment paramétrer votre Claude pour avoir des responss les plus fiable et les plus personalisés selon votre profil. Donc je vais vous montrer la petite astuce dans les paramètres de Claude. Donc on va cliquer ici sur votre profil. On va cliquer ici sur paramètres. Et là, vous allez avoir des petits paramètres que la plupart des personnes ne remplissent pas alors qu'il pourrait totalement optimiser justement les réponses données par Claude. Ici, c'est quelle est la meilleure description de votre travail ? Donc vous allez pouvoir sélectionner ici une description et ici quel préférence personnelle Claude doit-il prendre en compte dans ces réponses ? Donc par exemple, vous pouvez le stipuler que vous êtes tel ou tel profil que vous travaillez sur tel sujet et que vous voulez une manière de répondre propre à ces sujets. Donc ça, ce sont vraiment deux cases ici qui sont importantes à remplir pour avoir justement un profil personalisé. Je vais vous présenter aussi quelques paramètres liés aux capacités pardon, donc liés ici à la capacité à générer des réponses. Donc vous allez vous rendre ici dans capacité. Et le problème, c'est que récemment, en fait, Claude nous a proposé des options qui sur le papier en l'air génial, comme par exemple, recherchés dans les anciens chats ou générés de la mémoire depuis l'historique. Sauf que attention, ces options sont très consommatrices de token et pour ceux qui sont sur un plan pro, vous allez avoir vos tokens qui vont être consommés très rapidement. Donc l'astuce ici est de désactiver certaines options. Donc vous allez vous rendre ici dans mémoire et on va voir, on a différentes options ici qu'on va pouvoir désactiver. La première ici, c'est celle-ci, rechercher et référencier les conversations autorisées clodes à rechercher des détails pertinents dans la conversation passée. Alors là, il y a entendu, c'est à vous de voir si vous souhaitez qu'il aille chercher dans d'autres conversations, ou si vous avez vraiment vos conversations, vos sujets qui sont bien définis dans chaque une des conversations. Moi, je vous conseille ici de désactiver parce que sinon il va vraiment consommer énormément de token, idées mises ici, générer la mémoire à partir de l'historique des conversations. Donc là, pareil, je vous conseille de désactiver, sauf si vraiment, voilà, vous avez pas forcément de limites sur la consommation de token de votre plan pro. Là, vous pouvez y aller, mais moi, en tout cas, je vous conseille. Vous allez voir, vous allez gagner énormément ici de consommation de token. Et justement, en parlant de consommation de token, il y a quelque chose. Donc vous pouvez retrouver ici dans utilisation la consommation actuelle. Vous allez retrouver donc votre consommation sur l'assession. Donc sur les cinq dernières heures passées, ici, la consommation est de madère et ici, l'usage supplémentaire. Donc mon conseil ici, c'est de faire attention aux mots d'utiliser, donc pour générer vos réponses. Par exemple, si je vais dans de nouvelles conversations, vous avez donc sonnettes et opus. Donc vous allez vous dire si vous avez un plan pro, je vais utiliser le modèle le plus puissant, donc le modèle opus. Donc on va cliquer ici sur opus, sauf qu'en fait, opus aujourd'hui consomme une quantité vraiment très très importante de token, bien plus supérieure à sonnette pour le même pronte. Vous pouvez faire le test, si vous voulez. Vous envoyez le même pronte à opus et dans une autre conversation à sonnette, vous allez vous rendre compte tout de suite de la différence. Et en fait, on est de l'ordre de deux à quatre fois plus de consommation pour opus. Donc sur de l'usage intensif, le mode sonnet est amplement suffisant et vous permet de garder un contrôle un peu plus supérieure pour la gestion de vautocaine et justement ce mode vous permet aussi tout aussi bien de gérer tout ce qui est code, analyse complexe, analyse de données, etc. Et sinon, pour tout ce qui est tâche basique, le modèle IQ est largement suffisant pour tout ce qui est tâche très rapide, pas forcément du texte, ni de l'analyse de données, mais pour des recherches simples, c'est déjà sympa. Pour des recherches très complexes, si vraiment sonnet ne fonctionne pas, là vous pouvez mettre au plus, mais sinon je vous conseille de rester sur le plus optimisé actuel pour les versions payantes à savoir ici sonnette. Et justement pour terminer sur les gestions des tokens, y'a peut-être un paramètre, je vais retourner dans le paramètre ici, capacité, ici, accès aux outils, attention, ne pas au outil déjà chargé, c'est un piège, en fait ça va saturer la mémoire, donc cette option va brûler des limites de session, j'ai déjà utilisé, mais attention à ce mode, dans les visuels ici, pareil les artefacts classiques consomment normalement, mais par contre les artefacts populisés parrient, ici attention, parce qu'en fait ça permet à clôt de créer des mini-applications qui refont appel à l'IA en arablement pendant que l'utilise. C'est bien pour développer, mais pareil c'est un gauf à consommation de token, donc ça visualisation intégrée, ça peut être intéressant, donc ça vous pouvez le garder et pour tout ce qui est code ici, execution de code et création de fichiers, donc clôt d'ici peut exécuter du code et créer des modifiés d'ocuments, des feuilles de calculs, des présentations d'épédèves, ça pareil, vous pouvez le laisser cocher et autoriser la sortie de réseau aussi, donc ça si vous installez des paquets, je dis bibliothèque, ça c'est, vous pouvez laisser cocher aussi, globalement on n'est pas trop mal, c'est surtout les deux options là qui sont que je vous conseille de désactiver.

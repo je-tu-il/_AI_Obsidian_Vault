@@ -1,0 +1,524 @@
+1
+00:00:00,000 --> 00:00:04,000
+Je vous propose à présent de voir par la pratique ce qu'est la stéganographie.
+
+2
+00:00:05,000 --> 00:00:10,000
+Alors la stéganographie en fait, c'est l'art de cacher quelque chose dans un fichier, dans un document,
+
+3
+00:00:10,000 --> 00:00:12,000
+au lieu de le déchiffrer aux yeux de tout le monde.
+
+4
+00:00:13,000 --> 00:00:17,000
+Donc il y a une différence notable tout de même, c'est que le fichier est normalement visible.
+
+5
+00:00:17,000 --> 00:00:21,000
+C'est juste qu'on n'arrive pas à le voir parce qu'il est caché, tandis que si on l'avait chiffré,
+
+6
+00:00:21,000 --> 00:00:26,000
+il ne serait pas visible quoi qu'il arrive, sans mot de passe ou sans déchiffrement.
+
+7
+00:00:27,000 --> 00:00:30,000
+On va donc cacher un message dans divers fichiers.
+
+8
+00:00:30,000 --> 00:00:34,000
+Alors il y a plusieurs types de fichiers dans lesquels on peut cacher des informations, par exemple
+
+9
+00:00:34,000 --> 00:00:37,000
+des vidéos, des fichiers audio, des images.
+
+10
+00:00:37,000 --> 00:00:40,000
+C'est peut être le plus populaire et même des documents divers.
+
+11
+00:00:42,000 --> 00:00:44,000
+Il existe plusieurs outils spécialisés pour cela.
+
+12
+00:00:45,000 --> 00:00:47,000
+On notera par exemple MP3 Stereo.
+
+13
+00:00:47,000 --> 00:00:53,000
+Pour cacher des données dans des fichiers MP3, on a S tools pour cacher des images bitmap dans des
+
+14
+00:00:53,000 --> 00:00:54,000
+sons également au wav.
+
+15
+00:00:55,000 --> 00:00:59,000
+Et on a Open Puff qui permet de faire un petit peu tout, de cacher des données dans des fichiers PDF,
+
+16
+00:00:59,000 --> 00:01:02,000
+dans des images, des sons, et cetera.
+
+17
+00:01:03,000 --> 00:01:06,000
+Alors faisons un exemple rapide avec l'invite de commande Windows.
+
+18
+00:01:06,000 --> 00:01:10,000
+Sans utiliser d'outil mais simplement avec une seule commande.
+
+19
+00:01:11,000 --> 00:01:16,000
+Je suis six sous ma machine windows et j'ai une image d un petit chien.
+
+20
+00:01:17,000 --> 00:01:21,000
+J'ai également un fichier secret txt qui contient un message secret.
+
+21
+00:01:23,000 --> 00:01:25,000
+Je ouvre donc l'invite de commande cmd point.
+
+22
+00:01:26,000 --> 00:01:31,000
+Je me rends ici dans le dossier bureau puisque mes deux fichiers sont dans le bureau et je tape la commande
+
+23
+00:01:31,000 --> 00:01:34,000
+suivante copie slash b.
+
+24
+00:01:37,000 --> 00:01:38,000
+Petit chien bmp.
+
+25
+00:01:39,000 --> 00:01:41,000
+Plus secret.
+
+26
+00:01:41,000 --> 00:01:45,000
+TXT et le fichier résultat et on va dire.
+
+27
+00:01:45,000 --> 00:01:46,000
+Cachés.
+
+28
+00:01:48,000 --> 00:01:48,000
+Point.
+
+29
+00:01:48,000 --> 00:01:55,000
+BMP, on fait entrée, on voit qu'on a un fichier copié et sur le bureau on a notre fichier caché qui
+
+30
+00:01:55,000 --> 00:01:55,000
+est apparu.
+
+31
+00:01:56,000 --> 00:01:57,000
+Donc il y est toujours.
+
+32
+00:01:57,000 --> 00:02:03,000
+Notre petit chien et notre fichier secret txt a été caché à l'intérieur de cette image.
+
+33
+00:02:03,000 --> 00:02:05,000
+Alors comment le découvrir ensuite?
+
+34
+00:02:05,000 --> 00:02:10,000
+Et bien, au lieu de lire l'image avec notre lecteur d'images comme on l'a fait jusqu'à présent, on
+
+35
+00:02:10,000 --> 00:02:11,000
+va faire un clic droit.
+
+36
+00:02:12,000 --> 00:02:14,000
+Ouvrir avec et bloc note.
+
+37
+00:02:15,000 --> 00:02:17,000
+A priori cela ne représente rien.
+
+38
+00:02:17,000 --> 00:02:18,000
+On a bmp.
+
+39
+00:02:19,000 --> 00:02:24,000
+On sait que c'est une image bitmap illisible en temps normal avec le bloc note seulement si on se rend
+
+40
+00:02:24,000 --> 00:02:25,000
+tout à la fin.
+
+41
+00:02:25,000 --> 00:02:30,000
+On retrouve notre message secret si vous vous souvenez de la vidéo par rapport aux chevaux de Troie
+
+42
+00:02:30,000 --> 00:02:36,000
+ou on a fait un programme BIND donc lié, on a justement fait à peu près la même chose ou on avait un
+
+43
+00:02:36,000 --> 00:02:40,000
+programme qui était concaténer à la fin d'un autre et ensuite on ouvrait les deux programmes.
+
+44
+00:02:40,000 --> 00:02:44,000
+Ici, c'est le même principe on a une image et on a concaténer une chaîne de caractères.
+
+45
+00:02:44,000 --> 00:02:47,000
+À la fin, le programme lit l'image correctement puisque les données sont valides.
+
+46
+00:02:48,000 --> 00:02:53,000
+Ceux ci l'ignorent, mais si on l'ouvre avec un autre fichier, on retrouve le message qu'on a caché.
+
+47
+00:02:58,000 --> 00:03:03,000
+Alors parlons présent du fait de cacher un message dans une image, mais cette fois ci plus à la suite
+
+48
+00:03:03,000 --> 00:03:05,000
+d'une image, vraiment dans une image même.
+
+49
+00:03:06,000 --> 00:03:12,000
+En fait, une image est représentée par des pixels et un pixel est représenté par trois couleurs rouge,
+
+50
+00:03:12,000 --> 00:03:13,000
+vert et bleu.
+
+51
+00:03:14,000 --> 00:03:21,000
+Le pixel est représenté par huit bits, donc des zéro et des un par groupe de huit, et le changement
+
+52
+00:03:21,000 --> 00:03:24,000
+d'un seul bit ne change presque rien à l'image.
+
+53
+00:03:24,000 --> 00:03:31,000
+Je vais donner un exemple ici vous avez le nombre 229 qui en binaire donc avec les huit bits donne l'expression
+
+54
+00:03:31,000 --> 00:03:34,000
+suivante et vous avez 228 qui donne l'expression suivante.
+
+55
+00:03:34,000 --> 00:03:40,000
+Vous voyez que la différence, c'est tout à la fin le bit de poids faible qui a été changé de 0 à 1
+
+56
+00:03:40,000 --> 00:03:42,000
+pour passer à 229.
+
+57
+00:03:43,000 --> 00:03:45,000
+Voici maintenant deux rectangles de couleur.
+
+58
+00:03:45,000 --> 00:03:47,000
+Normalement, ce sont les mêmes couleurs.
+
+59
+00:03:47,000 --> 00:03:49,000
+On y voit peu de différences, on y voit même aucune différence.
+
+60
+00:03:50,000 --> 00:03:59,000
+Pourtant, le carré à gauche a les couleurs RVB 229 120 85 et celui de droite à 228 120 85.
+
+61
+00:03:59,000 --> 00:04:03,000
+Le tout petit changement de la couleur rouge ici n'est pas visible à l'œil nu.
+
+62
+00:04:03,000 --> 00:04:06,000
+Pourtant, en binaire, on a un à la place d'un zéro.
+
+63
+00:04:07,000 --> 00:04:11,000
+Et si on fait cela pour tous les pixels d'une image, eh bien on arrive à créer une expression, on
+
+64
+00:04:11,000 --> 00:04:13,000
+va dire avec des zéros et des uns qui ont été changés.
+
+65
+00:04:14,000 --> 00:04:18,000
+Alors pourquoi on arrive à changer ce bit de poids faible sans changer la couleur de l'image?
+
+66
+00:04:18,000 --> 00:04:22,000
+Parce que ce bit de poids faible, il faut l'imaginer comme si c'était un grand nombre.
+
+67
+00:04:22,000 --> 00:04:25,000
+Donc c'est comme si, si, on avait 11 millions.
+
+68
+00:04:25,000 --> 00:04:30,000
+Si vous ajoutez un ici tout devant, c'est comme si vous passez à 21 millions, entre 11 millions et
+
+69
+00:04:30,000 --> 00:04:31,000
+21 millions, il y a une grosse différence.
+
+70
+00:04:32,000 --> 00:04:36,000
+Par contre, si vous changez un un ici, c'est comme si vous changiez 1 €.
+
+71
+00:04:36,000 --> 00:04:40,000
+Si on admet que c'est des zéros, et bien il n'y a pas grande différence entre 11,1 millions et 11,2
+
+72
+00:04:40,000 --> 00:04:41,000
+millions.
+
+73
+00:04:41,000 --> 00:04:42,000
+Et bien c'est exactement la même chose ici.
+
+74
+00:04:42,000 --> 00:04:47,000
+Si on change le bit de poids faible, donc tout à droite, il n'y a presque aucun changement à l'image.
+
+75
+00:04:47,000 --> 00:04:52,000
+Et grâce à ça, sur tous les pixels de l'image, on peut représenter une chaîne de caractères en zéro
+
+76
+00:04:52,000 --> 00:04:54,000
+et un et donc cacher un message.
+
+77
+00:04:55,000 --> 00:04:59,000
+Faisons un exemple avec cette méthode en utilisant l'outil ESS Tools.
+
+78
+00:05:00,000 --> 00:05:06,000
+De retour sur ma machine Windows, j'ai ici téléchargé le fichier Steak Tools depuis le site officiel
+
+79
+00:05:06,000 --> 00:05:08,000
+cs v u.
+
+80
+00:05:08,000 --> 00:05:09,000
+NL.
+
+81
+00:05:09,000 --> 00:05:10,000
+Donc vous avez le lien ici.
+
+82
+00:05:11,000 --> 00:05:16,000
+Une fois téléchargée, je l'ai mis ici sur mon bureau dans le dossier Stefano et on va lancer l'outil
+
+83
+00:05:17,000 --> 00:05:18,000
+qui se présente ainsi.
+
+84
+00:05:18,000 --> 00:05:23,000
+On va reprendre notre image de petit chien, alors je veux juste supprimer celle d'avant.
+
+85
+00:05:24,000 --> 00:05:26,000
+Voilà, on fait un glisser déposer directement.
+
+86
+00:05:27,000 --> 00:05:31,000
+Vous voyez qu'il est ouvert dans le programme et notre fichier crée.
+
+87
+00:05:32,000 --> 00:05:35,000
+On va également le faire glisser déposer sur notre image.
+
+88
+00:05:35,000 --> 00:05:37,000
+On me demande ici d'entrer un mot de passe.
+
+89
+00:05:37,000 --> 00:05:40,000
+Donc en entrée un on va le confirmer.
+
+90
+00:05:43,000 --> 00:05:44,000
+On clique sur OK.
+
+91
+00:05:45,000 --> 00:05:48,000
+Et voici notre image avec le fichier caché.
+
+92
+00:05:49,000 --> 00:05:51,000
+On fait un clic droit sur le gradient en tant que.
+
+93
+00:05:52,000 --> 00:05:56,000
+Alors ici on va spécifier l'extension parce que je ne suis pas sûr qu'il la prenne en compte.
+
+94
+00:05:56,000 --> 00:05:59,000
+Donc ça s'appellera cette fois ci Hidden en sauvegarde.
+
+95
+00:06:00,000 --> 00:06:06,000
+Voilà, sur le bureau, on a notre image qui est toujours là, même si cette fois ci, on l'ouvre avec
+
+96
+00:06:06,000 --> 00:06:08,000
+le bloc note qu'on avait fait auparavant.
+
+97
+00:06:10,000 --> 00:06:11,000
+Nous serons à la fin.
+
+98
+00:06:11,000 --> 00:06:16,000
+Vous voyez qu'il n'y a plus de message qui est juste concaténer, mais il est bien intégré directement
+
+99
+00:06:16,000 --> 00:06:19,000
+à l'image et il est impossible de le trouver comme ça à l'oeil nu.
+
+100
+00:06:22,000 --> 00:06:26,000
+Pour le retrouver, eh bien tout simplement vous réinsérer l'image dont le message a été caché.
+
+101
+00:06:27,000 --> 00:06:30,000
+Sur ce programme, vous faites un clic droit et puis reveal.
+
+102
+00:06:30,000 --> 00:06:31,000
+Vous rentrez chez vous le mot de passe.
+
+103
+00:06:36,000 --> 00:06:37,000
+Vous cliquez sur OK.
+
+104
+00:06:37,000 --> 00:06:40,000
+Et vous voyez ici qui nous a retrouvé le fichier secret txt.
+
+105
+00:06:41,000 --> 00:06:42,000
+On peut double cliquer dessus.
+
+106
+00:06:43,000 --> 00:06:45,000
+Non, on peut faire un clic droit.
+
+107
+00:06:45,000 --> 00:06:46,000
+Sauvegarder pareil.
+
+108
+00:06:46,000 --> 00:06:48,000
+On demande de nouveau l'extension.
+
+109
+00:06:49,000 --> 00:06:49,000
+TXT.
+
+110
+00:06:50,000 --> 00:06:51,000
+Pas l'appeler de secret.
+
+111
+00:06:51,000 --> 00:06:53,000
+Puisque j'ai déjà un fichier secret, je veux l'appeler ici.
+
+112
+00:06:54,000 --> 00:06:54,000
+Mon secret?
+
+113
+00:06:54,000 --> 00:06:55,000
+Deux.
+
+114
+00:06:57,000 --> 00:06:58,000
+On sauvegarde.
+
+115
+00:07:00,000 --> 00:07:04,000
+Et voici un autre fichier ou il a bien retrouvé notre message caché à travers cette image.
+
+116
+00:07:05,000 --> 00:07:08,000
+Cet outil peut être utilisé pour cacher également des fichiers audio.
+
+117
+00:07:08,000 --> 00:07:10,000
+Donc en format wmv.
+
+118
+00:07:10,000 --> 00:07:14,000
+Et vous avez bien sûr l'aide ici si jamais vous avez besoin de plus d'informations.
+
+119
+00:07:17,000 --> 00:07:20,000
+Alors comment détecter concrètement cette stéganographie?
+
+120
+00:07:20,000 --> 00:07:25,000
+Et bien l'idée, c'est déjà de comparer avec une image originale, à condition de la retrouver.
+
+121
+00:07:27,000 --> 00:07:31,000
+On peut également rechercher ce qu'on appelle des artefacts, par exemple des images qui sont un petit
+
+122
+00:07:31,000 --> 00:07:34,000
+peu cassées, qui ne sont pas correctes à certains endroits ou qui est simplement flou.
+
+123
+00:07:36,000 --> 00:07:40,000
+Et bien sûr, tout cela repose notamment sur des outils spécialisés, puisque ce n'est pas non plus
+
+124
+00:07:40,000 --> 00:07:43,000
+si facile de détecter la stéganographie.
+
+125
+00:07:43,000 --> 00:07:46,000
+Mais vous avez par exemple l'outil sept Go Suite qui permet de faire cela très bien.
+
+126
+00:07:47,000 --> 00:07:50,000
+Je vous ai ici mis le lien vers le site officiel.
+
+127
+00:07:50,000 --> 00:07:56,000
+C'est un outil qui permet, comme ils le disent, de trouver rapidement et facilement des messages cachés
+
+128
+00:07:56,000 --> 00:08:02,000
+dans des fichiers divers et qui pourraient potentiellement être utilisés lors des investigations juridiques.
+
+129
+00:08:02,000 --> 00:08:07,000
+Ici vous voyez, vous pouvez scanner des fichiers audio, images, gif, et cetera et encore plus.
+
+130
+00:08:07,000 --> 00:08:10,000
+Alors je ne l'ai pas téléchargé ici, il est payant.
+
+131
+00:08:10,000 --> 00:08:15,000
+Mais bien entendu, si vous voulez le tester de votre côté, et bien vous pouvez le faire.
+

@@ -1,0 +1,71 @@
+# TRANSCRIPTION AUDIO/VIDÉO : 20. Comparatif Outils.mp4
+# Généré le : 2026-10-26 16:12:21 via Faster-Whisper (base)
+# Durée audio : 04:51 | Langue : fr (1.00)
+======================================================================
+
+[00:00 -> 00:05] Alors maintenant qu'on a vu un petit peu en détail tout ce qui est compétence connecteur
+[00:05 -> 00:09] plugin va faire un petit récap justement pour pas s'entremuler avec ces différentes notions.
+[00:09 -> 00:13] Je vais nettoyer mon chat.
+[00:13 -> 00:18] Donc dans Clode je vais cliquer sur plus connecteur ajouter des connecteurs et on va rentrer
+[00:18 -> 00:23] dans ici le répertoire des choses que l'on peut ajouter à notre clode.
+[00:23 -> 00:30] Donc ici quand on débute on a souvent l'impression que ces trois choses veulent dire la même
+[00:30 -> 00:35] chose. En fait les trois choses veulent dire d'ajouter tout simplement des choses à clôles
+[00:35 -> 00:39] à l'intelligence artificielle mais en réalité donc ils ont des rôles totalement différents.
+[00:39 -> 00:44] Donc on va utiliser ici une image très simple pour comprendre.
+[00:44 -> 00:49] Donc imaginez que Clode c'est un nouvel employé qui arrive dans votre entreprise.
+[00:49 -> 00:55] Gardez en tête que les compétences c'est ce qu'on lui apprend, ça va être son cerveau.
+[00:57 -> 01:03] Les connecteurs ici c'est ce qu'on lui donne à lire par exemple on peut dire que ce sont cellulonettes
+[01:03 -> 01:09] et les plugins c'est ce qu'on lui permet de fabriquer ou de modifier avec ses mains par exemple.
+[01:09 -> 01:16] Donc dans le détail je vais revenir ici au compétence donc je le dis ici le cerveau.
+[01:16 -> 01:21] Donc une compétence ça se passe 100% à l'intérieur de Clode.
+[01:21 -> 01:24] Il n'y a pas de logiciel qui est externe qui est impliqué.
+[01:24 -> 01:28] C'est juste une façon d'apprendre à Clode à se comporter d'une certaine manière
+[01:28 -> 01:30] ou à faire une tâche très spécifique.
+[01:30 -> 01:34] Vous voulez exemple imaginez que vous êtes développeur et que vous passez votre temps
+[01:34 -> 01:38] à demander à Clode de vie à effet votre code en lui répétant.
+[01:38 -> 01:43] Fait attention à la sécurité, utilise de formes à standard et explique des erreurs en français simple.
+[01:43 -> 01:45] Donc à la fin ça va être assez long.
+[01:45 -> 01:52] En utilisant ici les compétences justement vous allez appeler par exemple une compétence
+[01:52 -> 01:54] expert en révision de code.
+[01:54 -> 01:58] Vous allez enregistrer toutes ces consignes une bonne fois pour toutes et la prochaine fois
+[01:58 -> 02:02] vous allez simplement connecter sur cette compétence et Clode va mettre automatiquement
+[02:02 -> 02:07] son sacquette d'expert et il va adopter le bon ton, la bonne méthode d'analyse
+[02:07 -> 02:11] sans que vous n'y ici besoin de taper une seule ligne de paramétrage.
+[02:11 -> 02:17] Donc en résumé une compétence sert à formater le cerveau de Clode pour une tâche récurrente.
+[02:17 -> 02:20] Par exemple ici c'est ce que clique sur ce qu'il créateur.
+[02:20 -> 02:25] Là vous voyez donc là elle est installée si je clique pas ici sur Web Art Effect Builder.
+[02:25 -> 02:29] Voilà je peux cliquer ici sur installé pareil.
+[02:29 -> 02:35] Et pour lui faire justement mettre une casse quête spécifique et bien vous allez utiliser
+[02:35 -> 02:39] une commande alors pour un façon c'est en utilisant une commande manuelle.
+[02:39 -> 02:45] Vous allez en fait ici avoir ici donc des commandes donc slâche par exemple ici
+[02:45 -> 02:48] comme va tirer design.
+[02:48 -> 02:53] Et là si vous voulez que Clode crée un visuel, vous allez commencer votre message par
+[02:53 -> 02:59] par exemple charge le module de design maintenant et ensuite vous lui donnez le détail
+[02:59 -> 03:04] par exemple pés-moi un dessin d'un robot en 3D et là Clode est un scienténigeant pour
+[03:04 -> 03:10] venir charger tout et bien cette compétence en design et justement il va l'utiliser.
+[03:10 -> 03:16] Il va utiliser ses compétences pour pouvoir créer votre design de robot en 3D.
+[03:16 -> 03:22] Donc pour résumer là ce sont bien ici les skills que nous avons ici vu auparavant.
+[03:22 -> 03:24] Donc les compétences et ici la même chose.
+[03:24 -> 03:30] On en ensuite les connecteurs donc là il y a les connecteurs et les MCP.
+[03:30 -> 03:36] La différence ici c'est que les connecteurs en fait sont des choses qui sont à disposition
+[03:36 -> 03:40] ici donc en fait dans une forme ici d'application.
+[03:40 -> 03:46] Vous cliquez ici sur une application que vous souhaitez connecter avec Clode alors que justement
+[03:46 -> 03:51] les MCP on installe nous-mêmes en fait le câble comme on l'a fait tout à l'heure ici
+[03:51 -> 03:57] avec notre commande MCP à des plus je sais plus trop ce qu'on a tapé ensuite mais
+[03:57 -> 04:01] on a installé nous-mêmes dans le terminal de Clode notre MCP.
+[04:01 -> 04:07] On n'a pas utilisé ici les connecteurs et voilà là c'est la façon plus simple de relier
+[04:07 -> 04:09] avec une application.
+[04:09 -> 04:12] Vous voyez ici on a des applications gmail canva etc.
+[04:14 -> 04:18] Et on termine donc en résumé par ici les plugins.
+[04:18 -> 04:23] Donc là on est plus sur des questions d'action.
+[04:23 -> 04:27] Le connecteur, le MCP va plus lire et le plugin va plus agir.
+[04:27 -> 04:32] Donc le plugin serait un outil actif que Clode a pour utiliser pour effectuer une tâche
+[04:32 -> 04:34] technique à votre place.
+[04:34 -> 04:41] Comme on l'a vu tout à l'heure le plugin nous a permis de par exemple d'ajouter un
+[04:41 -> 04:48] anglais, d'ajouter un anglais dans mon fichet Excel, de nous proposer une analyse aussi
+[04:48 -> 04:50] à partir des données de notre fichet Excel etc.
+
+======================================================================
+# TEXTE INTÉGRAL EN CONTINU :
+======================================================================
+Alors maintenant qu'on a vu un petit peu en détail tout ce qui est compétence connecteur plugin va faire un petit récap justement pour pas s'entremuler avec ces différentes notions. Je vais nettoyer mon chat. Donc dans Clode je vais cliquer sur plus connecteur ajouter des connecteurs et on va rentrer dans ici le répertoire des choses que l'on peut ajouter à notre clode. Donc ici quand on débute on a souvent l'impression que ces trois choses veulent dire la même chose. En fait les trois choses veulent dire d'ajouter tout simplement des choses à clôles à l'intelligence artificielle mais en réalité donc ils ont des rôles totalement différents. Donc on va utiliser ici une image très simple pour comprendre. Donc imaginez que Clode c'est un nouvel employé qui arrive dans votre entreprise. Gardez en tête que les compétences c'est ce qu'on lui apprend, ça va être son cerveau. Les connecteurs ici c'est ce qu'on lui donne à lire par exemple on peut dire que ce sont cellulonettes et les plugins c'est ce qu'on lui permet de fabriquer ou de modifier avec ses mains par exemple. Donc dans le détail je vais revenir ici au compétence donc je le dis ici le cerveau. Donc une compétence ça se passe 100% à l'intérieur de Clode. Il n'y a pas de logiciel qui est externe qui est impliqué. C'est juste une façon d'apprendre à Clode à se comporter d'une certaine manière ou à faire une tâche très spécifique. Vous voulez exemple imaginez que vous êtes développeur et que vous passez votre temps à demander à Clode de vie à effet votre code en lui répétant. Fait attention à la sécurité, utilise de formes à standard et explique des erreurs en français simple. Donc à la fin ça va être assez long. En utilisant ici les compétences justement vous allez appeler par exemple une compétence expert en révision de code. Vous allez enregistrer toutes ces consignes une bonne fois pour toutes et la prochaine fois vous allez simplement connecter sur cette compétence et Clode va mettre automatiquement son sacquette d'expert et il va adopter le bon ton, la bonne méthode d'analyse sans que vous n'y ici besoin de taper une seule ligne de paramétrage. Donc en résumé une compétence sert à formater le cerveau de Clode pour une tâche récurrente. Par exemple ici c'est ce que clique sur ce qu'il créateur. Là vous voyez donc là elle est installée si je clique pas ici sur Web Art Effect Builder. Voilà je peux cliquer ici sur installé pareil. Et pour lui faire justement mettre une casse quête spécifique et bien vous allez utiliser une commande alors pour un façon c'est en utilisant une commande manuelle. Vous allez en fait ici avoir ici donc des commandes donc slâche par exemple ici comme va tirer design. Et là si vous voulez que Clode crée un visuel, vous allez commencer votre message par par exemple charge le module de design maintenant et ensuite vous lui donnez le détail par exemple pés-moi un dessin d'un robot en 3D et là Clode est un scienténigeant pour venir charger tout et bien cette compétence en design et justement il va l'utiliser. Il va utiliser ses compétences pour pouvoir créer votre design de robot en 3D. Donc pour résumer là ce sont bien ici les skills que nous avons ici vu auparavant. Donc les compétences et ici la même chose. On en ensuite les connecteurs donc là il y a les connecteurs et les MCP. La différence ici c'est que les connecteurs en fait sont des choses qui sont à disposition ici donc en fait dans une forme ici d'application. Vous cliquez ici sur une application que vous souhaitez connecter avec Clode alors que justement les MCP on installe nous-mêmes en fait le câble comme on l'a fait tout à l'heure ici avec notre commande MCP à des plus je sais plus trop ce qu'on a tapé ensuite mais on a installé nous-mêmes dans le terminal de Clode notre MCP. On n'a pas utilisé ici les connecteurs et voilà là c'est la façon plus simple de relier avec une application. Vous voyez ici on a des applications gmail canva etc. Et on termine donc en résumé par ici les plugins. Donc là on est plus sur des questions d'action. Le connecteur, le MCP va plus lire et le plugin va plus agir. Donc le plugin serait un outil actif que Clode a pour utiliser pour effectuer une tâche technique à votre place. Comme on l'a vu tout à l'heure le plugin nous a permis de par exemple d'ajouter un anglais, d'ajouter un anglais dans mon fichet Excel, de nous proposer une analyse aussi à partir des données de notre fichet Excel etc.
