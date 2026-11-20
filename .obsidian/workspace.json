@@ -37,7 +37,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorateur de fichiers"
@@ -70,8 +72,7 @@
               "title": "Signets"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -177,7 +178,7 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "942c5f99e64313ef",
+  "active": "c8ad62d33c06bc2c",
   "lastOpenFiles": [
     "Projets/Projet - Reseau social.md",
     "Etudes/Competences - Droit et gestion.md",
